@@ -26,15 +26,14 @@ and one activity feed. Everything runs in the browser; data stays on your device
 Your saved data (Trally lists, TropSplit groups, TropFit closet, …) carries
 over: browsers keep data per site (`febolukbasi.github.io`), not per address.
 
-**The old repos** (Tropyglot, FileTrop, TravelTropia, …) keep working at their
-old addresses. Once you're happy with TropVerse you can archive them, or turn
-each into a redirect to its new folder.
+**The old repos** (Tropyglot, FileTrop, TravelTropia, …) are archived; their
+READMEs are kept in `dev/docs/`.
 
-**Accounts:** Tropyglot's sign-up emails link back to the page you signed up
-from. In Supabase, add `https://febolukbasi.github.io/TropVerse/Tropyglot/`
-under **Authentication → URL Configuration → Redirect URLs** (or allow
-`https://febolukbasi.github.io/**`). TravelTropia's and TropCode's Firebase
-log-ins only check the domain, which stays the same.
+**Accounts:** TravelTropia's and TropCode's Firebase log-ins and Tropyglot's
+subtitle server only check the domain (`febolukbasi.github.io`), which stays the
+same. Tropyglot has no Supabase project connected, so its accounts live in the
+browser; if you ever connect one, add `https://febolukbasi.github.io/TropVerse/Tropyglot/`
+to its Redirect URLs.
 
 The repo also works under any other name: every link is relative.
 

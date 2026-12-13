@@ -9,3 +9,4 @@ Files that help build or test the tools but are not part of the website.
 - `tropyglot/worker`, `tropyglot/supabase` — Tropyglot's Cloudflare Worker and database schema.
 - `traveltropia/source` — readable source of TravelTropia's cloud sync bundle.
 - `tropsplit/tests` — `node dev/tropsplit/tests/core.test.js` (tests TropSplit/core.js).
+- `docs/` — the READMEs of the original repos (setup guides, e.g. Tropyglot's Worker).
