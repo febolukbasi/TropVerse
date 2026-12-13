@@ -1,0 +1,34 @@
+/* TropVerse bridge — TropCode
+   Game colours (amber, coral) and the code editor colours are kept. */
+:root:not(#tv-bridge) {
+  --bg: var(--tv-bg);
+  --bar: var(--tv-bar);
+  --card: var(--tv-surface);
+  --card2: var(--tv-raised);
+  --card3: var(--tv-hover);
+  --line: var(--tv-line);
+  --ink: var(--tv-text);
+  --mute: var(--tv-text-2);
+  --faint: var(--tv-text-3);
+  --accent: var(--tv-accent);
+  --accent-ink: var(--tv-accent-ink);
+  --ok: var(--tv-ok);
+  --radius: var(--tv-r);
+  --shadow: var(--tv-shadow);
+}
+:root:not(#tv-bridge) body {
+  font-family: var(--tv-font);
+}
+/* TropCode was built dark-only: a few fixed dark colours in its CSS */
+:root:not(#tv-bridge) .top {
+  background: color-mix(in srgb, var(--tv-bar) 92%, transparent);
+}
+:root:not(#tv-bridge) .ln:hover:not(:disabled) {
+  background: var(--tv-hover);
+}
+:root:not(#tv-bridge) input.blank {
+  background: var(--tv-raised);
+}
+:root:not(#tv-bridge) .tf .yes {
+  background: var(--tv-ok-soft);
+}

@@ -1,0 +1,19 @@
+/* TropVerse bridge — TropFit
+   --photo (the backdrop behind clothes photos) is kept light on purpose. */
+:root:not(#tv-bridge) {
+  --bg: var(--tv-bg);
+  --surface: var(--tv-surface);
+  --surface-2: var(--tv-hover);
+  --ink: var(--tv-text);
+  --muted: var(--tv-text-2);
+  --line: var(--tv-line);
+  --accent: var(--tv-accent);
+  --accent-ink: var(--tv-accent-ink);
+  --accent-soft: var(--tv-accent-soft);
+  --warn: var(--tv-warn);
+  --danger: var(--tv-danger);
+  --radius: var(--tv-r);
+  --shadow: var(--tv-shadow);
+  --serif: var(--tv-font);
+  --sans: var(--tv-font);
+}

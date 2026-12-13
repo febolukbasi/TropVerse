@@ -1,0 +1,55 @@
+/* TropVerse bridge — TravelTropia
+   Map colours (--green, --blue) are left alone so the cost map still reads. */
+:root:not(#tv-bridge) {
+  --ink: var(--tv-text);
+  --ink-2: var(--tv-text-2);
+  --ink-3: var(--tv-text-3);
+  --bg: var(--tv-bg);
+  --card: var(--tv-surface);
+  --line: var(--tv-line);
+  --soft: var(--tv-hover);
+  --primary: var(--tv-accent);
+  --serif: var(--tv-font);
+  --sans: var(--tv-font);
+  /* the trip planner app (assets/css/style.css) */
+  --primary-ink: var(--tv-accent-ink);
+  --danger: var(--tv-danger);
+  --shadow: var(--tv-shadow);
+  --shadow-lg: var(--tv-shadow-lg);
+  --r: var(--tv-r);
+  --r-sm: var(--tv-r-sm);
+  --fh: "Twemoji Country Flags", var(--tv-font);
+  --fb: "Twemoji Country Flags", var(--tv-font);
+  --map-land: var(--tv-hover);
+  --map-sea: var(--tv-bg);
+  --map-stroke: var(--tv-surface);
+}
+
+/* Theme lives in the TropVerse bar now */
+:root:not(#tv-bridge) [data-a="theme"],
+:root:not(#tv-bridge) .field:has([data-s="theme"]) {
+  display: none;
+}
+
+/* Fix: the log-in splash had fixed light colours, so its text was dark on
+   dark in dark mode. It now follows the theme. */
+:root:not(#tv-bridge) .splash {
+  color: var(--tv-text);
+}
+:root:not(#tv-bridge) .sp-left li {
+  color: var(--tv-text-2);
+}
+:root:not(#tv-bridge) .auth {
+  background: var(--tv-surface);
+  color: var(--tv-text);
+  border: 1px solid var(--tv-line);
+  box-shadow: var(--tv-shadow-lg);
+}
+:root:not(#tv-bridge) .auth .inp {
+  background: var(--tv-raised);
+  color: var(--tv-text);
+  border-color: var(--tv-line-strong);
+}
+:root[data-theme="dark"]:not(#tv-bridge) .splash::before {
+  opacity: 0.1;
+}

@@ -1,0 +1,176 @@
+# CSS content. Snippets are rendered in Chromium; probes read the computed result. Helpers: $, $$, colorName(el).
+
+ORACLE = [
+dict(lvl=1, topic="Basics", q="What colour is the text?", code='<style>\n  p { color: blue; }\n</style>\n<p>Hi</p>', opts=["black", "blue", "red", "green"], ans=1,
+     probe="colorName($('p'))", why="The selector p matches every paragraph, and color sets the text colour."),
+dict(lvl=1, topic="Cascade", q="What colour is the text?", code='<style>\n  p { color: red; }\n  p { color: green; }\n</style>\n<p>Hi</p>', opts=["red", "green", "black", "a mix"], ans=1,
+     probe="colorName($('p'))", why="When two rules have the same specificity, the one that comes later wins."),
+dict(lvl=1, topic="Specificity", q="What colour is the text?", code='<style>\n  .note { color: orange; }\n  p { color: blue; }\n</style>\n<p class="note">Hi</p>', opts=["blue", "orange", "black", "red"], ans=1,
+     probe="colorName($('p'))", why="A class selector is more specific than a type selector, so it wins even though it comes first."),
+dict(lvl=1, topic="Box model", q="How wide is the box in total, in pixels?", code='<style>\n  div { width: 100px; padding: 10px; border: 5px solid; }\n</style>\n<div>Box</div>', opts=["100", "110", "130", "120"], ans=2,
+     probe="String($('div').offsetWidth)", why="By default (content-box), width is only the content. Padding and border are added: 100 + 2*10 + 2*5 = 130."),
+dict(lvl=1, topic="Box model", q="How wide is the box in total, in pixels?", code='<style>\n  div { width: 100px; padding: 10px; border: 5px solid;\n        box-sizing: border-box; }\n</style>\n<div>Box</div>', opts=["100", "130", "70", "120"], ans=0,
+     probe="String($('div').offsetWidth)", why="border-box makes width include padding and border, which is why most projects set it on everything."),
+dict(lvl=1, topic="Inheritance", q="What colour is the word Hi?", code='<style>\n  div { color: green; }\n</style>\n<div><span>Hi</span></div>', opts=["black", "green", "blue", "none"], ans=1,
+     probe="colorName($('span'))", why="color is inherited: children take their parent's text colour unless they set their own."),
+dict(lvl=2, topic="Specificity", q="What colour is the heading?", code='<style>\n  #hero { color: purple; }\n  .title { color: red; }\n</style>\n<h1 id="hero" class="title">Hi</h1>', opts=["red", "purple", "black", "blue"], ans=1,
+     probe="colorName($('h1'))", why="An id selector beats any number of class selectors."),
+dict(lvl=2, topic="Cascade", q="What colour is the text?", code='<style>\n  p { color: red !important; }\n  #x { color: blue; }\n</style>\n<p id="x">Hi</p>', opts=["blue", "red", "black", "purple"], ans=1,
+     probe="colorName($('p'))", why="!important overrides normal declarations regardless of specificity. Use it sparingly."),
+dict(lvl=2, topic="Units", q="What is the span's font size?", code='<style>\n  div { font-size: 20px; }\n  span { font-size: 2em; }\n</style>\n<div><span>Hi</span></div>', opts=["20px", "32px", "40px", "2px"], ans=2,
+     probe="getComputedStyle($('span')).fontSize", why="em on font-size is relative to the parent's font size: 2 x 20px."),
+dict(lvl=2, topic="Units", q="What is the span's font size?", code='<style>\n  div { font-size: 20px; }\n  span { font-size: 2rem; }\n</style>\n<div><span>Hi</span></div>', opts=["40px", "32px", "20px", "2px"], ans=1,
+     probe="getComputedStyle($('span')).fontSize", why="rem is relative to the root (html) font size, 16px by default, so 2rem is 32px."),
+dict(lvl=2, topic="Display", q="How many boxes take up space on the page?", code='<style>\n  div { height: 10px; }\n  .a { display: none; }\n  .b { visibility: hidden; }\n</style>\n<div class="a"></div>\n<div class="b"></div>\n<div class="c"></div>', opts=["1", "2", "3", "0"], ans=1,
+     probe="String($$('div').filter(d=>d.offsetHeight>0).length)", why="display: none removes the element from layout. visibility: hidden hides it but keeps its space."),
+dict(lvl=2, topic="Grid", q="How many rows does the grid have?", code='<style>\n  .g { display: grid; grid-template-columns: repeat(3, 1fr); }\n</style>\n<div class="g">\n  <div>1</div><div>2</div><div>3</div><div>4</div>\n  <div>5</div><div>6</div><div>7</div>\n</div>', opts=["2", "3", "7", "1"], ans=1,
+     probe="String(new Set([...$('.g').children].map(c=>c.offsetTop)).size)", why="Three columns per row: 7 items need 3 rows (3 + 3 + 1)."),
+dict(lvl=3, topic="Specificity", q="What colour is the text?", code='<style>\n  div p { color: blue; }\n  .txt { color: red; }\n</style>\n<div><p class="txt">Hi</p></div>', opts=["blue", "red", "black", "purple"], ans=1,
+     probe="colorName($('p'))", why="Specificity counts (ids, classes, types). div p is (0,0,2); .txt is (0,1,0). Any class beats any number of types."),
+dict(lvl=3, topic="Flexbox", q="How wide is each item, in pixels?", code='<style>\n  .row { display: flex; width: 300px; }\n  .row div { flex: 1; }\n</style>\n<div class="row"><div>a</div><div>b</div><div>c</div></div>', opts=["300", "100", "150", "auto"], ans=1,
+     probe="String($('.row div').offsetWidth)", why="flex: 1 lets the items share the free space equally: 300 / 3 = 100."),
+dict(lvl=3, topic="Positioning", q="How far is .child from the top of .box, in pixels?", code='<style>\n  .box { position: relative; padding: 50px; }\n  .child { position: absolute; top: 0; left: 0; }\n</style>\n<div class="box"><span class="child">x</span></div>', opts=["0", "50", "25", "100"], ans=0,
+     probe="String($('.child').offsetTop)", why="An absolutely positioned element is placed against its positioned ancestor's padding box, so top: 0 ignores the padding."),
+dict(lvl=3, topic="Selectors", q="How many list items are red?", code='<style>\n  li:nth-child(2n) { color: red; }\n</style>\n<ul>\n  <li>1</li><li>2</li><li>3</li><li>4</li><li>5</li>\n</ul>', opts=["2", "3", "5", "1"], ans=0,
+     probe="String($$('li').filter(l=>colorName(l)==='red').length)", why=":nth-child(2n) matches every even child: the 2nd and 4th."),
+dict(lvl=3, topic="Margins", q="What is the gap between the two boxes, in pixels?", code='<style>\n  div { height: 10px; margin: 20px 0; }\n</style>\n<div></div>\n<div></div>', opts=["40", "20", "0", "10"], ans=1,
+     probe="String(Math.round($$('div')[1].getBoundingClientRect().top - $$('div')[0].getBoundingClientRect().bottom))", why="Vertical margins between blocks collapse: the larger one (20px) is used instead of the sum."),
+]
+
+BUGS = [
+dict(lvl=1, title="Missing semicolon", goal="The text should be red AND bold.", lines=["<style>", "  p { color: red font-weight: bold; }", "</style>", "<p>Alert</p>"],
+     bug=1, fix="  p { color: red; font-weight: bold; }", why="Declarations are separated by semicolons. Without one, the browser reads one broken value and drops both.", probe="colorName($('p'))==='red' && getComputedStyle($('p')).fontWeight==='700'"),
+dict(lvl=1, title="Class selector", goal="The note should be orange.", lines=["<style>", "  note { color: orange; }", "</style>", '<p class="note">Remember!</p>'],
+     bug=1, fix="  .note { color: orange; }", why="Class selectors start with a dot. note on its own would match a <note> element.", probe="colorName($('p'))==='orange'"),
+dict(lvl=1, title="Misspelled property", goal="The background should be blue.", lines=["<style>", "  div { backround-color: blue; height: 20px; }", "</style>", "<div></div>"],
+     bug=1, fix="  div { background-color: blue; height: 20px; }", why="Unknown properties are ignored silently. Your browser's dev tools show them crossed out.", probe="getComputedStyle($('div')).backgroundColor==='rgb(0, 0, 255)'"),
+dict(lvl=2, title="Missing unit", goal="The box should be 200px wide.", lines=["<style>", "  .box { width: 200; height: 10px; }", "</style>", '<div class="box"></div>'],
+     bug=1, fix="  .box { width: 200px; height: 10px; }", why="Lengths other than 0 need a unit. width: 200 is invalid and ignored.", probe="$('.box').offsetWidth===200"),
+dict(lvl=2, title="Centre with flexbox", goal="The child should be centred horizontally.", lines=["<style>", "  .wrap { display: flex; align-items: center; width: 200px; }", "  .child { width: 50px; height: 10px; }", "</style>", '<div class="wrap"><div class="child"></div></div>'],
+     bug=1, fix="  .wrap { display: flex; justify-content: center; width: 200px; }", why="In a row, justify-content works along the main (horizontal) axis; align-items works on the cross (vertical) axis.",
+     probe="Math.round($('.child').getBoundingClientRect().left - $('.wrap').getBoundingClientRect().left)===75"),
+dict(lvl=2, title="Losing to the id", goal="The button should be green.", lines=["<style>", "  #buy { background: gray; }", "  .primary { background: green; }", "</style>", '<button id="buy" class="primary">Buy</button>'],
+     bug=1, fix="  #buy.primary { background: green; }", why="The id selector is more specific than the class. Raising the second rule's specificity (or avoiding ids for styling) fixes it.",
+     probe="getComputedStyle($('button')).backgroundColor==='rgb(0, 128, 0)'"),
+dict(lvl=3, title="Absolute escapes", goal=".badge should sit 0px from the top of .card.", lines=["<style>", "  body { margin: 0; }", "  .card { margin-top: 40px; }", "  .badge { position: absolute; top: 0; }", "</style>", '<div class="card"><span class="badge">New</span></div>'],
+     bug=2, fix="  .card { margin-top: 40px; position: relative; }", why="Absolute elements are positioned against the nearest positioned ancestor. Without position: relative on .card, that's the page itself.",
+     probe="Math.round($('.badge').getBoundingClientRect().top - $('.card').getBoundingClientRect().top)===0"),
+dict(lvl=3, title="Variable typo", goal="The title should use the brand colour (orange).", lines=["<style>", "  .page { --brand: orange; }", "  h1 { color: var(-brand); }", "</style>", '<div class="page"><h1>TropCode</h1></div>'],
+     bug=2, fix="  h1 { color: var(--brand); }", why="Custom property names always start with two dashes, both when defining and when reading them.", probe="colorName($('h1'))==='orange'"),
+dict(lvl=3, title="Grid columns", goal="The three cards should sit side by side.", lines=["<style>", "  .grid { display: grid; grid-template-rows: repeat(3, 1fr); width: 300px; }", "</style>", '<div class="grid"><div>a</div><div>b</div><div>c</div></div>'],
+     bug=1, fix="  .grid { display: grid; grid-template-columns: repeat(3, 1fr); width: 300px; }", why="grid-template-rows defines rows (stacked). Columns are what put items next to each other.",
+     probe="new Set([...$('.grid').children].map(c=>c.offsetTop)).size===1"),
+]
+
+BLANKS = [
+dict(lvl=1, prompt="Set the text colour.", code="<style>\n  p { ____: red; }\n</style>\n<p>Hi</p>", accept=["color"], why="The property is color (American spelling).", probe="colorName($('p'))==='red'"),
+dict(lvl=1, prompt="Set the background colour.", code='<style>\n  .box { background-____: blue; height: 10px; }\n</style>\n<div class="box"></div>', accept=["color"], why="background-color fills the element's background.", probe="getComputedStyle($('.box')).backgroundColor==='rgb(0, 0, 255)'"),
+dict(lvl=1, prompt="Select by class.", code='<style>\n  ____title { color: green; }\n</style>\n<h1 class="title">Hi</h1>', accept=["."], why="A dot selects by class.", probe="colorName($('h1'))==='green'"),
+dict(lvl=1, prompt="Select by id.", code='<style>\n  ____main { color: purple; }\n</style>\n<div id="main">Hi</div>', accept=["#"], why="A hash selects by id.", probe="colorName($('div'))==='purple'"),
+dict(lvl=2, prompt="Put the children in a row.", code='<style>\n  .row { display: ____; }\n  .row div { width: 50px; height: 10px; }\n</style>\n<div class="row"><div></div><div></div></div>', accept=["flex", "inline-flex"], why="display: flex lays children out in a row by default.", probe="$('.row').children[0].offsetTop===$('.row').children[1].offsetTop"),
+dict(lvl=2, prompt="Centre the child horizontally.", code='<style>\n  .center { display: flex; justify-content: ____; width: 200px; }\n  .center div { width: 50px; height: 10px; }\n</style>\n<div class="center"><div></div></div>', accept=["center"], why="justify-content: center centres items along the main axis.", probe="Math.round($('.center div').getBoundingClientRect().left - $('.center').getBoundingClientRect().left)===75"),
+dict(lvl=2, prompt="Include padding in the width.", code='<style>\n  .box { width: 100px; padding: 20px; box-sizing: ____; }\n</style>\n<div class="box">x</div>', accept=["border-box"], why="border-box counts padding and border inside width.", probe="$('.box').offsetWidth===100"),
+dict(lvl=2, prompt="Style only the first item.", code="<style>\n  li:____-child { color: red; }\n</style>\n<ul><li>a</li><li>b</li><li>c</li></ul>", accept=["first"], why=":first-child matches an element that is the first child of its parent.", probe="colorName($$('li')[0])==='red' && colorName($$('li')[1])!=='red'"),
+dict(lvl=3, prompt="Make three equal columns.", code='<style>\n  .grid { display: grid; grid-template-columns: ____(3, 1fr); width: 300px; }\n</style>\n<div class="grid"><div>a</div><div>b</div><div>c</div></div>', accept=["repeat"], why="repeat(3, 1fr) is shorthand for 1fr 1fr 1fr.", probe="$('.grid div').offsetWidth===100"),
+dict(lvl=3, prompt="Position against the wrapper.", code='<style>\n  .wrap { position: relative; padding: 30px; }\n  .box { position: ____; top: 10px; }\n</style>\n<div class="wrap"><div class="box">x</div></div>', accept=["absolute"], why="absolute places the box relative to the nearest positioned ancestor, ignoring normal flow.", probe="$('.box').offsetTop===10"),
+dict(lvl=3, prompt="Read the custom property.", code='<style>\n  .page { --brand: orange; }\n  h1 { color: ____(--brand); }\n</style>\n<div class="page"><h1>Hi</h1></div>', accept=["var"], why="var(--name) reads a custom property, which is inherited down the tree.", probe="colorName($('h1'))==='orange'"),
+dict(lvl=3, prompt="Write a media query.", code="<style>\n  @____ (min-width: 1px) {\n    p { color: red; }\n  }\n</style>\n<p>Hi</p>", accept=["media"], why="@media applies rules only when the condition matches, the basis of responsive design.", probe="colorName($('p'))==='red'"),
+]
+
+ORDER = [
+dict(lvl=1, title="Later rule wins", goal="Make the text end up green (red rule first)", lines=["<style>", "  p { color: red; }", "  p { color: green; }", "</style>", "<p>Hi</p>"], probe="colorName($('p'))==='green'"),
+dict(lvl=1, title="A complete rule", goal="Build a rule that makes .card's text blue", lines=["<style>", "  .card {", "    color: blue;", "  }", "</style>", '<div class="card">Hi</div>'], probe="colorName($('.card'))==='blue'"),
+dict(lvl=2, title="Responsive override", goal="Base padding first, then the media query that overrides it", lines=["<style>", "  .card { padding: 8px; }", "  @media (min-width: 1px) {", "    .card { padding: 24px; }", "  }", "</style>", '<div class="card">Hi</div>'], probe="getComputedStyle($('.card')).paddingTop==='24px'"),
+dict(lvl=3, title="Keyframes", goal="Define the spin animation (from before to), then use it", lines=["<style>", "  @keyframes spin {", "    from { transform: rotate(0deg); }", "    to { transform: rotate(360deg); }", "  }", "  .loader { animation: spin 1s linear infinite; }", "</style>", '<div class="loader">*</div>'], probe="getComputedStyle($('.loader')).animationName==='spin'"),
+]
+
+LIGHTNING = [
+dict(q="Inline styles beat id selectors", t=True, html='<style>#a{color:red}</style><p id="a" style="color:blue">x</p>', probe="colorName($('p'))==='blue'", why="Inline styles have higher priority than any selector (only !important beats them)."),
+dict(q="An id selector beats a class selector", t=True, html='<style>#a{color:red}.b{color:blue}</style><p id="a" class="b">x</p>', probe="colorName($('p'))==='red'", why="Specificity: ids (1,0,0) outrank classes (0,1,0)."),
+dict(q="margin adds space inside the border", t=False, why="margin is outside the border; padding is inside."),
+dict(q="padding adds space inside the border", t=True, why="padding sits between the content and the border."),
+dict(q="box-sizing: border-box includes padding in width", t=True, html='<div style="box-sizing:border-box;width:100px;padding:10px">x</div>', probe="$('div').offsetWidth===100", why="That's why many sites set it globally."),
+dict(q="The default position value is relative", t=False, html="<div>x</div>", probe="getComputedStyle($('div')).position==='relative'", why="The default is static."),
+dict(q="rem is relative to the root font size", t=True, why="rem = root em: it uses the <html> element's font size."),
+dict(q="display: none still takes up space", t=False, html='<div style="display:none;height:10px"></div>', probe="$('div').offsetHeight>0", why="It removes the element from layout entirely."),
+dict(q="visibility: hidden still takes up space", t=True, html='<div style="visibility:hidden;height:10px"></div>', probe="$('div').offsetHeight===10", why="The element is invisible but keeps its box."),
+dict(q="#f00 is shorthand for red", t=True, html='<p style="color:#f00">x</p>', probe="colorName($('p'))==='red'", why="#RGB expands to #RRGGBB: #f00 = #ff0000."),
+dict(q="flex-direction: column stacks items vertically", t=True, html='<div style="display:flex;flex-direction:column"><i>a</i><i>b</i></div>', probe="$$('i')[0].offsetTop<$$('i')[1].offsetTop", why="column makes the main axis vertical."),
+dict(q="The universal selector is *", t=True, why="* matches every element."),
+dict(q="CSS comments can use //", t=False, why="CSS only supports /* ... */ comments."),
+dict(q="> selects direct children only", t=True, html='<style>.a>p{color:red}</style><div class="a"><p>x</p><div><p>y</p></div></div>', probe="colorName($$('p')[0])==='red' && colorName($$('p')[1])!=='red'", why="The child combinator doesn't reach grandchildren; a space (descendant combinator) does."),
+dict(q="em on font-size is relative to the parent's font size", t=True, html='<div style="font-size:10px"><span style="font-size:2em">x</span></div>', probe="getComputedStyle($('span')).fontSize==='20px'", why="For font-size, em refers to the parent's computed size."),
+dict(q="Later rules beat earlier ones with the same specificity", t=True, why="Source order breaks ties."),
+dict(q="!important can never be overridden", t=False, html='<style>p{color:red!important}#a{color:blue!important}</style><p id="a">x</p>', probe="colorName($('p'))==='red'", why="Another !important rule with higher specificity (or later order) wins."),
+dict(q="gap works in flexbox", t=True, html='<div style="display:flex;gap:10px"><i style="width:5px">a</i><i style="width:5px">b</i></div>', probe="$$('i')[1].offsetLeft-$$('i')[0].offsetLeft===15", why="gap is supported in flex, grid and multi-column layouts."),
+dict(q="1vh is 1% of the viewport height", t=True, why="vh and vw are viewport units."),
+dict(q="color is inherited by child elements", t=True, html='<div style="color:red"><span>x</span></div>', probe="colorName($('span'))==='red'", why="Text properties like color and font are inherited; box properties like border are not."),
+dict(q="border is inherited by child elements", t=False, html='<div style="border:1px solid"><span>x</span></div>', probe="getComputedStyle($('span')).borderTopWidth!=='0px'", why="Box-model properties aren't inherited."),
+]
+
+TERMS = [
+("Selector", "The part of a rule that picks which elements to style"), ("Declaration", "A property: value pair like color: red"),
+("Specificity", "The score that decides which conflicting rule wins"), ("Cascade", "How origin, importance, specificity and order combine"),
+("Box model", "Content, padding, border and margin around every element"), ("Flexbox", "One-dimensional layout for rows or columns"),
+("Grid", "Two-dimensional layout with rows and columns"), ("Media query", "Rules that apply only at certain screen sizes"),
+("Pseudo-class", "A state selector like :hover or :first-child"), ("rem", "A unit relative to the root font size"),
+("Custom property", "A reusable variable: --brand: teal"), ("Inheritance", "Children taking values like color from their parent"),
+("z-index", "Stacking order of positioned elements"), ("Viewport", "The visible area of the page in the browser"),
+]
+
+LESSONS = [
+dict(title="Rules, selectors and declarations", body=[
+ "A CSS rule is a selector plus a block of declarations: p { color: teal; }. Selectors pick elements by type (p), class (.card), id (#hero), attribute ([type=email]) or relationship (nav a, ul > li).",
+ "Link a stylesheet from <head> with <link rel=\"stylesheet\" href=\"style.css\">, or write CSS in a <style> block for small pages."],
+ code='/* type, class, id */\np { line-height: 1.6; }\n.card { padding: 16px; }\n#hero { font-size: 2rem; }\n/* relationships */\nnav a { text-decoration: none; }\nul > li:first-child { font-weight: bold; }',
+ points=[". for classes, # for ids", "Space = descendant, > = direct child", "Separate declarations with ;", "Prefer classes over ids for styling"]),
+dict(title="The cascade and specificity", body=[
+ "When several rules target the same element, the browser decides by importance (!important), then specificity, then source order (later wins).",
+ "Specificity is counted as (ids, classes/attributes/pseudo-classes, types). #nav .item a is (1,1,1). Inline styles beat all selectors. Keep specificity low and consistent so rules stay easy to override.",
+ "Some properties, mainly text ones like color and font, are inherited by children."],
+ code='p { color: gray; }            /* (0,0,1) */\n.intro { color: teal; }       /* (0,1,0) wins over p */\n#top .intro { color: navy; }  /* (1,1,0) wins over .intro */\np { color: red !important; }  /* beats everything above */',
+ points=["!important > specificity > order", "Count ids, classes, types", "Avoid !important when you can", "color and font inherit; margin doesn't"]),
+dict(title="The box model", body=[
+ "Every element is a box: content, then padding, then border, then margin. By default width only sets the content, so padding and border make the box bigger.",
+ "box-sizing: border-box makes width include padding and border, which is far easier to reason about. Vertical margins between blocks collapse into the larger one."],
+ code='*, *::before, *::after { box-sizing: border-box; }\n.card {\n  width: 300px;\n  padding: 16px;\n  border: 1px solid #ccc;\n  margin: 24px auto;   /* auto centres horizontally */\n}',
+ points=["padding inside the border, margin outside", "Use border-box everywhere", "margin: auto centres blocks", "Vertical margins collapse"]),
+dict(title="Flexbox", body=[
+ "display: flex lays children out in a row (or column with flex-direction: column). justify-content aligns along the main axis, align-items along the cross axis.",
+ "gap adds space between items, flex-wrap lets them wrap onto new lines, and flex: 1 makes items share the free space."],
+ code='.toolbar {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 12px;\n}\n.center-me {\n  display: flex;\n  justify-content: center;\n  align-items: center;\n  min-height: 100vh;\n}',
+ points=["justify-content = main axis", "align-items = cross axis", "gap for spacing", "flex: 1 to fill space"]),
+dict(title="Grid", body=[
+ "Grid handles rows and columns at the same time. grid-template-columns defines the columns; fr units share the free space.",
+ "repeat(auto-fill, minmax(200px, 1fr)) creates a responsive card grid with no media queries. Items can span several tracks with grid-column: span 2."],
+ code='.gallery {\n  display: grid;\n  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));\n  gap: 16px;\n}\n.feature {\n  grid-column: span 2;\n}',
+ points=["fr = fraction of free space", "repeat() avoids repetition", "minmax + auto-fill = responsive", "Use grid for 2D, flex for 1D"]),
+dict(title="Responsive design and variables", body=[
+ "Media queries apply rules at certain sizes: @media (max-width: 600px) { ... }. Design for small screens first, then add rules for bigger ones.",
+ "Custom properties (--brand: teal) store reusable values, are inherited, and can be changed in media queries or by JavaScript. Read them with var(--brand). Relative units (rem, %, vw) and clamp() help layouts scale smoothly."],
+ code=':root {\n  --brand: #2a9d8f;\n  --space: 1rem;\n}\nh1 {\n  color: var(--brand);\n  font-size: clamp(1.8rem, 4vw, 3rem);\n}\n@media (min-width: 800px) {\n  :root { --space: 2rem; }\n}',
+ points=["Mobile first, then min-width queries", "--name defines, var(--name) reads", "clamp(min, preferred, max)", "rem for type, % and fr for layout"]),
+]
+
+# Web labs: user writes CSS for fixed HTML.
+LABS = [
+dict(lvl=1, title="Paint it", desc="Make the .title text tomato-coloured and 32px tall.", html='<h1 class="title">TropCode</h1>', starter=".title {\n  \n}\n",
+     solution=".title {\n  color: tomato;\n  font-size: 32px;\n}\n", checks=[{"label": "Text colour is tomato", "sel": ".title", "css": "color", "eq": "tomato"}, {"label": "Font size is 32px", "sel": ".title", "css": "fontSize", "eq": "32px"}]),
+dict(lvl=1, title="Box model", desc="Make .box exactly 200px wide in total, with 20px of padding on every side.", html='<div class="box">Box</div>', starter=".box {\n  width: 200px;\n  padding: 20px;\n}\n",
+     solution=".box {\n  width: 200px;\n  padding: 20px;\n  box-sizing: border-box;\n}\n", checks=[{"label": "Total width is 200px", "sel": ".box", "box": "width", "eq": 200}, {"label": "Padding is 20px", "sel": ".box", "css": "paddingLeft", "eq": "20px"}]),
+dict(lvl=2, title="Centre it", desc="Centre .child horizontally and vertically inside the 200x200 .parent.", html='<div class="parent"><div class="child"></div></div>',
+     starter=".parent {\n  width: 200px;\n  height: 200px;\n  background: #234;\n}\n.child {\n  width: 50px;\n  height: 50px;\n  background: #fa3;\n}\n",
+     solution=".parent {\n  width: 200px;\n  height: 200px;\n  background: #234;\n  display: flex;\n  justify-content: center;\n  align-items: center;\n}\n.child {\n  width: 50px;\n  height: 50px;\n  background: #fa3;\n}\n",
+     checks=[{"label": "Centred horizontally", "sel": ".child", "centered": "x"}, {"label": "Centred vertically", "sel": ".child", "centered": "y"}, {"label": "Child is still 50px wide", "sel": ".child", "box": "width", "eq": 50}]),
+dict(lvl=2, title="Three columns", desc="Place the three .card elements side by side in equal columns inside .grid.", html='<div class="grid"><div class="card">A</div><div class="card">B</div><div class="card">C</div></div>', starter=".grid {\n  width: 300px;\n}\n",
+     solution=".grid {\n  width: 300px;\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n}\n",
+     checks=[{"label": "All cards on one row", "sel": ".card", "sameRow": True}, {"label": "Cards are equal width", "sel": ".card", "sameWidth": True}, {"label": "Cards fill the 300px row", "sel": ".card", "box": "width", "eq": 100}]),
+dict(lvl=3, title="Pill button", desc="Style .btn as a pill: fully rounded ends (border-radius of at least 20px), a background colour and 10px 20px of padding.", html='<button class="btn">Join</button>', starter=".btn {\n  \n}\n",
+     solution=".btn {\n  border-radius: 999px;\n  background: #2a9d8f;\n  padding: 10px 20px;\n}\n",
+     checks=[{"label": "Rounded corners (20px or more)", "sel": ".btn", "css": "borderTopLeftRadius", "gte": 20}, {"label": "Has a background colour", "sel": ".btn", "css": "backgroundColor", "changed": True}, {"label": "Padding 10px top", "sel": ".btn", "css": "paddingTop", "eq": "10px"}, {"label": "Padding 20px left", "sel": ".btn", "css": "paddingLeft", "eq": "20px"}]),
+dict(lvl=3, title="Theme variables", desc="Define --accent on .page and use it for both the .title colour and the .btn background.", html='<div class="page"><h1 class="title">Hi</h1><button class="btn">Go</button></div>', starter=".page {\n  \n}\n",
+     solution=".page {\n  --accent: #e76f51;\n}\n.title {\n  color: var(--accent);\n}\n.btn {\n  background: var(--accent);\n}\n",
+     checks=[{"label": "--accent is defined on .page", "sel": ".page", "varName": "--accent"}, {"label": "Title colour matches the button background", "sel": ".title", "css": "color", "sameAs": {"sel": ".btn", "css": "backgroundColor"}}, {"label": "Button background isn't the default", "sel": ".btn", "css": "backgroundColor", "changed": True}]),
+]
+
+DATA = dict(oracle=ORACLE, bugs=BUGS, blanks=BLANKS, order=ORDER, lightning=LIGHTNING, terms=TERMS, lessons=LESSONS, labs=LABS)

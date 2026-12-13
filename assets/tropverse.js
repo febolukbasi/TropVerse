@@ -1,0 +1,436 @@
+/* ==========================================================================
+   TropVerse — shared runtime  (v4, one repo)
+   --------------------------------------------------------------------------
+   Every page in this repo loads it as the LAST line of <head>:
+
+     <script src="../assets/tropverse.js" data-site="trally"></script>
+
+   Options (attributes on the script tag):
+     data-site="trally"   which site this is (an id from SITES below)
+     data-bar="off"       no shared top bar
+     data-footer="off"    no shared footer
+     data-log="off"       don't add visits to the activity feed
+     data-color="#hex"    another accent colour than the one in SITES
+
+   What it does
+   1. Sets the site's accent colour and the shared light/dark theme before
+      the page paints, and keeps the theme the same on every site and tab.
+   2. Adds the shared top bar (brand, site switcher, theme toggle) and footer.
+   3. Logs visits to the activity feed on the TropVerse home page.
+   4. Exposes window.TropVerse (see the bottom of this file).
+
+   Adding a site: make a folder, add one line to SITES. That's it: it shows
+   up on the home page and in the switcher on every page.
+
+   Everything stays in the browser (localStorage). Nothing is sent anywhere.
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  /* ---- The TropVerse -------------------------------------------------- */
+  // path: the folder name ("" = the home page). color: the accent, a light
+  // and fairly saturated colour; it is darkened automatically in light mode.
+  var CATEGORIES = ["Learn", "Money", "Travel", "Design", "Files & text", "Everyday"];
+  var SITES = [
+    { id: "trophub", name: "TropVerse", path: "", icon: "TV", color: "#c9d3cf", cat: "", desc: "Home of every Trop site" },
+
+    { id: "tropyglot", name: "Tropyglot", path: "Tropyglot", icon: "Ty", color: "#86cf6e", cat: "Learn", desc: "Learn languages from YouTube videos" },
+    { id: "tropcode", name: "TropCode", path: "TropCode", icon: "</>", color: "#5bb5a2", cat: "Learn", desc: "Learn to code with tiny games" },
+
+    { id: "trally", name: "Trally", path: "Trally", icon: "Tl", color: "#e5c55a", cat: "Money", desc: "Price lists you can export as PDF" },
+    { id: "tropsplit", name: "TropSplit", path: "TropSplit", icon: "Sp", color: "#5cc0e0", cat: "Money", desc: "Split group costs, settle up fast" },
+    { id: "tropsubs", name: "TropSubs", path: "TropSubs", icon: "Su", color: "#79d8a8", cat: "Money", desc: "Track subscriptions and renewals", isNew: true },
+    { id: "tropsave", name: "TropSave", path: "TropSave", icon: "Sv", color: "#b6da6c", cat: "Money", desc: "Savings goals with a weekly plan", isNew: true },
+
+    { id: "traveltropia", name: "TravelTropia", path: "TravelTropia", icon: "Tv", color: "#f0a060", cat: "Travel", desc: "Plan trips with budget and itinerary" },
+    { id: "troppack", name: "TropPack", path: "TropPack", icon: "Pk", color: "#d8d579", cat: "Travel", desc: "Packing lists that write themselves", isNew: true },
+    { id: "tropzone", name: "TropZone", path: "TropZone", icon: "Tz", color: "#6ad1dc", cat: "Travel", desc: "Time zones and meeting planner", isNew: true },
+
+    { id: "troppalette", name: "TropPalette", path: "TropPalette", icon: "Pa", color: "#c194f0", cat: "Design", desc: "Palettes, image colours, contrast" },
+    { id: "tralue", name: "Tralue", path: "Tralue", icon: "px", color: "#959cf6", cat: "Design", desc: "Convert px, em, rem, vw and more" },
+    { id: "troppix", name: "TropPix", path: "TropPix", icon: "Im", color: "#e694e6", cat: "Design", desc: "Resize, crop and compress images", isNew: true },
+    { id: "tropqr", name: "TropQR", path: "TropQR", icon: "QR", color: "#97adf7", cat: "Design", desc: "QR codes for links, Wi-Fi and contacts", isNew: true },
+
+    { id: "filetrop", name: "FileTrop", path: "FileTrop", icon: "Fi", color: "#6fa3f2", cat: "Files & text", desc: "Convert audio, video and images" },
+    { id: "troppdf", name: "TropPDF", path: "TropPDF", icon: "PD", color: "#ed7a6e", cat: "Files & text", desc: "Merge, split and make PDFs", isNew: true },
+    { id: "troptext", name: "TropText", path: "TropText", icon: "Tx", color: "#a6bbc9", cat: "Files & text", desc: "Count, clean, convert and compare text", isNew: true },
+
+    { id: "tropfit", name: "TropFit", path: "TropFit", icon: "Ft", color: "#f2879b", cat: "Everyday", desc: "Outfits from your own closet" },
+    { id: "tropfocus", name: "TropFocus", path: "TropFocus", icon: "Fo", color: "#f089c0", cat: "Everyday", desc: "Focus timer, tasks and streaks", isNew: true },
+    { id: "tropchef", name: "TropChef", path: "TropChef", icon: "Ch", color: "#efbf6c", cat: "Everyday", desc: "Scale recipes, convert units, shop", isNew: true }
+  ];
+
+  var KEY_ACTIVITY = "tropverse.activity";
+  var KEY_THEME = "tropverse.theme";
+  var MAX_ITEMS = 80;
+  var root = document.documentElement;
+  var script = document.currentScript;
+  var framed = (function () {
+    try {
+      return window.top !== window.self;
+    } catch (e) {
+      return true;
+    }
+  })();
+
+  function opt(name) {
+    return ((script && script.getAttribute("data-" + name)) || "").toLowerCase();
+  }
+  var siteId = opt("site");
+
+  // The repo root is the folder above assets/tropverse.js, wherever it lives.
+  var base = "./";
+  try {
+    if (script && script.src) base = new URL("../", script.src).href;
+  } catch (e) {}
+  function siteUrl(s) {
+    return base + (s.path ? s.path + "/" : "");
+  }
+  function find(id) {
+    for (var i = 0; i < SITES.length; i++) if (SITES[i].id === id) return SITES[i];
+    return null;
+  }
+
+  function read(key, fallback) {
+    try {
+      var raw = localStorage.getItem(key);
+      return raw ? JSON.parse(raw) : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+  function write(key, value) {
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+    } catch (e) {}
+  }
+
+  /* ---- Site colour (before first paint) -------------------------------- */
+  var mine = find(siteId);
+  var siteColor = opt("color") || (mine && mine.color) || "";
+  if (siteId) root.setAttribute("data-tv-site", siteId);
+  if (/^#[0-9a-f]{3,8}$/i.test(siteColor)) root.style.setProperty("--tv-site", siteColor);
+
+  // Pages without their own icon get a tile in the site colour.
+  if (mine && !document.querySelector('link[rel~="icon"]')) {
+    try {
+      var svg =
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="' + mine.color +
+        '"/><text x="32" y="42" font-family="ui-monospace,Menlo,monospace" font-size="' + (mine.icon.length > 2 ? 22 : 28) +
+        '" font-weight="700" text-anchor="middle" fill="#0e1215">' + mine.icon.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;") + "</text></svg>";
+      var link = document.createElement("link");
+      link.rel = "icon";
+      link.href = "data:image/svg+xml," + encodeURIComponent(svg);
+      document.head.appendChild(link);
+    } catch (e) {}
+  }
+
+  /* ---- Theme ---------------------------------------------------------- */
+  // Sites that used to switch with @media (prefers-color-scheme) follow the
+  // shared theme instead: those media rules are rewritten to match it.
+  var SCHEME = /\(\s*prefers-color-scheme\s*:\s*(dark|light)\s*\)/gi;
+  function syncMediaRules(theme) {
+    function walk(list) {
+      for (var i = 0; i < list.length; i++) {
+        var r = list[i];
+        if (r.media && r.cssRules) {
+          if (r.__tvOrig == null) {
+            SCHEME.lastIndex = 0;
+            if (SCHEME.test(r.media.mediaText)) r.__tvOrig = r.media.mediaText;
+          }
+          if (r.__tvOrig != null) {
+            var next = r.__tvOrig.replace(SCHEME, function (m, s) {
+              return s.toLowerCase() === theme ? "(min-width: 0px)" : "(max-width: 0px)";
+            });
+            if (r.media.mediaText !== next) r.media.mediaText = next;
+          }
+        }
+        if (r.cssRules) walk(r.cssRules);
+      }
+    }
+    for (var i = 0; i < document.styleSheets.length; i++) {
+      try {
+        walk(document.styleSheets[i].cssRules);
+      } catch (e) {
+        /* stylesheet from another site (e.g. Google Fonts): skip */
+      }
+    }
+  }
+
+  function getTheme() {
+    var saved = read(KEY_THEME, null);
+    return saved === "light" ? "light" : "dark"; // dark unless you pick light
+  }
+  var applying = false;
+  function applyTheme(theme) {
+    applying = true;
+    root.setAttribute("data-theme", theme);
+    root.style.colorScheme = theme;
+    syncMediaRules(theme);
+    var metas = document.querySelectorAll('meta[name="theme-color"]');
+    for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", theme === "dark" ? "#0e1215" : "#f2f5f4");
+    applying = false;
+  }
+  function setTheme(theme) {
+    write(KEY_THEME, theme === "light" ? "light" : "dark");
+    applyTheme(getTheme());
+    try {
+      window.dispatchEvent(new CustomEvent("tropverse:theme", { detail: getTheme() }));
+    } catch (e) {}
+  }
+  function toggleTheme() {
+    setTheme(getTheme() === "dark" ? "light" : "dark");
+  }
+  applyTheme(getTheme());
+
+  function resync() {
+    syncMediaRules(getTheme());
+  }
+  document.addEventListener(
+    "load",
+    function (e) {
+      if (e.target && e.target.tagName === "LINK") resync();
+    },
+    true
+  );
+  document.addEventListener("DOMContentLoaded", resync);
+  window.addEventListener("load", resync);
+
+  // A site's own code may still touch data-theme: keep the shared theme.
+  try {
+    new MutationObserver(function () {
+      if (applying) return;
+      if (root.getAttribute("data-theme") !== getTheme()) applyTheme(getTheme());
+    }).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+  } catch (e) {}
+  window.addEventListener("storage", function (e) {
+    if (e.key === KEY_THEME) applyTheme(getTheme());
+  });
+
+  /* ---- Activity ------------------------------------------------------- */
+  function getActivity() {
+    var items = read(KEY_ACTIVITY, []);
+    return Array.isArray(items) ? items : [];
+  }
+  function log(site, action, detail) {
+    if (!site) return;
+    var items = getActivity();
+    var now = Date.now();
+    var last = items[0];
+    if (
+      last &&
+      last.site === site &&
+      last.action === (action || "Visited") &&
+      (last.detail || "") === (detail || "") &&
+      now - last.t < 5 * 60 * 1000
+    ) {
+      last.t = now;
+    } else {
+      items.unshift({ site: site, action: action || "Visited", detail: detail || "", t: now });
+    }
+    write(KEY_ACTIVITY, items.slice(0, MAX_ITEMS));
+  }
+  function clearActivity() {
+    write(KEY_ACTIVITY, []);
+  }
+
+  /* ---- Toast ---------------------------------------------------------- */
+  function toast(message, ms) {
+    var wrap = document.querySelector(".tv-toasts");
+    if (!wrap) {
+      wrap = document.createElement("div");
+      wrap.className = "tv-toasts";
+      wrap.setAttribute("role", "status");
+      wrap.setAttribute("aria-live", "polite");
+      document.body.appendChild(wrap);
+    }
+    var el = document.createElement("div");
+    el.className = "tv-toast";
+    el.textContent = message;
+    wrap.appendChild(el);
+    setTimeout(function () {
+      el.remove();
+    }, ms || 2400);
+  }
+
+  /* ---- Shared chrome -------------------------------------------------- */
+  var ICON_MARK =
+    '<svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 2.5h10M6 2.5V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  var ICON_GRID =
+    '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="2" y="2" width="5" height="5" rx="1.4"/><rect x="9" y="2" width="5" height="5" rx="1.4"/><rect x="2" y="9" width="5" height="5" rx="1.4"/><rect x="9" y="9" width="5" height="5" rx="1.4"/></svg>';
+  var ICON_SUN =
+    '<svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  var ICON_MOON =
+    '<svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function buildBar() {
+    var hub = SITES[0];
+    var bar = document.createElement("div");
+    bar.className = "tv-bar";
+    bar.setAttribute("data-tropverse", "bar");
+
+    var items = SITES.slice(1)
+      .map(function (s) {
+        return (
+          '<a class="tv-switcher__item" href="' + siteUrl(s) + '" data-q="' + esc((s.name + " " + s.desc + " " + s.cat).toLowerCase()) + '"' +
+          (mine && s.id === mine.id ? ' aria-current="page"' : "") + ">" +
+          '<span class="tv-switcher__icon" aria-hidden="true" style="--c:' + esc(s.color) + '">' + esc(s.icon) + "</span>" +
+          '<span class="tv-switcher__text"><span class="tv-switcher__name">' + esc(s.name) +
+          '</span><span class="tv-switcher__desc">' + esc(s.desc) + "</span></span></a>"
+        );
+      })
+      .join("");
+
+    bar.innerHTML =
+      '<div class="tv-bar__inner">' +
+      '<div class="tv-bar__brand">' +
+      '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' +
+      '<span class="tv-bar__mark" aria-hidden="true">' + ICON_MARK + "</span>" +
+      "<span>TropVerse</span></a>" +
+      (mine && mine.id !== "trophub"
+        ? '<span class="tv-bar__sep" aria-hidden="true">/</span><a class="tv-bar__site" href="' + siteUrl(mine) + '">' + esc(mine.name) + "</a>"
+        : "") +
+      "</div>" +
+      '<div class="tv-bar__actions">' +
+      '<button class="tv-bar__btn" type="button" data-tv="switch" aria-haspopup="true" aria-expanded="false" aria-controls="tv-switcher" title="All sites (Ctrl K)">' +
+      ICON_GRID + '<span class="tv-bar__label">Sites</span></button>' +
+      '<button class="tv-bar__btn tv-bar__btn--icon" type="button" data-tv="theme" aria-label="Switch light or dark theme" title="Light or dark">' +
+      ICON_SUN + ICON_MOON + "</button>" +
+      "</div>" +
+      '<div class="tv-switcher" id="tv-switcher" role="dialog" aria-label="All TropVerse sites" hidden>' +
+      '<input class="tv-switcher__search" type="search" placeholder="Search ' + (SITES.length - 1) + ' sites…" aria-label="Search sites" autocomplete="off">' +
+      '<nav class="tv-switcher__grid">' + items + '<p class="tv-switcher__none" hidden>No site matches.</p></nav>' +
+      '<div class="tv-switcher__foot"><span><span class="tv-kbd">Ctrl</span> <span class="tv-kbd">K</span> opens this anywhere</span><a href="' + siteUrl(hub) + '">TropVerse home →</a></div>' +
+      "</div></div>";
+
+    var sw = bar.querySelector(".tv-switcher");
+    var btn = bar.querySelector('[data-tv="switch"]');
+    var search = bar.querySelector(".tv-switcher__search");
+    var none = bar.querySelector(".tv-switcher__none");
+    var links = bar.querySelectorAll(".tv-switcher__item");
+
+    function filter() {
+      var q = search.value.trim().toLowerCase();
+      var shown = 0;
+      for (var i = 0; i < links.length; i++) {
+        var hit = !q || links[i].getAttribute("data-q").indexOf(q) !== -1;
+        links[i].hidden = !hit;
+        if (hit) shown++;
+      }
+      none.hidden = shown > 0;
+    }
+    function open(v) {
+      sw.hidden = !v;
+      btn.setAttribute("aria-expanded", v ? "true" : "false");
+      if (v) {
+        search.value = "";
+        filter();
+        search.focus();
+      }
+    }
+    search.addEventListener("input", filter);
+    search.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") {
+        for (var i = 0; i < links.length; i++) {
+          if (!links[i].hidden) {
+            location.href = links[i].href;
+            break;
+          }
+        }
+      }
+    });
+    btn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      open(sw.hidden);
+    });
+    document.addEventListener("click", function (e) {
+      if (!sw.hidden && !sw.contains(e.target)) open(false);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !sw.hidden) {
+        open(false);
+        btn.focus();
+      }
+      if ((e.ctrlKey || e.metaKey) && !e.altKey && !e.shiftKey && (e.key === "k" || e.key === "K")) {
+        e.preventDefault();
+        open(sw.hidden);
+      }
+    });
+    bar.querySelector('[data-tv="theme"]').addEventListener("click", toggleTheme);
+    return bar;
+  }
+
+  function buildFooter() {
+    var hub = SITES[0];
+    var foot = document.createElement("div");
+    foot.className = "tv-foot";
+    foot.setAttribute("role", "contentinfo");
+    foot.setAttribute("data-tropverse", "footer");
+    foot.innerHTML =
+      '<div class="tv-foot__inner">' +
+      "<span>© " + new Date().getFullYear() + " TropVerse · Made by Trop · Your data stays in this browser.</span>" +
+      '<span class="tv-foot__links"><a href="' + siteUrl(hub) + '">Home</a>' +
+      '<a href="' + siteUrl(hub) + '#sites">All sites</a></span></div>';
+    return foot;
+  }
+
+  function mount() {
+    if (framed) return;
+    // A page without data-site gets no shared chrome.
+    var isHub = !siteId;
+    if (!isHub && opt("bar") !== "off" && !document.querySelector('[data-tropverse="bar"]')) {
+      document.body.insertBefore(buildBar(), document.body.firstChild);
+    }
+    if (!isHub && opt("footer") !== "off" && !document.querySelector('[data-tropverse="footer"]')) {
+      document.body.appendChild(buildFooter());
+    }
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
+  else mount();
+
+  if (siteId && siteId !== "trophub" && opt("log") !== "off" && !framed) log(siteId, "Visited", "");
+
+  /* ---- Public API ----------------------------------------------------- */
+  window.TropVerse = {
+    sites: SITES,
+    categories: CATEGORIES,
+    site: mine,
+    find: find,
+    url: function (id) {
+      var s = find(id);
+      return s ? siteUrl(s) : null;
+    },
+    log: log,
+    getActivity: getActivity,
+    clearActivity: clearActivity,
+    getTheme: getTheme,
+    setTheme: setTheme,
+    toggleTheme: toggleTheme,
+    toast: toast,
+    esc: esc,
+    // Small storage helpers for the TropVerse tools: TropVerse.load("tropsubs.v1", {...})
+    load: read,
+    save: write,
+    // Download a text or Blob as a file
+    download: function (name, data, type) {
+      var blob = data instanceof Blob ? data : new Blob([data], { type: type || "text/plain" });
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = name;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(function () {
+        URL.revokeObjectURL(a.href);
+      }, 4000);
+    }
+  };
+})();

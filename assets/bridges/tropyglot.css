@@ -1,0 +1,30 @@
+/* TropVerse bridge — Tropyglot
+   Streak and XP colours (--warm, --sun, --mid) are kept. */
+:root:not(#tv-bridge) {
+  --bg: var(--tv-bg);
+  --surface: var(--tv-surface);
+  --surface-2: var(--tv-raised);
+  --surface-3: var(--tv-hover);
+  --border: var(--tv-line);
+  --text: var(--tv-text);
+  --text-2: var(--tv-text-2);
+  --muted: var(--tv-text-2);
+  --accent: var(--tv-accent);
+  --accent-hover: var(--tv-accent-hover);
+  --accent-ink: var(--tv-accent-ink);
+  --accent-soft: var(--tv-accent-soft);
+  --accent-text: var(--tv-accent);
+  --danger: var(--tv-danger);
+  --danger-soft: var(--tv-danger-soft);
+  --ok: var(--tv-ok);
+  --radius: var(--tv-r);
+  --radius-sm: var(--tv-r-sm);
+  --shadow: var(--tv-shadow);
+  --shadow-lg: var(--tv-shadow-lg);
+  --font: var(--tv-font);
+}
+
+/* Theme lives in the TropVerse bar now */
+:root:not(#tv-bridge) .set-row:has(#themeSeg) {
+  display: none;
+}

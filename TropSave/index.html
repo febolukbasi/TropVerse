@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropSave · Savings goals with a weekly plan</title>
+  <meta name="description" content="Set savings goals, log what you put aside and see exactly how much to save each week to make it in time.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .goals { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); }
+    .goal { display: flex; flex-direction: column; gap: 14px; }
+    .goal__top { display: flex; align-items: center; gap: 12px; }
+    .goal__emoji { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; font-size: 24px; background: var(--tv-accent-soft); flex: none; }
+    .goal__name { font-size: 18px; font-weight: 800; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+    .goal__amounts { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+    .goal__amounts b { font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .goal .tv-progress { height: 12px; }
+    .goal.is-done .tv-progress > i { background: var(--tv-ok); }
+    .plan { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .plan div { padding: 10px 12px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .plan b { display: block; font-size: 15px; font-variant-numeric: tabular-nums; }
+    .plan span { font-size: 12px; color: var(--tv-text-3); }
+    .deposit { display: flex; gap: 8px; }
+    .deposit .tv-input { flex: 1; min-width: 0; }
+    .history { list-style: none; margin: 0; padding: 0; max-height: 160px; overflow-y: auto; font-size: 13.5px; }
+    .history li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--tv-line); color: var(--tv-text-2); }
+    .history li b { color: var(--tv-text); font-variant-numeric: tabular-nums; }
+    .history li b.neg { color: var(--tv-danger); }
+    details summary { cursor: pointer; color: var(--tv-text-2); font-size: 14px; font-weight: 600; }
+    .emoji-pick { display: flex; flex-wrap: wrap; gap: 6px; }
+    .emoji-pick button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-raised); font-size: 20px; cursor: pointer; }
+    .emoji-pick button[aria-pressed="true"] { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropsave"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Sv</span><span class="tv-eyebrow">Money</span></div>
+      <h1 class="tv-h1">Save for it, <span class="tv-accent">week by week.</span></h1>
+      <p class="tv-lead">Set a goal and a date. TropSave tells you what to put aside each week and month, and keeps count.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-kpis" id="kpis"></div>
+
+    <div class="tv-split" style="margin-top: 16px">
+      <aside class="tv-stack">
+        <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
+          <div class="tv-card__head"><h2>New goal</h2></div>
+          <label class="tv-field"><span class="tv-label">What are you saving for?</span><input class="tv-input" name="gname" required maxlength="50" placeholder="e.g. Trip to Japan"></label>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Target</span><input class="tv-input" name="gtarget" type="number" min="1" step="0.01" required placeholder="2400"></label>
+            <label class="tv-field"><span class="tv-label">Already saved</span><input class="tv-input" name="gsaved" type="number" min="0" step="0.01" placeholder="0"></label>
+          </div>
+          <label class="tv-field"><span class="tv-label">Reach it by <span class="tv-small">optional</span></span><input class="tv-input" name="gdate" type="date"></label>
+          <div class="tv-field"><span class="tv-label">Icon</span><div class="emoji-pick" id="emojiPick"></div></div>
+          <button class="tv-btn tv-btn--primary" type="submit">Add goal</button>
+        </form>
+        <section class="tv-card tv-card--pad tv-stack" style="gap: 12px">
+          <div class="tv-card__head" style="margin: 0"><h2>Settings &amp; files</h2></div>
+          <label class="tv-field"><span class="tv-label">Currency</span><select class="tv-select" id="currency"></select></label>
+          <div class="tv-row">
+            <button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button>
+            <label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label>
+          </div>
+        </section>
+      </aside>
+
+      <section>
+        <div class="goals" id="goals"></div>
+        <div class="tv-empty" id="empty"><strong>No goals yet</strong><span>Add one on the left. Small, regular amounts add up faster than you think.</span></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

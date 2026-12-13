@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropPDF · Merge, split and make PDFs</title>
+  <meta name="description" content="Combine PDFs and images into one PDF, reorder, rotate and delete pages, or split a PDF. Works in your browser, nothing is uploaded.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .panel[hidden] { display: none; }
+    .tv-tabs { margin-bottom: 18px; }
+    .pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+    .page { position: relative; padding: 8px 8px 6px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-raised); cursor: grab; user-select: none; }
+    .page.dragging { opacity: 0.4; }
+    .page.over { border-color: var(--tv-accent); box-shadow: 0 0 0 3px var(--tv-focus); }
+    .page__img { display: grid; place-items: center; aspect-ratio: 3 / 4; border-radius: 8px; background: var(--tv-bg); overflow: hidden; }
+    .page__img img { max-width: 100%; max-height: 100%; box-shadow: 0 2px 10px rgba(0,0,0,.35); transition: transform 0.2s var(--tv-ease); background: #fff; }
+    .page__img .spin { color: var(--tv-text-3); font-size: 12px; }
+    .page__bar { display: flex; align-items: center; gap: 2px; margin-top: 6px; }
+    .page__num { font: 700 12px var(--tv-mono); color: var(--tv-text-2); margin-right: auto; padding-left: 2px; }
+    .page__bar .tv-icon-btn { width: 28px; height: 28px; font-size: 13px; }
+    .page__src { position: absolute; top: 12px; left: 12px; max-width: calc(100% - 24px); padding: 2px 7px; border-radius: 6px; background: rgba(14,18,21,.78); color: #d9e2de; font-size: 10.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .bar .tv-input, .bar .tv-select { width: auto; }
+    .files { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="troppdf"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">PD</span><span class="tv-eyebrow">Files &amp; text</span></div>
+      <h1 class="tv-h1">PDFs, <span class="tv-accent">your way.</span></h1>
+      <p class="tv-lead">Put PDFs and photos together, sort, turn or drop pages, or split a PDF into parts. All on your device.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <nav class="tv-tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="combine" aria-selected="true">Combine &amp; edit</button>
+      <button role="tab" data-tab="split" aria-selected="false">Split</button>
+    </nav>
+
+    <section class="panel tv-stack" data-panel="combine">
+      <label class="tv-drop" id="drop">
+        <input type="file" id="file" accept="application/pdf,.pdf,image/jpeg,image/png,image/webp,image/gif" multiple hidden>
+        <strong>Drop PDFs and images here, or click to choose</strong>
+        <span class="tv-small">Add as many as you like. Drag the pages to put them in order.</span>
+      </label>
+      <div class="tv-card tv-card--pad" id="editor" hidden>
+        <div class="bar" style="margin-bottom:16px">
+          <input class="tv-input" id="outName" value="combined" aria-label="File name" style="max-width:220px">
+          <span class="tv-small">.pdf</span>
+          <select class="tv-select" id="imgSize" aria-label="Page size for images" title="Page size for images"><option value="fit">Images: page fits the image</option><option value="a4">Images: on A4 pages</option><option value="letter">Images: on Letter pages</option></select>
+          <span class="tv-spacer"></span>
+          <span class="tv-small" id="count"></span>
+          <button class="tv-btn tv-btn--ghost tv-btn--sm" type="button" id="clearAll">Start over</button>
+          <button class="tv-btn tv-btn--primary" type="button" id="build">Save PDF</button>
+        </div>
+        <div class="pages" id="pages"></div>
+      </div>
+    </section>
+
+    <section class="panel" data-panel="split" hidden>
+      <div class="tv-grid tv-grid--2" style="align-items:start">
+        <div class="tv-card tv-card--pad tv-stack">
+          <label class="tv-drop" id="sDrop" style="padding:24px">
+            <input type="file" id="sFile" accept="application/pdf,.pdf" hidden>
+            <strong id="sName">Choose a PDF to split</strong>
+            <span class="tv-small" id="sInfo">or drop it here</span>
+          </label>
+          <div class="tv-field"><span class="tv-label">How</span>
+            <div class="tv-segmented" role="group" id="sMode">
+              <button type="button" data-m="pick" aria-pressed="true">Pick pages</button>
+              <button type="button" data-m="every" aria-pressed="false">Every N pages</button>
+            </div>
+          </div>
+          <label class="tv-field" id="pickRow"><span class="tv-label">Pages</span><input class="tv-input" id="ranges" placeholder="e.g. 1-3, 5, 8-" autocomplete="off"><span class="tv-help">Makes one new PDF with these pages, in this order. “8-” means page 8 to the end.</span></label>
+          <label class="tv-field" id="everyRow" hidden><span class="tv-label">Pages per file</span><input class="tv-input" type="number" id="every" min="1" value="1"><span class="tv-help">1 gives you every page as its own PDF.</span></label>
+          <button class="tv-btn tv-btn--primary" type="button" id="splitBtn" disabled>Split</button>
+        </div>
+        <div class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>What you'll get</h2></div>
+          <ul class="files" id="sPlan"><li class="tv-small">Choose a PDF first.</li></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../assets/vendor/pdf-lib/pdf-lib.min.js"></script>
+  <script src="../assets/vendor/pdfjs/pdf.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

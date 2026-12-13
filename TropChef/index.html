@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropChef · Scale recipes, convert units, shop</title>
+  <meta name="description" content="Paste a recipe and scale it to any number of people, convert cups to grams and keep a shopping list.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .panel[hidden] { display: none; }
+    .tv-tabs { margin-bottom: 18px; }
+    .serv { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .serv .tv-input { width: 84px; text-align: center; font-weight: 700; }
+    .ing-out { list-style: none; margin: 0; padding: 0; }
+    .ing-out li { display: flex; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--tv-line); font-size: 15px; }
+    .ing-out li:last-child { border-bottom: 0; }
+    .ing-out .q { min-width: 92px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--tv-accent); }
+    .ing-out .plain { color: var(--tv-text-2); }
+    textarea.recipe { min-height: 260px; font-family: var(--tv-mono); font-size: 13.5px; }
+    .conv-out { font: 800 clamp(30px, 6vw, 44px)/1.1 var(--tv-font); letter-spacing: -0.02em; margin: 6px 0; }
+    .ovens { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .ovens td, .ovens th { padding: 7px 8px; border-bottom: 1px solid var(--tv-line); text-align: left; }
+    .ovens th { color: var(--tv-text-3); font-weight: 500; font-size: 12px; }
+    .shop .tv-item.is-done .tv-item__title { text-decoration: line-through; color: var(--tv-text-3); }
+    .shop input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--tv-accent); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropchef"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Ch</span><span class="tv-eyebrow">Everyday</span></div>
+      <h1 class="tv-h1">Cook for two, <span class="tv-accent">or twenty.</span></h1>
+      <p class="tv-lead">Paste any recipe and scale it. Convert cups to grams. Send it all to your shopping list.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <nav class="tv-tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="scale" aria-selected="true">Scale a recipe</button>
+      <button role="tab" data-tab="convert" aria-selected="false">Convert</button>
+      <button role="tab" data-tab="shop" aria-selected="false">Shopping list <span id="shopCount"></span></button>
+    </nav>
+
+    <!-- Scale -->
+    <section class="panel" data-panel="scale">
+      <div class="tv-grid tv-grid--2" style="align-items:start">
+        <div class="tv-card tv-card--pad tv-stack">
+          <div class="tv-card__head" style="margin:0"><h2>Ingredients</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="exampleBtn">Example</button></div>
+          <input class="tv-input" id="rName" placeholder="Recipe name (optional)" maxlength="60" aria-label="Recipe name">
+          <textarea class="tv-textarea recipe" id="rText" placeholder="One ingredient per line, for example:&#10;2 cups flour&#10;1 1/2 tsp baking powder&#10;3 eggs&#10;200 g butter&#10;½ cup sugar"></textarea>
+          <div class="serv">
+            <span class="tv-label">Serves</span><input class="tv-input" type="number" id="from" min="1" max="200" value="4" aria-label="Original servings">
+            <span class="tv-muted">→</span>
+            <span class="tv-label">I need</span><input class="tv-input" type="number" id="to" min="1" max="500" value="6" aria-label="Servings you need">
+          </div>
+          <label class="tv-check"><input type="checkbox" id="metric"> Show in grams and millilitres</label>
+        </div>
+        <div class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>Scaled <span class="tv-small" id="factor"></span></h2>
+            <div class="tv-row"><button class="tv-btn tv-btn--sm" type="button" id="copyScaled">Copy</button><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="toShop">Add to shopping list</button></div>
+          </div>
+          <ul class="ing-out" id="out"></ul>
+          <div class="tv-empty" id="outEmpty"><strong>Paste ingredients on the left</strong><span>Quantities like 1 ½, 3/4 and 2–3 are understood.</span></div>
+          <div class="tv-row" style="margin-top:16px">
+            <button class="tv-btn tv-btn--sm" type="button" id="saveRecipe">Save recipe</button>
+            <select class="tv-select" id="recipes" style="width:auto;height:36px" aria-label="Saved recipes"></select>
+            <button class="tv-btn tv-btn--sm tv-btn--ghost tv-btn--danger" type="button" id="delRecipe" hidden>Delete</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Convert -->
+    <section class="panel" data-panel="convert" hidden>
+      <div class="tv-grid tv-grid--2" style="align-items:start">
+        <div class="tv-card tv-card--pad tv-stack">
+          <div class="tv-card__head" style="margin:0"><h2>Kitchen converter</h2></div>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Amount</span><input class="tv-input" type="number" id="cAmt" value="1" min="0" step="any"></label>
+            <label class="tv-field"><span class="tv-label">From</span><select class="tv-select" id="cFrom"></select></label>
+            <label class="tv-field"><span class="tv-label">To</span><select class="tv-select" id="cTo"></select></label>
+          </div>
+          <label class="tv-field"><span class="tv-label">Ingredient <span class="tv-small">needed between cups and grams</span></span><select class="tv-select" id="cIng"></select></label>
+          <div><div class="conv-out" id="cOut"></div><div class="tv-small" id="cNote"></div></div>
+          <div class="tv-chips" id="quick"></div>
+        </div>
+        <div class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>Oven temperatures</h2></div>
+          <table class="ovens"><thead><tr><th>°C</th><th>Fan °C</th><th>°F</th><th>Gas</th><th></th></tr></thead><tbody id="ovens"></tbody></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop -->
+    <section class="panel shop" data-panel="shop" hidden>
+      <div class="tv-card tv-card--pad" style="max-width:760px">
+        <div class="tv-card__head"><h2>Shopping list</h2>
+          <div class="tv-row"><button class="tv-btn tv-btn--sm" type="button" id="copyShop">Copy</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearShop">Clear ticked</button></div>
+        </div>
+        <form class="tv-hstack" id="shopForm" style="margin-bottom:14px" autocomplete="off">
+          <input class="tv-input" name="newItem" placeholder="Add an item" maxlength="80" required aria-label="Item">
+          <button class="tv-btn tv-btn--primary" type="submit">Add</button>
+        </form>
+        <ul class="tv-list" id="shop"></ul>
+        <p class="tv-small" id="shopEmpty">Your list is empty. Add items here or send a scaled recipe.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

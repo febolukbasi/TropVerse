@@ -1,0 +1,16 @@
+rules_version = '2';
+// Security rules for TropCode's optional Firebase mode.
+// Signed-in players can read every profile (for leaderboards and friend search)
+// but can only create, change or delete their own document.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /players/{uid} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null
+                            && request.auth.uid == uid
+                            && request.resource.data.keys().size() < 60
+                            && (!('handle' in request.resource.data) || (request.resource.data.handle is string && request.resource.data.handle.size() <= 20));
+      allow delete: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}

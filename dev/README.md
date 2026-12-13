@@ -1,0 +1,11 @@
+# dev
+
+Files that help build or test the tools but are not part of the website.
+
+- `tropcode/tools/` — TropCode's exercise data and checker. In this repo, TropCode lives in `TropCode/`
+  (not `site/`), so run the checker with: `python3 dev/tropcode/tools/verify.py --no-build`.
+  To rebuild `TropCode/js/bank.js`, change `site/js/bank.js` to `TropCode/js/bank.js` in verify.py first.
+- `tropcode/firestore.rules` — Firebase rules for TropCode's online mode.
+- `tropyglot/worker`, `tropyglot/supabase` — Tropyglot's Cloudflare Worker and database schema.
+- `traveltropia/source` — readable source of TravelTropia's cloud sync bundle.
+- `tropsplit/tests` — `node dev/tropsplit/tests/core.test.js` (tests TropSplit/core.js).

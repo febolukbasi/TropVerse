@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropText · Count, clean, convert and compare text</title>
+  <meta name="description" content="Word and character counter, case converter, text clean-up, find and replace, encoders and a side-by-side text compare.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .panel[hidden] { display: none; }
+    .tv-tabs { margin-bottom: 18px; }
+    .editor { min-height: 340px; font-size: 15px; line-height: 1.6; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; }
+    .stats div { padding: 10px 12px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .stats b { display: block; font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .stats span { font-size: 12px; color: var(--tv-text-3); }
+    .tool-group h3 { margin: 0 0 8px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tv-text-3); font-weight: 600; }
+    .tool-group + .tool-group { margin-top: 16px; }
+    .tool-group .tv-row { gap: 6px; }
+    .words { list-style: none; margin: 0; padding: 0; columns: 2; font-size: 14px; }
+    .words li { display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; break-inside: avoid; }
+    .words b { color: var(--tv-text-3); font-weight: 600; font-variant-numeric: tabular-nums; }
+    .diff { margin: 0; font: 13.5px/1.6 var(--tv-mono); border: 1px solid var(--tv-line); border-radius: 12px; overflow: auto; max-height: 520px; }
+    .diff div { padding: 1px 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .diff .add { background: var(--tv-ok-soft); }
+    .diff .add::before { content: "+ "; color: var(--tv-ok); }
+    .diff .del { background: var(--tv-danger-soft); }
+    .diff .del::before { content: "− "; color: var(--tv-danger); }
+    .diff .same::before { content: "  "; }
+    .diff .same { color: var(--tv-text-2); }
+    .find { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="troptext"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Tx</span><span class="tv-eyebrow">Files &amp; text</span></div>
+      <h1 class="tv-h1">Every text fix, <span class="tv-accent">one place.</span></h1>
+      <p class="tv-lead">Count words, change case, clean up pasted text, find and replace, and compare two versions line by line.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <nav class="tv-tabs" role="tablist" id="tabs">
+      <button role="tab" data-tab="edit" aria-selected="true">Count &amp; clean</button>
+      <button role="tab" data-tab="compare" aria-selected="false">Compare</button>
+    </nav>
+
+    <section class="panel" data-panel="edit">
+      <div class="tv-split" style="grid-template-columns: minmax(0, 1fr) minmax(280px, 360px)">
+        <div class="tv-stack">
+          <div class="stats" id="stats"></div>
+          <textarea class="tv-textarea editor" id="text" placeholder="Paste or type your text here…" spellcheck="true"></textarea>
+          <div class="tv-row">
+            <button class="tv-btn tv-btn--sm" type="button" id="undo" disabled>↶ Undo</button>
+            <button class="tv-btn tv-btn--sm" type="button" id="copy">Copy</button>
+            <button class="tv-btn tv-btn--sm" type="button" id="dl">Download .txt</button>
+            <button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clear">Clear</button>
+            <span class="tv-small tv-spacer" style="text-align:right">Saved in this browser as you type</span>
+          </div>
+        </div>
+        <aside class="tv-card tv-card--pad">
+          <div class="tool-group"><h3>Case</h3><div class="tv-row" data-tools="upper lower title sentence camel snake kebab"></div></div>
+          <div class="tool-group"><h3>Clean up</h3><div class="tv-row" data-tools="trim spaces empty breaks dedupe"></div></div>
+          <div class="tool-group"><h3>Lines</h3><div class="tv-row" data-tools="sortaz sortza reverse shuffle number"></div></div>
+          <div class="tool-group"><h3>Encode</h3><div class="tv-row" data-tools="slug urlenc urldec b64enc b64dec"></div></div>
+          <div class="tool-group"><h3>Find &amp; replace</h3>
+            <div class="tv-stack" style="gap:8px">
+              <div class="find"><input class="tv-input" id="findIn" placeholder="Find" aria-label="Find"><input class="tv-input" id="replIn" placeholder="Replace with" aria-label="Replace with"></div>
+              <div class="tv-row"><label class="tv-check"><input type="checkbox" id="caseIn"> Match case</label><label class="tv-check"><input type="checkbox" id="regexIn"> Regex</label><span class="tv-small tv-spacer" id="findCount" style="text-align:right"></span></div>
+              <button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="replAll">Replace all</button>
+            </div>
+          </div>
+          <div class="tool-group"><h3>Most used words</h3><ul class="words" id="words"></ul></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="panel" data-panel="compare" hidden>
+      <div class="tv-grid tv-grid--2">
+        <label class="tv-field"><span class="tv-label">Original</span><textarea class="tv-textarea editor" id="a" style="min-height:220px" placeholder="Paste the first version"></textarea></label>
+        <label class="tv-field"><span class="tv-label">Changed</span><textarea class="tv-textarea editor" id="b" style="min-height:220px" placeholder="Paste the second version"></textarea></label>
+      </div>
+      <div class="tv-row" style="margin:14px 0"><b id="diffSum"></b><label class="tv-check" style="margin-left:auto"><input type="checkbox" id="ignoreWs"> Ignore spaces at line ends</label><label class="tv-check"><input type="checkbox" id="onlyChanges"> Only show changes</label></div>
+      <div class="diff" id="diff"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

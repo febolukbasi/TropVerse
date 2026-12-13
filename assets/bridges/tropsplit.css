@@ -1,0 +1,35 @@
+/* TropVerse bridge — TropSplit
+   Owes / is owed keep green and red via the shared ok/danger tokens. */
+:root:not(#tv-bridge) {
+  --bg: var(--tv-bg);
+  --card: var(--tv-surface);
+  --soft: var(--tv-hover);
+  --line: var(--tv-line);
+  --line-2: var(--tv-line-bold);
+  --ink: var(--tv-text);
+  --ink-2: var(--tv-text-2);
+  --ink-3: var(--tv-text-3);
+  --primary: var(--tv-accent);
+  --primary-hover: var(--tv-accent-hover);
+  --primary-soft: var(--tv-accent-soft);
+  --on-primary: var(--tv-accent-ink);
+  --pos: var(--tv-ok);
+  --pos-soft: var(--tv-ok-soft);
+  --neg: var(--tv-danger);
+  --neg-soft: var(--tv-danger-soft);
+  --focus: var(--tv-focus);
+  --shadow: var(--tv-shadow);
+  --radius: var(--tv-r-sm);
+  --serif: var(--tv-font);
+  --sans: var(--tv-font);
+}
+
+/* Theme lives in the TropVerse bar now */
+:root:not(#tv-bridge) #themeBtn {
+  display: none;
+}
+
+/* The shared bar links every site; keep only the exchange-rate credit */
+:root:not(#tv-bridge) .footer .footer-in > div:first-child {
+  display: none;
+}

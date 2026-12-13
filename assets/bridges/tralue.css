@@ -1,0 +1,19 @@
+/* TropVerse bridge — Tralue */
+:root:not(#tv-bridge) {
+  --bg: var(--tv-bg);
+  --card: var(--tv-surface);
+  --text: var(--tv-text);
+  --muted: var(--tv-text-2);
+  --line: var(--tv-line);
+  --accent: var(--tv-accent);
+  --accent-soft: var(--tv-accent-soft);
+  --danger: var(--tv-danger);
+  --radius: var(--tv-r);
+  --mono: var(--tv-mono);
+  --sans: var(--tv-font);
+}
+
+/* Credit line is in the shared footer now */
+:root:not(#tv-bridge) .foot {
+  display: none;
+}

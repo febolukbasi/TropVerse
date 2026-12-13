@@ -1,0 +1,1323 @@
+/* ==========================================================================
+   TropVerse — shared design system  (v3, TropCode style)
+   --------------------------------------------------------------------------
+   One look for every TropVerse site: TropCode's blue-grey darks, Outfit,
+   rounded cards. Each site gets its own accent colour.
+
+   Every page loads, as the LAST lines of <head>:
+
+     <link rel="stylesheet" href="../assets/tropverse.css">
+     <script src="../assets/tropverse.js" data-site="SITE"></script>
+
+   The older sites also load ../assets/bridges/SITE.css in between, which
+   points their own variables at these tokens.
+
+   How it is organised
+   - Tokens (--tv-*): colours, fonts, radii, spacing. Change a token here
+     and every site changes with it.
+   - Site colour: tropverse.js sets --tv-site from the SITES list (one hex
+     per site). The accent, hover, soft tint and focus ring are all made
+     from it, for dark and light.
+   - Base resets sit in a CSS layer, so a site's own CSS always wins over
+     them and nothing on an existing site breaks.
+   - Components (.tv-*) are class-based and ready for new sites.
+   - The shared bar, switcher and footer are injected by tropverse.js.
+   ========================================================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap");
+
+/* ---- Site colour (set per site by tropverse.js) ------------------------- */
+:root {
+  --tv-site: #c9d3cf; /* TropHub / default */
+}
+
+/* ---- Tokens: dark (TropCode) -------------------------------------------- */
+:root,
+:root[data-theme="dark"] {
+  --tv-bg: #0e1215;
+  --tv-bar: #11171b;
+  --tv-surface: #151b20;
+  --tv-raised: #1b2329;
+  --tv-hover: #222c33;
+  --tv-line: #26313a;
+  --tv-line-strong: #303d47;
+  --tv-line-bold: #3a4a55;
+  --tv-text: #d9e2de;
+  --tv-text-2: #8a9a94;
+  --tv-text-3: #5f6e68;
+  --tv-accent: var(--tv-site);
+  --tv-accent-ink: #0e1215;
+  --tv-accent-hover: color-mix(in srgb, var(--tv-site) 82%, #ffffff);
+  --tv-accent-soft: color-mix(in srgb, var(--tv-site) 14%, transparent);
+  --tv-focus: color-mix(in srgb, var(--tv-site) 35%, transparent);
+  --tv-glow: color-mix(in srgb, var(--tv-site) 10%, transparent);
+  --tv-ok: #6cc59a;
+  --tv-warn: #d6a64f;
+  --tv-danger: #d47a6a;
+  --tv-shadow: 0 1px 0 rgba(255, 255, 255, 0.02) inset, 0 12px 32px -16px rgba(0, 0, 0, 0.6);
+  --tv-shadow-lg: 0 24px 64px -12px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(255, 255, 255, 0.04);
+  color-scheme: dark;
+}
+
+/* ---- Tokens: light (TropCode, daylight version) ------------------------- */
+:root[data-theme="light"] {
+  --tv-bg: #f2f5f4;
+  --tv-bar: #f8faf9;
+  --tv-surface: #ffffff;
+  --tv-raised: #f6f8f7;
+  --tv-hover: #e9eeec;
+  --tv-line: #dfe6e3;
+  --tv-line-strong: #cfd8d4;
+  --tv-line-bold: #b3bfba;
+  --tv-text: #14201c;
+  --tv-text-2: #55645e;
+  --tv-text-3: #86948e;
+  --tv-accent: color-mix(in oklab, var(--tv-site) 58%, #000000);
+  --tv-accent-ink: #ffffff;
+  --tv-accent-hover: color-mix(in oklab, var(--tv-site) 48%, #000000);
+  --tv-accent-soft: color-mix(in srgb, var(--tv-site) 18%, transparent);
+  --tv-focus: color-mix(in srgb, var(--tv-site) 40%, transparent);
+  --tv-glow: color-mix(in srgb, var(--tv-site) 16%, transparent);
+  --tv-ok: #2f8f5f;
+  --tv-warn: #a86f12;
+  --tv-danger: #b5473a;
+  --tv-shadow: 0 1px 2px rgba(20, 32, 28, 0.05), 0 12px 32px -20px rgba(20, 32, 28, 0.25);
+  --tv-shadow-lg: 0 24px 64px -16px rgba(20, 32, 28, 0.25), 0 0 0 1px rgba(20, 32, 28, 0.06);
+  color-scheme: light;
+}
+
+:root {
+  --tv-ok-soft: color-mix(in srgb, var(--tv-ok) 15%, transparent);
+  --tv-warn-soft: color-mix(in srgb, var(--tv-warn) 15%, transparent);
+  --tv-danger-soft: color-mix(in srgb, var(--tv-danger) 15%, transparent);
+
+  --tv-font: "Outfit", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --tv-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --tv-r-sm: 12px;
+  --tv-r: 18px;
+  --tv-r-lg: 22px;
+
+  --tv-s1: 4px;
+  --tv-s2: 8px;
+  --tv-s3: 12px;
+  --tv-s4: 16px;
+  --tv-s5: 24px;
+  --tv-s6: 32px;
+  --tv-s7: 48px;
+  --tv-s8: 64px;
+
+  --tv-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --tv-max: 1180px;
+}
+
+/* Bridged sites: TropCode-style headings (extra bold, tight) */
+[data-tv-site]:not(#tv-bridge) h1 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+/* ---- Base (layered: a site's own CSS always wins) ----------------------- */
+@layer tropverse-base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    background: var(--tv-bg);
+    color: var(--tv-text);
+    font-family: var(--tv-font);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 0.3s var(--tv-ease), color 0.3s var(--tv-ease);
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+    color: inherit;
+  }
+  ::selection {
+    background: var(--tv-accent);
+    color: var(--tv-accent-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--tv-accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* ---- Layout ------------------------------------------------------------- */
+.tv-container {
+  width: 100%;
+  max-width: var(--tv-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.tv-main {
+  padding: var(--tv-s7) 0;
+}
+.tv-page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--tv-s4);
+  margin-bottom: var(--tv-s6);
+}
+.tv-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tv-s4);
+}
+.tv-stack > .tv-btn {
+  align-self: flex-start;
+}
+.tv-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--tv-s2);
+}
+.tv-grid {
+  display: grid;
+  gap: var(--tv-s4);
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+}
+.tv-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.tv-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.tv-divider {
+  border: 0;
+  border-top: 1px solid var(--tv-line);
+  margin: var(--tv-s5) 0;
+}
+@media (max-width: 720px) {
+  .tv-grid--2,
+  .tv-grid--3 {
+    grid-template-columns: 1fr;
+  }
+  .hide-sm {
+    display: none !important;
+  }
+  .tv-container {
+    padding: 0 16px;
+  }
+}
+
+/* ---- Old TropHub top bar (still supported) ------------------------------ */
+.tv-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--tv-bg) 78%, transparent);
+  backdrop-filter: saturate(140%) blur(14px);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid var(--tv-line);
+}
+.tv-topbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  gap: 16px;
+}
+.tv-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.tv-brand__mark {
+  width: 22px;
+  height: 22px;
+  display: grid;
+  place-items: center;
+  border-radius: 6px;
+  background: var(--tv-accent);
+  color: var(--tv-accent-ink);
+}
+.tv-brand__sep {
+  color: var(--tv-text-3);
+  font-weight: 400;
+}
+.tv-brand__sub {
+  color: var(--tv-text-2);
+  font-weight: 500;
+}
+.tv-nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* ---- Typography --------------------------------------------------------- */
+.tv-eyebrow {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tv-text-3);
+}
+.tv-h1 {
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 800;
+  margin: 0;
+}
+.tv-h2 {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.tv-title {
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+.tv-lead {
+  font-size: 17px;
+  max-width: 54ch;
+  color: var(--tv-text-2);
+  margin: 0;
+}
+.tv-muted {
+  color: var(--tv-text-2);
+}
+.tv-small {
+  font-size: 13px;
+  color: var(--tv-text-3);
+}
+.tv-mono {
+  font-family: var(--tv-mono);
+}
+.tv-kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 5px;
+  border: 1px solid var(--tv-line-strong);
+  font-family: var(--tv-mono);
+  font-size: 11px;
+  color: var(--tv-text-3);
+  line-height: 1;
+}
+
+/* ---- Buttons ------------------------------------------------------------ */
+.tv-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 12px;
+  border: 1px solid var(--tv-line);
+  background: var(--tv-raised);
+  color: var(--tv-text);
+  font-family: var(--tv-font);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s var(--tv-ease), border-color 0.2s var(--tv-ease),
+    color 0.2s var(--tv-ease), transform 0.2s var(--tv-ease);
+}
+.tv-btn:hover {
+  background: var(--tv-hover);
+  border-color: var(--tv-line-strong);
+}
+.tv-btn:active {
+  transform: translateY(1px);
+}
+.tv-btn:disabled {
+  opacity: 0.45;
+  pointer-events: none;
+}
+.tv-btn--primary {
+  background: var(--tv-accent);
+  color: var(--tv-accent-ink);
+  border-color: transparent;
+}
+.tv-btn--primary:hover {
+  background: var(--tv-accent-hover);
+  border-color: transparent;
+}
+.tv-btn--ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--tv-text-2);
+}
+.tv-btn--ghost:hover {
+  color: var(--tv-text);
+  background: var(--tv-hover);
+  border-color: transparent;
+}
+.tv-btn--danger {
+  color: var(--tv-danger);
+}
+.tv-btn--danger:hover {
+  background: var(--tv-danger-soft);
+  border-color: transparent;
+}
+.tv-btn--sm {
+  height: 36px;
+  padding: 0 12px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+.tv-btn--lg {
+  height: 52px;
+  padding: 0 24px;
+  font-size: 16px;
+  border-radius: 14px;
+}
+.tv-btn--icon {
+  width: 44px;
+  padding: 0;
+}
+
+/* ---- Forms -------------------------------------------------------------- */
+.tv-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.tv-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--tv-text-2);
+}
+.tv-help {
+  font-size: 12.5px;
+  color: var(--tv-text-3);
+}
+.tv-input,
+.tv-select,
+.tv-textarea {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 1px solid var(--tv-line-strong);
+  background: var(--tv-raised);
+  color: var(--tv-text);
+  font-family: var(--tv-font);
+  font-size: 14px;
+  transition: border-color 0.2s var(--tv-ease), box-shadow 0.2s var(--tv-ease);
+}
+.tv-textarea {
+  height: auto;
+  min-height: 96px;
+  padding: 10px 12px;
+  line-height: 1.5;
+  resize: vertical;
+}
+.tv-select {
+  appearance: none;
+  padding-right: 34px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12' fill='none' stroke='%238e8e93' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M3 4.5l3 3 3-3'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+.tv-input::placeholder,
+.tv-textarea::placeholder {
+  color: var(--tv-text-3);
+}
+.tv-input:hover,
+.tv-select:hover,
+.tv-textarea:hover {
+  border-color: var(--tv-line-bold);
+}
+.tv-input:focus,
+.tv-select:focus,
+.tv-textarea:focus {
+  outline: none;
+  border-color: var(--tv-accent);
+  box-shadow: 0 0 0 3px var(--tv-focus);
+}
+.tv-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.tv-check input {
+  accent-color: var(--tv-accent);
+  width: 16px;
+  height: 16px;
+}
+
+/* Segmented control: <div class="tv-segmented"><button aria-pressed="true"> */
+.tv-segmented {
+  display: inline-flex;
+  padding: 3px;
+  gap: 2px;
+  border-radius: 10px;
+  background: var(--tv-hover);
+}
+.tv-segmented > * {
+  height: 30px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--tv-text-2);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.tv-segmented > [aria-pressed="true"],
+.tv-segmented > [aria-selected="true"],
+.tv-segmented > .is-active {
+  background: var(--tv-surface);
+  color: var(--tv-text);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+/* Tabs: <nav class="tv-tabs"><a aria-current="page"> */
+.tv-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--tv-line);
+  overflow-x: auto;
+}
+.tv-tabs > * {
+  padding: 10px 12px;
+  border: 0;
+  background: none;
+  color: var(--tv-text-2);
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.tv-tabs > :hover {
+  color: var(--tv-text);
+}
+.tv-tabs > [aria-current],
+.tv-tabs > [aria-selected="true"],
+.tv-tabs > .is-active {
+  color: var(--tv-text);
+  border-bottom-color: var(--tv-accent);
+}
+
+/* ---- Cards, stats, empty states ----------------------------------------- */
+.tv-card {
+  background: var(--tv-surface);
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-r);
+  box-shadow: var(--tv-shadow);
+}
+.tv-card--pad {
+  padding: clamp(16px, 3vw, 26px);
+}
+/* TropCode-style hero with a soft glow in the site colour */
+.tv-hero {
+  position: relative;
+  padding: var(--tv-s6) 0 var(--tv-s7);
+  background: radial-gradient(1200px 500px at 80% 40%, var(--tv-glow), transparent 60%);
+  border-bottom: 1px solid var(--tv-line);
+}
+.tv-accent {
+  color: var(--tv-accent);
+}
+/* Coloured tile, like TropCode's language tiles: style="--c: #hex" */
+.tv-tile {
+  width: 44px;
+  height: 44px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--c, var(--tv-accent));
+  color: #0e1215;
+  font: 700 14px var(--tv-mono);
+}
+.tv-card--link {
+  display: block;
+  transition: border-color 0.2s var(--tv-ease), transform 0.2s var(--tv-ease);
+}
+.tv-card--link:hover {
+  border-color: var(--tv-line-strong);
+  transform: translateY(-2px);
+}
+.tv-stat__label {
+  font-size: 12.5px;
+  color: var(--tv-text-3);
+}
+.tv-stat__value {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.tv-empty {
+  display: grid;
+  place-items: center;
+  gap: 6px;
+  padding: var(--tv-s7) var(--tv-s5);
+  text-align: center;
+  color: var(--tv-text-3);
+  border: 1px dashed var(--tv-line-strong);
+  border-radius: var(--tv-r);
+}
+.tv-empty strong {
+  color: var(--tv-text);
+  font-weight: 600;
+}
+
+/* ---- Tables ------------------------------------------------------------- */
+.tv-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--tv-line);
+  border-radius: var(--tv-r);
+}
+.tv-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.tv-table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--tv-text-3);
+  padding: 10px 14px;
+  background: var(--tv-raised);
+  border-bottom: 1px solid var(--tv-line);
+}
+.tv-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--tv-line);
+}
+.tv-table tr:last-child td {
+  border-bottom: 0;
+}
+.tv-table tbody tr:hover td {
+  background: var(--tv-hover);
+}
+.tv-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Badges & alerts ---------------------------------------------------- */
+.tv-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 22px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: 1px solid var(--tv-line);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--tv-text-2);
+  white-space: nowrap;
+}
+.tv-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.tv-badge--live::before {
+  background: var(--tv-accent);
+}
+.tv-badge--beta::before {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--tv-text-2);
+}
+.tv-badge--soon {
+  color: var(--tv-text-3);
+}
+.tv-badge--soon::before {
+  background: var(--tv-text-3);
+  opacity: 0.6;
+}
+.tv-badge--ok {
+  color: var(--tv-ok);
+  background: var(--tv-ok-soft);
+  border-color: transparent;
+}
+.tv-badge--warn {
+  color: var(--tv-warn);
+  background: var(--tv-warn-soft);
+  border-color: transparent;
+}
+.tv-badge--danger {
+  color: var(--tv-danger);
+  background: var(--tv-danger-soft);
+  border-color: transparent;
+}
+.tv-alert {
+  display: flex;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--tv-line);
+  background: var(--tv-raised);
+  font-size: 14px;
+}
+.tv-alert--ok {
+  border-color: transparent;
+  background: var(--tv-ok-soft);
+}
+.tv-alert--warn {
+  border-color: transparent;
+  background: var(--tv-warn-soft);
+}
+.tv-alert--danger {
+  border-color: transparent;
+  background: var(--tv-danger-soft);
+}
+
+/* ---- Dialog: <dialog class="tv-dialog"> --------------------------------- */
+.tv-dialog {
+  width: min(480px, calc(100% - 32px));
+  padding: var(--tv-s5);
+  border: 1px solid var(--tv-line-strong);
+  border-radius: var(--tv-r-lg);
+  background: var(--tv-surface);
+  color: var(--tv-text);
+  box-shadow: var(--tv-shadow-lg);
+}
+.tv-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+
+/* ---- More components (used by the TropVerse tools) ---------------------- */
+/* Two-column tool layout: <div class="tv-split"><aside>…</aside><section>…</section></div> */
+.tv-split {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: var(--tv-s4);
+  align-items: start;
+}
+@media (max-width: 860px) {
+  .tv-split {
+    grid-template-columns: 1fr;
+  }
+}
+.tv-hstack {
+  display: flex;
+  align-items: center;
+  gap: var(--tv-s2);
+}
+.tv-spacer {
+  flex: 1;
+}
+.tv-section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 var(--tv-s3);
+  font-size: 17px;
+  font-weight: 700;
+}
+.tv-fields {
+  display: grid;
+  gap: var(--tv-s3);
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+}
+.tv-input[type="number"] {
+  font-variant-numeric: tabular-nums;
+}
+.tv-input[type="color"] {
+  padding: 4px;
+  cursor: pointer;
+}
+.tv-range {
+  width: 100%;
+  accent-color: var(--tv-accent);
+}
+
+/* Chips: <button class="tv-chip" aria-pressed="true"> */
+.tv-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tv-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--tv-line-strong);
+  background: var(--tv-raised);
+  color: var(--tv-text-2);
+  font: 600 14px var(--tv-font);
+  cursor: pointer;
+  transition: background 0.15s var(--tv-ease), color 0.15s var(--tv-ease), border-color 0.15s var(--tv-ease);
+}
+.tv-chip:hover {
+  color: var(--tv-text);
+  border-color: var(--tv-line-bold);
+}
+.tv-chip[aria-pressed="true"],
+.tv-chip.is-active {
+  background: var(--tv-accent-soft);
+  border-color: var(--tv-accent);
+  color: var(--tv-text);
+}
+
+/* Progress: <div class="tv-progress" style="--p: 40%"><i></i></div> */
+.tv-progress {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--tv-hover);
+  overflow: hidden;
+}
+.tv-progress > i {
+  display: block;
+  height: 100%;
+  width: var(--p, 0%);
+  border-radius: inherit;
+  background: var(--tv-accent);
+  transition: width 0.4s var(--tv-ease);
+}
+
+/* File drop zone: <label class="tv-drop"><input type="file" hidden>…</label> */
+.tv-drop {
+  display: grid;
+  place-items: center;
+  gap: 8px;
+  padding: var(--tv-s6) var(--tv-s5);
+  border: 2px dashed var(--tv-line-bold);
+  border-radius: var(--tv-r);
+  background: var(--tv-raised);
+  color: var(--tv-text-2);
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s var(--tv-ease), background 0.15s var(--tv-ease);
+}
+.tv-drop:hover,
+.tv-drop.is-over {
+  border-color: var(--tv-accent);
+  background: var(--tv-accent-soft);
+}
+.tv-drop strong {
+  color: var(--tv-text);
+  font-size: 16px;
+}
+
+/* List rows: <ul class="tv-list"><li class="tv-item">…</li></ul> */
+.tv-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.tv-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid var(--tv-line);
+  border-radius: 14px;
+  background: var(--tv-raised);
+}
+.tv-item__main {
+  flex: 1;
+  min-width: 0;
+}
+.tv-item__title {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.tv-item__meta {
+  font-size: 13px;
+  color: var(--tv-text-3);
+}
+.tv-icon-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: none;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--tv-text-3);
+  font: 600 16px var(--tv-font);
+  cursor: pointer;
+}
+.tv-icon-btn:hover {
+  background: var(--tv-hover);
+  color: var(--tv-text);
+}
+.tv-icon-btn--danger:hover {
+  background: var(--tv-danger-soft);
+  color: var(--tv-danger);
+}
+
+/* Output box for code, text and results */
+.tv-out {
+  margin: 0;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--tv-line);
+  background: var(--tv-bg);
+  color: var(--tv-text);
+  font: 13.5px/1.6 var(--tv-mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* Big number row */
+.tv-kpis {
+  display: grid;
+  gap: var(--tv-s3);
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+.tv-kpi {
+  padding: 16px 18px;
+  border: 1px solid var(--tv-line);
+  border-radius: 16px;
+  background: var(--tv-surface);
+}
+.tv-kpi b {
+  display: block;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.tv-kpi span {
+  font-size: 13px;
+  color: var(--tv-text-2);
+}
+
+/* Tool page header (TropCode-style hero) */
+.tv-tool-head {
+  padding: var(--tv-s6) 0 var(--tv-s5);
+  background: radial-gradient(900px 300px at 85% 0%, var(--tv-glow), transparent 65%);
+}
+.tv-tool-head .tv-h1 {
+  font-size: clamp(30px, 4.4vw, 46px);
+}
+.tv-tool-head .tv-lead {
+  margin-top: 10px;
+}
+.tv-sr {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+[class*="tv-"][hidden] {
+  display: none !important;
+}
+
+/* Tool page bits */
+.tv-tool-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.tv-tool-kicker .tv-tile {
+  background: var(--tv-site);
+}
+.tv-tool-main {
+  padding-bottom: var(--tv-s7);
+}
+.tv-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: var(--tv-s4);
+}
+.tv-card__head h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+@media print {
+  .tv-bar,
+  .tv-foot,
+  .tv-tool-head,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
+
+/* Older sites: the shared headline pieces win over their own heading rules */
+[data-tv-site]:not(#tv-bridge) .tv-accent {
+  color: var(--tv-accent);
+  font-weight: inherit;
+}
+[data-tv-site]:not(#tv-bridge) .tv-title-h1 {
+  margin: 0 0 10px;
+  font-family: var(--tv-font);
+  font-size: clamp(30px, 4.4vw, 46px);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--tv-text);
+}
+[data-tv-site]:not(#tv-bridge) .tv-tool-kicker .tv-tile {
+  width: 44px;
+  height: 44px;
+  font-size: 14px;
+}
+
+/* ==========================================================================
+   Shared chrome, injected by tropverse.js on every site
+   (more specific selectors, so a site's own CSS can't restyle them)
+   ========================================================================== */
+.tv-bar {
+  position: relative;
+  z-index: 1000;
+  background: radial-gradient(700px 120px at 0% 0%, var(--tv-glow), transparent 70%), var(--tv-bar);
+  border-bottom: 1px solid var(--tv-line);
+  font-family: var(--tv-font);
+  font-size: 14px;
+  line-height: 1.4;
+  color: var(--tv-text);
+}
+.tv-bar .tv-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 50px;
+  padding: 0 max(4vw, 16px);
+}
+.tv-bar a,
+.tv-bar button {
+  font-family: var(--tv-font);
+  color: inherit;
+  text-decoration: none;
+  margin: 0;
+  box-shadow: none;
+  min-height: 0;
+  min-width: 0;
+  text-transform: none;
+  letter-spacing: normal;
+}
+.tv-bar .tv-bar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  min-width: 0;
+}
+.tv-bar .tv-bar__home {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+.tv-bar .tv-bar__site:hover,
+.tv-bar .tv-bar__home:hover span:last-child {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tv-bar .tv-bar__mark {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  flex: none;
+  border-radius: 6px;
+  background: var(--tv-accent);
+  color: var(--tv-accent-ink);
+}
+.tv-bar .tv-bar__sep {
+  color: var(--tv-text-3);
+  font-weight: 400;
+}
+.tv-bar .tv-bar__site {
+  color: var(--tv-accent);
+  font-weight: 800;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tv-bar .tv-bar__actions {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+.tv-bar .tv-bar__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 32px;
+  min-width: 32px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--tv-text-2);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s var(--tv-ease), color 0.15s var(--tv-ease);
+}
+.tv-bar .tv-bar__btn:hover,
+.tv-bar .tv-bar__btn[aria-expanded="true"] {
+  background: var(--tv-hover);
+  color: var(--tv-text);
+}
+.tv-bar .tv-bar__btn--icon {
+  padding: 0;
+  width: 32px;
+}
+.tv-bar svg {
+  display: block;
+  flex: none;
+}
+:root[data-theme="dark"] .tv-bar .icon-sun,
+:root[data-theme="light"] .tv-bar .icon-moon {
+  display: none;
+}
+
+/* Site switcher popover */
+.tv-switcher {
+  position: absolute;
+  top: 54px;
+  right: 12px;
+  width: min(560px, calc(100vw - 24px));
+  padding: 8px;
+  border: 1px solid var(--tv-line-strong);
+  border-radius: 18px;
+  background: var(--tv-surface);
+  box-shadow: var(--tv-shadow-lg);
+}
+.tv-bar .tv-switcher__search {
+  display: block;
+  width: 100%;
+  height: 42px;
+  margin: 0 0 6px;
+  padding: 0 14px;
+  border: 1px solid var(--tv-line-strong);
+  border-radius: 12px;
+  background: var(--tv-raised);
+  color: var(--tv-text);
+  font: 500 15px var(--tv-font);
+  outline: none;
+}
+.tv-bar .tv-switcher__search:focus {
+  border-color: var(--tv-accent);
+  box-shadow: 0 0 0 3px var(--tv-focus);
+}
+.tv-bar .tv-switcher__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  max-height: min(60vh, 520px);
+  overflow-y: auto;
+}
+.tv-bar .tv-switcher__none {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 18px;
+  text-align: center;
+  color: var(--tv-text-3);
+}
+.tv-switcher[hidden],
+.tv-bar .tv-switcher__item[hidden] {
+  display: none;
+}
+.tv-bar .tv-switcher__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border-radius: 10px;
+  min-width: 0;
+}
+.tv-bar .tv-switcher__item:hover,
+.tv-bar .tv-switcher__item:focus-visible {
+  background: var(--tv-hover);
+  outline: none;
+}
+.tv-bar .tv-switcher__item[aria-current="page"] {
+  background: var(--tv-raised);
+  box-shadow: inset 0 0 0 1px var(--tv-line-bold);
+}
+.tv-bar .tv-switcher__icon {
+  width: 32px;
+  height: 32px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--c, var(--tv-raised));
+  font: 700 11px var(--tv-mono);
+  color: #0e1215;
+}
+.tv-bar .tv-switcher__text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.tv-bar .tv-switcher__name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--tv-text);
+}
+.tv-bar .tv-switcher__desc {
+  font-size: 11.5px;
+  color: var(--tv-text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tv-bar .tv-switcher__foot {
+  display: flex;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 4px;
+  padding: 8px 10px 4px;
+  border-top: 1px solid var(--tv-line);
+  font-size: 12px;
+  color: var(--tv-text-3);
+}
+.tv-bar .tv-switcher__foot a:hover {
+  color: var(--tv-text);
+}
+@media (max-width: 520px) {
+  .tv-bar .tv-switcher__grid {
+    grid-template-columns: 1fr;
+  }
+  .tv-bar .tv-bar__label {
+    display: none;
+  }
+}
+
+/* Old TropHub footer (still supported) */
+.tv-footer {
+  border-top: 1px solid var(--tv-line);
+  margin-top: 96px;
+  padding: 28px 0 40px;
+  color: var(--tv-text-3);
+  font-size: 13px;
+}
+.tv-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* Shared footer */
+.tv-foot {
+  border-top: 1px solid var(--tv-line);
+  margin-top: 48px;
+  padding: 24px 20px 32px;
+  background: var(--tv-bg);
+  color: var(--tv-text-3);
+  font-family: var(--tv-font);
+  font-size: 13px;
+  line-height: 1.5;
+}
+.tv-foot .tv-foot__inner {
+  max-width: var(--tv-max);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.tv-foot a {
+  color: var(--tv-text-2);
+  text-decoration: none;
+}
+.tv-foot a:hover {
+  color: var(--tv-text);
+}
+.tv-foot .tv-foot__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* Toast: TropVerse.toast("Saved") */
+.tv-toasts {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+.tv-toast {
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: var(--tv-text);
+  color: var(--tv-bg);
+  font-family: var(--tv-font);
+  font-size: 13.5px;
+  font-weight: 500;
+  box-shadow: var(--tv-shadow-lg);
+  animation: tv-toast-in 0.25s var(--tv-ease);
+}
+@keyframes tv-toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropZone · Time zones and meeting planner</title>
+  <meta name="description" content="See the time anywhere and find a meeting time that works for everyone.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .clocks { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+    .clock { position: relative; padding: 16px 18px; }
+    .clock.is-home { border-color: var(--tv-accent); }
+    .clock__city { font-weight: 700; display: flex; align-items: center; gap: 6px; padding-right: 54px; }
+    .clock__time { font: 800 34px/1.1 var(--tv-font); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; margin: 6px 0 2px; }
+    .clock__meta { font-size: 13px; color: var(--tv-text-3); }
+    .clock__tools { position: absolute; top: 10px; right: 10px; display: flex; }
+    .clock__tools .tv-icon-btn { width: 28px; height: 28px; font-size: 13px; }
+    .planner { overflow-x: auto; }
+    .prow { display: grid; grid-template-columns: 150px repeat(24, minmax(34px, 1fr)); gap: 2px; min-width: 980px; }
+    .prow + .prow { margin-top: 2px; }
+    .prow .lab { font-size: 13px; font-weight: 600; padding: 8px 8px 8px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; align-self: center; }
+    .cell { height: 40px; border: 0; padding: 0; border-radius: 6px; font: 600 12px var(--tv-mono); color: var(--tv-text-2); background: var(--tv-hover); cursor: pointer; line-height: 1.1; }
+    .cell.night { background: color-mix(in srgb, var(--tv-bg) 70%, #000); color: var(--tv-text-3); }
+    :root[data-theme="light"] .cell.night, :root[data-theme="light"] .night-swatch { background: #dbe2df; }
+    .cell.edge { background: var(--tv-raised); color: var(--tv-text-2); }
+    .cell.work { background: var(--tv-accent-soft); color: var(--tv-text); }
+    .cell.sel { outline: 2px solid var(--tv-accent); outline-offset: -2px; }
+    .cell.best { box-shadow: inset 0 -3px 0 var(--tv-ok); }
+    .cell small { display: block; font-size: 9.5px; font-weight: 500; color: var(--tv-text-3); }
+    .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; color: var(--tv-text-2); margin-top: 12px; }
+    .legend i { display: inline-block; width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 6px; }
+    .summary { display: grid; gap: 6px; }
+    .summary div { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--tv-line); font-size: 14px; }
+    .summary div:last-child { border-bottom: 0; }
+    .add { display: flex; gap: 8px; }
+    .add .tv-input { flex: 1; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropzone"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Tz</span><span class="tv-eyebrow">Travel</span></div>
+      <h1 class="tv-h1">What time is it <span class="tv-accent">over there?</span></h1>
+      <p class="tv-lead">Live clocks for your places, and a planner that finds a meeting time that works for everyone.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main tv-stack" style="gap: 16px">
+    <section class="tv-card tv-card--pad">
+      <div class="tv-card__head">
+        <h2>Your places</h2>
+        <form class="add" id="addForm" autocomplete="off">
+          <input class="tv-input" id="zoneInput" list="zoneList" placeholder="Add a city, e.g. Tokyo" aria-label="Add a city or time zone">
+          <datalist id="zoneList"></datalist>
+          <button class="tv-btn tv-btn--primary" type="submit">Add</button>
+        </form>
+      </div>
+      <div class="clocks" id="clocks"></div>
+    </section>
+
+    <section class="tv-card tv-card--pad">
+      <div class="tv-card__head">
+        <h2>Meeting planner</h2>
+        <div class="tv-row">
+          <input class="tv-input" type="date" id="date" style="width:auto;height:38px" aria-label="Date">
+          <label class="tv-small tv-hstack">Work hours <input class="tv-input" type="number" id="ws" min="0" max="23" style="width:64px;height:38px" aria-label="Work starts"> – <input class="tv-input" type="number" id="we" min="1" max="24" style="width:64px;height:38px" aria-label="Work ends"></label>
+        </div>
+      </div>
+      <div class="planner" id="planner"></div>
+      <div class="legend"><span><i style="background:var(--tv-accent-soft)"></i>Work hours</span><span><i style="background:var(--tv-raised);border:1px solid var(--tv-line)"></i>Early or late</span><span><i class="night-swatch" style="background:color-mix(in srgb,var(--tv-bg) 70%,#000)"></i>Night</span><span><i style="background:var(--tv-ok);height:4px;vertical-align:2px"></i>Works for everyone</span></div>
+    </section>
+
+    <section class="tv-card tv-card--pad">
+      <div class="tv-card__head"><h2 id="selTitle">Selected time</h2><button class="tv-btn tv-btn--sm" type="button" id="copyBtn">Copy for an invite</button></div>
+      <div class="summary" id="summary"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

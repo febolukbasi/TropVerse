@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FileTrop — Convert files in your browser</title>
+  <meta name="description" content="FileTrop converts images, audio and video between formats right in your browser. Free, private, nothing is uploaded.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <!-- TropVerse -->
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <link rel="stylesheet" href="../assets/bridges/filetrop.css">
+  <script src="../assets/tropverse.js" data-site="filetrop"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header class="header">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Fi</span><span class="tv-eyebrow">Files &amp; text</span></div>
+      <h1 class="tv-title-h1">Convert any file, <span class="tv-accent">right here.</span></h1>
+      <p class="tagline">Convert images, audio and video in your browser. Nothing is uploaded.</p>
+    </header>
+
+    <p class="notice" id="fileNotice" hidden>
+      You opened FileTrop straight from your disk. Images convert fine, but audio and video need the site to be served
+      over http — put it on GitHub Pages or run <code>npx serve</code> in this folder.
+    </p>
+
+    <label class="drop" id="drop" for="fileInput" tabindex="0">
+      <input type="file" id="fileInput" multiple hidden>
+      <span class="drop-icon" aria-hidden="true">+</span>
+      <span class="drop-title">Drop files here or <u>browse</u></span>
+      <span class="drop-sub">JPG, PNG, WEBP, GIF, MP3, WAV, MOV, MP4 and many more</span>
+    </label>
+
+    <section class="panel" id="panel" hidden>
+      <div class="toolbar">
+        <div class="bulk">
+          <label for="bulkFormat">Convert all to</label>
+          <select id="bulkFormat"><option value="">—</option></select>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn ghost" id="clearBtn">Clear</button>
+          <button type="button" class="btn ghost" id="zipBtn" disabled>Download all (.zip)</button>
+          <button type="button" class="btn primary" id="convertBtn">Convert</button>
+        </div>
+      </div>
+
+      <ul class="files" id="fileList"></ul>
+
+      <details class="options">
+        <summary>Options</summary>
+        <div class="opt-grid">
+          <label class="opt">
+            <span>Image quality <output id="qualityOut">90</output>%</span>
+            <input type="range" id="quality" min="10" max="100" value="90">
+            <small>JPG and WEBP</small>
+          </label>
+          <label class="opt">
+            <span>Image size <output id="scaleOut">100</output>%</span>
+            <input type="range" id="scale" min="10" max="100" step="5" value="100">
+            <small>Shrink images while converting</small>
+          </label>
+          <label class="opt">
+            <span>Audio bitrate</span>
+            <select id="bitrate">
+              <option value="128">128 kbps</option>
+              <option value="192" selected>192 kbps</option>
+              <option value="256">256 kbps</option>
+              <option value="320">320 kbps</option>
+            </select>
+            <small>MP3, AAC, M4A, OGG, OPUS</small>
+          </label>
+          <label class="opt">
+            <span>Video quality</span>
+            <select id="videoQuality">
+              <option value="high">High (bigger file)</option>
+              <option value="medium" selected>Balanced</option>
+              <option value="low">Small file</option>
+            </select>
+            <small>Used when video is re-encoded</small>
+          </label>
+        </div>
+      </details>
+    </section>
+
+    <section class="info">
+      <details>
+        <summary>Supported formats</summary>
+        <dl class="formats">
+          <dt>Images</dt>
+          <dd><b>From</b> JPG, PNG, WEBP, GIF, BMP, SVG, ICO, AVIF, TIFF, TGA <b>to</b> PNG, JPG, WEBP, BMP, ICO, GIF</dd>
+          <dt>Audio</dt>
+          <dd><b>From</b> MP3, WAV, OGG, FLAC, AAC, M4A, OPUS, WMA, AIFF, AMR <b>to</b> MP3, WAV, OGG, FLAC, AAC, M4A, OPUS, AIFF</dd>
+          <dt>Video</dt>
+          <dd><b>From</b> MP4, MOV, WEBM, MKV, AVI, FLV, WMV, M4V, 3GP, MPEG, TS <b>to</b> MP4, WEBM, MOV, MKV, AVI, GIF — or extract the audio as MP3, WAV, M4A, OGG, FLAC</dd>
+          <dt>Animated GIF</dt>
+          <dd><b>to</b> MP4 or WEBM (plus any image format, first frame)</dd>
+        </dl>
+      </details>
+      <details>
+        <summary>How does it work?</summary>
+        <p>
+          Every conversion runs on your own device. Images are converted with your browser's built‑in canvas. Audio
+          and video use <a href="https://github.com/ffmpegwasm/ffmpeg.wasm" target="_blank" rel="noopener">ffmpeg.wasm</a>,
+          a version of FFmpeg that runs inside the browser. The engine (about 30&nbsp;MB) downloads once, the first
+          time you convert audio or video, and is cached after that.
+        </p>
+        <p>
+          Video conversion is slower than a desktop app because it runs on a single thread. When the video inside
+          a file can be kept as‑is (for example most MOV → MP4 conversions) FileTrop copies it instead of re‑encoding,
+          which takes seconds.
+        </p>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <span>FileTrop</span>
+      <span aria-hidden="true">·</span>
+      <span>Private by design — your files never leave your device</span>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <template id="fileTemplate">
+    <li class="file">
+      <span class="badge"></span>
+      <div class="meta">
+        <span class="name"></span>
+        <span class="sub"><span class="size"></span><span class="status"></span></span>
+        <div class="bar"><span></span></div>
+      </div>
+      <span class="arrow" aria-hidden="true">→</span>
+      <select class="target" aria-label="Convert to"></select>
+      <div class="file-actions">
+        <a class="btn small primary dl" hidden>Download</a>
+        <button type="button" class="btn small ghost cancel" hidden>Cancel</button>
+        <button type="button" class="icon-btn remove" aria-label="Remove file">×</button>
+      </div>
+    </li>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>

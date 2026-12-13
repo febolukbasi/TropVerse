@@ -1,0 +1,23 @@
+/* TropVerse bridge — FileTrop
+   Points FileTrop's own variables at the shared TropVerse tokens.
+   The :not(#tv-bridge) selector outranks any :root, [data-theme] or .dark rule a site has. */
+:root:not(#tv-bridge) {
+  --bg: var(--tv-bg);
+  --surface: var(--tv-surface);
+  --text: var(--tv-text);
+  --muted: var(--tv-text-2);
+  --line: var(--tv-line);
+  --hover: var(--tv-hover);
+  --accent: var(--tv-accent);
+  --accent-text: var(--tv-accent-ink);
+  --ok: var(--tv-ok);
+  --err: var(--tv-danger);
+  --radius: var(--tv-r);
+  --font: var(--tv-font);
+  --mono: var(--tv-mono);
+}
+
+/* Credit line is in the shared footer now */
+:root:not(#tv-bridge) footer.footer {
+  display: none;
+}

@@ -1,0 +1,212 @@
+/* TropVerse home page */
+.hub-hero {
+  padding: clamp(36px, 7vw, 72px) 0 34px;
+  background:
+    radial-gradient(900px 380px at 88% 10%, rgba(91, 181, 162, 0.12), transparent 60%),
+    radial-gradient(700px 320px at 10% 100%, rgba(240, 160, 96, 0.08), transparent 60%);
+  border-bottom: 1px solid var(--tv-line);
+}
+.hub-hero .tv-h1 {
+  font-size: clamp(38px, 6.4vw, 66px);
+  line-height: 1.02;
+  margin-top: 8px;
+}
+.hub-search {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 640px;
+  height: 58px;
+  margin-top: 28px;
+  padding: 0 16px 0 18px;
+  border: 1px solid var(--tv-line-strong);
+  border-radius: 16px;
+  background: var(--tv-surface);
+  box-shadow: var(--tv-shadow);
+  color: var(--tv-text-3);
+}
+.hub-search:focus-within {
+  border-color: var(--tv-accent);
+  box-shadow: 0 0 0 4px var(--tv-focus), var(--tv-shadow);
+}
+.hub-search input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--tv-text);
+  font: 500 17px var(--tv-font);
+}
+.hub-search input::placeholder {
+  color: var(--tv-text-3);
+}
+.hub-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+  margin-top: 26px;
+}
+.hub-stats div {
+  display: flex;
+  flex-direction: column;
+}
+.hub-stats b {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hub-stats span {
+  font-size: 13px;
+  color: var(--tv-text-2);
+}
+.hub-main {
+  padding-top: 36px;
+  padding-bottom: 24px;
+  display: grid;
+  gap: 40px;
+}
+.hub-h2 {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 14px;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.hub-h2 small {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--tv-text-3);
+}
+.hub-cat + .hub-cat {
+  margin-top: 30px;
+}
+.hub-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr));
+}
+.hub-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  border-radius: 18px;
+  border: 1px solid var(--tv-line);
+  background:
+    radial-gradient(320px 140px at 100% 0%, color-mix(in srgb, var(--c) 10%, transparent), transparent 70%),
+    var(--tv-surface);
+  color: var(--tv-text);
+  text-decoration: none;
+  transition: transform 0.18s var(--tv-ease), border-color 0.18s var(--tv-ease), box-shadow 0.18s var(--tv-ease);
+}
+.hub-card:hover,
+.hub-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--c) 55%, var(--tv-line));
+  box-shadow: 0 16px 40px -18px color-mix(in srgb, var(--c) 45%, transparent);
+  outline: none;
+}
+.hub-card__top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.hub-card .tv-tile {
+  background: var(--c);
+}
+.hub-card__name {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.hub-card__desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--tv-text-2);
+}
+.hub-card__go {
+  margin-top: auto;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--tv-text-3);
+}
+.hub-card:hover .hub-card__go {
+  color: var(--c);
+}
+:root[data-theme="light"] .hub-card:hover .hub-card__go {
+  color: color-mix(in oklab, var(--c) 58%, #000);
+}
+.hub-new {
+  margin-left: auto;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 18%, transparent);
+  color: var(--tv-text);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.hub-recent {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+}
+.hub-recent a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid var(--tv-line);
+  background: var(--tv-surface);
+  color: var(--tv-text);
+  text-decoration: none;
+  font-weight: 700;
+}
+.hub-recent a:hover {
+  border-color: var(--tv-line-bold);
+}
+.hub-recent .tv-tile {
+  width: 36px;
+  height: 36px;
+  font-size: 12px;
+  background: var(--c);
+}
+.hub-recent span small {
+  display: block;
+  font-weight: 500;
+  font-size: 12.5px;
+  color: var(--tv-text-3);
+}
+.hub-activity .tv-item .tv-tile {
+  width: 32px;
+  height: 32px;
+  font-size: 11px;
+  background: var(--c);
+}
+.hub-activity .tv-list {
+  max-height: 420px;
+  overflow-y: auto;
+}
+mark.hub-hit {
+  background: color-mix(in srgb, var(--tv-accent) 30%, transparent);
+  color: inherit;
+  border-radius: 3px;
+}
+.hub-hero .tv-accent {
+  background: linear-gradient(90deg, #5bb5a2, #6fa3f2 30%, #c194f0 55%, #f2879b 78%, #f0a060);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+:root[data-theme="light"] .hub-hero .tv-accent {
+  background-image: linear-gradient(90deg, #2c7a6b, #2f61b8 30%, #7b46b8 55%, #b8405a 78%, #b0601f);
+}

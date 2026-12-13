@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TravelTropia</title>
+  <meta name="description" content="Plan itineraries, travel with friends and track every country you visit.">
+  <link rel="icon" href="assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- TropVerse -->
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <link rel="stylesheet" href="../assets/bridges/traveltropia.css">
+  <script src="../assets/tropverse.js" data-site="traveltropia"></script>
+</head>
+<body>
+  <div class="app" id="app"><div class="boot">Loading TravelTropia…</div></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="firebase-config.js"></script>         <!-- your Firebase keys (empty = offline mode) -->
+  <script src="assets/vendor/leaflet/leaflet.js" defer></script> <!-- Leaflet (street maps) -->
+  <script src="assets/js/libs.js" defer></script>    <!-- d3-geo + topojson (maps) -->
+  <script src="assets/js/data.js" defer></script>    <!-- countries, destinations, visa/safety, trivia -->
+  <script src="assets/js/cities.js" defer></script>  <!-- 14,800 world cities for search (GeoNames) -->
+  <script src="assets/js/script.js" defer></script>  <!-- the app -->
+</body>
+</html>

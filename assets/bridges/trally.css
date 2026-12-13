@@ -1,0 +1,27 @@
+/* TropVerse bridge — Trally */
+:root:not(#tv-bridge) {
+  --bg: var(--tv-bg);
+  --surface: var(--tv-surface);
+  --surface-2: var(--tv-raised);
+  --line: var(--tv-line);
+  --line-strong: var(--tv-line-bold);
+  --text: var(--tv-text);
+  --text-2: var(--tv-text-2);
+  --text-3: var(--tv-text-3);
+  --ink: var(--tv-accent);
+  --ink-text: var(--tv-accent-ink);
+  --hover: var(--tv-hover);
+  --focus: var(--tv-focus);
+  --radius: var(--tv-r-sm);
+  --shadow: var(--tv-shadow);
+  --mono: var(--tv-mono);
+  --sans: var(--tv-font);
+}
+
+/* Theme lives in the TropVerse bar now; credits are in the shared footer */
+:root:not(#tv-bridge) #themeBtn,
+:root:not(#tv-bridge) .theme-opt,
+:root:not(#tv-bridge) .menu-label:has(+ .theme-opt),
+:root:not(#tv-bridge) .site-footer .sf-right {
+  display: none;
+}

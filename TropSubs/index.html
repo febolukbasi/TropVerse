@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropSubs · Track subscriptions and renewals</title>
+  <meta name="description" content="See what all your subscriptions cost per month and per year, and when each one renews next.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .sub-tile { width: 40px; height: 40px; border-radius: 12px; font-size: 15px; }
+    .sub-price { text-align: right; font-variant-numeric: tabular-nums; }
+    .sub-price b { display: block; font-size: 16px; }
+    .sub-price span { font-size: 12.5px; color: var(--tv-text-3); }
+    .tv-item.is-paused { opacity: 0.5; }
+    .cat-row { display: grid; grid-template-columns: 120px 1fr auto; gap: 12px; align-items: center; font-size: 14px; }
+    .cat-row + .cat-row { margin-top: 10px; }
+    .cat-row .tv-progress { height: 8px; }
+    .soon { color: var(--tv-warn); font-weight: 700; }
+    .upcoming li { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--tv-line); font-size: 14px; }
+    .upcoming li:last-child { border-bottom: 0; }
+    .upcoming { list-style: none; margin: 0; padding: 0; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropsubs"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Su</span><span class="tv-eyebrow">Money</span></div>
+      <h1 class="tv-h1">Every subscription, <span class="tv-accent">one total.</span></h1>
+      <p class="tv-lead">Add what you pay for. See the real cost per month and per year, and what renews next.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-kpis" id="kpis"></div>
+
+    <div class="tv-split" style="margin-top: 16px">
+      <aside class="tv-stack">
+        <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
+          <div class="tv-card__head"><h2 id="formTitle">Add a subscription</h2></div>
+          <label class="tv-field"><span class="tv-label">Name</span><input class="tv-input" name="sname" required maxlength="60" placeholder="e.g. Netflix"></label>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Price</span><input class="tv-input" name="price" type="number" min="0" step="0.01" required placeholder="12.99"></label>
+            <label class="tv-field"><span class="tv-label">Every</span>
+              <select class="tv-select" name="cycle">
+                <option value="weekly">Week</option>
+                <option value="monthly" selected>Month</option>
+                <option value="quarterly">3 months</option>
+                <option value="yearly">Year</option>
+              </select>
+            </label>
+          </div>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Next payment</span><input class="tv-input" name="start" type="date" required></label>
+            <label class="tv-field"><span class="tv-label">Category</span><select class="tv-select" name="cat" id="catSelect"></select></label>
+          </div>
+          <label class="tv-field"><span class="tv-label">Note <span class="tv-small">optional</span></span><input class="tv-input" name="note" maxlength="120" placeholder="Shared with Sam, cancel after the trial…"></label>
+          <div class="tv-row">
+            <button class="tv-btn tv-btn--primary" type="submit" id="saveBtn">Add subscription</button>
+            <button class="tv-btn tv-btn--ghost" type="button" id="cancelEdit" hidden>Cancel</button>
+          </div>
+        </form>
+
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>Settings &amp; files</h2></div>
+          <div class="tv-stack" style="gap: 12px">
+            <label class="tv-field"><span class="tv-label">Currency</span><select class="tv-select" id="currency"></select></label>
+            <div class="tv-row">
+              <button class="tv-btn tv-btn--sm" type="button" id="icsBtn" title="Every renewal as a calendar event, with a reminder the day before">Add to calendar</button>
+              <button class="tv-btn tv-btn--sm" type="button" id="csvBtn">CSV</button>
+              <button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button>
+              <label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label>
+            </div>
+          </div>
+        </section>
+      </aside>
+
+      <section class="tv-stack">
+        <div class="tv-card tv-card--pad">
+          <div class="tv-card__head">
+            <h2>Your subscriptions</h2>
+            <select class="tv-select" id="sort" style="width: auto; height: 36px" aria-label="Sort">
+              <option value="next">Next payment</option>
+              <option value="cost">Cost per month</option>
+              <option value="name">Name</option>
+            </select>
+          </div>
+          <ul class="tv-list" id="list"></ul>
+          <div class="tv-empty" id="empty"><strong>No subscriptions yet</strong><span>Add your first one on the left, or <button class="tv-btn tv-btn--sm" type="button" id="demoBtn">try an example</button></span></div>
+        </div>
+        <div class="tv-grid tv-grid--2">
+          <div class="tv-card tv-card--pad"><div class="tv-card__head"><h2>Per category</h2><span class="tv-small">per month</span></div><div id="cats"></div></div>
+          <div class="tv-card tv-card--pad"><div class="tv-card__head"><h2>Next 30 days</h2><span class="tv-small" id="upcomingTotal"></span></div><ul class="upcoming" id="upcoming"></ul></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

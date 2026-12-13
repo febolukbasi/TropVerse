@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropQR · QR codes for links, Wi-Fi and contacts</title>
+  <meta name="description" content="Make a QR code for a link, your Wi-Fi, a contact card, an email or a phone number. Pick colours and download PNG or SVG.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .qr-stage { display: grid; place-items: center; padding: 22px; border-radius: 18px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .qr-stage canvas { width: min(100%, 320px); height: auto; aspect-ratio: 1; border-radius: 12px; image-rendering: pixelated; }
+    .qr-fields .tv-field[hidden] { display: none; }
+    .colors { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .colors .tv-input[type="color"] { height: 44px; }
+    .payload { max-height: 90px; overflow: auto; font-size: 12px; }
+    .recent { display: flex; flex-wrap: wrap; gap: 8px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropqr"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">QR</span><span class="tv-eyebrow">Design</span></div>
+      <h1 class="tv-h1">Point, scan, <span class="tv-accent">done.</span></h1>
+      <p class="tv-lead">QR codes for links, Wi-Fi, contacts and more. Made in your browser, never expire, no tracking.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-split" style="grid-template-columns: minmax(0, 1fr) minmax(280px, 380px)">
+      <section class="tv-card tv-card--pad tv-stack">
+        <div class="tv-chips" id="types" role="group" aria-label="What should the code contain?"></div>
+        <form class="tv-stack qr-fields" id="fields" autocomplete="off" onsubmit="return false">
+          <label class="tv-field" data-for="url"><span class="tv-label">Link</span><input class="tv-input" name="url" type="url" placeholder="https://example.com" value="https://"></label>
+          <label class="tv-field" data-for="text"><span class="tv-label">Text</span><textarea class="tv-textarea" name="text" maxlength="1200" placeholder="Anything you like"></textarea></label>
+          <div class="tv-fields" data-for="wifi">
+            <label class="tv-field"><span class="tv-label">Network name</span><input class="tv-input" name="ssid" maxlength="64" placeholder="Home Wi-Fi"></label>
+            <label class="tv-field"><span class="tv-label">Password</span><input class="tv-input" name="pass" maxlength="64"></label>
+          </div>
+          <div class="tv-fields" data-for="wifi">
+            <label class="tv-field"><span class="tv-label">Security</span><select class="tv-select" name="enc"><option value="WPA">WPA / WPA2 / WPA3</option><option value="WEP">WEP</option><option value="nopass">None</option></select></label>
+            <label class="tv-check" style="align-self:end;height:44px"><input type="checkbox" name="hidden"> Hidden network</label>
+          </div>
+          <div class="tv-fields" data-for="contact">
+            <label class="tv-field"><span class="tv-label">First name</span><input class="tv-input" name="first" maxlength="40"></label>
+            <label class="tv-field"><span class="tv-label">Last name</span><input class="tv-input" name="last" maxlength="40"></label>
+          </div>
+          <div class="tv-fields" data-for="contact">
+            <label class="tv-field"><span class="tv-label">Phone</span><input class="tv-input" name="cphone" type="tel" maxlength="30"></label>
+            <label class="tv-field"><span class="tv-label">Email</span><input class="tv-input" name="cemail" type="email" maxlength="80"></label>
+          </div>
+          <div class="tv-fields" data-for="contact">
+            <label class="tv-field"><span class="tv-label">Company</span><input class="tv-input" name="org" maxlength="60"></label>
+            <label class="tv-field"><span class="tv-label">Website</span><input class="tv-input" name="site" maxlength="100"></label>
+          </div>
+          <label class="tv-field" data-for="email"><span class="tv-label">To</span><input class="tv-input" name="to" type="email" maxlength="80" placeholder="name@example.com"></label>
+          <label class="tv-field" data-for="email"><span class="tv-label">Subject</span><input class="tv-input" name="subject" maxlength="120"></label>
+          <label class="tv-field" data-for="email sms"><span class="tv-label">Message</span><textarea class="tv-textarea" name="body" maxlength="600"></textarea></label>
+          <label class="tv-field" data-for="phone sms"><span class="tv-label">Phone number</span><input class="tv-input" name="phone" type="tel" maxlength="30" placeholder="+31 6 12345678"></label>
+        </form>
+        <details>
+          <summary class="tv-small" style="cursor:pointer">What's inside the code</summary>
+          <pre class="tv-out payload" id="payload"></pre>
+        </details>
+      </section>
+
+      <aside class="tv-card tv-card--pad tv-stack">
+        <div class="qr-stage"><canvas id="canvas" width="512" height="512" role="img" aria-label="QR code preview"></canvas></div>
+        <div class="tv-alert tv-alert--warn" id="warn" hidden></div>
+        <div class="colors">
+          <label class="tv-field"><span class="tv-label">Code colour</span><input class="tv-input" type="color" id="fg" value="#0e1215"></label>
+          <label class="tv-field"><span class="tv-label">Background</span><input class="tv-input" type="color" id="bg" value="#ffffff"></label>
+        </div>
+        <div class="tv-fields">
+          <label class="tv-field"><span class="tv-label">Style</span><select class="tv-select" id="style"><option value="square">Squares</option><option value="round">Rounded</option></select></label>
+          <label class="tv-field"><span class="tv-label">Error fixing</span><select class="tv-select" id="ecl" title="Higher survives scratches and logos, but makes a denser code"><option value="L">Low</option><option value="M" selected>Medium</option><option value="Q">High</option><option value="H">Highest</option></select></label>
+        </div>
+        <div class="tv-row">
+          <button class="tv-btn tv-btn--primary" type="button" id="pngBtn">Download PNG</button>
+          <button class="tv-btn" type="button" id="svgBtn">SVG</button>
+          <button class="tv-btn tv-btn--ghost" type="button" id="copyBtn">Copy image</button>
+        </div>
+        <p class="tv-small" style="margin:0">Test the code with your phone camera before you print it.</p>
+      </aside>
+    </div>
+  </main>
+
+  <script src="../assets/vendor/qrcode/qrcode.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

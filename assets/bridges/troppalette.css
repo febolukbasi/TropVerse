@@ -1,0 +1,59 @@
+/* TropVerse bridge — TropPalette */
+:root:not(#tv-bridge) {
+  --bg: var(--tv-bg);
+  --surface: var(--tv-surface);
+  --text: var(--tv-text);
+  --muted: var(--tv-text-2);
+  --border: var(--tv-line);
+  --border-strong: var(--tv-line-bold);
+  --accent: var(--tv-accent);
+  --accent-hover: var(--tv-accent-hover);
+  --accent-soft: var(--tv-accent-soft);
+  --pass: var(--tv-ok);
+  --pass-bg: var(--tv-ok-soft);
+  --fail: var(--tv-danger);
+  --fail-bg: var(--tv-danger-soft);
+  --radius: var(--tv-r);
+  --radius-sm: var(--tv-r-sm);
+  --shadow: var(--tv-shadow);
+  --font: var(--tv-font);
+  --mono: var(--tv-mono);
+}
+/* TropPalette was built light-only: fixed light colours in its CSS.
+   Swatch buttons and the brand mark keep their colours on purpose. */
+:root:not(#tv-bridge) .site-header {
+  background: color-mix(in srgb, var(--tv-bar) 92%, transparent);
+}
+:root:not(#tv-bridge) .nav-list a:hover,
+:root:not(#tv-bridge) .btn:hover,
+:root:not(#tv-bridge) .mini-btn:hover {
+  background: var(--tv-hover);
+}
+:root:not(#tv-bridge) .btn-primary {
+  color: var(--tv-accent-ink);
+}
+:root:not(#tv-bridge) .btn-primary:hover {
+  background: var(--tv-accent-hover);
+}
+:root:not(#tv-bridge) .dropzone {
+  background: var(--tv-raised);
+}
+:root:not(#tv-bridge) .matrix td {
+  border-color: var(--tv-line);
+}
+:root:not(#tv-bridge) .matrix td.same {
+  background: repeating-linear-gradient(45deg, var(--tv-hover) 0 6px, var(--tv-surface) 6px 12px);
+}
+:root:not(#tv-bridge) .image-stage {
+  background-color: var(--tv-surface);
+  background-image: repeating-conic-gradient(var(--tv-hover) 0 25%, transparent 0 50%);
+  background-size: 20px 20px;
+}
+:root:not(#tv-bridge) .toast {
+  color: var(--tv-bg);
+}
+
+/* Credit line is in the shared footer now */
+:root:not(#tv-bridge) .site-footer {
+  display: none;
+}

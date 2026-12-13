@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropPack · Packing lists that write themselves</title>
+  <meta name="description" content="Tell TropPack how long you travel, the weather and what you'll do. Get a complete packing list to tick off.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .pk-group + .pk-group { margin-top: 18px; }
+    .pk-group h3 { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--tv-text-3); font-weight: 600; display: flex; justify-content: space-between; }
+    .pk-items { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 6px; }
+    .pk-item { display: flex; align-items: center; gap: 10px; padding: 8px 10px 8px 12px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .pk-item label { flex: 1; display: flex; align-items: center; gap: 10px; cursor: pointer; min-width: 0; }
+    .pk-item input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--tv-accent); flex: none; }
+    .pk-item.is-done label span { text-decoration: line-through; color: var(--tv-text-3); }
+    .pk-qty { font: 700 12px var(--tv-mono); color: var(--tv-accent-ink); background: var(--tv-accent); border-radius: 999px; padding: 2px 8px; }
+    .pk-item .tv-icon-btn { width: 28px; height: 28px; font-size: 13px; opacity: 0; }
+    .pk-item:hover .tv-icon-btn, .pk-item .tv-icon-btn:focus { opacity: 1; }
+    .pk-add { display: grid; grid-template-columns: 1fr 160px auto; gap: 8px; }
+    @media (max-width: 560px) { .pk-add { grid-template-columns: 1fr; } .pk-item .tv-icon-btn { opacity: 1; } }
+    .pk-progress { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+    .pk-progress .tv-progress { flex: 1; }
+    @media print { .pk-item { break-inside: avoid; } .pk-item .tv-icon-btn { display: none; } }
+  </style>
+  <script src="../assets/tropverse.js" data-site="troppack"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Pk</span><span class="tv-eyebrow">Travel</span></div>
+      <h1 class="tv-h1">Pack once, <span class="tv-accent">forget nothing.</span></h1>
+      <p class="tv-lead">Tell it how long, what weather and what you'll do. You get a full list with the right amounts to tick off.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-split">
+      <aside class="tv-stack no-print">
+        <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
+          <div class="tv-card__head"><h2>Your trip</h2></div>
+          <label class="tv-field"><span class="tv-label">Trip name</span><input class="tv-input" name="tname" maxlength="50" placeholder="e.g. Lisbon in May"></label>
+          <label class="tv-field"><span class="tv-label">Nights: <b id="nightsOut">5</b></span><input class="tv-range" type="range" name="nights" min="1" max="30" value="5"></label>
+          <div class="tv-field"><span class="tv-label">Weather</span><div class="tv-chips" data-group="weather"></div></div>
+          <div class="tv-field"><span class="tv-label">What you'll do</span><div class="tv-chips" data-group="acts"></div></div>
+          <div class="tv-stack" style="gap: 8px">
+            <label class="tv-check"><input type="checkbox" name="abroad" checked> Going abroad</label>
+            <label class="tv-check"><input type="checkbox" name="flying" checked> Flying</label>
+            <label class="tv-check"><input type="checkbox" name="carry"> Hand luggage only</label>
+            <label class="tv-check"><input type="checkbox" name="laundry"> I can do laundry there</label>
+          </div>
+          <button class="tv-btn tv-btn--primary" type="submit">Make my list</button>
+        </form>
+        <section class="tv-card tv-card--pad tv-stack" style="gap: 10px" id="savedBox" hidden>
+          <div class="tv-card__head" style="margin:0"><h2>Saved lists</h2></div>
+          <ul class="tv-list" id="saved"></ul>
+        </section>
+      </aside>
+
+      <section class="tv-card tv-card--pad" id="listCard">
+        <div class="tv-empty" id="empty"><strong>No list yet</strong><span>Fill in your trip on the left and press “Make my list”.</span></div>
+        <div id="listView" hidden>
+          <div class="tv-card__head">
+            <div><h2 id="listTitle"></h2><div class="tv-small" id="listMeta"></div></div>
+            <div class="tv-row no-print">
+              <button class="tv-btn tv-btn--sm" type="button" id="copyBtn">Copy</button>
+              <button class="tv-btn tv-btn--sm" type="button" id="printBtn">Print</button>
+              <button class="tv-btn tv-btn--sm" type="button" id="resetBtn">Untick all</button>
+            </div>
+          </div>
+          <div class="pk-progress"><div class="tv-progress" id="bar"><i></i></div><b id="count"></b></div>
+          <div id="groups"></div>
+          <form class="pk-add no-print" id="addForm" style="margin-top: 20px">
+            <input class="tv-input" name="newItem" placeholder="Add your own item" required maxlength="60" aria-label="Item">
+            <select class="tv-select" name="cat" id="addCat" aria-label="Category"></select>
+            <button class="tv-btn" type="submit">Add</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

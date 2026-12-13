@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropPix · Resize, crop and compress images</title>
+  <meta name="description" content="Resize, crop, rotate and compress images in your browser. Social media sizes and favicon sets in one click. Nothing is uploaded.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .stage { display: grid; place-items: center; min-height: 340px; padding: 16px; border-radius: 16px; border: 1px solid var(--tv-line);
+      background-color: var(--tv-raised); background-image: repeating-conic-gradient(var(--tv-hover) 0 25%, transparent 0 50%); background-size: 22px 22px; }
+    .stage canvas { max-width: 100%; max-height: 460px; height: auto; border-radius: 6px; box-shadow: var(--tv-shadow); }
+    .thumbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+    .thumb { position: relative; padding: 6px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-raised); cursor: pointer; text-align: left; font: inherit; color: inherit; }
+    .thumb.is-sel { border-color: var(--tv-accent); box-shadow: 0 0 0 3px var(--tv-focus); }
+    .thumb img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 9px; display: block; background: var(--tv-hover); }
+    .thumb span { display: block; font-size: 11.5px; color: var(--tv-text-3); margin-top: 5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .thumb .x { position: absolute; top: 10px; right: 10px; width: 26px; height: 26px; border-radius: 8px; border: 0; background: rgba(0, 0, 0, 0.6); color: #fff; cursor: pointer; font-size: 12px; }
+    .focus { display: grid; grid-template-columns: repeat(3, 34px); gap: 4px; }
+    .focus button { width: 34px; height: 34px; border-radius: 8px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); cursor: pointer; }
+    .focus button[aria-pressed="true"] { background: var(--tv-accent); border-color: var(--tv-accent); }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--tv-text-2); }
+    .meta b { color: var(--tv-text); }
+    .smaller { color: var(--tv-ok) !important; }
+    .bigger { color: var(--tv-warn) !important; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="troppix"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Im</span><span class="tv-eyebrow">Design</span></div>
+      <h1 class="tv-h1">The right size, <span class="tv-accent">every time.</span></h1>
+      <p class="tv-lead">Resize, crop and compress photos for the web, social media or email. Everything happens on your device.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-split" style="grid-template-columns: minmax(280px, 340px) minmax(0, 1fr)">
+      <aside class="tv-card tv-card--pad tv-stack" id="controls">
+        <label class="tv-field"><span class="tv-label">Size</span>
+          <select class="tv-select" id="preset">
+            <option value="fit">Fit inside a size</option>
+            <option value="percent">Scale by percent</option>
+            <option value="exact">Exact size (crop to fill)</option>
+            <option value="orig">Keep the size</option>
+            <optgroup label="Social media">
+              <option value="1080x1080">Instagram post · 1080 × 1080</option>
+              <option value="1080x1350">Instagram portrait · 1080 × 1350</option>
+              <option value="1080x1920">Story / Reel · 1080 × 1920</option>
+              <option value="1280x720">YouTube thumbnail · 1280 × 720</option>
+              <option value="1500x500">X header · 1500 × 500</option>
+              <option value="1584x396">LinkedIn banner · 1584 × 396</option>
+              <option value="1200x630">Link preview · 1200 × 630</option>
+            </optgroup>
+          </select>
+        </label>
+        <div class="tv-fields" id="whRow">
+          <label class="tv-field"><span class="tv-label">Width</span><input class="tv-input" type="number" id="w" min="1" max="12000" value="1600"></label>
+          <label class="tv-field"><span class="tv-label">Height</span><input class="tv-input" type="number" id="h" min="1" max="12000" value="1600"></label>
+        </div>
+        <label class="tv-field" id="pctRow" hidden><span class="tv-label">Scale: <b id="pctOut">50%</b></span><input class="tv-range" type="range" id="pct" min="5" max="200" value="50"></label>
+        <label class="tv-field" id="ratioRow"><span class="tv-label">Crop</span>
+          <select class="tv-select" id="ratio"><option value="">No crop</option><option value="1">Square 1:1</option><option value="0.8">Portrait 4:5</option><option value="1.5">Landscape 3:2</option><option value="1.7778">Wide 16:9</option><option value="0.5625">Tall 9:16</option></select>
+        </label>
+        <div class="tv-field" id="focusRow" hidden><span class="tv-label">Keep this part when cropping</span><div class="focus" id="focus"></div></div>
+        <div class="tv-field"><span class="tv-label">Turn</span><div class="tv-row"><button class="tv-btn tv-btn--sm" type="button" id="rotL" title="Turn left">↺</button><button class="tv-btn tv-btn--sm" type="button" id="rotR" title="Turn right">↻</button><button class="tv-btn tv-btn--sm" type="button" id="flip" aria-pressed="false" title="Mirror">⇋ Mirror</button></div></div>
+        <div class="tv-fields">
+          <label class="tv-field"><span class="tv-label">Format</span><select class="tv-select" id="fmt"><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option><option value="image/png">PNG</option></select></label>
+          <label class="tv-field" id="bgRow"><span class="tv-label">Fill</span><input class="tv-input" type="color" id="bg" value="#ffffff" title="Colour behind see-through parts (JPG has no transparency)"></label>
+        </div>
+        <label class="tv-field" id="qRow"><span class="tv-label">Quality: <b id="qOut">82</b></span><input class="tv-range" type="range" id="q" min="30" max="100" value="82"></label>
+        <label class="tv-check"><input type="checkbox" id="up"> Allow making images bigger</label>
+      </aside>
+
+      <section class="tv-stack">
+        <label class="tv-drop" id="drop">
+          <input type="file" id="file" accept="image/*" multiple hidden>
+          <strong>Drop images here, paste, or click to choose</strong>
+          <span class="tv-small">JPG, PNG, WebP, GIF, AVIF. Nothing leaves your device.</span>
+        </label>
+        <div id="work" hidden class="tv-stack">
+          <div class="tv-card tv-card--pad tv-stack">
+            <div class="stage"><canvas id="preview"></canvas></div>
+            <div class="meta" id="meta"></div>
+            <div class="tv-row">
+              <button class="tv-btn tv-btn--primary" type="button" id="dlOne">Download this one</button>
+              <button class="tv-btn" type="button" id="dlAll">Download all (<span id="nAll">0</span>)</button>
+              <button class="tv-btn tv-btn--ghost" type="button" id="favicon" title="favicon.ico, apple-touch-icon and app icons from this image">Make favicon set</button>
+            </div>
+          </div>
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
