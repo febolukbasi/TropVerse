@@ -1,13 +1,13 @@
 # TropVerse
 
-Nineteen free tools in one website and one GitHub repo. Every tool shares one look
+Twenty free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Learn | Money | Travel | Design | Files & text | Everyday |
 |---|---|---|---|---|---|
 | Tropyglot | Trally | TravelTropia | TropPalette | FileTrop | TropFit |
-| TropCode | TropSplit | **TropPack** | Tralue | **TropPDF** | **TropFocus** |
+| TropCode, **TropCards** | TropSplit | **TropPack** | Tralue | **TropPDF** | **TropFocus** |
 | | **TropSubs** | **TropZone** | **TropPix** | **TropText** | **TropChef** |
 | | **TropSave** | | **TropQR** | | |
 

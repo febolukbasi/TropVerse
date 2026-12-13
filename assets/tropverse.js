@@ -37,6 +37,7 @@
 
     { id: "tropyglot", name: "Tropyglot", path: "Tropyglot", icon: "Ty", color: "#86cf6e", cat: "Learn", desc: "Learn languages from YouTube videos" },
     { id: "tropcode", name: "TropCode", path: "TropCode", icon: "</>", color: "#5bb5a2", cat: "Learn", desc: "Learn to code with tiny games" },
+    { id: "tropcards", name: "TropCards", path: "TropCards", icon: "Fc", color: "#b8a4ff", cat: "Learn", desc: "Flashcards for any language or topic", isNew: true },
 
     { id: "trally", name: "Trally", path: "Trally", icon: "Tl", color: "#e5c55a", cat: "Money", desc: "Price lists you can export as PDF" },
     { id: "tropsplit", name: "TropSplit", path: "TropSplit", icon: "Sp", color: "#5cc0e0", cat: "Money", desc: "Split group costs, settle up fast" },

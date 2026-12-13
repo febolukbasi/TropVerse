@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropCards · Flashcards for anything</title>
+  <meta name="description" content="Paste any list and learn it with smart flashcards: Mandarin, Japanese, Cyrillic, Greek, capitals, anything. Spaced repetition, typing and quiz modes, read aloud.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../assets/tropverse.js" data-site="tropcards"></script>
+</head>
+<body>
+  <header class="tv-tool-head" id="head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Fc</span><span class="tv-eyebrow">Learn</span></div>
+      <h1 class="tv-h1">Remember anything, <span class="tv-accent">for good.</span></h1>
+      <p class="tv-lead">Paste a list, pick a ready-made deck, or type your own. TropCards shows each card right before you'd forget it.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <!-- HOME -->
+    <section class="view" id="viewHome">
+      <div class="tv-kpis" id="kpis"></div>
+      <div class="home-actions">
+        <button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="studyAll">Study everything due</button>
+        <button class="tv-btn tv-btn--lg" type="button" id="newDeckBtn">＋ New deck</button>
+        <button class="tv-btn tv-btn--lg tv-btn--ghost" type="button" id="backupBtn">Backup</button>
+        <label class="tv-btn tv-btn--lg tv-btn--ghost">Restore<input type="file" id="restoreFile" accept=".json,application/json" hidden></label>
+      </div>
+      <h2 class="sec-title">Your decks</h2>
+      <div class="decks" id="decks"></div>
+      <div class="tv-empty" id="noDecks"><strong>No decks yet</strong><span>Start with a ready-made deck below, or make your own and paste a list into it.</span></div>
+      <h2 class="sec-title">Ready-made decks <small>one click to add</small></h2>
+      <div class="library" id="library"></div>
+    </section>
+
+    <!-- DECK -->
+    <section class="view" id="viewDeck" hidden>
+      <div class="deck-head">
+        <button class="tv-btn tv-btn--ghost" type="button" data-go="home">← All decks</button>
+        <div class="deck-title">
+          <span class="deck-icon" id="dIcon"></span>
+          <div><h2 id="dName"></h2><div class="tv-small" id="dMeta"></div></div>
+        </div>
+        <button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="dStudy">Study</button>
+      </div>
+      <nav class="tv-tabs" role="tablist" id="dTabs">
+        <button role="tab" data-tab="cards" aria-selected="true">Cards</button>
+        <button role="tab" data-tab="import" aria-selected="false">Paste a list</button>
+        <button role="tab" data-tab="settings" aria-selected="false">Settings</button>
+      </nav>
+
+      <div class="dpanel" data-panel="cards">
+        <form class="tv-card tv-card--pad add-card" id="addCard" autocomplete="off">
+          <div class="tv-card__head"><h2 id="addTitle">Add a card</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="cancelEdit" hidden>Cancel</button></div>
+          <div class="add-grid">
+            <label class="tv-field"><span class="tv-label">Front <span class="tv-small">what you see</span></span><input class="tv-input big-input" name="f" data-pad required maxlength="300" placeholder="你好"></label>
+            <label class="tv-field"><span class="tv-label">Reading <span class="tv-small">optional: pinyin, romaji, a hint</span></span><input class="tv-input" name="r" data-pad maxlength="300" placeholder="nǐ hǎo"></label>
+            <label class="tv-field"><span class="tv-label">Back <span class="tv-small">the answer</span></span><input class="tv-input" name="b" data-pad required maxlength="500" placeholder="hello"></label>
+          </div>
+          <div class="tv-row"><button class="tv-btn tv-btn--primary" type="submit" id="addBtn">Add card</button><span class="tv-small">Enter adds the card. The special characters are below.</span></div>
+        </form>
+        <div class="pad-host"></div>
+        <div class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2 id="cardCount">Cards</h2><input class="tv-input" id="search" placeholder="Search cards" style="max-width:240px;height:38px" aria-label="Search cards"></div>
+          <div class="tv-table-wrap"><table class="tv-table cards-table"><thead><tr><th>Front</th><th>Reading</th><th>Back</th><th>Next</th><th></th></tr></thead><tbody id="cardRows"></tbody></table></div>
+          <p class="tv-small" id="noCards" hidden>No cards yet. Add one above, or use “Paste a list”.</p>
+        </div>
+      </div>
+
+      <div class="dpanel" data-panel="import" hidden>
+        <div class="tv-grid tv-grid--2" style="align-items:start">
+          <div class="tv-card tv-card--pad tv-stack">
+            <div class="tv-card__head" style="margin:0"><h2>Paste your list</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="impExample">Example</button></div>
+            <textarea class="tv-textarea imp-text" id="impText" data-pad placeholder="One card per line, for example:&#10;你好 | nǐ hǎo | hello&#10;谢谢 | xièxie | thank you&#10;&#10;Also works: word - meaning, word = meaning, tabs from a spreadsheet, CSV, or Q: / A: blocks."></textarea>
+            <div class="tv-fields">
+              <label class="tv-field"><span class="tv-label">Split by</span><select class="tv-select" id="impSep"><option value="auto">Find it for me</option><option value="|">|  (pipe)</option><option value="\t">Tab (from a spreadsheet)</option><option value=" - "> - (dash)</option><option value="=">=</option><option value=":">:</option><option value=";">;</option><option value=",">, (CSV)</option><option value="lines">Front and back on separate lines</option></select></label>
+              <label class="tv-field"><span class="tv-label">3 columns mean</span><select class="tv-select" id="impCols"><option value="frb">Front | Reading | Back</option><option value="fbr">Front | Back | Note</option></select></label>
+            </div>
+            <label class="tv-check"><input type="checkbox" id="impSwap"> Swap front and back</label>
+            <div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="impBtn" disabled>Add cards</button><span class="tv-small" id="impInfo"></span></div>
+          </div>
+          <div class="tv-stack">
+            <div class="tv-card tv-card--pad">
+              <div class="tv-card__head"><h2>Preview</h2><span class="tv-small" id="impCount"></span></div>
+              <div class="tv-table-wrap"><table class="tv-table"><thead><tr><th>Front</th><th>Reading</th><th>Back</th></tr></thead><tbody id="impPreview"><tr><td colspan="3" class="tv-small">Paste something to see the cards here.</td></tr></tbody></table></div>
+            </div>
+            <div class="tv-card tv-card--pad tv-stack" style="gap:10px">
+              <h2 style="margin:0;font-size:17px">Let an AI write the list</h2>
+              <p class="tv-small" style="margin:0">Ask Claude (or any AI) with this prompt, then paste the answer on the left.</p>
+              <input class="tv-input" id="aiTopic" placeholder="Topic, e.g. Mandarin words for food" aria-label="Topic">
+              <pre class="tv-out" id="aiPrompt"></pre>
+              <button class="tv-btn tv-btn--sm" type="button" id="aiCopy">Copy prompt</button>
+            </div>
+          </div>
+        </div>
+        <div class="pad-host"></div>
+      </div>
+
+      <div class="dpanel" data-panel="settings" hidden>
+        <div class="tv-card tv-card--pad tv-stack" style="max-width:720px">
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Deck name</span><input class="tv-input" id="sName" maxlength="60"></label>
+            <label class="tv-field"><span class="tv-label">Icon <span class="tv-small">one character or emoji</span></span><input class="tv-input" id="sIcon" maxlength="4"></label>
+          </div>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Read aloud in</span><select class="tv-select" id="sLang"></select></label>
+            <label class="tv-field"><span class="tv-label">Ask</span><select class="tv-select" id="sDir"><option value="fb">Front → back</option><option value="bf">Back → front</option><option value="mix">Both, mixed</option></select></label>
+            <label class="tv-field"><span class="tv-label">New cards per day</span><input class="tv-input" type="number" id="sNew" min="1" max="200"></label>
+          </div>
+          <div class="tv-row">
+            <button class="tv-btn tv-btn--sm" type="button" id="exportCsv">Export CSV</button>
+            <button class="tv-btn tv-btn--sm" type="button" id="resetDeck">Reset progress</button>
+            <button class="tv-btn tv-btn--sm tv-btn--danger" type="button" id="deleteDeck">Delete deck</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDY -->
+    <section class="view" id="viewStudy" hidden>
+      <div class="study-top">
+        <button class="tv-btn tv-btn--ghost" type="button" id="quitStudy">← Stop</button>
+        <div class="study-progress"><div class="tv-progress" id="sBar"><i></i></div><span class="tv-small" id="sLeft"></span></div>
+        <div class="tv-segmented" role="group" aria-label="How to answer" id="modes">
+          <button type="button" data-mode="flip" aria-pressed="true">Flip</button>
+          <button type="button" data-mode="type" aria-pressed="false">Type</button>
+          <button type="button" data-mode="choice" aria-pressed="false">Choose</button>
+        </div>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="card-face" id="cardFace" aria-live="polite">
+          <div class="cf-deck tv-small" id="cfDeck"></div>
+          <div class="cf-prompt" id="cfPrompt"></div>
+          <div class="cf-answer" id="cfAnswer" hidden></div>
+          <button class="speak" type="button" id="speakBtn" title="Read aloud (S)" aria-label="Read aloud">🔊</button>
+        </div>
+
+        <div class="answer-area" id="answerArea"></div>
+      </div>
+
+      <div class="done tv-card tv-card--pad" id="done" hidden></div>
+      <div class="pad-host" id="studyPad"></div>
+      <p class="tv-small keys" id="keys"></p>
+    </section>
+  </main>
+
+  <!-- the special-characters pad, moved where it's needed -->
+  <template id="padTpl">
+    <details class="pad tv-card">
+      <summary><span>⌨ Special characters &amp; converters</span><span class="tv-small">pinyin · kana · Greek · Cyrillic · accents</span></summary>
+      <div class="pad-body">
+        <nav class="tv-chips pad-tabs" role="tablist"></nav>
+        <div class="pad-panel"></div>
+      </div>
+    </details>
+  </template>
+
+  <script src="decks.js"></script>
+  <script src="script-pad.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

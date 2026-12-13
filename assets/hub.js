@@ -47,6 +47,7 @@
   // extra words people might search for
   const TAGS = {
     tropyglot: "language youtube words vocabulary spanish french", tropcode: "programming python javascript java games learn",
+    tropcards: "flashcards study memorise memorize spaced repetition anki quiz mandarin chinese japanese kana hiragana korean greek cyrillic russian vocabulary exam",
     trally: "list prices shopping wishlist pdf export spend", tropsplit: "bills group friends trip debt owe currency",
     tropsubs: "subscriptions netflix spotify bills monthly renewals calendar", tropsave: "savings goal budget piggy money plan",
     traveltropia: "trip holiday itinerary budget visa map", troppack: "packing list luggage suitcase holiday checklist",
