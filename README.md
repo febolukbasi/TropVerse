@@ -15,28 +15,28 @@ and one activity feed. Everything runs in the browser; data stays on your device
 
 ## Put it online (one repo)
 
-1. On GitHub, create a new repository named **`febolukbasi.github.io`**.
-   With that exact name, the site lives at `https://febolukbasi.github.io/`
-   and every tool keeps its old address, e.g. `https://febolukbasi.github.io/Trally/`.
+1. On GitHub, create a public repository named **`TropVerse`**.
 2. Upload everything in this folder (keep the folder structure, including the
-   hidden `.nojekyll` file). The easiest way is GitHub Desktop or
-   `git add . && git commit -m "TropVerse" && git push`.
-   The web uploader takes 100 files at a time, so upload folder by folder.
+   hidden `.nojekyll` file).
 3. In the repo: **Settings → Pages → Build and deployment → Deploy from a
-   branch → `main` / `(root)`**. Wait a minute, then open the site.
-4. Turn off Pages on the old repos (Tropyglot, FileTrop, TravelTropia, Trally,
-   TropSplit, TropCode, Tralue, TropPalette, TropFit, TropHub): **Settings →
-   Pages → Unpublish**, or archive the repos. Old project sites take priority
-   over folders with the same name, so do this, or the old versions keep
-   showing.
+   branch → `main` / `(root)`**. After a minute the site is live at
+   **https://febolukbasi.github.io/TropVerse/**, with every tool in its own
+   folder, e.g. `https://febolukbasi.github.io/TropVerse/Trally/`.
 
-Your saved data (Trally lists, TropSplit groups, TropFit closet, …) stays,
-because the address stays the same.
+Your saved data (Trally lists, TropSplit groups, TropFit closet, …) carries
+over: browsers keep data per site (`febolukbasi.github.io`), not per address.
 
-You can also call the repo something else, like `TropVerse`. Every link is
-relative, so it works at `https://febolukbasi.github.io/TropVerse/` too. The
-tools then have new addresses, and data saved on the old addresses doesn't
-carry over.
+**The old repos** (Tropyglot, FileTrop, TravelTropia, …) keep working at their
+old addresses. Once you're happy with TropVerse you can archive them, or turn
+each into a redirect to its new folder.
+
+**Accounts:** Tropyglot's sign-up emails link back to the page you signed up
+from. In Supabase, add `https://febolukbasi.github.io/TropVerse/Tropyglot/`
+under **Authentication → URL Configuration → Redirect URLs** (or allow
+`https://febolukbasi.github.io/**`). TravelTropia's and TropCode's Firebase
+log-ins only check the domain, which stays the same.
+
+The repo also works under any other name: every link is relative.
 
 ## How it's built
 
