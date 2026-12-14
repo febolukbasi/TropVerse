@@ -57,27 +57,154 @@
     troppdf: "pdf merge combine split pages rotate images", troptext: "words count case clean compare diff replace base64",
     tropfit: "clothes outfits wardrobe closet fashion", tropfocus: "pomodoro timer focus tasks productivity study",
     tropchef: "recipe cooking kitchen grams cups oven shopping",
+    trophabit: "habits streak tracker daily routine goals heatmap", troptodo: "todo to-do tasks list reminders due dates checklist", tropnotes: "notes markdown notebook write ideas checklist",
+    tropcount: "countdown days until birthday anniversary date calculator age week number", tropbudget: "budget expenses spending money income monthly categories",
+    troploan: "loan mortgage hypotheek interest compound savings percentage calculator", tropsleep: "sleep cycles bedtime wake up alarm nap insomnia",
+    tropbreathe: "breathing breathe calm stress anxiety relax meditation box 478", tropjournal: "journal diary mood gratitude reflection mental health",
+    troptype: "typing speed test wpm keyboard practice", tropgrade: "grades cijfers average gemiddelde school university exam score gpa",
+    tropmath: "mental math maths arithmetic times tables multiplication practice", tropgeo: "geoguessr geography countries maps flags languages travel guide",
+    tropchess: "chess schaak tactics openings endgame puzzles guide", troptones: "mandarin chinese tones pinyin pronunciation listening",
+    tropread: "speed reading read faster rsvp comprehension", tropmemo: "memory training brain games memorise memory palace",
+    tropexam: "exam study planner schedule revision tentamen toets", tropbooks: "books reading list tracker goodreads goal",
+    tropgym: "gym workout log lifting fitness strength sets reps personal record", troptimer: "timer stopwatch countdown alarm interval hiit tabata",
+    tropcalc: "calculator rekenmachine math sum scientific", tropprice: "price per kilo unit price discount vat btw tip split fuel cost deal",
+    tropdecide: "decision matrix pros cons choose compare options", tropshop: "shopping grocery boodschappen list supermarket aisle",
+    tropsnip: "snippets text templates copy paste replies", tropdev: "json regex base64 uuid hash timestamp jwt developer code",
+    tropunits: "convert units metric imperial length weight temperature", troppass: "password generator passphrase strong security pin",
+    troppick: "random wheel spin coin flip dice teams picker shuffle",
   };
+  /* ---- favourites and collections ---- */
+  const card = (s, q) => `
+        <div class="hub-cell">
+          <a class="hub-card" href="${TV.url(s.id)}" style="--c:${s.color}">
+            <div class="hub-card__top"><span class="tv-tile" aria-hidden="true">${esc(s.icon)}</span><span class="hub-card__name">${mark(s.name, q)}</span>${s.isNew ? '<span class="hub-new">New</span>' : ""}</div>
+            <p class="hub-card__desc">${mark(s.desc, q)}</p>
+            <span class="hub-card__go">Open ${esc(s.name)} →</span>
+          </a>
+          <div class="hub-card__tools">
+            <button type="button" class="hub-icon hub-star" data-fav="${s.id}" aria-pressed="${TV.getFavs().includes(s.id)}" aria-label="${TV.getFavs().includes(s.id) ? "Remove " + esc(s.name) + " from favourites" : "Add " + esc(s.name) + " to favourites"}" title="Favourite">${TV.getFavs().includes(s.id) ? "★" : "☆"}</button>
+            <button type="button" class="hub-icon" data-col="${s.id}" aria-label="Add ${esc(s.name)} to a collection" title="Add to a collection" aria-haspopup="true">＋</button>
+          </div>
+        </div>`;
+  const grid = (list, q) => `<div class="hub-grid">${list.map((s) => card(s, q)).join("")}</div>`;
+
+  function renderPinned() {
+    const favs = TV.getFavs().map(TV.find).filter(Boolean);
+    const cols = TV.getCollections();
+    let html = "";
+    html += favs.length
+      ? `<section class="hub-cat hub-pin"><h2 class="hub-h2"><span class="hub-h2__star">★</span> Favourites <small>${favs.length}</small></h2>${grid(favs, "")}</section>`
+      : `<p class="hub-tip">Tip: press ☆ on any tool to keep it at the top, or ＋ to put it in a collection of your own.</p>`;
+    cols.forEach((c) => {
+      const list = c.sites.map(TV.find).filter(Boolean);
+      html += `<section class="hub-cat hub-pin" data-colid="${c.id}"><h2 class="hub-h2"><span>${esc(c.emoji)}</span> ${esc(c.name)} <small>${list.length}</small>
+        <span class="hub-col-act"><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" data-rename="${c.id}">Rename</button><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" data-delcol="${c.id}">Delete</button></span></h2>
+        ${list.length ? grid(list, "") : `<p class="hub-tip">Empty for now. Press ＋ on a tool below to add it here.</p>`}</section>`;
+    });
+    html += `<div class="hub-newcol"><button type="button" class="tv-btn tv-btn--sm" id="newCol">＋ New collection</button></div>`;
+    $("pinned").innerHTML = html;
+  }
+
   function render(q) {
     q = (q || "").trim().toLowerCase();
+    $("pinned").hidden = !!q;
+    if (!q) renderPinned();
     let shown = 0;
     $("cats").innerHTML = TV.categories.map((cat) => {
       const list = sites.filter((s) => s.cat === cat && (!q || `${s.name} ${s.desc} ${s.cat} ${TAGS[s.id] || ""}`.toLowerCase().includes(q)));
       shown += list.length;
       if (!list.length) return "";
-      return `<section class="hub-cat"><h2 class="hub-h2">${esc(cat)} <small>${list.length}</small></h2><div class="hub-grid">${list.map((s) => `
-        <a class="hub-card" href="${TV.url(s.id)}" style="--c:${s.color}">
-          <div class="hub-card__top"><span class="tv-tile" aria-hidden="true">${esc(s.icon)}</span><span class="hub-card__name">${mark(s.name, q)}</span>${s.isNew ? '<span class="hub-new">New</span>' : ""}</div>
-          <p class="hub-card__desc">${mark(s.desc, q)}</p>
-          <span class="hub-card__go">Open ${esc(s.name)} →</span>
-        </a>`).join("")}</div></section>`;
+      return `<section class="hub-cat"><h2 class="hub-h2">${esc(cat)} <small>${list.length}</small></h2>${grid(list, q)}</section>`;
     }).join("");
     $("none").hidden = shown > 0;
   }
+
+  function newCollection(firstSite) {
+    const name = (prompt("Name your collection, e.g. Study or Money:", "") || "").trim();
+    if (!name) return null;
+    const cols = TV.getCollections();
+    const emoji = (name.match(/^\p{Extended_Pictographic}/u) || [""])[0];
+    const c = { id: Date.now().toString(36), name: name.replace(/^\p{Extended_Pictographic}\s*/u, "").slice(0, 40) || name.slice(0, 40), emoji: emoji || "📁", sites: firstSite ? [firstSite] : [] };
+    cols.push(c);
+    TV.saveCollections(cols);
+    return c;
+  }
+
+  const menu = document.createElement("div");
+  menu.className = "hub-menu";
+  menu.hidden = true;
+  menu.setAttribute("role", "dialog");
+  document.body.appendChild(menu);
+  let menuSite = null;
+  function openMenu(btn) {
+    menuSite = btn.dataset.col;
+    const s = TV.find(menuSite);
+    const cols = TV.getCollections();
+    menu.innerHTML = `<p class="hub-menu__title">Add ${esc(s.name)} to…</p>` +
+      cols.map((c) => `<label class="tv-check hub-menu__item"><input type="checkbox" data-cid="${c.id}" ${c.sites.includes(menuSite) ? "checked" : ""}> ${esc(c.emoji)} ${esc(c.name)}</label>`).join("") +
+      `<button type="button" class="tv-btn tv-btn--sm hub-menu__new" data-menunew>＋ New collection</button>`;
+    menu.hidden = false;
+    const r = btn.getBoundingClientRect();
+    const w = 240;
+    menu.style.left = Math.max(8, Math.min(window.scrollX + r.right - w, window.scrollX + document.documentElement.clientWidth - w - 8)) + "px";
+    menu.style.top = window.scrollY + r.bottom + 6 + "px";
+    const first = menu.querySelector("input, button");
+    if (first) first.focus();
+  }
+  const closeMenu = () => { menu.hidden = true; menuSite = null; };
+  menu.addEventListener("change", (e) => {
+    const cid = e.target.dataset.cid;
+    if (!cid) return;
+    const cols = TV.getCollections();
+    const c = cols.find((x) => x.id === cid);
+    if (e.target.checked) { if (!c.sites.includes(menuSite)) c.sites.push(menuSite); }
+    else c.sites = c.sites.filter((id) => id !== menuSite);
+    TV.saveCollections(cols);
+    renderPinned();
+  });
+  menu.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-menunew]")) return;
+    const site = menuSite;
+    closeMenu();
+    const c = newCollection(site);
+    if (c) { renderPinned(); TV.toast(`Added to ${c.name}`); }
+  });
+  document.addEventListener("click", (e) => {
+    if (!menu.hidden && !menu.contains(e.target) && !e.target.closest("[data-col]")) closeMenu();
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !menu.hidden) closeMenu(); });
+
+  document.addEventListener("click", (e) => {
+    const fav = e.target.closest("[data-fav]");
+    if (fav) {
+      const on = TV.toggleFav(fav.dataset.fav);
+      TV.toast(on ? `★ ${TV.find(fav.dataset.fav).name} is a favourite` : "Removed from favourites");
+      render($("q").value);
+      return;
+    }
+    const col = e.target.closest("[data-col]");
+    if (col) { if (!menu.hidden && menuSite === col.dataset.col) closeMenu(); else openMenu(col); return; }
+    if (e.target.closest("#newCol")) { if (newCollection()) renderPinned(); return; }
+    const rn = e.target.closest("[data-rename]");
+    if (rn) {
+      const cols = TV.getCollections();
+      const c = cols.find((x) => x.id === rn.dataset.rename);
+      const name = (prompt("New name:", c.name) || "").trim();
+      if (name) { c.name = name.slice(0, 40); TV.saveCollections(cols); renderPinned(); }
+      return;
+    }
+    const dc = e.target.closest("[data-delcol]");
+    if (dc) {
+      const cols = TV.getCollections();
+      const c = cols.find((x) => x.id === dc.dataset.delcol);
+      if (confirm(`Delete the collection “${c.name}”? The tools themselves stay.`)) { TV.saveCollections(cols.filter((x) => x !== c)); renderPinned(); }
+    }
+  });
+
   const q = $("q");
   q.addEventListener("input", () => render(q.value));
   q.addEventListener("keydown", (e) => {
-    if (e.key === "Enter") { const first = document.querySelector(".hub-card"); if (first) location.href = first.href; }
+    if (e.key === "Enter") { const first = document.querySelector("#cats .hub-card"); if (first) location.href = first.href; }
     if (e.key === "Escape") { q.value = ""; render(""); }
   });
   document.addEventListener("keydown", (e) => {

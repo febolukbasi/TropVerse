@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropMemo · Memory training games</title>
+  <meta name="description" content="Memory training: number memory, sequence memory, word list recall and pairs, with records and memory techniques explained.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .tabs { margin-bottom: 16px; flex-wrap: wrap; }
+    .arena { display: grid; place-items: center; gap: 16px; padding: 28px 12px 32px; text-align: center; min-height: 340px; }
+    .digits { font: 800 clamp(34px, 7vw, 60px) var(--tv-mono); letter-spacing: 0.08em; word-break: break-all; }
+    .ans { width: min(100%, 420px); height: 60px; text-align: center; font: 700 28px var(--tv-mono); letter-spacing: 0.06em; }
+    .lvl { color: var(--tv-text-2); font-weight: 700; }
+    .lvl b { color: var(--tv-accent); font-size: 22px; }
+    .timerbar { width: min(100%, 420px); }
+    .grid3 { display: grid; grid-template-columns: repeat(3, 88px); gap: 10px; }
+    .cell { width: 88px; height: 88px; border-radius: 16px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); cursor: pointer; transition: background 0.12s, transform 0.12s; }
+    .cell.lit { background: var(--tv-accent); transform: scale(1.04); }
+    .cell.bad { background: var(--tv-danger); }
+    .grid3.locked .cell { cursor: default; }
+    .wordlist { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; width: min(100%, 720px); }
+    .wordlist span { padding: 10px; border-radius: 10px; background: var(--tv-raised); font-weight: 700; font-size: 17px; }
+    .wordlist span.hit { background: var(--tv-ok-soft); } .wordlist span.miss { opacity: 0.45; }
+    .recall { width: min(100%, 720px); min-height: 160px; }
+    .pairs { display: grid; grid-template-columns: repeat(4, minmax(0, 80px)); gap: 10px; }
+    .card { aspect-ratio: 1; border-radius: 14px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); font-size: 34px; cursor: pointer; display: grid; place-items: center; color: transparent; transition: transform 0.2s; }
+    .card:hover { border-color: var(--tv-accent); }
+    .card.open { color: inherit; background: var(--tv-accent-soft); transform: rotateY(180deg) scaleX(-1); }
+    .card.done { color: inherit; opacity: 0.45; cursor: default; }
+    .records { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); }
+    .guide { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+    .tech { padding: 16px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); }
+    .tech b { display: block; font-size: 16px; margin-bottom: 6px; }
+    .tech p, .tech ol { margin: 0; color: var(--tv-text-2); font-size: 14.5px; line-height: 1.55; }
+    .tech ol { padding-left: 20px; margin-top: 6px; }
+    h2.sec { margin: 30px 0 12px; font-size: 20px; font-weight: 800; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropmemo"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Me</span><span class="tv-eyebrow">Skills</span></div>
+      <h1 class="tv-h1">Train your memory <span class="tv-accent">like a muscle.</span></h1>
+      <p class="tv-lead">Four quick games for your working memory, plus the techniques memory champions use: chunking, stories and the memory palace.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="num">🔢 Numbers</button><button type="button" data-tab="seq">🟩 Sequence</button><button type="button" data-tab="words">📝 Word list</button><button type="button" data-tab="pairs">🃏 Pairs</button></div>
+    <section class="tv-card"><div class="arena" id="arena"></div></section>
+    <h2 class="sec">Your records</h2>
+    <div class="records tv-kpis" id="records"></div>
+    <h2 class="sec">Techniques that work</h2>
+    <div class="guide">
+      <div class="tech"><b>🧩 Chunking</b><p>Your working memory holds about 4 to 7 things. Group them: 4 9 1 7 2 0 3 6 becomes 49 17 20 36. Phone numbers are chunked for this reason. In the numbers game, try reading digits in pairs or threes.</p></div>
+      <div class="tech"><b>🏛 Memory palace</b><p>Picture a place you know well, like your home. Walk a fixed route and “put” each thing to remember at a spot:</p><ol><li>Front door: a giant <i>apple</i> blocking it</li><li>Hallway: a <i>violin</i> playing itself</li><li>Kitchen: <i>rain</i> falling from the ceiling</li></ol><p>To recall, walk the route again. Try it in the word list game.</p></div>
+      <div class="tech"><b>📖 Make a story</b><p>Link items in a silly, vivid story: “A <i>dog</i> drove a <i>bus</i> to the <i>moon</i> to buy <i>cheese</i>.” Strange, funny and moving pictures stick far better than plain lists.</p></div>
+      <div class="tech"><b>🔁 Spaced repetition</b><p>Review just before you'd forget: after 1 day, then 3, 7, 21… Each review makes the memory last longer. <a href="../TropCards/">TropCards</a> does this for you.</p></div>
+      <div class="tech"><b>🗣 Test, don't reread</b><p>Close the book and try to recall. It feels harder, but recalling is what builds memory. Rereading only feels productive.</p></div>
+      <div class="tech"><b>😴 Sleep on it</b><p>Your brain stores the day's learning during sleep. Studying late and sleeping 5 hours wastes much of the work. See <a href="../TropSleep/">TropSleep</a>.</p></div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

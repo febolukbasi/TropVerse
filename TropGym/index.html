@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropGym · Workout log and personal records</title>
+  <meta name="description" content="Workout log for the gym: sets, reps and weight, rest timer, personal records, estimated one-rep max and progress charts.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .wrap { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); align-items: start; }
+    @media (max-width: 960px) { .wrap { grid-template-columns: 1fr; } }
+    .wbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .wbar .tv-input { width: auto; }
+    .ex { border: 1px solid var(--tv-line); border-radius: 16px; padding: 14px; background: var(--tv-surface); display: grid; gap: 8px; }
+    .ex__top { display: flex; align-items: center; gap: 8px; }
+    .ex__top b { flex: 1; font-size: 16.5px; }
+    .last { font-size: 12.5px; color: var(--tv-text-3); }
+    .set { display: grid; grid-template-columns: 34px 1fr 1fr 40px 32px; gap: 8px; align-items: center; }
+    .set .n { font: 700 13px var(--tv-mono); color: var(--tv-text-3); text-align: center; }
+    .set .tv-input { height: 40px; text-align: center; font-weight: 700; }
+    .set .chk { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); cursor: pointer; color: transparent; font-size: 18px; }
+    .set .chk.on { background: var(--tv-ok); border-color: var(--tv-ok); color: #0d1512; }
+    .set.pr .tv-input { border-color: var(--tv-warn); }
+    .sethead { font-size: 11.5px; color: var(--tv-text-3); font-weight: 700; }
+    .timer { position: sticky; top: 70px; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px; background: var(--tv-accent); color: var(--tv-bg); font-weight: 800; }
+    .timer b { font: 800 24px var(--tv-mono); }
+    .timer .tv-btn { background: rgba(0,0,0,.15); color: inherit; border-color: transparent; }
+    .chart { width: 100%; height: 170px; }
+    .prs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; }
+    .prs div { padding: 10px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .prs span { display: block; font-size: 11.5px; color: var(--tv-text-3); }
+    .prs b { font-size: 17px; font-variant-numeric: tabular-nums; }
+    .hist li { cursor: default; }
+    .exlist { display: grid; gap: 12px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropgym"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Gy</span><span class="tv-eyebrow">Health</span></div>
+      <h1 class="tv-h1">Lift a bit more <span class="tv-accent">than last time.</span></h1>
+      <p class="tv-lead">Log your sets in seconds, start a rest timer, and see your records and progress for every exercise. Getting stronger is just beating last week by a little.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-kpis" id="kpis"></div>
+    <div class="timer" id="timer" hidden><span>Rest</span><b id="tLeft">1:30</b><span class="tv-spacer"></span><button class="tv-btn tv-btn--sm" type="button" data-t="-15">−15</button><button class="tv-btn tv-btn--sm" type="button" data-t="15">+15</button><button class="tv-btn tv-btn--sm" type="button" id="tStop">Skip</button></div>
+    <div class="wrap" style="margin-top:16px">
+      <section class="tv-stack">
+        <div class="tv-card tv-card--pad tv-stack">
+          <div class="wbar">
+            <h2 style="margin:0;font-size:19px;flex:1" id="wTitle">Today's workout</h2>
+            <input class="tv-input" type="date" id="wDate" aria-label="Workout date">
+          </div>
+          <div class="wbar">
+            <input class="tv-input" id="exIn" list="exNames" placeholder="Add an exercise…" style="flex:1;min-width:180px" aria-label="Exercise">
+            <datalist id="exNames"></datalist>
+            <button class="tv-btn tv-btn--primary" type="button" id="addEx">Add</button>
+          </div>
+          <div class="exlist" id="exlist"></div>
+          <p class="tv-small" id="noEx" style="margin:0">Add your first exercise. Tick a set when it's done; the rest timer starts by itself.</p>
+          <div class="wbar"><span class="tv-small">Rest timer</span><div class="tv-segmented" id="restSel"><button type="button" data-v="60">1:00</button><button type="button" data-v="90">1:30</button><button type="button" data-v="120">2:00</button><button type="button" data-v="180">3:00</button><button type="button" data-v="0">off</button></div><span class="tv-spacer"></span><div class="tv-segmented" id="unitSel"><button type="button" data-v="kg">kg</button><button type="button" data-v="lb">lb</button></div></div>
+        </div>
+      </section>
+      <aside class="tv-stack">
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head" style="margin:0 0 8px"><h2>Progress</h2><select class="tv-select" id="progEx" style="width:auto;max-width:190px" aria-label="Exercise"></select></div>
+          <div class="prs" id="prs"></div>
+          <svg class="chart" id="chart" viewBox="0 0 340 170" preserveAspectRatio="none" aria-label="Estimated one-rep max over time"></svg>
+          <p class="tv-small" style="margin:6px 0 0">Line: estimated 1-rep max per workout (Epley formula).</p>
+        </section>
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>History</h2></div>
+          <ul class="tv-list hist" id="hist"></ul>
+        </section>
+        <section class="tv-card tv-card--pad tv-row"><button class="tv-btn tv-btn--sm" type="button" id="csvBtn">Export CSV</button><button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button><label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label></section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

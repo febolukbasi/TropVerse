@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropDecide · Weigh options and decide</title>
+  <meta name="description" content="Decision helper: weighted decision matrix and weighted pros and cons, with several saved decisions.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+    .bar .tv-select { width: auto; min-width: 200px; }
+    .q { width: 100%; height: 52px; font-size: 19px; font-weight: 700; }
+    .mx { overflow-x: auto; }
+    .mx table { border-collapse: separate; border-spacing: 6px; min-width: 560px; }
+    .mx th, .mx td { text-align: center; }
+    .mx th { font-size: 12px; color: var(--tv-text-3); font-weight: 700; }
+    .mx input { height: 40px; text-align: center; padding: 0 6px; }
+    .mx .crit input { text-align: left; min-width: 150px; }
+    .mx .opt input { font-weight: 800; min-width: 110px; }
+    .mx .w { width: 64px; }
+    .mx .sc { width: 64px; }
+    .mx tfoot td { font: 800 18px var(--tv-mono); padding-top: 8px; }
+    .mx tfoot td.win { color: var(--tv-ok); }
+    .verdict { padding: 16px; border-radius: 14px; background: var(--tv-accent-soft); font-size: 16px; line-height: 1.55; margin-top: 12px; }
+    .bars { display: grid; gap: 8px; margin-top: 12px; }
+    .bars div { display: grid; grid-template-columns: 140px 1fr 60px; gap: 10px; align-items: center; font-size: 14px; }
+    .bars i { display: block; height: 12px; border-radius: 99px; background: var(--tv-accent); }
+    .pc { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+    .pcol { padding: 14px; border-radius: 16px; border: 1px solid var(--tv-line); background: var(--tv-surface); display: grid; gap: 8px; align-content: start; }
+    .pcol h3 { margin: 0; display: flex; justify-content: space-between; }
+    .pitem { display: grid; grid-template-columns: 24px 1fr 70px 28px; gap: 6px; align-items: center; }
+    .pitem .tv-input, .pitem .tv-select { height: 36px; padding: 0 8px; }
+    .pro { color: var(--tv-ok); font-weight: 800; } .con { color: var(--tv-danger); font-weight: 800; }
+    .tip { color: var(--tv-text-2); font-size: 14px; line-height: 1.6; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropdecide"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Dc</span><span class="tv-eyebrow">Everyday</span></div>
+      <h1 class="tv-h1">Hard choice? <span class="tv-accent">Weigh it up.</span></h1>
+      <p class="tv-lead">List your options and what matters to you, give each thing a weight and a score, and see which option comes out on top. Or just write pros and cons. Your gut gets a vote too.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="bar">
+      <select class="tv-select" id="pick" aria-label="Your decisions"></select>
+      <button class="tv-btn tv-btn--sm" type="button" id="newD">＋ New decision</button>
+      <button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="delD">Delete</button>
+      <span class="tv-spacer"></span>
+      <div class="tv-segmented" id="mode"><button type="button" data-v="matrix">Weigh options</button><button type="button" data-v="pros">Pros &amp; cons</button></div>
+    </div>
+    <section class="tv-card tv-card--pad tv-stack">
+      <input class="tv-input q" id="q" maxlength="120" placeholder="What are you deciding? e.g. Which laptop should I buy?" aria-label="The question">
+      <div id="matrix">
+        <div class="mx"><table><thead id="mxHead"></thead><tbody id="mxBody"></tbody><tfoot id="mxFoot"></tfoot></table></div>
+        <div class="tv-row"><button class="tv-btn tv-btn--sm" type="button" id="addOpt">＋ Option</button><button class="tv-btn tv-btn--sm" type="button" id="addCrit">＋ What matters</button><span class="tv-small">Weight: how much it matters (1–5). Score: how good the option is on it (1–10).</span></div>
+        <div class="bars" id="bars"></div>
+        <div class="verdict" id="verdict"></div>
+      </div>
+      <div id="pros" hidden>
+        <div class="pc" id="pcols"></div>
+        <div class="verdict" id="pVerdict"></div>
+      </div>
+    </section>
+    <section class="tv-card tv-card--pad" style="margin-top:16px">
+      <div class="tv-card__head"><h2>Still stuck?</h2></div>
+      <p class="tip"><b>Flip a coin.</b> While it's in the air, notice what you hope it lands on. That's your answer. (<a href="../TropPick/">TropPick</a> has a coin.)<br>
+      <b>10-10-10.</b> How will you feel about each option in 10 minutes, 10 months and 10 years?<br>
+      <b>Can you undo it?</b> Easy-to-reverse choices deserve less worry. Decide fast and adjust.<br>
+      <b>What would you tell a friend?</b> Advice is easier to give than to take.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

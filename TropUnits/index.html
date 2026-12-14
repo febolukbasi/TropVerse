@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropUnits · Convert any unit</title>
+  <meta name="description" content="Unit converter for length, weight, temperature, volume, area, speed, time, data, energy, pressure, power, angles and fuel economy.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .ask { display: flex; gap: 8px; margin-bottom: 14px; }
+    .ask .tv-input { flex: 1; height: 54px; font-size: 18px; }
+    .askout { min-height: 24px; margin: -6px 2px 14px; color: var(--tv-text-2); }
+    .askout b { color: var(--tv-accent); font-size: 18px; }
+    .cats { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .conv { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 12px; align-items: end; }
+    @media (max-width: 640px) { .conv { grid-template-columns: 1fr; } .swap { justify-self: center; transform: rotate(90deg); } }
+    .side { display: grid; gap: 8px; }
+    .side .tv-input { height: 60px; font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .side .tv-select { height: 44px; }
+    .swap { width: 48px; height: 48px; margin-bottom: 52px; }
+    .formula { margin-top: 12px; color: var(--tv-text-3); font-size: 13.5px; }
+    .all td:last-child { font-variant-numeric: tabular-nums; text-align: right; font-weight: 600; }
+    .all tr { cursor: pointer; }
+    .all tr:hover td { background: var(--tv-hover); }
+    .all tr.on td { color: var(--tv-accent); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropunits"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Un</span><span class="tv-eyebrow">Everyday</span></div>
+      <h1 class="tv-h1">Feet, cups, Fahrenheit: <span class="tv-accent">sorted.</span></h1>
+      <p class="tv-lead">Pick a kind of unit, or just type “5 ft to cm”. You see the answer and every other unit at once.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <form class="ask" id="askForm" autocomplete="off">
+      <input class="tv-input" id="ask" placeholder="Try: 5 ft to cm · 30 c in f · 2 cups to ml · 1 gb to mb" aria-label="Type a conversion">
+    </form>
+    <div class="askout" id="askOut"></div>
+    <div class="cats" id="cats"></div>
+    <section class="tv-card tv-card--pad">
+      <div class="conv">
+        <div class="side"><input class="tv-input" id="v1" inputmode="decimal" aria-label="Value"><select class="tv-select" id="u1" aria-label="From unit"></select></div>
+        <button class="tv-btn tv-btn--icon swap" type="button" id="swap" aria-label="Swap units">⇄</button>
+        <div class="side"><input class="tv-input" id="v2" inputmode="decimal" aria-label="Result"><select class="tv-select" id="u2" aria-label="To unit"></select></div>
+      </div>
+      <div class="formula" id="formula"></div>
+    </section>
+    <section class="tv-card tv-card--pad" style="margin-top:16px">
+      <div class="tv-card__head"><h2>In every unit</h2><span class="tv-small">click a row to convert to it</span></div>
+      <div class="tv-table-wrap"><table class="tv-table all"><tbody id="all"></tbody></table></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

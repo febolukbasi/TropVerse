@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropType · Typing speed test and practice</title>
+  <meta name="description" content="Typing speed test with words per minute, accuracy, a speed chart, personal bests and practice with English, Dutch or your own text.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .opts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin-bottom: 14px; }
+    .opts .tv-segmented button { min-width: 44px; }
+    .live { display: flex; justify-content: center; gap: 28px; font: 700 22px var(--tv-mono); color: var(--tv-accent); min-height: 32px; margin-bottom: 8px; }
+    .live span small { font-size: 12px; color: var(--tv-text-3); margin-left: 4px; font-family: var(--tv-font); }
+    .box { position: relative; padding: 22px 26px; border-radius: 20px; border: 1px solid var(--tv-line); background: var(--tv-surface); cursor: text; }
+    .box.blur::after { content: "Click here or press any key to focus"; position: absolute; inset: 0; display: grid; place-items: center; border-radius: 20px; background: color-mix(in srgb, var(--tv-bg) 70%, transparent); backdrop-filter: blur(3px); font-weight: 700; color: var(--tv-text); }
+    .words { height: calc(3 * 2.2em); overflow: hidden; font: 500 24px/2.2em var(--tv-mono); color: var(--tv-text-3); display: flex; flex-wrap: wrap; align-content: flex-start; column-gap: 0.6em; user-select: none; position: relative; }
+    .w { position: relative; white-space: nowrap; }
+    .w.bad { text-decoration: underline wavy var(--tv-danger) 1px; text-underline-offset: 6px; }
+    .c.ok { color: var(--tv-text); }
+    .c.no { color: var(--tv-danger); }
+    .c.extra { color: color-mix(in srgb, var(--tv-danger) 70%, var(--tv-text-3)); }
+    .caret { position: absolute; width: 2px; height: 1.3em; background: var(--tv-accent); border-radius: 2px; transition: left 0.08s, top 0.08s; animation: blink 1s step-end infinite; }
+    .typing .caret { animation: none; }
+    @keyframes blink { 50% { opacity: 0; } }
+    #hidden { position: absolute; opacity: 0; pointer-events: none; left: 0; top: 0; width: 1px; height: 1px; }
+    .hint { text-align: center; margin-top: 12px; }
+    .result { display: none; }
+    .result.show { display: block; }
+    .bigs { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-end; margin-bottom: 14px; }
+    .bigs div span { display: block; font-size: 13px; color: var(--tv-text-3); }
+    .bigs div b { font-size: 48px; font-weight: 800; line-height: 1; color: var(--tv-accent); font-variant-numeric: tabular-nums; }
+    .bigs div.small b { font-size: 24px; color: var(--tv-text); }
+    .chart { width: 100%; height: 160px; }
+    .custom { margin-top: 12px; }
+    .hist td, .hist th { font-variant-numeric: tabular-nums; }
+    .pb { color: var(--tv-warn); font-weight: 700; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="troptype"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Kb</span><span class="tv-eyebrow">Skills</span></div>
+      <h1 class="tv-h1">Type faster, <span class="tv-accent">make fewer typos.</span></h1>
+      <p class="tv-lead">Start typing and the timer starts. TropType measures your words per minute and accuracy, keeps your best scores, and lets you practise with English, Dutch or your own text.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="opts">
+      <div class="tv-segmented" id="lang"><button type="button" data-v="en">English</button><button type="button" data-v="nl">Nederlands</button><button type="button" data-v="custom">My text</button></div>
+      <div class="tv-segmented" id="mode"><button type="button" data-v="time">time</button><button type="button" data-v="words">words</button></div>
+      <div class="tv-segmented" id="amount"></div>
+      <label class="tv-check"><input type="checkbox" id="punct"> punctuation</label>
+      <label class="tv-check"><input type="checkbox" id="nums"> numbers</label>
+    </div>
+    <div class="custom" id="customBox" hidden>
+      <label class="tv-field"><span class="tv-label">Paste the text you want to practise (song lines, vocabulary, code…)</span><textarea class="tv-textarea" id="customText" rows="3"></textarea></label>
+    </div>
+    <div class="live" id="live"></div>
+    <div class="box" id="box">
+      <div class="words" id="words"></div>
+      <input id="hidden" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type here">
+    </div>
+    <p class="hint tv-small"><span class="tv-kbd">Tab</span> or <span class="tv-kbd">Esc</span> restarts · <span class="tv-kbd">Ctrl</span>+<span class="tv-kbd">Backspace</span> clears a word</p>
+
+    <section class="tv-card tv-card--pad result" id="result">
+      <div class="bigs" id="bigs"></div>
+      <svg class="chart" id="chart" viewBox="0 0 600 160" preserveAspectRatio="none" aria-label="Speed during the test"></svg>
+      <div class="tv-row" style="margin-top:10px"><button class="tv-btn tv-btn--primary" type="button" id="again">Again</button><span class="tv-small" id="tip"></span></div>
+    </section>
+
+    <section class="tv-card tv-card--pad" style="margin-top:16px">
+      <div class="tv-card__head"><h2>Your tests</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearHist">Clear</button></div>
+      <div class="tv-kpis" id="kpis" style="margin-bottom:12px"></div>
+      <div class="tv-table-wrap"><table class="tv-table hist"><thead><tr><th>When</th><th>Test</th><th>WPM</th><th>Accuracy</th><th>Raw</th></tr></thead><tbody id="hist"></tbody></table></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+Grocery lists sorted by aisle | Shopping lists | that sort themselves. | Type what you need and TropShop puts it in the right aisle, in the order of your shop. Tick things off as you go. Your usual items are one tap away. | Grocery shopping list that sorts items by aisle automatically, with quantities, several lists, favourites and sharing as text.
+===STYLE===
+    .lists { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 14px; }
+    .add { display: flex; gap: 8px; }
+    .add .tv-input { flex: 1; height: 54px; font-size: 18px; }
+    .usual { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .usual .tv-chip { font-size: 13px; }
+    .aisle { margin-top: 16px; }
+    .aisle h3 { margin: 0 0 6px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tv-text-3); display: flex; gap: 8px; align-items: center; }
+    .items { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+    .it { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-surface); }
+    .it .box { width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--tv-line-strong); background: none; cursor: pointer; display: grid; place-items: center; color: transparent; font-size: 15px; flex: none; }
+    .it.done .box { background: var(--tv-accent); border-color: var(--tv-accent); color: var(--tv-bg); }
+    .it .name { flex: 1; font-size: 16px; overflow-wrap: anywhere; cursor: pointer; }
+    .it .qty { font: 700 13px var(--tv-mono); color: var(--tv-accent); margin-right: 6px; }
+    .it.done .name { text-decoration: line-through; color: var(--tv-text-3); }
+    .it .tv-select { width: auto; height: 32px; font-size: 12.5px; padding: 0 26px 0 8px; }
+    .cart { opacity: 0.75; }
+    .order { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+    .order li { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 10px; background: var(--tv-surface); border: 1px solid var(--tv-line); font-size: 14px; }
+    .order li span { flex: 1; }
+===BODY===
+    <div class="lists" id="lists"></div>
+    <section class="tv-card tv-card--pad">
+      <form class="add" id="addForm" autocomplete="off"><input class="tv-input" id="addIn" placeholder="Add: 2 milk, bananas, 500g mince…" aria-label="Add an item"><button class="tv-btn tv-btn--primary tv-btn--lg" type="submit">Add</button></form>
+      <div class="usual" id="usual"></div>
+      <div id="aisles"></div>
+      <div class="tv-empty" id="empty"><strong>Your list is empty</strong><span>Add things above. You can paste a whole list too, one item per line.</span></div>
+      <div class="tv-row" style="margin-top:16px"><button class="tv-btn tv-btn--sm" type="button" id="share">Copy as text</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearDone">Clear ticked items</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearAll">Empty list</button></div>
+    </section>
+    <details class="tv-card tv-card--pad" style="margin-top:16px">
+      <summary style="cursor:pointer;font-weight:700">Aisle order of your shop</summary>
+      <p class="tv-small">Put the aisles in the order you walk through your supermarket.</p>
+      <ul class="order" id="order"></ul>
+    </details>
+===SCRIPT===
+  const AISLES = { veg: "🥦 Fruit & veg", bread: "🥖 Bread & bakery", dairy: "🧀 Dairy & eggs", meat: "🥩 Meat & fish", veggie: "🌱 Vegetarian", pantry: "🍝 Pasta, rice & tins", world: "🌶️ Spices & world food", breakfast: "🥣 Breakfast & spreads", snacks: "🍫 Snacks & sweets", drinks: "🥤 Drinks", frozen: "🧊 Frozen", care: "🧴 Personal care", home: "🧽 Household", baby: "🍼 Baby", pets: "🐾 Pets", other: "📦 Other" };
+  const WORDS = {
+    veg: "apple apples banana bananas pear orange oranges lemon lime grape grapes berries strawberries blueberries raspberries melon watermelon mango pineapple kiwi avocado tomato tomatoes cucumber lettuce salad spinach kale carrot carrots onion onions garlic potato potatoes sweet pepper peppers paprika zucchini courgette broccoli cauliflower cabbage leek mushroom mushrooms ginger herbs basil parsley coriander mint celery corn beans peas fruit veg vegetables appel appels banaan bananen peer sinaasappel citroen druiven aardbeien tomaat tomaten komkommer sla spinazie wortel wortels ui uien knoflook aardappel aardappelen aardappels paprika courgette broccoli bloemkool kool prei champignons gember peterselie groente fruit avocado mango",
+    bread: "bread loaf baguette rolls buns croissant croissants bagel bagels wraps tortilla tortillas pita naan cake muffins brood stokbrood broodjes beschuit krentenbollen",
+    dairy: "milk cheese butter yoghurt yogurt cream eggs egg quark skyr cottage feta mozzarella parmesan cheddar margarine kefir melk kaas boter roomboter yoghurt vla room eieren ei karnemelk kwark slagroom",
+    meat: "chicken beef pork mince minced steak bacon ham sausage sausages salami turkey lamb fish salmon tuna shrimp prawns cod kip kipfilet gehakt rundvlees varkensvlees spek ham worst rookworst vis zalm tonijn garnalen kabeljauw",
+    veggie: "tofu tempeh falafel seitan hummus vegetarian vegan beyond vegetarische",
+    pantry: "pasta spaghetti penne macaroni noodles rice couscous quinoa flour sugar salt oil olive vinegar tin tins canned soup stock bouillon lentils chickpeas sauce ketchup mayo mayonnaise mustard pesto rijst meel bloem suiker zout olie azijn soep bouillonblokjes linzen kikkererwten saus mosterd pindakaas",
+    world: "spices pepper cumin curry paprikapoeder soy sauce sriracha coconut salsa kruiden kerrie sojasaus sambal ketjap",
+    breakfast: "cereal muesli granola oats oatmeal porridge jam honey peanut nutella chocolate spread hagelslag ontbijtkoek havermout cornflakes muesli honing jam",
+    snacks: "chips crisps chocolate cookies biscuits candy sweets nuts popcorn crackers koekjes snoep drop nootjes chips chocola stroopwafels",
+    drinks: "water juice coffee tea beer wine soda cola lemonade sparkling sap koffie thee bier wijn frisdrank limonade spa",
+    frozen: "frozen ice icecream pizza fries ijs diepvries patat friet pizza's",
+    care: "shampoo conditioner soap toothpaste toothbrush deodorant razor razors tissues plasters sunscreen lotion zeep tandpasta tandenborstel deo scheermesjes",
+    home: "detergent dishwasher tablets washing liquid sponge sponges bin bags trash toilet paper kitchen roll foil cling batteries bulbs afwasmiddel wasmiddel vaatwastabletten sponsjes vuilniszakken wc-papier toiletpapier keukenrol folie batterijen",
+    baby: "nappies diapers wipes formula babyfood luiers billendoekjes",
+    pets: "cat dog food litter kattenvoer hondenvoer kattenbak",
+  };
+  const KEYW = {};
+  Object.entries(WORDS).forEach(([a, w]) => w.split(" ").forEach((x) => { if (!KEYW[x]) KEYW[x] = a; }));
+  let state = TV.load(KEY, null);
+  if (!state || !Array.isArray(state.lists) || !state.lists.length) state = { lists: [{ id: uid(), name: "Groceries", items: [] }], cur: null, learned: {}, counts: {}, order: Object.keys(AISLES) };
+  if (!state.lists.find((l) => l.id === state.cur)) state.cur = state.lists[0].id;
+  state.order = (state.order || []).filter((k) => AISLES[k]);
+  Object.keys(AISLES).forEach((k) => { if (!state.order.includes(k)) state.order.push(k); });
+  state.learned = state.learned || {}; state.counts = state.counts || {};
+  const save = () => TV.save(KEY, state);
+  const L = () => state.lists.find((l) => l.id === state.cur);
+  const norm = (s) => s.toLowerCase().trim().replace(/\s+/g, " ");
+
+  function guess(name) {
+    const n = norm(name);
+    if (state.learned[n]) return state.learned[n];
+    const PHRASES = { "peanut butter": "breakfast", "toilet paper": "home", "kitchen roll": "home", "ice cream": "frozen", "sweet potato": "veg", "sweet potatoes": "veg", "soy sauce": "world", "olive oil": "pantry", "orange juice": "drinks", "apple juice": "drinks", "cat food": "pets", "dog food": "pets", "chocolate milk": "dairy", "cream cheese": "dairy", "sour cream": "dairy", "frozen pizza": "frozen", "fish fingers": "frozen", "coconut milk": "world", "spring onion": "veg", "spring onions": "veg", "bin bags": "home", "washing up liquid": "home" };
+    for (const [ph, a] of Object.entries(PHRASES)) if (n.includes(ph)) return a;
+    const words = n.split(/[\s,/-]+/);
+    for (let i = words.length - 1; i >= 0; i--) { const w = words[i]; if (KEYW[w]) return KEYW[w]; if (w.endsWith("s") && KEYW[w.slice(0, -1)]) return KEYW[w.slice(0, -1)]; if (w.endsWith("en") && KEYW[w.slice(0, -2)]) return KEYW[w.slice(0, -2)]; }
+    for (const [k, a] of Object.entries(KEYW)) if (k.length > 4 && n.includes(k)) return a;
+    return "other";
+  }
+  // "2 milk", "milk x2", "2x milk", "500g mince", "1.5 kg potatoes"
+  function parse(raw) {
+    let s = raw.trim().replace(/^[-*•]\s*/, "").replace(/^\[[ x]\]\s*/i, "");
+    let qty = "";
+    let m = s.match(/^(\d+(?:[.,]\d+)?\s*(?:x|×|kg|g|gr|l|ml|cl|pcs|st|stuks?|pack|packs|zakken?|bags?|bottles?|flessen?|cans?|blikken?)?)\s+(.+)$/i);
+    if (m) { qty = m[1].replace(/\s+/g, ""); s = m[2]; }
+    else if ((m = s.match(/^(.+?)\s*(?:x|×)\s*(\d+)$/i))) { s = m[1]; qty = m[2] + "x"; }
+    qty = qty.replace(/^(\d+(?:[.,]\d+)?)x?$/i, (a, n) => (n === "1" ? "" : n + "×"));
+    return { name: s.trim().slice(0, 60), qty };
+  }
+  function add(raw) {
+    const lines = raw.split(/\n|;/).map((x) => x.trim()).filter(Boolean);
+    lines.forEach((line) => {
+      const { name, qty } = parse(line);
+      if (!name) return;
+      const ex = L().items.find((i) => norm(i.name) === norm(name) && !i.done);
+      if (ex) { if (qty) ex.qty = qty; return; }
+      L().items.push({ id: uid(), name: name[0].toUpperCase() + name.slice(1), qty, aisle: guess(name), done: false, t: Date.now() });
+      state.counts[norm(name)] = (state.counts[norm(name)] || 0) + 1;
+    });
+    save(); render();
+  }
+  function render() {
+    $("lists").innerHTML = state.lists.map((l) => `<button type="button" class="tv-chip" data-list="${l.id}" aria-pressed="${l.id === state.cur}">${esc(l.name)} <b style="opacity:.6">${l.items.filter((i) => !i.done).length}</b></button>`).join("") + `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="newList">＋ List</button>${state.lists.length > 1 ? `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="renList">Rename</button><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="delList">Delete list</button>` : `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="renList">Rename</button>`}`;
+    const items = L().items;
+    const open = items.filter((i) => !i.done), done = items.filter((i) => i.done);
+    const row = (i) => `<li class="it ${i.done ? "done" : ""}" data-id="${i.id}"><button type="button" class="box" data-act="tick" aria-label="${i.done ? "Untick" : "Tick"} ${esc(i.name)}">✓</button><span class="name" data-act="tick">${i.qty ? `<span class="qty">${esc(i.qty)}</span>` : ""}${esc(i.name)}</span>${i.done ? "" : `<select class="tv-select" data-act="aisle" aria-label="Aisle">${state.order.map((k) => `<option value="${k}" ${k === i.aisle ? "selected" : ""}>${AISLES[k]}</option>`).join("")}</select>`}<button class="tv-icon-btn tv-icon-btn--danger" type="button" data-act="del" aria-label="Remove">✕</button></li>`;
+    let html = state.order.map((k) => { const its = open.filter((i) => i.aisle === k); return its.length ? `<div class="aisle"><h3>${AISLES[k]} <span>${its.length}</span></h3><ul class="items">${its.map(row).join("")}</ul></div>` : ""; }).join("");
+    if (done.length) html += `<div class="aisle cart"><h3>🛒 In the cart <span>${done.length}</span></h3><ul class="items">${done.map(row).join("")}</ul></div>`;
+    $("aisles").innerHTML = html;
+    $("empty").hidden = items.length > 0;
+    const have = new Set(open.map((i) => norm(i.name)));
+    const usual = Object.entries(state.counts).filter(([n, c]) => c >= 2 && !have.has(n)).sort((a, b) => b[1] - a[1]).slice(0, 12);
+    $("usual").innerHTML = usual.length ? `<span class="tv-small" style="align-self:center">Usual:</span>` + usual.map(([n]) => `<button type="button" class="tv-chip" data-usual="${esc(n)}">＋ ${esc(n)}</button>`).join("") : "";
+    $("order").innerHTML = state.order.map((k, idx) => `<li data-k="${k}"><span>${AISLES[k]}</span><button class="tv-icon-btn" type="button" data-mv="-1" ${idx === 0 ? "disabled" : ""} aria-label="Up">↑</button><button class="tv-icon-btn" type="button" data-mv="1" ${idx === state.order.length - 1 ? "disabled" : ""} aria-label="Down">↓</button></li>`).join("");
+  }
+  $("addForm").addEventListener("submit", (e) => { e.preventDefault(); const v = $("addIn").value; if (!v.trim()) return; add(v); $("addIn").value = ""; $("addIn").focus(); });
+  $("addIn").addEventListener("paste", (e) => { const t = (e.clipboardData || window.clipboardData).getData("text"); if (t.includes("\n")) { e.preventDefault(); add(t); TV.toast("Added your list"); } });
+  $("usual").addEventListener("click", (e) => { const b = e.target.closest("[data-usual]"); if (b) add(b.dataset.usual); });
+  $("aisles").addEventListener("click", (e) => {
+    const el = e.target.closest("[data-act]");
+    if (!el || el.tagName === "SELECT") return;
+    const it = L().items.find((i) => i.id === el.closest("[data-id]").dataset.id);
+    if (el.dataset.act === "tick") { it.done = !it.done; if (navigator.vibrate) navigator.vibrate(15); }
+    if (el.dataset.act === "del") L().items = L().items.filter((i) => i !== it);
+    save(); render();
+  });
+  $("aisles").addEventListener("change", (e) => {
+    if (e.target.dataset.act !== "aisle") return;
+    const it = L().items.find((i) => i.id === e.target.closest("[data-id]").dataset.id);
+    it.aisle = e.target.value;
+    state.learned[norm(it.name)] = it.aisle; // remember for next time
+    save(); render();
+  });
+  $("lists").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-list]");
+    if (b) { state.cur = b.dataset.list; save(); render(); return; }
+    if (e.target.closest("#newList")) { const n = (prompt("Name of the new list:", "Weekend") || "").trim(); if (n) { const l = { id: uid(), name: n.slice(0, 30), items: [] }; state.lists.push(l); state.cur = l.id; save(); render(); } }
+    if (e.target.closest("#renList")) { const n = (prompt("New name:", L().name) || "").trim(); if (n) { L().name = n.slice(0, 30); save(); render(); } }
+    if (e.target.closest("#delList")) { if (confirm(`Delete the list “${L().name}”?`)) { state.lists = state.lists.filter((l) => l !== L()); state.cur = state.lists[0].id; save(); render(); } }
+  });
+  $("order").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-mv]");
+    if (!b) return;
+    const k = b.closest("[data-k]").dataset.k, i = state.order.indexOf(k), j = i + +b.dataset.mv;
+    [state.order[i], state.order[j]] = [state.order[j], state.order[i]];
+    save(); render();
+  });
+  $("share").addEventListener("click", async () => {
+    const open = L().items.filter((i) => !i.done);
+    if (!open.length) return TV.toast("Nothing to share");
+    const txt = `${L().name}\n` + state.order.map((k) => { const its = open.filter((i) => i.aisle === k); return its.length ? `\n${AISLES[k]}\n` + its.map((i) => `☐ ${i.qty ? i.qty + " " : ""}${i.name}`).join("\n") : ""; }).join("");
+    try { await navigator.clipboard.writeText(txt.trim()); TV.toast("Copied. Paste it in WhatsApp or anywhere"); } catch (err) { TV.toast("Couldn't copy here"); }
+  });
+  $("clearDone").addEventListener("click", () => { L().items = L().items.filter((i) => !i.done); save(); render(); });
+  $("clearAll").addEventListener("click", () => { if (L().items.length && confirm("Remove everything from this list?")) { L().items = []; save(); render(); } });
+  window.TropShop = { parse, guess };
+  render();

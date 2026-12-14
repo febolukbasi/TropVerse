@@ -815,6 +815,9 @@
 .tv-drop {
   display: grid;
   place-items: center;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   gap: 8px;
   padding: var(--tv-s6) var(--tv-s5);
   border: 2px dashed var(--tv-line-bold);
@@ -1321,3 +1324,6 @@
     transition: none !important;
   }
 }
+
+.tv-switcher__fav { color: var(--tv-warn); font-size: 0.9em; }
+.tv-drop > * { max-width: 100%; }

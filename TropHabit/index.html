@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropHabit · Habits, streaks and a year heatmap</title>
+  <meta name="description" content="Track daily habits with streaks, weekly goals and a heatmap. Everything stays in your browser.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .habits { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 1fr)); }
+    .habit { display: flex; flex-direction: column; gap: 14px; }
+    .habit__top { display: flex; align-items: center; gap: 12px; }
+    .habit__emo { width: 48px; height: 48px; flex: none; display: grid; place-items: center; border-radius: 14px; background: var(--tv-accent-soft); font-size: 24px; }
+    .habit__name { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+    .habit__name b { font-size: 18px; font-weight: 800; overflow-wrap: anywhere; }
+    .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+    .day { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 0; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text-2); cursor: pointer; font: inherit; }
+    .day span { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; }
+    .day b { font-size: 16px; color: var(--tv-text); }
+    .day:hover { border-color: var(--tv-accent); }
+    .day.today { border-color: var(--tv-accent); box-shadow: inset 0 0 0 1px var(--tv-accent); }
+    .day.on { background: var(--tv-accent); border-color: var(--tv-accent); color: var(--tv-bg); }
+    .day.on b { color: var(--tv-bg); }
+    .heat { display: grid; grid-template-rows: repeat(7, 11px); grid-auto-flow: column; grid-auto-columns: 11px; gap: 3px; overflow-x: auto; padding-bottom: 2px; }
+    .heat i { border-radius: 3px; background: var(--tv-hover); }
+    .heat i.on { background: var(--tv-accent); }
+    .emoji-pick { display: flex; flex-wrap: wrap; gap: 6px; }
+    .emoji-pick button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-raised); font-size: 20px; cursor: pointer; }
+    .emoji-pick button[aria-pressed="true"] { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="trophabit"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Hb</span><span class="tv-eyebrow">Organise</span></div>
+      <h1 class="tv-h1">Small habits, <span class="tv-accent">every single day.</span></h1>
+      <p class="tv-lead">Tick off what you did today. TropHabit keeps your streaks, your weekly goal and a heatmap of the last months.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-kpis" id="kpis"></div>
+    <div class="tv-split" style="margin-top: 16px">
+      <aside class="tv-stack">
+        <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
+          <div class="tv-card__head"><h2>New habit</h2></div>
+          <label class="tv-field"><span class="tv-label">Habit</span><input class="tv-input" name="hname" required maxlength="60" placeholder="e.g. 15 min Mandarin"></label>
+          <label class="tv-field"><span class="tv-label">Goal</span>
+            <select class="tv-select" name="hgoal"><option value="7">Every day</option><option value="6">6 days a week</option><option value="5">5 days a week</option><option value="4">4 days a week</option><option value="3">3 days a week</option><option value="2">2 days a week</option><option value="1">Once a week</option></select></label>
+          <div class="tv-field"><span class="tv-label">Icon</span><div class="emoji-pick" id="emo"></div></div>
+          <button class="tv-btn tv-btn--primary" type="submit">Add habit</button>
+        </form>
+        <section class="tv-card tv-card--pad tv-stack" style="gap: 12px">
+          <div class="tv-card__head" style="margin: 0"><h2>Files</h2></div>
+          <div class="tv-row">
+            <button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button>
+            <label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label>
+          </div>
+        </section>
+      </aside>
+      <section>
+        <div class="habits" id="list"></div>
+        <div class="tv-empty" id="empty"><strong>No habits yet</strong><span>Start with one small thing you want to do every day.</span></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

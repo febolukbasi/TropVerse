@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropBreathe · Guided breathing to calm down</title>
+  <meta name="description" content="Guided breathing exercises: box breathing, 4-7-8, coherent breathing and more, with an animated guide, sound and a daily log.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .stage { display: grid; place-items: center; gap: 22px; padding: 28px 16px 34px; }
+    .ring { width: min(100%, 340px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; position: relative; }
+    .ring::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px dashed var(--tv-line-strong); }
+    .ball { position: absolute; inset: 0; border-radius: 50%; transform: scale(0.5); background: radial-gradient(circle at 35% 30%, color-mix(in srgb, var(--tv-accent) 75%, #fff), var(--tv-accent) 55%, color-mix(in srgb, var(--tv-accent) 60%, #000)); box-shadow: 0 0 80px -10px var(--tv-accent); opacity: 0.9; will-change: transform; }
+    .label { position: relative; text-align: center; color: #0b1512; }
+    .label b { display: block; font-size: 26px; font-weight: 800; }
+    .label span { font: 700 40px var(--tv-mono); font-variant-numeric: tabular-nums; }
+    :root[data-theme="light"] .label { color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,.25); }
+    .controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .patterns { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); }
+    .pat { text-align: left; padding: 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); color: var(--tv-text); cursor: pointer; font: inherit; }
+    .pat b { display: block; font-size: 15.5px; }
+    .pat code { font: 600 13px var(--tv-mono); color: var(--tv-accent); }
+    .pat span { display: block; font-size: 13px; color: var(--tv-text-2); margin-top: 4px; line-height: 1.4; }
+    .pat[aria-pressed="true"] { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
+    .custom { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-top: 12px; }
+    .custom .tv-field { width: 96px; }
+    .progress-line { width: min(100%, 420px); }
+    h2.sec { margin: 30px 0 12px; font-size: 20px; font-weight: 800; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropbreathe"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Br</span><span class="tv-eyebrow">Health</span></div>
+      <h1 class="tv-h1">Slow down. <span class="tv-accent">Just breathe.</span></h1>
+      <p class="tv-lead">Follow the circle: in as it grows, out as it shrinks. A few minutes of slow breathing calms your body down before sleep, an exam or a hard conversation.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-card tv-card--pad">
+      <div class="stage idle" id="stage">
+        <div class="ring"><div class="ball" id="ball"></div><div class="label" id="label"><b id="phase">Ready?</b><span id="count"></span></div></div>
+        <div class="progress-line"><div class="tv-progress" id="prog" style="--p:0%"><i></i></div><p class="tv-small" style="text-align:center;margin:6px 0 0" id="left"></p></div>
+        <div class="controls">
+          <button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="startBtn">Start <span class="tv-kbd">Space</span></button>
+          <select class="tv-select" id="mins" aria-label="Session length" style="width:auto"><option value="1">1 minute</option><option value="3" selected>3 minutes</option><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="0">Until I stop</option></select>
+          <label class="tv-check"><input type="checkbox" id="sound"> Soft sound</label>
+          <label class="tv-check"><input type="checkbox" id="vibe"> Vibrate</label>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="sec">Pick a pattern</h2>
+    <div class="patterns" id="patterns"></div>
+    <div class="custom">
+      <label class="tv-field"><span class="tv-label">In</span><input class="tv-input" type="number" min="1" max="20" step="0.5" id="c0" value="4"></label>
+      <label class="tv-field"><span class="tv-label">Hold</span><input class="tv-input" type="number" min="0" max="20" step="0.5" id="c1" value="2"></label>
+      <label class="tv-field"><span class="tv-label">Out</span><input class="tv-input" type="number" min="1" max="20" step="0.5" id="c2" value="6"></label>
+      <label class="tv-field"><span class="tv-label">Hold</span><input class="tv-input" type="number" min="0" max="20" step="0.5" id="c3" value="0"></label>
+      <button class="tv-btn" type="button" id="useCustom">Use my own</button>
+    </div>
+
+    <h2 class="sec">Your practice</h2>
+    <div class="tv-kpis" id="kpis"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

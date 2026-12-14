@@ -31,35 +31,66 @@
   /* ---- The TropVerse -------------------------------------------------- */
   // path: the folder name ("" = the home page). color: the accent, a light
   // and fairly saturated colour; it is darkened automatically in light mode.
-  var CATEGORIES = ["Learn", "Money", "Travel", "Design", "Files & text", "Everyday"];
+  var CATEGORIES = ["Learn", "Skills", "Organise", "Money", "Health", "Travel", "Design", "Files & text", "Everyday"];
   var SITES = [
     { id: "trophub", name: "TropVerse", path: "", icon: "TV", color: "#c9d3cf", cat: "", desc: "Home of every Trop site" },
 
     { id: "tropyglot", name: "Tropyglot", path: "Tropyglot", icon: "Ty", color: "#86cf6e", cat: "Learn", desc: "Learn languages from YouTube videos" },
     { id: "tropcode", name: "TropCode", path: "TropCode", icon: "</>", color: "#5bb5a2", cat: "Learn", desc: "Learn to code with tiny games" },
-    { id: "tropcards", name: "TropCards", path: "TropCards", icon: "Fc", color: "#b8a4ff", cat: "Learn", desc: "Flashcards for any language or topic", isNew: true },
+    { id: "tropcards", name: "TropCards", path: "TropCards", icon: "Fc", color: "#b8a4ff", cat: "Learn", desc: "Flashcards for any language or topic" },
 
     { id: "trally", name: "Trally", path: "Trally", icon: "Tl", color: "#e5c55a", cat: "Money", desc: "Price lists you can export as PDF" },
     { id: "tropsplit", name: "TropSplit", path: "TropSplit", icon: "Sp", color: "#5cc0e0", cat: "Money", desc: "Split group costs, settle up fast" },
-    { id: "tropsubs", name: "TropSubs", path: "TropSubs", icon: "Su", color: "#79d8a8", cat: "Money", desc: "Track subscriptions and renewals", isNew: true },
-    { id: "tropsave", name: "TropSave", path: "TropSave", icon: "Sv", color: "#b6da6c", cat: "Money", desc: "Savings goals with a weekly plan", isNew: true },
+    { id: "tropsubs", name: "TropSubs", path: "TropSubs", icon: "Su", color: "#79d8a8", cat: "Money", desc: "Track subscriptions and renewals" },
+    { id: "tropsave", name: "TropSave", path: "TropSave", icon: "Sv", color: "#b6da6c", cat: "Money", desc: "Savings goals with a weekly plan" },
 
     { id: "traveltropia", name: "TravelTropia", path: "TravelTropia", icon: "Tv", color: "#f0a060", cat: "Travel", desc: "Plan trips with budget and itinerary" },
-    { id: "troppack", name: "TropPack", path: "TropPack", icon: "Pk", color: "#d8d579", cat: "Travel", desc: "Packing lists that write themselves", isNew: true },
-    { id: "tropzone", name: "TropZone", path: "TropZone", icon: "Tz", color: "#6ad1dc", cat: "Travel", desc: "Time zones and meeting planner", isNew: true },
+    { id: "troppack", name: "TropPack", path: "TropPack", icon: "Pk", color: "#d8d579", cat: "Travel", desc: "Packing lists that write themselves" },
+    { id: "tropzone", name: "TropZone", path: "TropZone", icon: "Tz", color: "#6ad1dc", cat: "Travel", desc: "Time zones and meeting planner" },
 
     { id: "troppalette", name: "TropPalette", path: "TropPalette", icon: "Pa", color: "#c194f0", cat: "Design", desc: "Palettes, image colours, contrast" },
     { id: "tralue", name: "Tralue", path: "Tralue", icon: "px", color: "#959cf6", cat: "Design", desc: "Convert px, em, rem, vw and more" },
-    { id: "troppix", name: "TropPix", path: "TropPix", icon: "Im", color: "#e694e6", cat: "Design", desc: "Resize, crop and compress images", isNew: true },
-    { id: "tropqr", name: "TropQR", path: "TropQR", icon: "QR", color: "#97adf7", cat: "Design", desc: "QR codes for links, Wi-Fi and contacts", isNew: true },
+    { id: "troppix", name: "TropPix", path: "TropPix", icon: "Im", color: "#e694e6", cat: "Design", desc: "Resize, crop and compress images" },
+    { id: "tropqr", name: "TropQR", path: "TropQR", icon: "QR", color: "#97adf7", cat: "Design", desc: "QR codes for links, Wi-Fi and contacts" },
 
     { id: "filetrop", name: "FileTrop", path: "FileTrop", icon: "Fi", color: "#6fa3f2", cat: "Files & text", desc: "Convert audio, video and images" },
-    { id: "troppdf", name: "TropPDF", path: "TropPDF", icon: "PD", color: "#ed7a6e", cat: "Files & text", desc: "Merge, split and make PDFs", isNew: true },
-    { id: "troptext", name: "TropText", path: "TropText", icon: "Tx", color: "#a6bbc9", cat: "Files & text", desc: "Count, clean, convert and compare text", isNew: true },
+    { id: "troppdf", name: "TropPDF", path: "TropPDF", icon: "PD", color: "#ed7a6e", cat: "Files & text", desc: "Merge, split and make PDFs" },
+    { id: "troptext", name: "TropText", path: "TropText", icon: "Tx", color: "#a6bbc9", cat: "Files & text", desc: "Count, clean, convert and compare text" },
 
     { id: "tropfit", name: "TropFit", path: "TropFit", icon: "Ft", color: "#f2879b", cat: "Everyday", desc: "Outfits from your own closet" },
-    { id: "tropfocus", name: "TropFocus", path: "TropFocus", icon: "Fo", color: "#f089c0", cat: "Everyday", desc: "Focus timer, tasks and streaks", isNew: true },
-    { id: "tropchef", name: "TropChef", path: "TropChef", icon: "Ch", color: "#efbf6c", cat: "Everyday", desc: "Scale recipes, convert units, shop", isNew: true }
+    { id: "tropfocus", name: "TropFocus", path: "TropFocus", icon: "Fo", color: "#f089c0", cat: "Everyday", desc: "Focus timer, tasks and streaks" },
+    { id: "tropchef", name: "TropChef", path: "TropChef", icon: "Ch", color: "#efbf6c", cat: "Everyday", desc: "Scale recipes, convert units, shop" },
+
+    { id: "tropgrade", name: "TropGrade", path: "TropGrade", icon: "Gr", color: "#ffb38a", cat: "Learn", desc: "Grade averages and what you need", isNew: true },
+    { id: "troptones", name: "TropTones", path: "TropTones", icon: "Tn", color: "#ff6f91", cat: "Learn", desc: "Hear and learn the Mandarin tones", isNew: true },
+    { id: "tropexam", name: "TropExam", path: "TropExam", icon: "Ex", color: "#ffcf70", cat: "Learn", desc: "Exam dates and a study plan", isNew: true },
+    { id: "tropbooks", name: "TropBooks", path: "TropBooks", icon: "Bk", color: "#e0a878", cat: "Learn", desc: "Reading list and yearly goal", isNew: true },
+    { id: "troptype", name: "TropType", path: "TropType", icon: "Kb", color: "#64d2ff", cat: "Skills", desc: "Typing speed test and practice", isNew: true },
+    { id: "tropmath", name: "TropMath", path: "TropMath", icon: "Mx", color: "#ff9f9f", cat: "Skills", desc: "Mental maths trainer", isNew: true },
+    { id: "tropgeo", name: "TropGeo", path: "TropGeo", icon: "Geo", color: "#5fd3a5", cat: "Skills", desc: "Get better at GeoGuessr", isNew: true },
+    { id: "tropchess", name: "TropChess", path: "TropChess", icon: "Cs", color: "#d9c7a0", cat: "Skills", desc: "Get better at chess", isNew: true },
+    { id: "tropread", name: "TropRead", path: "TropRead", icon: "Sr", color: "#7ab8ff", cat: "Skills", desc: "Speed reading trainer", isNew: true },
+    { id: "tropmemo", name: "TropMemo", path: "TropMemo", icon: "Me", color: "#c3a6ff", cat: "Skills", desc: "Memory training games", isNew: true },
+    { id: "trophabit", name: "TropHabit", path: "TropHabit", icon: "Hb", color: "#ff8f70", cat: "Organise", desc: "Habits, streaks and a heatmap", isNew: true },
+    { id: "troptodo", name: "TropTodo", path: "TropTodo", icon: "Td", color: "#8fb4ff", cat: "Organise", desc: "To-dos with dates and priorities", isNew: true },
+    { id: "tropnotes", name: "TropNotes", path: "TropNotes", icon: "Nt", color: "#ffd479", cat: "Organise", desc: "Quick notes with Markdown", isNew: true },
+    { id: "tropcount", name: "TropCount", path: "TropCount", icon: "Cd", color: "#ff7eb6", cat: "Organise", desc: "Countdowns, birthdays and date maths", isNew: true },
+    { id: "tropshop", name: "TropShop", path: "TropShop", icon: "Sh", color: "#9be36b", cat: "Organise", desc: "Grocery lists sorted by aisle", isNew: true },
+    { id: "tropsnip", name: "TropSnip", path: "TropSnip", icon: "Sn", color: "#c8d68a", cat: "Organise", desc: "Text snippets ready to copy", isNew: true },
+    { id: "tropbudget", name: "TropBudget", path: "TropBudget", icon: "Bg", color: "#6fdc9c", cat: "Money", desc: "Monthly budget and spending", isNew: true },
+    { id: "troploan", name: "TropLoan", path: "TropLoan", icon: "Ln", color: "#9fe07a", cat: "Money", desc: "Loans, interest and percentages", isNew: true },
+    { id: "tropprice", name: "TropPrice", path: "TropPrice", icon: "%", color: "#7fdc8a", cat: "Money", desc: "Unit prices, discounts, VAT and tips", isNew: true },
+    { id: "tropsleep", name: "TropSleep", path: "TropSleep", icon: "Zz", color: "#8e9cff", cat: "Health", desc: "Best times to sleep and wake", isNew: true },
+    { id: "tropbreathe", name: "TropBreathe", path: "TropBreathe", icon: "Br", color: "#7fe3d0", cat: "Health", desc: "Guided breathing to calm down", isNew: true },
+    { id: "tropjournal", name: "TropJournal", path: "TropJournal", icon: "Jr", color: "#f7a8c8", cat: "Health", desc: "A daily journal with moods", isNew: true },
+    { id: "tropgym", name: "TropGym", path: "TropGym", icon: "Gy", color: "#ff8a5c", cat: "Health", desc: "Workout log and personal records", isNew: true },
+    { id: "tropunits", name: "TropUnits", path: "TropUnits", icon: "Un", color: "#b0c7d6", cat: "Everyday", desc: "Convert any unit", isNew: true },
+    { id: "troppass", name: "TropPass", path: "TropPass", icon: "Pw", color: "#e8e070", cat: "Everyday", desc: "Strong passwords and passphrases", isNew: true },
+    { id: "troppick", name: "TropPick", path: "TropPick", icon: "Rd", color: "#ffc35c", cat: "Everyday", desc: "Coin, dice, wheel and team maker", isNew: true },
+    { id: "troptimer", name: "TropTimer", path: "TropTimer", icon: "Ti", color: "#5fd0e0", cat: "Everyday", desc: "Stopwatch, timers and intervals", isNew: true },
+    { id: "tropcalc", name: "TropCalc", path: "TropCalc", icon: "Ca", color: "#a9b8ff", cat: "Everyday", desc: "Calculator with history", isNew: true },
+    { id: "tropdecide", name: "TropDecide", path: "TropDecide", icon: "Dc", color: "#f59ad1", cat: "Everyday", desc: "Weigh options and decide", isNew: true },
+    { id: "tropdev", name: "TropDev", path: "TropDev", icon: "{}", color: "#8fd3c0", cat: "Files & text", desc: "JSON, regex, Base64 and more", isNew: true }
   ];
 
   var KEY_ACTIVITY = "tropverse.activity";
@@ -101,6 +132,30 @@
       return fallback;
     }
   }
+  /* Favourites and your own collections (shared by the home page and the switcher) */
+  var KEY_FAVS = "tropverse.favs";
+  var KEY_COLS = "tropverse.collections";
+  function getFavs() {
+    var f = read(KEY_FAVS, []);
+    return Array.isArray(f) ? f.filter(function (id) { return typeof id === "string" && find(id); }) : [];
+  }
+  function setFavs(list) { write(KEY_FAVS, list); }
+  function toggleFav(id) {
+    var f = getFavs();
+    var i = f.indexOf(id);
+    if (i >= 0) f.splice(i, 1);
+    else f.push(id);
+    setFavs(f);
+    return i < 0;
+  }
+  function getCollections() {
+    var c = read(KEY_COLS, []);
+    if (!Array.isArray(c)) return [];
+    return c.filter(function (x) { return x && x.id && x.name && Array.isArray(x.sites); }).map(function (x) {
+      return { id: String(x.id), name: String(x.name).slice(0, 40), emoji: String(x.emoji || "📁").slice(0, 4), sites: x.sites.filter(function (id) { return typeof id === "string" && find(id); }) };
+    });
+  }
+  function saveCollections(list) { write(KEY_COLS, list); }
   function write(key, value) {
     try {
       localStorage.setItem(key, JSON.stringify(value));
@@ -277,13 +332,21 @@
     bar.className = "tv-bar";
     bar.setAttribute("data-tropverse", "bar");
 
-    var items = SITES.slice(1)
+    var favs = getFavs();
+    var ordered = SITES.slice(1).sort(function (a, b) {
+      var fa = favs.indexOf(a.id), fb = favs.indexOf(b.id);
+      if (fa < 0 && fb < 0) return 0;
+      if (fa < 0) return 1;
+      if (fb < 0) return -1;
+      return fa - fb;
+    });
+    var items = ordered
       .map(function (s) {
         return (
           '<a class="tv-switcher__item" href="' + siteUrl(s) + '" data-q="' + esc((s.name + " " + s.desc + " " + s.cat).toLowerCase()) + '"' +
           (mine && s.id === mine.id ? ' aria-current="page"' : "") + ">" +
           '<span class="tv-switcher__icon" aria-hidden="true" style="--c:' + esc(s.color) + '">' + esc(s.icon) + "</span>" +
-          '<span class="tv-switcher__text"><span class="tv-switcher__name">' + esc(s.name) +
+          '<span class="tv-switcher__text"><span class="tv-switcher__name">' + esc(s.name) + (favs.indexOf(s.id) >= 0 ? ' <span class="tv-switcher__fav" title="Favourite">★</span>' : "") +
           '</span><span class="tv-switcher__desc">' + esc(s.desc) + "</span></span></a>"
         );
       })
@@ -418,6 +481,11 @@
     toast: toast,
     esc: esc,
     // Small storage helpers for the TropVerse tools: TropVerse.load("tropsubs.v1", {...})
+    getFavs: getFavs,
+    setFavs: setFavs,
+    toggleFav: toggleFav,
+    getCollections: getCollections,
+    saveCollections: saveCollections,
     load: read,
     save: write,
     // Download a text or Blob as a file

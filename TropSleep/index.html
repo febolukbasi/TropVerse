@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropSleep · Best times to sleep and wake</title>
+  <meta name="description" content="Sleep cycle calculator for bedtimes and wake-up times, power nap timer, and a simple sleep log with sleep debt.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .calc { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); }
+    .calc .tv-card { display: flex; flex-direction: column; gap: 14px; }
+    .row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .row .tv-input { width: 180px; height: 48px; font-size: 20px; font-weight: 700; }
+    .times { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+    .time { padding: 12px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-raised); text-align: center; }
+    .time b { display: block; font-size: 21px; white-space: nowrap; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .time span { font-size: 12px; color: var(--tv-text-3); }
+    .time.best { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
+    .time.best span { color: var(--tv-text-2); }
+    .naps { display: flex; flex-wrap: wrap; gap: 8px; }
+    .log { display: grid; gap: 16px; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); margin-top: 16px; align-items: start; }
+    @media (max-width: 860px) { .log { grid-template-columns: 1fr; } }
+    .chart { display: flex; align-items: flex-end; gap: 6px; height: 160px; position: relative; }
+    .chart div, .labels span { flex: 1; display: flex; justify-content: center; align-items: flex-end; height: 100%; }
+    .labels { display: flex; gap: 6px; margin-top: 4px; }
+    .chart i { display: block; width: 100%; max-width: 34px; border-radius: 6px 6px 3px 3px; background: var(--tv-accent); }
+    .chart i.low { background: var(--tv-warn); }
+    .labels span { font-size: 11px; color: var(--tv-text-3); }
+    .target { position: absolute; left: 0; right: 0; border-top: 1px dashed var(--tv-text-3); pointer-events: none; }
+    .tips { margin: 0; padding-left: 20px; line-height: 1.6; color: var(--tv-text-2); }
+    .tips b { color: var(--tv-text); }
+    h2.sec { margin: 32px 0 12px; font-size: 20px; font-weight: 800; }
+    .stars { display: flex; gap: 4px; }
+    .stars button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-raised); cursor: pointer; font-size: 18px; }
+    .stars button[aria-pressed="true"] { background: var(--tv-accent-soft); border-color: var(--tv-accent); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropsleep"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Zz</span><span class="tv-eyebrow">Health</span></div>
+      <h1 class="tv-h1">Wake up between cycles, <span class="tv-accent">not in the middle.</span></h1>
+      <p class="tv-lead">Sleep runs in cycles of about 90 minutes. Waking at the end of one feels much easier than waking in the middle. Pick a time and TropSleep shows the best moments, and keeps a simple sleep log.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="calc">
+      <section class="tv-card tv-card--pad">
+        <div class="tv-card__head" style="margin:0"><h2>I want to wake up at</h2></div>
+        <div class="row"><input class="tv-input" type="time" id="wake" value="07:00" aria-label="Wake-up time"></div>
+        <p class="tv-small" style="margin:0">Go to bed at one of these times:</p>
+        <div class="times" id="bedtimes"></div>
+      </section>
+      <section class="tv-card tv-card--pad">
+        <div class="tv-card__head" style="margin:0"><h2>If I go to bed at</h2><button class="tv-btn tv-btn--sm" type="button" id="nowBtn">Now</button></div>
+        <div class="row"><input class="tv-input" type="time" id="bed" aria-label="Bedtime"></div>
+        <p class="tv-small" style="margin:0">Set your alarm for one of these:</p>
+        <div class="times" id="waketimes"></div>
+      </section>
+    </div>
+    <div class="tv-card tv-card--pad" style="margin-top:16px">
+      <div class="row">
+        <label class="tv-field" style="width:auto"><span class="tv-label">Time to fall asleep</span><select class="tv-select" id="fall"><option value="5">5 min</option><option value="10">10 min</option><option value="15" selected>15 min</option><option value="20">20 min</option><option value="30">30 min</option></select></label>
+        <div style="flex:1"></div>
+        <div><span class="tv-label">Nap now, wake up at</span><div class="naps" id="naps"></div></div>
+      </div>
+    </div>
+
+    <h2 class="sec">Sleep log</h2>
+    <div class="tv-kpis" id="kpis"></div>
+    <div class="log">
+      <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
+        <div class="tv-card__head" style="margin:0"><h2>Last night</h2></div>
+        <label class="tv-field"><span class="tv-label">Night of</span><input class="tv-input" type="date" name="night" required></label>
+        <div class="tv-fields">
+          <label class="tv-field"><span class="tv-label">Fell asleep</span><input class="tv-input" type="time" name="from" value="23:30" required></label>
+          <label class="tv-field"><span class="tv-label">Woke up</span><input class="tv-input" type="time" name="to" value="07:30" required></label>
+        </div>
+        <div class="tv-field"><span class="tv-label">How did you feel?</span><div class="stars" id="stars"></div></div>
+        <label class="tv-field"><span class="tv-label">Hours you need <span class="tv-small">for sleep debt</span></span><input class="tv-input" type="number" id="need" min="5" max="11" step="0.5"></label>
+        <button class="tv-btn tv-btn--primary" type="submit">Save night</button>
+      </form>
+      <div class="tv-card tv-card--pad">
+        <div class="tv-card__head"><h2>Last 14 nights</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="backupBtn">Backup</button></div>
+        <div class="chart" id="chart"></div><div class="labels" id="labels"></div>
+        <ul class="tv-list" id="list" style="margin-top:14px"></ul>
+      </div>
+    </div>
+
+    <h2 class="sec">Sleep better</h2>
+    <div class="tv-card tv-card--pad">
+      <ul class="tips">
+        <li><b>Same wake-up time every day</b>, weekends too. It sets your body clock faster than anything else.</li>
+        <li><b>Daylight in the first hour</b> after waking (even 10 minutes outside) makes you sleepy earlier at night.</li>
+        <li><b>No caffeine in the 8 hours before bed.</b> Its effect lasts much longer than it feels.</li>
+        <li><b>Cool, dark and quiet</b>: around 17–19 °C is comfortable for most people.</li>
+        <li><b>Screens off, or dimmed, 30–60 minutes before bed.</b> Read, stretch or try <a href="../TropBreathe/">TropBreathe</a>.</li>
+        <li><b>Can't sleep after ~20 minutes?</b> Get up, do something calm in dim light, and go back when sleepy.</li>
+        <li><b>Naps:</b> keep them under 25 minutes, or a full 90, and not after mid-afternoon.</li>
+        <li>Alcohol makes you fall asleep faster but sleep worse. Long-lasting sleep problems are worth talking to a doctor about.</li>
+      </ul>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropExam · Exam dates and a study plan</title>
+  <meta name="description" content="Exam study planner: spreads topics over your available days, adds review days, warns when time is short and adapts as you study.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .wrap { display: grid; gap: 16px; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); align-items: start; }
+    @media (max-width: 900px) { .wrap { grid-template-columns: 1fr; } }
+    .exams { display: grid; gap: 10px; }
+    .exam { padding: 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); display: grid; gap: 8px; }
+    .exam__top { display: flex; align-items: center; gap: 10px; }
+    .exam__top b { flex: 1; font-size: 16px; }
+    .dot { width: 12px; height: 12px; border-radius: 4px; flex: none; }
+    .exam .tv-progress { height: 7px; }
+    .topics { display: flex; flex-wrap: wrap; gap: 6px; }
+    .topic { padding: 3px 10px; border-radius: 999px; border: 1px solid var(--tv-line); background: var(--tv-raised); font-size: 12.5px; cursor: pointer; color: var(--tv-text-2); font-family: inherit; }
+    .topic.done { background: var(--tv-ok-soft); border-color: transparent; color: var(--tv-text); text-decoration: line-through; }
+    .day { padding: 14px 16px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); }
+    .day.today { border-color: var(--tv-accent); box-shadow: 0 0 0 2px var(--tv-accent-soft); }
+    .day h3 { margin: 0 0 8px; font-size: 15px; display: flex; justify-content: space-between; }
+    .day h3 span { color: var(--tv-text-3); font-weight: 600; font-size: 13px; }
+    .sess { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid var(--tv-line); }
+    .sess:first-of-type { border-top: 0; }
+    .sess .name { flex: 1; }
+    .sess .h { font: 600 13px var(--tv-mono); color: var(--tv-text-2); }
+    .sess input { width: 20px; height: 20px; accent-color: var(--tv-accent); }
+    .sess.review .name { font-style: italic; }
+    .sess.examday { font-weight: 800; color: var(--tv-accent); }
+    .days { display: grid; gap: 10px; }
+    .warnbox { padding: 12px 14px; border-radius: 12px; background: var(--tv-warn-soft); font-size: 14px; }
+    .hours { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+    .hours label { display: grid; gap: 4px; text-align: center; font-size: 12px; color: var(--tv-text-3); }
+    .hours input { height: 38px; text-align: center; padding: 0 4px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropexam"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Ex</span><span class="tv-eyebrow">Learn</span></div>
+      <h1 class="tv-h1">Exams coming? <span class="tv-accent">Get a plan.</span></h1>
+      <p class="tv-lead">Add your exams, their topics and how many hours you can study each day. TropExam spreads the work over the days you have, keeps the last day for review and re-plans when you tick topics off.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-kpis" id="kpis"></div>
+    <div class="wrap" style="margin-top:16px">
+      <aside class="tv-stack">
+        <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
+          <div class="tv-card__head" style="margin:0"><h2 id="formTitle">Add an exam</h2></div>
+          <label class="tv-field"><span class="tv-label">Subject</span><input class="tv-input" name="xname" required maxlength="50" placeholder="e.g. Biology"></label>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Exam date</span><input class="tv-input" name="xdate" type="date" required></label>
+            <label class="tv-field"><span class="tv-label">Hours needed</span><input class="tv-input" name="xhours" type="number" min="1" max="300" step="0.5" value="10" required></label>
+          </div>
+          <label class="tv-field"><span class="tv-label">Topics or chapters, one per line</span><textarea class="tv-textarea" name="xtopics" rows="5" placeholder="Chapter 1: Cells&#10;Chapter 2: Genetics&#10;Chapter 3: Evolution&#10;Practice exam"></textarea></label>
+          <div class="tv-row"><button class="tv-btn tv-btn--primary" type="submit" id="saveBtn">Add exam</button><button class="tv-btn tv-btn--ghost" type="button" id="cancelEdit" hidden>Cancel</button></div>
+        </form>
+        <section class="tv-card tv-card--pad tv-stack" style="gap:10px">
+          <div class="tv-card__head" style="margin:0"><h2>Hours you can study</h2></div>
+          <div class="hours" id="hours"></div>
+          <p class="tv-small" style="margin:0">Be honest. A plan you can keep beats a perfect one.</p>
+        </section>
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>Your exams</h2></div>
+          <div class="exams" id="exams"></div>
+          <p class="tv-small" id="noExams" style="margin:0">No exams yet.</p>
+        </section>
+        <section class="tv-card tv-card--pad tv-row">
+          <button class="tv-btn tv-btn--sm" type="button" id="icsBtn">Exams to calendar</button>
+          <button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button>
+          <label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label>
+        </section>
+      </aside>
+      <section class="tv-stack">
+        <div id="warn"></div>
+        <div class="days" id="days"></div>
+        <div class="tv-empty" id="empty"><strong>Your plan appears here</strong><span>Add an exam with its date and topics. The plan updates as you tick topics off.</span></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

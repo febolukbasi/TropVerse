@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropCount · Countdowns, birthdays and date maths</title>
+  <meta name="description" content="Countdowns to events, yearly birthdays with ages, and a date calculator: days between dates, add days, week numbers and age.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .events { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+    .ev { display: flex; flex-direction: column; gap: 10px; position: relative; overflow: hidden; }
+    .ev__top { display: flex; align-items: center; gap: 12px; }
+    .ev__emo { width: 46px; height: 46px; flex: none; display: grid; place-items: center; border-radius: 14px; background: var(--tv-accent-soft); font-size: 23px; }
+    .ev__name { flex: 1; min-width: 0; }
+    .ev__name b { display: block; font-size: 17px; font-weight: 800; overflow-wrap: anywhere; }
+    .ev__big { display: flex; align-items: baseline; gap: 8px; }
+    .ev__big b { font-size: 44px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+    .ev__big span { color: var(--tv-text-2); font-weight: 600; }
+    .ev__clock { font: 600 14px var(--tv-mono); color: var(--tv-text-2); font-variant-numeric: tabular-nums; }
+    .ev.is-today { border-color: var(--tv-accent); box-shadow: 0 0 0 2px var(--tv-accent-soft); }
+    .ev.is-past { opacity: 0.7; }
+    .calc { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); margin-top: 14px; }
+    .calc .tv-card { display: flex; flex-direction: column; gap: 12px; }
+    .ans { padding: 12px 14px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); font-size: 15px; line-height: 1.5; min-height: 48px; }
+    .ans b { font-size: 20px; }
+    .emoji-pick { display: flex; flex-wrap: wrap; gap: 6px; }
+    .emoji-pick button { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-raised); font-size: 19px; cursor: pointer; }
+    .emoji-pick button[aria-pressed="true"] { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
+    h2.sec { margin: 34px 0 4px; font-size: 20px; font-weight: 800; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropcount"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Cd</span><span class="tv-eyebrow">Organise</span></div>
+      <h1 class="tv-h1">How long until <span class="tv-accent">the good stuff?</span></h1>
+      <p class="tv-lead">Count down to trips, exams and birthdays. Birthdays and anniversaries repeat every year and show the age. Below that, a date calculator for everything else.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-split">
+      <aside class="tv-stack">
+        <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
+          <div class="tv-card__head"><h2 id="formTitle">New countdown</h2></div>
+          <label class="tv-field"><span class="tv-label">What's happening?</span><input class="tv-input" name="ename" required maxlength="60" placeholder="e.g. Trip to Tokyo, Mom's birthday"></label>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Date</span><input class="tv-input" name="edate" type="date" required></label>
+            <label class="tv-field"><span class="tv-label">Time <span class="tv-small">optional</span></span><input class="tv-input" name="etime" type="time"></label>
+          </div>
+          <label class="tv-check"><input type="checkbox" name="eyearly"> Repeats every year (birthday, anniversary)</label>
+          <div class="tv-field"><span class="tv-label">Icon</span><div class="emoji-pick" id="emo"></div></div>
+          <div class="tv-row"><button class="tv-btn tv-btn--primary" type="submit" id="saveBtn">Add countdown</button><button class="tv-btn tv-btn--ghost" type="button" id="cancelEdit" hidden>Cancel</button></div>
+        </form>
+        <section class="tv-card tv-card--pad tv-stack" style="gap: 12px">
+          <div class="tv-card__head" style="margin: 0"><h2>Files</h2></div>
+          <div class="tv-row">
+            <button class="tv-btn tv-btn--sm" type="button" id="icsBtn">Add all to calendar (.ics)</button>
+            <button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button>
+            <label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label>
+          </div>
+        </section>
+      </aside>
+      <section>
+        <div class="events" id="list"></div>
+        <div class="tv-empty" id="empty"><strong>Nothing to count down to yet</strong><span>Add a trip, an exam or a birthday on the left.</span></div>
+      </section>
+    </div>
+
+    <h2 class="sec">Date calculator</h2>
+    <div class="calc">
+      <div class="tv-card tv-card--pad">
+        <h3 style="margin:0">Days between two dates</h3>
+        <div class="tv-fields"><label class="tv-field"><span class="tv-label">From</span><input class="tv-input" type="date" id="b1"></label><label class="tv-field"><span class="tv-label">To</span><input class="tv-input" type="date" id="b2"></label></div>
+        <label class="tv-check"><input type="checkbox" id="bIncl"> Count the last day too</label>
+        <div class="ans" id="bOut"></div>
+      </div>
+      <div class="tv-card tv-card--pad">
+        <h3 style="margin:0">Add or subtract time</h3>
+        <label class="tv-field"><span class="tv-label">Start</span><input class="tv-input" type="date" id="a1"></label>
+        <div class="tv-fields">
+          <label class="tv-field"><span class="tv-label">Amount</span><input class="tv-input" type="number" id="aN" value="30" step="1"></label>
+          <label class="tv-field"><span class="tv-label">Unit</span><select class="tv-select" id="aU"><option value="d">days</option><option value="w">weeks</option><option value="m">months</option><option value="y">years</option><option value="bd">working days</option></select></label>
+        </div>
+        <div class="ans" id="aOut"></div>
+      </div>
+      <div class="tv-card tv-card--pad">
+        <h3 style="margin:0">Age and birthday</h3>
+        <label class="tv-field"><span class="tv-label">Date of birth</span><input class="tv-input" type="date" id="g1"></label>
+        <div class="ans" id="gOut"></div>
+      </div>
+      <div class="tv-card tv-card--pad">
+        <h3 style="margin:0">About a date</h3>
+        <label class="tv-field"><span class="tv-label">Date</span><input class="tv-input" type="date" id="w1"></label>
+        <div class="ans" id="wOut"></div>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+JSON, regex, Base64 and more | Small dev tools, | no ads, no upload. | Format JSON, test a regex, encode and decode Base64 or URLs, make hashes and UUIDs, convert timestamps and number bases, and peek inside a JWT. Everything runs in your browser. | Developer tools: JSON formatter and validator, regex tester, Base64 and URL encoding, SHA hashes, UUIDs, Unix timestamps, JWT decoder and number bases.
+===STYLE===
+    .tabs { margin-bottom: 16px; flex-wrap: wrap; }
+    .io { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+    @media (max-width: 860px) { .io { grid-template-columns: 1fr; } }
+    .code { width: 100%; min-height: 320px; font: 13.5px/1.55 var(--tv-mono); resize: vertical; tab-size: 2; }
+    .out { white-space: pre-wrap; word-break: break-word; font: 13.5px/1.55 var(--tv-mono); min-height: 320px; max-height: 600px; overflow: auto; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-raised); margin: 0; }
+    .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+    .msg { font-size: 13.5px; } .msg.ok { color: var(--tv-ok); } .msg.bad { color: var(--tv-danger); }
+    .rx { display: flex; gap: 6px; align-items: center; font: 600 16px var(--tv-mono); }
+    .rx .tv-input { font: 500 15px var(--tv-mono); }
+    .hl mark { background: color-mix(in srgb, var(--tv-accent) 40%, transparent); color: inherit; border-radius: 3px; outline: 1px solid var(--tv-accent); }
+    .matches { font: 13px var(--tv-mono); }
+    .matches td { vertical-align: top; }
+    .kv { display: grid; gap: 8px; }
+    .kv .row { display: grid; grid-template-columns: 130px 1fr auto; gap: 8px; align-items: center; }
+    .kv .tv-input { font: 14px var(--tv-mono); height: 40px; }
+    .kv span { font-size: 13px; color: var(--tv-text-2); }
+    .uuids { font: 15px/1.9 var(--tv-mono); }
+    .jwt pre { margin: 0 0 12px; }
+    .jwt h3 { margin: 8px 0 6px; font-size: 13px; color: var(--tv-text-3); text-transform: uppercase; letter-spacing: 0.08em; }
+===BODY===
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="base">Number base</button></div>
+
+    <section data-p="json" class="tv-card tv-card--pad">
+      <div class="bar"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="jFmt">Format</button><button class="tv-btn tv-btn--sm" type="button" id="jMin">Minify</button><label class="tv-check"><input type="checkbox" id="jSort"> Sort keys</label><select class="tv-select" id="jInd" style="width:auto;height:34px"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="t">tabs</option></select><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="jCopy">Copy result</button><span class="msg" id="jMsg"></span></div>
+      <div class="io"><textarea class="tv-textarea code" id="jIn" spellcheck="false" placeholder='{"paste": "your JSON here"}'></textarea><pre class="out" id="jOut"></pre></div>
+    </section>
+
+    <section data-p="regex" class="tv-card tv-card--pad" hidden>
+      <div class="rx"><span>/</span><input class="tv-input" id="rPat" value="(\w+)@(\w+)\.com" spellcheck="false" aria-label="Pattern"><span>/</span><input class="tv-input" id="rFlags" value="g" style="width:80px" aria-label="Flags"></div>
+      <p class="msg" id="rMsg"></p>
+      <div class="io"><textarea class="tv-textarea code" id="rText" spellcheck="false">Mail anna@example.com or bram@test.com, not carl@site.org.</textarea><pre class="out hl" id="rOut"></pre></div>
+      <div class="bar" style="margin-top:12px"><label class="tv-field" style="flex:1"><span class="tv-label">Replace with ($1, $2 for groups)</span><input class="tv-input" id="rRep" value="$1 at $2" spellcheck="false" style="font-family:var(--tv-mono)"></label></div>
+      <pre class="out" id="rRepOut" style="min-height:60px"></pre>
+      <div class="tv-table-wrap" style="margin-top:12px"><table class="tv-table matches"><thead><tr><th>#</th><th>Match</th><th>At</th><th>Groups</th></tr></thead><tbody id="rTable"></tbody></table></div>
+    </section>
+
+    <section data-p="enc" class="tv-card tv-card--pad" hidden>
+      <div class="bar"><div class="tv-segmented" id="eKind"><button type="button" data-v="b64">Base64</button><button type="button" data-v="url">URL</button><button type="button" data-v="html">HTML entities</button><button type="button" data-v="hex">Hex</button></div><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="eEnc">Encode →</button><button class="tv-btn tv-btn--sm" type="button" id="eDec">← Decode</button><span class="msg" id="eMsg"></span></div>
+      <div class="io"><textarea class="tv-textarea code" id="eA" spellcheck="false" placeholder="Plain text">Hello wereld! Ça va? 你好 👋</textarea><textarea class="tv-textarea code" id="eB" spellcheck="false" placeholder="Encoded"></textarea></div>
+    </section>
+
+    <section data-p="hash" class="tv-card tv-card--pad" hidden>
+      <textarea class="tv-textarea code" id="hIn" spellcheck="false" style="min-height:140px" placeholder="Text to hash">hello</textarea>
+      <div class="bar" style="margin-top:10px"><label class="tv-btn tv-btn--sm">Hash a file instead<input type="file" id="hFile" hidden></label><span class="tv-small" id="hFileName"></span></div>
+      <div class="kv" id="hOut"></div>
+    </section>
+
+    <section data-p="uuid" class="tv-card tv-card--pad" hidden>
+      <div class="bar"><button class="tv-btn tv-btn--primary" type="button" id="uGen">New UUIDs</button><label>How many <input class="tv-input" type="number" id="uN" value="5" min="1" max="500" style="width:90px;display:inline-block"></label><label class="tv-check"><input type="checkbox" id="uUp"> UPPERCASE</label><label class="tv-check"><input type="checkbox" id="uNoDash"> no dashes</label><button class="tv-btn tv-btn--sm" type="button" id="uCopy">Copy all</button></div>
+      <pre class="out uuids" id="uOut" style="min-height:120px"></pre>
+    </section>
+
+    <section data-p="time" class="tv-card tv-card--pad" hidden>
+      <div class="bar"><span class="tv-small">Now:</span><b id="tNow" style="font-family:var(--tv-mono)"></b><button class="tv-btn tv-btn--sm" type="button" id="tUseNow">Use now</button></div>
+      <div class="kv">
+        <div class="row"><span>Unix seconds</span><input class="tv-input" id="tS" spellcheck="false"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-copy="tS">Copy</button></div>
+        <div class="row"><span>Milliseconds</span><input class="tv-input" id="tMs" spellcheck="false"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-copy="tMs">Copy</button></div>
+        <div class="row"><span>ISO 8601 (UTC)</span><input class="tv-input" id="tIso" spellcheck="false"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-copy="tIso">Copy</button></div>
+        <div class="row"><span>Your local time</span><input class="tv-input" id="tLocal" type="datetime-local" step="1"><span></span></div>
+      </div>
+      <p class="tv-small" id="tRel" style="margin:12px 0 0"></p>
+    </section>
+
+    <section data-p="jwt" class="tv-card tv-card--pad jwt" hidden>
+      <textarea class="tv-textarea code" id="wIn" spellcheck="false" style="min-height:110px" placeholder="Paste a JWT (eyJ…)"></textarea>
+      <p class="msg" id="wMsg"></p>
+      <h3>Header</h3><pre class="out" id="wH" style="min-height:0"></pre>
+      <h3>Payload</h3><pre class="out" id="wP" style="min-height:0"></pre>
+      <p class="tv-small">Decoding only: the signature is not checked. Don't paste tokens from production systems into websites you don't trust; this page sends nothing anywhere.</p>
+    </section>
+
+    <section data-p="base" class="tv-card tv-card--pad" hidden>
+      <div class="kv">
+        <div class="row"><span>Decimal (10)</span><input class="tv-input" data-b="10" value="255" spellcheck="false"><span></span></div>
+        <div class="row"><span>Hex (16)</span><input class="tv-input" data-b="16" spellcheck="false"><span></span></div>
+        <div class="row"><span>Binary (2)</span><input class="tv-input" data-b="2" spellcheck="false"><span></span></div>
+        <div class="row"><span>Octal (8)</span><input class="tv-input" data-b="8" spellcheck="false"><span></span></div>
+        <div class="row"><span>Base 36</span><input class="tv-input" data-b="36" spellcheck="false"><span></span></div>
+      </div>
+      <p class="msg" id="bMsg"></p>
+    </section>
+===SCRIPT===
+  let state = TV.load(KEY, null) || {};
+  state = { tab: "json", enc: "b64", ...state };
+  const save = () => TV.save(KEY, state);
+  function tab(t) {
+    state.tab = t; save();
+    $("tabs").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.tab === t));
+    document.querySelectorAll("[data-p]").forEach((p) => { p.hidden = p.dataset.p !== t; });
+    if (t === "uuid" && !$("uOut").textContent) genUuids();
+    if (t === "hash") doHash();
+  }
+  $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) tab(b.dataset.tab); });
+  const copy = (txt) => navigator.clipboard.writeText(txt).then(() => TV.toast("Copied"), () => TV.toast("Couldn't copy"));
+  const msg = (id, txt, ok) => { $(id).textContent = txt; $(id).className = "msg " + (ok === true ? "ok" : ok === false ? "bad" : ""); };
+
+  /* JSON */
+  // find where JSON breaks (browsers don't always say)
+  function jsonErrorAt(src) {
+    let i = 0;
+    const ws = () => { while (i < src.length && " \t\n\r".includes(src[i])) i++; };
+    const fail = () => { throw i; };
+    function val() {
+      ws();
+      const c = src[i];
+      if (c === "{") { i++; ws(); if (src[i] === "}") { i++; return; } for (;;) { ws(); if (src[i] !== '"') fail(); str(); ws(); if (src[i] !== ":") fail(); i++; val(); ws(); if (src[i] === ",") { i++; continue; } if (src[i] === "}") { i++; return; } fail(); } }
+      if (c === "[") { i++; ws(); if (src[i] === "]") { i++; return; } for (;;) { val(); ws(); if (src[i] === ",") { i++; continue; } if (src[i] === "]") { i++; return; } fail(); } }
+      if (c === '"') return str();
+      const m = src.slice(i).match(/^(-?(0|[1-9]\d*)(\.\d+)?([eE][+-]?\d+)?|true|false|null)/);
+      if (!m) fail();
+      i += m[0].length;
+    }
+    function str() { i++; while (i < src.length && src[i] !== '"') { if (src[i] === "\\") i++; else if (src[i] === "\n") fail(); i++; } if (src[i] !== '"') fail(); i++; }
+    try { val(); ws(); if (i < src.length) fail(); return -1; } catch (pos) { return typeof pos === "number" ? Math.min(pos, src.length) : -1; }
+  }
+  function sortKeys(v) { if (Array.isArray(v)) return v.map(sortKeys); if (v && typeof v === "object") return Object.keys(v).sort().reduce((o, k) => { o[k] = sortKeys(v[k]); return o; }, {}); return v; }
+  function jsonRun(minify) {
+    const src = $("jIn").value;
+    if (!src.trim()) { $("jOut").textContent = ""; msg("jMsg", ""); return; }
+    try {
+      let v = JSON.parse(src);
+      if ($("jSort").checked) v = sortKeys(v);
+      const ind = $("jInd").value === "t" ? "\t" : +$("jInd").value;
+      $("jOut").textContent = minify ? JSON.stringify(v) : JSON.stringify(v, null, ind);
+      const count = (x) => (x && typeof x === "object" ? 1 + Object.values(x).reduce((a, y) => a + count(y), 0) : 1);
+      msg("jMsg", `✓ Valid JSON · ${count(v)} values · ${new Blob([$("jOut").textContent]).size.toLocaleString()} bytes`, true);
+    } catch (err) {
+      const m = String(err.message).match(/position (\d+)/);
+      const at = m ? +m[1] : jsonErrorAt(src);
+      let where = "";
+      if (at >= 0) { const pos = at; const before = src.slice(0, pos); const line = before.split("\n").length, col = pos - before.lastIndexOf("\n"); where = ` (line ${line}, column ${col})`; $("jOut").textContent = src.split("\n")[line - 1] + "\n" + " ".repeat(Math.max(0, col - 1)) + "^ here"; }
+      else $("jOut").textContent = "";
+      msg("jMsg", `✗ ${err.message.replace(/^JSON\.parse: /, "")}${where}`, false);
+    }
+  }
+  $("jFmt").addEventListener("click", () => jsonRun(false));
+  $("jMin").addEventListener("click", () => jsonRun(true));
+  $("jIn").addEventListener("input", () => jsonRun(false));
+  ["jSort", "jInd"].forEach((id) => $(id).addEventListener("change", () => jsonRun(false)));
+  $("jCopy").addEventListener("click", () => copy($("jOut").textContent));
+
+  /* Regex */
+  function regexRun() {
+    const pat = $("rPat").value, flags = $("rFlags").value.replace(/[^dgimsuy]/g, "");
+    const text = $("rText").value;
+    let re;
+    try { re = new RegExp(pat, flags.includes("g") ? flags : flags + "g"); }
+    catch (err) { msg("rMsg", `✗ ${err.message}`, false); $("rOut").textContent = text; $("rTable").innerHTML = ""; $("rRepOut").textContent = ""; return; }
+    const ms = [];
+    let m, guard = 0;
+    re.lastIndex = 0;
+    while ((m = re.exec(text)) && guard++ < 5000) { ms.push(m); if (m[0] === "") re.lastIndex++; if (!flags.includes("g")) break; }
+    let html = "", last = 0;
+    ms.forEach((x) => { html += esc(text.slice(last, x.index)) + `<mark>${esc(x[0]) || "∅"}</mark>`; last = x.index + x[0].length; });
+    $("rOut").innerHTML = html + esc(text.slice(last));
+    msg("rMsg", pat ? `${ms.length} match${ms.length === 1 ? "" : "es"}` : "Type a pattern", ms.length ? true : undefined);
+    $("rTable").innerHTML = ms.slice(0, 200).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(x[0])}</td><td>${x.index}</td><td>${x.slice(1).map((g, j) => `$${j + 1}: ${g === undefined ? "—" : esc(g)}`).join("<br>")}${x.groups ? Object.entries(x.groups).map(([k, g]) => `<br>${esc(k)}: ${esc(g || "")}`).join("") : ""}</td></tr>`).join("");
+    try { $("rRepOut").textContent = text.replace(new RegExp(pat, flags), $("rRep").value); } catch (e) { $("rRepOut").textContent = ""; }
+  }
+  ["rPat", "rFlags", "rText", "rRep"].forEach((id) => $(id).addEventListener("input", regexRun));
+
+  /* Encode */
+  const utf8 = (s) => new TextEncoder().encode(s), unutf8 = (b) => new TextDecoder("utf-8", { fatal: true }).decode(b);
+  const ENC = {
+    b64: { enc: (s) => { let bin = ""; utf8(s).forEach((b) => { bin += String.fromCharCode(b); }); return btoa(bin); }, dec: (s) => { const bin = atob(s.replace(/\s/g, "").replace(/-/g, "+").replace(/_/g, "/").padEnd(Math.ceil(s.replace(/\s/g, "").length / 4) * 4, "=")); return unutf8(Uint8Array.from(bin, (c) => c.charCodeAt(0))); } },
+    url: { enc: (s) => encodeURIComponent(s), dec: (s) => decodeURIComponent(s.replace(/\+/g, " ")) },
+    html: { enc: (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]).replace(/[^\x00-\x7f]/gu, (c) => `&#${c.codePointAt(0)};`), dec: (s) => { const t = document.createElement("textarea"); t.innerHTML = s; return t.value; } },
+    hex: { enc: (s) => [...utf8(s)].map((b) => b.toString(16).padStart(2, "0")).join(" "), dec: (s) => { const h = s.replace(/[^0-9a-f]/gi, ""); if (h.length % 2) throw new Error("Odd number of hex digits"); return unutf8(Uint8Array.from(h.match(/../g) || [], (x) => parseInt(x, 16))); } },
+  };
+  const segEnc = () => $("eKind").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === state.enc));
+  $("eKind").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) { state.enc = b.dataset.v; save(); segEnc(); encode(); } });
+  function encode() { try { $("eB").value = ENC[state.enc].enc($("eA").value); msg("eMsg", ""); } catch (err) { msg("eMsg", "✗ " + err.message, false); } }
+  function decode() { try { $("eA").value = ENC[state.enc].dec($("eB").value); msg("eMsg", "✓ Decoded", true); } catch (err) { msg("eMsg", "✗ That isn't valid " + { b64: "Base64", url: "URL encoding", html: "HTML", hex: "hex" }[state.enc], false); } }
+  $("eEnc").addEventListener("click", encode); $("eDec").addEventListener("click", decode);
+  $("eA").addEventListener("input", encode);
+
+  /* Hash */
+  async function hashBuf(buf) {
+    const out = [];
+    for (const alg of ["SHA-1", "SHA-256", "SHA-384", "SHA-512"]) {
+      const h = await crypto.subtle.digest(alg, buf);
+      out.push([alg, [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("")]);
+    }
+    $("hOut").innerHTML = out.map(([a, h]) => `<div class="row"><span>${a}</span><input class="tv-input" readonly value="${h}"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-h="${h}">Copy</button></div>`).join("") + `<p class="tv-small" style="margin:4px 0 0">SHA-1 is broken for security. Use SHA-256 or better for anything important.</p>`;
+  }
+  async function doHash() { if (!crypto.subtle) { $("hOut").textContent = "Hashing needs a secure (https) page."; return; } $("hFileName").textContent = ""; await hashBuf(utf8($("hIn").value)); }
+  $("hIn").addEventListener("input", doHash);
+  $("hFile").addEventListener("change", async (e) => { const f = e.target.files[0]; e.target.value = ""; if (!f) return; $("hFileName").textContent = `${f.name} · ${(f.size / 1024).toFixed(1)} KB`; await hashBuf(await f.arrayBuffer()); $("hFileName").textContent = `${f.name} · ${(f.size / 1024).toFixed(1)} KB (hash below is of the file)`; });
+  $("hOut").addEventListener("click", (e) => { const b = e.target.closest("[data-h]"); if (b) copy(b.dataset.h); });
+
+  /* UUID */
+  function uuid() {
+    if (crypto.randomUUID) return crypto.randomUUID();
+    const b = crypto.getRandomValues(new Uint8Array(16)); b[6] = (b[6] & 0x0f) | 0x40; b[8] = (b[8] & 0x3f) | 0x80;
+    const h = [...b].map((x) => x.toString(16).padStart(2, "0")).join("");
+    return `${h.slice(0, 8)}-${h.slice(8, 12)}-${h.slice(12, 16)}-${h.slice(16, 20)}-${h.slice(20)}`;
+  }
+  function genUuids() {
+    const n = Math.max(1, Math.min(500, parseInt($("uN").value, 10) || 1));
+    $("uOut").textContent = Array.from({ length: n }, () => { let u = uuid(); if ($("uNoDash").checked) u = u.replace(/-/g, ""); return $("uUp").checked ? u.toUpperCase() : u; }).join("\n");
+  }
+  $("uGen").addEventListener("click", genUuids);
+  ["uUp", "uNoDash"].forEach((id) => $(id).addEventListener("change", genUuids));
+  $("uCopy").addEventListener("click", () => copy($("uOut").textContent));
+
+  /* Timestamps */
+  function setTime(ms, skip) {
+    if (!isFinite(ms)) return;
+    const d = new Date(ms);
+    if (isNaN(d)) return;
+    if (skip !== "tS") $("tS").value = Math.floor(ms / 1000);
+    if (skip !== "tMs") $("tMs").value = Math.round(ms);
+    if (skip !== "tIso") $("tIso").value = d.toISOString();
+    if (skip !== "tLocal") { const off = d.getTimezoneOffset() * 60000; $("tLocal").value = new Date(ms - off).toISOString().slice(0, 19); }
+    const diff = (ms - Date.now()) / 1000, a = Math.abs(diff);
+    const rel = a < 60 ? `${Math.round(a)} seconds` : a < 3600 ? `${Math.round(a / 60)} minutes` : a < 86400 ? `${(a / 3600).toFixed(1)} hours` : `${(a / 86400).toFixed(1)} days`;
+    $("tRel").textContent = `${d.toLocaleString(undefined, { dateStyle: "full", timeStyle: "long" })} · ${diff < 0 ? rel + " ago" : "in " + rel}`;
+  }
+  $("tS").addEventListener("input", () => { const v = Number($("tS").value.trim()); setTime(v * 1000, "tS"); });
+  $("tMs").addEventListener("input", () => setTime(Number($("tMs").value.trim()), "tMs"));
+  $("tIso").addEventListener("input", () => setTime(Date.parse($("tIso").value), "tIso"));
+  $("tLocal").addEventListener("input", () => setTime(new Date($("tLocal").value).getTime(), "tLocal"));
+  $("tUseNow").addEventListener("click", () => setTime(Date.now()));
+  document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", () => copy($(b.dataset.copy).value)));
+  setInterval(() => { $("tNow").textContent = Math.floor(Date.now() / 1000); }, 500);
+
+  /* JWT */
+  function jwt() {
+    const t = $("wIn").value.trim();
+    if (!t) { $("wH").textContent = ""; $("wP").textContent = ""; msg("wMsg", ""); return; }
+    const parts = t.split(".");
+    if (parts.length < 2) { msg("wMsg", "✗ A JWT has three parts separated by dots", false); return; }
+    try {
+      const h = JSON.parse(ENC.b64.dec(parts[0])), p = JSON.parse(ENC.b64.dec(parts[1]));
+      $("wH").textContent = JSON.stringify(h, null, 2);
+      $("wP").textContent = JSON.stringify(p, null, 2);
+      const notes = [];
+      ["iat", "nbf", "exp"].forEach((k) => { if (typeof p[k] === "number") notes.push(`${k}: ${new Date(p[k] * 1000).toLocaleString()}`); });
+      const expired = typeof p.exp === "number" && p.exp * 1000 < Date.now();
+      msg("wMsg", `${expired ? "⚠️ Expired" : "✓ Decoded"} · ${h.alg || "?"} · ${notes.join(" · ")}`, !expired);
+    } catch (err) { msg("wMsg", "✗ Couldn't decode this token", false); }
+  }
+  $("wIn").addEventListener("input", jwt);
+
+  /* Number base (BigInt, so big numbers work) */
+  function fromBase(s, b) {
+    s = s.trim().toLowerCase().replace(/^0x|^0b|^0o/, "").replace(/[\s_]/g, "");
+    const neg = s.startsWith("-"); if (neg) s = s.slice(1);
+    if (!s) throw new Error("empty");
+    let v = 0n;
+    for (const c of s) { const d = parseInt(c, 36); if (isNaN(d) || d >= b) throw new Error(`“${c}” isn't a base-${b} digit`); v = v * BigInt(b) + BigInt(d); }
+    return neg ? -v : v;
+  }
+  document.querySelectorAll("[data-b]").forEach((inp) => inp.addEventListener("input", () => {
+    try {
+      const v = fromBase(inp.value, +inp.dataset.b);
+      document.querySelectorAll("[data-b]").forEach((o) => { if (o !== inp) o.value = v.toString(+o.dataset.b); });
+      msg("bMsg", `${v.toString(2).replace("-", "").length} bits`, true);
+    } catch (err) { msg("bMsg", inp.value.trim() ? "✗ " + err.message : "", false); }
+  }));
+  segEnc();
+  $("jIn").value = '{"name":"TropVerse","tools":30,"free":true,"tags":["useful","local"]}';
+  jsonRun(false); regexRun(); encode(); setTime(Date.now());
+  document.querySelector('[data-b="10"]').dispatchEvent(new Event("input"));
+  window.TropDev = { ENC, fromBase };
+  tab(["json", "regex", "enc", "hash", "uuid", "time", "jwt", "base"].includes(state.tab) ? state.tab : "json");

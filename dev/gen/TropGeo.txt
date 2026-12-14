@@ -1,0 +1,262 @@
+Get better at GeoGuessr | From “somewhere in Europe” | to the right country. | A practical GeoGuessr course: a routine for every round, how to read scripts and special letters, driving sides, road lines, plates, phone codes, the sun and landscapes, plus drills and flashcards. Tick off each lesson as you learn it. | GeoGuessr improvement guide: a step-by-step routine, scripts and letters, driving side, road lines, licence plates, phone codes and domains, the sun, landscapes, drills and flashcards.
+===STYLE===
+    .layout { display: grid; gap: 18px; grid-template-columns: 250px minmax(0, 1fr); align-items: start; }
+    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .toc { position: static !important; } }
+    .layout > * { min-width: 0; }
+    .toc { position: sticky; top: 76px; display: grid; gap: 4px; }
+    .toc a { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 10px; color: var(--tv-text-2); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .toc a:hover { background: var(--tv-hover); color: var(--tv-text); }
+    .toc a.done::after { content: "✓"; margin-left: auto; color: var(--tv-ok); }
+    .toc .tv-progress { margin: 6px 10px 10px; }
+    .lesson { scroll-margin-top: 80px; }
+    .lesson h2 { margin: 0 0 4px; font-size: 22px; font-weight: 800; letter-spacing: -0.01em; }
+    .lesson .why { color: var(--tv-text-2); margin: 0 0 14px; }
+    .lesson p, .lesson li { line-height: 1.65; }
+    .lesson ol, .lesson ul { padding-left: 22px; margin: 8px 0; }
+    .lesson b { color: var(--tv-text); }
+    .learned { margin-top: 14px; }
+    .steps { counter-reset: s; list-style: none; padding: 0 !important; display: grid; gap: 10px; }
+    .steps li { counter-increment: s; display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 12px 14px; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .steps li::before { content: counter(s); width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; background: var(--tv-accent); color: var(--tv-bg); font-weight: 800; }
+    .grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); margin: 10px 0; }
+    .clue { padding: 12px 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-raised); }
+    .clue .sample { font: 700 24px/1.3 var(--tv-font); margin-bottom: 4px; }
+    .clue span { display: block; color: var(--tv-text-2); font-size: 14px; }
+    .tbl td, .tbl th { font-size: 14px; }
+    .tbl td:first-child { font-family: var(--tv-mono); font-weight: 700; color: var(--tv-accent); white-space: nowrap; }
+    .note { padding: 12px 14px; border-radius: 12px; background: var(--tv-accent-soft); font-size: 14.5px; margin: 12px 0 0; }
+    .quiz { display: grid; place-items: center; gap: 14px; padding: 20px 8px; text-align: center; }
+    .quiz .q { font: 700 34px/1.25 var(--tv-font); min-height: 46px; }
+    .quiz .opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: min(100%, 560px); }
+    .quiz .opts button { padding: 12px; border-radius: 12px; border: 1px solid var(--tv-line-strong); background: var(--tv-surface); color: var(--tv-text); font: inherit; font-weight: 600; cursor: pointer; }
+    .quiz .opts button.right { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
+    .quiz .opts button.wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
+    .quiz .score { font: 700 15px var(--tv-mono); color: var(--tv-text-2); }
+    .lr { display: flex; gap: 10px; }
+    .lr button { min-width: 140px; }
+    .stack > * + * { margin-top: 16px; }
+===BODY===
+    <div class="layout">
+      <nav class="tv-card tv-card--pad toc" id="toc" aria-label="Lessons"></nav>
+      <div class="stack" id="lessons">
+
+        <section class="tv-card tv-card--pad lesson" id="routine" data-title="1. A routine for every round">
+          <h2>1. A routine for every round</h2>
+          <p class="why">Good players don't guess, they check the same things in the same order every round. Use this until it's automatic.</p>
+          <ol class="steps">
+            <li><div><b>Look around before you move.</b> Turn 360° first. Most rounds can be narrowed down from the start without walking.</div></li>
+            <li><div><b>Which side do cars drive on?</b> Parked cars, road signs facing you, and the side of the road the camera car is on. That rules out about a third of the world at once (lesson 3).</div></li>
+            <li><div><b>Read every bit of text.</b> Signs, shops, posters, number plates. The script and special letters often give the country straight away (lesson 2).</div></li>
+            <li><div><b>Check the road.</b> Line colours (yellow centre lines point to the Americas), road edges, signs and poles (lesson 4).</div></li>
+            <li><div><b>Look at the sky and the land.</b> Where's the sun? Red soil, palm trees, snow, mountains? (lesson 7)</div></li>
+            <li><div><b>Hunt for numbers.</b> Phone numbers and website endings on shops and vans are gold (lesson 6).</div></li>
+            <li><div><b>Narrow down, then go to the map.</b> Decide on a country first, then a region. Big cities, coasts, rivers and mountains help you place the pin.</div></li>
+            <li><div><b>Mind the clock.</b> When you're unsure, place your pin in the middle of the likely area. A safe guess beats a wild one.</div></li>
+          </ol>
+          <label class="tv-check learned"><input type="checkbox" data-learn="routine"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="scripts" data-title="2. Scripts and special letters">
+          <h2>2. Scripts and special letters</h2>
+          <p class="why">The fastest clue there is. You don't need to read the language, just recognise it.</p>
+          <h3>Non-Latin scripts</h3>
+          <div class="grid" id="scriptGrid"></div>
+          <h3>Cyrillic: which country?</h3>
+          <div class="grid" id="cyrGrid"></div>
+          <h3>Latin letters that give it away</h3>
+          <div class="grid" id="latGrid"></div>
+          <h3>The word for “street”</h3>
+          <div class="grid" id="streetGrid"></div>
+          <p class="note">Practise these with the <a href="#drills">letter drill</a> below, or add the deck to TropCards.</p>
+          <label class="tv-check learned"><input type="checkbox" data-learn="scripts"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="driving" data-title="3. Driving side">
+          <h2>3. Which side of the road?</h2>
+          <p class="why">Most of the world drives on the right. Learn the left-driving countries and you can rule out huge areas in one second.</p>
+          <div class="grid" id="leftGrid"></div>
+          <p><b>How to tell:</b> look at which side parked cars face, which side road signs are on, and where the road's centre line is compared to the camera car. In left-driving countries the steering wheel of cars is on the right.</p>
+          <label class="tv-check learned"><input type="checkbox" data-learn="driving"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="roads" data-title="4. Roads, lines and signs">
+          <h2>4. Roads, lines and signs</h2>
+          <p class="why">Road markings and signs follow national rules, so they're very reliable.</p>
+          <ul>
+            <li><b>Yellow centre lines</b> are normal in the USA, Canada, Mexico and most of South America. In Europe they're rare (Norway is a well-known exception), so a yellow centre line in a European-looking place points to Norway.</li>
+            <li><b>White centre lines</b> are the standard in almost all of Europe, Russia, Africa, Asia and Oceania.</li>
+            <li><b>Yellow edge lines</b> on the side of the road are common in South Africa and nearby countries.</li>
+            <li><b>Warning signs:</b> in Europe (and much of Africa) they're red-bordered triangles. Yellow diamonds are used in the Americas, Australia, New Zealand and much of East and Southeast Asia (Japan, Malaysia, Thailand, Indonesia…).</li>
+            <li><b>Stop signs</b> say STOP in most countries, but watch for local versions: PARE (Brazil and much of South America), ALTO (Mexico and Central America), ARRÊT (Quebec), СТОП (Bulgaria), 止まれ (Japan) and 정지 (South Korea).</li>
+            <li><b>Bollards and poles</b> (the little posts on the roadside) have a different design in almost every European country. They're worth learning once you know the basics; the community sites <i>Plonk It</i> and <i>GeoHints</i> have pictures of each one.</li>
+          </ul>
+          <label class="tv-check learned"><input type="checkbox" data-learn="roads"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="plates" data-title="5. Licence plates">
+          <h2>5. Licence plates</h2>
+          <p class="why">Even blurred plates show their shape and colour.</p>
+          <ul>
+            <li><b>Blue strip on the left</b> with stars: a European Union country (also seen in a few countries near the EU).</li>
+            <li><b>Yellow plates front and back:</b> the Netherlands and Luxembourg. Israel also has yellow plates.</li>
+            <li><b>White front, yellow back:</b> the United Kingdom.</li>
+            <li><b>Red letters on white:</b> Belgium. <b>White with a red border:</b> Denmark.</li>
+            <li><b>Short, almost square plates</b> are common in the Americas and Japan; long, thin plates are typical for Europe.</li>
+          </ul>
+          <label class="tv-check learned"><input type="checkbox" data-learn="plates"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="numbers" data-title="6. Phone codes and domains">
+          <h2>6. Phone codes and website endings</h2>
+          <p class="why">Shop signs, vans and billboards often show a phone number or website. These give you the exact country.</p>
+          <div class="tv-table-wrap"><table class="tv-table tbl"><thead><tr><th>Code</th><th>Country</th><th>Website</th></tr></thead><tbody id="codeTable"></tbody></table></div>
+          <p class="note">Tip: phone numbers on signs are often written without the country code. The length and grouping of local numbers is a clue too, but the website ending is usually easier.</p>
+          <label class="tv-check learned"><input type="checkbox" data-learn="numbers"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="nature" data-title="7. Sun, soil and plants">
+          <h2>7. Sun, soil and plants</h2>
+          <p class="why">When there's no text, the landscape still talks.</p>
+          <ul>
+            <li><b>The sun's direction:</b> outside the tropics, the midday sun is in the <b>south</b> in the northern hemisphere and in the <b>north</b> in the southern hemisphere. Use the compass: if the sun is roughly north, you're probably south of the equator. Near the equator the sun is high and shadows are short.</li>
+            <li><b>Red soil</b> shows up in Brazil, much of Africa, parts of Australia and Southeast Asia.</li>
+            <li><b>Eucalyptus trees</b> (tall, peeling bark, greyish leaves) are native to Australia but are planted widely in Brazil, South Africa, Portugal and Spain.</li>
+            <li><b>Palm trees</b> mean warm climates, but some are planted along European coasts too, so combine with other clues.</li>
+            <li><b>Birch and pine forests</b> with lots of lakes suggest Scandinavia, Finland, the Baltics or Russia.</li>
+            <li><b>Rice fields and dense green hills</b> point to Southeast Asia; <b>dry grass and wide open spaces</b> to places like the US interior, Argentina, South Africa or Australia.</li>
+          </ul>
+          <label class="tv-check learned"><input type="checkbox" data-learn="nature"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="map" data-title="8. Placing the pin">
+          <h2>8. Placing the pin</h2>
+          <p class="why">Points depend on distance, so a good pin matters as much as the right country.</p>
+          <ul>
+            <li><b>Unsure between two regions?</b> Pin between them, towards the more likely one.</li>
+            <li><b>Big countries</b> (USA, Russia, Brazil, Canada, Australia): think about climate and landscape to pick a region before guessing the middle.</li>
+            <li><b>Where do people live?</b> Coverage follows roads and towns. In Australia, Canada and Russia most people live in a narrow band, so pin there.</li>
+            <li><b>Read signs pointing to towns</b> with distances, then find those towns on the map.</li>
+            <li><b>Use the coastline:</b> if you see the sea, you can pin right on the coast of your chosen region.</li>
+          </ul>
+          <label class="tv-check learned"><input type="checkbox" data-learn="map"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="plan" data-title="9. A practice plan">
+          <h2>9. A practice plan that works</h2>
+          <p class="why">Fifteen focused minutes a day beats a three-hour binge once a week.</p>
+          <ol>
+            <li><b>Daily warm-up (5 min):</b> the drills below, or your GeoGuessr decks in TropCards.</li>
+            <li><b>One region per week.</b> For example: Week 1 Scandinavia, Week 2 Eastern Europe, Week 3 South America. Learn its scripts, plates, lines and landscapes, then play maps of just that region.</li>
+            <li><b>Review your mistakes.</b> After a game, look at the rounds you got wrong: what clue did you miss? Write it in a TropCards card.</li>
+            <li><b>Play country streaks</b> to sharpen country guessing without worrying about the exact pin.</li>
+            <li><b>Then add a time limit</b> once you're accurate, to train fast recognition.</li>
+          </ol>
+          <label class="tv-check learned"><input type="checkbox" data-learn="plan"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="drills" data-title="10. Drills">
+          <h2>10. Drills</h2>
+          <p class="why">Quick-fire practice. Your best streak is saved.</p>
+          <div class="tv-segmented" id="drillPick" style="margin-bottom:6px"><button type="button" data-d="letters">Letters → country</button><button type="button" data-d="side">Left or right?</button><button type="button" data-d="codes">Phone code → country</button></div>
+          <div class="quiz" id="quiz"></div>
+          <div class="tv-row" style="justify-content:center;flex-wrap:wrap">
+            <button class="tv-btn tv-btn--sm" type="button" data-deck="letters">Add “letters & scripts” deck to TropCards</button>
+            <button class="tv-btn tv-btn--sm" type="button" data-deck="codes">Add “phone codes & domains” deck</button>
+            <button class="tv-btn tv-btn--sm" type="button" data-deck="side">Add “drive on the left” deck</button>
+          </div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="drills"> I've done the drills</label>
+        </section>
+      </div>
+    </div>
+===SCRIPT===
+  const SCRIPTS = [["Ελληνικά · οδός", "Greek: Greece, Cyprus"], ["רחוב", "Hebrew: Israel"], ["شارع", "Arabic: Middle East, North Africa"], ["ถนน", "Thai: Thailand (loops on the letters)"], ["ផ្លូវ", "Khmer: Cambodia"], ["ຖະໜົນ", "Lao: Laos (rounder than Thai)"], ["길 · 도로", "Hangul: South Korea (circles and lines)"], ["ひらがな · 道路", "Japanese: kana mixed with kanji"], ["道路 · 街", "Chinese characters only: Taiwan, Hong Kong, Macau"], ["मार्ग", "Devanagari (line on top): India, Nepal"], ["সড়ক", "Bengali: Bangladesh, eastern India"], ["මාර්ගය", "Sinhala (very round): Sri Lanka"], ["சாலை", "Tamil: southern India, Sri Lanka"], ["ქუჩა", "Georgian: Georgia"], ["Улица", "Cyrillic: see below"]];
+  const CYR = [["і ї є ґ", "Ukrainian (no ы, э)"], ["ы э ъ", "Russian"], ["ъ used a lot, no ы or э", "Bulgarian"], ["ј љ њ ћ ђ", "Serbian"], ["ѓ ќ ѕ ј", "North Macedonian"], ["ә ғ қ ң ө ұ", "Kazakh"], ["ң ө ү (no ә)", "Kyrgyz"], ["ө ү with long words", "Mongolian"]];
+  const LAT = [["ł ą ę ś ź ż", "Polish"], ["ř ů ě", "Czech"], ["ľ ĺ ŕ ô", "Slovak"], ["ő ű", "Hungarian"], ["ș ț ă", "Romanian"], ["ğ ş ı İ", "Turkish"], ["ð þ", "Icelandic (ð also Faroese)"], ["æ ø å", "Danish or Norwegian"], ["å ä ö (no æ ø)", "Swedish or Finnish"], ["õ ä ö ü", "Estonian"], ["ā ē ī ķ ļ ņ ģ", "Latvian"], ["ė į ų ū", "Lithuanian"], ["ß · straße", "German"], ["ñ", "Spanish"], ["ã õ ç", "Portuguese (Portugal, Brazil)"], ["ë ç", "Albanian"], ["ħ ċ ġ ż", "Maltese"], ["đ ư ơ ạ ế", "Vietnamese (stacked accents)"], ["č ć đ š ž", "Croatian, Bosnian, Serbian (Latin)"], ["č š ž (no ć, đ)", "Slovenian"], ["ij · straat", "Dutch"], ["ŵ ŷ · ll · dd", "Welsh"]];
+  const STREETS = [["straat · weg", "Netherlands, Belgium (Flanders)"], ["Straße · Str.", "Germany, Austria"], ["rue", "France, Belgium (Wallonia)"], ["via · viale", "Italy"], ["calle · avenida", "Spain, Latin America"], ["rua · avenida", "Portugal, Brazil"], ["ulica · ul.", "Poland (also Croatia, Slovakia…)"], ["ulice", "Czechia"], ["utca", "Hungary"], ["strada", "Romania"], ["sokak · cadde", "Turkey"], ["gatan · vägen", "Sweden"], ["vej · gade", "Denmark"], ["vei · gate", "Norway"], ["tie · katu", "Finland"], ["tänav · maantee", "Estonia"], ["iela", "Latvia"], ["gatvė", "Lithuania"], ["jalan · Jl.", "Indonesia, Malaysia"], ["ถนน thanon", "Thailand"]];
+  const LEFT = ["United Kingdom", "Ireland", "Isle of Man", "Jersey", "Malta", "Cyprus", "South Africa", "Lesotho", "Eswatini", "Botswana", "Namibia", "Kenya", "Uganda", "Tanzania", "Mozambique", "Zambia", "Zimbabwe", "Japan", "Thailand", "Malaysia", "Singapore", "Indonesia", "India", "Sri Lanka", "Bangladesh", "Bhutan", "Nepal", "Hong Kong", "Macau", "Australia", "New Zealand", "Christmas Island", "US Virgin Islands"];
+  const RIGHT = ["Netherlands", "Germany", "France", "Spain", "Portugal", "Italy", "Poland", "Sweden", "Norway", "Finland", "Turkey", "Greece", "Russia", "USA", "Canada", "Mexico", "Brazil", "Argentina", "Chile", "Colombia", "Peru", "South Korea", "Taiwan", "Philippines", "Vietnam", "Cambodia", "Israel", "Ghana", "Senegal", "Nigeria", "Mongolia", "Kazakhstan", "Ukraine", "Romania", "Hungary", "Czechia"];
+  const CODES = [["+31", "Netherlands", ".nl"], ["+32", "Belgium", ".be"], ["+33", "France", ".fr"], ["+34", "Spain", ".es"], ["+39", "Italy", ".it"], ["+44", "United Kingdom", ".uk"], ["+353", "Ireland", ".ie"], ["+49", "Germany", ".de"], ["+43", "Austria", ".at"], ["+41", "Switzerland", ".ch"], ["+45", "Denmark", ".dk"], ["+46", "Sweden", ".se"], ["+47", "Norway", ".no"], ["+358", "Finland", ".fi"], ["+48", "Poland", ".pl"], ["+420", "Czechia", ".cz"], ["+36", "Hungary", ".hu"], ["+40", "Romania", ".ro"], ["+30", "Greece", ".gr"], ["+90", "Turkey", ".tr"], ["+351", "Portugal", ".pt"], ["+7", "Russia, Kazakhstan", ".ru / .kz"], ["+380", "Ukraine", ".ua"], ["+1", "USA, Canada", ".us / .ca"], ["+52", "Mexico", ".mx"], ["+55", "Brazil", ".br"], ["+54", "Argentina", ".ar"], ["+56", "Chile", ".cl"], ["+57", "Colombia", ".co"], ["+51", "Peru", ".pe"], ["+27", "South Africa", ".za"], ["+254", "Kenya", ".ke"], ["+61", "Australia", ".au"], ["+64", "New Zealand", ".nz"], ["+81", "Japan", ".jp"], ["+82", "South Korea", ".kr"], ["+886", "Taiwan", ".tw"], ["+66", "Thailand", ".th"], ["+60", "Malaysia", ".my"], ["+62", "Indonesia", ".id"], ["+63", "Philippines", ".ph"], ["+91", "India", ".in"], ["+972", "Israel", ".il"]];
+  let state = TV.load(KEY, null) || {};
+  state = { learned: {}, best: {}, drill: "letters", ...state };
+  const save = () => TV.save(KEY, state);
+  const card = ([s, t]) => `<div class="clue"><div class="sample">${esc(s)}</div><span>${esc(t)}</span></div>`;
+  $("scriptGrid").innerHTML = SCRIPTS.map(card).join("");
+  $("cyrGrid").innerHTML = CYR.map(card).join("");
+  $("latGrid").innerHTML = LAT.map(card).join("");
+  $("streetGrid").innerHTML = STREETS.map(card).join("");
+  $("leftGrid").innerHTML = [["Europe", "United Kingdom, Ireland, Isle of Man, Jersey, Malta, Cyprus"], ["Africa", "South Africa, Lesotho, Eswatini, Botswana, Namibia, Kenya, Uganda, Tanzania, Mozambique, Zambia, Zimbabwe"], ["Asia", "Japan, Thailand, Malaysia, Singapore, Indonesia, India, Sri Lanka, Bangladesh, Bhutan, Nepal, Hong Kong, Macau"], ["Oceania", "Australia, New Zealand, Christmas Island"], ["Americas", "Almost all drive on the right. Exceptions are small Caribbean islands like the US Virgin Islands."]].map(([r, l]) => `<div class="clue"><div class="sample" style="font-size:18px">⬅ ${r}</div><span>${l}</span></div>`).join("");
+  $("codeTable").innerHTML = CODES.map(([c, n, d]) => `<tr><td>${c}</td><td>${n}</td><td>${d}</td></tr>`).join("");
+
+  /* table of contents + progress */
+  const lessons = [...document.querySelectorAll(".lesson")];
+  function renderToc() {
+    const done = lessons.filter((l) => state.learned[l.id]).length;
+    $("toc").innerHTML = `<b style="padding:0 10px">Your progress</b><div class="tv-progress" style="--p:${(done / lessons.length) * 100}%"><i></i></div><span class="tv-small" style="padding:0 10px 6px">${done} of ${lessons.length} lessons</span>` + lessons.map((l) => `<a href="#${l.id}" class="${state.learned[l.id] ? "done" : ""}">${esc(l.dataset.title)}</a>`).join("");
+    document.querySelectorAll("[data-learn]").forEach((c) => { c.checked = !!state.learned[c.dataset.learn]; });
+  }
+  document.addEventListener("change", (e) => {
+    const k = e.target.dataset.learn;
+    if (!k) return;
+    state.learned[k] = e.target.checked; save(); renderToc();
+    if (e.target.checked) TV.log("tropgeo", "Learned", document.getElementById(k).dataset.title.replace(/^\d+\.\s*/, ""));
+  });
+
+  /* drills */
+  const pick = (a) => a[Math.floor(Math.random() * a.length)];
+  const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  let q = null, streak = 0, answered = false;
+  function makeQ() {
+    const d = state.drill;
+    if (d === "letters") {
+      const pool = [...LAT, ...CYR, ...SCRIPTS.slice(0, 14)];
+      const it = pick(pool);
+      const wrong = shuffle(pool.filter((x) => x[1] !== it[1])).slice(0, 3).map((x) => x[1]);
+      return { prompt: it[0], answer: it[1], opts: shuffle([it[1], ...wrong]) };
+    }
+    if (d === "side") {
+      const left = Math.random() < 0.5;
+      const c = pick(left ? LEFT : RIGHT);
+      return { prompt: c, answer: left ? "⬅ Left" : "Right ➡", opts: ["⬅ Left", "Right ➡"] };
+    }
+    const it = pick(CODES);
+    const wrong = shuffle(CODES.filter((x) => x !== it)).slice(0, 3).map((x) => x[1]);
+    return { prompt: `${it[0]}  ·  ${it[2]}`, answer: it[1], opts: shuffle([it[1], ...wrong]) };
+  }
+  function renderQ() {
+    q = makeQ(); answered = false;
+    const best = state.best[state.drill] || 0;
+    $("quiz").innerHTML = `<div class="score">streak ${streak} · best ${best}</div><div class="q">${esc(q.prompt)}</div><div class="opts ${q.opts.length === 2 ? "lr" : ""}">${q.opts.map((o) => `<button type="button" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
+  }
+  $("quiz").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-o]");
+    if (!b || answered) return;
+    answered = true;
+    const ok = b.dataset.o === q.answer;
+    $("quiz").querySelectorAll("[data-o]").forEach((x) => { if (x.dataset.o === q.answer) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
+    if (ok) { streak++; if (streak > (state.best[state.drill] || 0)) { state.best[state.drill] = streak; save(); } }
+    else streak = 0;
+    setTimeout(renderQ, ok ? 600 : 1500);
+  });
+  $("drillPick").addEventListener("click", (e) => { const b = e.target.closest("[data-d]"); if (!b) return; state.drill = b.dataset.d; save(); streak = 0; $("drillPick").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); renderQ(); });
+  $("drillPick").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.dataset.d === state.drill));
+
+  /* decks for TropCards */
+  const DECKS = {
+    letters: { name: "GeoGuessr: letters & scripts", icon: "🔤", cards: [...LAT, ...CYR, ...SCRIPTS.slice(0, 14), ...STREETS].map(([f, b]) => ({ f, r: "", b })) },
+    codes: { name: "GeoGuessr: phone codes & domains", icon: "☎️", cards: CODES.flatMap(([c, n, d]) => [{ f: c, r: "", b: n }, { f: d, r: "", b: n }]) },
+    side: { name: "GeoGuessr: drive on the left", icon: "⬅", cards: [...LEFT.map((c) => ({ f: c, r: "", b: "Left" })), ...RIGHT.map((c) => ({ f: c, r: "", b: "Right" }))] },
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-deck]");
+    if (!b) return;
+    const d = DECKS[b.dataset.deck];
+    const tc = TV.load("tropcards.v1", null) || { decks: [], history: {}, mode: "flip" };
+    if (!Array.isArray(tc.decks)) tc.decks = [];
+    const lib = "tropgeo-" + b.dataset.deck;
+    if (tc.decks.some((x) => x.lib === lib)) return TV.toast("That deck is already in TropCards");
+    tc.decks.push({ id: uid(), name: d.name, icon: d.icon, lang: "", dir: "fb", newPerDay: 15, lib, cards: d.cards.map((c) => ({ id: uid(), ...c, s: "new", due: 0, ivl: 0, ease: 2.5, reps: 0, lapses: 0 })) });
+    TV.save("tropcards.v1", tc);
+    TV.toast(`Added ${d.cards.length} cards to TropCards`);
+  });
+  window.TropGeo = { CODES, LEFT };
+  renderToc(); renderQ();

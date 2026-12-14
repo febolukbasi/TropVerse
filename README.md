@@ -1,15 +1,23 @@
 # TropVerse
 
-Twenty free tools in one website and one GitHub repo. Every tool shares one look
+Fifty free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
-| Learn | Money | Travel | Design | Files & text | Everyday |
-|---|---|---|---|---|---|
-| Tropyglot | Trally | TravelTropia | TropPalette | FileTrop | TropFit |
-| TropCode, **TropCards** | TropSplit | **TropPack** | Tralue | **TropPDF** | **TropFocus** |
-| | **TropSubs** | **TropZone** | **TropPix** | **TropText** | **TropChef** |
-| | **TropSave** | | **TropQR** | | |
+| Category | Tools |
+|---|---|
+| Learn | Tropyglot, TropCode, TropCards, **TropTones**, **TropExam**, **TropBooks**, **TropGrade** |
+| Skills | **TropGeo** (GeoGuessr guide), **TropChess** (chess guide), **TropType**, **TropMath**, **TropRead**, **TropMemo** |
+| Organise | **TropTodo**, **TropHabit**, **TropNotes**, **TropCount**, **TropShop**, **TropSnip** |
+| Money | Trally, TropSplit, TropSubs, TropSave, **TropBudget**, **TropLoan**, **TropPrice** |
+| Health | **TropSleep**, **TropBreathe**, **TropJournal**, **TropGym** |
+| Travel | TravelTropia, TropPack, TropZone |
+| Design | TropPalette, Tralue, TropPix, TropQR |
+| Files & text | FileTrop, TropPDF, TropText, **TropDev** |
+| Everyday | TropFit, TropFocus, TropChef, **TropUnits**, **TropPass**, **TropPick**, **TropTimer**, **TropCalc**, **TropDecide** |
+
+On the home page you can star ☆ favourites (they move to the top and to the front
+of the site menu) and make your own collections with ＋.
 
 **Bold** = new.
 
@@ -93,6 +101,13 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## What changed in this version
+
+**December 2026: 30 new tools.** Twenty-eight tools and two in-depth guides
+(GeoGuessr and chess), plus favourites and collections on the home page. The
+tools were generated from small source files with `dev/gen/build.py`, which
+wraps each one in the shared page frame. Several tools (TropTones, TropGeo,
+TropChess) can add ready-made decks straight into TropCards.
+
 
 **One site.** The 9 existing sites, the hub and 10 new tools are now one repo
 with one design system. TropHub became the home page.

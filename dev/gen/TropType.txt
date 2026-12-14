@@ -1,0 +1,278 @@
+Typing speed test and practice | Type faster, | make fewer typos. | Start typing and the timer starts. TropType measures your words per minute and accuracy, keeps your best scores, and lets you practise with English, Dutch or your own text. | Typing speed test with words per minute, accuracy, a speed chart, personal bests and practice with English, Dutch or your own text.
+===STYLE===
+    .opts { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin-bottom: 14px; }
+    .opts .tv-segmented button { min-width: 44px; }
+    .live { display: flex; justify-content: center; gap: 28px; font: 700 22px var(--tv-mono); color: var(--tv-accent); min-height: 32px; margin-bottom: 8px; }
+    .live span small { font-size: 12px; color: var(--tv-text-3); margin-left: 4px; font-family: var(--tv-font); }
+    .box { position: relative; padding: 22px 26px; border-radius: 20px; border: 1px solid var(--tv-line); background: var(--tv-surface); cursor: text; }
+    .box.blur::after { content: "Click here or press any key to focus"; position: absolute; inset: 0; display: grid; place-items: center; border-radius: 20px; background: color-mix(in srgb, var(--tv-bg) 70%, transparent); backdrop-filter: blur(3px); font-weight: 700; color: var(--tv-text); }
+    .words { height: calc(3 * 2.2em); overflow: hidden; font: 500 24px/2.2em var(--tv-mono); color: var(--tv-text-3); display: flex; flex-wrap: wrap; align-content: flex-start; column-gap: 0.6em; user-select: none; position: relative; }
+    .w { position: relative; white-space: nowrap; }
+    .w.bad { text-decoration: underline wavy var(--tv-danger) 1px; text-underline-offset: 6px; }
+    .c.ok { color: var(--tv-text); }
+    .c.no { color: var(--tv-danger); }
+    .c.extra { color: color-mix(in srgb, var(--tv-danger) 70%, var(--tv-text-3)); }
+    .caret { position: absolute; width: 2px; height: 1.3em; background: var(--tv-accent); border-radius: 2px; transition: left 0.08s, top 0.08s; animation: blink 1s step-end infinite; }
+    .typing .caret { animation: none; }
+    @keyframes blink { 50% { opacity: 0; } }
+    #hidden { position: absolute; opacity: 0; pointer-events: none; left: 0; top: 0; width: 1px; height: 1px; }
+    .hint { text-align: center; margin-top: 12px; }
+    .result { display: none; }
+    .result.show { display: block; }
+    .bigs { display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-end; margin-bottom: 14px; }
+    .bigs div span { display: block; font-size: 13px; color: var(--tv-text-3); }
+    .bigs div b { font-size: 48px; font-weight: 800; line-height: 1; color: var(--tv-accent); font-variant-numeric: tabular-nums; }
+    .bigs div.small b { font-size: 24px; color: var(--tv-text); }
+    .chart { width: 100%; height: 160px; }
+    .custom { margin-top: 12px; }
+    .hist td, .hist th { font-variant-numeric: tabular-nums; }
+    .pb { color: var(--tv-warn); font-weight: 700; }
+===BODY===
+    <div class="opts">
+      <div class="tv-segmented" id="lang"><button type="button" data-v="en">English</button><button type="button" data-v="nl">Nederlands</button><button type="button" data-v="custom">My text</button></div>
+      <div class="tv-segmented" id="mode"><button type="button" data-v="time">time</button><button type="button" data-v="words">words</button></div>
+      <div class="tv-segmented" id="amount"></div>
+      <label class="tv-check"><input type="checkbox" id="punct"> punctuation</label>
+      <label class="tv-check"><input type="checkbox" id="nums"> numbers</label>
+    </div>
+    <div class="custom" id="customBox" hidden>
+      <label class="tv-field"><span class="tv-label">Paste the text you want to practise (song lines, vocabulary, code…)</span><textarea class="tv-textarea" id="customText" rows="3"></textarea></label>
+    </div>
+    <div class="live" id="live"></div>
+    <div class="box" id="box">
+      <div class="words" id="words"></div>
+      <input id="hidden" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type here">
+    </div>
+    <p class="hint tv-small"><span class="tv-kbd">Tab</span> or <span class="tv-kbd">Esc</span> restarts · <span class="tv-kbd">Ctrl</span>+<span class="tv-kbd">Backspace</span> clears a word</p>
+
+    <section class="tv-card tv-card--pad result" id="result">
+      <div class="bigs" id="bigs"></div>
+      <svg class="chart" id="chart" viewBox="0 0 600 160" preserveAspectRatio="none" aria-label="Speed during the test"></svg>
+      <div class="tv-row" style="margin-top:10px"><button class="tv-btn tv-btn--primary" type="button" id="again">Again</button><span class="tv-small" id="tip"></span></div>
+    </section>
+
+    <section class="tv-card tv-card--pad" style="margin-top:16px">
+      <div class="tv-card__head"><h2>Your tests</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearHist">Clear</button></div>
+      <div class="tv-kpis" id="kpis" style="margin-bottom:12px"></div>
+      <div class="tv-table-wrap"><table class="tv-table hist"><thead><tr><th>When</th><th>Test</th><th>WPM</th><th>Accuracy</th><th>Raw</th></tr></thead><tbody id="hist"></tbody></table></div>
+    </section>
+===SCRIPT===
+  const EN = "the be to of and a in that have it for not on with he as you do at this but his by from they we say her she or an will my one all would there their what so up out if about who get which go me when make can like time no just him know take people into year your good some could them see other than then now look only come its over think also back after use two how our work first well way even new want because any these give day most us is was are been has had did said very much where through long should those while home before here still life great every under last never same another few old small since might house again place world thing find tell ask feel try leave call keep let begin seem help talk turn start show hear play run move live believe hold bring happen write provide sit stand lose pay meet include continue set learn change lead understand watch follow stop create speak read allow add spend grow open walk win offer remember love consider appear buy wait serve die send expect build stay fall cut reach kill remain".split(" ");
+  const NL = "de het een en van ik te dat die in is je niet op met voor zijn er maar om hij ook als dan aan bij nog wat of uit door naar zo kan al wel moet heb worden dit was over hier nu hebben we zij hoe waar wie werd geen meer veel kunnen zou alles iets mij hem haar ons jullie hun mijn jouw onze toen tot omdat want dus nooit altijd vaak soms misschien echt goed groot klein nieuw oud lang kort mooi snel langzaam vandaag morgen gisteren tijd dag week jaar uur huis werk school stad land water brood koffie thee fiets auto trein boek vriend familie kind mensen man vrouw hand hoofd oog weer zon regen wind kijken lopen gaan komen zien zeggen doen maken weten denken geven nemen willen zitten staan liggen eten drinken lezen schrijven spreken horen werken spelen leren wonen kopen betalen helpen vragen antwoorden beginnen stoppen blijven houden voelen lachen slapen fietsen koken wachten".split(" ");
+  const PUNCT = [",", ".", "?", "!", ";", ":"];
+  let state = TV.load(KEY, null);
+  if (!state || typeof state !== "object") state = {};
+  state = { lang: "en", mode: "time", amount: 30, punct: false, nums: false, custom: "The quick brown fox jumps over the lazy dog.", hist: [], ...state };
+  const save = () => TV.save(KEY, state);
+  const AMOUNTS = { time: [15, 30, 60, 120], words: [10, 25, 50, 100] };
+  const rnd = (n) => Math.floor(Math.random() * n);
+
+  function makeWords(n) {
+    if (state.lang === "custom") {
+      const w = state.custom.trim().split(/\s+/).filter(Boolean);
+      if (!w.length) return ["type", "something", "in", "the", "box", "above"];
+      const out = [];
+      while (out.length < n) out.push(...w);
+      return out.slice(0, state.mode === "words" ? Math.min(n, out.length) : n);
+    }
+    const src = state.lang === "nl" ? NL : EN;
+    const out = [];
+    let cap = true;
+    for (let i = 0; i < n; i++) {
+      let w = src[rnd(src.length)];
+      if (out.length && w === out[out.length - 1]) w = src[rnd(src.length)];
+      if (state.nums && Math.random() < 0.12) w = String(rnd(Math.random() < 0.5 ? 100 : 10000));
+      if (state.punct) {
+        if (cap) w = w[0].toUpperCase() + w.slice(1);
+        cap = false;
+        if (Math.random() < 0.18 && i < n - 1) { const p = PUNCT[rnd(PUNCT.length)]; w += p; cap = ".?!".includes(p); }
+      }
+      out.push(w);
+    }
+    if (state.punct && !/[.?!]$/.test(out[out.length - 1])) out[out.length - 1] += ".";
+    return out;
+  }
+
+  let words = [], typed = [], cur = 0, started = 0, ended = false, timer = 0, samples = [], keys = { ok: 0, bad: 0 }, lastSecond = 0;
+  const inp = $("hidden");
+
+  function setupOpts() {
+    const seg = (id, v) => $(id).querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === String(v)));
+    if (!AMOUNTS[state.mode].includes(+state.amount)) state.amount = AMOUNTS[state.mode][1];
+    $("amount").innerHTML = AMOUNTS[state.mode].map((a) => `<button type="button" data-v="${a}">${a}</button>`).join("");
+    seg("lang", state.lang); seg("mode", state.mode); seg("amount", state.amount);
+    $("punct").checked = state.punct; $("nums").checked = state.nums;
+    $("customBox").hidden = state.lang !== "custom";
+    $("customText").value = state.custom;
+    $("punct").disabled = $("nums").disabled = state.lang === "custom";
+  }
+  function reset() {
+    clearInterval(timer);
+    words = makeWords(state.mode === "time" ? 220 : +state.amount);
+    typed = words.map(() => "");
+    cur = 0; started = 0; ended = false; samples = []; keys = { ok: 0, bad: 0 }; lastSecond = 0;
+    inp.value = "";
+    $("result").classList.remove("show");
+    $("box").classList.remove("typing");
+    $("words").scrollTop = 0;
+    drawAll();
+    live();
+    focus();
+  }
+  function wordHTML(i) {
+    const w = words[i], t = typed[i];
+    let h = "";
+    for (let j = 0; j < Math.max(w.length, t.length); j++) {
+      if (j >= w.length) h += `<span class="c extra">${esc(t[j])}</span>`;
+      else if (j >= t.length) h += `<span class="c">${esc(w[j])}</span>`;
+      else h += `<span class="c ${t[j] === w[j] ? "ok" : "no"}">${esc(w[j])}</span>`;
+    }
+    return h;
+  }
+  function drawAll() {
+    $("words").innerHTML = words.map((w, i) => `<span class="w" data-i="${i}">${wordHTML(i)}</span>`).join("") + `<span class="caret" id="caret"></span>`;
+    placeCaret();
+  }
+  function drawWord(i) {
+    const el = $("words").querySelector(`[data-i="${i}"]`);
+    if (!el) return;
+    el.innerHTML = wordHTML(i);
+    el.classList.toggle("bad", i < cur && typed[i] !== words[i]);
+  }
+  function placeCaret() {
+    const box = $("words"), el = box.querySelector(`[data-i="${cur}"]`), caret = $("caret");
+    if (!el || !caret) return;
+    const chars = el.querySelectorAll(".c");
+    const n = typed[cur].length;
+    let left, top;
+    if (n === 0) { left = el.offsetLeft; top = el.offsetTop; }
+    else { const c = chars[Math.min(n, chars.length) - 1]; left = el.offsetLeft + c.offsetLeft + c.offsetWidth; top = el.offsetTop; }
+    // keep the current line as the 2nd visible line
+    const lh = parseFloat(getComputedStyle(box).lineHeight);
+    const line = Math.round(el.offsetTop / lh);
+    box.scrollTop = Math.max(0, (line - 1) * lh);
+    caret.style.left = left + "px";
+    caret.style.top = top + (lh - caret.offsetHeight) / 2 + "px";
+  }
+  function stats(now) {
+    const mins = Math.max(1 / 60, ((now || performance.now()) - started) / 60000);
+    let correct = 0, all = 0;
+    for (let i = 0; i <= cur && i < words.length; i++) {
+      all += typed[i].length + (i < cur ? 1 : 0);
+      if (i < cur && typed[i] === words[i]) correct += words[i].length + 1;
+      else if (i === cur && typed[i] === words[i]) correct += words[i].length;
+    }
+    const acc = keys.ok + keys.bad ? (keys.ok / (keys.ok + keys.bad)) * 100 : 100;
+    return { wpm: correct / 5 / mins, raw: all / 5 / mins, acc, mins };
+  }
+  function live() {
+    if (!started) { $("live").innerHTML = state.mode === "time" ? `<span>${state.amount}<small>s</small></span>` : `<span>0/${words.length}<small>words</small></span>`; return; }
+    const s = stats();
+    const left = state.mode === "time" ? `<span>${Math.max(0, Math.ceil(state.amount - (performance.now() - started) / 1000))}<small>s</small></span>` : `<span>${cur}/${words.length}<small>words</small></span>`;
+    $("live").innerHTML = `${left}<span>${Math.round(s.wpm)}<small>wpm</small></span><span>${Math.round(s.acc)}<small>%</small></span>`;
+  }
+  function tick() {
+    const el = (performance.now() - started) / 1000;
+    const sec = Math.floor(el);
+    if (sec > lastSecond) { lastSecond = sec; samples.push(Math.round(stats().wpm)); }
+    if (state.mode === "time" && el >= state.amount) finish();
+    else live();
+  }
+  function begin() { started = performance.now(); $("box").classList.add("typing"); timer = setInterval(tick, 100); }
+
+  inp.addEventListener("input", () => {
+    if (ended) { inp.value = ""; return; }
+    if (!started) begin();
+    let v = inp.value;
+    const before = typed[cur];
+    if (/\s/.test(v)) {
+      const word = v.split(/\s/)[0];
+      if (!word && !before) { inp.value = ""; return; } // no empty words
+      typed[cur] = word;
+      countKeys(before, word);
+      if (words[cur]) keys[typed[cur] === words[cur] ? "ok" : "bad"]++; // the space
+      const done = cur;
+      cur++;
+      drawWord(done);
+      inp.value = "";
+      if (cur >= words.length) { if (state.mode === "words") return finish(); words.push(...makeWords(100)); typed.push(...Array(100).fill("")); drawAll(); }
+    } else {
+      countKeys(before, v);
+      typed[cur] = v.slice(0, words[cur].length + 12);
+      drawWord(cur);
+      if (state.mode === "words" && cur === words.length - 1 && typed[cur] === words[cur]) { cur++; return finish(); }
+    }
+    placeCaret();
+    live();
+  });
+  function countKeys(before, after) {
+    if (after.length <= before.length) return;
+    for (let j = before.length; j < after.length; j++) keys[words[cur] && after[j] === words[cur][j] ? "ok" : "bad"]++;
+  }
+  inp.addEventListener("keydown", (e) => {
+    if (e.key === "Tab" || e.key === "Escape") { e.preventDefault(); reset(); return; }
+    if (ended) return;
+    if (e.key === "Backspace" && (e.ctrlKey || e.altKey || e.metaKey)) { e.preventDefault(); typed[cur] = ""; inp.value = ""; drawWord(cur); placeCaret(); return; }
+    if (e.key === "Backspace" && inp.value === "" && cur > 0 && typed[cur - 1] !== words[cur - 1]) {
+      e.preventDefault();
+      cur--;
+      inp.value = typed[cur];
+      drawWord(cur); drawWord(cur + 1);
+      placeCaret();
+    }
+  });
+  function finish() {
+    if (ended) return;
+    ended = true;
+    clearInterval(timer);
+    const now = state.mode === "time" ? started + state.amount * 1000 : performance.now();
+    const s = stats(now);
+    if (!samples.length || samples.length < Math.floor((now - started) / 1000)) samples.push(Math.round(s.wpm));
+    $("box").classList.remove("typing");
+    live();
+    const test = `${state.lang === "custom" ? "own text" : state.lang === "nl" ? "Dutch" : "English"} · ${state.amount} ${state.mode === "time" ? "s" : "words"}${state.punct && state.lang !== "custom" ? " · punct" : ""}${state.nums && state.lang !== "custom" ? " · nums" : ""}`;
+    const prevBest = Math.max(0, ...state.hist.filter((h) => h.test === test).map((h) => h.wpm));
+    const rec = { t: Date.now(), test, wpm: Math.round(s.wpm), raw: Math.round(s.raw), acc: Math.round(s.acc * 10) / 10, secs: Math.round((now - started) / 1000) };
+    if (s.mins * 60 < 3 || rec.wpm === 0) { reset(); return; }
+    state.hist.unshift(rec);
+    state.hist = state.hist.slice(0, 100);
+    save();
+    TV.log("troptype", "Typing test", `${rec.wpm} wpm · ${rec.acc}%`);
+    const isPb = rec.wpm > prevBest && prevBest > 0;
+    $("bigs").innerHTML = `<div><span>wpm${isPb ? ' · <span class="pb">new best!</span>' : ""}</span><b>${rec.wpm}</b></div><div><span>accuracy</span><b>${rec.acc}%</b></div>
+      <div class="small"><span>raw</span><b>${rec.raw}</b></div><div class="small"><span>keys right / wrong</span><b>${keys.ok} / ${keys.bad}</b></div><div class="small"><span>time</span><b>${rec.secs}s</b></div><div class="small"><span>test</span><b style="font-size:16px">${esc(test)}</b></div>`;
+    const max = Math.max(...samples, 10);
+    const pts = samples.map((v, i) => `${(i / Math.max(1, samples.length - 1)) * 600},${150 - (v / max) * 135}`).join(" ");
+    $("chart").innerHTML = `<polyline fill="none" stroke="var(--tv-accent)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" points="${pts}"/><text x="4" y="14" font-size="12" fill="var(--tv-text-3)">${max} wpm</text>`;
+    $("tip").textContent = rec.acc < 92 ? "Tip: slow down a little. Accuracy first, speed follows." : rec.wpm < 35 ? "Tip: keep your eyes on the screen, not the keyboard." : "Nice. Try punctuation or numbers for a challenge.";
+    $("result").classList.add("show");
+    renderHist();
+    $("again").focus();
+  }
+  function renderHist() {
+    const h = state.hist;
+    const best = Math.max(0, ...h.map((x) => x.wpm));
+    const last10 = h.slice(0, 10);
+    $("kpis").innerHTML = `<div class="tv-kpi"><span>Best</span><b>${best || "—"} wpm</b></div><div class="tv-kpi"><span>Average, last 10</span><b>${last10.length ? Math.round(last10.reduce((a, x) => a + x.wpm, 0) / last10.length) : "—"} wpm</b></div><div class="tv-kpi"><span>Accuracy, last 10</span><b>${last10.length ? (last10.reduce((a, x) => a + x.acc, 0) / last10.length).toFixed(1) : "—"}%</b></div><div class="tv-kpi"><span>Tests</span><b>${h.length}</b></div>`;
+    $("hist").innerHTML = h.slice(0, 20).map((x) => `<tr><td>${new Date(x.t).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</td><td>${esc(x.test)}</td><td><b>${x.wpm}</b></td><td>${x.acc}%</td><td>${x.raw}</td></tr>`).join("") || `<tr><td colspan="5" class="tv-small">No tests yet.</td></tr>`;
+  }
+  const focus = () => { inp.focus({ preventScroll: true }); $("box").classList.remove("blur"); };
+  $("box").addEventListener("click", focus);
+  inp.addEventListener("blur", () => setTimeout(() => { if (document.activeElement !== inp && !ended) $("box").classList.add("blur"); }, 50));
+  document.addEventListener("keydown", (e) => {
+    if (document.activeElement === inp || /input|textarea|select/i.test(document.activeElement.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.key === "Tab" || e.key === "Escape") { e.preventDefault(); reset(); return; }
+    if (e.key.length === 1 && !ended) focus();
+  });
+  $("again").addEventListener("click", reset);
+  const pick = (id, key, conv) => $(id).addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) { state[key] = conv ? conv(b.dataset.v) : b.dataset.v; save(); setupOpts(); reset(); } });
+  pick("lang", "lang"); pick("mode", "mode"); pick("amount", "amount", Number);
+  $("punct").addEventListener("change", (e) => { state.punct = e.target.checked; save(); reset(); });
+  $("nums").addEventListener("change", (e) => { state.nums = e.target.checked; save(); reset(); });
+  let ct = null;
+  $("customText").addEventListener("input", () => { clearTimeout(ct); ct = setTimeout(() => { state.custom = $("customText").value.slice(0, 5000); save(); reset(); $("customText").focus(); }, 600); });
+  $("clearHist").addEventListener("click", () => { if (state.hist.length && confirm("Clear all test results?")) { state.hist = []; save(); renderHist(); } });
+  window.addEventListener("resize", placeCaret);
+  setupOpts();
+  renderHist();
+  reset();

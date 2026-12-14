@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropPick · Coin, dice, wheel and team maker</title>
+  <meta name="description" content="Random picker: wheel of names, coin flip, dice roller, random numbers, team generator and list shuffler.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .tabs { margin-bottom: 16px; flex-wrap: wrap; }
+    .pane { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 340px); align-items: start; }
+    @media (max-width: 880px) { .pane { grid-template-columns: 1fr; } }
+    .wheelbox { position: relative; display: grid; place-items: center; padding: 10px; }
+    #wheel { width: min(100%, 460px); aspect-ratio: 1; }
+    .pointer { position: absolute; top: 2px; left: 50%; transform: translateX(-50%); width: 0; height: 0; border-left: 14px solid transparent; border-right: 14px solid transparent; border-top: 26px solid var(--tv-text); filter: drop-shadow(0 2px 4px rgba(0,0,0,.4)); }
+    .winner { text-align: center; min-height: 44px; font-size: 28px; font-weight: 800; color: var(--tv-accent); }
+    .big { display: grid; place-items: center; gap: 16px; padding: 26px 10px; text-align: center; }
+    .coin { width: 150px; height: 150px; border-radius: 50%; display: grid; place-items: center; font-size: 26px; font-weight: 800; background: radial-gradient(circle at 35% 30%, #fff6c9, #e8c45a 55%, #a7822a); color: #4a3608; box-shadow: inset 0 0 0 6px rgba(0,0,0,.08), 0 12px 30px -10px rgba(0,0,0,.6); }
+    .coin.flip { animation: flip 0.9s cubic-bezier(.3,.7,.3,1); }
+    @keyframes flip { 0% { transform: rotateY(0) translateY(0); } 50% { transform: rotateY(900deg) translateY(-50px); } 100% { transform: rotateY(1800deg) translateY(0); } }
+    .dice { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+    .die { width: 74px; height: 74px; border-radius: 16px; display: grid; place-items: center; font: 800 30px var(--tv-mono); background: var(--tv-raised); border: 1px solid var(--tv-line-strong); box-shadow: 0 6px 18px -10px rgba(0,0,0,.6); }
+    .die.roll { animation: roll 0.5s ease-out; }
+    @keyframes roll { 0% { transform: rotate(-200deg) scale(.6); opacity: .4; } 100% { transform: none; opacity: 1; } }
+    .total { font-size: 18px; color: var(--tv-text-2); }
+    .total b { font-size: 36px; color: var(--tv-accent); }
+    .nums { font: 800 54px var(--tv-mono); color: var(--tv-accent); word-break: break-word; }
+    .nums.many { font-size: 26px; line-height: 1.6; }
+    .teams { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+    .team { padding: 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); }
+    .team b { display: block; margin-bottom: 6px; color: var(--tv-accent); }
+    .team ol { margin: 0; padding-left: 20px; line-height: 1.7; }
+    .line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .line .tv-input, .line .tv-select { width: 110px; height: 40px; }
+    .stat { color: var(--tv-text-2); font-size: 14px; }
+    .hist { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; max-width: 520px; }
+    .hist span { width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; font-size: 12px; font-weight: 700; background: var(--tv-raised); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="troppick"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Rd</span><span class="tv-eyebrow">Everyday</span></div>
+      <h1 class="tv-h1">Can't decide? <span class="tv-accent">Let chance pick.</span></h1>
+      <p class="tv-lead">Spin a wheel of names, flip a coin, roll dice, draw random numbers, split people into fair teams or shuffle a list. Truly random, using your browser's secure random numbers.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="wheel">🎡 Wheel</button><button type="button" data-tab="coin">🪙 Coin</button><button type="button" data-tab="dice">🎲 Dice</button><button type="button" data-tab="num">🔢 Number</button><button type="button" data-tab="teams">👥 Teams</button><button type="button" data-tab="order">🔀 Shuffle</button></div>
+
+    <section data-p="wheel" class="pane">
+      <div class="tv-card tv-card--pad"><div class="wheelbox"><canvas id="wheel" width="920" height="920"></canvas><span class="pointer"></span></div><div class="winner" id="winner"></div><div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="spin">Spin</button></div></div>
+      <div class="tv-card tv-card--pad tv-stack">
+        <label class="tv-field"><span class="tv-label">Options, one per line</span><textarea class="tv-textarea" id="wheelText" rows="10"></textarea></label>
+        <label class="tv-check"><input type="checkbox" id="removeWin"> Remove the winner after each spin</label>
+        <div class="tv-row"><button class="tv-btn tv-btn--sm" type="button" id="wheelShuffle">Shuffle order</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="wheelReset">Restore removed</button></div>
+      </div>
+    </section>
+
+    <section data-p="coin" class="tv-card" hidden>
+      <div class="big"><div class="coin" id="coin">?</div><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="flip">Flip</button><p class="stat" id="coinStat"></p><div class="hist" id="coinHist"></div></div>
+    </section>
+
+    <section data-p="dice" class="tv-card" hidden>
+      <div class="big">
+        <div class="line"><label>Dice <input class="tv-input" type="number" id="dN" min="1" max="20" value="2"></label><label>Sides <select class="tv-select" id="dS"><option>4</option><option selected>6</option><option>8</option><option>10</option><option>12</option><option>20</option><option>100</option></select></label><label>+ <input class="tv-input" type="number" id="dMod" value="0" style="width:80px"></label></div>
+        <div class="dice" id="dice"></div>
+        <div class="total" id="dTotal"></div>
+        <button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="roll">Roll</button>
+      </div>
+    </section>
+
+    <section data-p="num" class="tv-card" hidden>
+      <div class="big">
+        <div class="line">From <input class="tv-input" type="number" id="nMin" value="1"> to <input class="tv-input" type="number" id="nMax" value="100"> · how many <input class="tv-input" type="number" id="nCount" value="1" min="1" max="500" style="width:80px"> <label class="tv-check"><input type="checkbox" id="nUnique" checked> no repeats</label> <label class="tv-check"><input type="checkbox" id="nSort"> sorted</label></div>
+        <div class="nums" id="nums">?</div>
+        <div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="draw">Draw</button><button class="tv-btn" type="button" id="copyNums">Copy</button></div>
+      </div>
+    </section>
+
+    <section data-p="teams" class="pane" hidden>
+      <div class="tv-card tv-card--pad tv-stack">
+        <div class="line"><select class="tv-select" id="tMode" style="width:auto"><option value="n">Number of teams</option><option value="size">People per team</option></select><input class="tv-input" type="number" id="tVal" min="1" value="2"><button class="tv-btn tv-btn--primary" type="button" id="makeTeams">Make teams</button><button class="tv-btn" type="button" id="copyTeams">Copy</button></div>
+        <div class="teams" id="teams"></div>
+      </div>
+      <div class="tv-card tv-card--pad"><label class="tv-field"><span class="tv-label">Names, one per line</span><textarea class="tv-textarea" id="teamText" rows="12"></textarea></label></div>
+    </section>
+
+    <section data-p="order" class="pane" hidden>
+      <div class="tv-card tv-card--pad tv-stack"><div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="shuffle">Shuffle</button><button class="tv-btn" type="button" id="copyOrder">Copy</button></div><ol id="order" style="margin:0;padding-left:24px;line-height:1.9;font-size:17px"></ol></div>
+      <div class="tv-card tv-card--pad"><label class="tv-field"><span class="tv-label">Your list, one per line</span><textarea class="tv-textarea" id="orderText" rows="12"></textarea></label></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

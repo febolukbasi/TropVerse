@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropPrice · Unit prices, discounts, VAT and tips</title>
+  <meta name="description" content="Price calculators: compare unit prices (per kg, litre or piece), discounts, VAT, tips and splitting the bill, fuel costs, and price in hours of work.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); margin-top: 16px; }
+    .grid .tv-card { display: flex; flex-direction: column; gap: 12px; }
+    .rows { display: grid; gap: 8px; }
+    .row { display: grid; grid-template-columns: minmax(0, 1.3fr) 90px 60px 80px 74px minmax(0, 1fr) 30px; gap: 6px; align-items: center; }
+    .row.head { font-size: 11.5px; color: var(--tv-text-3); font-weight: 700; }
+    .row .tv-input, .row .tv-select { height: 38px; padding: 0 8px; }
+    .row .per { font: 700 14px var(--tv-mono); text-align: right; white-space: nowrap; }
+    .row.best .per { color: var(--tv-ok); }
+    .row.best { background: var(--tv-ok-soft); border-radius: 12px; }
+    @media (max-width: 760px) { .row { grid-template-columns: 1fr 1fr 1fr; } .row.head { display: none; } .row .per { text-align: left; grid-column: span 2; } }
+    .big { font-size: 30px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--tv-accent); }
+    .line { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+    .line .tv-field { flex: 1; min-width: 100px; }
+    .sub { color: var(--tv-text-2); font-size: 14px; line-height: 1.5; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropprice"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">%</span><span class="tv-eyebrow">Money</span></div>
+      <h1 class="tv-h1">Is it really <span class="tv-accent">a good deal?</span></h1>
+      <p class="tv-lead">Compare price per kilo or litre, work out discounts, VAT and tips, split a trip's fuel costs, and see what something costs in hours of work.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <section class="tv-card tv-card--pad">
+      <div class="tv-card__head"><h2>Which one is cheapest?</h2><span class="tv-row"><select class="tv-select" id="cur" style="width:auto;height:34px" aria-label="Currency"></select><button class="tv-btn tv-btn--sm" type="button" id="addRow">＋ Option</button></span></div>
+      <div class="rows" id="rows"></div>
+      <p class="sub" id="cmpOut" style="margin:0"></p>
+    </section>
+    <div class="grid">
+      <section class="tv-card tv-card--pad">
+        <h2 style="margin:0;font-size:17px">Discount</h2>
+        <div class="line"><label class="tv-field"><span class="tv-label">Price</span><input class="tv-input" id="dP" type="number" value="80" step="0.01"></label><label class="tv-field"><span class="tv-label">% off</span><input class="tv-input" id="dA" type="number" value="25"></label><label class="tv-field"><span class="tv-label">Extra % off</span><input class="tv-input" id="dB" type="number" value="0"></label></div>
+        <div class="big" id="dOut"></div><div class="sub" id="dSub"></div>
+      </section>
+      <section class="tv-card tv-card--pad">
+        <h2 style="margin:0;font-size:17px">VAT</h2>
+        <div class="line"><label class="tv-field"><span class="tv-label">Amount</span><input class="tv-input" id="vA" type="number" value="100" step="0.01"></label><label class="tv-field"><span class="tv-label">VAT %</span><input class="tv-input" id="vR" type="number" value="21" step="0.1"></label></div>
+        <div class="chips"><button class="tv-chip" type="button" data-vat="21">21% NL standard</button><button class="tv-chip" type="button" data-vat="9">9% NL low</button><button class="tv-chip" type="button" data-vat="19">19% DE</button><button class="tv-chip" type="button" data-vat="20">20% UK/TR</button></div>
+        <div class="sub" id="vOut"></div>
+      </section>
+      <section class="tv-card tv-card--pad">
+        <h2 style="margin:0;font-size:17px">Tip &amp; split the bill</h2>
+        <div class="line"><label class="tv-field"><span class="tv-label">Bill</span><input class="tv-input" id="tB" type="number" value="84.5" step="0.01"></label><label class="tv-field"><span class="tv-label">Tip %</span><input class="tv-input" id="tT" type="number" value="10"></label><label class="tv-field"><span class="tv-label">People</span><input class="tv-input" id="tN" type="number" value="3" min="1"></label></div>
+        <label class="tv-check"><input type="checkbox" id="tRound"> Round the total up</label>
+        <div class="big" id="tOut"></div><div class="sub" id="tSub"></div>
+      </section>
+      <section class="tv-card tv-card--pad">
+        <h2 style="margin:0;font-size:17px">Trip fuel cost</h2>
+        <div class="tv-segmented" id="fType"><button type="button" data-v="fuel">Petrol / diesel</button><button type="button" data-v="ev">Electric</button></div>
+        <div class="line"><label class="tv-field"><span class="tv-label">Distance (km)</span><input class="tv-input" id="fD" type="number" value="250"></label><label class="tv-field"><span class="tv-label" id="fUseL">Use (L/100 km)</span><input class="tv-input" id="fU" type="number" value="6.5" step="0.1"></label><label class="tv-field"><span class="tv-label" id="fPriceL">Price per litre</span><input class="tv-input" id="fP" type="number" value="2.05" step="0.01"></label></div>
+        <div class="line"><label class="tv-field"><span class="tv-label">People sharing</span><input class="tv-input" id="fN" type="number" value="1" min="1"></label><label class="tv-check" style="padding-bottom:10px"><input type="checkbox" id="fRet"> Return trip</label></div>
+        <div class="big" id="fOut"></div><div class="sub" id="fSub"></div>
+      </section>
+      <section class="tv-card tv-card--pad">
+        <h2 style="margin:0;font-size:17px">Worth it? Price in hours of work</h2>
+        <div class="line"><label class="tv-field"><span class="tv-label">Price</span><input class="tv-input" id="hP" type="number" value="1200"></label><label class="tv-field"><span class="tv-label">You earn (net)</span><input class="tv-input" id="hW" type="number" value="2400"></label><label class="tv-field"><span class="tv-label">per</span><select class="tv-select" id="hPer"><option value="h">hour</option><option value="m" selected>month</option><option value="y">year</option></select></label></div>
+        <div class="big" id="hOut"></div><div class="sub" id="hSub"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

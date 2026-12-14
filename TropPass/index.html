@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropPass · Strong passwords and passphrases</title>
+  <meta name="description" content="Password and passphrase generator with a strength checker. Uses your browser&#x27;s secure random numbers; nothing is stored or sent.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .tabs { margin-bottom: 16px; }
+    .out { display: flex; gap: 8px; align-items: stretch; }
+    .pw { flex: 1; min-width: 0; padding: 16px 18px; border-radius: 16px; border: 1px solid var(--tv-line); background: var(--tv-raised); font: 600 22px/1.4 var(--tv-mono); word-break: break-all; letter-spacing: 0.02em; user-select: all; }
+    .pw .d { color: var(--tv-accent); } .pw .s { color: var(--tv-warn); }
+    .out .tv-btn { height: auto; }
+    .meter { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin: 14px 0 6px; }
+    .meter i { height: 6px; border-radius: 9px; background: var(--tv-hover); }
+    .meter.l1 i:nth-child(-n+1) { background: var(--tv-danger); }
+    .meter.l2 i:nth-child(-n+2) { background: var(--tv-warn); }
+    .meter.l3 i:nth-child(-n+3) { background: var(--tv-ok); }
+    .meter.l4 i { background: var(--tv-ok); }
+    .opts { display: grid; gap: 14px; margin-top: 16px; }
+    .range-row { display: flex; align-items: center; gap: 12px; }
+    .range-row input[type="range"] { flex: 1; accent-color: var(--tv-accent); }
+    .range-row b { width: 40px; text-align: right; font: 700 18px var(--tv-mono); }
+    .checks { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+    .more { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; }
+    .more li { display: flex; gap: 8px; align-items: center; padding: 8px 12px; border-radius: 10px; background: var(--tv-surface); border: 1px solid var(--tv-line); font: 500 15px var(--tv-mono); word-break: break-all; }
+    .more li span { flex: 1; }
+    .check-in { font: 500 18px var(--tv-mono); height: 54px; }
+    .findings { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 6px; }
+    .findings li { padding: 8px 12px; border-radius: 10px; background: var(--tv-surface); border: 1px solid var(--tv-line); font-size: 14px; }
+    .findings li.bad { border-color: color-mix(in srgb, var(--tv-danger) 50%, var(--tv-line)); }
+    .findings li.good { border-color: color-mix(in srgb, var(--tv-ok) 50%, var(--tv-line)); }
+    .tips { margin: 0; padding-left: 20px; line-height: 1.65; color: var(--tv-text-2); }
+    .tips b { color: var(--tv-text); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="troppass"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Pw</span><span class="tv-eyebrow">Everyday</span></div>
+      <h1 class="tv-h1">Strong passwords <span class="tv-accent">you can actually remember.</span></h1>
+      <p class="tv-lead">Make random passwords, easy-to-type passphrases and PINs, or check how strong a password is. Everything happens on your device: nothing is saved or sent.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="phrase">Passphrase</button><button type="button" data-tab="pass">Password</button><button type="button" data-tab="pin">PIN</button><button type="button" data-tab="check">Check mine</button></div>
+    <section class="tv-card tv-card--pad" id="genCard">
+      <div class="out"><div class="pw" id="pw" aria-live="polite"></div><button class="tv-btn tv-btn--primary" type="button" id="copy">Copy</button><button class="tv-btn" type="button" id="regen" aria-label="New one" title="New one (Space)">↻</button></div>
+      <div class="meter" id="meter"><i></i><i></i><i></i><i></i></div>
+      <p class="tv-small" id="strength" style="margin:0"></p>
+      <div class="opts" id="opts"></div>
+      <ul class="more" id="more"></ul>
+    </section>
+    <section class="tv-card tv-card--pad" id="checkCard" hidden>
+      <label class="tv-field"><span class="tv-label">Type a password to test it. It is not saved or sent anywhere.</span>
+        <div class="out"><input class="tv-input check-in" id="checkIn" type="password" autocomplete="off" spellcheck="false"><button class="tv-btn" type="button" id="peek">Show</button></div></label>
+      <div class="meter" id="meter2"><i></i><i></i><i></i><i></i></div>
+      <p class="tv-small" id="strength2" style="margin:0"></p>
+      <ul class="findings" id="findings"></ul>
+    </section>
+    <section class="tv-card tv-card--pad" style="margin-top:16px">
+      <div class="tv-card__head"><h2>Good habits</h2></div>
+      <ul class="tips">
+        <li><b>A different password for every site.</b> When one site leaks, the rest stay safe. A password manager (Bitwarden, 1Password, your browser's) remembers them for you.</li>
+        <li><b>Length beats weird symbols.</b> Five or six random words are stronger than <code>P@ssw0rd!</code> and much easier to type.</li>
+        <li><b>Turn on two-step login</b> (an app or a key, not only SMS) for email, bank and social accounts.</li>
+        <li><b>Your email password matters most</b>, because it can reset all the others.</li>
+        <li>Never reuse a password that appeared in a data breach. You can check your email address at <a href="https://haveibeenpwned.com" target="_blank" rel="noopener noreferrer">haveibeenpwned.com</a>.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

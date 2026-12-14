@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropShop · Grocery lists sorted by aisle</title>
+  <meta name="description" content="Grocery shopping list that sorts items by aisle automatically, with quantities, several lists, favourites and sharing as text.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .lists { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 14px; }
+    .add { display: flex; gap: 8px; }
+    .add .tv-input { flex: 1; height: 54px; font-size: 18px; }
+    .usual { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .usual .tv-chip { font-size: 13px; }
+    .aisle { margin-top: 16px; }
+    .aisle h3 { margin: 0 0 6px; font-size: 12.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tv-text-3); display: flex; gap: 8px; align-items: center; }
+    .items { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+    .it { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-surface); }
+    .it .box { width: 26px; height: 26px; border-radius: 8px; border: 2px solid var(--tv-line-strong); background: none; cursor: pointer; display: grid; place-items: center; color: transparent; font-size: 15px; flex: none; }
+    .it.done .box { background: var(--tv-accent); border-color: var(--tv-accent); color: var(--tv-bg); }
+    .it .name { flex: 1; font-size: 16px; overflow-wrap: anywhere; cursor: pointer; }
+    .it .qty { font: 700 13px var(--tv-mono); color: var(--tv-accent); margin-right: 6px; }
+    .it.done .name { text-decoration: line-through; color: var(--tv-text-3); }
+    .it .tv-select { width: auto; height: 32px; font-size: 12.5px; padding: 0 26px 0 8px; }
+    .cart { opacity: 0.75; }
+    .order { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+    .order li { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 10px; background: var(--tv-surface); border: 1px solid var(--tv-line); font-size: 14px; }
+    .order li span { flex: 1; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropshop"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Sh</span><span class="tv-eyebrow">Organise</span></div>
+      <h1 class="tv-h1">Shopping lists <span class="tv-accent">that sort themselves.</span></h1>
+      <p class="tv-lead">Type what you need and TropShop puts it in the right aisle, in the order of your shop. Tick things off as you go. Your usual items are one tap away.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="lists" id="lists"></div>
+    <section class="tv-card tv-card--pad">
+      <form class="add" id="addForm" autocomplete="off"><input class="tv-input" id="addIn" placeholder="Add: 2 milk, bananas, 500g mince…" aria-label="Add an item"><button class="tv-btn tv-btn--primary tv-btn--lg" type="submit">Add</button></form>
+      <div class="usual" id="usual"></div>
+      <div id="aisles"></div>
+      <div class="tv-empty" id="empty"><strong>Your list is empty</strong><span>Add things above. You can paste a whole list too, one item per line.</span></div>
+      <div class="tv-row" style="margin-top:16px"><button class="tv-btn tv-btn--sm" type="button" id="share">Copy as text</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearDone">Clear ticked items</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearAll">Empty list</button></div>
+    </section>
+    <details class="tv-card tv-card--pad" style="margin-top:16px">
+      <summary style="cursor:pointer;font-weight:700">Aisle order of your shop</summary>
+      <p class="tv-small">Put the aisles in the order you walk through your supermarket.</p>
+      <ul class="order" id="order"></ul>
+    </details>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

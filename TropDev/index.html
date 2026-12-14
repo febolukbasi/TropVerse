@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropDev · JSON, regex, Base64 and more</title>
+  <meta name="description" content="Developer tools: JSON formatter and validator, regex tester, Base64 and URL encoding, SHA hashes, UUIDs, Unix timestamps, JWT decoder and number bases.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .tabs { margin-bottom: 16px; flex-wrap: wrap; }
+    .io { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+    @media (max-width: 860px) { .io { grid-template-columns: 1fr; } }
+    .code { width: 100%; min-height: 320px; font: 13.5px/1.55 var(--tv-mono); resize: vertical; tab-size: 2; }
+    .out { white-space: pre-wrap; word-break: break-word; font: 13.5px/1.55 var(--tv-mono); min-height: 320px; max-height: 600px; overflow: auto; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-raised); margin: 0; }
+    .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+    .msg { font-size: 13.5px; } .msg.ok { color: var(--tv-ok); } .msg.bad { color: var(--tv-danger); }
+    .rx { display: flex; gap: 6px; align-items: center; font: 600 16px var(--tv-mono); }
+    .rx .tv-input { font: 500 15px var(--tv-mono); }
+    .hl mark { background: color-mix(in srgb, var(--tv-accent) 40%, transparent); color: inherit; border-radius: 3px; outline: 1px solid var(--tv-accent); }
+    .matches { font: 13px var(--tv-mono); }
+    .matches td { vertical-align: top; }
+    .kv { display: grid; gap: 8px; }
+    .kv .row { display: grid; grid-template-columns: 130px 1fr auto; gap: 8px; align-items: center; }
+    .kv .tv-input { font: 14px var(--tv-mono); height: 40px; }
+    .kv span { font-size: 13px; color: var(--tv-text-2); }
+    .uuids { font: 15px/1.9 var(--tv-mono); }
+    .jwt pre { margin: 0 0 12px; }
+    .jwt h3 { margin: 8px 0 6px; font-size: 13px; color: var(--tv-text-3); text-transform: uppercase; letter-spacing: 0.08em; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropdev"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">{}</span><span class="tv-eyebrow">Files &amp; text</span></div>
+      <h1 class="tv-h1">Small dev tools, <span class="tv-accent">no ads, no upload.</span></h1>
+      <p class="tv-lead">Format JSON, test a regex, encode and decode Base64 or URLs, make hashes and UUIDs, convert timestamps and number bases, and peek inside a JWT. Everything runs in your browser.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="base">Number base</button></div>
+
+    <section data-p="json" class="tv-card tv-card--pad">
+      <div class="bar"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="jFmt">Format</button><button class="tv-btn tv-btn--sm" type="button" id="jMin">Minify</button><label class="tv-check"><input type="checkbox" id="jSort"> Sort keys</label><select class="tv-select" id="jInd" style="width:auto;height:34px"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="t">tabs</option></select><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="jCopy">Copy result</button><span class="msg" id="jMsg"></span></div>
+      <div class="io"><textarea class="tv-textarea code" id="jIn" spellcheck="false" placeholder='{"paste": "your JSON here"}'></textarea><pre class="out" id="jOut"></pre></div>
+    </section>
+
+    <section data-p="regex" class="tv-card tv-card--pad" hidden>
+      <div class="rx"><span>/</span><input class="tv-input" id="rPat" value="(\w+)@(\w+)\.com" spellcheck="false" aria-label="Pattern"><span>/</span><input class="tv-input" id="rFlags" value="g" style="width:80px" aria-label="Flags"></div>
+      <p class="msg" id="rMsg"></p>
+      <div class="io"><textarea class="tv-textarea code" id="rText" spellcheck="false">Mail anna@example.com or bram@test.com, not carl@site.org.</textarea><pre class="out hl" id="rOut"></pre></div>
+      <div class="bar" style="margin-top:12px"><label class="tv-field" style="flex:1"><span class="tv-label">Replace with ($1, $2 for groups)</span><input class="tv-input" id="rRep" value="$1 at $2" spellcheck="false" style="font-family:var(--tv-mono)"></label></div>
+      <pre class="out" id="rRepOut" style="min-height:60px"></pre>
+      <div class="tv-table-wrap" style="margin-top:12px"><table class="tv-table matches"><thead><tr><th>#</th><th>Match</th><th>At</th><th>Groups</th></tr></thead><tbody id="rTable"></tbody></table></div>
+    </section>
+
+    <section data-p="enc" class="tv-card tv-card--pad" hidden>
+      <div class="bar"><div class="tv-segmented" id="eKind"><button type="button" data-v="b64">Base64</button><button type="button" data-v="url">URL</button><button type="button" data-v="html">HTML entities</button><button type="button" data-v="hex">Hex</button></div><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="eEnc">Encode →</button><button class="tv-btn tv-btn--sm" type="button" id="eDec">← Decode</button><span class="msg" id="eMsg"></span></div>
+      <div class="io"><textarea class="tv-textarea code" id="eA" spellcheck="false" placeholder="Plain text">Hello wereld! Ça va? 你好 👋</textarea><textarea class="tv-textarea code" id="eB" spellcheck="false" placeholder="Encoded"></textarea></div>
+    </section>
+
+    <section data-p="hash" class="tv-card tv-card--pad" hidden>
+      <textarea class="tv-textarea code" id="hIn" spellcheck="false" style="min-height:140px" placeholder="Text to hash">hello</textarea>
+      <div class="bar" style="margin-top:10px"><label class="tv-btn tv-btn--sm">Hash a file instead<input type="file" id="hFile" hidden></label><span class="tv-small" id="hFileName"></span></div>
+      <div class="kv" id="hOut"></div>
+    </section>
+
+    <section data-p="uuid" class="tv-card tv-card--pad" hidden>
+      <div class="bar"><button class="tv-btn tv-btn--primary" type="button" id="uGen">New UUIDs</button><label>How many <input class="tv-input" type="number" id="uN" value="5" min="1" max="500" style="width:90px;display:inline-block"></label><label class="tv-check"><input type="checkbox" id="uUp"> UPPERCASE</label><label class="tv-check"><input type="checkbox" id="uNoDash"> no dashes</label><button class="tv-btn tv-btn--sm" type="button" id="uCopy">Copy all</button></div>
+      <pre class="out uuids" id="uOut" style="min-height:120px"></pre>
+    </section>
+
+    <section data-p="time" class="tv-card tv-card--pad" hidden>
+      <div class="bar"><span class="tv-small">Now:</span><b id="tNow" style="font-family:var(--tv-mono)"></b><button class="tv-btn tv-btn--sm" type="button" id="tUseNow">Use now</button></div>
+      <div class="kv">
+        <div class="row"><span>Unix seconds</span><input class="tv-input" id="tS" spellcheck="false"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-copy="tS">Copy</button></div>
+        <div class="row"><span>Milliseconds</span><input class="tv-input" id="tMs" spellcheck="false"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-copy="tMs">Copy</button></div>
+        <div class="row"><span>ISO 8601 (UTC)</span><input class="tv-input" id="tIso" spellcheck="false"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-copy="tIso">Copy</button></div>
+        <div class="row"><span>Your local time</span><input class="tv-input" id="tLocal" type="datetime-local" step="1"><span></span></div>
+      </div>
+      <p class="tv-small" id="tRel" style="margin:12px 0 0"></p>
+    </section>
+
+    <section data-p="jwt" class="tv-card tv-card--pad jwt" hidden>
+      <textarea class="tv-textarea code" id="wIn" spellcheck="false" style="min-height:110px" placeholder="Paste a JWT (eyJ…)"></textarea>
+      <p class="msg" id="wMsg"></p>
+      <h3>Header</h3><pre class="out" id="wH" style="min-height:0"></pre>
+      <h3>Payload</h3><pre class="out" id="wP" style="min-height:0"></pre>
+      <p class="tv-small">Decoding only: the signature is not checked. Don't paste tokens from production systems into websites you don't trust; this page sends nothing anywhere.</p>
+    </section>
+
+    <section data-p="base" class="tv-card tv-card--pad" hidden>
+      <div class="kv">
+        <div class="row"><span>Decimal (10)</span><input class="tv-input" data-b="10" value="255" spellcheck="false"><span></span></div>
+        <div class="row"><span>Hex (16)</span><input class="tv-input" data-b="16" spellcheck="false"><span></span></div>
+        <div class="row"><span>Binary (2)</span><input class="tv-input" data-b="2" spellcheck="false"><span></span></div>
+        <div class="row"><span>Octal (8)</span><input class="tv-input" data-b="8" spellcheck="false"><span></span></div>
+        <div class="row"><span>Base 36</span><input class="tv-input" data-b="36" spellcheck="false"><span></span></div>
+      </div>
+      <p class="msg" id="bMsg"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

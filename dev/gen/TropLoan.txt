@@ -1,0 +1,198 @@
+Loans, interest and percentages | Do the money maths | before you sign. | What a loan really costs, how savings grow with compound interest, and quick percentage sums. All numbers update as you type. | Loan and mortgage calculator (annuity and linear), compound interest with monthly deposits, and percentage calculators.
+===STYLE===
+    .tabs { margin-bottom: 18px; }
+    .grid2 { display: grid; gap: 16px; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); align-items: start; }
+    @media (max-width: 860px) { .grid2 { grid-template-columns: 1fr; } }
+    .big { font-size: 38px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1.1; }
+    .sub { color: var(--tv-text-2); margin-top: 4px; }
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 16px 0; }
+    .facts div { padding: 12px 14px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .facts span { display: block; font-size: 12.5px; color: var(--tv-text-3); }
+    .facts b { font-size: 17px; font-variant-numeric: tabular-nums; }
+    .bars { display: flex; align-items: flex-end; gap: 3px; height: 180px; padding-top: 8px; }
+    .bars div { flex: 1; display: flex; flex-direction: column-reverse; min-width: 3px; height: 100%; }
+    .bars i { display: block; border-radius: 3px 3px 0 0; }
+    .bars .a { background: var(--tv-accent); }
+    .bars .b { background: color-mix(in srgb, var(--tv-accent) 35%, transparent); }
+    .key { display: flex; gap: 14px; font-size: 13px; color: var(--tv-text-2); margin-top: 8px; }
+    .key i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; }
+    .tv-table-wrap { max-height: 360px; overflow: auto; }
+    .tv-table td, .tv-table th { font-variant-numeric: tabular-nums; }
+    .pct { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); }
+    .pct .tv-card { display: flex; flex-direction: column; gap: 10px; }
+    .line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 15px; }
+    .line .tv-input { width: 110px; height: 40px; }
+    .res { font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums; }
+===BODY===
+    <div class="tv-segmented tabs" id="tabs" role="tablist"><button type="button" data-tab="loan" role="tab">Loan / mortgage</button><button type="button" data-tab="grow" role="tab">Savings growth</button><button type="button" data-tab="pct" role="tab">Percentages</button></div>
+
+    <section data-panel="loan">
+      <div class="grid2">
+        <form class="tv-card tv-card--pad tv-stack" id="loanForm" autocomplete="off">
+          <label class="tv-field"><span class="tv-label">Amount borrowed</span><input class="tv-input" id="lAmt" type="number" min="0" step="100" value="250000"></label>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Interest % per year</span><input class="tv-input" id="lRate" type="number" min="0" max="100" step="0.01" value="4"></label>
+            <label class="tv-field"><span class="tv-label">Years</span><input class="tv-input" id="lYears" type="number" min="0.25" max="50" step="0.25" value="30"></label>
+          </div>
+          <label class="tv-field"><span class="tv-label">Repayment</span><select class="tv-select" id="lType"><option value="ann">Annuity: same payment every month</option><option value="lin">Linear: same repayment, falling interest</option></select></label>
+          <label class="tv-field"><span class="tv-label">Extra repayment per month <span class="tv-small">optional</span></span><input class="tv-input" id="lExtra" type="number" min="0" step="10" value="0"></label>
+          <label class="tv-field"><span class="tv-label">Currency</span><select class="tv-select" id="cur"></select></label>
+        </form>
+        <div class="tv-card tv-card--pad">
+          <div class="tv-small" id="lFirstLbl">Monthly payment</div>
+          <div class="big" id="lMonthly"></div>
+          <div class="sub" id="lSub"></div>
+          <div class="facts" id="lFacts"></div>
+          <div class="bars" id="lBars" aria-label="Interest and repayment per year"></div>
+          <div class="key"><span><i style="background:var(--tv-accent)"></i>Repayment</span><span><i style="background:color-mix(in srgb, var(--tv-accent) 35%, transparent)"></i>Interest</span></div>
+          <details style="margin-top:14px"><summary class="tv-small" style="cursor:pointer">Year-by-year table</summary><div class="tv-table-wrap" style="margin-top:10px"><table class="tv-table"><thead><tr><th>Year</th><th>Paid</th><th>Interest</th><th>Repaid</th><th>Still owed</th></tr></thead><tbody id="lTable"></tbody></table></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section data-panel="grow" hidden>
+      <div class="grid2">
+        <form class="tv-card tv-card--pad tv-stack" autocomplete="off">
+          <label class="tv-field"><span class="tv-label">Starting amount</span><input class="tv-input" id="gStart" type="number" min="0" step="100" value="1000"></label>
+          <label class="tv-field"><span class="tv-label">Added every month</span><input class="tv-input" id="gMonthly" type="number" min="0" step="10" value="100"></label>
+          <div class="tv-fields">
+            <label class="tv-field"><span class="tv-label">Return % per year</span><input class="tv-input" id="gRate" type="number" min="-50" max="100" step="0.1" value="6"></label>
+            <label class="tv-field"><span class="tv-label">Years</span><input class="tv-input" id="gYears" type="number" min="1" max="80" step="1" value="20"></label>
+          </div>
+          <label class="tv-field"><span class="tv-label">Inflation % per year <span class="tv-small">to see today's value</span></span><input class="tv-input" id="gInfl" type="number" min="0" max="50" step="0.1" value="2"></label>
+          <p class="tv-small" style="margin:0">Returns are never guaranteed. This shows what happens if the yearly rate stays the same.</p>
+        </form>
+        <div class="tv-card tv-card--pad">
+          <div class="tv-small">After <span id="gYearsTxt"></span></div>
+          <div class="big" id="gEnd"></div>
+          <div class="sub" id="gSub"></div>
+          <div class="facts" id="gFacts"></div>
+          <div class="bars" id="gBars" aria-label="Growth per year"></div>
+          <div class="key"><span><i style="background:var(--tv-accent)"></i>What you put in</span><span><i style="background:color-mix(in srgb, var(--tv-accent) 35%, transparent)"></i>Growth</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section data-panel="pct" hidden>
+      <div class="pct">
+        <div class="tv-card tv-card--pad"><h3 style="margin:0">What is X% of Y?</h3><div class="line"><input class="tv-input" id="p1a" type="number" value="21"> % of <input class="tv-input" id="p1b" type="number" value="80"></div><div class="res" id="p1"></div></div>
+        <div class="tv-card tv-card--pad"><h3 style="margin:0">X is what % of Y?</h3><div class="line"><input class="tv-input" id="p2a" type="number" value="30"> of <input class="tv-input" id="p2b" type="number" value="120"></div><div class="res" id="p2"></div></div>
+        <div class="tv-card tv-card--pad"><h3 style="margin:0">Change from X to Y</h3><div class="line">from <input class="tv-input" id="p3a" type="number" value="50"> to <input class="tv-input" id="p3b" type="number" value="65"></div><div class="res" id="p3"></div></div>
+        <div class="tv-card tv-card--pad"><h3 style="margin:0">Add or take off a %</h3><div class="line"><input class="tv-input" id="p4a" type="number" value="100"> ± <input class="tv-input" id="p4b" type="number" value="15"> %</div><div class="res" id="p4"></div></div>
+        <div class="tv-card tv-card--pad"><h3 style="margin:0">Before the % was added</h3><div class="line">total <input class="tv-input" id="p5a" type="number" value="121"> includes <input class="tv-input" id="p5b" type="number" value="21"> %</div><div class="res" id="p5"></div></div>
+        <div class="tv-card tv-card--pad"><h3 style="margin:0">Rule of 72</h3><div class="line">at <input class="tv-input" id="p6a" type="number" value="7"> % a year</div><div class="res" id="p6"></div></div>
+      </div>
+    </section>
+===SCRIPT===
+  const CURRENCIES = ["EUR", "USD", "GBP", "TRY", "CHF", "JPY", "CNY", "KRW", "CAD", "AUD", "SEK", "NOK", "DKK", "PLN"];
+  const st = TV.load(KEY, { tab: "loan", currency: "EUR" });
+  let fmt, fmt0;
+  const setFmt = () => { fmt = new Intl.NumberFormat(undefined, { style: "currency", currency: st.currency }); fmt0 = new Intl.NumberFormat(undefined, { style: "currency", currency: st.currency, maximumFractionDigits: 0 }); };
+  setFmt();
+  const money = (n) => fmt.format(isFinite(n) ? n : 0);
+  const money0 = (n) => fmt0.format(isFinite(n) ? n : 0);
+  const num = (id) => { const v = parseFloat($(id).value); return isFinite(v) ? v : 0; };
+  const nice = (n, d = 2) => (isFinite(n) ? (+n.toFixed(d)).toLocaleString(undefined, { maximumFractionDigits: d }) : "—");
+
+  function tab(t) {
+    st.tab = t; TV.save(KEY, st);
+    $("tabs").querySelectorAll("button").forEach((b) => b.setAttribute("aria-selected", b.dataset.tab === t));
+    document.querySelectorAll("[data-panel]").forEach((p) => { p.hidden = p.dataset.panel !== t; });
+  }
+  $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) tab(b.dataset.tab); });
+
+  /* ---- loan: month by month so extra repayments are exact ---- */
+  function loan(P, ratePct, years, type, extra) {
+    const n = Math.max(1, Math.round(years * 12));
+    const r = ratePct / 100 / 12;
+    const annuity = r === 0 ? P / n : (P * r) / (1 - Math.pow(1 + r, -n));
+    const fixedRepay = P / n;
+    let bal = P, month = 0, totalInt = 0, first = 0, last = 0;
+    const years_ = [];
+    while (bal > 0.005 && month < n) {
+      const interest = bal * r;
+      let repay = type === "ann" ? annuity - interest : fixedRepay;
+      repay = Math.min(bal, repay + extra);
+      const pay = repay + interest;
+      if (month === 0) first = pay;
+      last = pay;
+      bal -= repay;
+      totalInt += interest;
+      const y = Math.floor(month / 12);
+      years_[y] = years_[y] || { paid: 0, interest: 0, repaid: 0, owed: 0 };
+      years_[y].paid += pay; years_[y].interest += interest; years_[y].repaid += repay; years_[y].owed = Math.max(0, bal);
+      month++;
+    }
+    return { months: month, totalInt, total: P + totalInt, first, last, annuity, years: years_, plannedMonths: n };
+  }
+  function bars(el, rows, a, b) {
+    const max = Math.max(...rows.map((r) => a(r) + b(r)), 1);
+    el.innerHTML = rows.map((r, i) => `<div title="Year ${i + 1}"><i class="a" style="height:${(a(r) / max) * 100}%"></i><i class="b" style="height:${(b(r) / max) * 100}%"></i></div>`).join("");
+  }
+  function renderLoan() {
+    const P = num("lAmt"), rate = num("lRate"), years = num("lYears"), type = $("lType").value, extra = num("lExtra");
+    if (P <= 0 || years <= 0) { $("lMonthly").textContent = "—"; return; }
+    const L = loan(P, rate, years, type, extra);
+    $("lFirstLbl").textContent = type === "ann" ? "Monthly payment" : "First monthly payment";
+    $("lMonthly").textContent = money(L.first);
+    $("lSub").textContent = type === "ann" ? (extra ? `${money(L.annuity)} + ${money(extra)} extra` : "the same every month") : `falling to ${money(L.last)} at the end`;
+    const saved = extra ? loan(P, rate, years, type, 0) : null;
+    const yrs = Math.floor(L.months / 12), mo = L.months % 12;
+    $("lFacts").innerHTML = `
+      <div><span>Total interest</span><b>${money0(L.totalInt)}</b></div>
+      <div><span>Total you pay</span><b>${money0(L.total)}</b></div>
+      <div><span>Paid off in</span><b>${yrs ? yrs + " y " : ""}${mo ? mo + " m" : ""}</b></div>
+      <div><span>Interest share</span><b>${nice((L.totalInt / L.total) * 100, 1)}%</b></div>
+      ${saved ? `<div><span>Extra saves you</span><b>${money0(saved.totalInt - L.totalInt)}</b></div>` : ""}`;
+    bars($("lBars"), L.years, (r) => r.repaid, (r) => r.interest);
+    $("lTable").innerHTML = L.years.map((r, i) => `<tr><td>${i + 1}</td><td>${money0(r.paid)}</td><td>${money0(r.interest)}</td><td>${money0(r.repaid)}</td><td>${money0(r.owed)}</td></tr>`).join("");
+  }
+
+  /* ---- savings growth (monthly compounding of the yearly rate) ---- */
+  function grow(start, monthly, ratePct, years) {
+    const r = Math.pow(1 + ratePct / 100, 1 / 12) - 1;
+    let bal = start, put = start;
+    const rows = [];
+    for (let y = 0; y < years; y++) {
+      for (let m = 0; m < 12; m++) { bal = bal * (1 + r) + monthly; put += monthly; }
+      rows.push({ bal, put });
+    }
+    return rows;
+  }
+  function renderGrow() {
+    const s = num("gStart"), m = num("gMonthly"), rate = num("gRate"), y = Math.max(1, Math.min(80, Math.round(num("gYears")))), infl = num("gInfl");
+    const rows = grow(s, m, rate, y);
+    const end = rows[rows.length - 1];
+    $("gYearsTxt").textContent = `${y} year${y === 1 ? "" : "s"}`;
+    $("gEnd").textContent = money0(end.bal);
+    const real = end.bal / Math.pow(1 + infl / 100, y);
+    $("gSub").textContent = infl ? `worth about ${money0(real)} in today's money` : "";
+    const doubleAt = rows.findIndex((r) => r.bal >= 2 * r.put);
+    $("gFacts").innerHTML = `
+      <div><span>You put in</span><b>${money0(end.put)}</b></div>
+      <div><span>Growth</span><b>${money0(end.bal - end.put)}</b></div>
+      <div><span>Growth share</span><b>${nice(((end.bal - end.put) / end.bal) * 100, 1)}%</b></div>
+      <div><span>Growth beats deposits from</span><b>${doubleAt >= 0 ? "year " + (doubleAt + 1) : "—"}</b></div>`;
+    bars($("gBars"), rows, (r) => Math.min(r.put, r.bal), (r) => Math.max(0, r.bal - r.put));
+  }
+
+  function renderPct() {
+    const v = (id) => num(id);
+    $("p1").textContent = nice((v("p1a") / 100) * v("p1b"), 4);
+    $("p2").textContent = v("p2b") ? nice((v("p2a") / v("p2b")) * 100, 3) + "%" : "—";
+    const ch = v("p3a") ? ((v("p3b") - v("p3a")) / Math.abs(v("p3a"))) * 100 : NaN;
+    $("p3").textContent = isFinite(ch) ? `${ch > 0 ? "+" : ""}${nice(ch, 2)}% (${v("p3b") - v("p3a") > 0 ? "+" : ""}${nice(v("p3b") - v("p3a"), 4)})` : "—";
+    $("p4").innerHTML = `+ ${nice(v("p4a") * (1 + v("p4b") / 100), 4)} &nbsp;·&nbsp; − ${nice(v("p4a") * (1 - v("p4b") / 100), 4)}`;
+    const base = v("p5a") / (1 + v("p5b") / 100);
+    $("p5").textContent = `${nice(base, 4)} + ${nice(v("p5a") - base, 4)}`;
+    $("p6").textContent = v("p6a") > 0 ? `doubles in about ${nice(72 / v("p6a"), 1)} years` : "—";
+  }
+  $("cur").innerHTML = CURRENCIES.map((c) => `<option ${c === st.currency ? "selected" : ""}>${c}</option>`).join("");
+  $("cur").addEventListener("change", (e) => { st.currency = e.target.value; TV.save(KEY, st); setFmt(); renderLoan(); renderGrow(); });
+  document.querySelectorAll('[data-panel="loan"] input, [data-panel="loan"] select').forEach((el) => el.addEventListener("input", renderLoan));
+  document.querySelectorAll('[data-panel="grow"] input').forEach((el) => el.addEventListener("input", renderGrow));
+  document.querySelectorAll('[data-panel="pct"] input').forEach((el) => el.addEventListener("input", renderPct));
+  document.querySelectorAll("form").forEach((f) => f.addEventListener("submit", (e) => e.preventDefault()));
+  window.TropLoan = { loan, grow };
+  tab(["loan", "grow", "pct"].includes(st.tab) ? st.tab : "loan");
+  renderLoan(); renderGrow(); renderPct();

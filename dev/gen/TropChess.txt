@@ -1,0 +1,333 @@
+Get better at chess | Stop blundering, | start winning. | A complete chess improvement course: a check you do every move, opening principles and a simple repertoire, the tactics and mates that decide most games, the endgames every player must know, and a study plan for your level. With board diagrams, drills and flashcards. | Chess improvement guide: blunder check, opening principles, tactics, checkmate patterns, essential endgames like Lucena and Philidor, strategy, a study plan by rating, and board-vision drills.
+===STYLE===
+    .layout { display: grid; gap: 18px; grid-template-columns: 250px minmax(0, 1fr); align-items: start; }
+    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .toc { position: static !important; } }
+    .layout > * { min-width: 0; }
+    .toc { position: sticky; top: 76px; display: grid; gap: 4px; }
+    .toc a { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 10px; color: var(--tv-text-2); text-decoration: none; font-size: 14px; font-weight: 600; }
+    .toc a:hover { background: var(--tv-hover); color: var(--tv-text); }
+    .toc a.done::after { content: "✓"; margin-left: auto; color: var(--tv-ok); }
+    .toc .tv-progress { margin: 6px 10px 10px; }
+    .stack > * + * { margin-top: 16px; }
+    .lesson { scroll-margin-top: 80px; }
+    .lesson h2 { margin: 0 0 4px; font-size: 22px; font-weight: 800; }
+    .lesson h3 { margin: 18px 0 6px; font-size: 16.5px; }
+    .lesson .why { color: var(--tv-text-2); margin: 0 0 12px; }
+    .lesson p, .lesson li { line-height: 1.65; }
+    .lesson ul, .lesson ol { padding-left: 22px; margin: 6px 0; }
+    .learned { margin-top: 14px; }
+    .ex { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); margin: 12px 0; }
+    .ex figure { margin: 0; padding: 12px; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .ex figcaption { font-size: 14px; color: var(--tv-text-2); margin-top: 8px; line-height: 1.5; }
+    .ex figcaption b { color: var(--tv-text); }
+    .board { display: grid; grid-template-columns: 14px repeat(8, 1fr); grid-template-rows: repeat(8, 1fr) 14px; aspect-ratio: 1 / 1; width: 100%; max-width: 320px; border-radius: 8px; overflow: hidden; user-select: none; font-family: "Segoe UI Symbol", "Noto Sans Symbols 2", "DejaVu Sans", "Arial Unicode MS", serif; }
+    .board .sq { display: grid; place-items: center; font-size: clamp(18px, 4.2vw, 31px); line-height: 1; position: relative; }
+    .board .l { background: #ebdcbf; } .board .d { background: #b08a63; }
+    .board .hl.l { background: #f3e489; } .board .hl.d { background: #d6c05a; }
+    .board .pw { color: #fff; text-shadow: 0 0 1px #000, 0 0 1px #000, 0 1px 2px rgba(0,0,0,.8); }
+    .board .pb { color: #1d1d1d; text-shadow: 0 0 1px rgba(255,255,255,.4); }
+    .board .co { font: 600 9px var(--tv-font); color: var(--tv-text-3); display: grid; place-items: center; }
+    .board.click .sq { cursor: pointer; }
+    .board.click .sq:hover { filter: brightness(1.08); }
+    .board .ok { box-shadow: inset 0 0 0 3px var(--tv-ok); } .board .bad { box-shadow: inset 0 0 0 3px var(--tv-danger); }
+    .cct { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); margin: 10px 0; }
+    .cct div { padding: 14px; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .cct b { display: block; font-size: 22px; color: var(--tv-accent); }
+    .terms { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+    .term { padding: 12px 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); }
+    .term b { display: block; margin-bottom: 2px; }
+    .term span { font-size: 14px; color: var(--tv-text-2); line-height: 1.5; }
+    .rep td { font-size: 14px; } .rep td:nth-child(2) { font-family: var(--tv-mono); white-space: nowrap; }
+    .note { padding: 12px 14px; border-radius: 12px; background: var(--tv-accent-soft); font-size: 14.5px; margin: 12px 0 0; line-height: 1.55; }
+    .drill { display: grid; gap: 16px; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); align-items: start; }
+    @media (max-width: 760px) { .drill { grid-template-columns: 1fr; } }
+    .drill .board { max-width: 360px; }
+    .target { font: 800 54px var(--tv-mono); color: var(--tv-accent); line-height: 1; }
+    .dstats { font: 700 15px var(--tv-mono); color: var(--tv-text-2); }
+    .colorbtns { display: flex; gap: 10px; }
+    .colorbtns button { width: 110px; height: 64px; border-radius: 14px; border: 1px solid var(--tv-line-strong); cursor: pointer; font-weight: 800; font-size: 16px; }
+    .colorbtns .lt { background: #ebdcbf; color: #3a2c1c; } .colorbtns .dk { background: #b08a63; color: #fff; }
+    .plan td { font-size: 14px; vertical-align: top; }
+===BODY===
+    <div class="layout">
+      <nav class="tv-card tv-card--pad toc" id="toc" aria-label="Lessons"></nav>
+      <div class="stack">
+
+        <section class="tv-card tv-card--pad lesson" id="check" data-title="1. The check before every move">
+          <h2>1. The check before every move</h2>
+          <p class="why">Below about 1500, most games are decided by a piece left hanging or a simple tactic missed. This routine fixes that. Do it every move, even in blitz.</p>
+          <h3>When your opponent moves, ask:</h3>
+          <ol><li><b>What does that move want?</b> What does it attack now, and what did it stop defending?</li><li><b>Is any of my pieces hanging?</b> Undefended, or attacked more times than it's defended.</li></ol>
+          <h3>Before you move, look at Checks, Captures, Threats</h3>
+          <div class="cct"><div><b>Checks</b>Every check you can give, even ones that look silly. Forcing moves come first.</div><div><b>Captures</b>Every capture, for both sides. Count attackers and defenders.</div><div><b>Threats</b>What can you threaten next? What is your opponent threatening?</div></div>
+          <h3>Then, with your chosen move in mind:</h3>
+          <ol><li><b>Blunder check:</b> after this move, can they check me, take something, or fork me?</li><li><b>Is the piece I move safe on its new square?</b> And did it stop guarding something?</li></ol>
+          <p class="note">Sit on your hands: decide on your move, then do one more 5-second blunder check before touching a piece. It sounds slow; it wins more games than any opening.</p>
+          <label class="tv-check learned"><input type="checkbox" data-learn="check"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="opening" data-title="2. Openings: principles first">
+          <h2>2. Openings: principles first</h2>
+          <p class="why">Don't memorise long lines yet. Ten good habits get you a fine position in almost any opening.</p>
+          <ol>
+            <li><b>Fight for the centre</b> with pawns (e4, d4 / e5, d5) and pieces.</li>
+            <li><b>Develop your pieces</b>: knights and bishops out before moving the same piece twice.</li>
+            <li><b>Castle early</b>, usually in the first 10 moves. A king in the middle gets attacked.</li>
+            <li><b>Don't bring your queen out early</b>; it gets chased while your opponent develops.</li>
+            <li><b>Connect your rooks</b> (nothing between them on the back rank) and put them on open files.</li>
+            <li><b>Don't grab pawns</b> if it costs you several moves of development.</li>
+            <li><b>Every move should do something</b>: develop, control the centre, or make your king safe.</li>
+            <li><b>Watch f7 (f2 for White)</b>: it's only defended by the king early on. That's where quick attacks hit.</li>
+          </ol>
+          <h3>A simple starter repertoire</h3>
+          <div class="tv-table-wrap"><table class="tv-table rep"><thead><tr><th>You play</th><th>Moves</th><th>Why</th></tr></thead><tbody>
+            <tr><td>White</td><td>1.e4 e5 2.Nf3 Nc6 3.Bc4</td><td>The Italian Game: natural development, quick castling, attacks f7.</td></tr>
+            <tr><td>White (calm)</td><td>1.d4, 2.Bf4, e3, Nf3, c3</td><td>The London System: the same solid setup against almost anything.</td></tr>
+            <tr><td>Black vs 1.e4</td><td>1…e5 (or 1…c6)</td><td>1…e5 teaches classical chess; the Caro-Kann (1…c6) is very solid.</td></tr>
+            <tr><td>Black vs 1.d4</td><td>1…d5 2.c4 e6</td><td>The Queen's Gambit Declined: solid and full of good ideas.</td></tr>
+          </tbody></table></div>
+          <p class="note">Watch out for <b>Scholar's mate</b>: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#. Against an early Qh5 and Bc4, defend f7 with …g6 or …Qe7, then develop and chase the queen.</p>
+          <label class="tv-check learned"><input type="checkbox" data-learn="opening"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="tactics" data-title="3. Tactics that win material">
+          <h2>3. Tactics that win material</h2>
+          <p class="why">A tactic is a short, forcing sequence that wins something. Learn to recognise the patterns; then do puzzles daily.</p>
+          <div class="ex">
+            <figure><div class="board" data-fen="r3k3/2N5/8/8/8/8/8/4K3 b - - 0 1" data-hl="c7 a8 e8"></div><figcaption><b>Fork.</b> The knight on c7 attacks the king and the rook at once. Black must move the king, and the rook falls.</figcaption></figure>
+            <figure><div class="board" data-fen="4k3/8/8/8/1b6/8/3N4/4K3 w - - 0 1" data-hl="b4 d2 e1"></div><figcaption><b>Pin.</b> The bishop pins the knight to the king: the knight can't move without exposing the king.</figcaption></figure>
+            <figure><div class="board" data-fen="3q4/8/8/3k4/8/8/8/3RK3 b - - 0 1" data-hl="d1 d5 d8"></div><figcaption><b>Skewer.</b> The rook checks the king; when it steps aside, the queen behind it is lost. A pin in reverse.</figcaption></figure>
+          </div>
+          <div class="terms">
+            <div class="term"><b>Double attack</b><span>One move creates two threats. Your opponent can only answer one.</span></div>
+            <div class="term"><b>Discovered attack</b><span>Moving one piece uncovers an attack by another piece behind it. If the moving piece also attacks something, it's deadly.</span></div>
+            <div class="term"><b>Discovered / double check</b><span>A discovered check (or a check by two pieces at once) forces the king to move, so the other piece can do anything.</span></div>
+            <div class="term"><b>Removing the defender</b><span>Take or chase away the piece that guards something, then win what it guarded.</span></div>
+            <div class="term"><b>Deflection</b><span>Force a defender to leave its job, for example by offering it a piece it must take.</span></div>
+            <div class="term"><b>Overloading</b><span>One piece defends two things. Attack one, and the other falls.</span></div>
+            <div class="term"><b>In-between move (zwischenzug)</b><span>Instead of the expected recapture, play a check or bigger threat first.</span></div>
+            <div class="term"><b>Trapped piece</b><span>A piece with no safe squares. Bishops on the edge and knights in corners are classic victims.</span></div>
+          </div>
+          <p class="note">Practice: 15–20 minutes of puzzles a day (lichess.org has free, endless puzzles). Solve slowly at first and don't move until you've seen the whole idea.</p>
+          <label class="tv-check learned"><input type="checkbox" data-learn="tactics"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="mates" data-title="4. Checkmate patterns">
+          <h2>4. Checkmate patterns</h2>
+          <p class="why">Most mates repeat a handful of patterns. Once you know them, you'll spot them in your own games.</p>
+          <div class="ex">
+            <figure><div class="board" data-fen="6k1/5ppp/8/8/8/8/8/3R2K1 w - - 0 1" data-hl="d1 d8"></div><figcaption><b>Back-rank mate.</b> Rd8# : the king is trapped behind its own pawns. Prevent it with a “luft” move like h3/h6.</figcaption></figure>
+            <figure><div class="board" data-fen="6rk/5Npp/8/8/8/8/8/6K1 b - - 0 1" data-hl="f7 h8"></div><figcaption><b>Smothered mate.</b> The king is blocked by its own pieces and the knight gives check. Nothing can take the knight.</figcaption></figure>
+            <figure><div class="board" data-fen="k7/1Q6/1K6/8/8/8/8/8 b - - 0 1" data-hl="b7 a8"></div><figcaption><b>Queen and king.</b> The king protects the queen right next to the enemy king. This is how you finish K+Q vs K.</figcaption></figure>
+            <figure><div class="board" data-fen="k7/2Q5/1K6/8/8/8/8/8 b - - 0 1" data-hl="c7 a8"></div><figcaption><b>Careful: stalemate!</b> Black isn't in check but has no legal move: it's a draw. Always leave the king a square until you're ready to mate.</figcaption></figure>
+          </div>
+          <ul>
+            <li><b>Ladder mate:</b> two rooks (or rook + queen) take turns checking, pushing the king rank by rank to the edge.</li>
+            <li><b>Box method (K+R vs K):</b> use the rook to cut the king into a shrinking box, bring your king up, and mate on the edge.</li>
+            <li><b>Look for mates near a castled king</b> when its pawn cover is weak or missing (h-, g- or f-pawn moved).</li>
+          </ul>
+          <label class="tv-check learned"><input type="checkbox" data-learn="mates"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="endgames" data-title="5. Endgames you must know">
+          <h2>5. Endgames you must know</h2>
+          <p class="why">Winning a won position is a skill. These few ideas cover most endgames you'll get.</p>
+          <div class="ex">
+            <figure><div class="board" data-fen="8/8/4k3/8/4K3/8/8/8 w - - 0 1" data-hl="e4 e6"></div><figcaption><b>Opposition.</b> Kings face each other with one square between. The side that does <i>not</i> have to move “has the opposition” and can push the other king back.</figcaption></figure>
+            <figure><div class="board" data-fen="7K/8/8/8/P7/8/5k2/8 b - - 0 1" data-hl="a4 e4 e8 a8"></div><figcaption><b>Rule of the square.</b> Draw a square from the pawn to its queening rank (a4–e4–e8–a8). If the king can't step into it, it can't catch the pawn. Here Black is too late.</figcaption></figure>
+            <figure><div class="board" data-fen="1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1" data-hl="b7 c1"></div><figcaption><b>Lucena (winning).</b> Win by “building a bridge”: 1.Rd1+ Ke7 2.Rd4! then walk the king out; the rook on d4 blocks the checks.</figcaption></figure>
+            <figure><div class="board" data-fen="4k3/8/1r6/4PK2/8/8/8/7R b - - 0 1" data-hl="b6 e8"></div><figcaption><b>Philidor (drawing).</b> Keep your rook on your 3rd rank (here b6) so the king can't come forward. When the pawn advances, check from behind.</figcaption></figure>
+          </div>
+          <ul>
+            <li><b>Activate your king.</b> In the endgame the king is a strong piece: bring it to the centre.</li>
+            <li><b>Passed pawns must be pushed</b>, and the king should go in front of its own pawn.</li>
+            <li><b>Rooks belong behind passed pawns</b>, yours or your opponent's.</li>
+            <li><b>When ahead in material, trade pieces, not pawns.</b> When behind, trade pawns and keep pieces.</li>
+            <li>A lone bishop or knight can't mate; with one pawn left, the defender often draws by sacrificing for it.</li>
+          </ul>
+          <label class="tv-check learned"><input type="checkbox" data-learn="endgames"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="strategy" data-title="6. Plans and strategy">
+          <h2>6. Plans and strategy</h2>
+          <p class="why">When there's no tactic, improve your worst piece and play where you're stronger.</p>
+          <div class="terms">
+            <div class="term"><b>Piece activity</b><span>Pieces that control many squares are worth more. Find your worst piece and give it a job.</span></div>
+            <div class="term"><b>Outposts</b><span>A square no enemy pawn can attack, ideally protected by your pawn. A knight there is a monster.</span></div>
+            <div class="term"><b>Open files</b><span>Put rooks on files with no pawns. Doubled rooks on an open file can invade the 7th rank.</span></div>
+            <div class="term"><b>Pawn weaknesses</b><span>Isolated, doubled and backward pawns are targets. Create them in your opponent's camp; avoid them in yours.</span></div>
+            <div class="term"><b>Good vs bad bishop</b><span>A bishop blocked by its own pawns on its colour is “bad”. Put your pawns on the other colour.</span></div>
+            <div class="term"><b>Prophylaxis</b><span>Ask “what does my opponent want to do?” and stop it before it happens.</span></div>
+            <div class="term"><b>Attack where you're stronger</b><span>Your pawns point to where you should attack: more space on one side means play on that side.</span></div>
+            <div class="term"><b>Don't hurry</b><span>If your opponent has no counterplay, improve slowly. Rushing gives chances back.</span></div>
+          </div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="strategy"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="plan" data-title="7. Your study plan">
+          <h2>7. Your study plan</h2>
+          <p class="why">Improvement comes from playing slower games, reviewing them, and daily tactics.</p>
+          <div class="tv-table-wrap"><table class="tv-table plan"><thead><tr><th>Rating</th><th>Focus on</th></tr></thead><tbody>
+            <tr><td><b>Under 800</b></td><td>Know every rule (castling, en passant, promotion, stalemate). Do the blunder check every move. Learn K+Q and K+R mates.</td></tr>
+            <tr><td><b>800–1200</b></td><td>Daily tactics (forks, pins, skewers). Opening principles. Play 15+10 rapid, not bullet. Look at every lost game once.</td></tr>
+            <tr><td><b>1200–1600</b></td><td>Harder tactics and calculation. Opposition, Lucena and Philidor. A small repertoire you understand. Review games before checking the engine.</td></tr>
+            <tr><td><b>1600–2000</b></td><td>Strategy books, typical plans for your openings, deeper endgames, calculating longer lines without moving pieces.</td></tr>
+          </tbody></table></div>
+          <h3>A week of chess (about 30 minutes a day)</h3>
+          <ul><li><b>Every day:</b> 15 min puzzles + your TropCards chess decks.</li><li><b>3× a week:</b> one rapid game (15+10 or slower), then review it: where did the evaluation change, and why?</li><li><b>2× a week:</b> 15 min of endgames or a model game from a book.</li></ul>
+          <h3>How to review a game</h3>
+          <ol><li>First on your own: write down where you think you went wrong and what you were thinking.</li><li>Then check with an engine: find the 1–3 biggest mistakes, not every inaccuracy.</li><li>For each one ask: which part of the blunder check would have caught it? Make a flashcard of the lesson.</li></ol>
+          <h3>Good resources</h3>
+          <ul><li><b>lichess.org</b>: free puzzles, studies, practice positions and analysis.</li><li><b>Chess Steps</b> (the Dutch “Stappenmethode”): the step-by-step method used by many clubs.</li><li><b>“Logical Chess: Move by Move”</b> by Irving Chernev: every move of master games explained.</li><li><b>“Silman's Complete Endgame Course”</b> by Jeremy Silman: endgames sorted by rating.</li></ul>
+          <label class="tv-check learned"><input type="checkbox" data-learn="plan"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="drills" data-title="8. Board vision drills">
+          <h2>8. Board vision drills</h2>
+          <p class="why">Knowing every square instantly makes calculation and reading notation much easier. Strong players can name the colour of any square blindfold.</p>
+          <div class="tv-segmented" id="dMode" style="margin-bottom:12px"><button type="button" data-v="find">Find the square</button><button type="button" data-v="color">Light or dark?</button></div>
+          <div class="drill">
+            <div id="dBoard"></div>
+            <div class="tv-stack">
+              <div class="dstats" id="dStats"></div>
+              <div class="target" id="dTarget">—</div>
+              <div id="dAnswer"></div>
+              <div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="dGo">Start 30 seconds</button><label class="tv-check"><input type="checkbox" id="dFlip"> Play as Black</label><label class="tv-check"><input type="checkbox" id="dCoords" checked> Show coordinates</label></div>
+            </div>
+          </div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="drills"> I've done the drills</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="cards" data-title="9. Flashcards">
+          <h2>9. Flashcards</h2>
+          <p class="why">Make it stick with spaced repetition in TropCards.</p>
+          <div class="tv-row"><button class="tv-btn" type="button" data-deck="openings">Add “Chess openings” deck</button><button class="tv-btn" type="button" data-deck="terms">Add “Tactics &amp; endgame ideas” deck</button></div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="cards"> Done</label>
+        </section>
+      </div>
+    </div>
+===SCRIPT===
+  const PIECE = { k: "♚", q: "♛", r: "♜", b: "♝", n: "♞", p: "♟" };
+  const FILES = "abcdefgh";
+  function board(fen, o = {}) {
+    const rows = fen.split(" ")[0].split("/");
+    const grid = rows.map((r) => { const out = []; for (const c of r) { if (/\d/.test(c)) for (let i = 0; i < +c; i++) out.push(""); else out.push(c); } return out; });
+    const flip = !!o.flip, hl = new Set(o.hl || []), coords = o.coords !== false;
+    let h = "";
+    for (let ri = 0; ri < 8; ri++) {
+      const rank = flip ? ri + 1 : 8 - ri;
+      h += `<span class="co">${coords ? rank : ""}</span>`;
+      for (let fi = 0; fi < 8; fi++) {
+        const file = flip ? 7 - fi : fi;
+        const sq = FILES[file] + rank;
+        const p = grid[8 - rank] ? grid[8 - rank][file] : "";
+        const light = (file + rank) % 2 === 0; // a1 (0 + 1) is dark, h1 (7 + 1) is light
+        h += `<span class="sq ${light ? "l" : "d"} ${hl.has(sq) ? "hl" : ""}" data-sq="${sq}">${p ? `<span class="${p === p.toUpperCase() ? "pw" : "pb"}">${PIECE[p.toLowerCase()]}︎</span>` : ""}</span>`;
+      }
+    }
+    h += `<span></span>` + Array.from({ length: 8 }, (_, i) => `<span class="co">${coords ? FILES[flip ? 7 - i : i] : ""}</span>`).join("");
+    return h;
+  }
+  document.querySelectorAll(".board[data-fen]").forEach((b) => { b.innerHTML = board(b.dataset.fen, { hl: (b.dataset.hl || "").split(" ").filter(Boolean) }); b.setAttribute("role", "img"); b.setAttribute("aria-label", "Chess diagram"); });
+
+  let state = TV.load(KEY, null) || {};
+  state = { learned: {}, best: { find: 0, color: 0 }, mode: "find", flip: false, coords: true, ...state };
+  const save = () => TV.save(KEY, state);
+
+  /* toc + progress */
+  const lessons = [...document.querySelectorAll(".lesson")];
+  function renderToc() {
+    const done = lessons.filter((l) => state.learned[l.id]).length;
+    $("toc").innerHTML = `<b style="padding:0 10px">Your progress</b><div class="tv-progress" style="--p:${(done / lessons.length) * 100}%"><i></i></div><span class="tv-small" style="padding:0 10px 6px">${done} of ${lessons.length} lessons</span>` + lessons.map((l) => `<a href="#${l.id}" class="${state.learned[l.id] ? "done" : ""}">${esc(l.dataset.title)}</a>`).join("");
+    document.querySelectorAll("[data-learn]").forEach((c) => { c.checked = !!state.learned[c.dataset.learn]; });
+  }
+  document.addEventListener("change", (e) => {
+    const k = e.target.dataset.learn;
+    if (!k) return;
+    state.learned[k] = e.target.checked; save(); renderToc();
+    if (e.target.checked) TV.log("tropchess", "Learned", document.getElementById(k).dataset.title.replace(/^\d+\.\s*/, ""));
+  });
+
+  /* drills */
+  let run = null;
+  const randSq = () => FILES[Math.floor(Math.random() * 8)] + (1 + Math.floor(Math.random() * 8));
+  const isLight = (sq) => (FILES.indexOf(sq[0]) + +sq[1]) % 2 === 0;
+  function drawDrillBoard() {
+    $("dBoard").innerHTML = `<div class="board click" id="dB">${board("8/8/8/8/8/8/8/8", { flip: state.flip, coords: state.coords })}</div>`;
+  }
+  function stats() {
+    const best = state.best[state.mode] || 0;
+    if (!run) { $("dStats").textContent = `best ${best}`; return; }
+    const left = Math.max(0, Math.ceil(30 - (performance.now() - run.t0) / 1000));
+    $("dStats").textContent = `${left}s · score ${run.score} · best ${best}`;
+  }
+  function nextTarget() {
+    let t; do { t = randSq(); } while (run && t === run.t);
+    run.t = t;
+    $("dTarget").textContent = t;
+    $("dAnswer").innerHTML = state.mode === "color" ? `<div class="colorbtns"><button type="button" class="lt" data-c="l">Light</button><button type="button" class="dk" data-c="d">Dark</button></div>` : `<p class="tv-small" style="margin:0">Click ${t} on the board.</p>`;
+  }
+  function start() {
+    run = { t0: performance.now(), score: 0, miss: 0, t: null };
+    $("dGo").textContent = "Restart";
+    drawDrillBoard();
+    nextTarget(); stats();
+    clearInterval(start.iv);
+    start.iv = setInterval(() => {
+      stats();
+      if (performance.now() - run.t0 >= 30000) {
+        clearInterval(start.iv);
+        const s = run.score, prev = state.best[state.mode] || 0;
+        if (s > prev) { state.best[state.mode] = s; save(); }
+        TV.log("tropchess", state.mode === "find" ? "Square drill" : "Colour drill", `${s} in 30s`);
+        $("dTarget").textContent = `${s}`;
+        $("dAnswer").innerHTML = `<p style="margin:0">${s} right, ${run.miss} wrong${s > prev ? " · 🏆 new best!" : ""}. ${state.mode === "find" ? "Strong players get 25+." : "Tip: a1 is dark; if file number + rank is even, the square is dark."}</p>`;
+        run = null; stats();
+        $("dGo").textContent = "Start 30 seconds";
+      }
+    }, 200);
+  }
+  function answer(ok, el) {
+    if (ok) run.score++; else run.miss++;
+    if (el) { el.classList.add(ok ? "ok" : "bad"); setTimeout(() => el.classList.remove("ok", "bad"), 300); }
+    nextTarget(); stats();
+  }
+  $("dBoard").addEventListener("click", (e) => {
+    const s = e.target.closest("[data-sq]");
+    if (!s || !run || state.mode !== "find") return;
+    const ok = s.dataset.sq === run.t;
+    if (!ok) { const right = $("dB").querySelector(`[data-sq="${run.t}"]`); if (right) { right.classList.add("ok"); setTimeout(() => right.classList.remove("ok"), 500); } }
+    answer(ok, s);
+  });
+  $("dAnswer").addEventListener("click", (e) => { const b = e.target.closest("[data-c]"); if (b && run) answer((b.dataset.c === "l") === isLight(run.t)); });
+  document.addEventListener("keydown", (e) => {
+    if (!run || state.mode !== "color" || /input|textarea|select/i.test(e.target.tagName)) return;
+    if (e.key === "ArrowLeft" || e.key === "l" || e.key === "L") answer(isLight(run.t));
+    if (e.key === "ArrowRight" || e.key === "d" || e.key === "D") answer(!isLight(run.t));
+  });
+  $("dGo").addEventListener("click", start);
+  $("dMode").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (!b) return; state.mode = b.dataset.v; save(); $("dMode").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b)); run = null; clearInterval(start.iv); $("dTarget").textContent = "—"; $("dAnswer").innerHTML = ""; $("dGo").textContent = "Start 30 seconds"; stats(); });
+  $("dFlip").checked = state.flip; $("dCoords").checked = state.coords;
+  $("dFlip").addEventListener("change", (e) => { state.flip = e.target.checked; save(); drawDrillBoard(); });
+  $("dCoords").addEventListener("change", (e) => { state.coords = e.target.checked; save(); drawDrillBoard(); });
+  $("dMode").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.dataset.v === state.mode));
+
+  /* decks for TropCards */
+  const DECKS = {
+    openings: { name: "Chess openings", icon: "♞", cards: [["Italian Game", "1.e4 e5 2.Nf3 Nc6 3.Bc4"], ["Ruy Lopez (Spanish)", "1.e4 e5 2.Nf3 Nc6 3.Bb5"], ["Scotch Game", "1.e4 e5 2.Nf3 Nc6 3.d4"], ["Petrov's Defence", "1.e4 e5 2.Nf3 Nf6"], ["King's Gambit", "1.e4 e5 2.f4"], ["Sicilian Defence", "1.e4 c5"], ["French Defence", "1.e4 e6"], ["Caro-Kann Defence", "1.e4 c6"], ["Scandinavian Defence", "1.e4 d5"], ["Pirc Defence", "1.e4 d6 2.d4 Nf6"], ["Alekhine's Defence", "1.e4 Nf6"], ["Queen's Gambit", "1.d4 d5 2.c4"], ["Queen's Gambit Declined", "1.d4 d5 2.c4 e6"], ["Slav Defence", "1.d4 d5 2.c4 c6"], ["London System", "1.d4 and 2.Bf4"], ["King's Indian Defence", "1.d4 Nf6 2.c4 g6"], ["Nimzo-Indian Defence", "1.d4 Nf6 2.c4 e6 3.Nc3 Bb4"], ["Dutch Defence", "1.d4 f5"], ["English Opening", "1.c4"], ["Réti Opening", "1.Nf3 d5 2.c4"], ["Fried Liver Attack", "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5 6.Nxf7"], ["Scholar's mate", "1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#"]] },
+    terms: { name: "Chess tactics & endgame ideas", icon: "♛", cards: [["Fork", "One piece attacks two or more pieces at once"], ["Pin", "A piece can't move without exposing a more valuable piece behind it"], ["Skewer", "A valuable piece is attacked and must move, exposing a piece behind it"], ["Discovered attack", "Moving one piece uncovers an attack by another"], ["Removing the defender", "Capture or chase away the piece that guards something"], ["Deflection", "Force a defender away from its job"], ["Overloading", "One piece has to defend two things at once"], ["Zwischenzug", "An in-between move, usually a check or bigger threat, before the expected reply"], ["Back-rank mate", "Mate on the last rank, the king blocked by its own pawns"], ["Smothered mate", "A knight mates a king surrounded by its own pieces"], ["Opposition", "Kings face each other with one square between; the side not to move has it"], ["Rule of the square", "If the king can enter the pawn's square, it catches the pawn"], ["Lucena position", "Rook endgame win: build a bridge with the rook to block checks"], ["Philidor position", "Rook endgame draw: rook on the 3rd rank, then check from behind"], ["Tarrasch rule", "Rooks belong behind passed pawns"], ["CCT", "Checks, Captures, Threats: look at these every move"], ["Outpost", "A square no enemy pawn can attack, great for a knight"], ["Stalemate", "No legal moves and not in check: a draw"]] },
+  };
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-deck]");
+    if (!b) return;
+    const d = DECKS[b.dataset.deck];
+    const tc = TV.load("tropcards.v1", null) || { decks: [], history: {}, mode: "flip" };
+    if (!Array.isArray(tc.decks)) tc.decks = [];
+    const lib = "tropchess-" + b.dataset.deck;
+    if (tc.decks.some((x) => x.lib === lib)) return TV.toast("That deck is already in TropCards");
+    tc.decks.push({ id: uid(), name: d.name, icon: d.icon, lang: "", dir: "fb", newPerDay: 10, lib, cards: d.cards.map(([f, b2]) => ({ id: uid(), f, r: "", b: b2, s: "new", due: 0, ivl: 0, ease: 2.5, reps: 0, lapses: 0 })) });
+    TV.save("tropcards.v1", tc);
+    TV.toast(`Added ${d.cards.length} cards to TropCards`);
+  });
+  window.TropChess = { board, isLight };
+  renderToc(); drawDrillBoard(); stats();

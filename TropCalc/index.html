@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropCalc · Calculator with history</title>
+  <meta name="description" content="Online calculator with full expressions, brackets, powers, roots, percentages, trigonometry and a clickable history.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .calc { display: grid; gap: 16px; grid-template-columns: minmax(0, 460px) minmax(0, 1fr); align-items: start; }
+    @media (max-width: 900px) { .calc { grid-template-columns: 1fr; } }
+    .screen { padding: 16px 18px; border-radius: 18px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .expr { width: 100%; border: 0; outline: none; background: transparent; color: var(--tv-text); font: 600 24px var(--tv-mono); text-align: right; }
+    .res { text-align: right; font: 800 40px var(--tv-mono); color: var(--tv-accent); min-height: 52px; overflow-wrap: anywhere; }
+    .res.err { font-size: 15px; color: var(--tv-danger); font-family: var(--tv-font); font-weight: 600; padding-top: 14px; }
+    .keys { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 12px; }
+    .k { height: 56px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); color: var(--tv-text); font: 600 19px var(--tv-mono); cursor: pointer; }
+    .k:hover { border-color: var(--tv-line-strong); background: var(--tv-hover); }
+    .k:active { transform: scale(0.97); }
+    .k.fn { font-size: 15px; color: var(--tv-text-2); }
+    .k.op { color: var(--tv-accent); font-size: 22px; }
+    .k.eq { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); font-size: 24px; }
+    .k.clr { color: var(--tv-danger); }
+    .opts { display: flex; gap: 8px; align-items: center; margin-top: 12px; }
+    .hist { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; max-height: 520px; overflow-y: auto; }
+    .hist li button { width: 100%; text-align: right; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-surface); color: var(--tv-text); cursor: pointer; font: 500 15px var(--tv-mono); display: grid; gap: 2px; }
+    .hist li button:hover { border-color: var(--tv-accent); }
+    .hist small { color: var(--tv-text-3); font-size: 13px; overflow-wrap: anywhere; }
+    .help { margin: 0; padding-left: 18px; color: var(--tv-text-2); font-size: 14px; line-height: 1.7; }
+    .help code { font-family: var(--tv-mono); color: var(--tv-text); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropcalc"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Ca</span><span class="tv-eyebrow">Everyday</span></div>
+      <h1 class="tv-h1">A calculator <span class="tv-accent">that shows its work.</span></h1>
+      <p class="tv-lead">Type a whole sum like (12 + 8) × 3² or use the keys. You see the answer while typing, and every result is kept in a history you can click to reuse.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="calc">
+      <section class="tv-card tv-card--pad">
+        <div class="screen"><input class="expr" id="expr" autocomplete="off" spellcheck="false" inputmode="none" aria-label="Expression" placeholder="0"><div class="res" id="res">0</div></div>
+        <div class="keys" id="keys"></div>
+        <div class="opts"><div class="tv-segmented" id="ang"><button type="button" data-v="deg">DEG</button><button type="button" data-v="rad">RAD</button></div><span class="tv-spacer"></span><label class="tv-check"><input type="checkbox" id="kbd"> Phone keyboard</label></div>
+      </section>
+      <aside class="tv-stack">
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>History</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearHist">Clear</button></div>
+          <ul class="hist" id="hist"></ul>
+        </section>
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>You can type</h2></div>
+          <ul class="help">
+            <li><code>+ − × ÷</code> or <code>+ - * /</code>, powers <code>2^10</code>, brackets</li>
+            <li><code>15%</code> means 0.15 · <code>200 + 15%</code> adds 15% of 200</li>
+            <li><code>sqrt(2)</code> <code>cbrt</code> <code>abs</code> <code>round</code> <code>floor</code> <code>ceil</code> <code>log</code> (base 10) <code>ln</code></li>
+            <li><code>sin cos tan asin acos atan</code> in degrees or radians</li>
+            <li><code>pi</code>, <code>e</code>, <code>5!</code>, and <code>ans</code> for the last answer</li>
+            <li><kbd>Enter</kbd> saves the result · <kbd>Esc</kbd> clears · <kbd>↑</kbd> brings back the last sum</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
