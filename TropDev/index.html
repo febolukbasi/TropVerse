@@ -41,6 +41,13 @@
     .uuids { font: 15px/1.9 var(--tv-mono); }
     .jwt pre { margin: 0 0 12px; }
     .jwt h3 { margin: 8px 0 6px; font-size: 13px; color: var(--tv-text-3); text-transform: uppercase; letter-spacing: 0.08em; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .uparts { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 6px 12px; font-size: 14px; }
+    .uparts b { color: var(--tv-text-3); font-weight: 600; }
+    .uparts code { font-family: var(--tv-mono); overflow-wrap: anywhere; }
+    .qtable { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .qtable td { padding: 4px 6px; border-top: 1px solid var(--tv-line); }
+    .qtable input { width: 100%; font-family: var(--tv-mono); }
   </style>
   <script src="../assets/tropverse.js" data-site="tropdev"></script>
 </head>
@@ -54,7 +61,7 @@
   </header>
 
   <main class="tv-container tv-tool-main">
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="base">Number base</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="cron">Cron</button><button type="button" data-tab="url">URL</button><button type="button" data-tab="base">Number base</button></div>
 
     <section data-p="json" class="tv-card tv-card--pad">
       <div class="bar"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="jFmt">Format</button><button class="tv-btn tv-btn--sm" type="button" id="jMin">Minify</button><label class="tv-check"><input type="checkbox" id="jSort"> Sort keys</label><select class="tv-select" id="jInd" style="width:auto;height:34px"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="t">tabs</option></select><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="jCopy">Copy result</button><span class="msg" id="jMsg"></span></div>
@@ -114,6 +121,19 @@
         <div class="row"><span>Base 36</span><input class="tv-input" data-b="36" spellcheck="false"><span></span></div>
       </div>
       <p class="msg" id="bMsg"></p>
+    </section>
+    <section data-p="cron" class="tv-card tv-card--pad tv-stack" hidden>
+      <label class="tv-field"><span class="tv-label">Cron expression (minute hour day month weekday)</span><input class="tv-input" id="cIn" value="30 9 * * 1-5" spellcheck="false" style="font-family:var(--tv-mono);font-size:18px" aria-label="Cron expression"></label>
+      <div class="chips" id="cEx"></div>
+      <div id="cSay" style="font-size:18px;font-weight:600"></div>
+      <div id="cNext" class="tv-small" style="font-family:var(--tv-mono);line-height:1.8"></div>
+      <p class="msg" id="cMsg"></p>
+    </section>
+    <section data-p="url" class="tv-card tv-card--pad tv-stack" hidden>
+      <label class="tv-field"><span class="tv-label">URL</span><input class="tv-input" id="urlIn" value="https://example.com:8080/path/to/page?utm_source=news&amp;id=42&amp;q=hello%20world#section" spellcheck="false" style="font-family:var(--tv-mono)" aria-label="URL"></label>
+      <div id="urlParts"></div>
+      <div class="tv-row"><button class="tv-btn" type="button" id="urlClean">Remove tracking (utm_, fbclid…)</button><button class="tv-btn" type="button" id="urlCopy">Copy URL</button></div>
+      <p class="msg" id="urlMsg"></p>
     </section>
   </main>
 

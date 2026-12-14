@@ -12,6 +12,25 @@
   $("b").value = saved.b || "";
   const persist = () => TV.save(KEY, { text: ta.value.slice(0, 500000), a: $("a").value.slice(0, 200000), b: $("b").value.slice(0, 200000) });
 
+  /* ---- readability (Flesch reading ease; Dutch texts get the Flesch-Douma version) ---- */
+  function syllables(w) {
+    w = w.toLowerCase().replace(/[^a-zà-ÿ]/g, "");
+    if (!w) return 0;
+    if (w.length <= 3) return 1;
+    w = w.replace(/(?:[^laeiouy]es|ed|[^laeiouy]e)$/, "").replace(/^y/, "");
+    const m = w.match(/[aeiouyà-ÿ]{1,2}/g);
+    return Math.max(1, m ? m.length : 1);
+  }
+  function readability(words, sentences) {
+    if (words.length < 30 || !sentences) return "";
+    const syl = words.reduce((a, w) => a + syllables(w), 0);
+    const dutch = words.filter((w) => /^(de|het|een|en|van|ik|is|niet|dat|op|zijn|voor|met)$/i.test(w)).length / words.length > 0.06;
+    const asl = words.length / sentences, asw = syl / words.length;
+    const score = Math.round(dutch ? 206.835 - 0.93 * asl - 77 * asw : 206.835 - 1.015 * asl - 84.6 * asw);
+    const lvl = score >= 80 ? "very easy" : score >= 65 ? "easy" : score >= 50 ? "fairly hard" : score >= 30 ? "hard" : "very hard";
+    return `<div title="Flesch reading ease${dutch ? " (Dutch, Douma)" : ""}: 0–100, higher is easier. Short sentences and short words make text easier."><b>${Math.max(0, Math.min(100, score))}</b><span>readability · ${lvl}</span></div>` +
+      `<div title="Aim for 15–20 words per sentence for easy reading."><b>${asl.toFixed(1)}</b><span>words per sentence${asl > 22 ? " · try shorter" : ""}</span></div>`;
+  }
   /* ---- stats ---- */
   const wordsOf = (s) => s.match(/[\p{L}\p{N}][\p{L}\p{N}'’_-]*/gu) || [];
   const STOP = new Set("the a an and or but of to in on at for with is are was were be been it this that as by from i you he she we they my your our their not no so if then than there here de het een en van ik je".split(" "));
@@ -26,7 +45,8 @@
     const box = (v, l) => `<div><b>${v}</b><span>${l}</span></div>`;
     $("stats").innerHTML = box(words.length.toLocaleString(), "words") + box(chars.toLocaleString(), "characters") + box([...s.replace(/\s/g, "")].length.toLocaleString(), "without spaces") +
       box(sentences.toLocaleString(), "sentences") + box(paras.toLocaleString(), "paragraphs") + box(lines.toLocaleString(), "lines") +
-      box(words.length ? mins(words.length, 230) : "0 s", "to read") + box(words.length ? mins(words.length, 140) : "0 s", "to say out loud");
+      box(words.length ? mins(words.length, 230) : "0 s", "to read") + box(words.length ? mins(words.length, 140) : "0 s", "to say out loud") +
+      readability(words, sentences);
     const freq = {};
     words.forEach((w) => { const k = w.toLowerCase(); if (k.length > 1 && !STOP.has(k)) freq[k] = (freq[k] || 0) + 1; });
     const top = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 12);

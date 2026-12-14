@@ -168,3 +168,67 @@
   showFields();
   draw();
 })();
+
+/* ---- scanning: the browser's own detector when it has one, otherwise jsQR (loaded only when needed) ---- */
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  let jsqr = null, stream = null, raf = 0;
+  const loadJsQR = () => jsqr || (jsqr = new Promise((res, rej) => { const s = document.createElement("script"); s.src = "vendor/jsQR.min.js"; s.onload = () => res(window.jsQR); s.onerror = rej; document.head.appendChild(s); }));
+  const native = "BarcodeDetector" in window ? (async () => { try { const f = await BarcodeDetector.getSupportedFormats(); return f.includes("qr_code") ? new BarcodeDetector({ formats: ["qr_code"] }) : null; } catch (e) { return null; } })() : Promise.resolve(null);
+  async function decode(source, w, h) {
+    const det = await native;
+    if (det) { try { const r = await det.detect(source); if (r.length) return r[0].rawValue; } catch (e) {} }
+    const c = document.createElement("canvas"); c.width = w; c.height = h;
+    const ctx = c.getContext("2d", { willReadFrequently: true }); ctx.drawImage(source, 0, 0, w, h);
+    const fn = await loadJsQR();
+    const img = ctx.getImageData(0, 0, w, h);
+    const r = fn(img.data, w, h, { inversionAttempts: "attemptBoth" });
+    return r ? r.data : null;
+  }
+  function show(text) {
+    if (!text) { $("scanOut").innerHTML = `<p class="tv-muted">No QR code found. Try a sharper, closer picture.</p>`; return; }
+    let extra = "";
+    const wifi = text.match(/^WIFI:(.*);;?$/i);
+    if (wifi) {
+      const f = {}; wifi[1].replace(/([TSPH]):((?:\\.|[^;])*)/g, (m, k, v) => (f[k] = v.replace(/\\(.)/g, "$1")));
+      extra = `<div class="tv-kpis" style="margin-top:8px"><div class="tv-kpi"><span>Wi-Fi network</span><b>${esc(f.S || "")}</b></div><div class="tv-kpi"><span>Password</span><b>${esc(f.P || "(none)")}</b></div><div class="tv-kpi"><span>Security</span><b>${esc(f.T || "open")}</b></div></div>`;
+    }
+    const isUrl = /^https?:\/\//i.test(text);
+    $("scanOut").innerHTML = `<div class="tv-stack" style="gap:8px"><div style="padding:12px 14px;border-radius:12px;background:var(--tv-raised);border:1px solid var(--tv-line);overflow-wrap:anywhere;font-family:var(--tv-mono)">${esc(text)}</div>${extra}<div class="tv-row">${isUrl ? `<a class="tv-btn tv-btn--primary" href="${esc(text)}" target="_blank" rel="noopener noreferrer">Open link ↗</a>` : ""}<button class="tv-btn" type="button" id="scanCopy">Copy</button></div>${isUrl ? `<p class="tv-small" style="margin:0">Check the address before you open it: QR codes can point anywhere.</p>` : ""}</div>`;
+    $("scanCopy").addEventListener("click", () => navigator.clipboard?.writeText(text).then(() => window.TropVerse && TropVerse.toast("Copied")));
+    if (window.TropVerse) TropVerse.log("tropqr", "Scanned a code", text.slice(0, 40));
+  }
+  function stop() { cancelAnimationFrame(raf); if (stream) stream.getTracks().forEach((t) => t.stop()); stream = null; $("camVideo").hidden = true; $("camBtn").textContent = "📷 Use camera"; }
+  $("camBtn").addEventListener("click", async () => {
+    if (stream) return stop();
+    try { stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" } }); }
+    catch (e) { $("scanOut").innerHTML = `<p class="tv-muted">The camera is blocked or not available. Allow it in your browser's site settings, or scan from an image.</p>`; return; }
+    const v = $("camVideo"); v.srcObject = stream; v.hidden = false; await v.play();
+    $("camBtn").textContent = "■ Stop camera"; $("scanOut").innerHTML = `<p class="tv-muted">Point the camera at a QR code…</p>`;
+    let busy = false;
+    const loop = async () => {
+      if (!stream) return;
+      if (!busy && v.videoWidth) {
+        busy = true;
+        const scale = Math.min(1, 640 / v.videoWidth);
+        const text = await decode(v, Math.round(v.videoWidth * scale), Math.round(v.videoHeight * scale)).catch(() => null);
+        busy = false;
+        if (text) { stop(); show(text); if (navigator.vibrate) navigator.vibrate(60); return; }
+      }
+      raf = requestAnimationFrame(loop);
+    };
+    loop();
+  });
+  $("scanFile").addEventListener("change", async (e) => {
+    const f = e.target.files[0]; e.target.value = ""; if (!f) return;
+    stop();
+    const img = new Image(); img.src = URL.createObjectURL(f);
+    await img.decode().catch(() => {});
+    const scale = Math.min(1, 1200 / Math.max(img.naturalWidth, img.naturalHeight));
+    const text = await decode(img, Math.round(img.naturalWidth * scale), Math.round(img.naturalHeight * scale)).catch(() => null);
+    URL.revokeObjectURL(img.src);
+    show(text);
+  });
+  window.addEventListener("pagehide", stop);
+})();

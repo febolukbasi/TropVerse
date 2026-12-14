@@ -167,10 +167,50 @@
     if (blob) TV.download(outName(it), blob);
   }
   $("dlOne").addEventListener("click", async () => { const it = items.find((x) => x.id === sel); if (it) { await download(it); TV.log("troppix", "Saved an image", it.name); } });
+  // a tiny ZIP writer (stored, no compression: the images are compressed already)
+  const CRC = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = (u8) => { let c = 0xffffffff; for (let i = 0; i < u8.length; i++) c = CRC[(c ^ u8[i]) & 255] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  function makeZip(files) {
+    const enc = new TextEncoder(), parts = [], central = [];
+    let off = 0;
+    const now = new Date(), dt = ((now.getHours() << 11) | (now.getMinutes() << 5) | (now.getSeconds() >> 1)) & 0xffff, dd = (((now.getFullYear() - 1980) << 9) | ((now.getMonth() + 1) << 5) | now.getDate()) & 0xffff;
+    files.forEach(({ name, data }) => {
+      const nm = enc.encode(name), crc = crc32(data);
+      const lh = new DataView(new ArrayBuffer(30));
+      lh.setUint32(0, 0x04034b50, true); lh.setUint16(4, 20, true); lh.setUint16(6, 0x0800, true); lh.setUint16(10, dt, true); lh.setUint16(12, dd, true);
+      lh.setUint32(14, crc, true); lh.setUint32(18, data.length, true); lh.setUint32(22, data.length, true); lh.setUint16(26, nm.length, true);
+      parts.push(new Uint8Array(lh.buffer), nm, data);
+      const ch = new DataView(new ArrayBuffer(46));
+      ch.setUint32(0, 0x02014b50, true); ch.setUint16(4, 20, true); ch.setUint16(6, 20, true); ch.setUint16(8, 0x0800, true); ch.setUint16(12, dt, true); ch.setUint16(14, dd, true);
+      ch.setUint32(16, crc, true); ch.setUint32(20, data.length, true); ch.setUint32(24, data.length, true); ch.setUint16(28, nm.length, true); ch.setUint32(42, off, true);
+      central.push(new Uint8Array(ch.buffer), nm);
+      off += 30 + nm.length + data.length;
+    });
+    const csize = central.reduce((a, x) => a + x.length, 0);
+    const end = new DataView(new ArrayBuffer(22));
+    end.setUint32(0, 0x06054b50, true); end.setUint16(8, files.length, true); end.setUint16(10, files.length, true); end.setUint32(12, csize, true); end.setUint32(16, off, true);
+    return new Blob([...parts, ...central, new Uint8Array(end.buffer)], { type: "application/zip" });
+  }
   $("dlAll").addEventListener("click", async () => {
-    for (const it of items) { await download(it); await new Promise((r) => setTimeout(r, 350)); }
-    TV.toast(`${items.length} image${items.length === 1 ? "" : "s"} saved. Your browser may ask once to allow several downloads.`, 4000);
+    if (items.length === 1) return download(items[0]);
+    const btn = $("dlAll"), label = btn.innerHTML;
+    btn.disabled = true;
+    const files = [], used = new Set();
+    for (let i = 0; i < items.length; i++) {
+      btn.textContent = `Making ${i + 1} of ${items.length}…`;
+      const blob = await encode(render(items[i]).canvas);
+      if (!blob) continue;
+      let name = outName(items[i]), k = 2;
+      while (used.has(name)) name = outName(items[i]).replace(/(\.[^.]+)$/, `-${k++}$1`);
+      used.add(name);
+      files.push({ name, data: new Uint8Array(await blob.arrayBuffer()) });
+    }
+    TV.download(`troppix-${files.length}-images.zip`, makeZip(files));
+    btn.innerHTML = label; btn.disabled = false;
+    TV.toast(`${files.length} images saved in one ZIP file`);
+    TV.log("troppix", "Saved images", `${files.length} as ZIP`);
   });
+  window.TropPixZip = makeZip;
 
   // favicon.ico (16, 32, 48 PNGs inside) + PNG app icons, made from a centred square
   $("favicon").addEventListener("click", async () => {

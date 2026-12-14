@@ -128,6 +128,35 @@
     return { bytes: new Uint8Array(await blob.arrayBuffer()), png: true };
   }
 
+  // page numbers and watermark, placed the right way up even on rotated pages
+  async function stamp(doc) {
+    const nums = $("pageNums").value, wm = $("wmark").value.trim();
+    if (!nums && !wm) return;
+    const { StandardFonts, rgb } = PDFLib;
+    const font = await doc.embedFont(StandardFonts.Helvetica), bold = await doc.embedFont(StandardFonts.HelveticaBold);
+    const all = doc.getPages(), n = all.length;
+    all.forEach((page, i) => {
+      const { width: W, height: H } = page.getSize();
+      const a = ((page.getRotation().angle % 360) + 360) % 360;
+      const VW = a % 180 ? H : W, VH = a % 180 ? W : H; // what you see
+      const put = (text, vx, vy, size, f, opts = {}) => {
+        const rot = (opts.rotate || 0) + a;
+        const [x, y] = a === 90 ? [W - vy, vx] : a === 180 ? [W - vx, H - vy] : a === 270 ? [vy, H - vx] : [vx, vy];
+        page.drawText(text, { x, y, size, font: f, color: opts.color || rgb(0.25, 0.25, 0.25), opacity: opts.opacity ?? 1, rotate: PDFLib.degrees(rot) });
+      };
+      if (nums) {
+        const label = nums === "of" ? `${i + 1} of ${n}` : String(i + 1), size = Math.max(8, Math.min(11, VW / 55));
+        const tw = font.widthOfTextAtSize(label, size);
+        put(label, nums === "r" ? VW - 36 - tw : (VW - tw) / 2, 22, size, font);
+      }
+      if (wm) {
+        const size = Math.min(120, (Math.hypot(VW, VH) * 0.7) / Math.max(1, bold.widthOfTextAtSize(wm, 1)));
+        const tw = bold.widthOfTextAtSize(wm, size), ang = Math.atan2(VH, VW), deg = (ang * 180) / Math.PI;
+        const cx = VW / 2 - (Math.cos(ang) * tw) / 2 + (Math.sin(ang) * size * 0.35), cy = VH / 2 - (Math.sin(ang) * tw) / 2 - (Math.cos(ang) * size * 0.35);
+        put(wm, cx, cy, size, bold, { rotate: deg, color: rgb(0.8, 0.1, 0.1), opacity: 0.18 });
+      }
+    });
+  }
   $("build").addEventListener("click", async () => {
     if (!pages.length) return;
     const btn = $("build");
@@ -155,6 +184,7 @@
           if (p.rot) page.setRotation(degrees(p.rot));
         }
       }
+      await stamp(out);
       out.setProducer("TropPDF (TropVerse)");
       out.setCreator("TropPDF");
       const bytes = await out.save();

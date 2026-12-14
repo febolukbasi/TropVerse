@@ -19,8 +19,15 @@ JSON, regex, Base64 and more | Small dev tools, | no ads, no upload. | Format JS
     .uuids { font: 15px/1.9 var(--tv-mono); }
     .jwt pre { margin: 0 0 12px; }
     .jwt h3 { margin: 8px 0 6px; font-size: 13px; color: var(--tv-text-3); text-transform: uppercase; letter-spacing: 0.08em; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .uparts { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 6px 12px; font-size: 14px; }
+    .uparts b { color: var(--tv-text-3); font-weight: 600; }
+    .uparts code { font-family: var(--tv-mono); overflow-wrap: anywhere; }
+    .qtable { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .qtable td { padding: 4px 6px; border-top: 1px solid var(--tv-line); }
+    .qtable input { width: 100%; font-family: var(--tv-mono); }
 ===BODY===
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="base">Number base</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="cron">Cron</button><button type="button" data-tab="url">URL</button><button type="button" data-tab="base">Number base</button></div>
 
     <section data-p="json" class="tv-card tv-card--pad">
       <div class="bar"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="jFmt">Format</button><button class="tv-btn tv-btn--sm" type="button" id="jMin">Minify</button><label class="tv-check"><input type="checkbox" id="jSort"> Sort keys</label><select class="tv-select" id="jInd" style="width:auto;height:34px"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="t">tabs</option></select><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="jCopy">Copy result</button><span class="msg" id="jMsg"></span></div>
@@ -80,6 +87,19 @@ JSON, regex, Base64 and more | Small dev tools, | no ads, no upload. | Format JS
         <div class="row"><span>Base 36</span><input class="tv-input" data-b="36" spellcheck="false"><span></span></div>
       </div>
       <p class="msg" id="bMsg"></p>
+    </section>
+    <section data-p="cron" class="tv-card tv-card--pad tv-stack" hidden>
+      <label class="tv-field"><span class="tv-label">Cron expression (minute hour day month weekday)</span><input class="tv-input" id="cIn" value="30 9 * * 1-5" spellcheck="false" style="font-family:var(--tv-mono);font-size:18px" aria-label="Cron expression"></label>
+      <div class="chips" id="cEx"></div>
+      <div id="cSay" style="font-size:18px;font-weight:600"></div>
+      <div id="cNext" class="tv-small" style="font-family:var(--tv-mono);line-height:1.8"></div>
+      <p class="msg" id="cMsg"></p>
+    </section>
+    <section data-p="url" class="tv-card tv-card--pad tv-stack" hidden>
+      <label class="tv-field"><span class="tv-label">URL</span><input class="tv-input" id="urlIn" value="https://example.com:8080/path/to/page?utm_source=news&amp;id=42&amp;q=hello%20world#section" spellcheck="false" style="font-family:var(--tv-mono)" aria-label="URL"></label>
+      <div id="urlParts"></div>
+      <div class="tv-row"><button class="tv-btn" type="button" id="urlClean">Remove tracking (utm_, fbclid…)</button><button class="tv-btn" type="button" id="urlCopy">Copy URL</button></div>
+      <p class="msg" id="urlMsg"></p>
     </section>
 ===SCRIPT===
   let state = TV.load(KEY, null) || {};
@@ -265,4 +285,96 @@ JSON, regex, Base64 and more | Small dev tools, | no ads, no upload. | Format JS
   jsonRun(false); regexRun(); encode(); setTime(Date.now());
   document.querySelector('[data-b="10"]').dispatchEvent(new Event("input"));
   window.TropDev = { ENC, fromBase };
-  tab(["json", "regex", "enc", "hash", "uuid", "time", "jwt", "base"].includes(state.tab) ? state.tab : "json");
+  /* ---------- cron ---------- */
+  const DOW = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], MON = ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const MACRO = { "@yearly": "0 0 1 1 *", "@annually": "0 0 1 1 *", "@monthly": "0 0 1 * *", "@weekly": "0 0 * * 0", "@daily": "0 0 * * *", "@midnight": "0 0 * * *", "@hourly": "0 * * * *" };
+  function field(src, min, max, names) {
+    const set = new Set();
+    for (let part of src.split(",")) {
+      let step = 1; const sp = part.split("/"); if (sp.length > 2) throw new Error(`bad step in “${part}”`);
+      if (sp[1] !== undefined) { step = +sp[1]; if (!(step >= 1)) throw new Error(`bad step in “${part}”`); }
+      let a = sp[0], lo, hi;
+      const val = (x) => { const n = names && names.findIndex((nm) => nm && nm.slice(0, 3).toLowerCase() === x.toLowerCase()); if (n >= 0 && isNaN(+x)) return n + (names === MON ? 0 : 0); if (!/^\d+$/.test(x)) throw new Error(`“${x}” isn't a number`); return +x; };
+      if (a === "*") { lo = min; hi = max; } else if (a.includes("-")) { [lo, hi] = a.split("-").map(val); } else { lo = val(a); hi = sp[1] !== undefined ? max : lo; }
+      if (names === DOW) { if (lo === 7) lo = 0; if (hi === 7 && lo !== 0) hi = 6, set.add(0); }
+      if (lo < min || hi > max || lo > hi) throw new Error(`“${part}” is out of range (${min}–${max})`);
+      for (let v = lo; v <= hi; v += step) set.add(v);
+    }
+    return set;
+  }
+  function parseCron(expr) {
+    expr = (MACRO[expr.trim()] || expr).trim();
+    const f = expr.split(/\s+/);
+    if (f.length !== 5) throw new Error(`A cron expression has 5 parts (it has ${f.length}).`);
+    return { raw: f, min: field(f[0], 0, 59), hour: field(f[1], 0, 23), dom: field(f[2], 1, 31), mon: field(f[3], 1, 12, MON), dow: field(f[4], 0, 7, DOW) };
+  }
+  const listify = (arr) => (arr.length <= 1 ? arr.join("") : arr.slice(0, -1).join(", ") + " and " + arr[arr.length - 1]);
+  function describe(c) {
+    const all = (set, a, b) => set.size === b - a + 1;
+    const mins = [...c.min], hours = [...c.hour];
+    let time;
+    if (all(c.min, 0, 59) && all(c.hour, 0, 23)) time = "every minute";
+    else if (all(c.hour, 0, 23) && mins.length === 1) time = `at minute ${mins[0]} of every hour`;
+    else if (all(c.hour, 0, 23)) time = c.raw[0].startsWith("*/") ? `every ${c.raw[0].slice(2)} minutes` : `at minutes ${listify(mins)} of every hour`;
+    else if (mins.length === 1 && hours.length <= 6) time = "at " + listify(hours.map((h) => `${pad2(h)}:${pad2(mins[0])}`));
+    else time = `at minute${mins.length > 1 ? "s" : ""} ${listify(mins)} past ${hours.length > 8 && c.raw[1].startsWith("*/") ? `every ${c.raw[1].slice(2)} hours` : "hour" + (hours.length > 1 ? "s " : " ") + listify(hours)}`;
+    const parts = [time];
+    const domAll = all(c.dom, 1, 31), dowAll = c.raw[4] === "*" || c.raw[4] === "?";
+    const days = [...c.dow].sort();
+    if (!dowAll) parts.push(days.join() === "1,2,3,4,5" ? "on weekdays" : days.join() === "0,6" ? "on weekends" : "on " + listify(days.map((d) => DOW[d])));
+    if (!domAll) parts.push(`${dowAll ? "on" : "or on"} day ${listify([...c.dom])} of the month`);
+    if (!all(c.mon, 1, 12)) parts.push("in " + listify([...c.mon].map((m) => MON[m])));
+    return parts.join(" ");
+  }
+  function nextRuns(c, n = 6) {
+    const out = [], d = new Date(); d.setSeconds(0, 0); d.setMinutes(d.getMinutes() + 1);
+    const domAll = c.raw[2] === "*", dowAll = c.raw[4] === "*";
+    for (let i = 0; i < 527040 && out.length < n; i++) {
+      const okDay = domAll && dowAll ? true : domAll ? c.dow.has(d.getDay()) : dowAll ? c.dom.has(d.getDate()) : c.dom.has(d.getDate()) || c.dow.has(d.getDay());
+      if (c.mon.has(d.getMonth() + 1) && okDay && c.hour.has(d.getHours()) && c.min.has(d.getMinutes())) out.push(new Date(d));
+      if (!c.mon.has(d.getMonth() + 1) || !okDay) { d.setDate(d.getDate() + 1); d.setHours(0, 0, 0, 0); continue; }
+      if (!c.hour.has(d.getHours())) { d.setHours(d.getHours() + 1, 0, 0, 0); continue; }
+      d.setMinutes(d.getMinutes() + 1);
+    }
+    return out;
+  }
+  function cronRun() {
+    try {
+      const c = parseCron($("cIn").value);
+      $("cMsg").textContent = ""; $("cMsg").className = "msg";
+      const sayTxt = describe(c);
+      $("cSay").textContent = sayTxt[0].toUpperCase() + sayTxt.slice(1) + ".";
+      const runs = nextRuns(c);
+      $("cNext").innerHTML = runs.length ? "<b style=\"font-family:var(--tv-font)\">Next runs (your time zone)</b><br>" + runs.map((d) => d.toLocaleString(undefined, { weekday: "short", year: "numeric", month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" })).join("<br>") : "Never runs in the next year (check the day and month).";
+    } catch (e) { $("cSay").textContent = ""; $("cNext").textContent = ""; $("cMsg").textContent = e.message; $("cMsg").className = "msg bad"; }
+  }
+  $("cEx").innerHTML = ["*/15 * * * *", "0 9 * * 1-5", "30 2 * * 0", "0 0 1 * *", "0 */6 * * *", "0 8,12,18 * * *", "@daily"].map((x) => `<button class="tv-chip" type="button" data-cx="${x}">${x}</button>`).join("");
+  $("cEx").addEventListener("click", (e) => { const b = e.target.closest("[data-cx]"); if (b) { $("cIn").value = b.dataset.cx; cronRun(); } });
+  $("cIn").addEventListener("input", cronRun);
+  cronRun();
+  /* ---------- URL inspector ---------- */
+  const TRACK = /^(utm_[a-z]+|fbclid|gclid|dclid|msclkid|mc_cid|mc_eid|igshid|yclid|_hsenc|_hsmi|ref_src|si)$/i;
+  function urlRun() {
+    let u;
+    try { u = new URL($("urlIn").value.trim()); } catch (e) { $("urlParts").innerHTML = ""; $("urlMsg").textContent = "That isn't a complete URL (it needs https:// at the start)."; $("urlMsg").className = "msg bad"; return; }
+    $("urlMsg").textContent = ""; $("urlMsg").className = "msg";
+    const rows = [["Protocol", u.protocol], ["Host", u.hostname], ["Port", u.port || "(default)"], ["Path", decodeURIComponent(u.pathname)], ["Hash", u.hash ? decodeURIComponent(u.hash) : "—"], ["Origin", u.origin]];
+    const q = [...u.searchParams.entries()];
+    $("urlParts").innerHTML = `<div class="uparts">${rows.map(([k, v]) => `<b>${k}</b><code>${esc(v)}</code>`).join("")}</div>` +
+      (q.length ? `<table class="qtable" style="margin-top:10px"><tr><td class="tv-small">Query parameter</td><td class="tv-small">Value (decoded, editable)</td><td></td></tr>${q.map(([k, v], i) => `<tr><td><input class="tv-input" data-qk="${i}" value="${esc(k)}" aria-label="Parameter name"></td><td><input class="tv-input" data-qv="${i}" value="${esc(v)}" aria-label="Parameter value"></td><td>${TRACK.test(k) ? '<span class="tv-small" title="tracking parameter">🕵</span>' : ""}</td></tr>`).join("")}</table>` : `<p class="tv-small">No query parameters.</p>`);
+  }
+  $("urlParts").addEventListener("input", (e) => {
+    const k = e.target.dataset.qk, v = e.target.dataset.qv; if (k === undefined && v === undefined) return;
+    try {
+      const u = new URL($("urlIn").value.trim());
+      const ks = [...$("urlParts").querySelectorAll("[data-qk]")].map((x) => x.value), vs = [...$("urlParts").querySelectorAll("[data-qv]")].map((x) => x.value);
+      u.search = ""; ks.forEach((kk, i) => kk && u.searchParams.append(kk, vs[i]));
+      $("urlIn").value = u.toString();
+    } catch (err) {}
+  });
+  $("urlIn").addEventListener("input", urlRun);
+  $("urlClean").addEventListener("click", () => { try { const u = new URL($("urlIn").value.trim()); const before = [...u.searchParams.keys()].length; [...u.searchParams.keys()].filter((k) => TRACK.test(k)).forEach((k) => u.searchParams.delete(k)); $("urlIn").value = u.toString(); urlRun(); TV.toast(`Removed ${before - [...u.searchParams.keys()].length} tracking parameter(s)`); } catch (e) {} });
+  $("urlCopy").addEventListener("click", () => copy($("urlIn").value));
+  urlRun();
+  window.TropDevCron = { parseCron, describe, nextRuns };
+  tab(["json", "regex", "enc", "hash", "uuid", "time", "jwt", "base", "cron", "url"].includes(state.tab) ? state.tab : "json");

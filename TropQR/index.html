@@ -97,6 +97,12 @@
         <p class="tv-small" style="margin:0">Test the code with your phone camera before you print it.</p>
       </aside>
     </div>
+    <section class="tv-card tv-card--pad tv-stack" id="scan" style="margin-top:16px">
+      <div class="tv-card__head" style="margin:0"><h2>Scan a QR code</h2><span class="tv-small">With your camera or from a picture. Nothing is uploaded.</span></div>
+      <div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="camBtn">📷 Use camera</button><label class="tv-btn" style="cursor:pointer">🖼 From an image<input type="file" id="scanFile" accept="image/*" hidden></label></div>
+      <video id="camVideo" playsinline muted hidden style="width:min(100%,420px);border-radius:14px;background:#000"></video>
+      <div id="scanOut" aria-live="polite"></div>
+    </section>
   </main>
 
   <script src="../assets/vendor/qrcode/qrcode.js"></script>
