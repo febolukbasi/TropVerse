@@ -217,8 +217,8 @@ Get better at chess | Stop blundering, | start winning. | A complete chess impro
           <label class="tv-check learned"><input type="checkbox" data-learn="puzzles"> I've solved the puzzles</label>
         </section>
 
-        <section class="tv-card tv-card--pad lesson" id="cards" data-title="9. Flashcards">
-          <h2>9. Flashcards</h2>
+        <section class="tv-card tv-card--pad lesson" id="cards" data-title="10. Flashcards">
+          <h2>10. Flashcards</h2>
           <p class="why">Make it stick with spaced repetition in TropCards.</p>
           <div class="tv-row"><button class="tv-btn" type="button" data-deck="openings">Add “Chess openings” deck</button><button class="tv-btn" type="button" data-deck="terms">Add “Tactics &amp; endgame ideas” deck</button></div>
           <label class="tv-check learned"><input type="checkbox" data-learn="cards"> Done</label>
