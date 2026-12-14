@@ -152,7 +152,7 @@
     el.style.left = (p.x * scale) + "px"; el.style.top = (p.y * scale - fs * scale * 0.6) + "px"; el.style.fontSize = fs * scale + "px"; el.style.color = state.color;
     $("board").appendChild(el);
     txt = { el, p, fs };
-    setTimeout(() => el.focus(), 0);
+    el.focus(); setTimeout(() => txt && txt.el === el && el.focus(), 0);
     el.addEventListener("keydown", (e) => { if (e.key === "Escape") { el.remove(); txt = null; } else if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); finishText(); } e.stopPropagation(); });
   }
   function finishText() {
@@ -168,6 +168,7 @@
   /* ---------- keyboard ---------- */
   document.addEventListener("keydown", (e) => {
     if (e.target.closest("input[type=text],input:not([type]),textarea,select,[contenteditable]")) return;
+    if (txt) { if (e.key.length === 1 && !e.ctrlKey && !e.metaKey) { e.preventDefault(); txt.el.focus(); document.execCommand("insertText", false, e.key); } return; }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") { e.preventDefault(); redo(); return; }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { e.preventDefault(); saveArt(); return; }

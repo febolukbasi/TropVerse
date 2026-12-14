@@ -3,14 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TropGym · Workout log and personal records</title>
-  <meta name="description" content="Workout log for the gym: sets, reps and weight, rest timer, personal records, estimated one-rep max and progress charts.">
+  <title>TropGym · Gym programs, food plans and a workout log</title>
+  <meta name="description" content="Personal gym program generator and food plan: training split, exercises, sets and reps for your goal and equipment, calories, protein, meal times and meals, plus a workout log with records.">
   <meta name="theme-color" content="#0e1215">
   <link rel="stylesheet" href="../assets/tropverse.css">
   <style>
     [hidden] { display: none !important; }
+    .tabs { margin-bottom: 14px; }
+    .tv-card__head { flex-wrap: wrap; gap: 8px; }
     .wrap { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); align-items: start; }
     @media (max-width: 960px) { .wrap { grid-template-columns: 1fr; } }
+    .q { display: grid; gap: 16px; }
+    .qs { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+    .qh { font-size: 13px; font-weight: 700; color: var(--tv-text-2); text-transform: uppercase; letter-spacing: .05em; margin: 0; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chips button[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
+    .picked { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; min-height: 22px; }
+    .picked span { padding: 3px 9px; border-radius: 999px; background: var(--tv-ok-soft); }
+    .week { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+    .day { border: 1px solid var(--tv-line); border-radius: 16px; padding: 14px; background: var(--tv-surface); display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    .day.rest { background: var(--tv-raised); }
+    .day h3 { margin: 0; font-size: 16px; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+    .day h3 small { font-weight: 500; color: var(--tv-text-3); font-size: 12.5px; }
+    .exr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 7px 0; border-top: 1px solid var(--tv-line); font-size: 14px; }
+    .exr b { font-weight: 600; overflow-wrap: anywhere; }
+    .exr .sr { font: 600 13px var(--tv-mono); color: var(--tv-accent); white-space: nowrap; }
+    .exr small { grid-column: 1 / -1; color: var(--tv-text-3); font-size: 12px; }
+    .tip { font-size: 13.5px; line-height: 1.5; color: var(--tv-text-2); }
+    .tip li { margin: 4px 0; }
+    .note { padding: 12px 14px; border-radius: 12px; background: var(--tv-accent-soft); font-size: 14px; line-height: 1.5; }
+    .warn { padding: 12px 14px; border-radius: 12px; background: var(--tv-danger-soft); font-size: 14px; line-height: 1.5; }
+    .meals { display: grid; gap: 10px; }
+    .meal { border: 1px solid var(--tv-line); border-radius: 14px; padding: 12px 14px; background: var(--tv-surface); }
+    .meal header { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+    .meal header b { font-size: 15.5px; }
+    .meal header .tm { font: 700 14px var(--tv-mono); color: var(--tv-accent); }
+    .meal ul { margin: 8px 0 4px; padding-left: 18px; font-size: 14px; line-height: 1.6; }
+    .meal .mac { font: 12.5px var(--tv-mono); color: var(--tv-text-3); }
+    .tag { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--tv-accent-soft); margin-left: 6px; }
+    .shop { columns: 2 170px; font-size: 14px; line-height: 1.8; }
+    /* log */
     .wbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .wbar .tv-input { width: auto; }
     .ex { border: 1px solid var(--tv-line); border-radius: 16px; padding: 14px; background: var(--tv-surface); display: grid; gap: 8px; }
@@ -24,7 +56,7 @@
     .set .chk.on { background: var(--tv-ok); border-color: var(--tv-ok); color: #0d1512; }
     .set.pr .tv-input { border-color: var(--tv-warn); }
     .sethead { font-size: 11.5px; color: var(--tv-text-3); font-weight: 700; }
-    .timer { position: sticky; top: 70px; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px; background: var(--tv-accent); color: var(--tv-bg); font-weight: 800; }
+    .timer { position: sticky; top: 70px; z-index: 5; display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px; background: var(--tv-accent); color: var(--tv-bg); font-weight: 800; margin-bottom: 12px; }
     .timer b { font: 800 24px var(--tv-mono); }
     .timer .tv-btn { background: rgba(0,0,0,.15); color: inherit; border-color: transparent; }
     .chart { width: 100%; height: 170px; }
@@ -32,8 +64,8 @@
     .prs div { padding: 10px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
     .prs span { display: block; font-size: 11.5px; color: var(--tv-text-3); }
     .prs b { font-size: 17px; font-variant-numeric: tabular-nums; }
-    .hist li { cursor: default; }
     .exlist { display: grid; gap: 12px; }
+    @media print { .tv-bar, .tabs, #ask, .tv-footer, .noprint { display: none !important; } .day, .meal { break-inside: avoid; } }
   </style>
   <script src="../assets/tropverse.js" data-site="tropgym"></script>
 </head>
@@ -41,44 +73,78 @@
   <header class="tv-tool-head">
     <div class="tv-container">
       <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Gy</span><span class="tv-eyebrow">Health</span></div>
-      <h1 class="tv-h1">Lift a bit more <span class="tv-accent">than last time.</span></h1>
-      <p class="tv-lead">Log your sets in seconds, start a rest timer, and see your records and progress for every exercise. Getting stronger is just beating last week by a little.</p>
+      <h1 class="tv-h1">Your own program, <span class="tv-accent">built around you.</span></h1>
+      <p class="tv-lead">Answer a few questions (your goal, days, equipment, injuries, what you eat, and anything else you want) and TropGym builds a weekly training program and a food plan with a meal schedule. Then log your workouts and watch your records grow.</p>
     </div>
   </header>
 
   <main class="tv-container tv-tool-main">
-    <div class="tv-kpis" id="kpis"></div>
-    <div class="timer" id="timer" hidden><span>Rest</span><b id="tLeft">1:30</b><span class="tv-spacer"></span><button class="tv-btn tv-btn--sm" type="button" data-t="-15">−15</button><button class="tv-btn tv-btn--sm" type="button" data-t="15">+15</button><button class="tv-btn tv-btn--sm" type="button" id="tStop">Skip</button></div>
-    <div class="wrap" style="margin-top:16px">
-      <section class="tv-stack">
-        <div class="tv-card tv-card--pad tv-stack">
-          <div class="wbar">
-            <h2 style="margin:0;font-size:19px;flex:1" id="wTitle">Today's workout</h2>
-            <input class="tv-input" type="date" id="wDate" aria-label="Workout date">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="plan">🏋️ Program</button><button type="button" data-v="food">🍽️ Food</button><button type="button" data-v="log">📒 Log</button></div>
+    <section id="ask" class="tv-card tv-card--pad q">
+      <div class="tv-card__head" style="margin:0"><h2>About you</h2><div class="tv-segmented" id="units"><button type="button" data-v="metric">kg · cm</button><button type="button" data-v="imperial">lb · ft</button></div></div>
+      <div class="qs">
+        <label class="tv-field"><span class="tv-label">Sex (for the calorie formula)</span><select class="tv-select" data-p="sex"><option value="m">Male</option><option value="f">Female</option></select></label>
+        <label class="tv-field"><span class="tv-label">Age</span><input class="tv-input" data-p="age" type="number" min="13" max="90" inputmode="numeric"></label>
+        <label class="tv-field" id="hMetric"><span class="tv-label">Height (cm)</span><input class="tv-input" data-p="height" type="number" min="120" max="230" inputmode="numeric"></label>
+        <label class="tv-field" id="hImp" hidden><span class="tv-label">Height (ft, in)</span><span class="tv-row" style="gap:6px;flex-wrap:nowrap"><input class="tv-input" id="hFt" type="number" min="4" max="7" aria-label="Feet"><input class="tv-input" id="hIn" type="number" min="0" max="11" aria-label="Inches"></span></label>
+        <label class="tv-field"><span class="tv-label" id="wLabel">Weight (kg)</span><input class="tv-input" id="wIn" type="number" min="30" max="400" step="0.1" inputmode="decimal"></label>
+        <label class="tv-field"><span class="tv-label">Daily life (outside the gym)</span><select class="tv-select" data-p="job"><option value="1.2">Mostly sitting</option><option value="1.3">On my feet some of the day</option><option value="1.45">Active job / lots of walking</option><option value="1.6">Physical labour</option></select></label>
+      </div>
+      <h3 class="qh">Goal</h3>
+      <div class="chips" data-one="goal"><button type="button" class="tv-chip" data-val="muscle">💪 Build muscle</button><button type="button" class="tv-chip" data-val="fatloss">🔥 Lose fat</button><button type="button" class="tv-chip" data-val="recomp">⚖️ Lose fat and build muscle</button><button type="button" class="tv-chip" data-val="strength">🏋️ Get stronger</button><button type="button" class="tv-chip" data-val="general">❤️ Fit and healthy</button><button type="button" class="tv-chip" data-val="endurance">🏃 Endurance / sport</button></div>
+      <div class="qs">
+        <label class="tv-field"><span class="tv-label">Experience</span><select class="tv-select" data-p="level"><option value="beg">Beginner (under 6 months)</option><option value="int">Intermediate (6 months – 2 years)</option><option value="adv">Advanced (2+ years)</option></select></label>
+        <label class="tv-field"><span class="tv-label">Time per workout</span><select class="tv-select" data-p="mins"><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="75">75 min</option><option value="90">90 min</option></select></label>
+        <label class="tv-field"><span class="tv-label">Equipment</span><select class="tv-select" data-p="equip"><option value="gym">Full gym</option><option value="bb">Home: barbell, rack and dumbbells</option><option value="db">Home: dumbbells and a bench</option><option value="bw">No equipment (bodyweight)</option></select></label>
+        <label class="tv-field"><span class="tv-label">Cardio</span><select class="tv-select" data-p="cardio"><option value="low">As little as possible</option><option value="some">Some</option><option value="lots">I like cardio</option></select></label>
+      </div>
+      <div class="tv-row"><label class="tv-check"><input type="checkbox" data-p="bar"> I have a pull-up bar</label><label class="tv-check"><input type="checkbox" data-p="bands"> I have resistance bands</label></div>
+      <h3 class="qh">Which days can you train?</h3>
+      <div class="chips" data-many="days"><button type="button" class="tv-chip" data-val="0">Mon</button><button type="button" class="tv-chip" data-val="1">Tue</button><button type="button" class="tv-chip" data-val="2">Wed</button><button type="button" class="tv-chip" data-val="3">Thu</button><button type="button" class="tv-chip" data-val="4">Fri</button><button type="button" class="tv-chip" data-val="5">Sat</button><button type="button" class="tv-chip" data-val="6">Sun</button></div>
+      <h3 class="qh">Extra focus <span style="text-transform:none;font-weight:500">(optional)</span></h3>
+      <div class="chips" data-many="focus"><button type="button" class="tv-chip" data-val="chest">Chest</button><button type="button" class="tv-chip" data-val="back">Back</button><button type="button" class="tv-chip" data-val="shoulders">Shoulders</button><button type="button" class="tv-chip" data-val="arms">Arms</button><button type="button" class="tv-chip" data-val="legs">Legs</button><button type="button" class="tv-chip" data-val="glutes">Glutes</button><button type="button" class="tv-chip" data-val="core">Core / abs</button></div>
+      <h3 class="qh">Anything that hurts or needs care? <span style="text-transform:none;font-weight:500">(optional)</span></h3>
+      <div class="chips" data-many="limits"><button type="button" class="tv-chip" data-val="knee">Knees</button><button type="button" class="tv-chip" data-val="back">Lower back</button><button type="button" class="tv-chip" data-val="shoulder">Shoulders</button><button type="button" class="tv-chip" data-val="wrist">Wrists</button></div>
+      <h3 class="qh">Food</h3>
+      <div class="qs">
+        <label class="tv-field"><span class="tv-label">Diet</span><select class="tv-select" data-p="diet"><option value="omni">I eat everything</option><option value="pesc">Pescatarian (fish, no meat)</option><option value="veg">Vegetarian</option><option value="vegan">Vegan</option></select></label>
+        <label class="tv-field"><span class="tv-label">Meals per day</span><select class="tv-select" data-p="meals"><option value="3">3 meals</option><option value="4">3 meals + 1 snack</option><option value="5">3 meals + 2 snacks</option></select></label>
+        <label class="tv-field"><span class="tv-label">Wake up</span><input class="tv-input" type="time" data-p="wake"></label>
+        <label class="tv-field"><span class="tv-label">Bedtime</span><input class="tv-input" type="time" data-p="bed"></label>
+        <label class="tv-field"><span class="tv-label">Usual training time</span><input class="tv-input" type="time" data-p="train"></label>
+      </div>
+      <div class="chips" data-many="avoid"><button type="button" class="tv-chip" data-val="halal">Halal</button><button type="button" class="tv-chip" data-val="dairy">No dairy / lactose</button><button type="button" class="tv-chip" data-val="gluten">Gluten-free</button><button type="button" class="tv-chip" data-val="nuts">No nuts or peanuts</button><button type="button" class="tv-chip" data-val="egg">No eggs</button><button type="button" class="tv-chip" data-val="soy">No soy</button><button type="button" class="tv-chip" data-val="fish">No fish</button></div>
+      <label class="tv-field"><span class="tv-label">Anything else? Tell it in your own words</span><textarea class="tv-textarea" data-p="note" rows="3" placeholder="e.g. I want bigger arms and my first pull-up, my left knee hurts on lunges, I hate running, no breakfast (I do 16:8), allergic to salmon"></textarea></label>
+      <div class="picked" id="picked" aria-live="polite"></div>
+      <div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="build" style="min-width:200px;height:48px;font-size:16px">Make my plan</button><span class="tv-small" id="askErr" style="color:var(--tv-danger)"></span></div>
+    </section>
+    <div id="plan-tab" style="margin-top:16px"></div>
+    <div id="food-tab" style="margin-top:16px" hidden></div>
+    <div id="log-tab" hidden>
+      <div class="tv-kpis" id="kpis"></div>
+      <div class="timer" id="timer" hidden style="margin-top:12px"><span>Rest</span><b id="tLeft">1:30</b><span class="tv-spacer"></span><button class="tv-btn tv-btn--sm" type="button" data-t="-15">−15</button><button class="tv-btn tv-btn--sm" type="button" data-t="15">+15</button><button class="tv-btn tv-btn--sm" type="button" id="tStop">Skip</button></div>
+      <div class="wrap" style="margin-top:16px">
+        <section class="tv-stack">
+          <div class="tv-card tv-card--pad tv-stack">
+            <div class="wbar"><h2 style="margin:0;font-size:19px;flex:1" id="wTitle">Today's workout</h2><input class="tv-input" type="date" id="wDate" aria-label="Workout date"></div>
+            <div class="wbar" id="startBar"></div>
+            <div class="wbar"><input class="tv-input" id="exIn" list="exNames" placeholder="Add an exercise…" style="flex:1;min-width:180px" aria-label="Exercise"><datalist id="exNames"></datalist><button class="tv-btn tv-btn--primary" type="button" id="addEx">Add</button></div>
+            <div class="exlist" id="exlist"></div>
+            <p class="tv-small" id="noEx" style="margin:0">Start a day from your program, or add an exercise. Tick a set when it's done; the rest timer starts by itself.</p>
+            <div class="wbar"><span class="tv-small">Rest timer</span><div class="tv-segmented" id="restSel"><button type="button" data-v="auto">Program</button><button type="button" data-v="60">1:00</button><button type="button" data-v="90">1:30</button><button type="button" data-v="120">2:00</button><button type="button" data-v="180">3:00</button><button type="button" data-v="0">off</button></div><span class="tv-spacer"></span><div class="tv-segmented" id="unitSel"><button type="button" data-v="kg">kg</button><button type="button" data-v="lb">lb</button></div></div>
           </div>
-          <div class="wbar">
-            <input class="tv-input" id="exIn" list="exNames" placeholder="Add an exercise…" style="flex:1;min-width:180px" aria-label="Exercise">
-            <datalist id="exNames"></datalist>
-            <button class="tv-btn tv-btn--primary" type="button" id="addEx">Add</button>
-          </div>
-          <div class="exlist" id="exlist"></div>
-          <p class="tv-small" id="noEx" style="margin:0">Add your first exercise. Tick a set when it's done; the rest timer starts by itself.</p>
-          <div class="wbar"><span class="tv-small">Rest timer</span><div class="tv-segmented" id="restSel"><button type="button" data-v="60">1:00</button><button type="button" data-v="90">1:30</button><button type="button" data-v="120">2:00</button><button type="button" data-v="180">3:00</button><button type="button" data-v="0">off</button></div><span class="tv-spacer"></span><div class="tv-segmented" id="unitSel"><button type="button" data-v="kg">kg</button><button type="button" data-v="lb">lb</button></div></div>
-        </div>
-      </section>
-      <aside class="tv-stack">
-        <section class="tv-card tv-card--pad">
-          <div class="tv-card__head" style="margin:0 0 8px"><h2>Progress</h2><select class="tv-select" id="progEx" style="width:auto;max-width:190px" aria-label="Exercise"></select></div>
-          <div class="prs" id="prs"></div>
-          <svg class="chart" id="chart" viewBox="0 0 340 170" preserveAspectRatio="none" aria-label="Estimated one-rep max over time"></svg>
-          <p class="tv-small" style="margin:6px 0 0">Line: estimated 1-rep max per workout (Epley formula).</p>
         </section>
-        <section class="tv-card tv-card--pad">
-          <div class="tv-card__head"><h2>History</h2></div>
-          <ul class="tv-list hist" id="hist"></ul>
-        </section>
-        <section class="tv-card tv-card--pad tv-row"><button class="tv-btn tv-btn--sm" type="button" id="csvBtn">Export CSV</button><button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button><label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label></section>
-      </aside>
+        <aside class="tv-stack">
+          <section class="tv-card tv-card--pad">
+            <div class="tv-card__head" style="margin:0 0 8px"><h2>Progress</h2><select class="tv-select" id="progEx" style="width:auto;max-width:190px" aria-label="Exercise"></select></div>
+            <div class="prs" id="prs"></div>
+            <svg class="chart" id="chart" viewBox="0 0 340 170" preserveAspectRatio="none" aria-label="Estimated one-rep max over time"></svg>
+            <p class="tv-small" style="margin:6px 0 0">Line: estimated 1-rep max per workout (Epley formula).</p>
+          </section>
+          <section class="tv-card tv-card--pad"><div class="tv-card__head"><h2>History</h2></div><ul class="tv-list hist" id="hist"></ul></section>
+          <section class="tv-card tv-card--pad tv-row"><button class="tv-btn tv-btn--sm" type="button" id="csvBtn">Export CSV</button><button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button><label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label></section>
+        </aside>
+      </div>
     </div>
   </main>
 

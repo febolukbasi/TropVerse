@@ -152,3 +152,8 @@ Grocery lists sorted by aisle | Shopping lists | that sort themselves. | Type wh
   $("clearAll").addEventListener("click", () => { if (L().items.length && confirm("Remove everything from this list?")) { L().items = []; save(); render(); } });
   window.TropShop = { parse, guess };
   render();
+  // items sent from other tools (TropGym's shopping list) wait in a small inbox until TropShop opens
+  try {
+    const inbox = JSON.parse(localStorage.getItem("tropshop.inbox") || "[]");
+    if (Array.isArray(inbox) && inbox.length) { localStorage.removeItem("tropshop.inbox"); add(inbox.map(String).join("\n")); TV.toast(`Added ${inbox.length} item${inbox.length === 1 ? "" : "s"} from TropGym`); }
+  } catch (e) {}

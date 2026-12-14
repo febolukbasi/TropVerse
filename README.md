@@ -1,20 +1,20 @@
 # TropVerse
 
-Fifty-seven free tools in one website and one GitHub repo. Every tool shares one look
+Thirty-seven free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Category | Tools |
 |---|---|
-| Learn | Tropyglot, TropCode, TropCards, TropTones, TropExam, TropBooks, TropGrade, **TropKana** |
-| Skills | TropGeo (GeoGuessr guide), TropChess (chess guide), TropType, TropMath, TropRead, TropMemo, **TropMusic** |
-| Organise | TropTodo, TropHabit, TropNotes, TropCount, TropShop, TropSnip |
-| Money | Trally, TropSplit, TropSubs, TropSave, TropBudget, TropLoan, TropPrice |
-| Health | TropSleep, TropBreathe, TropJournal, TropGym |
+| Learn | Tropyglot, TropCode, TropCards, TropTones, **TropKana** |
+| Skills | TropGeo (GeoGuessr guide), TropChess (chess guide), TropType, **TropMusic** |
+| Organise | TropNotes, TropShop |
+| Money | Trally, TropSplit, TropSave, TropBudget |
+| Health | **TropGym** (programs, food plans and a workout log) |
 | Travel | TravelTropia, TropPack, TropZone |
 | Design | TropPalette, Tralue, TropPix, TropQR, **TropCSS**, **TropDraw** |
 | Files & text | FileTrop, TropPDF, TropText, TropDev |
-| Everyday | TropFit, TropFocus, TropChef, TropUnits, TropPass, TropPick, TropTimer, TropCalc, TropDecide |
+| Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
 | Play | **TropBench**, **TropSudoku**, **TropTrivia** |
 
 On the home page you can star ☆ favourites (they move to the top and to the front
@@ -102,6 +102,12 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## What changed in this version
+
+**December 2026, part 3: a tidier set.** Twenty tools were taken off the site to keep
+only the ones in daily use (they are still in the git history). TropGym became a
+planner: answer questions about your goal, days, equipment, injuries and food (or
+just describe it in your own words) and it builds a weekly program and a food plan
+with meal times, portions and a shopping list that goes straight to TropShop.
 
 **December 2026, part 2: 7 more tools.** TropKana (hiragana and katakana),
 TropMusic (piano with scales, chords and recording, metronome, tuner and ear
