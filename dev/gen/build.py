@@ -85,3 +85,8 @@ def build(name):
 if __name__ == "__main__":
     for n in (sys.argv[1:] or [f[:-4] for f in os.listdir(pathlib.Path(__file__).parent) if f.endswith(".txt")]):
         build(n)
+
+# keep favicons, share images, head tags and the offline cache in sync
+if __name__ == "__main__":
+    import subprocess, os as _os
+    subprocess.run([sys.executable, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "site.py")], check=False)

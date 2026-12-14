@@ -224,4 +224,32 @@
   }
   $("clearAct").addEventListener("click", () => { if (confirm("Clear your recent activity?")) { TV.clearActivity(); renderFeed(); $("recentWrap").hidden = true; } });
   renderFeed();
+  /* ---- backup, restore, install ---- */
+  const kb = (n) => (n > 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB");
+  const showUsed = () => { $("used").textContent = `${kb(TV.storageUsed())} used in this browser`; };
+  showUsed();
+  $("bkDown").addEventListener("click", () => {
+    const b = TV.exportAll();
+    TV.download(`tropverse-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(b), "application/json");
+    TV.toast(`Backup downloaded (${b.count} items)`);
+  });
+  $("bkUp").addEventListener("change", async (e) => {
+    const f = e.target.files[0]; e.target.value = "";
+    if (!f) return;
+    try {
+      const obj = JSON.parse(await f.text());
+      if (!obj || obj.app !== "TropVerse") throw 0;
+      const when = obj.date ? new Date(obj.date).toLocaleString() : "an unknown date";
+      const replace = confirm(`Restore the backup from ${when} (${obj.count || Object.keys(obj.data || {}).length} items)?\n\nOK = replace what's in this browser with the backup\nCancel = choose to merge instead`);
+      if (!replace && !confirm("Merge the backup with what's here? Items in the backup overwrite the same items here; everything else stays.")) return;
+      const n = TV.importAll(obj, replace ? "replace" : "merge");
+      TV.toast(`Restored ${n} items`);
+      setTimeout(() => location.reload(), 700);
+    } catch (err) { TV.toast("That file isn't a TropVerse backup"); }
+  });
+  const showInstall = () => { $("install").hidden = !TV.canInstall(); };
+  document.addEventListener("tropverse:installable", showInstall);
+  showInstall();
+  $("install").addEventListener("click", async () => { const ok = await TV.install(); showInstall(); if (ok) TV.toast("Installed. Find TropVerse with your other apps."); });
+  if (location.hash === "#backup") setTimeout(() => $("backup").scrollIntoView({ behavior: "smooth" }), 200);
 })();

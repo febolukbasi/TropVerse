@@ -103,6 +103,17 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 4: better everywhere.** TropVerse is now an installable app
+that works offline (every tool is saved on your device after the first visit).
+The home page has a Your data card: one-click backup of everything and restore on
+another device. Every tool has its own icon and a share image for link previews,
+a skip-to-content link, and the Ctrl K quick search lists your recent tools first
+and works with the arrow keys.
+
+To build: `python3 dev/gen/build.py <Tool>` for generated tools, then (automatically)
+`python3 dev/site.py`, which refreshes icons, share images, head tags,
+`manifest.webmanifest` and the offline cache list in `sw.js`.
+
 **December 2026, part 3: a tidier set.** Twenty tools were taken off the site to keep
 only the ones in daily use (they are still in the git history). TropGym became a
 planner: answer questions about your goal, days, equipment, injuries and food (or

@@ -320,20 +320,22 @@
     bar.setAttribute("data-tropverse", "bar");
 
     var favs = getFavs();
-    var ordered = SITES.slice(1).sort(function (a, b) {
-      var fa = favs.indexOf(a.id), fb = favs.indexOf(b.id);
-      if (fa < 0 && fb < 0) return 0;
-      if (fa < 0) return 1;
-      if (fb < 0) return -1;
-      return fa - fb;
-    });
+    var recent = [];
+    getActivity().forEach(function (a) { if (recent.indexOf(a.site) < 0 && find(a.site)) recent.push(a.site); });
+    recent = recent.filter(function (id) { return id !== siteId; }).slice(0, 6);
+    var rank = function (s) {
+      var f = favs.indexOf(s.id); if (f >= 0) return f;
+      var r = recent.indexOf(s.id); if (r >= 0) return 100 + r;
+      return 1000;
+    };
+    var ordered = SITES.slice(1).map(function (s, i) { return [s, i]; }).sort(function (a, b) { return rank(a[0]) - rank(b[0]) || a[1] - b[1]; }).map(function (x) { return x[0]; });
     var items = ordered
       .map(function (s) {
         return (
           '<a class="tv-switcher__item" href="' + siteUrl(s) + '" data-q="' + esc((s.name + " " + s.desc + " " + s.cat).toLowerCase()) + '"' +
           (mine && s.id === mine.id ? ' aria-current="page"' : "") + ">" +
           '<span class="tv-switcher__icon" aria-hidden="true" style="--c:' + esc(s.color) + '">' + esc(s.icon) + "</span>" +
-          '<span class="tv-switcher__text"><span class="tv-switcher__name">' + esc(s.name) + (favs.indexOf(s.id) >= 0 ? ' <span class="tv-switcher__fav" title="Favourite">★</span>' : "") +
+          '<span class="tv-switcher__text"><span class="tv-switcher__name">' + esc(s.name) + (favs.indexOf(s.id) >= 0 ? ' <span class="tv-switcher__fav" title="Favourite">★</span>' : recent.indexOf(s.id) >= 0 ? ' <span class="tv-switcher__recent" title="Used recently">recent</span>' : "") +
           '</span><span class="tv-switcher__desc">' + esc(s.desc) + "</span></span></a>"
         );
       })
@@ -387,6 +389,18 @@
       }
     }
     search.addEventListener("input", filter);
+    function visibleLinks() { return Array.prototype.filter.call(links, function (l) { return !l.hidden; }); }
+    sw.addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
+      var vis = visibleLinks(); if (!vis.length) return;
+      e.preventDefault();
+      var i = vis.indexOf(document.activeElement);
+      var cols = Math.max(1, Math.round(sw.querySelector(".tv-switcher__grid").clientWidth / (vis[0].offsetWidth || 1)));
+      if (i < 0) { (e.key === "ArrowDown" ? vis[0] : vis[vis.length - 1]).focus(); return; }
+      var j = e.key === "ArrowDown" ? i + cols : i - cols;
+      if (j < 0) { search.focus(); return; }
+      vis[Math.min(vis.length - 1, j)].focus();
+    });
     search.addEventListener("keydown", function (e) {
       if (e.key === "Enter") {
         for (var i = 0; i < links.length; i++) {
@@ -427,13 +441,75 @@
     foot.innerHTML =
       '<div class="tv-foot__inner">' +
       "<span>© " + new Date().getFullYear() + " TropVerse · Made by Trop · Your data stays in this browser.</span>" +
-      '<span class="tv-foot__links"><a href="' + siteUrl(hub) + '">Home</a>' +
+      '<span class="tv-foot__links"><a href="' + siteUrl(hub) + '">Home</a><a href="' + siteUrl(hub) + '#backup">Back up your data</a>' +
       '<a href="' + siteUrl(hub) + '#sites">All sites</a></span></div>';
     return foot;
   }
 
+  /* ---- offline app (service worker), install prompt, connection badge ---- */
+  var installEvent = null;
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    installEvent = e;
+    document.dispatchEvent(new CustomEvent("tropverse:installable"));
+  });
+  function registerSW() {
+    if (framed || !("serviceWorker" in navigator)) return;
+    if (!(location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) return;
+    try {
+      navigator.serviceWorker.register(base + "sw.js", { scope: base }).catch(function () {});
+    } catch (e) {}
+  }
+  function offlineBadge() {
+    var b = document.querySelector(".tv-offline");
+    if (navigator.onLine) { if (b) b.remove(); return; }
+    if (!b) {
+      b = document.createElement("div");
+      b.className = "tv-offline";
+      b.setAttribute("role", "status");
+      b.textContent = "Offline · your tools still work";
+      document.body.appendChild(b);
+    }
+  }
+  window.addEventListener("online", offlineBadge);
+  window.addEventListener("offline", offlineBadge);
+
+  /* ---- backup and restore of everything TropVerse keeps in this browser ---- */
+  var SKIP_KEYS = /^(firebase|__|_grecaptcha|debug$)|token|auth/i;
+  function exportAll() {
+    var data = {};
+    for (var i = 0; i < localStorage.length; i++) {
+      var k = localStorage.key(i);
+      if (!k || SKIP_KEYS.test(k)) continue;
+      data[k] = localStorage.getItem(k);
+    }
+    return { app: "TropVerse", version: 1, date: new Date().toISOString(), count: Object.keys(data).length, data: data };
+  }
+  function importAll(obj, mode) {
+    if (!obj || obj.app !== "TropVerse" || typeof obj.data !== "object") throw new Error("not a TropVerse backup");
+    var n = 0;
+    if (mode === "replace") {
+      var keys = [];
+      for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); if (k && !SKIP_KEYS.test(k)) keys.push(k); }
+      keys.forEach(function (k) { localStorage.removeItem(k); });
+    }
+    Object.keys(obj.data).forEach(function (k) {
+      if (SKIP_KEYS.test(k) || typeof obj.data[k] !== "string") return;
+      try { localStorage.setItem(k, obj.data[k]); n++; } catch (e) {}
+    });
+    return n;
+  }
+  function storageUsed() {
+    var bytes = 0;
+    for (var i = 0; i < localStorage.length; i++) { var k = localStorage.key(i); bytes += (k.length + (localStorage.getItem(k) || "").length) * 2; }
+    return bytes;
+  }
+
   function mount() {
+    registerSW();
+    offlineBadge();
     if (framed) return;
+
     // A page without data-site gets no shared chrome.
     var isHub = !siteId;
     if (!isHub && opt("bar") !== "off" && !document.querySelector('[data-tropverse="bar"]')) {
@@ -441,6 +517,16 @@
     }
     if (!isHub && opt("footer") !== "off" && !document.querySelector('[data-tropverse="footer"]')) {
       document.body.appendChild(buildFooter());
+    }
+    var main = document.querySelector("main");
+    if (main && !document.querySelector(".tv-skip, .skip-link")) {
+      if (!main.id) main.id = "main";
+      if (!main.hasAttribute("tabindex")) main.setAttribute("tabindex", "-1");
+      var skip = document.createElement("a");
+      skip.className = "tv-skip";
+      skip.href = "#" + main.id;
+      skip.textContent = "Skip to content";
+      document.body.insertBefore(skip, document.body.firstChild);
     }
   }
 
@@ -455,6 +541,16 @@
     categories: CATEGORIES,
     site: mine,
     find: find,
+    exportAll: exportAll,
+    importAll: importAll,
+    storageUsed: storageUsed,
+    canInstall: function () { return !!installEvent; },
+    install: function () {
+      if (!installEvent) return Promise.resolve(false);
+      var ev = installEvent; installEvent = null;
+      ev.prompt();
+      return ev.userChoice.then(function (c) { return c && c.outcome === "accepted"; });
+    },
     url: function (id) {
       var s = find(id);
       return s ? siteUrl(s) : null;

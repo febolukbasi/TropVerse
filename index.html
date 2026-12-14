@@ -4,6 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TropVerse · Every Trop site in one place</title>
+  <!-- tv:head -->
+  <link rel="icon" href="assets/favicons/trophub.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta property="og:title" content="TropVerse · free tools in your browser">
+  <meta property="og:description" content="TropVerse: free tools for learning, money, travel, design, files and everyday life. Everything runs in your browser.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://febolukbasi.github.io/TropVerse/assets/og/trophub.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://febolukbasi.github.io/TropVerse/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
+  <!-- /tv:head -->
   <meta name="description" content="TropVerse: free tools for learning, money, travel, design, files and everyday life. Everything runs in your browser.">
   <meta name="theme-color" content="#0e1215">
   <link rel="stylesheet" href="assets/tropverse.css">
@@ -40,6 +53,16 @@
       <div class="tv-card__head"><h2>Recent activity</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearAct">Clear</button></div>
       <ul class="tv-list" id="feed"></ul>
       <p class="tv-small" id="feedEmpty">Nothing here yet. What you do in the tools shows up here. It stays in this browser.</p>
+    </section>
+    <section class="hub-backup tv-card tv-card--pad" id="backup">
+      <div class="tv-card__head"><h2>Your data</h2><span class="tv-small" id="used"></span></div>
+      <p class="tv-small" style="margin:0 0 12px">Everything you make in TropVerse is saved in this browser only, never on a server. Download a backup now and then, or to move to another device: open TropVerse there and restore it.</p>
+      <div class="tv-row">
+        <button class="tv-btn tv-btn--primary" type="button" id="bkDown">⬇ Download backup</button>
+        <label class="tv-btn" style="cursor:pointer">⬆ Restore backup<input type="file" id="bkUp" accept=".json,application/json" hidden></label>
+        <button class="tv-btn" type="button" id="install" hidden>📲 Install as app</button>
+      </div>
+      <p class="tv-small" style="margin:10px 0 0">Tip: TropVerse works offline once you've opened it. Drawings in TropDraw's gallery are kept separately: download them as PNG to keep them safe.</p>
     </section>
   </main>
 

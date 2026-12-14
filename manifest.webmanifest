@@ -1,0 +1,103 @@
+{
+ "name": "TropVerse",
+ "short_name": "TropVerse",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0e1215",
+ "theme_color": "#0e1215",
+ "description": "Free tools for learning, money, health and everyday life. Private: your data stays on your device.",
+ "icons": [
+  {
+   "src": "assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "TropCards",
+   "short_name": "TropCards",
+   "description": "Flashcards for any language or topic",
+   "url": "TropCards/",
+   "icons": [
+    {
+     "src": "assets/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "TropNotes",
+   "short_name": "TropNotes",
+   "description": "Quick notes with Markdown",
+   "url": "TropNotes/",
+   "icons": [
+    {
+     "src": "assets/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "TropShop",
+   "short_name": "TropShop",
+   "description": "Grocery lists sorted by aisle",
+   "url": "TropShop/",
+   "icons": [
+    {
+     "src": "assets/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "TropBudget",
+   "short_name": "TropBudget",
+   "description": "Monthly budget and spending",
+   "url": "TropBudget/",
+   "icons": [
+    {
+     "src": "assets/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "TropGym",
+   "short_name": "TropGym",
+   "description": "Gym programs, food plans and a workout log",
+   "url": "TropGym/",
+   "icons": [
+    {
+     "src": "assets/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "TropMusic",
+   "short_name": "TropMusic",
+   "description": "Piano, metronome, tuner and ear training",
+   "url": "TropMusic/",
+   "icons": [
+    {
+     "src": "assets/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
