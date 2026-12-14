@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropRadicals · Chinese character building blocks</title>
+  <meta name="description" content="Learn the 50 most useful Chinese radicals with meanings, pinyin, example characters and a quiz.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .grid { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); }
+    .rad { padding: 10px 6px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); color: var(--tv-text); cursor: pointer; text-align: center; font: inherit; }
+    .rad:hover, .rad[aria-pressed="true"] { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
+    .rad b { display: block; font: 500 34px/1.2 "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+    .rad span { font-size: 12px; color: var(--tv-text-2); }
+    .rad.known { box-shadow: inset 0 -3px 0 var(--tv-ok); }
+    .detail { display: grid; grid-template-columns: auto 1fr; gap: 18px; align-items: center; }
+    .detail .big { font: 500 96px/1 "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+    .ex { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .ex button { padding: 8px 12px; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); cursor: pointer; font: inherit; text-align: center; }
+    .ex button b { display: block; font: 500 28px "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+    .ex button span { font-size: 12px; color: var(--tv-text-2); }
+    .quiz { display: grid; place-items: center; gap: 14px; padding: 18px 8px; text-align: center; }
+    .quiz .q { font: 500 80px/1 "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+    .quiz .opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: min(100%, 520px); }
+    .quiz .opts button { padding: 12px; border-radius: 12px; border: 1px solid var(--tv-line-strong); background: var(--tv-surface); color: var(--tv-text); font: inherit; font-weight: 600; cursor: pointer; }
+    .quiz .opts button.cjk { font: 500 30px "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
+    .quiz .opts .right { background: var(--tv-ok-soft); border-color: var(--tv-ok); } .quiz .opts .wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
+    .two { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); align-items: start; }
+    @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropradicals"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">部</span><span class="tv-eyebrow">Learn</span></div>
+      <h1 class="tv-h1">Characters are Lego. <span class="tv-accent">Learn the bricks.</span></h1>
+      <p class="tv-lead">Most Chinese characters are built from a few dozen parts called radicals. Know them and new characters stop looking random: 氵 means water, so 汤, 海 and 洗 all have to do with water.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="two">
+      <section class="tv-card tv-card--pad">
+        <div class="tv-card__head"><h2>50 radicals</h2><input class="tv-input" type="search" id="q" placeholder="Search: water, 氵, shui…" style="max-width:220px;height:36px" aria-label="Search"></div>
+        <div class="grid" id="grid"></div>
+      </section>
+      <aside class="tv-stack">
+        <section class="tv-card tv-card--pad" id="detail"></section>
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head" style="margin:0"><h2>Quiz</h2><div class="tv-segmented" id="qmode"><button type="button" data-v="mean">Meaning</button><button type="button" data-v="find">Find the radical</button></div></div>
+          <div class="quiz" id="quiz"></div>
+        </section>
+        <section class="tv-card tv-card--pad tv-row"><button class="tv-btn tv-btn--sm" type="button" id="toCards">Add all to TropCards</button><span class="tv-small" id="known"></span></section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

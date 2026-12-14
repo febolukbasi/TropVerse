@@ -31,7 +31,7 @@
   /* ---- The TropVerse -------------------------------------------------- */
   // path: the folder name ("" = the home page). color: the accent, a light
   // and fairly saturated colour; it is darkened automatically in light mode.
-  var CATEGORIES = ["Learn", "Skills", "Organise", "Money", "Health", "Travel", "Design", "Files & text", "Everyday"];
+  var CATEGORIES = ["Learn", "Skills", "Maths", "Organise", "Money", "Health", "Travel", "Design", "Files & text", "Everyday", "Play"];
   var SITES = [
     { id: "trophub", name: "TropVerse", path: "", icon: "TV", color: "#c9d3cf", cat: "", desc: "Home of every Trop site" },
 
@@ -90,7 +90,17 @@
     { id: "troptimer", name: "TropTimer", path: "TropTimer", icon: "Ti", color: "#5fd0e0", cat: "Everyday", desc: "Stopwatch, timers and intervals", isNew: true },
     { id: "tropcalc", name: "TropCalc", path: "TropCalc", icon: "Ca", color: "#a9b8ff", cat: "Everyday", desc: "Calculator with history", isNew: true },
     { id: "tropdecide", name: "TropDecide", path: "TropDecide", icon: "Dc", color: "#f59ad1", cat: "Everyday", desc: "Weigh options and decide", isNew: true },
-    { id: "tropdev", name: "TropDev", path: "TropDev", icon: "{}", color: "#8fd3c0", cat: "Files & text", desc: "JSON, regex, Base64 and more", isNew: true }
+    { id: "tropdev", name: "TropDev", path: "TropDev", icon: "{}", color: "#8fd3c0", cat: "Files & text", desc: "JSON, regex, Base64 and more", isNew: true },
+    { id: "tropkana", name: "TropKana", path: "TropKana", icon: "あ", color: "#ff9eb8", cat: "Learn", desc: "Learn hiragana and katakana", isNew: true },
+    { id: "tropradicals", name: "TropRadicals", path: "TropRadicals", icon: "部", color: "#e88f6a", cat: "Learn", desc: "Chinese character building blocks", isNew: true },
+    { id: "tropverbs", name: "TropVerbs", path: "TropVerbs", icon: "Vb", color: "#7cc4ff", cat: "Learn", desc: "English irregular verbs", isNew: true },
+    { id: "tropcapitals", name: "TropCapitals", path: "TropCapitals", icon: "Cp", color: "#5dd39e", cat: "Learn", desc: "Countries and capitals quiz", isNew: true },
+    { id: "tropperiodic", name: "TropPeriodic", path: "TropPeriodic", icon: "Pt", color: "#a2d96b", cat: "Learn", desc: "Periodic table and molar mass", isNew: true },
+    { id: "tropspell", name: "TropSpell", path: "TropSpell", icon: "Sp", color: "#f5b971", cat: "Learn", desc: "Dictation and spelling practice", isNew: true },
+    { id: "tropphrase", name: "TropPhrase", path: "TropPhrase", icon: "Ph", color: "#6ec9c4", cat: "Travel", desc: "Travel phrases that speak", isNew: true },
+    { id: "tropcite", name: "TropCite", path: "TropCite", icon: "“”", color: "#c9b6f2", cat: "Learn", desc: "APA and MLA citations", isNew: true },
+    { id: "tropmorse", name: "TropMorse", path: "TropMorse", icon: "·−", color: "#b5c96a", cat: "Skills", desc: "Morse code translator and trainer", isNew: true },
+    { id: "tropkeys", name: "TropKeys", path: "TropKeys", icon: "♪", color: "#ff8fa3", cat: "Skills", desc: "Piano, scales and chords", isNew: true }
   ];
 
   var KEY_ACTIVITY = "tropverse.activity";

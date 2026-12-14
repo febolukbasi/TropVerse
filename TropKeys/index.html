@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropKeys · Piano, scales and chords</title>
+  <meta name="description" content="Online piano keyboard with scales and chords: play with mouse, touch or computer keys, see note names and hear any scale or chord.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .piano { position: relative; height: 220px; user-select: none; touch-action: none; margin: 8px 0 4px; }
+    .wk { position: absolute; top: 0; bottom: 0; border: 1px solid #999; border-radius: 0 0 8px 8px; background: linear-gradient(#fff, #f2f2f2); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 8px; font: 600 12px var(--tv-font); color: #777; cursor: pointer; }
+    .bk { position: absolute; top: 0; height: 62%; border-radius: 0 0 6px 6px; background: linear-gradient(#333, #111); z-index: 2; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 6px; font: 600 10px var(--tv-font); color: #aaa; cursor: pointer; }
+    .wk.on { background: linear-gradient(#ffe6a0, #ffd35c); } .bk.on { background: linear-gradient(#a37a1c, #6b4f10); }
+    .wk.hl { background: linear-gradient(#fff, color-mix(in srgb, var(--tv-accent) 45%, #fff)); color: #333; }
+    .bk.hl { background: linear-gradient(color-mix(in srgb, var(--tv-accent) 70%, #000), #222); color: #fff; }
+    .wk.root { box-shadow: inset 0 -6px 0 var(--tv-accent); }
+    .wk kbd, .bk kbd { font: 600 10px var(--tv-mono); opacity: .55; margin-bottom: 4px; }
+    .ctl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .ctl .tv-select { width: auto; }
+    .notes { font: 700 20px var(--tv-mono); color: var(--tv-accent); min-height: 28px; margin-top: 10px; }
+    .wrapp { overflow-x: auto; }
+    .inner { min-width: 640px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropkeys"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">♪</span><span class="tv-eyebrow">Skills</span></div>
+      <h1 class="tv-h1">A piano <span class="tv-accent">in your browser.</span></h1>
+      <p class="tv-lead">Play with your mouse, finger or computer keyboard. Pick a scale or chord and TropKeys lights up the notes, names them and plays them for you.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <section class="tv-card tv-card--pad">
+      <div class="ctl">
+        <label>Root <select class="tv-select" id="root"></select></label>
+        <select class="tv-select" id="kind"></select>
+        <button class="tv-btn tv-btn--primary" type="button" id="playIt">▶ Play it</button>
+        <span class="tv-spacer"></span>
+        <label>Octave <select class="tv-select" id="oct"><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option></select></label>
+        <select class="tv-select" id="sound"><option value="piano">Soft piano</option><option value="organ">Organ</option><option value="square">Retro</option></select>
+        <label class="tv-check"><input type="checkbox" id="labels" checked> Note names</label>
+      </div>
+      <div class="wrapp"><div class="inner"><div class="piano" id="piano"></div></div></div>
+      <div class="notes" id="notes"></div>
+      <p class="tv-small" style="margin:6px 0 0">Keyboard: <span class="tv-kbd">A</span>–<span class="tv-kbd">K</span> are white keys, <span class="tv-kbd">W E T Y U</span> the black ones; <span class="tv-kbd">Z</span>/<span class="tv-kbd">X</span> octave down/up.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

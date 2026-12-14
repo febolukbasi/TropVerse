@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropCite · APA and MLA citations</title>
+  <meta name="description" content="Citation generator for APA 7th and MLA 9th: websites, books, journal articles and videos, with in-text citations and a sorted bibliography.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .wrap { display: grid; gap: 16px; grid-template-columns: minmax(0, 420px) minmax(0, 1fr); align-items: start; }
+    @media (max-width: 960px) { .wrap { grid-template-columns: 1fr; } }
+    .auth { display: grid; grid-template-columns: 1fr 1fr 32px; gap: 6px; margin-bottom: 6px; }
+    .auth .tv-input { height: 38px; }
+    .preview { padding: 14px 16px; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line); font: 16px/1.6 Georgia, "Times New Roman", serif; padding-left: 2.2em; text-indent: -1.2em; }
+    .intext { margin-top: 8px; font-size: 14px; color: var(--tv-text-2); }
+    .intext code { font: 14px Georgia, serif; color: var(--tv-text); }
+    .bib { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+    .bib li { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-surface); }
+    .bib .ref { font: 15px/1.55 Georgia, "Times New Roman", serif; padding-left: 1.6em; text-indent: -1.6em; }
+    .warn { font-size: 13.5px; color: var(--tv-warn); min-height: 18px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropcite"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">“”</span><span class="tv-eyebrow">Learn</span></div>
+      <h1 class="tv-h1">Reference lists <span class="tv-accent">without the headache.</span></h1>
+      <p class="tv-lead">Fill in what you know about a website, book, article or video and get a correct APA 7 or MLA 9 reference, plus the in-text citation. Your bibliography is kept, sorted and ready to copy into your document.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="wrap">
+      <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off" style="gap:12px">
+        <div class="tv-segmented" id="type"><button type="button" data-v="web">Website</button><button type="button" data-v="book">Book</button><button type="button" data-v="article">Journal article</button><button type="button" data-v="video">Video</button></div>
+        <div class="tv-field"><span class="tv-label">Authors <span class="tv-small">(leave empty for an organisation as author)</span></span><div id="authors"></div><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="addAuthor">＋ Author</button></div>
+        <label class="tv-field" data-for="web book article video"><span class="tv-label">Organisation as author <span class="tv-small">optional</span></span><input class="tv-input" name="org" placeholder="e.g. World Health Organization"></label>
+        <label class="tv-field"><span class="tv-label">Title</span><input class="tv-input" name="title" required></label>
+        <div class="tv-fields"><label class="tv-field"><span class="tv-label">Year</span><input class="tv-input" name="year" inputmode="numeric" placeholder="2025"></label><label class="tv-field" data-for="web video"><span class="tv-label">Month &amp; day <span class="tv-small">optional</span></span><input class="tv-input" name="md" placeholder="March 14"></label></div>
+        <label class="tv-field" data-for="web"><span class="tv-label">Website name</span><input class="tv-input" name="site" placeholder="BBC News"></label>
+        <label class="tv-field" data-for="video"><span class="tv-label">Platform / channel</span><input class="tv-input" name="platform" placeholder="YouTube"></label>
+        <label class="tv-field" data-for="book"><span class="tv-label">Publisher</span><input class="tv-input" name="publisher"></label>
+        <label class="tv-field" data-for="book"><span class="tv-label">Edition <span class="tv-small">optional, e.g. 3</span></span><input class="tv-input" name="edition" inputmode="numeric"></label>
+        <label class="tv-field" data-for="article"><span class="tv-label">Journal</span><input class="tv-input" name="journal"></label>
+        <div class="tv-fields" data-for="article"><label class="tv-field"><span class="tv-label">Volume</span><input class="tv-input" name="volume"></label><label class="tv-field"><span class="tv-label">Issue</span><input class="tv-input" name="issue"></label><label class="tv-field"><span class="tv-label">Pages</span><input class="tv-input" name="pages" placeholder="45-67"></label></div>
+        <label class="tv-field" data-for="article book"><span class="tv-label">DOI <span class="tv-small">optional</span></span><input class="tv-input" name="doi" placeholder="10.1000/xyz123"></label>
+        <label class="tv-field" data-for="web video article"><span class="tv-label">URL</span><input class="tv-input" name="url" type="url" placeholder="https://…"></label>
+        <label class="tv-field" data-for="web"><span class="tv-label">Accessed on <span class="tv-small">(MLA)</span></span><input class="tv-input" name="accessed" type="date"></label>
+        <div class="warn" id="warn"></div>
+        <div class="tv-row"><button class="tv-btn tv-btn--primary" type="submit">Add to bibliography</button><button class="tv-btn tv-btn--ghost" type="button" id="clear">Clear form</button></div>
+      </form>
+      <div class="tv-stack">
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2>Preview</h2><div class="tv-segmented" id="style"><button type="button" data-v="apa">APA 7</button><button type="button" data-v="mla">MLA 9</button></div></div>
+          <div class="preview" id="preview"></div>
+          <div class="intext" id="intext"></div>
+          <div class="tv-row" style="margin-top:10px"><button class="tv-btn tv-btn--sm" type="button" id="copyOne">Copy</button></div>
+        </section>
+        <section class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2 id="bibTitle">References</h2><span class="tv-row"><button class="tv-btn tv-btn--sm" type="button" id="copyAll">Copy all</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearAll">Clear</button></span></div>
+          <ul class="bib" id="bib"></ul>
+          <p class="tv-small" id="bibEmpty" style="margin:0">Added sources appear here, sorted by author.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

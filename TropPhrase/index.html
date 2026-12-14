@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropPhrase · Travel phrases that speak</title>
+  <meta name="description" content="Travel phrasebook with 24 essential phrases in Spanish, French, German, Italian, Portuguese, Dutch, Turkish, Japanese, Chinese, Korean and Greek, read aloud.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .langs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+    .list { display: grid; gap: 8px; }
+    .ph { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr) auto; gap: 14px; align-items: center; padding: 12px 16px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); }
+    @media (max-width: 640px) { .ph { grid-template-columns: 1fr auto; } .ph .en { grid-column: 1 / -1; } }
+    .ph .en { color: var(--tv-text-2); font-size: 14.5px; }
+    .ph .tr { font-size: 20px; font-weight: 700; }
+    .ph .ro { display: block; font-size: 13.5px; font-weight: 500; color: var(--tv-accent); margin-top: 2px; }
+    .ph .tv-icon-btn { width: 44px; height: 44px; font-size: 18px; }
+    .ph.star { border-color: var(--tv-accent); }
+    .tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+    .tools .tv-input { max-width: 240px; height: 38px; }
+    .quiz { display: grid; place-items: center; gap: 12px; padding: 16px 8px; text-align: center; }
+    .quiz .q { font-size: 22px; font-weight: 700; }
+    .quiz .opts { display: grid; gap: 8px; width: min(100%, 560px); }
+    .quiz .opts button { padding: 12px; border-radius: 12px; border: 1px solid var(--tv-line-strong); background: var(--tv-surface); color: var(--tv-text); font: inherit; font-size: 17px; cursor: pointer; }
+    .quiz .right { background: var(--tv-ok-soft); border-color: var(--tv-ok); } .quiz .wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropphrase"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Ph</span><span class="tv-eyebrow">Travel</span></div>
+      <h1 class="tv-h1">The 24 phrases <span class="tv-accent">you need abroad.</span></h1>
+      <p class="tv-lead">Hello, thank you, the bill, where's the toilet: the essentials in 11 languages. Tap a phrase to hear it, with pronunciation for scripts you can't read yet.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="langs" id="langs"></div>
+    <div class="tools"><input class="tv-input" type="search" id="q" placeholder="Search phrases…" aria-label="Search"><label class="tv-check"><input type="checkbox" id="slowly"> Speak slowly</label><span class="tv-spacer"></span><button class="tv-btn tv-btn--sm" type="button" id="quizBtn">Quiz me</button><button class="tv-btn tv-btn--sm" type="button" id="toCards">Add to TropCards</button></div>
+    <section class="tv-card tv-card--pad" id="quizCard" hidden><div class="quiz" id="quiz"></div></section>
+    <div class="list" id="list"></div>
+    <p class="tv-small" style="margin-top:14px">Sound comes from your device's built-in voices. If a language is silent, add that language in your system's speech settings. Slashes show options, like male / female forms.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

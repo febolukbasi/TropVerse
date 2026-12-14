@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropSpell · Dictation and spelling practice</title>
+  <meta name="description" content="Spelling and dictation trainer: the browser reads words aloud in many languages and you type them; mistakes are repeated until you know them.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .two { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); align-items: start; }
+    @media (max-width: 900px) { .two { grid-template-columns: 1fr; } }
+    .arena { display: grid; place-items: center; gap: 14px; padding: 26px 12px 30px; text-align: center; }
+    .play { width: 110px; height: 110px; border-radius: 50%; border: 0; background: var(--tv-accent); color: var(--tv-bg); font-size: 44px; cursor: pointer; box-shadow: 0 12px 30px -12px var(--tv-accent); }
+    .ans { width: min(100%, 420px); height: 58px; font-size: 24px; text-align: center; }
+    .fb { min-height: 50px; font-size: 18px; }
+    .diff span { padding: 0 1px; border-radius: 3px; } .diff .x { background: var(--tv-danger-soft); color: var(--tv-danger); text-decoration: line-through; } .diff .m { background: var(--tv-ok-soft); color: var(--tv-ok); }
+    .score { font: 700 15px var(--tv-mono); color: var(--tv-text-2); }
+    .hint { color: var(--tv-text-3); font-size: 14px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropspell"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Sp</span><span class="tv-eyebrow">Learn</span></div>
+      <h1 class="tv-h1">Hear it, <span class="tv-accent">spell it.</span></h1>
+      <p class="tv-lead">Paste your own word list or pick one. TropSpell reads each word aloud in the right language and you type it. Mistakes come back at the end until you get them all.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="two">
+      <section class="tv-card"><div class="arena">
+        <div class="score" id="score"></div>
+        <button class="play" type="button" id="play" aria-label="Play the word">🔊</button>
+        <div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="slow">🐢 Slower</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="hintBtn">Hint</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="skip">Skip</button></div>
+        <input class="tv-input ans" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Type what you hear">
+        <div class="hint" id="hint"></div>
+        <div class="fb" id="fb"></div>
+      </div></section>
+      <aside class="tv-stack">
+        <section class="tv-card tv-card--pad tv-stack" style="gap:10px">
+          <label class="tv-field"><span class="tv-label">Language</span><select class="tv-select" id="lang"></select></label>
+          <label class="tv-field"><span class="tv-label">Words, one per line or separated by commas</span><textarea class="tv-textarea" id="words" rows="9"></textarea></label>
+          <div class="tv-row"><select class="tv-select" id="sample" style="width:auto"><option value="">Load a sample list…</option><option value="en">English: tricky words</option><option value="nl">Nederlands: lastige woorden</option><option value="es">Español</option><option value="fr">Français</option><option value="de">Deutsch</option></select></div>
+          <label class="tv-check"><input type="checkbox" id="strict"> Capitals and accents must be exact</label>
+          <button class="tv-btn tv-btn--primary" type="button" id="start">Start / restart</button>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
