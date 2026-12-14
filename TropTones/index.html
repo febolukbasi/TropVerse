@@ -53,6 +53,9 @@
     .warn { padding: 10px 14px; border-radius: 12px; background: var(--tv-warn-soft); color: var(--tv-text); font-size: 14px; }
     h2.sec { margin: 30px 0 12px; font-size: 20px; font-weight: 800; }
     .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+    .sayplot { width: min(100%, 420px); height: 150px; display: block; margin: 6px auto 0; }
+    .saybox { display: grid; gap: 10px; justify-items: center; width: 100%; }
+    .rec.on { background: var(--tv-danger); color: #fff; border-color: var(--tv-danger); }
   </style>
   <script src="../assets/tropverse.js" data-site="troptones"></script>
 </head>
@@ -67,7 +70,7 @@
 
   <main class="tv-container tv-tool-main">
     <div class="contours" id="contours"></div>
-    <div class="tv-segmented modes" id="modes"><button type="button" data-m="hear">🎧 Hear it</button><button type="button" data-m="read">👀 Read it</button><button type="button" data-m="pair">🎧 Tone pairs</button></div>
+    <div class="tv-segmented modes" id="modes"><button type="button" data-m="hear">🎧 Hear it</button><button type="button" data-m="read">👀 Read it</button><button type="button" data-m="pair">🎧 Tone pairs</button><button type="button" data-m="say">🎙 Say it</button></div>
     <p class="warn" id="noVoice" hidden>Your browser has no Chinese voice, so “Hear it” can't play sound. Try Chrome or Edge, or add Chinese in your system's speech settings. “Read it” works everywhere.</p>
     <section class="tv-card">
       <div class="arena" id="arena">

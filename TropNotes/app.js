@@ -31,6 +31,8 @@
       h = h.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/__([^_]+)__/g, "<strong>$1</strong>");
       h = h.replace(/(^|[^*])\*([^*\s][^*]*)\*/g, "$1<em>$2</em>").replace(/(^|\W)_([^_\s][^_]*)_(?=\W|$)/g, "$1<em>$2</em>");
       h = h.replace(/~~([^~]+)~~/g, "<del>$1</del>");
+      h = h.replace(/\[\[([^\]]{1,80})\]\]/g, (m, t) => { const hit = state.notes.find((n) => titleOf(n.text).toLowerCase() === t.trim().toLowerCase()); return `<a href="#" class="wiki${hit ? "" : " missing"}" data-wiki="${t.trim()}" title="${hit ? "Open note" : "Click to create this note"}">${t}</a>`; });
+      h = h.replace(/(^|[\s(])#([\p{L}\p{N}_-]{2,30})/gu, (m, pre, t) => `${pre}<a href="#" class="tag" data-tag="${t.toLowerCase()}">#${t}</a>`);
       return h;
     }).join("");
   }
@@ -75,10 +77,21 @@
     if (d.toDateString() === now.toDateString()) return d.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
     return d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: d.getFullYear() !== now.getFullYear() ? "numeric" : undefined });
   }
+  const tagsOf = (t) => [...new Set([...String(t).matchAll(/(^|[\s(])#([\p{L}\p{N}_-]{2,30})/gu)].map((m) => m[2].toLowerCase()))];
+  let tagFilter = "";
+  function renderTags() {
+    const counts = {};
+    state.notes.forEach((n) => tagsOf(n.text).forEach((t) => (counts[t] = (counts[t] || 0) + 1)));
+    const all = Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 30);
+    if (tagFilter && !counts[tagFilter]) tagFilter = "";
+    $("tags").innerHTML = all.length ? all.map(([t, c]) => `<button type="button" data-ftag="${esc(t)}" aria-pressed="${t === tagFilter}">#${esc(t)} <span style="opacity:.6">${c}</span></button>`).join("") : "";
+  }
   function renderList() {
     const q = $("search").value.trim().toLowerCase();
-    const list = state.notes.filter((n) => !q || n.text.toLowerCase().includes(q))
-      .sort((a, b) => (b.pinned - a.pinned) || (b.updated - a.updated));
+    const sorters = { updated: (a, b) => b.updated - a.updated, created: (a, b) => (b.created || 0) - (a.created || 0), title: (a, b) => titleOf(a.text).localeCompare(titleOf(b.text)) };
+    renderTags();
+    const list = state.notes.filter((n) => (!q || n.text.toLowerCase().includes(q)) && (!tagFilter || tagsOf(n.text).includes(tagFilter)))
+      .sort((a, b) => (b.pinned - a.pinned) || sorters[state.sort || "updated"](a, b));
     $("list").innerHTML = list.map((n) => `<li><button type="button" class="nitem" data-id="${n.id}" aria-current="${n.id === state.current}"><b>${n.pinned ? "📌 " : ""}${esc(titleOf(n.text))}</b><span>${when(n.updated)} · ${esc(snippetOf(n.text)) || "Empty note"}</span></button></li>`).join("") ||
       `<li class="tv-small" style="padding:8px">No note contains “${esc(q)}”.</li>`;
     $("count").textContent = `${state.notes.length} note${state.notes.length === 1 ? "" : "s"}`;
@@ -87,7 +100,8 @@
   function renderMeta() {
     const n = cur();
     const words = (n.text.match(/[\p{L}\p{N}']+/gu) || []).length;
-    $("meta").textContent = `${words} word${words === 1 ? "" : "s"} · saved ${when(n.updated)}`;
+    const done = (n.text.match(/^\s*[-*] \[x\]/gim) || []).length, boxes = (n.text.match(/^\s*[-*] \[[ x]\]/gim) || []).length;
+    $("meta").textContent = `${words} word${words === 1 ? "" : "s"}${words > 200 ? ` · ${Math.ceil(words / 230)} min read` : ""}${boxes ? ` · ${done}/${boxes} done` : ""} · saved ${when(n.updated)}`;
     $("pinBtn").classList.toggle("pin-on", !!n.pinned);
     $("pinBtn").setAttribute("aria-pressed", !!n.pinned);
   }
@@ -146,14 +160,33 @@
   });
   $("list").addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (b) open(b.dataset.id, true); });
   $("search").addEventListener("input", renderList);
-  function newNote() {
-    const n = { id: uid(), text: "", pinned: false, created: Date.now(), updated: Date.now() };
+  function template(kind, title) {
+    const d = new Date(), date = d.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+    return {
+      daily: `# ${date}\n\n## Top 3 today\n- [ ] \n- [ ] \n- [ ] \n\n## Notes\n\n\n## Grateful for\n- \n\n#daily`,
+      meeting: `# Meeting: \n${date}\n\n**Who:** \n\n## Agenda\n- \n\n## Notes\n\n\n## Decisions\n- \n\n## Actions\n- [ ] Who · what · when\n\n#meeting`,
+      todo: `# To do\n\n- [ ] \n- [ ] \n- [ ] \n\n#todo`,
+      idea: `# Idea: \n\n**The problem:** \n\n**The idea:** \n\n**Why it could work:** \n\n**First small step:** \n- [ ] \n\n#idea`,
+      recipe: `# Recipe: \n\nServes: · Time: \n\n## Ingredients\n- \n\n## Steps\n1. \n\n#recipe`,
+      book: `# Book: \n\n**Author:** \n**Started:** ${d.toLocaleDateString()}\n\n## Big ideas\n- \n\n## Quotes\n> \n\n## What I'll do differently\n- \n\n#book`,
+    }[kind] || (title ? `# ${title}\n\n` : "");
+  }
+  function newNote(kind, title) {
+    const n = { id: uid(), text: typeof kind === "string" ? template(kind, title) : "", pinned: false, created: Date.now(), updated: Date.now() };
     state.notes.push(n);
     $("search").value = "";
     if (state.mode === "view") state.mode = "edit";
     open(n.id, true);
   }
-  $("newBtn").addEventListener("click", newNote);
+  $("newBtn").addEventListener("click", () => newNote());
+  $("tpl").addEventListener("change", () => { const k = $("tpl").value; $("tpl").value = ""; if (k) newNote(k); });
+  $("sort").value = state.sort || "updated";
+  $("sort").addEventListener("change", () => { state.sort = $("sort").value; save(); renderList(); });
+  $("tags").addEventListener("click", (e) => { const b = e.target.closest("[data-ftag]"); if (!b) return; tagFilter = tagFilter === b.dataset.ftag ? "" : b.dataset.ftag; renderList(); });
+  prev.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-tag]"); if (t) { e.preventDefault(); tagFilter = t.dataset.tag; $("search").value = ""; renderList(); return; }
+    const w = e.target.closest("[data-wiki]"); if (w) { e.preventDefault(); const hit = state.notes.find((n) => titleOf(n.text).toLowerCase() === w.dataset.wiki.toLowerCase()); if (hit) open(hit.id, true); else newNote("", w.dataset.wiki); }
+  });
   document.addEventListener("keydown", (e) => {
     if (e.altKey && (e.key === "n" || e.key === "N")) { e.preventDefault(); newNote(); }
     if ((e.ctrlKey || e.metaKey) && e.key === "s") { e.preventDefault(); save(); TV.toast("Saved"); }

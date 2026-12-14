@@ -49,6 +49,10 @@
     .custom { margin-top: 12px; }
     .hist td, .hist th { font-variant-numeric: tabular-nums; }
     .pb { color: var(--tv-warn); font-weight: 700; }
+    .weak { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 14px; font-size: 14px; }
+    .weak .k { display: inline-grid; place-items: center; min-width: 40px; height: 44px; padding: 0 6px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-raised); font: 700 18px var(--tv-mono); line-height: 1; }
+    .weak .k small { display: block; font: 600 10px var(--tv-font); color: var(--tv-danger); }
+    .focusbar { display: flex; gap: 8px; align-items: center; justify-content: center; margin: 0 0 8px; font-size: 14px; color: var(--tv-text-2); }
   </style>
   <script src="../assets/tropverse.js" data-site="troptype"></script>
 </head>
@@ -72,6 +76,7 @@
     <div class="custom" id="customBox" hidden>
       <label class="tv-field"><span class="tv-label">Paste the text you want to practise (song lines, vocabulary, code…)</span><textarea class="tv-textarea" id="customText" rows="3"></textarea></label>
     </div>
+    <div class="focusbar" id="focusbar" hidden></div>
     <div class="live" id="live"></div>
     <div class="box" id="box">
       <div class="words" id="words"></div>
@@ -88,6 +93,8 @@
     <section class="tv-card tv-card--pad" style="margin-top:16px">
       <div class="tv-card__head"><h2>Your tests</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearHist">Clear</button></div>
       <div class="tv-kpis" id="kpis" style="margin-bottom:12px"></div>
+      <svg id="progress" viewBox="0 0 600 140" preserveAspectRatio="none" style="width:100%;height:140px;display:block;margin-bottom:6px" aria-label="Words per minute over your last tests"></svg>
+      <div class="weak" id="weak"></div>
       <div class="tv-table-wrap"><table class="tv-table hist"><thead><tr><th>When</th><th>Test</th><th>WPM</th><th>Accuracy</th><th>Raw</th></tr></thead><tbody id="hist"></tbody></table></div>
     </section>
   </main>

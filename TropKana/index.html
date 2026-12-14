@@ -26,6 +26,7 @@
     .rows { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
     .arena { display: grid; place-items: center; gap: 14px; padding: 26px 12px 30px; text-align: center; }
     .kana { font: 500 clamp(90px, 20vw, 150px)/1 "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif; }
+    .kana.word { font-size: clamp(54px, 11vw, 96px); letter-spacing: .04em; }
     .ans { width: min(100%, 260px); height: 60px; text-align: center; font: 700 28px var(--tv-mono); }
     .ans.bad { border-color: var(--tv-danger); }
     .hint { min-height: 24px; color: var(--tv-text-2); }
@@ -55,7 +56,7 @@
   <main class="tv-container tv-tool-main">
     <div class="setup">
       <div class="tv-segmented" id="script"><button type="button" data-v="h">Hiragana あ</button><button type="button" data-v="k">Katakana ア</button><button type="button" data-v="b">Both</button></div>
-      <div class="tv-segmented" id="mode"><button type="button" data-v="type">Type romaji</button><button type="button" data-v="pick">Pick the kana</button></div>
+      <div class="tv-segmented" id="mode"><button type="button" data-v="type">Type romaji</button><button type="button" data-v="pick">Pick the kana</button><button type="button" data-v="words">Read words</button></div>
     </div>
     <div class="rows" id="rows"></div>
     <section class="tv-card"><div class="arena" id="arena">

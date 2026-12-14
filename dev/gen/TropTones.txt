@@ -31,9 +31,12 @@ Hear and learn the Mandarin tones | Hear the tones, | then nail them. | In Manda
     .warn { padding: 10px 14px; border-radius: 12px; background: var(--tv-warn-soft); color: var(--tv-text); font-size: 14px; }
     h2.sec { margin: 30px 0 12px; font-size: 20px; font-weight: 800; }
     .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+    .sayplot { width: min(100%, 420px); height: 150px; display: block; margin: 6px auto 0; }
+    .saybox { display: grid; gap: 10px; justify-items: center; width: 100%; }
+    .rec.on { background: var(--tv-danger); color: #fff; border-color: var(--tv-danger); }
 ===BODY===
     <div class="contours" id="contours"></div>
-    <div class="tv-segmented modes" id="modes"><button type="button" data-m="hear">🎧 Hear it</button><button type="button" data-m="read">👀 Read it</button><button type="button" data-m="pair">🎧 Tone pairs</button></div>
+    <div class="tv-segmented modes" id="modes"><button type="button" data-m="hear">🎧 Hear it</button><button type="button" data-m="read">👀 Read it</button><button type="button" data-m="pair">🎧 Tone pairs</button><button type="button" data-m="say">🎙 Say it</button></div>
     <p class="warn" id="noVoice" hidden>Your browser has no Chinese voice, so “Hear it” can't play sound. Try Chrome or Edge, or add Chinese in your system's speech settings. “Read it” works everywhere.</p>
     <section class="tv-card">
       <div class="arena" id="arena">
@@ -130,9 +133,96 @@ Hear and learn the Mandarin tones | Hear the tones, | then nail them. | In Manda
 
   /* rounds */
   const pick = (a) => a[Math.floor(Math.random() * a.length)];
+  /* ---------- Say it: record your voice, track the pitch, compare the contour ---------- */
+  function detectPitch(buf, rate) {
+    const n = buf.length; let rms = 0;
+    for (let i = 0; i < n; i++) rms += buf[i] * buf[i];
+    if (Math.sqrt(rms / n) < 0.012) return -1;
+    const minLag = Math.floor(rate / 450), maxLag = Math.floor(rate / 70);
+    const c = new Float32Array(maxLag + 2);
+    for (let lag = minLag; lag <= maxLag + 1; lag++) { let s2 = 0; for (let i = 0; i < n - lag; i++) s2 += buf[i] * buf[i + lag]; c[lag] = s2; }
+    let best = -1; const th = Math.max(...c.slice(minLag)) * 0.88;
+    for (let lag = minLag + 1; lag <= maxLag; lag++) if (c[lag] > c[lag - 1] && c[lag] >= c[lag + 1] && c[lag] >= th) { best = lag; break; }
+    if (best < 0) return -1;
+    const a = c[best - 1], b2 = c[best], d = c[best + 1];
+    return rate / (best + ((a - d) / (2 * (a - 2 * b2 + d)) || 0));
+  }
+  // pitch track (Hz, -1 = silence) -> tone guess with a contour in semitones
+  function classify(track) {
+    const v = track.filter((x) => x > 0);
+    if (v.length < 6) return { tone: 0, why: "I couldn't hear a clear voice. Speak a bit louder, close to the mic." };
+    // keep the longest voiced stretch and drop wild octave jumps
+    let runs = [], curRun = [];
+    track.forEach((x) => { if (x > 0) curRun.push(x); else { if (curRun.length) runs.push(curRun); curRun = []; } });
+    if (curRun.length) runs.push(curRun);
+    let r = runs.sort((p, q) => q.length - p.length)[0];
+    const med = [...r].sort((p, q) => p - q)[Math.floor(r.length / 2)];
+    r = r.filter((x) => Math.abs(12 * Math.log2(x / med)) < 7);
+    if (r.length < 5) return { tone: 0, why: "Too short. Hold the syllable a little longer." };
+    const st = r.map((x) => 12 * Math.log2(x / med));
+    const sm = st.map((_, i) => { const w = st.slice(Math.max(0, i - 2), i + 3); return w.reduce((p, q) => p + q, 0) / w.length; });
+    const k = Math.max(1, Math.floor(sm.length * 0.2));
+    const start = sm.slice(0, k).reduce((p, q) => p + q, 0) / k, end = sm.slice(-k).reduce((p, q) => p + q, 0) / k;
+    const mid = sm.slice(k, sm.length - k), low = mid.length ? Math.min(...mid) : Math.min(start, end);
+    const range = Math.max(...sm) - Math.min(...sm), delta = end - start;
+    let tone;
+    if (low < start - 1.2 && low < end - 1.2) tone = 3;
+    else if (range < 1.8) tone = 1;
+    else if (delta > 1.4) tone = 2;
+    else if (delta < -1.8) tone = 4;
+    else tone = range < 2.6 ? 1 : low < Math.min(start, end) - 0.6 ? 3 : delta > 0 ? 2 : 4;
+    return { tone, sm, start, end, range };
+  }
+  let recStream = null;
+  async function recordSay() {
+    const btn = $("recBtn");
+    if (recStream) return;
+    try { recStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: true, autoGainControl: true } }); }
+    catch (e) { $("sayFb").textContent = "Microphone blocked. Allow it in your browser's site settings."; return; }
+    const ac = new (window.AudioContext || window.webkitAudioContext)();
+    const src = ac.createMediaStreamSource(recStream), an = ac.createAnalyser(); an.fftSize = 2048; src.connect(an);
+    const buf = new Float32Array(an.fftSize), track = [];
+    btn.classList.add("on"); btn.textContent = "● Listening… say it now";
+    $("sayFb").textContent = "";
+    const t0 = performance.now();
+    await new Promise((res) => { const step = () => { an.getFloatTimeDomainData(buf); track.push(detectPitch(buf, ac.sampleRate)); if (performance.now() - t0 < 1800) requestAnimationFrame(step); else res(); }; requestAnimationFrame(step); });
+    recStream.getTracks().forEach((t) => t.stop()); recStream = null; ac.close();
+    btn.classList.remove("on"); btn.textContent = "🎙 Record again";
+    const res = classify(track);
+    drawSay(res);
+    if (!res.tone) { $("sayFb").textContent = res.why; return; }
+    const ok = res.tone === cur[2];
+    const k = `${cur[2]}>${res.tone}`; state.conf[k] = (state.conf[k] || 0) + 1;
+    state.total++; if (ok) { state.right++; streak++; } else streak = 0;
+    save(); renderScore(); renderMatrix();
+    $("sayFb").innerHTML = ok ? `<span style="color:var(--tv-ok)">✓ That sounded like tone ${res.tone}.</span> Nice!` : `<span style="color:var(--tv-danger)">That sounded more like tone ${res.tone}</span> (${TONE[res.tone][0].toLowerCase()}). Tone ${cur[2]} is ${TONE[cur[2]][0].toLowerCase()}: listen and try again.`;
+    TV.log("troptones", "Said a tone", `${cur[1]} → ${ok ? "right" : "tone " + res.tone}`);
+  }
+  function drawSay(res) {
+    const W = 100, H = 56, tgt = CONTOUR[cur[2]];
+    let user = "";
+    if (res && res.sm && res.sm.length > 1) {
+      const lo = Math.min(...res.sm), hi = Math.max(...res.sm), span = Math.max(4, hi - lo);
+      user = `<polyline fill="none" stroke="var(--tv-danger)" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round" points="${res.sm.map((v, i) => `${(i / (res.sm.length - 1)) * W},${H - 6 - ((v - lo + (span - (hi - lo)) / 2) / span) * (H - 12)}`).join(" ")}"/>`;
+    }
+    $("sayPlot").innerHTML = [1, 2, 3, 4, 5].map((l) => `<line x1="0" x2="${W}" y1="${H - (l - 1) * (H / 4)}" y2="${H - (l - 1) * (H / 4)}" stroke="var(--tv-line)" stroke-width="1" vector-effect="non-scaling-stroke"/>`).join("") +
+      `<polyline fill="none" stroke="var(--tv-accent)" stroke-width="5" opacity=".55" vector-effect="non-scaling-stroke" stroke-linecap="round" points="${tgt.map(([x, y]) => `${x},${H - (y - 1) * (H / 4)}`).join(" ")}"/>` + user;
+  }
   function newRound() {
     answered = false; pairPick = [0, 0];
     const m = state.mode;
+    if (m === "say") {
+      cur = pick(SINGLE.filter((c) => !cur || c[0] !== cur[0]));
+      $("hz").textContent = cur[0]; $("py").textContent = cur[1]; $("mean").textContent = cur[3];
+      $("play").hidden = false; $("slow").hidden = false;
+      $("answer").innerHTML = `<div class="saybox"><svg class="sayplot" id="sayPlot" viewBox="-4 -4 108 64" preserveAspectRatio="none" aria-label="Your pitch (red) against the tone shape (colour)"></svg><div class="tv-small">Thick line: tone ${cur[2]}. Red line: your voice.</div><button class="tv-btn tv-btn--primary rec" type="button" id="recBtn">🎙 Record (2 s)</button><div id="sayFb" style="min-height:22px;text-align:center"></div><button class="tv-btn tv-btn--ghost tv-btn--sm" type="button" id="sayNext">Next word →</button></div>`;
+      drawSay(null);
+      $("recBtn").addEventListener("click", recordSay);
+      $("sayNext").addEventListener("click", newRound);
+      renderScore();
+      setTimeout(() => say(cur[0]), 150);
+      return;
+    }
     let c;
     do { c = m === "pair" ? pick(PAIRS) : pick(SINGLE); } while (cur && c[0] === cur[0]);
     cur = c;
@@ -232,6 +322,6 @@ Hear and learn the Mandarin tones | Hear the tones, | then nail them. | In Manda
     TV.toast(`Added ${cards.length} cards to TropCards`);
   });
   $("modes").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x.dataset.m === state.mode));
-  window.TropTones = { SINGLE, PAIRS, strip };
+  window.TropTones = { classify, detectPitch, SINGLE, PAIRS, strip };
   renderMatrix();
   newRound();

@@ -24,6 +24,40 @@
     const r = ro.split(" "), hs = id === "yo" ? h.split(" ") : [...h], ks = id === "yo" ? k.split(" ") : [...k];
     r.forEach((x, i) => { ALL.push({ row: id, r: x, h: hs[i], k: ks[i] }); });
   });
+  // real words to read once you know the kana: [kana, meaning]
+  const WORDS = [
+    ["すし", "sushi"], ["ねこ", "cat"], ["いぬ", "dog"], ["みず", "water"], ["やま", "mountain"], ["かわ", "river"], ["あめ", "rain"], ["ひと", "person"], ["はな", "flower / nose"], ["とり", "bird"],
+    ["うみ", "sea"], ["そら", "sky"], ["ほん", "book"], ["くるま", "car"], ["たまご", "egg"], ["さくら", "cherry blossom"], ["おちゃ", "green tea"], ["きっぷ", "ticket"], ["がっこう", "school"], ["せんせい", "teacher"],
+    ["にほん", "Japan"], ["ともだち", "friend"], ["でんしゃ", "train"], ["しゃしん", "photo"], ["りょこう", "trip"], ["きょう", "today"], ["あした", "tomorrow"], ["ごはん", "rice / meal"], ["ひらがな", "hiragana"], ["かぞく", "family"],
+    ["みせ", "shop"], ["えき", "station"], ["つくえ", "desk"], ["いす", "chair"], ["ふね", "ship"], ["ゆき", "snow"], ["かさ", "umbrella"], ["くつ", "shoes"], ["まど", "window"], ["おかね", "money"],
+    ["じかん", "time"], ["べんきょう", "study"], ["びょういん", "hospital"], ["ぎゅうにゅう", "milk"], ["まっちゃ", "matcha"], ["ざっし", "magazine"], ["ちず", "map"], ["つき", "moon"], ["ほし", "star"], ["かお", "face"],
+    ["みみ", "ear"], ["くち", "mouth"], ["あし", "foot / leg"], ["なつ", "summer"], ["ふゆ", "winter"], ["あさ", "morning"], ["よる", "night"], ["ぱん", "bread (usually パン)"], ["ありがとう", "thank you"], ["おいしい", "tasty"],
+    ["コーヒー", "coffee"], ["テレビ", "TV"], ["パン", "bread"], ["カメラ", "camera"], ["ホテル", "hotel"], ["タクシー", "taxi"], ["バス", "bus"], ["アイス", "ice cream"], ["ケーキ", "cake"], ["ピザ", "pizza"],
+    ["ゲーム", "game"], ["メール", "e-mail"], ["ノート", "notebook"], ["ペン", "pen"], ["トイレ", "toilet"], ["レストラン", "restaurant"], ["スマホ", "smartphone"], ["アニメ", "anime"], ["ラーメン", "ramen"], ["チーズ", "cheese"],
+    ["ジュース", "juice"], ["サッカー", "football"], ["ベッド", "bed"], ["シャツ", "shirt"], ["ナイフ", "knife"], ["ミルク", "milk"], ["バナナ", "banana"], ["トマト", "tomato"], ["ドア", "door"], ["ギター", "guitar"],
+  ];
+  const KMAP = {};
+  ROWS.forEach(([id, , ro, h, k]) => { const r = ro.split(" "), hs = id === "yo" ? h.split(" ") : [...h], ks = id === "yo" ? k.split(" ") : [...k]; r.forEach((x, i) => { KMAP[hs[i]] = { r: x, row: id }; KMAP[ks[i]] = { r: x, row: id }; }); });
+  // kana word -> list of syllables [{r, row}] (handles small っ/ッ and the long-vowel mark ー)
+  function parseWord(w) {
+    const out = []; let dbl = false;
+    for (let i = 0; i < w.length; i++) {
+      const two = w.slice(i, i + 2), c = w[i];
+      if (c === "っ" || c === "ッ") { dbl = true; continue; }
+      if (c === "ー") { const last = out[out.length - 1]; if (last) out.push({ r: last.r.slice(-1), row: null, long: true }); continue; }
+      const hit = KMAP[two] && two.length === 2 ? KMAP[two] : KMAP[c];
+      if (!hit) return null;
+      const syl = { ...hit };
+      if (dbl) { syl.dbl = true; dbl = false; }
+      out.push(syl);
+      if (KMAP[two] && two.length === 2) i++;
+    }
+    return out;
+  }
+  const romaji = (syls, alt) => syls.map((x) => { let r = alt && ALT[x.r] && x.r !== "n" && x.r !== "wo" ? ALT[x.r][0] : x.r; if (x.dbl) r = (r.startsWith("ch") ? "t" : r[0]) + r; return r; }).join("");
+  const collapse = (v) => v.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\s\-'’.]/g, "").replace(/([aiueo])\1+/g, "$1").replace(/ou/g, "o").replace(/nn/g, "n");
+  const wordOK = (w) => w.syls.every((x) => !x.row || state.rows.includes(x.row));
+  const WLIST = WORDS.map(([kana, mean]) => { const syls = parseWord(kana); return syls && { kana, mean, syls, kata: /[ァ-ン]/.test(kana), hep: romaji(syls), alt: romaji(syls, true) }; }).filter(Boolean);
   let state = TV.load(KEY, null) || {};
   state = { rows: ["a", "k", "s"], script: "h", mode: "type", stats: {}, ...state };
   const save = () => TV.save(KEY, state);
@@ -40,7 +74,29 @@
     if (cur && p.length > 1 && keyOf(sel) === keyOf(cur)) return pick();
     return sel;
   }
+  let wcur = null;
+  function nextWord() {
+    const pool = WLIST.filter((w) => wordOK(w) && (state.script === "b" || (state.script === "k") === w.kata));
+    $("ans").hidden = false; $("opts").hidden = true; $("ans").value = ""; $("ans").classList.remove("bad"); $("hint").textContent = "";
+    if (!pool.length) { wcur = null; $("kana").textContent = "…"; $("hint").textContent = `No ${state.script === "k" ? "katakana" : state.script === "h" ? "hiragana" : ""} words use only the rows you picked yet. Add a few more rows above (or press All).`; return; }
+    const st = state.wstats || {};
+    const w8 = (w) => { const x = st[w.kana]; return !x ? 3 : 1 + (x.miss * 3) / (x.n + 1); };
+    let tot = pool.reduce((a, w) => a + w8(w), 0), r = Math.random() * tot; wcur = pool[0];
+    for (const w of pool) { r -= w8(w); if (r <= 0) { wcur = w; break; } }
+    wrongOnce = false;
+    $("kana").textContent = wcur.kana; $("kana").classList.add("word");
+    $("ans").focus(); score();
+  }
+  function wordDone(ok) {
+    const st = (state.wstats = state.wstats || {}); const x = (st[wcur.kana] = st[wcur.kana] || { n: 0, miss: 0 }); x.n++; if (!ok) x.miss++;
+    streak = ok ? streak + 1 : 0; save();
+    $("hint").innerHTML = `<b>${esc(wcur.hep)}</b> · ${esc(wcur.mean)}`;
+    say(wcur.kana);
+    setTimeout(nextWord, ok ? 1100 : 1800);
+  }
   function next() {
+    $("kana").classList.remove("word");
+    if (state.mode === "words") return nextWord();
     cur = pick(); wrongOnce = false;
     $("hint").textContent = "";
     if (!cur) { $("kana").textContent = "…"; $("hint").textContent = "Pick at least one row above."; return; }
@@ -54,7 +110,7 @@
     }
     score();
   }
-  function score() { const n = Object.values(state.stats).reduce((a, s) => a + s.n, 0), m = Object.values(state.stats).reduce((a, s) => a + s.miss, 0); $("score").textContent = `streak ${streak} · ${n ? Math.round(((n - m) / n) * 100) : 0}% right overall`; }
+  function score() { if (state.mode === "words") { const ws = Object.values(state.wstats || {}), n = ws.reduce((a, x) => a + x.n, 0), m = ws.reduce((a, x) => a + x.miss, 0); $("score").textContent = `streak ${streak} · ${n ? Math.round(((n - m) / n) * 100) : 0}% of words read right · ${ws.length} of ${WLIST.length} words seen`; return; } const n = Object.values(state.stats).reduce((a, s) => a + s.n, 0), m = Object.values(state.stats).reduce((a, s) => a + s.miss, 0); $("score").textContent = `streak ${streak} · ${n ? Math.round(((n - m) / n) * 100) : 0}% right overall`; }
   function record(ok) {
     const k = keyOf(cur);
     const st = state.stats[k] || { n: 0, miss: 0 };
@@ -66,14 +122,27 @@
   $("ans").addEventListener("input", () => {
     const v = $("ans").value.trim().toLowerCase();
     if (!v) return;
+    if (state.mode === "words") {
+      if (!wcur) return;
+      if (v === wcur.hep || v === wcur.alt) { $("ans").classList.remove("bad"); wordDone(!wrongOnce); }
+      else $("ans").classList.toggle("bad", !wcur.hep.startsWith(v) && !wcur.alt.startsWith(v) && collapse(v).length >= collapse(wcur.hep).length);
+      return;
+    }
     if (accepts(cur, v)) { record(!wrongOnce); renderCharts(); setTimeout(next, wrongOnce ? 300 : 80); return; }
     const all = [cur.r, ...(ALT[cur.r] || [])];
     if (!all.some((a) => a.startsWith(v))) { $("ans").classList.add("bad"); if (!wrongOnce && v.length >= Math.min(...all.map((a) => a.length))) { wrongOnce = true; } }
     else $("ans").classList.remove("bad");
   });
-  $("ans").addEventListener("keydown", (e) => { if (e.key === "Escape" || (e.key === "Enter" && $("ans").classList.contains("bad"))) { e.preventDefault(); reveal(); } });
+  $("ans").addEventListener("keydown", (e) => {
+    if (state.mode === "words" && wcur) {
+      if (e.key === "Enter") { e.preventDefault(); const v = $("ans").value; if (v && collapse(v) === collapse(wcur.hep)) wordDone(!wrongOnce); else { wrongOnce = true; $("ans").classList.add("bad"); $("hint").innerHTML = `Not quite. Read it again, or press Esc to see it.`; } }
+      else if (e.key === "Escape") { e.preventDefault(); wrongOnce = true; $("hint").innerHTML = `It's <b>${esc(wcur.hep)}</b> (${esc(wcur.mean)}). Type it to go on.`; say(wcur.kana); }
+      return;
+    }
+    if (e.key === "Escape" || (e.key === "Enter" && $("ans").classList.contains("bad"))) { e.preventDefault(); reveal(); }
+  });
   function reveal() { wrongOnce = true; $("hint").innerHTML = `It's <b>${cur.r}</b>. Type it to go on.`; say(); }
-  $("skip").addEventListener("click", () => { if (state.mode === "type") reveal(); else { record(false); next(); } });
+  $("skip").addEventListener("click", () => { if (state.mode === "words") { if (wcur) { wrongOnce = true; $("hint").innerHTML = `It's <b>${esc(wcur.hep)}</b> (${esc(wcur.mean)}). Type it to go on.`; say(wcur.kana); $("ans").focus(); } } else if (state.mode === "type") reveal(); else { record(false); next(); } });
   $("opts").addEventListener("click", (e) => {
     const b = e.target.closest("[data-k]");
     if (!b || $("opts").dataset.lock) return;
@@ -87,7 +156,7 @@
   const findVoice = () => { const vs = ("speechSynthesis" in window) ? speechSynthesis.getVoices() : []; voice = vs.find((v) => /^ja/i.test(v.lang)) || null; };
   if ("speechSynthesis" in window) { findVoice(); speechSynthesis.onvoiceschanged = findVoice; }
   function say(t) { if (!("speechSynthesis" in window)) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t || (cur ? cur.h : "")); u.lang = "ja-JP"; if (voice) u.voice = voice; u.rate = 0.8; speechSynthesis.speak(u); }
-  $("say").addEventListener("click", () => say());
+  $("say").addEventListener("click", () => say(state.mode === "words" && wcur ? wcur.kana : undefined));
   function renderRows() {
     $("rows").innerHTML = ROWS.map(([id, name]) => `<button type="button" class="tv-chip" data-row="${id}" aria-pressed="${state.rows.includes(id)}">${name}</button>`).join("") + `<button type="button" class="tv-chip" data-row="*">All</button>`;
     const seg = (el, v) => $(el).querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === v));
@@ -109,6 +178,6 @@
   });
   $("script").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) { state.script = b.dataset.v; save(); renderRows(); renderCharts(); next(); } });
   $("mode").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) { state.mode = b.dataset.v; save(); renderRows(); next(); } });
-  window.TropKana = { ALL, accepts };
+  window.TropKana = { WLIST, collapse, parseWord, ALL, accepts };
   renderRows(); renderCharts(); next();
 })();

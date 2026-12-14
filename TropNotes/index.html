@@ -58,6 +58,12 @@
     .prev table { border-collapse: collapse; } .prev td, .prev th { border: 1px solid var(--tv-line); padding: 4px 10px; }
     .meta { font-size: 12.5px; color: var(--tv-text-3); }
     .pin-on { color: var(--tv-warn) !important; }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tags button { font-size: 12.5px; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text-2); cursor: pointer; }
+    .tags button[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
+    .prev .tag { display: inline-block; padding: 0 7px; border-radius: 999px; background: var(--tv-accent-soft); color: var(--tv-text); font-size: .9em; text-decoration: none; }
+    .prev a.wiki { border-bottom: 1px dashed currentColor; text-decoration: none; }
+    .prev a.wiki.missing { color: var(--tv-text-3); }
   </style>
   <script src="../assets/tropverse.js" data-site="tropnotes"></script>
 </head>
@@ -74,6 +80,8 @@
     <div class="notes" id="wrap">
       <aside class="side">
         <div class="tv-row"><input class="tv-input" type="search" id="search" placeholder="Search notes…" aria-label="Search notes"><button class="tv-btn tv-btn--primary" type="button" id="newBtn" title="New note (Alt+N)">＋ New</button></div>
+        <div class="tv-row" style="gap:6px"><select class="tv-select" id="tpl" aria-label="New note from a template" style="flex:1"><option value="">＋ From a template…</option><option value="daily">📅 Daily note</option><option value="meeting">👥 Meeting notes</option><option value="todo">✅ To-do list</option><option value="idea">💡 Idea</option><option value="recipe">🍳 Recipe</option><option value="book">📚 Book notes</option></select><select class="tv-select" id="sort" aria-label="Sort notes" style="width:auto"><option value="updated">Recent</option><option value="created">Newest</option><option value="title">A–Z</option></select></div>
+        <div class="tags" id="tags"></div>
         <ul class="nlist" id="list"></ul>
         <p class="tv-small" id="count"></p>
         <div class="tv-row">

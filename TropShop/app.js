@@ -72,7 +72,7 @@
     });
     save(); render();
   }
-  function render() {
+  let render = function () {
     $("lists").innerHTML = state.lists.map((l) => `<button type="button" class="tv-chip" data-list="${l.id}" aria-pressed="${l.id === state.cur}">${esc(l.name)} <b style="opacity:.6">${l.items.filter((i) => !i.done).length}</b></button>`).join("") + `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="newList">＋ List</button>${state.lists.length > 1 ? `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="renList">Rename</button><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="delList">Delete list</button>` : `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="renList">Rename</button>`}`;
     const items = L().items;
     const open = items.filter((i) => !i.done), done = items.filter((i) => i.done);
@@ -126,8 +126,45 @@
   });
   $("clearDone").addEventListener("click", () => { L().items = L().items.filter((i) => !i.done); save(); render(); });
   $("clearAll").addEventListener("click", () => { if (L().items.length && confirm("Remove everything from this list?")) { L().items = []; save(); render(); } });
+  /* progress, shopping mode, share link */
+  function progress() {
+    const items = L().items, done = items.filter((i) => i.done).length;
+    $("prog").style.setProperty("--p", items.length ? (done / items.length) * 100 + "%" : "0%");
+    $("progTxt").textContent = items.length ? `${done} of ${items.length} in the basket` : "";
+  }
+  let wake = null;
+  async function shopMode(on) {
+    document.body.classList.toggle("shopmode", on);
+    $("modeBtn").textContent = on ? "✕ Done shopping" : "🛒 Shopping mode";
+    try { if (on && "wakeLock" in navigator) wake = await navigator.wakeLock.request("screen"); else if (wake) { await wake.release(); wake = null; } } catch (e) {}
+    if (on) window.scrollTo({ top: 0 });
+  }
+  $("modeBtn").addEventListener("click", () => shopMode(!document.body.classList.contains("shopmode")));
+  document.addEventListener("visibilitychange", async () => { if (!document.hidden && document.body.classList.contains("shopmode") && "wakeLock" in navigator) { try { wake = await navigator.wakeLock.request("screen"); } catch (e) {} } });
+  const b64 = (str) => btoa(unescape(encodeURIComponent(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  const unb64 = (str) => decodeURIComponent(escape(atob(str.replace(/-/g, "+").replace(/_/g, "/"))));
+  $("link").addEventListener("click", async () => {
+    const open = L().items.filter((i) => !i.done);
+    if (!open.length) return TV.toast("Nothing on the list to share");
+    const payload = b64(JSON.stringify({ n: L().name, i: open.map((i) => (i.qty ? i.qty + " " : "") + i.name) }));
+    const url = location.href.split("#")[0] + "#list=" + payload;
+    try { if (navigator.share) { await navigator.share({ title: L().name, text: `${L().name} (${open.length} items)`, url }); return; } } catch (e) { if (e && e.name === "AbortError") return; }
+    navigator.clipboard?.writeText(url).then(() => TV.toast("Link copied: whoever opens it gets this list"), () => prompt("Copy this link", url));
+  });
+  function readShared() {
+    const m = location.hash.match(/#list=([A-Za-z0-9_-]+)/); if (!m) return;
+    history.replaceState(null, "", location.pathname + location.search);
+    try {
+      const d = JSON.parse(unb64(m[1])); if (!Array.isArray(d.i)) throw 0;
+      if (!confirm(`Someone shared “${d.n || "a list"}” with ${d.i.length} items. Add it as a new list?`)) return;
+      const l = { id: uid(), name: (String(d.n || "List").slice(0, 30) + " (shared)"), items: [] };
+      state.lists.push(l); state.cur = l.id; add(d.i.map(String).join("\n")); TV.toast("Shared list added");
+    } catch (e) { TV.toast("That share link is broken"); }
+  }
+  const _render = render;
+  render = function () { _render(); progress(); };
   window.TropShop = { parse, guess };
-  render();
+  render(); readShared();
   // items sent from other tools (TropGym's shopping list) wait in a small inbox until TropShop opens
   try {
     const inbox = JSON.parse(localStorage.getItem("tropshop.inbox") || "[]");

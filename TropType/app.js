@@ -21,6 +21,15 @@
   const rnd = (n) => Math.floor(Math.random() * n);
 
   function makeWords(n) {
+    if (state.focus && state.focus.length && state.lang !== "custom") {
+      const src0 = state.lang === "nl" ? NL : EN;
+      const fw = src0.filter((w) => state.focus.some((k) => w.includes(k)));
+      if (fw.length >= 15) {
+        const out = [];
+        for (let i = 0; i < n; i++) { let w = Math.random() < 0.8 ? fw[rnd(fw.length)] : src0[rnd(src0.length)]; if (out.length && w === out[out.length - 1]) w = fw[rnd(fw.length)]; out.push(w); }
+        return out;
+      }
+    }
     if (state.lang === "custom") {
       const w = state.custom.trim().split(/\s+/).filter(Boolean);
       if (!w.length) return ["type", "something", "in", "the", "box", "above"];
@@ -60,6 +69,7 @@
     $("punct").disabled = $("nums").disabled = state.lang === "custom";
   }
   function reset() {
+    keyRun = {};
     clearInterval(timer);
     words = makeWords(state.mode === "time" ? 220 : +state.amount);
     typed = words.map(() => "");
@@ -158,9 +168,14 @@
     placeCaret();
     live();
   });
+  let keyRun = {};
   function countKeys(before, after) {
     if (after.length <= before.length) return;
-    for (let j = before.length; j < after.length; j++) keys[words[cur] && after[j] === words[cur][j] ? "ok" : "bad"]++;
+    for (let j = before.length; j < after.length; j++) {
+      const want = words[cur] ? words[cur][j] : undefined, ok = want !== undefined && after[j] === want;
+      keys[ok ? "ok" : "bad"]++;
+      if (want && /[a-z0-9.,;:'?!-]/i.test(want)) { const k = want.toLowerCase(); const r = (keyRun[k] = keyRun[k] || [0, 0]); r[0]++; if (!ok) r[1]++; }
+    }
   }
   inp.addEventListener("keydown", (e) => {
     if (e.key === "Tab" || e.key === "Escape") { e.preventDefault(); reset(); return; }
@@ -188,6 +203,9 @@
     const rec = { t: Date.now(), test, wpm: Math.round(s.wpm), raw: Math.round(s.raw), acc: Math.round(s.acc * 10) / 10, secs: Math.round((now - started) / 1000) };
     if (s.mins * 60 < 3 || rec.wpm === 0) { reset(); return; }
     state.hist.unshift(rec);
+    // keep a running tally of which keys you miss (only from finished tests)
+    const km = (state.keymiss = state.keymiss || {});
+    Object.entries(keyRun).forEach(([k, [n, m]]) => { const x = (km[k] = km[k] || [0, 0]); x[0] += n; x[1] += m; if (x[0] > 4000) { x[0] = Math.round(x[0] / 2); x[1] = Math.round(x[1] / 2); } });
     state.hist = state.hist.slice(0, 100);
     save();
     TV.log("troptype", "Typing test", `${rec.wpm} wpm · ${rec.acc}%`);
@@ -202,13 +220,34 @@
     renderHist();
     $("again").focus();
   }
+  function weakKeys() {
+    return Object.entries(state.keymiss || {}).filter(([, [n]]) => n >= 15).map(([k, [n, m]]) => ({ k, n, rate: m / n })).filter((x) => x.rate > 0.02).sort((a, b) => b.rate - a.rate).slice(0, 8);
+  }
+  function renderFocus() {
+    const on = state.focus && state.focus.length && state.lang !== "custom";
+    $("focusbar").hidden = !on;
+    if (on) $("focusbar").innerHTML = `Practising your weak keys: <b style="font-family:var(--tv-mono)">${state.focus.map(esc).join(" ")}</b> <button class="tv-btn tv-btn--sm" type="button" id="focusOff">Back to normal words</button>`;
+  }
   function renderHist() {
     const h = state.hist;
+    const pts = h.slice(0, 30).reverse();
+    if (pts.length >= 2) {
+      const mx = Math.max(...pts.map((x) => x.wpm)) * 1.1, mn = Math.min(...pts.map((x) => x.wpm)) * 0.85;
+      const X = (i) => (i / (pts.length - 1)) * 590 + 5, Y = (v) => 130 - ((v - mn) / Math.max(1, mx - mn)) * 115;
+      const avg = pts.map((_, i) => { const w = pts.slice(Math.max(0, i - 4), i + 1); return w.reduce((a, x) => a + x.wpm, 0) / w.length; });
+      $("progress").innerHTML = `<polyline fill="none" stroke="var(--tv-line-2)" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${pts.map((x, i) => `${X(i)},${Y(x.wpm)}`).join(" ")}"/><polyline fill="none" stroke="var(--tv-accent)" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round" points="${avg.map((v, i) => `${X(i)},${Y(v)}`).join(" ")}"/>${pts.map((x, i) => `<circle cx="${X(i)}" cy="${Y(x.wpm)}" r="3" fill="var(--tv-text-3)"><title>${x.wpm} wpm · ${x.acc}%</title></circle>`).join("")}<text x="6" y="14" font-size="12" fill="var(--tv-text-3)">Your speed over the last ${pts.length} tests (line = average of 5)</text>`;
+    } else $("progress").innerHTML = `<text x="300" y="75" text-anchor="middle" font-size="13" fill="var(--tv-text-3)">Do two tests to see your progress here</text>`;
+    const wk = weakKeys();
+    $("weak").innerHTML = wk.length ? `<span class="tv-small">Keys you miss most:</span>${wk.map((x) => `<span class="k">${esc(x.k)}<small>${Math.round(x.rate * 100)}%</small></span>`).join("")}<button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="practise">Practise these</button>` : `<span class="tv-small">After a few tests, the keys you miss most show up here with a practice button.</span>`;
     const best = Math.max(0, ...h.map((x) => x.wpm));
     const last10 = h.slice(0, 10);
     $("kpis").innerHTML = `<div class="tv-kpi"><span>Best</span><b>${best || "—"} wpm</b></div><div class="tv-kpi"><span>Average, last 10</span><b>${last10.length ? Math.round(last10.reduce((a, x) => a + x.wpm, 0) / last10.length) : "—"} wpm</b></div><div class="tv-kpi"><span>Accuracy, last 10</span><b>${last10.length ? (last10.reduce((a, x) => a + x.acc, 0) / last10.length).toFixed(1) : "—"}%</b></div><div class="tv-kpi"><span>Tests</span><b>${h.length}</b></div>`;
     $("hist").innerHTML = h.slice(0, 20).map((x) => `<tr><td>${new Date(x.t).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</td><td>${esc(x.test)}</td><td><b>${x.wpm}</b></td><td>${x.acc}%</td><td>${x.raw}</td></tr>`).join("") || `<tr><td colspan="5" class="tv-small">No tests yet.</td></tr>`;
   }
+  document.addEventListener("click", (e) => {
+    if (e.target.closest("#practise")) { state.focus = weakKeys().slice(0, 4).map((x) => x.k); if (state.lang === "custom") state.lang = "en"; save(); setupOpts(); renderFocus(); reset(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+    if (e.target.closest("#focusOff")) { state.focus = []; save(); renderFocus(); reset(); }
+  });
   const focus = () => { inp.focus({ preventScroll: true }); $("box").classList.remove("blur"); };
   $("box").addEventListener("click", focus);
   inp.addEventListener("blur", () => setTimeout(() => { if (document.activeElement !== inp && !ended) $("box").classList.add("blur"); }, 50));
@@ -226,7 +265,7 @@
   $("customText").addEventListener("input", () => { clearTimeout(ct); ct = setTimeout(() => { state.custom = $("customText").value.slice(0, 5000); save(); reset(); $("customText").focus(); }, 600); });
   $("clearHist").addEventListener("click", () => { if (state.hist.length && confirm("Clear all test results?")) { state.hist = []; save(); renderHist(); } });
   window.addEventListener("resize", placeCaret);
-  setupOpts();
+  setupOpts(); renderFocus();
   renderHist();
   reset();
 })();
