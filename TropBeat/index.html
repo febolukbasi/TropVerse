@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropBeat · Metronome and tuner</title>
+  <meta name="description" content="Online metronome with tap tempo, accents and speed trainer, and a chromatic tuner using your microphone.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .tabs { margin-bottom: 14px; }
+    .bpm { font: 800 76px/1 var(--tv-mono); text-align: center; letter-spacing: -2px; }
+    .bpm small { display: block; font: 600 14px var(--tv-font); color: var(--tv-text-3); letter-spacing: 0; margin-top: 6px; }
+    .beats { display: flex; justify-content: center; gap: 10px; margin: 22px 0; flex-wrap: wrap; }
+    .beat { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--tv-line-2); cursor: pointer; display: grid; place-items: center; font: 700 12px var(--tv-mono); color: var(--tv-text-3); transition: transform .06s; }
+    .beat.acc { border-color: var(--tv-accent); color: var(--tv-accent); }
+    .beat.mute { border-style: dashed; opacity: .5; }
+    .beat.on { background: var(--tv-accent); color: var(--tv-bg); transform: scale(1.18); }
+    .beat.on:not(.acc) { background: var(--tv-text-2); }
+    .ctl { display: flex; gap: 10px; justify-content: center; align-items: center; flex-wrap: wrap; }
+    .ctl .tv-btn { min-width: 52px; }
+    input[type=range] { width: 100%; accent-color: var(--tv-accent); }
+    .opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 12px; margin-top: 18px; }
+    .big { min-width: 150px !important; height: 52px; font-size: 17px; }
+    .note { font: 800 96px/1 var(--tv-font); text-align: center; }
+    .note sub { font-size: 32px; color: var(--tv-text-3); }
+    .meter { position: relative; height: 54px; margin: 18px auto 6px; max-width: 520px; }
+    .meter::before { content: ""; position: absolute; left: 0; right: 0; top: 26px; height: 2px; background: var(--tv-line-2); }
+    .meter .mid { position: absolute; left: 50%; top: 8px; bottom: 8px; width: 3px; margin-left: -1.5px; background: var(--tv-ok); border-radius: 2px; }
+    .meter .needle { position: absolute; top: 4px; width: 6px; height: 46px; margin-left: -3px; border-radius: 3px; background: var(--tv-warn); left: 50%; transition: left .08s; }
+    .meter .needle.ok { background: var(--tv-ok); }
+    .scale { display: flex; justify-content: space-between; max-width: 520px; margin: 0 auto; font: 12px var(--tv-mono); color: var(--tv-text-3); }
+    .info { text-align: center; color: var(--tv-text-2); margin-top: 10px; min-height: 22px; font-family: var(--tv-mono); }
+    .strings { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+    .strings .tv-chip.hit { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropbeat"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Bt</span><span class="tv-eyebrow">Skills</span></div>
+      <h1 class="tv-h1">Keep the beat, <span class="tv-accent">stay in tune.</span></h1>
+      <p class="tv-lead">A precise metronome with time signatures, accents, subdivisions, tap tempo and a speed trainer, plus a microphone tuner for guitar, bass, ukulele, violin or your voice.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="met">Metronome</button><button type="button" data-v="tun">Tuner</button></div>
+    <section class="tv-card tv-card--pad" id="met">
+      <div class="bpm"><span id="bpm">100</span><small id="tempoName">Moderato</small></div>
+      <input type="range" id="bpmR" min="20" max="300" value="100" aria-label="Tempo in beats per minute" style="margin-top:14px">
+      <div class="beats" id="beats"></div>
+      <div class="ctl">
+        <button class="tv-btn" type="button" data-d="-5">−5</button><button class="tv-btn" type="button" data-d="-1">−1</button>
+        <button class="tv-btn tv-btn--primary big" type="button" id="play">▶ Start</button>
+        <button class="tv-btn" type="button" data-d="1">+1</button><button class="tv-btn" type="button" data-d="5">+5</button>
+      </div>
+      <div class="ctl" style="margin-top:12px"><button class="tv-btn" type="button" id="tap">Tap tempo <span class="tv-kbd">T</span></button><span class="tv-small">Space = start/stop · click a dot to accent or mute it</span></div>
+      <div class="opts">
+        <label class="tv-field"><span class="tv-label">Beats per bar</span><select class="tv-select" id="sig"></select></label>
+        <label class="tv-field"><span class="tv-label">Subdivision</span><select class="tv-select" id="sub"><option value="1">None</option><option value="2">Eighths (2)</option><option value="3">Triplets (3)</option><option value="4">Sixteenths (4)</option></select></label>
+        <label class="tv-field"><span class="tv-label">Sound</span><select class="tv-select" id="snd"><option value="click">Click</option><option value="wood">Woodblock</option><option value="beep">Beep</option></select></label>
+        <label class="tv-field"><span class="tv-label">Volume</span><input type="range" id="vol" min="0" max="100" value="80"></label>
+      </div>
+      <details style="margin-top:16px"><summary style="cursor:pointer;font-weight:600">Speed trainer</summary>
+        <div class="opts"><label class="tv-check"><input type="checkbox" id="trOn"> Speed up automatically</label><label class="tv-field"><span class="tv-label">Add BPM</span><input class="tv-input" id="trAdd" type="number" value="5" min="1" max="20"></label><label class="tv-field"><span class="tv-label">Every … bars</span><input class="tv-input" id="trBars" type="number" value="4" min="1" max="64"></label><label class="tv-field"><span class="tv-label">Stop at BPM</span><input class="tv-input" id="trMax" type="number" value="160" min="30" max="300"></label></div>
+        <p class="tv-small">Practise a hard passage slowly; the metronome speeds up a little every few bars until your target.</p>
+      </details>
+    </section>
+    <section class="tv-card tv-card--pad" id="tun" hidden>
+      <div class="note" id="note">–</div>
+      <div class="meter"><div class="mid"></div><div class="needle" id="needle"></div></div>
+      <div class="scale"><span>−50</span><span>−25</span><span>0</span><span>+25</span><span>+50</span></div>
+      <div class="info" id="info">Press start and play a note</div>
+      <div class="ctl" style="margin-top:14px"><button class="tv-btn tv-btn--primary big" type="button" id="mic">🎤 Start tuner</button></div>
+      <div class="opts">
+        <label class="tv-field"><span class="tv-label">Instrument</span><select class="tv-select" id="inst"></select></label>
+        <label class="tv-field"><span class="tv-label">A4 =</span><select class="tv-select" id="a4"><option>440</option><option>441</option><option>442</option><option>443</option><option>432</option><option>415</option></select></label>
+      </div>
+      <div class="strings" id="strings"></div>
+      <p class="tv-small" style="text-align:center;margin-top:12px">Tap a string to hear its reference tone. The microphone audio stays on your device.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

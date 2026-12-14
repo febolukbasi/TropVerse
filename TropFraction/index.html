@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropFraction · Fractions with steps</title>
+  <meta name="description" content="Fraction calculator with steps: add, subtract, multiply and divide fractions and mixed numbers, simplify, and convert decimals to fractions.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .in { height: 62px; font: 600 26px var(--tv-mono); }
+    .res { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 14px; }
+    .res div { padding: 12px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .res > div > span { display: block; font-size: 12px; color: var(--tv-text-3); }
+    .res > div > b { font: 700 22px var(--tv-mono); }
+    .frac { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; font-family: var(--tv-mono); margin: 0 3px; line-height: 1.1; }
+    .frac span:first-child { border-bottom: 2px solid currentColor; padding: 0 3px; }
+    .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: s; }
+    .steps li { counter-increment: s; padding: 12px 14px 12px 50px; border-radius: 12px; background: var(--tv-raised); position: relative; font-size: 16px; line-height: 2.2; }
+    .steps li::before { content: counter(s); position: absolute; left: 14px; top: 14px; width: 24px; height: 24px; border-radius: 7px; background: var(--tv-accent); color: var(--tv-bg); display: grid; place-items: center; font-weight: 800; font-size: 13px; line-height: 1; }
+    .steps small { display: block; color: var(--tv-text-2); font-size: 13.5px; line-height: 1.4; }
+    .err { color: var(--tv-danger); margin-top: 10px; min-height: 20px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin-top: 16px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropfraction"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">½</span><span class="tv-eyebrow">Maths</span></div>
+      <h1 class="tv-h1">Fractions, <span class="tv-accent">step by step.</span></h1>
+      <p class="tv-lead">Type a sum like 1/2 + 3/4 or 2 1/3 × 3/5. TropFraction gives the answer as a fraction, mixed number, decimal and percentage, and shows every step so you can follow (and copy it into your homework).</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <section class="tv-card tv-card--pad">
+      <input class="tv-input in" id="in" value="1/2 + 3/4" spellcheck="false" autocomplete="off" aria-label="Fraction sum">
+      <div class="chips" id="chips"></div>
+      <div class="err" id="err"></div>
+      <div class="res" id="res"></div>
+    </section>
+    <div class="two">
+      <section class="tv-card tv-card--pad"><div class="tv-card__head" style="margin:0 0 10px"><h2>Steps</h2></div><ol class="steps" id="steps"></ol></section>
+      <aside class="tv-stack">
+        <section class="tv-card tv-card--pad tv-stack" style="gap:10px"><h2 style="margin:0;font-size:17px">Decimal → fraction</h2><input class="tv-input" id="dec" value="0.375" inputmode="decimal" aria-label="Decimal"><div id="decOut" style="font-size:20px"></div></section>
+        <section class="tv-card tv-card--pad tv-stack" style="gap:10px"><h2 style="margin:0;font-size:17px">Simplify</h2><div class="tv-row"><input class="tv-input" id="sn" value="18" style="width:90px" inputmode="numeric" aria-label="Numerator"> / <input class="tv-input" id="sd" value="24" style="width:90px" inputmode="numeric" aria-label="Denominator"></div><div id="simpOut" style="font-size:16px;line-height:2"></div></section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

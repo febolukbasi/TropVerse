@@ -100,7 +100,17 @@
     { id: "tropphrase", name: "TropPhrase", path: "TropPhrase", icon: "Ph", color: "#6ec9c4", cat: "Travel", desc: "Travel phrases that speak", isNew: true },
     { id: "tropcite", name: "TropCite", path: "TropCite", icon: "“”", color: "#c9b6f2", cat: "Learn", desc: "APA and MLA citations", isNew: true },
     { id: "tropmorse", name: "TropMorse", path: "TropMorse", icon: "·−", color: "#b5c96a", cat: "Skills", desc: "Morse code translator and trainer", isNew: true },
-    { id: "tropkeys", name: "TropKeys", path: "TropKeys", icon: "♪", color: "#ff8fa3", cat: "Skills", desc: "Piano, scales and chords", isNew: true }
+    { id: "tropkeys", name: "TropKeys", path: "TropKeys", icon: "♪", color: "#ff8fa3", cat: "Skills", desc: "Piano, scales and chords", isNew: true },
+    { id: "tropgraph", name: "TropGraph", path: "TropGraph", icon: "y=", color: "#7aa7ff", cat: "Maths", desc: "Plot functions and graphs", isNew: true },
+    { id: "tropstats", name: "TropStats", path: "TropStats", icon: "σ", color: "#5fc7d9", cat: "Maths", desc: "Mean, median and more", isNew: true },
+    { id: "tropfraction", name: "TropFraction", path: "TropFraction", icon: "½", color: "#f3a3c4", cat: "Maths", desc: "Fractions with steps", isNew: true },
+    { id: "tropequation", name: "TropEquation", path: "TropEquation", icon: "x=", color: "#ffc06e", cat: "Maths", desc: "Solve equations step by step", isNew: true },
+    { id: "tropgeometry", name: "TropGeometry", path: "TropGeometry", icon: "△", color: "#8ad48a", cat: "Maths", desc: "Area, volume and angles", isNew: true },
+    { id: "tropnumbers", name: "TropNumbers", path: "TropNumbers", icon: "№", color: "#d0a8ff", cat: "Maths", desc: "Roman numerals, primes, words", isNew: true },
+    { id: "tropbeat", name: "TropBeat", path: "TropBeat", icon: "Bt", color: "#d98cff", cat: "Skills", desc: "Metronome and tuner", isNew: true },
+    { id: "tropreact", name: "TropReact", path: "TropReact", icon: "⚡", color: "#ffd45c", cat: "Play", desc: "Reaction time and aim trainer", isNew: true },
+    { id: "tropfx", name: "TropFX", path: "TropFX", icon: "€$", color: "#7ee0a8", cat: "Money", desc: "Currency converter with live rates", isNew: true },
+    { id: "tropdebt", name: "TropDebt", path: "TropDebt", icon: "Db", color: "#ff9f80", cat: "Money", desc: "Plan to pay off debt", isNew: true }
   ];
 
   var KEY_ACTIVITY = "tropverse.activity";
