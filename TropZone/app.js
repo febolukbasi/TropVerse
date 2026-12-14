@@ -161,7 +161,31 @@
     try { await navigator.clipboard.writeText(text); TV.toast("Times copied"); } catch (e) { TV.toast("Couldn't copy here"); }
   });
 
+  /* share a moment by link, and add it to a calendar */
+  $("shareBtn").addEventListener("click", async () => {
+    const ts = moments()[sel];
+    const url = location.href.split("#")[0] + `#t=${Math.round(ts / 60000)}&z=${encodeURIComponent(state.zones.join(","))}`;
+    try { if (navigator.share) { await navigator.share({ title: "Meeting time", text: "Here's the time in every place", url }); return; } } catch (e) { if (e && e.name === "AbortError") return; }
+    try { await navigator.clipboard.writeText(url); TV.toast("Link copied: it shows the time in each person's own time zone"); } catch (e) { prompt("Copy this link", url); }
+  });
+  $("icsBtn").addEventListener("click", () => {
+    const ts = moments()[sel], z = (d) => new Date(d).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    const title = prompt("Name of the event", "Meeting"); if (title === null) return;
+    const desc = state.zones.map((tz) => `${cityOf(tz)}: ${timeFmt(tz, { weekday: "short", hour: "2-digit", minute: "2-digit" }).format(ts)}`).join("\\n");
+    const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//TropVerse//TropZone//EN", "BEGIN:VEVENT", `UID:${Date.now()}@tropverse`, `DTSTAMP:${z(Date.now())}`, `DTSTART:${z(ts)}`, `DTEND:${z(ts + 3600000)}`, `SUMMARY:${(title || "Meeting").replace(/[,;\\]/g, " ")}`, `DESCRIPTION:${desc}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+    TV.download("meeting.ics", ics, "text/calendar");
+  });
+  function readShared() {
+    const m = location.hash.match(/#t=(\d+)&z=([^&]+)/); if (!m) return;
+    const ts = +m[1] * 60000, zones = decodeURIComponent(m[2]).split(",").filter((z) => { try { timeFmt(z, {}); return true; } catch (e) { return false; } });
+    const mine = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const row = (tz, you) => `<div style="display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--tv-line)"><span>${you ? "<b>You</b> · " : ""}${esc(cityOf(tz))}</span><b>${timeFmt(tz, { weekday: "short", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).format(ts)}</b></div>`;
+    $("shared").innerHTML = `<section class="tv-card tv-card--pad" style="margin-bottom:16px;border-color:var(--tv-accent)"><div class="tv-card__head"><h2>Someone shared a time with you</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="sharedClose">Close</button></div>${row(mine, true)}${zones.filter((z) => z !== mine).map((z) => row(z)).join("")}<div class="tv-row" style="margin-top:10px"><button class="tv-btn tv-btn--sm" type="button" id="sharedAdd">Add these places to mine</button></div></section>`;
+    $("sharedClose").addEventListener("click", () => { $("shared").innerHTML = ""; history.replaceState(null, "", location.pathname); });
+    $("sharedAdd").addEventListener("click", () => { zones.forEach((z) => { if (!state.zones.includes(z)) state.zones.push(z); }); save(); renderAll(); TV.toast("Places added"); });
+  }
   function renderAll() { renderClocks(); renderPlanner(); }
+  readShared();
   renderAll();
   // keep the clocks live, on the minute
   setInterval(renderClocks, 15000);

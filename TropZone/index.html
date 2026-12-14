@@ -61,6 +61,7 @@
   </header>
 
   <main class="tv-container tv-tool-main tv-stack" style="gap: 16px">
+    <div id="shared"></div>
     <section class="tv-card tv-card--pad">
       <div class="tv-card__head">
         <h2>Your places</h2>
@@ -86,7 +87,7 @@
     </section>
 
     <section class="tv-card tv-card--pad">
-      <div class="tv-card__head"><h2 id="selTitle">Selected time</h2><button class="tv-btn tv-btn--sm" type="button" id="copyBtn">Copy for an invite</button></div>
+      <div class="tv-card__head"><h2 id="selTitle">Selected time</h2><div class="tv-row" style="gap:6px"><button class="tv-btn tv-btn--sm" type="button" id="copyBtn">Copy for an invite</button><button class="tv-btn tv-btn--sm" type="button" id="shareBtn">🔗 Share link</button><button class="tv-btn tv-btn--sm" type="button" id="icsBtn">📅 Add to calendar</button></div></div>
       <div class="summary" id="summary"></div>
     </section>
   </main>

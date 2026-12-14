@@ -43,10 +43,16 @@
   const save = () => TV.save(KEY, state);
   let sel = -1, notesMode = false, tick = 0;
   const G = () => state.game;
-  function newGame(diff = state.diff) {
+  // the same puzzle for everyone on a given day: run the generator on a random-number sequence seeded by the date
+  function seeded(seed) { return () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  function dailyKey() { return dayKey(new Date()); }
+  function newGame(diff = state.diff, daily = false) {
     state.diff = diff;
-    const { puz, sol } = generate(diff);
-    state.game = { puz, sol, cur: puz.slice(), notes: Array.from({ length: 81 }, () => []), hist: [], t: 0, hints: 0, done: false, diff };
+    let gen;
+    if (daily) { const keep = Math.random; Math.random = seeded(+dailyKey().replace(/-/g, "")); try { gen = generate(diff); } finally { Math.random = keep; } }
+    else gen = generate(diff);
+    const { puz, sol } = gen;
+    state.game = { puz, sol, cur: puz.slice(), notes: Array.from({ length: 81 }, () => []), hist: [], t: 0, hints: 0, done: false, diff, daily: daily ? dailyKey() : null };
     sel = puz.indexOf(0); save(); render(); startTimer();
   }
   function startTimer() { clearInterval(tick); tick = setInterval(() => { const g = G(); if (!g || g.done || document.hidden) return; g.t++; $("timer").textContent = fmt(g.t); if (g.t % 5 === 0) save(); }, 1000); }
@@ -67,7 +73,9 @@
     $("pad").innerHTML = [1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => `<button type="button" data-n="${n}" ${counts[n] >= 9 ? "disabled" : ""}>${n}<small>${9 - counts[n]}</small></button>`).join("");
     $("notesBtn").setAttribute("aria-pressed", notesMode);
     $("timer").textContent = fmt(g.t);
-    $("info").textContent = `${DNAME[g.diff]} · ${g.cur.filter(Boolean).length}/81 filled${g.hints ? ` · ${g.hints} hint${g.hints === 1 ? "" : "s"}` : ""}`;
+    $("info").textContent = `${g.daily ? "Today's puzzle" : DNAME[g.diff]} · ${g.cur.filter(Boolean).length}/81 filled${g.hints ? ` · ${g.hints} hint${g.hints === 1 ? "" : "s"}` : ""}`;
+    const dl = state.dailyLog || {}; let streak = 0; const c = new Date(); if (!dl[dayKey(c)]) c.setDate(c.getDate() - 1); while (dl[dayKey(c)]) { streak++; c.setDate(c.getDate() - 1); }
+    $("dailyBtn").textContent = dl[dailyKey()] ? `📅 Today's puzzle ✓ (${fmt(dl[dailyKey()])})${streak > 1 ? ` · 🔥 ${streak} days` : ""}` : `📅 Today's puzzle${streak ? ` · 🔥 ${streak} day${streak === 1 ? "" : "s"}` : ""}`;
     $("winBox").innerHTML = g.done ? `<div class="win"><div><h2>🎉 Solved!</h2><p>${DNAME[g.diff]} in <b>${fmt(g.t)}</b>${g.hints ? ` with ${g.hints} hint${g.hints === 1 ? "" : "s"}` : ""}</p><button class="tv-btn tv-btn--primary" type="button" data-new>New ${DNAME[g.diff]} game</button></div></div>` : "";
     $("bests").innerHTML = Object.keys(CLUES).map((d) => { const b = state.bests[d]; return `<div><span>${DNAME[d]}</span><b>${b && b.t != null ? fmt(b.t) : "—"}</b><span class="tv-muted">${b ? b.n + " solved" : ""}</span></div>`; }).join("");
   }
@@ -87,7 +95,8 @@
     if (g.cur.every((v, i) => v === g.sol[i])) {
       g.done = true; clearInterval(tick);
       const b = state.bests[g.diff] || { n: 0 }; b.n++; if (!g.hints && (b.t == null || g.t < b.t)) b.t = g.t; state.bests[g.diff] = b;
-      TV.log("tropsudoku", `Solved ${DNAME[g.diff]}`, fmt(g.t));
+      TV.log("tropsudoku", g.daily ? "Solved the daily puzzle" : `Solved ${DNAME[g.diff]}`, fmt(g.t));
+      if (g.daily) { const d = (state.dailyLog = state.dailyLog || {}); if (!d[g.daily]) d[g.daily] = g.t; }
     }
   }
   function hint() {
@@ -110,6 +119,7 @@
   $("hint").addEventListener("click", hint);
   $("check").addEventListener("click", () => { const g = G(); const wrong = [...Array(81).keys()].filter((i) => g.cur[i] && g.cur[i] !== g.sol[i]); TV.toast(wrong.length ? `${wrong.length} mistake${wrong.length === 1 ? "" : "s"} — shown in red` : "No mistakes so far 👍"); if (wrong.length) { $("grid").querySelectorAll("[data-i]").forEach((c) => wrong.includes(+c.dataset.i) && c.classList.add("err")); } });
   $("autoNotes").addEventListener("click", () => { const g = G(); push(); for (let i = 0; i < 81; i++) if (!g.cur[i]) g.notes[i] = [1, 2, 3, 4, 5, 6, 7, 8, 9].filter((v) => ok(g.cur, i, v)); save(); render(); });
+  $("dailyBtn").addEventListener("click", () => { const g = G(); if (g && g.daily === dailyKey() && !g.done) return; if (g && !g.done && !g.daily && g.cur.some((v, i) => v && !g.puz[i]) && !confirm("Start today's puzzle? This game will be lost.")) return; newGame("medium", true); });
   $("newGame").addEventListener("click", () => { const g = G(); if (g && !g.done && g.cur.some((v, i) => v && !g.puz[i]) && !confirm("Start a new game? This one will be lost.")) return; newGame(state.diff); });
   $("diff").addEventListener("click", (e) => { const b = e.target.closest("[data-d]"); if (!b) return; const g = G(); if (g && !g.done && g.cur.some((v, i) => v && !g.puz[i]) && !confirm(`Start a new ${DNAME[b.dataset.d]} game? This one will be lost.`)) return; newGame(b.dataset.d); });
   $("live").checked = state.live; $("hl").checked = state.hl;
@@ -126,6 +136,6 @@
     if (e.key.toLowerCase() === "n") { notesMode = !notesMode; render(); }
     if (e.key.toLowerCase() === "h") hint();
   });
-  window.TropSudoku = { generate, solve, state: () => state, input, select: (i) => { sel = i; render(); } };
+  window.TropSudoku = { seeded, newGame, generate, solve, state: () => state, input, select: (i) => { sel = i; render(); } };
   if (!state.game || !Array.isArray(state.game.puz)) newGame(state.diff); else { render(); startTimer(); }
 })();

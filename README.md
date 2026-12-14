@@ -110,6 +110,16 @@ another device. Every tool has its own icon and a share image for link previews,
 a skip-to-content link, and the Ctrl K quick search lists your recent tools first
 and works with the arrow keys.
 
+Tool upgrades in this round: TropKana reads real words; TropType finds your weak
+keys and drills them; TropNotes has #tags, templates and [[links]]; TropShop has a
+shopping mode and share links; TropTones listens to you say tones; TropChess has 40
+mate-in-one puzzles; TropGeo has street-word and mixed drills; TropMusic plays chord
+progressions; TropBudget shows the whole year; TropCards shows a review heatmap and
+forecast; TropSave says if you're on track; TropText scores readability; TropQR scans
+codes; TropDev explains cron and dissects URLs; TropPix saves everything as one ZIP;
+TropPDF adds page numbers and watermarks; TropPass checks data breaches privately;
+TropSudoku has a daily puzzle; TropZone shares meeting times and makes calendar files.
+
 To build: `python3 dev/gen/build.py <Tool>` for generated tools, then (automatically)
 `python3 dev/site.py`, which refreshes icons, share images, head tags,
 `manifest.webmanifest` and the offline cache list in `sw.js`.

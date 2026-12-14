@@ -70,11 +70,13 @@
       <ul class="more" id="more"></ul>
     </section>
     <section class="tv-card tv-card--pad" id="checkCard" hidden>
-      <label class="tv-field"><span class="tv-label">Type a password to test it. It is not saved or sent anywhere.</span>
+      <label class="tv-field"><span class="tv-label">Type a password to test it. It is not saved, and it never leaves this device.</span>
         <div class="out"><input class="tv-input check-in" id="checkIn" type="password" autocomplete="off" spellcheck="false"><button class="tv-btn" type="button" id="peek">Show</button></div></label>
       <div class="meter" id="meter2"><i></i><i></i><i></i><i></i></div>
       <p class="tv-small" id="strength2" style="margin:0"></p>
       <ul class="findings" id="findings"></ul>
+      <div class="tv-row" style="margin-top:10px"><button class="tv-btn" type="button" id="pwned" disabled>🔎 Check data breaches</button><span class="tv-small" id="pwnedOut"></span></div>
+      <p class="tv-small" style="margin:6px 0 0">The breach check uses Have I Been Pwned's private method: only the first 5 characters of a scrambled (SHA-1) version of your password leave this device, never the password itself. Nothing happens until you press the button.</p>
     </section>
     <section class="tv-card tv-card--pad" style="margin-top:16px">
       <div class="tv-card__head"><h2>Good habits</h2></div>

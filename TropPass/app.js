@@ -74,7 +74,7 @@
     let h = "";
     if (state.tab === "pass") h = `<div class="range-row"><span class="tv-label" style="margin:0">Length</span><input type="range" min="8" max="64" id="o-len" value="${state.len}"><b>${state.len}</b></div>
       <div class="checks">${[["lower", "a–z"], ["upper", "A–Z"], ["digits", "0–9"], ["symbols", "!@#$"], ["ambig", "Skip look-alikes (l, 1, O, 0)"]].map(([k, l]) => `<label class="tv-check"><input type="checkbox" data-o="${k}" ${state[k] ? "checked" : ""}> ${l}</label>`).join("")}</div>`;
-    if (state.tab === "phrase") h = `<div class="range-row"><span class="tv-label" style="margin:0">Words</span><input type="range" min="3" max="10" id="o-words" value="${state.words}"><b>${state.words}</b></div>
+    if (state.tab === "phrase") h = `<div class="range-row"><span class="tv-label" style="margin:0">Words</span><input type="range" min="3" max="10" id="o-words" value="${state.words}" aria-label="Number of words"><b>${state.words}</b></div>
       <div class="checks"><label class="tv-check">Separator <select class="tv-select" id="o-sep" style="width:auto;height:34px">${[["-", "dash -"], [" ", "space"], [".", "dot ."], ["_", "underscore _"], ["", "none"]].map(([v, l]) => `<option value="${v}" ${state.sep === v ? "selected" : ""}>${l}</option>`).join("")}</select></label>
       <label class="tv-check"><input type="checkbox" data-o="cap" ${state.cap ? "checked" : ""}> Capitals</label><label class="tv-check"><input type="checkbox" data-o="num" ${state.num ? "checked" : ""}> Add a number</label></div>
       <p class="tv-small" style="margin:0">${WORDS.length} words to pick from. Six words or more makes a strong password for most accounts.</p>`;
@@ -154,7 +154,24 @@
     $("strength2").textContent = pw ? `${LEVEL[level(r.bits)]} · roughly ${Math.round(r.bits)} bits · a fast attacker would need ${crackTime(r.bits)}. This is an estimate.` : "";
     $("findings").innerHTML = r.f.map(([c, t]) => `<li class="${c}">${c === "bad" ? "⚠️" : c === "good" ? "✅" : "💡"} ${esc(t)}</li>`).join("");
   });
+  async function pwnedCount(pw) {
+    const buf = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(pw));
+    const hex = [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, "0")).join("").toUpperCase();
+    const res = await fetch(`https://api.pwnedpasswords.com/range/${hex.slice(0, 5)}`, { headers: { "Add-Padding": "true" } });
+    if (!res.ok) throw new Error(res.status);
+    const line = (await res.text()).split("\n").find((l) => l.startsWith(hex.slice(5)));
+    return line ? parseInt(line.split(":")[1], 10) || 0 : 0;
+  }
+  $("checkIn").addEventListener("input", () => { $("pwned").disabled = !$("checkIn").value; $("pwnedOut").textContent = ""; });
+  $("pwned").addEventListener("click", async () => {
+    const pw = $("checkIn").value; if (!pw) return;
+    $("pwnedOut").textContent = "Checking…";
+    try {
+      const n = await pwnedCount(pw);
+      $("pwnedOut").innerHTML = n ? `<b style="color:var(--tv-danger)">⚠️ Found in ${n.toLocaleString()} leaked password lists.</b> Don't use it anywhere; change it where you do.` : `<b style="color:var(--tv-ok)">✅ Not found in known breaches.</b> That's good, but strength still matters.`;
+    } catch (e) { $("pwnedOut").textContent = "Couldn't reach the breach service (are you offline?)."; }
+  });
   $("peek").addEventListener("click", () => { const i = $("checkIn"); i.type = i.type === "password" ? "text" : "password"; $("peek").textContent = i.type === "password" ? "Show" : "Hide"; });
-  window.TropPass = { check, genPassword, genPhrase };
+  window.TropPass = { check, genPassword, genPhrase, pwnedCount };
   tab(["phrase", "pass", "pin", "check"].includes(state.tab) ? state.tab : "phrase");
 })();
