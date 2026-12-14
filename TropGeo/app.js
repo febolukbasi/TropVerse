@@ -47,7 +47,13 @@
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   let q = null, streak = 0, answered = false;
   function makeQ() {
-    const d = state.drill;
+    let d = state.drill;
+    if (d === "mixed") d = pick(["letters", "side", "codes", "streets"]);
+    if (d === "streets") {
+      const it = pick(STREETS);
+      const wrong = shuffle(STREETS.filter((x) => x[1] !== it[1])).slice(0, 3).map((x) => x[1]);
+      return { prompt: `“${it[0]}” on a street sign`, answer: it[1], opts: shuffle([it[1], ...wrong]) };
+    }
     if (d === "letters") {
       const pool = [...LAT, ...CYR, ...SCRIPTS.slice(0, 14)];
       const it = pick(pool);
@@ -66,7 +72,8 @@
   function renderQ() {
     q = makeQ(); answered = false;
     const best = state.best[state.drill] || 0;
-    $("quiz").innerHTML = `<div class="score">streak ${streak} · best ${best}</div><div class="q">${esc(q.prompt)}</div><div class="opts ${q.opts.length === 2 ? "lr" : ""}">${q.opts.map((o) => `<button type="button" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
+    const a = (state.acc || {})[state.drill];
+    $("quiz").innerHTML = `<div class="score">streak ${streak} · best ${best}${a && a[1] ? ` · ${Math.round((a[0] / a[1]) * 100)}% right of ${a[1]}` : ""}</div><div class="q">${esc(q.prompt)}</div><div class="opts ${q.opts.length === 2 ? "lr" : ""}">${q.opts.map((o) => `<button type="button" data-o="${esc(o)}">${esc(o)}</button>`).join("")}</div>`;
   }
   $("quiz").addEventListener("click", (e) => {
     const b = e.target.closest("[data-o]");
@@ -74,6 +81,9 @@
     answered = true;
     const ok = b.dataset.o === q.answer;
     $("quiz").querySelectorAll("[data-o]").forEach((x) => { if (x.dataset.o === q.answer) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
+    const acc = (state.acc = state.acc || {}); const a = (acc[state.drill] = acc[state.drill] || [0, 0]); a[1]++; if (ok) a[0]++;
+    if (!ok) { state.missed = state.missed || {}; state.missed[q.prompt] = (state.missed[q.prompt] || 0) + 1; }
+    save();
     if (ok) { streak++; if (streak > (state.best[state.drill] || 0)) { state.best[state.drill] = streak; save(); } }
     else streak = 0;
     setTimeout(renderQ, ok ? 600 : 1500);

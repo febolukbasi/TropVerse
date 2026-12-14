@@ -90,6 +90,43 @@
     const live = {};
     recorded.forEach(([t, m, on]) => setTimeout(() => { const i = m - 12 * (state.oct + 1); const el = $("piano").querySelector(`[data-i="${i}"]`); if (on) { stopVoice(live[m]); live[m] = voice(m, state.sound); el?.classList.add("on"); } else { stopVoice(live[m]); delete live[m]; el?.classList.remove("on"); } }, t));
   });
+  /* chord progressions in the chosen key */
+  const PROGS = { "Pop (I–V–vi–IV)": [1, 5, 6, 4], "Sad pop (vi–IV–I–V)": [6, 4, 1, 5], "50s (I–vi–IV–V)": [1, 6, 4, 5], "Jazz (ii–V–I)": [2, 5, 1, 1], "Rock (I–IV–V–IV)": [1, 4, 5, 4], "Canon (I–V–vi–iii–IV–I–IV–V)": [1, 5, 6, 3, 4, 1, 4, 5], "12-bar blues": [1, 1, 1, 1, 4, 4, 1, 1, 5, 4, 1, 5], "Andalusian (vi–V–IV–III)": [6, 5, 4, "3M"] };
+  const ROMAN = ["", "I", "ii", "iii", "IV", "V", "vi", "vii°"];
+  function chordOf(deg) {
+    const major = [0, 2, 4, 5, 7, 9, 11];
+    if (deg === "3M") return { name: NAMES[(state.root + 4) % 12], roman: "III", notes: [4, 8, 11].map((x) => state.root + x) };
+    const i = deg - 1, rootN = major[i];
+    const third = major[(i + 2) % 7] + ((i + 2) >= 7 ? 12 : 0), fifth = major[(i + 4) % 7] + ((i + 4) >= 7 ? 12 : 0);
+    const q = third - rootN === 4 ? "" : fifth - rootN === 6 ? "dim" : "m";
+    const nm = NAMES[(state.root + rootN) % 12];
+    return { name: nm + q, roman: ROMAN[deg], notes: [rootN, third, fifth].map((x) => state.root + x) };
+  }
+  function drawProg(onIdx = -1) {
+    const p = PROGS[state.prog] || PROGS["Pop (I–V–vi–IV)"];
+    $("chords").innerHTML = p.map((d, k) => { const c = chordOf(d); return `<span class="${k === onIdx ? "on" : ""}">${esc(c.name)}<small>${c.roman}</small></span>`; }).join("");
+  }
+  let progTimer = [], progOn = false;
+  function stopProg() { progTimer.forEach(clearTimeout); progTimer = []; progOn = false; $("progPlay").textContent = "▶ Play"; drawProg(); highlight(); Object.keys(active).forEach((i) => note(+i, false)); }
+  $("progPlay").addEventListener("click", () => {
+    if (progOn) return stopProg();
+    progOn = true; $("progPlay").textContent = "■ Stop";
+    const p = PROGS[state.prog] || PROGS["Pop (I–V–vi–IV)"], bar = (60 / (state.bpm || 100)) * 4 * 1000;
+    p.forEach((d, k) => {
+      progTimer.push(setTimeout(() => {
+        const c = chordOf(d);
+        drawProg(k);
+        $("piano").querySelectorAll("[data-i]").forEach((el) => { const i = +el.dataset.i; el.classList.toggle("hl", c.notes.some((n) => n % 12 === i % 12 && Math.abs(n - i) < 12)); el.classList.remove("root"); });
+        c.notes.forEach((n) => { const v = voice(12 * (state.oct + 1) + n, state.sound); setTimeout(() => stopVoice(v), bar * 0.9); });
+        for (let beat = 0; beat < 4; beat++) setTimeout(() => { if (progOn) click(ac().currentTime + 0.01, beat === 0 ? 2 : 1); }, (bar / 4) * beat);
+      }, k * bar));
+    });
+    progTimer.push(setTimeout(stopProg, p.length * bar + 100));
+  });
+  $("progSel").innerHTML = Object.keys(PROGS).map((k) => `<option>${esc(k)}</option>`).join("");
+  $("progSel").value = state.prog || "Pop (I–V–vi–IV)";
+  $("progSel").addEventListener("change", () => { state.prog = $("progSel").value; save(); if (progOn) stopProg(); drawProg(); });
+  $("root").addEventListener("change", () => setTimeout(drawProg));
   $("root").innerHTML = NAMES.map((n, i) => `<option value="${i}">${n}${FLATS[n] ? " / " + FLATS[n] : ""}</option>`).join("");
   $("kind").innerHTML = Object.keys(KINDS).map((k) => `<option>${k}</option>`).join("");
   $("root").addEventListener("change", () => { state.root = +$("root").value; save(); highlight(); });
@@ -273,7 +310,7 @@
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) tab(b.dataset.v); });
   $("root").value = state.root; $("kind").value = state.kind; $("oct").value = state.oct; $("sound").value = state.sound; $("labels").checked = state.labels;
   $("sig").value = state.sig; $("sub").value = state.sub; $("snd").value = state.snd; $("vol").value = state.vol; $("inst").value = state.inst; $("a4").value = state.a4;
-  window.TropMusic = { KINDS, detect, setBpm, pool, cur: () => cur };
-  draw(); recUI(); setBpm(state.bpm); drawBeats(); drawStrings(); drawEar();
+  window.TropMusic = { KINDS, chordOf, PROGS, detect, setBpm, pool, cur: () => cur };
+  draw(); recUI(); setBpm(state.bpm); drawProg(); drawBeats(); drawStrings(); drawEar();
   tab(["piano", "met", "tun", "ear"].includes(state.tab) ? state.tab : "piano");
 })();

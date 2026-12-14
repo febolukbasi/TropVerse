@@ -70,6 +70,12 @@
     .fb { text-align: center; min-height: 24px; margin-top: 12px; font-weight: 600; }
     .estats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); gap: 6px; margin-top: 14px; font-size: 13px; }
     .estats div { padding: 6px 10px; border-radius: 10px; background: var(--tv-raised); display: flex; justify-content: space-between; gap: 8px; }
+    .prog { margin-top: 12px; padding: 12px; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
+    .chords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .chords span { min-width: 64px; text-align: center; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-surface); font: 700 16px var(--tv-mono); }
+    .chords span small { display: block; font: 600 11px var(--tv-font); color: var(--tv-text-3); }
+    .chords span.on { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
+    .chords span.on small { color: inherit; }
   </style>
   <script src="../assets/tropverse.js" data-site="tropmusic"></script>
 </head>
@@ -96,6 +102,10 @@
       </div>
       <div class="wrapp"><div class="inner"><div class="piano" id="piano"></div></div></div>
       <div class="notes" id="notes"></div>
+      <div class="prog">
+        <div class="ctl"><b style="font-size:14px">Chord progressions</b><select class="tv-select" id="progSel" aria-label="Progression"></select><span class="tv-small">in the key of the root above</span><button class="tv-btn" type="button" id="progPlay">▶ Play</button></div>
+        <div class="chords" id="chords"></div>
+      </div>
       <div class="ctl" style="margin-top:10px"><button class="tv-btn rec" type="button" id="rec">● Record</button><button class="tv-btn" type="button" id="playRec" disabled>▶ Play recording</button><span class="tv-small" id="recInfo"></span></div>
       <p class="tv-small" style="margin:8px 0 0">Keyboard: <span class="tv-kbd">A</span>–<span class="tv-kbd">K</span> are white keys, <span class="tv-kbd">W E T Y U</span> the black ones; <span class="tv-kbd">Z</span>/<span class="tv-kbd">X</span> octave down/up.</p>
     </section>

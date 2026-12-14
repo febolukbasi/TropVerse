@@ -78,6 +78,12 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
           <ul class="tx" id="list"></ul>
           <div class="tv-empty" id="empty"><strong>Nothing logged this month</strong><span>Add your first expense or income on the left.</span></div>
         </div>
+        <div class="tv-card tv-card--pad">
+          <div class="tv-card__head"><h2 id="yearTitle">The year</h2><span class="tv-small">click a month to open it</span></div>
+          <svg id="yearChart" viewBox="0 0 600 190" style="width:100%;height:190px;display:block" role="img" aria-label="Income and spending per month"></svg>
+          <div class="tv-kpis" id="yearKpis" style="margin-top:10px"></div>
+          <div class="cats" id="yearCats" style="margin-top:10px"></div>
+        </div>
       </section>
     </div>
 ===SCRIPT===
@@ -133,7 +139,30 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
     fillCats();
   });
 
+  function renderYear() {
+    const y = ym.slice(0, 4), months = Array.from({ length: 12 }, (_, i) => `${y}-${pad2(i + 1)}`);
+    const sums = months.map((m) => { const t = state.tx.filter((x) => ymOf(x.date) === m); return { m, inc: t.filter((x) => x.kind === "in").reduce((a, x) => a + x.amount, 0), out: t.filter((x) => x.kind !== "in").reduce((a, x) => a + x.amount, 0) }; });
+    const mx = Math.max(1, ...sums.map((x) => Math.max(x.inc, x.out)));
+    const bw = 600 / 12;
+    $("yearTitle").textContent = `${y} at a glance`;
+    $("yearChart").innerHTML = sums.map((x, i) => {
+      const hi = (x.inc / mx) * 150, ho = (x.out / mx) * 150, X = i * bw;
+      const sel = x.m === ym;
+      return `<g data-ym="${x.m}" style="cursor:pointer"><rect x="${X + 2}" y="0" width="${bw - 4}" height="190" fill="${sel ? "var(--tv-accent-soft)" : "transparent"}" rx="6"/>
+        <rect x="${X + bw * 0.18}" y="${165 - hi}" width="${bw * 0.3}" height="${hi}" rx="3" fill="var(--tv-ok)"><title>Income ${money(x.inc)}</title></rect>
+        <rect x="${X + bw * 0.52}" y="${165 - ho}" width="${bw * 0.3}" height="${ho}" rx="3" fill="var(--tv-danger)" opacity=".85"><title>Spent ${money(x.out)}</title></rect>
+        <text x="${X + bw / 2}" y="182" text-anchor="middle" font-size="11" fill="var(--tv-text-3)">${new Date(+y, i, 1).toLocaleDateString(undefined, { month: "short" })}</text></g>`;
+    }).join("");
+    const inc = sums.reduce((a, x) => a + x.inc, 0), out = sums.reduce((a, x) => a + x.out, 0), used = sums.filter((x) => x.inc || x.out).length;
+    $("yearKpis").innerHTML = `<div class="tv-kpi"><span>Income</span><b>${money(inc)}</b></div><div class="tv-kpi"><span>Spent</span><b>${money(out)}</b></div><div class="tv-kpi"><span>Saved</span><b style="color:${inc - out >= 0 ? "var(--tv-ok)" : "var(--tv-danger)"}">${money(inc - out)}</b></div><div class="tv-kpi"><span>Savings rate</span><b>${inc ? Math.round(((inc - out) / inc) * 100) + "%" : "—"}</b></div><div class="tv-kpi"><span>Avg. spent / month</span><b>${used ? money(out / used) : "—"}</b></div>`;
+    const byCat = {};
+    state.tx.filter((x) => x.date.startsWith(y) && x.kind !== "in").forEach((x) => (byCat[x.cat] = (byCat[x.cat] || 0) + x.amount));
+    const top = Object.entries(byCat).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    $("yearCats").innerHTML = top.length ? `<div class="tv-small" style="margin-bottom:6px">Biggest spending this year</div>` + top.map(([c, v]) => `<div style="display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px solid var(--tv-line)"><span>${CAT[c].e} ${esc(CAT[c].n)}</span><b>${money(v)} <span class="tv-small">${Math.round((v / out) * 100)}%</span></b></div>`).join("") : "";
+  }
+  $("yearChart").addEventListener("click", (e) => { const g = e.target.closest("[data-ym]"); if (g) { ym = g.dataset.ym; render(); } });
   function render() {
+    setTimeout(renderYear);
     const [y, m] = ym.split("-").map(Number);
     $("monthName").textContent = new Date(y, m - 1, 1).toLocaleDateString(undefined, { month: "long", year: "numeric" });
     const txs = state.tx.filter((t) => ymOf(t.date) === ym);

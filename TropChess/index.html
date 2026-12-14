@@ -70,6 +70,9 @@
     .colorbtns button { width: 110px; height: 64px; border-radius: 14px; border: 1px solid var(--tv-line-strong); cursor: pointer; font-weight: 800; font-size: 16px; }
     .colorbtns .lt { background: #ebdcbf; color: #3a2c1c; } .colorbtns .dk { background: #b08a63; color: #fff; }
     .plan td { font-size: 14px; vertical-align: top; }
+    .board.click .sq.sel { box-shadow: inset 0 0 0 4px var(--tv-accent); }
+    .board.click .sq.good { box-shadow: inset 0 0 0 4px var(--tv-ok); }
+    .board.click .sq.bad { box-shadow: inset 0 0 0 4px var(--tv-danger); }
   </style>
   <script src="../assets/tropverse.js" data-site="tropchess"></script>
 </head>
@@ -230,6 +233,22 @@
             </div>
           </div>
           <label class="tv-check learned"><input type="checkbox" data-learn="drills"> I've done the drills</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="puzzles" data-title="9. Mate-in-one puzzles">
+          <h2>9. Mate-in-one puzzles</h2>
+          <p class="why">Spotting checkmate in one is the first tactic every strong player has on autopilot. Each puzzle has exactly one move that mates. Tap the piece, then the square. Look at every check first: checks, captures, threats.</p>
+          <div class="drill">
+            <div id="pBoard"></div>
+            <div class="tv-stack">
+              <div class="dstats" id="pStats"></div>
+              <div class="target" id="pTitle" style="font-size:22px">—</div>
+              <div id="pMsg" style="min-height:44px"></div>
+              <div class="tv-row"><button class="tv-btn" type="button" id="pHint">💡 Hint</button><button class="tv-btn" type="button" id="pShow">Show the answer</button><button class="tv-btn tv-btn--primary" type="button" id="pNext">Next puzzle →</button></div>
+              <p class="tv-small" style="margin:0">Puzzles go from simple (few pieces) to busier positions. All 40 were checked by a chess engine.</p>
+            </div>
+          </div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="puzzles"> I've solved the puzzles</label>
         </section>
 
         <section class="tv-card tv-card--pad lesson" id="cards" data-title="9. Flashcards">
