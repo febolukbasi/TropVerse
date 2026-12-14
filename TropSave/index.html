@@ -44,7 +44,11 @@
     .emoji-pick { display: flex; flex-wrap: wrap; gap: 6px; }
     .emoji-pick button { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-raised); font-size: 20px; cursor: pointer; }
     .emoji-pick button[aria-pressed="true"] { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
-  </style>
+      .pace { font-size: 13.5px; font-weight: 600; padding: 6px 10px; border-radius: 10px; }
+    .pace.ok { background: var(--tv-ok-soft); }
+    .pace.behind { background: var(--tv-warn-soft, var(--tv-danger-soft)); }
+    .spark { width: 100%; height: 62px; display: block; }
+</style>
   <script src="../assets/tropverse.js" data-site="tropsave"></script>
 </head>
 <body>

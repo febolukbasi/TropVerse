@@ -125,3 +125,20 @@ kbd { font: 600 11px var(--tv-mono); padding: 1px 6px; border-radius: 5px; borde
   .deck-title h2 { font-size: 22px; }
   #dStudy { flex: 1; }
 }
+
+/* review heatmap + coming week */
+.cards-progress { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px; margin: 14px 0 4px; }
+@media (max-width: 720px) { .cards-progress { grid-template-columns: 1fr; } }
+.cards-progress > div { padding: 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); min-width: 0; }
+.cp-h { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; margin-bottom: 10px; flex-wrap: wrap; }
+.cp-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: repeat(7, auto); gap: 4px; max-width: 300px; }
+.cp-grid i { aspect-ratio: 1; border-radius: 4px; background: var(--tv-raised); }
+.cp-grid i.l1 { background: color-mix(in srgb, var(--tv-accent) 30%, var(--tv-raised)); }
+.cp-grid i.l2 { background: color-mix(in srgb, var(--tv-accent) 55%, var(--tv-raised)); }
+.cp-grid i.l3 { background: color-mix(in srgb, var(--tv-accent) 78%, var(--tv-raised)); }
+.cp-grid i.l4 { background: var(--tv-accent); }
+.cp-grid i.lx { background: transparent; }
+.cp-bars { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; align-items: end; height: 104px; }
+.cp-bars div { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px; height: 100%; }
+.cp-bars i { width: 70%; border-radius: 5px 5px 2px 2px; background: var(--tv-accent); }
+.cp-n { font: 700 12px var(--tv-mono); color: var(--tv-text-2); }

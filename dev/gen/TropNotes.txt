@@ -67,7 +67,7 @@ Quick notes with Markdown | Write it down, | find it later. | Fast notes that sa
           <button class="tv-icon-btn tv-icon-btn--danger" type="button" id="delBtn" aria-label="Delete note" title="Delete">✕</button>
         </div>
         <div class="ebody" id="ebody">
-          <textarea class="src" id="src" spellcheck="true" placeholder="# Title&#10;&#10;Start typing. The first line is the title.&#10;&#10;- [ ] a checkbox&#10;- **bold**, *italic*, `code`"></textarea>
+          <textarea class="src" id="src" spellcheck="true" aria-label="Note text (Markdown)" placeholder="# Title&#10;&#10;Start typing. The first line is the title.&#10;&#10;- [ ] a checkbox&#10;- **bold**, *italic*, `code`"></textarea>
           <article class="prev" id="prev"></article>
         </div>
       </section>

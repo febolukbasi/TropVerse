@@ -227,6 +227,26 @@
     while (state.history[dayKey(d.getTime())]) { n++; d.setDate(d.getDate() - 1); }
     return n;
   }
+  /* review heatmap (last 12 weeks) and the coming week's workload */
+  function renderProgress() {
+    let box = document.getElementById("progressBox");
+    if (!box) { box = document.createElement("div"); box.id = "progressBox"; box.className = "cards-progress"; $("kpis").after(box); }
+    const weeks = 12, cells = [], start = new Date(); start.setHours(12, 0, 0, 0);
+    start.setDate(start.getDate() - ((start.getDay() + 6) % 7) - (weeks - 1) * 7);
+    const mx = Math.max(1, ...Object.values(state.history));
+    for (let w = 0; w < weeks; w++) for (let d = 0; d < 7; d++) {
+      const day = new Date(start); day.setDate(start.getDate() + w * 7 + d);
+      const k = dayKey(day.getTime()), n = state.history[k] || 0, future = day > new Date();
+      const lvl = !n ? 0 : n / mx > 0.66 ? 4 : n / mx > 0.33 ? 3 : n / mx > 0.1 ? 2 : 1;
+      cells.push(`<i style="grid-column:${w + 1};grid-row:${d + 1}" class="l${future ? "x" : lvl}" title="${day.toLocaleDateString(undefined, { day: "numeric", month: "short" })}: ${n} review${n === 1 ? "" : "s"}"></i>`);
+    }
+    const all = state.decks.flatMap((d) => d.cards);
+    const fc = Array.from({ length: 7 }, (_, i) => { const s0 = new Date(); s0.setHours(0, 0, 0, 0); s0.setDate(s0.getDate() + i); const e0 = s0.getTime() + DAY; return { label: i === 0 ? "Today" : i === 1 ? "Tmrw" : s0.toLocaleDateString(undefined, { weekday: "short" }), n: all.filter((c) => (c.s === "review" && (i === 0 ? c.due < e0 : c.due >= s0.getTime() && c.due < e0)) || (i === 0 && c.s === "learn")).length }; });
+    const fm = Math.max(1, ...fc.map((x) => x.n));
+    const total30 = Object.entries(state.history).filter(([k]) => (Date.now() - new Date(k).getTime()) / DAY < 30).reduce((a, [, v]) => a + v, 0);
+    box.innerHTML = `<div class="cp-heat"><div class="cp-h"><b>Last 12 weeks</b><span class="tv-small">${total30} reviews in the last 30 days</span></div><div class="cp-grid">${cells.join("")}</div></div>
+      <div class="cp-fore"><div class="cp-h"><b>Coming week</b><span class="tv-small">reviews due</span></div><div class="cp-bars">${fc.map((x) => `<div><span class="cp-n">${x.n}</span><i style="height:${Math.max(2, (x.n / fm) * 64)}px"></i><span class="tv-small">${x.label}</span></div>`).join("")}</div></div>`;
+  }
   function renderHome() {
     const all = state.decks.map(counts);
     const due = all.reduce((a, c) => a + c.due + c.newToday, 0);
@@ -237,6 +257,7 @@
       <div class="tv-kpi"><span>Reviewed today</span><b>${today().reviews}</b></div>
       <div class="tv-kpi"><span>Streak</span><b>${st ? "🔥 " + st : 0} day${st === 1 ? "" : "s"}</b></div>
       <div class="tv-kpi"><span>Cards known well</span><b>${mast}<span class="tv-small"> / ${total}</span></b></div>`;
+    renderProgress();
     $("studyAll").disabled = !due;
     $("studyAll").textContent = due ? `Study everything due (${due})` : "All done for now ✓";
     $("decks").innerHTML = state.decks.map((d) => {

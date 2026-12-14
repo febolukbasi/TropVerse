@@ -1336,3 +1336,5 @@ main:focus { outline: none; }
 .tv-offline { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 900; padding: 8px 14px; border-radius: 999px; background: var(--tv-surface); border: 1px solid var(--tv-line-strong, var(--tv-line)); color: var(--tv-text-2); font-size: 13px; font-weight: 600; box-shadow: 0 6px 20px rgba(0,0,0,.25); }
 .tv-switcher__recent { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--tv-text-3); margin-left: 4px; }
 input[type="checkbox"], input[type="radio"] { min-width: 18px; min-height: 18px; }
+
+.tv-sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

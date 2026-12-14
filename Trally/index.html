@@ -72,6 +72,7 @@
     </header>
 
     <main class="layout">
+    <h1 class="tv-sr-only">Trally · price lists you can export as PDF</h1>
 
       <!-- ================= LEFT: FORM ================= -->
       <aside class="panel form-panel">
@@ -221,7 +222,7 @@
           <div class="toolbar">
             <div class="search">
               <span>⌕</span>
-              <input type="search" id="searchInput" placeholder="Search items, notes, links…">
+              <input type="search" id="searchInput" placeholder="Search items, notes, links…" aria-label="Search items, notes and links">
             </div>
             <select id="filterCategory" aria-label="Filter by category">
               <option value="">All categories</option>
@@ -279,7 +280,7 @@
                 <span>Add to bottom of PDF</span>
               </label>
             </div>
-            <textarea id="notepad" placeholder="Write anything here — delivery dates, who pays what, things to compare…"></textarea>
+            <textarea id="notepad" aria-label="Notepad" placeholder="Write anything here — delivery dates, who pays what, things to compare…"></textarea>
             <div class="notepad-foot"><span id="notepadCount">0 characters</span></div>
           </div>
 

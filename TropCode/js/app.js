@@ -1187,9 +1187,9 @@ async function onboard(extra) {
   if (!extra && BE.suggestName) suggest = await BE.suggestName();
   modal(`<h2>${extra ? "Add a player" : "Create your player"}</h2>
     <p>${extra ? "A new player starts fresh, with their own progress, on this device." : BE.kind === "claude" ? "You're signed in with Claude. Pick a name your friends will see on the leaderboard." : BE.kind === "firebase" ? "You're signed in. Pick a name your friends will see." : "Pick a player name. Progress is saved in this browser."}</p>
-    <input class="field" id="obName" maxlength="20" placeholder="Player name" style="margin:6px 0 12px">
+    <input class="field" id="obName" maxlength="20" placeholder="Player name" aria-label="Player name" style="margin:6px 0 12px">
     <div class="chips" style="margin-bottom:14px">${COLORS.map((c, i) => `<button class="sw ${i === (extra ? 1 : S.color) ? "on" : ""}" style="background:${c}" data-oc="${i}" aria-label="Colour ${i + 1}"></button>`).join("")}</div>
-    ${local ? '<input class="field" id="obPin" inputmode="numeric" maxlength="8" type="password" placeholder="Optional PIN (4–8 digits)" style="margin-bottom:14px">' : ""}
+    ${local ? '<input class="field" id="obPin" inputmode="numeric" maxlength="8" type="password" placeholder="Optional PIN (4–8 digits)" aria-label="Optional PIN" style="margin-bottom:14px">' : ""}
     <div class="actions">${extra ? '<button class="btn" data-close>Cancel</button><span class="sp"></span>' : ""}<button class="btn pri" id="obGo" style="${extra ? "" : "width:100%;justify-content:center"}">Start playing</button></div>`, m => {
     const n = m.querySelector("#obName"); n.value = suggest || "";
     let color = extra ? 1 : S.color;

@@ -31,6 +31,28 @@
     return { days, left, week: left / Math.max(1, days / 7), month: left / Math.max(1, days / 30.44) };
   }
 
+  // on-track check: compare what you've saved with a straight line from the first deposit to the target date
+  function pace(g) {
+    if (!g.deadline || !g.log.length) return "";
+    const start = new Date(Math.min(g.created || Infinity, ...g.log.map((x) => x.t))), end = parseDay(g.deadline);
+    const s0 = new Date(start.getFullYear(), start.getMonth(), start.getDate());
+    const total = Math.round((end - s0) / 864e5), gone = Math.round((today() - s0) / 864e5);
+    if (total <= 7 || gone < 0) return "";
+    const should = Math.min(g.target, (g.target * gone) / total), s = saved(g), diff = s - should;
+    if (Math.abs(diff) < g.target * 0.02) return `<div class="pace ok">✓ Right on track</div>`;
+    return diff > 0 ? `<div class="pace ok">✓ Ahead of schedule by ${money(diff)}</div>` : `<div class="pace behind">⚠ ${money(-diff)} behind schedule. Catch up with a little extra this week.</div>`;
+  }
+  function spark(g) {
+    if (g.log.length < 2) return "";
+    const pts = []; let run = 0;
+    g.log.slice().sort((a, b) => a.t - b.t).forEach((x) => { run += x.amount; pts.push([x.t, run]); });
+    const t0 = pts[0][0], t1 = Math.max(g.deadline ? parseDay(g.deadline).getTime() : 0, pts[pts.length - 1][0], t0 + 864e5);
+    const mx = Math.max(g.target, ...pts.map((p) => p[1]));
+    const X = (t) => ((t - t0) / (t1 - t0)) * 300, Y = (v) => 58 - (Math.max(0, v) / mx) * 54;
+    const line = pts.map((p, i) => `${i ? "L" : "M"}${X(p[0]).toFixed(1)} ${Y(p[1]).toFixed(1)}`).join(" ");
+    const ideal = g.deadline ? `<line x1="${X(t0)}" y1="${Y(0)}" x2="${X(parseDay(g.deadline).getTime())}" y2="${Y(g.target)}" stroke="var(--tv-text-3)" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/>` : "";
+    return `<svg class="spark" viewBox="0 0 300 62" preserveAspectRatio="none" aria-label="Savings over time">${ideal}<line x1="0" x2="300" y1="${Y(g.target)}" y2="${Y(g.target)}" stroke="var(--tv-line)" vector-effect="non-scaling-stroke"/><path d="${line}" fill="none" stroke="var(--tv-accent)" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>`;
+  }
   function render() {
     const total = state.goals.reduce((a, g) => a + saved(g), 0);
     const target = state.goals.reduce((a, g) => a + g.target, 0);
@@ -62,6 +84,8 @@
         </div>
         <div class="goal__amounts"><b>${money(s)}</b><span class="tv-muted">of ${money(g.target)} · ${Math.floor(pct)}%</span></div>
         <div class="tv-progress" style="--p:${pct}%"><i></i></div>
+        ${isDone ? "" : pace(g)}
+        ${spark(g)}
         ${planHtml}
         <form class="deposit" data-act="deposit">
           <input class="tv-input" type="number" step="0.01" name="amount" placeholder="Amount" aria-label="Amount to add to ${esc(g.name)}" required>
