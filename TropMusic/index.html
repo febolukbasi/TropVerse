@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropMusic · Piano, metronome, tuner and ear training</title>
+  <meta name="description" content="Music toolkit: online piano with scales, chords and recording, metronome with tap tempo, chromatic tuner, and interval and chord ear training.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .tabs { margin-bottom: 14px; }
+    .ctl { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .ctl .tv-select { width: auto; }
+    /* piano */
+    .piano { position: relative; height: 220px; user-select: none; -webkit-user-select: none; touch-action: none; margin: 8px 0 4px; }
+    .wk { position: absolute; top: 0; bottom: 0; border: 1px solid #999; border-radius: 0 0 8px 8px; background: linear-gradient(#fff, #f2f2f2); display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 8px; font: 600 12px var(--tv-font); color: #777; cursor: pointer; }
+    .bk { position: absolute; top: 0; height: 62%; border-radius: 0 0 6px 6px; background: linear-gradient(#333, #111); z-index: 2; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 6px; font: 600 10px var(--tv-font); color: #aaa; cursor: pointer; }
+    .wk.on { background: linear-gradient(#ffe6a0, #ffd35c); } .bk.on { background: linear-gradient(#a37a1c, #6b4f10); }
+    .wk.hl { background: linear-gradient(#fff, color-mix(in srgb, var(--tv-accent) 45%, #fff)); color: #333; }
+    .bk.hl { background: linear-gradient(color-mix(in srgb, var(--tv-accent) 70%, #000), #222); color: #fff; }
+    .wk.root { box-shadow: inset 0 -6px 0 var(--tv-accent); }
+    .wk kbd, .bk kbd { font: 600 10px var(--tv-mono); opacity: .55; margin-bottom: 4px; }
+    .notes { font: 700 20px var(--tv-mono); color: var(--tv-accent); min-height: 28px; margin-top: 10px; }
+    .wrapp { overflow-x: auto; }
+    .inner { min-width: 640px; }
+    .rec.on { background: var(--tv-danger); color: #fff; border-color: var(--tv-danger); }
+    /* metronome */
+    .bpm { font: 800 76px/1 var(--tv-mono); text-align: center; letter-spacing: -2px; }
+    .bpm small { display: block; font: 600 14px var(--tv-font); color: var(--tv-text-3); letter-spacing: 0; margin-top: 6px; }
+    .beats { display: flex; justify-content: center; gap: 10px; margin: 22px 0; flex-wrap: wrap; }
+    .beat { width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--tv-line-2); cursor: pointer; display: grid; place-items: center; font: 700 12px var(--tv-mono); color: var(--tv-text-3); transition: transform .06s; background: none; }
+    .beat.acc { border-color: var(--tv-accent); color: var(--tv-accent); }
+    .beat.mute { border-style: dashed; opacity: .5; }
+    .beat.on { background: var(--tv-accent); color: var(--tv-bg); transform: scale(1.18); }
+    .beat.on:not(.acc) { background: var(--tv-text-2); }
+    .center { justify-content: center; }
+    input[type=range] { width: 100%; accent-color: var(--tv-accent); }
+    .opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 12px; margin-top: 18px; }
+    .big { min-width: 150px !important; height: 52px; font-size: 17px; }
+    /* tuner */
+    .note { font: 800 96px/1 var(--tv-font); text-align: center; }
+    .note sub { font-size: 32px; color: var(--tv-text-3); }
+    .meter { position: relative; height: 54px; margin: 18px auto 6px; max-width: 520px; }
+    .meter::before { content: ""; position: absolute; left: 0; right: 0; top: 26px; height: 2px; background: var(--tv-line-2); }
+    .meter .mid { position: absolute; left: 50%; top: 8px; bottom: 8px; width: 3px; margin-left: -1.5px; background: var(--tv-ok); border-radius: 2px; }
+    .meter .needle { position: absolute; top: 4px; width: 6px; height: 46px; margin-left: -3px; border-radius: 3px; background: var(--tv-warn); left: 50%; transition: left .08s; }
+    .meter .needle.ok { background: var(--tv-ok); }
+    .scale { display: flex; justify-content: space-between; max-width: 520px; margin: 0 auto; font: 12px var(--tv-mono); color: var(--tv-text-3); }
+    .info { text-align: center; color: var(--tv-text-2); margin-top: 10px; min-height: 22px; font-family: var(--tv-mono); }
+    .strings { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 16px; }
+    .strings .tv-chip.hit { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
+    /* ear */
+    .ans { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: 8px; margin-top: 16px; }
+    .ans button.right { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
+    .ans button.wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
+    .fb { text-align: center; min-height: 24px; margin-top: 12px; font-weight: 600; }
+    .estats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); gap: 6px; margin-top: 14px; font-size: 13px; }
+    .estats div { padding: 6px 10px; border-radius: 10px; background: var(--tv-raised); display: flex; justify-content: space-between; gap: 8px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropmusic"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">♪</span><span class="tv-eyebrow">Skills</span></div>
+      <h1 class="tv-h1">Your music <span class="tv-accent">toolkit.</span></h1>
+      <p class="tv-lead">A piano you can play with mouse, touch or keyboard (it shows any scale or chord and records your melody), a precise metronome with a speed trainer, a microphone tuner, and ear training for intervals and chords.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="piano">🎹 Piano</button><button type="button" data-v="met">Metronome</button><button type="button" data-v="tun">Tuner</button><button type="button" data-v="ear">Ear training</button></div>
+    <section class="tv-card tv-card--pad" id="piano-tab">
+      <div class="ctl">
+        <label>Root <select class="tv-select" id="root"></select></label>
+        <select class="tv-select" id="kind" aria-label="Scale or chord"></select>
+        <button class="tv-btn tv-btn--primary" type="button" id="playIt">▶ Play it</button>
+        <span class="tv-spacer"></span>
+        <label>Octave <select class="tv-select" id="oct"><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
+        <select class="tv-select" id="sound" aria-label="Sound"><option value="piano">Soft piano</option><option value="organ">Organ</option><option value="square">Retro</option></select>
+        <label class="tv-check"><input type="checkbox" id="labels"> Note names</label>
+      </div>
+      <div class="wrapp"><div class="inner"><div class="piano" id="piano"></div></div></div>
+      <div class="notes" id="notes"></div>
+      <div class="ctl" style="margin-top:10px"><button class="tv-btn rec" type="button" id="rec">● Record</button><button class="tv-btn" type="button" id="playRec" disabled>▶ Play recording</button><span class="tv-small" id="recInfo"></span></div>
+      <p class="tv-small" style="margin:8px 0 0">Keyboard: <span class="tv-kbd">A</span>–<span class="tv-kbd">K</span> are white keys, <span class="tv-kbd">W E T Y U</span> the black ones; <span class="tv-kbd">Z</span>/<span class="tv-kbd">X</span> octave down/up.</p>
+    </section>
+    <section class="tv-card tv-card--pad" id="met-tab" hidden>
+      <div class="bpm"><span id="bpm">100</span><small id="tempoName">Andante</small></div>
+      <input type="range" id="bpmR" min="20" max="300" value="100" aria-label="Tempo in beats per minute" style="margin-top:14px">
+      <div class="beats" id="beats"></div>
+      <div class="ctl center">
+        <button class="tv-btn" type="button" data-d="-5">−5</button><button class="tv-btn" type="button" data-d="-1">−1</button>
+        <button class="tv-btn tv-btn--primary big" type="button" id="play">▶ Start</button>
+        <button class="tv-btn" type="button" data-d="1">+1</button><button class="tv-btn" type="button" data-d="5">+5</button>
+      </div>
+      <div class="ctl center" style="margin-top:12px"><button class="tv-btn" type="button" id="tap">Tap tempo <span class="tv-kbd">T</span></button><span class="tv-small">Space = start/stop · ↑↓ = tempo · click a dot to accent or mute it</span></div>
+      <div class="opts">
+        <label class="tv-field"><span class="tv-label">Beats per bar</span><select class="tv-select" id="sig"></select></label>
+        <label class="tv-field"><span class="tv-label">Subdivision</span><select class="tv-select" id="sub"><option value="1">None</option><option value="2">Eighths (2)</option><option value="3">Triplets (3)</option><option value="4">Sixteenths (4)</option></select></label>
+        <label class="tv-field"><span class="tv-label">Sound</span><select class="tv-select" id="snd"><option value="click">Click</option><option value="wood">Woodblock</option><option value="beep">Beep</option></select></label>
+        <label class="tv-field"><span class="tv-label">Volume</span><input type="range" id="vol" min="0" max="100" value="80"></label>
+      </div>
+      <details style="margin-top:16px"><summary style="cursor:pointer;font-weight:600">Speed trainer</summary>
+        <div class="opts"><label class="tv-check"><input type="checkbox" id="trOn"> Speed up automatically</label><label class="tv-field"><span class="tv-label">Add BPM</span><input class="tv-input" id="trAdd" type="number" value="5" min="1" max="20"></label><label class="tv-field"><span class="tv-label">Every … bars</span><input class="tv-input" id="trBars" type="number" value="4" min="1" max="64"></label><label class="tv-field"><span class="tv-label">Stop at BPM</span><input class="tv-input" id="trMax" type="number" value="160" min="30" max="300"></label></div>
+        <p class="tv-small">Practise a hard passage slowly; the metronome speeds up a little every few bars until your target.</p>
+      </details>
+    </section>
+    <section class="tv-card tv-card--pad" id="tun-tab" hidden>
+      <div class="note" id="tnote">–</div>
+      <div class="meter"><div class="mid"></div><div class="needle" id="needle"></div></div>
+      <div class="scale"><span>−50</span><span>−25</span><span>0</span><span>+25</span><span>+50</span></div>
+      <div class="info" id="info">Press start and play a note</div>
+      <div class="ctl center" style="margin-top:14px"><button class="tv-btn tv-btn--primary big" type="button" id="mic">🎤 Start tuner</button></div>
+      <div class="opts">
+        <label class="tv-field"><span class="tv-label">Instrument</span><select class="tv-select" id="inst"></select></label>
+        <label class="tv-field"><span class="tv-label">A4 =</span><select class="tv-select" id="a4"><option>440</option><option>441</option><option>442</option><option>443</option><option>432</option><option>415</option></select></label>
+      </div>
+      <div class="strings" id="strings"></div>
+      <p class="tv-small" style="text-align:center;margin-top:12px">Tap a string to hear its reference tone. The microphone audio stays on your device.</p>
+    </section>
+    <section class="tv-card tv-card--pad" id="ear-tab" hidden>
+      <div class="ctl"><div class="tv-segmented" id="eMode"><button type="button" data-m="int">Intervals</button><button type="button" data-m="chord">Chords</button></div><select class="tv-select" id="eLevel" aria-label="Difficulty"><option value="1">Easy</option><option value="2">Medium</option><option value="3">All</option></select><label class="tv-check" id="eDirWrap"><input type="checkbox" id="eHarm"> Play together</label><span class="tv-spacer"></span><span class="tv-small" id="eScore"></span></div>
+      <div class="ctl center" style="margin-top:20px"><button class="tv-btn tv-btn--primary big" type="button" id="eNew">▶ New question</button><button class="tv-btn" type="button" id="eAgain" disabled>↻ Hear again</button></div>
+      <div class="ans" id="eAns"></div>
+      <div class="fb" id="eFb"></div>
+      <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600">Your accuracy per answer</summary><div class="estats" id="eStats"></div></details>
+      <p class="tv-small" style="margin-top:12px">Tip: link intervals to songs you know. Perfect 4th = “Here comes the bride”, perfect 5th = Star Wars theme, major 6th = “My Bonnie”, octave = “Somewhere over the rainbow”.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

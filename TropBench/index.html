@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropBench · Test your reaction time and memory</title>
+  <meta name="description" content="Brain benchmark: reaction time, aim trainer, number memory, sequence memory, verbal memory, visual memory and the chimp test, with personal bests and history.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .tests { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
+    .test { text-align: left; background: var(--tv-surface); border: 1px solid var(--tv-line); border-radius: 18px; padding: 16px; cursor: pointer; color: var(--tv-text); font: inherit; display: flex; flex-direction: column; gap: 6px; transition: border-color .15s, transform .15s; }
+    .test:hover { border-color: var(--tv-accent); transform: translateY(-2px); }
+    .test .ic { font-size: 28px; }
+    .test h3 { margin: 0; font-size: 17px; }
+    .test p { margin: 0; font-size: 13.5px; color: var(--tv-text-2); line-height: 1.4; }
+    .test .best { margin-top: auto; padding-top: 8px; font: 700 14px var(--tv-mono); color: var(--tv-accent); }
+    .test .best span { color: var(--tv-text-3); font: 500 12px var(--tv-font); }
+    .head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+    .head h2 { margin: 0; font-size: 20px; }
+    .arena { min-height: min(62vh, 460px); border-radius: 18px; background: var(--tv-raised); border: 1px solid var(--tv-line); position: relative; overflow: hidden; display: grid; place-items: center; text-align: center; padding: 20px; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+    .arena h2 { font-size: clamp(26px, 5vw, 44px); margin: 0 0 6px; }
+    .arena p { margin: 4px 0; color: var(--tv-text-2); }
+    .arena .tv-btn { margin-top: 14px; }
+    .arena.wait { background: #c9374a; color: #fff; border-color: #c9374a; cursor: pointer; }
+    .arena.go { background: #22a35a; color: #fff; border-color: #22a35a; cursor: pointer; }
+    .arena.wait p, .arena.go p { color: #fff; }
+    .arena.ready { cursor: pointer; }
+    .target { position: absolute; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; background: radial-gradient(circle, #fff 0 18%, var(--tv-danger) 19% 42%, #fff 43% 60%, var(--tv-danger) 61%); box-shadow: 0 4px 14px rgba(0,0,0,.25); animation: pop .12s ease-out; cursor: crosshair; }
+    @keyframes pop { from { transform: scale(.3); } }
+    .hud { position: absolute; top: 12px; left: 16px; right: 16px; display: flex; justify-content: space-between; font: 700 15px var(--tv-mono); color: var(--tv-text-2); pointer-events: none; }
+    .digits { font: 800 clamp(30px, 7vw, 60px) var(--tv-mono); letter-spacing: 5px; overflow-wrap: anywhere; }
+    .sgrid { display: grid; gap: 10px; grid-template-columns: repeat(3, 1fr); width: min(330px, 80vw); aspect-ratio: 1; }
+    .sgrid button { border: 0; border-radius: 12px; background: color-mix(in srgb, var(--tv-text) 12%, transparent); cursor: pointer; transition: background .1s; }
+    .sgrid button.lit { background: #fff; box-shadow: 0 0 18px rgba(255,255,255,.6); }
+    .sgrid button.hit { background: var(--tv-accent); }
+    .sgrid button.bad { background: var(--tv-danger); }
+    .sgrid button.show { background: #fff; }
+    .vgrid { display: grid; gap: 6px; width: min(380px, 84vw); aspect-ratio: 1; }
+    .vgrid button { border: 0; border-radius: 8px; background: color-mix(in srgb, var(--tv-text) 12%, transparent); cursor: pointer; transition: transform .15s, background .15s; }
+    .vgrid button.show, .vgrid button.ok { background: #fff; }
+    .vgrid button.bad { background: color-mix(in srgb, var(--tv-text) 4%, transparent); transform: scale(.9); }
+    .chimp { position: relative; width: min(560px, 86vw); height: min(340px, 50vh); }
+    .chimp button { position: absolute; width: 11%; aspect-ratio: 1; border-radius: 12px; border: 2px solid color-mix(in srgb, var(--tv-text) 40%, transparent); background: transparent; color: var(--tv-text); font: 800 clamp(18px, 3vw, 26px) var(--tv-mono); cursor: pointer; }
+    .chimp.hide button { background: #fff; border-color: #fff; color: transparent; }
+    .word { font: 800 clamp(30px, 6vw, 48px) var(--tv-font); margin: 6px 0 16px; }
+    .lives { font-size: 20px; letter-spacing: 3px; }
+    .stats { margin-top: 16px; }
+    .hist { display: flex; gap: 4px; align-items: flex-end; height: 70px; margin-top: 12px; }
+    .hist i { flex: 1; background: var(--tv-accent); border-radius: 3px 3px 0 0; min-height: 3px; opacity: .85; }
+    .rank { font-size: 14px; color: var(--tv-text-2); margin-top: 8px; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropbench"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">⚡</span><span class="tv-eyebrow">Play</span></div>
+      <h1 class="tv-h1">Benchmark <span class="tv-accent">your brain.</span></h1>
+      <p class="tv-lead">Seven quick tests of reaction speed, aim and memory, like Human Benchmark but private: every score is saved on your device so you can watch yourself improve.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div id="home">
+      <div class="tests" id="tests"></div>
+      <p class="tv-small" style="margin-top:14px">Want a typing test too? That's in <a href="../TropType/">TropType</a>. Scores stay in this browser.</p>
+    </div>
+    <div id="run" hidden>
+      <div class="head"><button class="tv-btn" type="button" id="back">‹ All tests</button><h2 id="tName"></h2></div>
+      <div class="arena" id="arena"></div>
+      <section class="tv-card tv-card--pad stats">
+        <div class="tv-kpis" id="kpis"></div>
+        <div class="hist" id="hist" aria-hidden="true"></div>
+        <div class="tv-row" style="justify-content:space-between;margin-top:10px"><span class="tv-small" id="histLabel"></span><button class="tv-btn tv-btn--sm" type="button" id="reset">Reset scores</button></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

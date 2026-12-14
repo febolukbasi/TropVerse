@@ -63,6 +63,7 @@
     tropbreathe: "breathing breathe calm stress anxiety relax meditation box 478", tropjournal: "journal diary mood gratitude reflection mental health",
     troptype: "typing speed test wpm keyboard practice", tropgrade: "grades cijfers average gemiddelde school university exam score gpa",
     tropmath: "mental math maths arithmetic times tables multiplication practice", tropgeo: "geoguessr geography countries maps flags languages travel guide",
+    tropkana: "japanese hiragana katakana kana alphabet learn japan", tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropsudoku: "sudoku puzzle numbers logic game", troptrivia: "trivia quiz general knowledge questions pub quiz daily", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
     tropchess: "chess schaak tactics openings endgame puzzles guide", troptones: "mandarin chinese tones pinyin pronunciation listening",
     tropread: "speed reading read faster rsvp comprehension", tropmemo: "memory training brain games memorise memory palace",
     tropexam: "exam study planner schedule revision tentamen toets", tropbooks: "books reading list tracker goodreads goal",

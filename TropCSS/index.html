@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropCSS · Gradients, shadows and corners</title>
+  <meta name="description" content="Visual CSS generator: linear, radial and conic gradients, layered box shadows, border radius and blob shapes, glassmorphism and clamp() fluid typography.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .tabs { margin-bottom: 14px; }
+    .wrap { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: start; }
+    @media (max-width: 860px) { .wrap { grid-template-columns: 1fr; } }
+    .stage { min-height: 320px; border-radius: 18px; display: grid; place-items: center; padding: 30px; position: relative; overflow: hidden; border: 1px solid var(--tv-line); background-color: var(--tv-raised); }
+    .stage.checker { background-image: linear-gradient(45deg, rgba(128,128,128,.12) 25%, transparent 25%, transparent 75%, rgba(128,128,128,.12) 75%), linear-gradient(45deg, rgba(128,128,128,.12) 25%, transparent 25%, transparent 75%, rgba(128,128,128,.12) 75%); background-size: 22px 22px; background-position: 0 0, 11px 11px; }
+    .box { width: min(240px, 70%); aspect-ratio: 1.3; background: var(--tv-surface); }
+    .ctls { display: grid; gap: 12px; }
+    .rng { display: grid; grid-template-columns: 110px minmax(0, 1fr) 64px; gap: 10px; align-items: center; font-size: 14px; }
+    .rng input[type=range] { width: 100%; accent-color: var(--tv-accent); }
+    .rng output { font: 13px var(--tv-mono); text-align: right; color: var(--tv-text-2); }
+    pre.code { margin: 14px 0 0; padding: 14px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); font: 13px/1.55 var(--tv-mono); white-space: pre-wrap; overflow-wrap: anywhere; color: var(--tv-text); }
+    .stops { display: grid; gap: 6px; }
+    .stop { display: grid; grid-template-columns: 44px minmax(0, 1fr) 54px 30px; gap: 8px; align-items: center; }
+    .stop input[type=color] { width: 44px; height: 32px; border: 0; padding: 0; background: none; cursor: pointer; }
+    .bar { height: 24px; border-radius: 8px; border: 1px solid var(--tv-line); }
+    .layer { border: 1px solid var(--tv-line); border-radius: 12px; padding: 10px; display: grid; gap: 8px; }
+    .layer header { display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 14px; }
+    .presets { display: flex; flex-wrap: wrap; gap: 6px; }
+    .presets button { width: 38px; height: 38px; border-radius: 10px; border: 1px solid var(--tv-line); cursor: pointer; }
+    .glassbg { position: absolute; inset: 0; background: radial-gradient(circle at 20% 30%, #ff6b9d 0 18%, transparent 19%), radial-gradient(circle at 78% 70%, #4dabf7 0 22%, transparent 23%), radial-gradient(circle at 60% 20%, #ffd43b 0 12%, transparent 13%), linear-gradient(135deg, #6741d9, #1c7ed6); }
+    .glass { position: relative; width: min(280px, 80%); padding: 24px; color: #fff; font-weight: 600; }
+    .fluid { font-weight: 800; line-height: 1.1; text-align: center; word-break: break-word; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropcss"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">CSS</span><span class="tv-eyebrow">Design</span></div>
+      <h1 class="tv-h1">CSS, made <span class="tv-accent">visually.</span></h1>
+      <p class="tv-lead">Build gradients, layered box shadows, rounded corners and blobs, frosted glass and fluid font sizes with sliders and a live preview, then copy clean CSS.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="grad">Gradient</button><button type="button" data-v="shadow">Box shadow</button><button type="button" data-v="radius">Corners &amp; blobs</button><button type="button" data-v="glass">Glass</button><button type="button" data-v="clamp">Fluid type</button></div>
+    <div class="wrap">
+      <div><div class="stage" id="stage"></div><pre class="code" id="code"></pre><div class="tv-row" style="margin-top:8px"><button class="tv-btn tv-btn--primary" type="button" id="copy">Copy CSS</button><button class="tv-btn" type="button" id="random">🎲 Random</button><button class="tv-btn" type="button" id="resetT">Reset</button></div></div>
+      <section class="tv-card tv-card--pad ctls" id="ctls"></section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

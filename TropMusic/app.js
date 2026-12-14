@@ -1,0 +1,279 @@
+/* TropMusic — Piano, metronome, tuner and ear training. Data stays in this browser (localStorage "tropmusic.v1"). */
+(() => {
+  "use strict";
+  const TV = window.TropVerse;
+  const $ = (id) => document.getElementById(id);
+  const esc = TV.esc;
+  const KEY = "tropmusic.v1";
+  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  const parseDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+
+  let state = TV.load(KEY, null) || {};
+  state = { tab: "piano", root: 0, kind: "Major scale", oct: 4, sound: "piano", labels: true, bpm: 100, sig: 4, sub: 1, snd: "click", vol: 80, acc: [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], inst: "guitar", a4: 440, eMode: "int", eLevel: 1, eHarm: false, eStats: {}, ...state };
+  const save = () => TV.save(KEY, state);
+  let actx = null;
+  const ac = () => { if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)(); if (actx.state === "suspended") actx.resume(); return actx; };
+  const NAMES = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"];
+  const FLATS = { "C♯": "D♭", "D♯": "E♭", "F♯": "G♭", "G♯": "A♭", "A♯": "B♭" };
+  const freq = (midi) => (state.a4 || 440) * Math.pow(2, (midi - 69) / 12);
+  /* ---------- shared synth ---------- */
+  function voice(midi, sound) {
+    const c = ac(), t = c.currentTime, g = c.createGain(); g.connect(c.destination);
+    const types = sound === "organ" ? ["sine", "sine"] : sound === "square" ? ["square"] : ["triangle", "sine"];
+    const oscs = types.map((tp, k) => { const o = c.createOscillator(); o.type = tp; o.frequency.value = freq(midi) * (k ? 2 : 1); const og = c.createGain(); og.gain.value = k ? 0.25 : 1; o.connect(og).connect(g); o.start(t); return o; });
+    const peak = sound === "square" ? 0.08 : 0.22;
+    g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(peak, t + 0.01);
+    if (sound === "piano") g.gain.exponentialRampToValueAtTime(peak * 0.3, t + 0.6);
+    return { g, oscs, sound };
+  }
+  function stopVoice(v) { if (!v) return; const t = actx.currentTime; v.g.gain.cancelScheduledValues(t); v.g.gain.setValueAtTime(Math.max(0.0001, v.g.gain.value), t); v.g.gain.exponentialRampToValueAtTime(0.0001, t + (v.sound === "piano" ? 0.8 : 0.15)); v.oscs.forEach((o) => o.stop(t + 1)); }
+  function tone(midi, ms, sound = "piano") { const v = voice(midi, sound); setTimeout(() => stopVoice(v), ms); }
+  /* ---------- piano ---------- */
+  const KINDS = { "Major scale": [0, 2, 4, 5, 7, 9, 11, 12], "Natural minor scale": [0, 2, 3, 5, 7, 8, 10, 12], "Harmonic minor": [0, 2, 3, 5, 7, 8, 11, 12], "Major pentatonic": [0, 2, 4, 7, 9, 12], "Minor pentatonic": [0, 3, 5, 7, 10, 12], "Blues scale": [0, 3, 5, 6, 7, 10, 12], "Dorian mode": [0, 2, 3, 5, 7, 9, 10, 12], "Mixolydian mode": [0, 2, 4, 5, 7, 9, 10, 12], "Chromatic": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], "Major chord": [0, 4, 7], "Minor chord": [0, 3, 7], "7th chord": [0, 4, 7, 10], "Major 7th chord": [0, 4, 7, 11], "Minor 7th chord": [0, 3, 7, 10], "Diminished chord": [0, 3, 6], "Augmented chord": [0, 4, 8], "Sus4 chord": [0, 5, 7], "Sus2 chord": [0, 2, 7] };
+  const KEYMAP = { a: 0, w: 1, s: 2, e: 3, d: 4, f: 5, t: 6, g: 7, y: 8, h: 9, u: 10, j: 11, k: 12, o: 13, l: 14, p: 15, ";": 16 };
+  const N = 25;
+  const midiOf = (i) => 12 * (state.oct + 1) + i;
+  const active = {};
+  let recording = null, recorded = TV.load(KEY + ".rec", null);
+  function note(i, on) {
+    const el = $("piano").querySelector(`[data-i="${i}"]`);
+    if (on) {
+      if (active[i]) stopVoice(active[i]);
+      active[i] = voice(midiOf(i), state.sound);
+      if (el) el.classList.add("on");
+      if (recording) recording.ev.push([performance.now() - recording.t0, midiOf(i), 1]);
+    } else {
+      stopVoice(active[i]); delete active[i];
+      if (el) el.classList.remove("on");
+      if (recording) recording.ev.push([performance.now() - recording.t0, midiOf(i), 0]);
+    }
+  }
+  function draw() {
+    const whites = [];
+    for (let i = 0; i < N; i++) if (![1, 3, 6, 8, 10].includes(i % 12)) whites.push(i);
+    const w = 100 / whites.length;
+    const keyFor = Object.fromEntries(Object.entries(KEYMAP).map(([k, v]) => [v, k]));
+    let h = "";
+    whites.forEach((i, k) => { h += `<div class="wk" data-i="${i}" style="left:${k * w}%;width:${w}%">${keyFor[i] ? `<kbd>${keyFor[i].toUpperCase()}</kbd>` : ""}<span>${state.labels ? NAMES[i % 12] + (i % 12 === 0 ? state.oct + Math.floor(i / 12) : "") : ""}</span></div>`; });
+    for (let i = 0; i < N; i++) if ([1, 3, 6, 8, 10].includes(i % 12)) { const lw = whites.indexOf(i - 1); h += `<div class="bk" data-i="${i}" style="left:${(lw + 1) * w - w * 0.3}%;width:${w * 0.6}%">${keyFor[i] ? `<kbd>${keyFor[i].toUpperCase()}</kbd>` : ""}<span>${state.labels ? NAMES[i % 12] : ""}</span></div>`; }
+    $("piano").innerHTML = h;
+    highlight();
+  }
+  function highlight() {
+    const iv = KINDS[state.kind] || KINDS["Major scale"];
+    const set = new Set(iv.map((x) => state.root + x));
+    $("piano").querySelectorAll("[data-i]").forEach((el) => { const i = +el.dataset.i; el.classList.toggle("hl", set.has(i)); el.classList.toggle("root", i === state.root || i === state.root + 12); });
+    const useFlats = [5, 10, 3, 8, 1].includes(state.root) || (/minor/i.test(state.kind) && [2, 7, 0, 5].includes(state.root));
+    $("notes").textContent = iv.map((x) => { const n = NAMES[(state.root + x) % 12]; return useFlats && FLATS[n] ? FLATS[n] : n; }).join("  ");
+  }
+  let down = false, last = null;
+  const keyAt = (x, y) => { const el = document.elementFromPoint(x, y); return el && el.closest("[data-i]") && $("piano").contains(el) ? +el.closest("[data-i]").dataset.i : null; };
+  $("piano").addEventListener("pointerdown", (e) => { down = true; $("piano").setPointerCapture(e.pointerId); const i = keyAt(e.clientX, e.clientY); if (i != null) { note(i, true); last = i; } });
+  $("piano").addEventListener("pointermove", (e) => { if (!down) return; const i = keyAt(e.clientX, e.clientY); if (i !== last) { if (last != null) note(last, false); if (i != null) note(i, true); last = i; } });
+  const up = () => { if (down && last != null) note(last, false); down = false; last = null; };
+  $("piano").addEventListener("pointerup", up); $("piano").addEventListener("pointercancel", up);
+  $("playIt").addEventListener("click", () => {
+    const iv = KINDS[state.kind], chord = /chord/i.test(state.kind);
+    iv.forEach((x, k) => { const i = state.root + x; setTimeout(() => note(i, true), chord ? 0 : k * 320); setTimeout(() => note(i, false), chord ? 1400 : k * 320 + 300); });
+    if (chord) setTimeout(() => iv.forEach((x, k) => { setTimeout(() => note(state.root + x, true), 300 + k * 260); setTimeout(() => note(state.root + x, false), 300 + k * 260 + 240); }), 1500);
+  });
+  function recUI() { $("rec").classList.toggle("on", !!recording); $("rec").textContent = recording ? "■ Stop recording" : "● Record"; $("playRec").disabled = !recorded || !recorded.length; $("recInfo").textContent = recording ? "Recording… play something" : recorded && recorded.length ? `${recorded.filter((x) => x[2]).length} notes, ${(recorded[recorded.length - 1][0] / 1000).toFixed(1)} s` : ""; }
+  $("rec").addEventListener("click", () => {
+    if (recording) { recorded = recording.ev; recording = null; if (recorded.length) { const t0 = recorded[0][0]; recorded = recorded.map(([t, m, o]) => [t - t0, m, o]); } TV.save(KEY + ".rec", recorded); TV.log("tropmusic", "Recorded a melody", `${recorded.filter((x) => x[2]).length} notes`); }
+    else recording = { t0: performance.now(), ev: [] };
+    recUI();
+  });
+  $("playRec").addEventListener("click", () => {
+    if (!recorded) return;
+    const live = {};
+    recorded.forEach(([t, m, on]) => setTimeout(() => { const i = m - 12 * (state.oct + 1); const el = $("piano").querySelector(`[data-i="${i}"]`); if (on) { stopVoice(live[m]); live[m] = voice(m, state.sound); el?.classList.add("on"); } else { stopVoice(live[m]); delete live[m]; el?.classList.remove("on"); } }, t));
+  });
+  $("root").innerHTML = NAMES.map((n, i) => `<option value="${i}">${n}${FLATS[n] ? " / " + FLATS[n] : ""}</option>`).join("");
+  $("kind").innerHTML = Object.keys(KINDS).map((k) => `<option>${k}</option>`).join("");
+  $("root").addEventListener("change", () => { state.root = +$("root").value; save(); highlight(); });
+  $("kind").addEventListener("change", () => { state.kind = $("kind").value; save(); highlight(); });
+  $("oct").addEventListener("change", () => { state.oct = +$("oct").value; save(); draw(); });
+  $("sound").addEventListener("change", () => { state.sound = $("sound").value; save(); });
+  $("labels").addEventListener("change", (e) => { state.labels = e.target.checked; save(); draw(); });
+  /* ---------- metronome ---------- */
+  const TNAMES = [[20, "Grave"], [40, "Largo"], [60, "Adagio"], [76, "Andante"], [108, "Moderato"], [120, "Allegro"], [168, "Presto"], [200, "Prestissimo"]];
+  function setBpm(v) { state.bpm = Math.max(20, Math.min(300, Math.round(v))); $("bpm").textContent = state.bpm; $("bpmR").value = state.bpm; let nm = "Grave"; for (const [b, n] of TNAMES) if (state.bpm >= b) nm = n; $("tempoName").textContent = nm; save(); }
+  function drawBeats() { $("beats").innerHTML = Array.from({ length: state.sig }, (_, i) => `<button type="button" class="beat ${state.acc[i] === 2 ? "acc" : state.acc[i] === 0 ? "mute" : ""}" data-b="${i}" title="Click: normal → accent → mute">${i + 1}</button>`).join(""); }
+  $("sig").innerHTML = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12].map((n) => `<option value="${n}">${n}</option>`).join("");
+  $("beats").addEventListener("click", (e) => { const b = e.target.closest("[data-b]"); if (!b) return; const i = +b.dataset.b; state.acc[i] = state.acc[i] === 1 ? 2 : state.acc[i] === 2 ? 0 : 1; save(); drawBeats(); });
+  function click(time, level) {
+    const c = ac(); const v = (state.vol / 100) * (level === 2 ? 1 : level === 1 ? 0.6 : 0.3);
+    if (v <= 0) return;
+    const g = c.createGain(); g.connect(c.destination);
+    const o = c.createOscillator();
+    o.frequency.value = { click: [1800, 1200, 900], wood: [1000, 800, 650], beep: [1320, 880, 660] }[state.snd][level === 2 ? 0 : level === 1 ? 1 : 2];
+    o.type = state.snd === "beep" ? "sine" : state.snd === "wood" ? "triangle" : "square";
+    const len = state.snd === "beep" ? 0.08 : 0.03;
+    g.gain.setValueAtTime(v * (state.snd === "click" ? 0.35 : 0.8), time); g.gain.exponentialRampToValueAtTime(0.0001, time + len);
+    o.connect(g); o.start(time); o.stop(time + len + 0.01);
+  }
+  let playing = false, nextT = 0, beatIdx = 0, subIdx = 0, timer = null, bars = 0;
+  const queue = [];
+  function schedule() {
+    const c = ac();
+    while (nextT < c.currentTime + 0.12) {
+      if (subIdx === 0) { if (state.acc[beatIdx] !== 0) click(nextT, state.acc[beatIdx] ?? 1); queue.push({ t: nextT, b: beatIdx }); }
+      else click(nextT, -1);
+      nextT += 60 / state.bpm / state.sub;
+      subIdx++;
+      if (subIdx >= state.sub) { subIdx = 0; beatIdx++; if (beatIdx >= state.sig) { beatIdx = 0; bars++; trainer(); } }
+    }
+  }
+  function trainer() {
+    if (!$("trOn").checked) return;
+    const every = Math.max(1, +$("trBars").value || 4), add = +$("trAdd").value || 5, max = +$("trMax").value || 160;
+    if (bars % every === 0 && state.bpm < max) { setBpm(Math.min(max, state.bpm + add)); TV.toast(`${state.bpm} BPM`); }
+  }
+  function frame() {
+    if (!playing) return;
+    const c = ac();
+    while (queue.length && queue[0].t <= c.currentTime) { const q = queue.shift(); $("beats").querySelectorAll(".beat").forEach((el, i) => el.classList.toggle("on", i === q.b)); }
+    requestAnimationFrame(frame);
+  }
+  function start() { const c = ac(); playing = true; beatIdx = 0; subIdx = 0; bars = 0; queue.length = 0; nextT = c.currentTime + 0.06; timer = setInterval(schedule, 25); schedule(); frame(); $("play").textContent = "■ Stop"; TV.log("tropmusic", "Metronome", `${state.bpm} BPM`); }
+  function stop() { playing = false; clearInterval(timer); $("play").textContent = "▶ Start"; $("beats").querySelectorAll(".beat").forEach((el) => el.classList.remove("on")); }
+  $("play").addEventListener("click", () => (playing ? stop() : start()));
+  $("bpmR").addEventListener("input", () => setBpm(+$("bpmR").value));
+  document.querySelectorAll("[data-d]").forEach((b) => b.addEventListener("click", () => setBpm(state.bpm + +b.dataset.d)));
+  let taps = [];
+  function tap() { const t = performance.now(); taps = taps.filter((x) => t - x < 2500); taps.push(t); if (taps.length >= 2) setBpm(60000 / ((taps[taps.length - 1] - taps[0]) / (taps.length - 1))); }
+  $("tap").addEventListener("click", tap);
+  $("sig").addEventListener("change", () => { state.sig = +$("sig").value; save(); drawBeats(); });
+  $("sub").addEventListener("change", () => { state.sub = +$("sub").value; save(); });
+  $("snd").addEventListener("change", () => { state.snd = $("snd").value; save(); click(ac().currentTime + 0.02, 2); });
+  $("vol").addEventListener("input", () => { state.vol = +$("vol").value; save(); });
+  /* ---------- keyboard (depends on the open tab) ---------- */
+  document.addEventListener("keydown", (e) => {
+    if (e.target.closest("input,select,textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
+    const k = e.key.toLowerCase();
+    if (state.tab === "piano") {
+      if (e.repeat) return;
+      if (k === "z" || k === "x") { state.oct = Math.max(2, Math.min(6, state.oct + (k === "x" ? 1 : -1))); $("oct").value = state.oct; save(); draw(); return; }
+      if (k in KEYMAP) { e.preventDefault(); note(KEYMAP[k], true); }
+    } else if (state.tab === "met") {
+      if (e.code === "Space") { e.preventDefault(); playing ? stop() : start(); }
+      else if (k === "t") tap();
+      else if (e.key === "ArrowUp" || e.key === "ArrowRight") { e.preventDefault(); setBpm(state.bpm + (e.shiftKey ? 5 : 1)); }
+      else if (e.key === "ArrowDown" || e.key === "ArrowLeft") { e.preventDefault(); setBpm(state.bpm - (e.shiftKey ? 5 : 1)); }
+    } else if (state.tab === "ear") {
+      if (e.code === "Space" || e.key === "Enter") { if (e.target.closest("button")) return; e.preventDefault(); answered || !cur ? newQ() : playQ(); }
+    }
+  });
+  document.addEventListener("keyup", (e) => { const k = e.key.toLowerCase(); if (k in KEYMAP && active[KEYMAP[k]]) note(KEYMAP[k], false); });
+  /* ---------- tuner ---------- */
+  const INST = { chromatic: ["Chromatic (any note)", []], guitar: ["Guitar (standard)", ["E2", "A2", "D3", "G3", "B3", "E4"]], dropd: ["Guitar (drop D)", ["D2", "A2", "D3", "G3", "B3", "E4"]], bass: ["Bass (4 string)", ["E1", "A1", "D2", "G2"]], uke: ["Ukulele", ["G4", "C4", "E4", "A4"]], violin: ["Violin", ["G3", "D4", "A4", "E5"]], cello: ["Cello", ["C2", "G2", "D3", "A3"]] };
+  const midiName = (n) => { const m = n.match(/^([A-G])(♯?)(\d)$/); return 12 * (+m[3] + 1) + NAMES.indexOf(m[1] + m[2]); };
+  $("inst").innerHTML = Object.entries(INST).map(([k, v]) => `<option value="${k}">${v[0]}</option>`).join("");
+  function drawStrings() { $("strings").innerHTML = INST[state.inst][1].map((n) => `<button class="tv-chip" type="button" data-n="${n}">${n.replace(/\d/, "")}<sub>${n.slice(-1)}</sub></button>`).join(""); }
+  $("strings").addEventListener("click", (e) => { const b = e.target.closest("[data-n]"); if (b) tone(midiName(b.dataset.n), 1800, "organ"); });
+  $("inst").addEventListener("change", () => { state.inst = $("inst").value; save(); drawStrings(); });
+  $("a4").addEventListener("change", () => { state.a4 = +$("a4").value; save(); });
+  // autocorrelation pitch detection (about 40 Hz – 1.5 kHz)
+  function detect(buf, rate) {
+    const n = buf.length; let rms = 0;
+    for (let i = 0; i < n; i++) rms += buf[i] * buf[i];
+    if (Math.sqrt(rms / n) < 0.01) return -1;
+    const minLag = Math.floor(rate / 1500), maxLag = Math.floor(rate / 38);
+    const c = new Float32Array(maxLag + 2);
+    for (let lag = minLag; lag <= maxLag + 1; lag++) { let s = 0; for (let i = 0; i < n - lag; i++) s += buf[i] * buf[i + lag]; c[lag] = s; }
+    let best = -1;
+    const thresh = Math.max(...c.slice(minLag)) * 0.9;
+    for (let lag = minLag + 1; lag <= maxLag; lag++) if (c[lag] > c[lag - 1] && c[lag] >= c[lag + 1] && c[lag] >= thresh) { best = lag; break; }
+    if (best < 0) return -1;
+    const a = c[best - 1], b = c[best], d = c[best + 1];
+    return rate / (best + ((a - d) / (2 * (a - 2 * b + d)) || 0));
+  }
+  let stream = null, raf = 0, smooth = [];
+  async function micStart() {
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } }); }
+    catch (e) { $("info").textContent = "Microphone blocked. Allow it in your browser's site settings."; return; }
+    const c = ac(), src = c.createMediaStreamSource(stream), an = c.createAnalyser();
+    an.fftSize = 4096; src.connect(an);
+    const buf = new Float32Array(an.fftSize);
+    $("mic").textContent = "■ Stop tuner";
+    const loop = () => {
+      an.getFloatTimeDomainData(buf);
+      const f = detect(buf, c.sampleRate);
+      if (f > 0) {
+        smooth.push(f); if (smooth.length > 5) smooth.shift();
+        const fs = [...smooth].sort((x, y) => x - y)[Math.floor(smooth.length / 2)];
+        const midi = 69 + 12 * Math.log2(fs / state.a4);
+        const strs = INST[state.inst][1];
+        const target = strs.length ? strs.map(midiName).reduce((p, q) => (Math.abs(q - midi) < Math.abs(p - midi) ? q : p)) : Math.round(midi);
+        const cents = Math.round((midi - target) * 100);
+        $("tnote").innerHTML = `${NAMES[((target % 12) + 12) % 12]}<sub>${Math.floor(target / 12) - 1}</sub>`;
+        $("needle").style.left = 50 + Math.max(-50, Math.min(50, cents)) + "%";
+        $("needle").classList.toggle("ok", Math.abs(cents) <= 5);
+        $("info").textContent = `${fs.toFixed(1)} Hz · ${cents > 0 ? "+" : ""}${cents} cents ${Math.abs(cents) <= 5 ? "✓ in tune" : cents < 0 ? "↑ tune up" : "↓ tune down"}`;
+        $("strings").querySelectorAll("[data-n]").forEach((b) => b.classList.toggle("hit", midiName(b.dataset.n) === target && Math.abs(cents) <= 5));
+      }
+      raf = requestAnimationFrame(loop);
+    };
+    loop();
+  }
+  function micStop() { cancelAnimationFrame(raf); stream?.getTracks().forEach((t) => t.stop()); stream = null; smooth = []; $("mic").textContent = "🎤 Start tuner"; }
+  $("mic").addEventListener("click", () => (stream ? micStop() : micStart()));
+  /* ---------- ear training ---------- */
+  const INTERVALS = [["Minor 2nd", 1, 3], ["Major 2nd", 2, 2], ["Minor 3rd", 3, 2], ["Major 3rd", 4, 1], ["Perfect 4th", 5, 1], ["Tritone", 6, 3], ["Perfect 5th", 7, 1], ["Minor 6th", 8, 3], ["Major 6th", 9, 2], ["Minor 7th", 10, 3], ["Major 7th", 11, 3], ["Octave", 12, 1]];
+  const CHORDS = [["Major", [0, 4, 7], 1], ["Minor", [0, 3, 7], 1], ["Diminished", [0, 3, 6], 2], ["Augmented", [0, 4, 8], 2], ["Dominant 7th", [0, 4, 7, 10], 3], ["Major 7th", [0, 4, 7, 11], 3], ["Minor 7th", [0, 3, 7, 10], 3], ["Sus4", [0, 5, 7], 3]];
+  let cur = null, answered = false, sess = { r: 0, n: 0 };
+  const pool = () => (state.eMode === "int" ? INTERVALS.filter((x) => x[2] <= state.eLevel).map((x) => ({ name: x[0], semis: [0, x[1]] })) : CHORDS.filter((x) => x[2] <= state.eLevel).map((x) => ({ name: x[0], semis: x[1] })));
+  function drawEar() {
+    $("eMode").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.m === state.eMode));
+    $("eLevel").value = state.eLevel; $("eHarm").checked = state.eHarm;
+    $("eDirWrap").hidden = state.eMode !== "int";
+    $("eAns").innerHTML = pool().map((p) => `<button class="tv-btn" type="button" data-a="${esc(p.name)}" ${cur ? "" : "disabled"}>${esc(p.name)}</button>`).join("");
+    $("eScore").textContent = sess.n ? `${sess.r}/${sess.n} this session` : "";
+    const st = state.eStats[state.eMode] || {};
+    $("eStats").innerHTML = pool().map((p) => { const s = st[p.name]; return `<div><span>${esc(p.name)}</span><b>${s ? Math.round((s[0] / s[1]) * 100) + "%" : "–"}</b></div>`; }).join("");
+  }
+  function playQ() {
+    if (!cur) return;
+    const harm = state.eMode === "chord" || state.eHarm;
+    cur.semis.forEach((s, k) => setTimeout(() => tone(cur.base + s, harm ? 1500 : 700), harm ? 0 : k * 750));
+  }
+  function newQ() {
+    const p = pool(), pick = p[Math.floor(Math.random() * p.length)];
+    cur = { ...pick, base: 55 + Math.floor(Math.random() * 13) };
+    answered = false; $("eFb").textContent = ""; $("eAgain").disabled = false;
+    drawEar(); playQ();
+  }
+  $("eNew").addEventListener("click", newQ);
+  $("eAgain").addEventListener("click", playQ);
+  $("eAns").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-a]"); if (!b || !cur || answered) return;
+    answered = true;
+    const ok = b.dataset.a === cur.name;
+    const st = (state.eStats[state.eMode] = state.eStats[state.eMode] || {});
+    const s = (st[cur.name] = st[cur.name] || [0, 0]); s[1]++; if (ok) s[0]++;
+    sess.n++; if (ok) sess.r++;
+    save(); drawEar();
+    $("eAns").querySelectorAll("[data-a]").forEach((x) => { if (x.dataset.a === cur.name) x.classList.add("right"); else if (x === b || x.dataset.a === b.dataset.a) x.classList.add("wrong"); });
+    $("eFb").innerHTML = ok ? `<span style="color:var(--tv-ok)">✓ Right!</span> Press Space for the next one.` : `<span style="color:var(--tv-danger)">✗ It was ${esc(cur.name)}.</span> Listen again with ↻.`;
+    if (sess.n % 10 === 0) TV.log("tropmusic", "Ear training", `${sess.r}/${sess.n}`);
+  });
+  $("eMode").addEventListener("click", (e) => { const b = e.target.closest("[data-m]"); if (b) { state.eMode = b.dataset.m; cur = null; $("eAgain").disabled = true; $("eFb").textContent = ""; save(); drawEar(); } });
+  $("eLevel").addEventListener("change", () => { state.eLevel = +$("eLevel").value; cur = null; $("eAgain").disabled = true; save(); drawEar(); });
+  $("eHarm").addEventListener("change", () => { state.eHarm = $("eHarm").checked; save(); });
+  /* ---------- tabs ---------- */
+  function tab(t) {
+    state.tab = t; save();
+    $("tabs").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === t));
+    ["piano", "met", "tun", "ear"].forEach((k) => ($(k + "-tab").hidden = k !== t));
+    if (t !== "tun" && stream) micStop();
+    Object.keys(active).forEach((i) => note(+i, false));
+  }
+  $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) tab(b.dataset.v); });
+  $("root").value = state.root; $("kind").value = state.kind; $("oct").value = state.oct; $("sound").value = state.sound; $("labels").checked = state.labels;
+  $("sig").value = state.sig; $("sub").value = state.sub; $("snd").value = state.snd; $("vol").value = state.vol; $("inst").value = state.inst; $("a4").value = state.a4;
+  window.TropMusic = { KINDS, detect, setBpm, pool, cur: () => cur };
+  draw(); recUI(); setBpm(state.bpm); drawBeats(); drawStrings(); drawEar();
+  tab(["piano", "met", "tun", "ear"].includes(state.tab) ? state.tab : "piano");
+})();
