@@ -1338,3 +1338,20 @@ main:focus { outline: none; }
 input[type="checkbox"], input[type="radio"] { min-width: 18px; min-height: 18px; }
 
 .tv-sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* ---- connect: send menu and search results ---- */
+.tv-sendmenu { position: absolute; z-index: 950; min-width: 260px; max-width: min(340px, calc(100vw - 16px)); padding: 6px; border-radius: 14px; background: var(--tv-surface); border: 1px solid var(--tv-line-strong, var(--tv-line)); box-shadow: 0 14px 40px rgba(0,0,0,.3); display: grid; gap: 2px; }
+.tv-sendmenu__head { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--tv-text-3); padding: 6px 10px 4px; }
+.tv-sendmenu button { display: flex; gap: 10px; align-items: center; text-align: left; padding: 8px 10px; border: 0; border-radius: 10px; background: none; color: var(--tv-text); font: inherit; cursor: pointer; }
+.tv-sendmenu button:hover, .tv-sendmenu button:focus-visible { background: var(--tv-raised); }
+.tv-sendmenu button b { display: block; font-size: 14px; }
+.tv-sendmenu button small { display: block; font-size: 12px; color: var(--tv-text-3); }
+.tv-switcher__dot { flex: none; width: 28px; height: 28px; border-radius: 8px; display: inline-grid; place-items: center; font: 800 11px var(--tv-font); color: #10131a; }
+.tv-switcher__stuff { display: grid; gap: 2px; margin-top: 10px; }
+.tv-switcher__label { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--tv-text-3); padding: 0 4px 4px; }
+.tv-switcher__hit { display: flex; gap: 10px; align-items: center; padding: 7px 8px; border-radius: 10px; color: var(--tv-text); text-decoration: none; min-width: 0; }
+.tv-switcher__hit:hover, .tv-switcher__hit:focus-visible { background: var(--tv-raised); }
+.tv-switcher__hittext { min-width: 0; }
+.tv-switcher__hittext b { display: block; font-size: 14px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tv-switcher__hittext small { display: block; font-size: 12px; color: var(--tv-text-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tv-send-btn { white-space: nowrap; }

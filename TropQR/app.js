@@ -164,6 +164,14 @@
 
   form.addEventListener("input", draw);
   form.addEventListener("change", draw);
+  // text or links sent from another tool become a QR code straight away
+  TV.receive("tropqr", (m) => {
+    const t = String(m.url || m.text || (m.items || []).join("\n")).trim();
+    if (!t) return false;
+    const isUrl = /^https?:\/\/\S+$/i.test(t);
+    form.elements[isUrl ? "url" : "text"].value = t.slice(0, isUrl ? 2000 : 1200);
+    $("types").querySelector(`[data-type="${isUrl ? "url" : "text"}"]`).click();
+  });
   ["fg", "bg", "style", "ecl"].forEach((id) => $(id).addEventListener("input", draw));
   showFields();
   draw();

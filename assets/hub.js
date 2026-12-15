@@ -224,6 +224,67 @@
   }
   $("clearAct").addEventListener("click", () => { if (confirm("Clear your recent activity?")) { TV.clearActivity(); renderFeed(); $("recentWrap").hidden = true; } });
   renderFeed();
+  /* ---- Today: one glance across your tools ---- */
+  function renderToday() {
+    const J = (k) => { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; } };
+    const dk = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const now = new Date(), todayKey = dk(now), wd = (now.getDay() + 6) % 7, ym = todayKey.slice(0, 7);
+    const eod = new Date(now); eod.setHours(23, 59, 59, 999);
+    const tiles = [];
+    const tile = (id, big, small, extra) => { const s = TV.find(id); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${esc(s.icon)}</span>${esc(s.name)}</span><b>${big}</b><small>${small}</small></a>`); };
+    const esc2 = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    // flashcards due
+    const cards = J("tropcards.v1");
+    if (cards && cards.decks && cards.decks.some((d) => d.cards && d.cards.length)) {
+      const due = cards.decks.reduce((a, d) => a + (d.cards || []).filter((c) => c.s === "learn" || (c.s === "review" && c.due <= eod.getTime())).length, 0);
+      const fresh = cards.decks.reduce((a, d) => a + Math.min((d.cards || []).filter((c) => c.s === "new").length, d.newPerDay || 15), 0);
+      tile("tropcards", due ? `${due} to review` : fresh ? `${fresh} new cards` : "All done ✓", due ? `plus up to ${fresh} new` : fresh ? "nothing to review today" : "come back tomorrow");
+    }
+    // today's workout
+    const gym = J("tropgym.v1");
+    if (gym && gym.plan && gym.plan.days) {
+      const d = gym.plan.days.find((x) => x.wd === wd);
+      const doneToday = (gym.workouts || []).some((w) => w.date === todayKey && w.items.some((i) => i.sets.some((x) => x.done)));
+      tile("tropgym", doneToday ? "Trained ✓" : d ? esc2(d.title) : "Rest day", d ? `${d.exs.length} exercises · ~${d.est} min` : "walk, stretch or do some cardio");
+    }
+    // shopping
+    const shop = J("tropshop.v1");
+    if (shop && shop.lists) {
+      const l = shop.lists.find((x) => x.id === shop.cur) || shop.lists[0];
+      const open = l ? l.items.filter((i) => !i.done) : [];
+      if (open.length) tile("tropshop", `${open.length} to buy`, esc2(open.slice(0, 3).map((i) => i.name).join(", ") + (open.length > 3 ? "…" : "")));
+    }
+    // budget this month
+    const bud = J("tropbudget.v1");
+    if (bud && bud.tx && bud.tx.some((t) => (t.date || "").startsWith(ym))) {
+      const m = bud.tx.filter((t) => (t.date || "").startsWith(ym));
+      const out = m.filter((t) => t.kind !== "in").reduce((a, t) => a + t.amount, 0), inc = m.filter((t) => t.kind === "in").reduce((a, t) => a + t.amount, 0);
+      const fmt = (v) => { try { return new Intl.NumberFormat(undefined, { style: "currency", currency: bud.currency || "EUR", maximumFractionDigits: 0 }).format(v); } catch (e) { return Math.round(v); } };
+      tile("tropbudget", `${fmt(out)} spent`, inc ? `${fmt(inc - out)} left of ${fmt(inc)} this month` : "this month");
+    }
+    // savings goal
+    const sv = J("tropsave.v1");
+    if (sv && sv.goals && sv.goals.length) {
+      const g = sv.goals.map((x) => ({ x, s: (x.log || []).reduce((a, l) => a + l.amount, 0) })).filter((o) => o.s < o.x.target)[0];
+      if (g) tile("tropsave", `${Math.round((g.s / g.x.target) * 100)}%`, `${esc2(g.x.emoji || "")} ${esc2(g.x.name)}`);
+    }
+    // daily sudoku
+    const sd = J("tropsudoku.v1");
+    if (sd) tile("tropsudoku", sd.dailyLog && sd.dailyLog[todayKey] ? "Daily done ✓" : "Daily puzzle", sd.dailyLog && sd.dailyLog[todayKey] ? "see you tomorrow" : "same puzzle for everyone today");
+    // open checklist items in notes
+    const notes = J("tropnotes.v1");
+    if (notes && notes.notes && notes.notes.length) {
+      const open = notes.notes.reduce((a, n) => a + (String(n.text).match(/^\s*[-*] \[ \]\s*\S/gm) || []).length, 0);
+      const last = notes.notes.slice().sort((a, b) => b.updated - a.updated)[0];
+      const title = (String(last.text).split("\n").find((l) => l.trim()) || "Untitled").replace(/^#+\s*/, "").slice(0, 40);
+      tile("tropnotes", open ? `${open} open to-dos` : esc2(title), open ? "in your notes" : "last edited note", `#note=${last.id}`);
+    }
+    $("todayWrap").hidden = !tiles.length;
+    $("today").innerHTML = tiles.join("");
+    $("todayTitle").textContent = `Today · ${now.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" })}`;
+  }
+  renderToday();
+  window.addEventListener("pageshow", renderToday);
   /* ---- backup, restore, install ---- */
   const kb = (n) => (n > 1048576 ? (n / 1048576).toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB");
   const showUsed = () => { $("used").textContent = `${kb(TV.storageUsed())} used in this browser`; };

@@ -38,6 +38,10 @@
   </header>
 
   <main class="tv-container hub-main">
+    <section id="todayWrap" hidden>
+      <h2 class="hub-h2" id="todayTitle">Today</h2>
+      <div class="hub-today" id="today"></div>
+    </section>
     <section id="recentWrap" hidden>
       <h2 class="hub-h2">Pick up where you left off</h2>
       <div class="hub-recent" id="recent"></div>
@@ -61,6 +65,7 @@
         <button class="tv-btn tv-btn--primary" type="button" id="bkDown">⬇ Download backup</button>
         <label class="tv-btn" style="cursor:pointer">⬆ Restore backup<input type="file" id="bkUp" accept=".json,application/json" hidden></label>
         <button class="tv-btn" type="button" id="install" hidden>📲 Install as app</button>
+        <a class="tv-btn" href="share.html">📥 Send text or a link to a tool</a>
       </div>
       <p class="tv-small" style="margin:10px 0 0">Tip: TropVerse works offline once you've opened it. Drawings in TropDraw's gallery are kept separately: download them as PNG to keep them safe.</p>
     </section>

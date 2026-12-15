@@ -360,6 +360,7 @@
       '<div class="tv-switcher" id="tv-switcher" role="dialog" aria-label="All TropVerse sites" hidden>' +
       '<input class="tv-switcher__search" type="search" placeholder="Search ' + (SITES.length - 1) + ' sites…" aria-label="Search sites" autocomplete="off">' +
       '<nav class="tv-switcher__grid">' + items + '<p class="tv-switcher__none" hidden>No site matches.</p></nav>' +
+      '<div class="tv-switcher__stuff" hidden></div>' +
       '<div class="tv-switcher__foot"><span><span class="tv-kbd">Ctrl</span> <span class="tv-kbd">K</span> opens this anywhere</span><a href="' + siteUrl(hub) + '">TropVerse home →</a></div>' +
       "</div></div>";
 
@@ -369,6 +370,7 @@
     var none = bar.querySelector(".tv-switcher__none");
     var links = bar.querySelectorAll(".tv-switcher__item");
 
+    var stuffBox = bar.querySelector(".tv-switcher__stuff");
     function filter() {
       var q = search.value.trim().toLowerCase();
       var shown = 0;
@@ -377,7 +379,13 @@
         links[i].hidden = !hit;
         if (hit) shown++;
       }
-      none.hidden = shown > 0;
+      var found = q.length >= 2 ? searchStuff(q) : [];
+      stuffBox.hidden = !found.length;
+      stuffBox.innerHTML = found.length ? '<div class="tv-switcher__label">In your tools</div>' + found.map(function (r) {
+        var site = find(r.site);
+        return '<a class="tv-switcher__hit" href="' + (site ? siteUrl(site) : "#") + (r.hash || "") + '"><span class="tv-switcher__dot" style="background:' + (site ? site.color : "#888") + '">' + esc(site ? site.icon : "") + '</span><span class="tv-switcher__hittext"><b>' + esc(r.title) + "</b><small>" + esc((site ? site.name : "") + (r.sub ? " · " + r.sub : "")) + "</small></span></a>";
+      }).join("") : "";
+      none.hidden = shown > 0 || found.length > 0;
     }
     function open(v) {
       sw.hidden = !v;
@@ -406,9 +414,11 @@
         for (var i = 0; i < links.length; i++) {
           if (!links[i].hidden) {
             location.href = links[i].href;
-            break;
+            return;
           }
         }
+        var hit = stuffBox.querySelector("a");
+        if (hit) location.href = hit.href;
       }
     });
     btn.addEventListener("click", function (e) {
@@ -444,6 +454,111 @@
       '<span class="tv-foot__links"><a href="' + siteUrl(hub) + '">Home</a><a href="' + siteUrl(hub) + '#backup">Back up your data</a>' +
       '<a href="' + siteUrl(hub) + '#sites">All sites</a></span></div>';
     return foot;
+  }
+
+  /* ==== CONNECT: tools send things to each other ====
+     A tool calls TV.send(target, {kind, title, text, items}) and the target tool opens and picks it up with
+     TV.receive(siteId, handler). Messages wait in localStorage ("tropverse.inbox") until the target opens. */
+  var KINDS = {
+    text: ["tropnotes", "tropcards", "tropshop", "troptext", "tropqr"],
+    items: ["tropshop", "tropnotes", "tropcards"],
+    link: ["tropqr", "tropnotes"],
+    event: ["tropnotes"],
+  };
+  var TARGET_LABEL = {
+    tropnotes: "Save as a note", tropcards: "Make flashcards", tropshop: "Add to shopping list",
+    troptext: "Count and clean the text", tropqr: "Turn into a QR code",
+  };
+  var TARGET_HINT = { tropcards: "one card per line: front - back", tropshop: "one item per line" };
+  var INBOX = "tropverse.inbox";
+  function readInbox() { try { var a = JSON.parse(localStorage.getItem(INBOX) || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
+  function send(target, payload, opts) {
+    opts = opts || {};
+    var site = find(target);
+    if (!site) return false;
+    var msg = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), to: target, from: siteId || "trophub", t: Date.now() };
+    ["kind", "title", "text", "items", "url", "data"].forEach(function (k) { if (payload[k] !== undefined) msg[k] = payload[k]; });
+    var box = readInbox().filter(function (m) { return Date.now() - m.t < 7 * 864e5; });
+    box.push(msg);
+    try { localStorage.setItem(INBOX, JSON.stringify(box)); } catch (e) { toast("Couldn't send: storage is full"); return false; }
+    log(siteId || "trophub", "Sent to " + site.name, payload.title || "");
+    if (!opts.stay) location.href = siteUrl(site);
+    return true;
+  }
+  function receive(target, handler) {
+    var box = readInbox(), mine = box.filter(function (m) { return m.to === target; });
+    if (!mine.length) return 0;
+    try { localStorage.setItem(INBOX, JSON.stringify(box.filter(function (m) { return m.to !== target; }))); } catch (e) {}
+    var n = 0;
+    mine.forEach(function (m) { try { if (handler(m) !== false) n++; } catch (e) { console.error(e); } });
+    if (n) {
+      var from = find(mine[0].from);
+      toast((n === 1 ? (mine[0].title ? "“" + mine[0].title + "”" : "1 item") : n + " things") + " received" + (from && from.id !== "trophub" ? " from " + from.name : ""), 3500);
+    }
+    return n;
+  }
+  var openMenu = null;
+  function closeSendMenu() { if (openMenu) { openMenu.remove(); openMenu = null; } }
+  function sendMenu(anchor, getPayload, kinds) {
+    if (openMenu && openMenu._anchor === anchor) { closeSendMenu(); return; }
+    closeSendMenu();
+    kinds = kinds || ["text"];
+    var ids = [];
+    kinds.forEach(function (k) { (KINDS[k] || []).forEach(function (id) { if (ids.indexOf(id) < 0 && id !== siteId && find(id)) ids.push(id); }); });
+    var m = document.createElement("div");
+    m.className = "tv-sendmenu"; m.setAttribute("role", "menu"); m._anchor = anchor;
+    m.innerHTML = '<div class="tv-sendmenu__head">Send to another tool</div>' + ids.map(function (id) {
+      var s2 = find(id);
+      return '<button type="button" role="menuitem" data-send="' + id + '"><span class="tv-switcher__dot" style="background:' + s2.color + '">' + esc(s2.icon) + '</span><span><b>' + esc(s2.name) + "</b><small>" + esc(TARGET_LABEL[id] || s2.desc) + (TARGET_HINT[id] ? " · " + TARGET_HINT[id] : "") + "</small></span></button>";
+    }).join("");
+    document.body.appendChild(m);
+    var r = anchor.getBoundingClientRect();
+    var top = r.bottom + 6 + window.scrollY, left = Math.min(window.scrollX + r.left, window.scrollX + document.documentElement.clientWidth - m.offsetWidth - 8);
+    if (r.bottom + m.offsetHeight + 12 > window.innerHeight && r.top > m.offsetHeight + 12) top = r.top + window.scrollY - m.offsetHeight - 6;
+    m.style.top = top + "px"; m.style.left = Math.max(8, left) + "px";
+    openMenu = m;
+    var first = m.querySelector("button"); if (first) first.focus();
+    m.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-send]"); if (!b) return;
+      var payload = getPayload(b.getAttribute("data-send"));
+      closeSendMenu();
+      if (!payload || (!payload.text && !(payload.items && payload.items.length) && !payload.url)) { toast("Nothing to send yet"); return; }
+      send(b.getAttribute("data-send"), payload);
+    });
+    m.addEventListener("keydown", function (e) {
+      var bs = Array.prototype.slice.call(m.querySelectorAll("button")), i = bs.indexOf(document.activeElement);
+      if (e.key === "Escape") { closeSendMenu(); anchor.focus(); }
+      else if (e.key === "ArrowDown") { e.preventDefault(); bs[(i + 1) % bs.length].focus(); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); bs[(i - 1 + bs.length) % bs.length].focus(); }
+    });
+  }
+  document.addEventListener("click", function (e) { if (openMenu && !openMenu.contains(e.target) && e.target !== openMenu._anchor && !(openMenu._anchor && openMenu._anchor.contains(e.target))) closeSendMenu(); });
+  /* find things you made in any tool (for Ctrl K) */
+  function jload(k) { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; } }
+  function searchStuff(q) {
+    var out = [], has = function (t) { return String(t || "").toLowerCase().indexOf(q) !== -1; };
+    var notes = jload("tropnotes.v1");
+    if (notes && notes.notes) notes.notes.forEach(function (n) {
+      if (!has(n.text)) return;
+      var title = (String(n.text).split("\n").find(function (l) { return l.trim(); }) || "Untitled").replace(/^#+\s*/, "").slice(0, 60);
+      var i = String(n.text).toLowerCase().indexOf(q), snip = String(n.text).slice(Math.max(0, i - 20), i + 40).replace(/\s+/g, " ");
+      out.push({ site: "tropnotes", title: title, sub: "…" + snip + "…", hash: "#note=" + n.id, rank: has(title) ? 0 : 1 });
+    });
+    var shop = jload("tropshop.v1");
+    if (shop && shop.lists) shop.lists.forEach(function (l) { (l.items || []).forEach(function (it) { if (has(it.name)) out.push({ site: "tropshop", title: it.name, sub: l.name + (it.done ? " · in basket" : ""), rank: 2 }); }); });
+    var cards = jload("tropcards.v1");
+    if (cards && cards.decks) cards.decks.forEach(function (d) {
+      if (has(d.name)) out.push({ site: "tropcards", title: d.name, sub: (d.cards || []).length + " cards", hash: "#/deck/" + d.id, rank: 1 });
+      var c = (d.cards || []).find(function (c2) { return has(c2.f) || has(c2.b); });
+      if (c && !has(d.name)) out.push({ site: "tropcards", title: c.f + " → " + c.b, sub: d.name, hash: "#/deck/" + d.id, rank: 2 });
+    });
+    var save = jload("tropsave.v1");
+    if (save && save.goals) save.goals.forEach(function (g) { if (has(g.name)) out.push({ site: "tropsave", title: g.name, sub: "savings goal", rank: 1 }); });
+    var chef = jload("tropchef.v1");
+    if (chef && chef.recipes) chef.recipes.forEach(function (r) { if (has(r.name) || has(r.text)) out.push({ site: "tropchef", title: r.name || "Recipe", sub: "saved recipe", rank: has(r.name) ? 1 : 2 }); });
+    var bud = jload("tropbudget.v1");
+    if (bud && bud.tx) bud.tx.filter(function (t) { return has(t.note); }).slice(-4).forEach(function (t) { out.push({ site: "tropbudget", title: t.note, sub: t.date + " · " + (t.kind === "in" ? "+" : "−") + t.amount, rank: 3 }); });
+    return out.sort(function (a, b) { return a.rank - b.rank; }).slice(0, 8);
   }
 
   /* ---- offline app (service worker), install prompt, connection badge ---- */
@@ -541,6 +656,10 @@
     categories: CATEGORIES,
     site: mine,
     find: find,
+    send: send,
+    receive: receive,
+    sendMenu: sendMenu,
+    searchStuff: searchStuff,
     exportAll: exportAll,
     importAll: importAll,
     storageUsed: storageUsed,

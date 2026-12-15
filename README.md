@@ -103,6 +103,19 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 5: the tools talk to each other.**
+- **Send to…** Notes, recipes, packing lists, training plans, meeting times and any text
+  can be sent to another tool: a note becomes flashcards or a shopping list, a recipe's
+  ingredients land in TropShop (sorted by aisle), a meeting time becomes a note, any
+  text or link becomes a QR code. Developers: `TV.send(id, {kind, title, text, items})`
+  and `TV.receive(id, handler)` in `assets/tropverse.js`.
+- **Today** on the home page: cards to review, today's workout, what's left to buy,
+  money spent this month, your savings goal, the daily sudoku and open to-dos.
+- **Search everything**: Ctrl K now finds your notes, shopping items, flashcards,
+  savings goals, recipes and budget entries, and opens them directly.
+- **Share into TropVerse**: once installed on a phone, TropVerse appears in the share
+  menu of other apps (`share.html`), and you can paste anything there to send it on.
+
 **December 2026, part 4: better everywhere.** TropVerse is now an installable app
 that works offline (every tool is saved on your device after the first visit).
 The home page has a Your data card: one-click backup of everything and restore on

@@ -32,7 +32,7 @@ Grocery lists sorted by aisle | Shopping lists | that sort themselves. | Type wh
       <div class="usual" id="usual"></div>
       <div id="aisles"></div>
       <div class="tv-empty" id="empty"><strong>Your list is empty</strong><span>Add things above. You can paste a whole list too, one item per line.</span></div>
-      <div class="tv-row" style="margin-top:16px"><button class="tv-btn tv-btn--sm" type="button" id="share">Copy as text</button><button class="tv-btn tv-btn--sm" type="button" id="link">🔗 Share link</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearDone">Clear ticked items</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearAll">Empty list</button></div>
+      <div class="tv-row" style="margin-top:16px"><button class="tv-btn tv-btn--sm" type="button" id="share">Copy as text</button><button class="tv-btn tv-btn--sm" type="button" id="link">🔗 Share link</button><button class="tv-btn tv-btn--sm tv-send-btn" type="button" id="sendBtn">↗ Send to…</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearDone">Clear ticked items</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearAll">Empty list</button></div>
     </section>
     <details class="tv-card tv-card--pad" style="margin-top:16px">
       <summary style="cursor:pointer;font-weight:700">Aisle order of your shop</summary>
@@ -195,8 +195,14 @@ Grocery lists sorted by aisle | Shopping lists | that sort themselves. | Type wh
   render = function () { _render(); progress(); };
   window.TropShop = { parse, guess };
   render(); readShared();
-  // items sent from other tools (TropGym's shopping list) wait in a small inbox until TropShop opens
-  try {
+  // things sent from other tools (TropGym, TropChef, TropNotes…) arrive through the TropVerse inbox
+  TV.receive("tropshop", (m) => {
+    const lines = m.items && m.items.length ? m.items : String(m.text || m.url || "").split("\n").map((l) => l.replace(/^\s*[-*+]\s*(\[[ x]\]\s*)?|^\s*\d+[.)]\s*/i, "").trim()).filter((l) => l && !/^#/.test(l));
+    if (!lines.length) return false;
+    add(lines.map(String).join("\n"));
+  });
+  try { // older direct inbox, kept for links made before the shared inbox existed
     const inbox = JSON.parse(localStorage.getItem("tropshop.inbox") || "[]");
-    if (Array.isArray(inbox) && inbox.length) { localStorage.removeItem("tropshop.inbox"); add(inbox.map(String).join("\n")); TV.toast(`Added ${inbox.length} item${inbox.length === 1 ? "" : "s"} from TropGym`); }
+    if (Array.isArray(inbox) && inbox.length) { localStorage.removeItem("tropshop.inbox"); add(inbox.map(String).join("\n")); }
   } catch (e) {}
+  $("sendBtn").addEventListener("click", (e) => TV.sendMenu(e.currentTarget, () => { const open = L().items.filter((i) => !i.done); return { kind: "items", title: L().name, items: open.map((i) => (i.qty ? i.qty + " " : "") + i.name) }; }, ["items"]));

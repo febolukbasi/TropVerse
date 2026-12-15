@@ -665,7 +665,7 @@ Gym programs, food plans and a workout log | Your own program, | built around yo
     $("plan-tab").innerHTML = `
       ${changed ? `<div class="note noprint" style="margin-bottom:12px">You changed your answers. Press <b>Make my plan</b> again to update the plan.</div>` : ""}
       <section class="tv-card tv-card--pad">
-        <div class="tv-card__head" style="margin:0 0 6px"><h2>Your week · ${esc(GOALNAME[pl.goal] || "")}</h2><div class="tv-row noprint"><button class="tv-btn tv-btn--sm" type="button" id="editAns">✎ Change my answers</button><button class="tv-btn tv-btn--sm" type="button" id="reshuffle">🔁 Other exercises</button><button class="tv-btn tv-btn--sm" type="button" onclick="print()">Print</button></div></div>
+        <div class="tv-card__head" style="margin:0 0 6px"><h2>Your week · ${esc(GOALNAME[pl.goal] || "")}</h2><div class="tv-row noprint"><button class="tv-btn tv-btn--sm" type="button" id="editAns">✎ Change my answers</button><button class="tv-btn tv-btn--sm tv-send-btn" type="button" id="sendPlan">↗ Send to…</button><button class="tv-btn tv-btn--sm" type="button" id="reshuffle">🔁 Other exercises</button><button class="tv-btn tv-btn--sm" type="button" onclick="print()">Print</button></div></div>
         <p class="tv-small" style="margin:0 0 12px">${pl.days.length} training day${pl.days.length === 1 ? "" : "s"} · about ${Math.round(pl.days.reduce((a, d) => a + d.est, 0) / pl.days.length)} min each${pl.limits.length ? ` · avoiding exercises that are hard on your ${pl.limits.map((l) => ({ knee: "knees", back: "lower back", shoulder: "shoulders", wrist: "wrists" })[l]).join(", ")}` : ""}${pl.focus.length ? ` · extra ${pl.focus.join(", ")}` : ""}</p>
         <div class="week">${[0, 1, 2, 3, 4, 5, 6].map((wd) => { const d = byDay[wd]; if (!d) return `<div class="day rest"><h3>${WEEKDAY[wd]} <small>rest</small></h3><p class="tip" style="margin:0">Rest day. Walk, stretch${pl.goal === "endurance" || p.cardio === "lots" ? " or do your cardio" : ""}.</p></div>`;
           return `<div class="day"><h3>${WEEKDAY[wd]} <small>${esc(d.title)} · ~${d.est} min</small></h3>${d.circuit ? `<p class="tip" style="margin:0">Do the exercises back to back, rest ${restTxt(60)} after each round.</p>` : ""}
@@ -720,7 +720,7 @@ Gym programs, food plans and a workout log | Your own program, | built around yo
       </section>
       <div class="wrap" style="margin-top:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))">
         <section class="tv-card tv-card--pad"><div class="tv-card__head" style="margin:0 0 8px"><h2>Shopping list for 7 days</h2></div><div class="shop">${shopList.map((s) => `<div>${esc(s)}</div>`).join("")}</div>
-          <div class="tv-row noprint" style="margin-top:10px"><button class="tv-btn tv-btn--primary" type="button" id="toShop">Send to TropShop →</button><button class="tv-btn" type="button" id="copyShop">Copy</button></div></section>
+          <div class="tv-row noprint" style="margin-top:10px"><button class="tv-btn tv-btn--primary" type="button" id="toShop">Send to TropShop →</button><button class="tv-btn tv-send-btn" type="button" id="sendFood">↗ Other tools…</button><button class="tv-btn" type="button" id="copyShop">Copy</button></div></section>
         <section class="tv-card tv-card--pad tip"><h2 style="margin:0 0 8px;font-size:17px;color:var(--tv-text)">Good to know</h2><ul style="padding-left:18px;margin:0">
           <li><b>Protein</b> spread over the day (${young ? "a palm-sized portion" : `about ${Math.round(tg.protein / F.meals.length)} g`} per meal) builds more muscle than one big serving.</li>
           <li><b>Before training</b> eat carbs and some protein 1.5–3 hours before. <b>After</b>, a normal meal with protein within a couple of hours is enough.</li>
@@ -855,14 +855,16 @@ Gym programs, food plans and a workout log | Your own program, | built around yo
   document.addEventListener("click", (e) => {
     const s = e.target.closest("[data-start]"); if (s) { if (state.tab !== "log") { date = dayKey(); $("wDate").value = date; } startDay(s.dataset.start); return; }
     if (e.target.closest("#reshuffle")) { const notes = readNote(P().note); const v = (state.shuffle = (state.shuffle || 0) + 1); const p = { ...P() }; const pl = buildProgram(p, notes); pl.days.forEach((d, i) => { /* rotate accessory choices */ d.exs = d.exs.map((x) => { if (x.tier === 1) return x; const list = candidates(x.pat, { ...p, equip: notes.equip || p.equip }, pl.limits).filter((c) => !d.exs.some((y) => y !== x && y.name === c.name)); const c = list[(list.findIndex((y) => y.name === x.name) + v) % list.length] || { name: x.name, cue: x.cue }; return { ...x, name: c.name, cue: c.cue }; }); }); state.plan = pl; state.planFor = JSON.stringify(P()); save(); renderPlan(); return; }
+    const sp = e.target.closest("#sendPlan");
+    if (sp) { TV.sendMenu(sp, () => { const pl = state.plan; if (!pl) return null; return { kind: "text", title: "My training week", text: pl.days.map((d) => `## ${WEEKDAY[d.wd]} · ${d.title}\n` + d.exs.map((x) => `- [ ] ${x.name}: ${x.sets} × ${x.reps}`).join("\n") + (d.finisher ? `\n- [ ] Finisher: ${d.finisher}` : "")).join("\n\n") }; }, ["text"]); return; }
+    const sf = e.target.closest("#sendFood");
+    if (sf) { TV.sendMenu(sf, () => ({ kind: "items", title: "Food for the week", items: (state.lastShop || []).map((x) => { const [n, q] = x.split(": "); return `${q} ${n}`; }) }), ["items"]); return; }
     if (e.target.closest("#editAns")) { state.editAsk = !state.editAsk; save(); tab(state.tab === "log" ? "plan" : state.tab === "food" ? "plan" : "plan"); if (state.editAsk) ask.scrollIntoView({ behavior: "smooth" }); return; }
     if (e.target.closest("#otherMeals")) { state.food = { seed: (state.food?.seed || 0) + 1 }; save(); renderFood(); return; }
     if (e.target.closest("#copyShop")) { navigator.clipboard?.writeText((state.lastShop || []).map((x) => "- " + x).join("\n")).then(() => TV.toast("Copied"), () => TV.toast("Couldn't copy")); return; }
     if (e.target.closest("#toShop")) {
       const items = (state.lastShop || []).map((x) => { const [n, q] = x.split(": "); return `${q} ${n}`; });
-      let inbox = []; try { inbox = JSON.parse(localStorage.getItem("tropshop.inbox") || "[]"); } catch {}
-      localStorage.setItem("tropshop.inbox", JSON.stringify([...inbox, ...items]));
-      location.href = TV.url("tropshop") || "../TropShop/";
+      TV.send("tropshop", { kind: "items", title: "Food for the week", items });
     }
   });
   seg("restSel", state.rest); seg("unitSel", state.unit);

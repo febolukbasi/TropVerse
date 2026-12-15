@@ -169,13 +169,14 @@ manifest = {
 }
 for sc in manifest["shortcuts"]:
     sc["icons"] = [{"src": "assets/icons/icon-192.png", "sizes": "192x192"}]
+manifest["share_target"] = {"action": "share.html", "method": "GET", "params": {"title": "title", "text": "text", "url": "url"}}
 json.dump(manifest, open("manifest.webmanifest", "w"), indent=1)
 
 # ---------- service worker ----------
 precache, h = [], hashlib.sha256()
 for s in SITES:
     if s["id"] == "trophub":
-        precache.append("index.html"); continue
+        precache.append("index.html"); precache.append("share.html"); continue
     folder = s["path"]
     if not os.path.isdir(folder):
         continue

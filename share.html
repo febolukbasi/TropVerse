@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send to TropVerse</title>
+  <meta name="description" content="Send a link or text from any app into one of your TropVerse tools.">
+  <link rel="icon" href="assets/favicons/trophub.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/tropverse.css">
+  <script src="assets/tropverse.js" data-site="trophub"></script>
+  <style>
+    .share { max-width: 640px; margin: 0 auto; padding: 28px 0 60px; display: grid; gap: 16px; }
+    .share h1 { margin: 0; font-size: clamp(28px, 6vw, 40px); }
+    .targets { display: grid; gap: 8px; }
+    .targets button { display: flex; gap: 12px; align-items: center; text-align: left; padding: 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); color: var(--tv-text); font: inherit; cursor: pointer; }
+    .targets button:hover, .targets button:focus-visible { border-color: var(--tv-accent); }
+    .targets b { display: block; font-size: 16px; }
+    .targets small { display: block; color: var(--tv-text-3); font-size: 13px; }
+    .dot { flex: none; width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; font-weight: 800; font-size: 13px; color: #10131a; }
+  </style>
+</head>
+<body>
+  <main class="tv-container share">
+    <div>
+      <h1>Send to TropVerse</h1>
+      <p class="tv-lead" style="margin:6px 0 0">Share a link or text from any app on your phone (choose TropVerse in the share menu once it's installed), or paste it here. Then pick where it goes.</p>
+    </div>
+    <label class="tv-field"><span class="tv-label">Title</span><input class="tv-input" id="title" placeholder="Optional"></label>
+    <label class="tv-field"><span class="tv-label">Text or link</span><textarea class="tv-textarea" id="text" rows="6" placeholder="Paste a link, a list or any text"></textarea></label>
+    <div class="targets" id="targets"></div>
+    <p class="tv-small">Nothing leaves your device: the tool you pick opens with your text in it.</p>
+  </main>
+  <script>
+    (function () {
+      var TV = window.TropVerse, $ = function (id) { return document.getElementById(id); };
+      var q = new URLSearchParams(location.search);
+      var text = [q.get("text"), q.get("url")].filter(Boolean).join("\n").trim();
+      if (q.get("url") && q.get("text") && q.get("text").indexOf(q.get("url")) !== -1) text = q.get("text").trim();
+      $("title").value = (q.get("title") || "").slice(0, 120);
+      $("text").value = text;
+      if (q.toString()) history.replaceState(null, "", location.pathname);
+      var T = [
+        ["tropnotes", "Save as a note", "Keep it with your notes"],
+        ["tropshop", "Add to shopping list", "Each line becomes an item"],
+        ["tropcards", "Make flashcards", "One card per line: front - back"],
+        ["tropqr", "Turn into a QR code", "Great for links and Wi-Fi"],
+        ["troptext", "Count and clean", "Words, reading time, readability"],
+      ];
+      $("targets").innerHTML = T.map(function (t) {
+        var s = TV.find(t[0]); if (!s) return "";
+        return '<button type="button" data-to="' + t[0] + '"><span class="dot" style="background:' + s.color + '">' + TV.esc(s.icon) + '</span><span><b>' + TV.esc(t[1]) + ' · ' + TV.esc(s.name) + '</b><small>' + TV.esc(t[2]) + "</small></span></button>";
+      }).join("");
+      $("targets").addEventListener("click", function (e) {
+        var b = e.target.closest("[data-to]"); if (!b) return;
+        var t = $("text").value.trim(), title = $("title").value.trim();
+        if (!t) { TV.toast("Paste or share something first"); $("text").focus(); return; }
+        var isUrl = /^https?:\/\/\S+$/i.test(t);
+        var lines = t.split("\n").map(function (l) { return l.trim(); }).filter(Boolean);
+        TV.send(b.getAttribute("data-to"), { kind: isUrl ? "link" : "text", title: title || (isUrl ? "Link" : lines[0].slice(0, 60)), text: t, url: isUrl ? t : undefined, items: lines });
+      });
+    })();
+  </script>
+</body>
+</html>

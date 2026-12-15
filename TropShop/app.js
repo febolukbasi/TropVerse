@@ -165,9 +165,15 @@
   render = function () { _render(); progress(); };
   window.TropShop = { parse, guess };
   render(); readShared();
-  // items sent from other tools (TropGym's shopping list) wait in a small inbox until TropShop opens
-  try {
+  // things sent from other tools (TropGym, TropChef, TropNotes…) arrive through the TropVerse inbox
+  TV.receive("tropshop", (m) => {
+    const lines = m.items && m.items.length ? m.items : String(m.text || m.url || "").split("\n").map((l) => l.replace(/^\s*[-*+]\s*(\[[ x]\]\s*)?|^\s*\d+[.)]\s*/i, "").trim()).filter((l) => l && !/^#/.test(l));
+    if (!lines.length) return false;
+    add(lines.map(String).join("\n"));
+  });
+  try { // older direct inbox, kept for links made before the shared inbox existed
     const inbox = JSON.parse(localStorage.getItem("tropshop.inbox") || "[]");
-    if (Array.isArray(inbox) && inbox.length) { localStorage.removeItem("tropshop.inbox"); add(inbox.map(String).join("\n")); TV.toast(`Added ${inbox.length} item${inbox.length === 1 ? "" : "s"} from TropGym`); }
+    if (Array.isArray(inbox) && inbox.length) { localStorage.removeItem("tropshop.inbox"); add(inbox.map(String).join("\n")); }
   } catch (e) {}
+  $("sendBtn").addEventListener("click", (e) => TV.sendMenu(e.currentTarget, () => { const open = L().items.filter((i) => !i.done); return { kind: "items", title: L().name, items: open.map((i) => (i.qty ? i.qty + " " : "") + i.name) }; }, ["items"]));
 })();

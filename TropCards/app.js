@@ -217,6 +217,17 @@
     window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", render);
+  // notes, lists and text sent from other tools become a new deck
+  TV.receive("tropcards", (m) => {
+    const text = m.text || (m.items || []).join("\n");
+    if (!text) return false;
+    const res = parse(text.replace(/^#.*$/gm, "").replace(/^\s*[-*+]\s*(\[[ x]\]\s*)?/gm, ""), "auto", "frb", false);
+    if (!res.cards.length) { TV.toast("No cards found: write one card per line, like “hola - hello”", 5000); return false; }
+    const from = TV.find(m.from);
+    const d = createDeck((m.title || "From " + (from ? from.name : "TropVerse")).slice(0, 60), "📥");
+    addCards(d, res.cards); save();
+    setTimeout(() => go("#/deck/" + d.id), 0);
+  });
   document.addEventListener("click", (e) => { const b = e.target.closest("[data-go]"); if (b) go(b.dataset.go === "home" ? "#/" : b.dataset.go); });
 
   /* ---------- home ---------- */

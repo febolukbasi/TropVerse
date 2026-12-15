@@ -175,6 +175,11 @@
     const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//TropVerse//TropZone//EN", "BEGIN:VEVENT", `UID:${Date.now()}@tropverse`, `DTSTAMP:${z(Date.now())}`, `DTSTART:${z(ts)}`, `DTEND:${z(ts + 3600000)}`, `SUMMARY:${(title || "Meeting").replace(/[,;\\]/g, " ")}`, `DESCRIPTION:${desc}`, "END:VEVENT", "END:VCALENDAR"].join("\r\n");
     TV.download("meeting.ics", ics, "text/calendar");
   });
+  $("sendBtn").addEventListener("click", (e) => TV.sendMenu(e.currentTarget, () => {
+    const ts = moments()[sel];
+    const when = timeFmt(state.zones[0], { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }).format(ts);
+    return { kind: "event", title: `Meeting · ${when}`, text: "## Times\n" + state.zones.map((tz) => `- ${cityOf(tz)}: ${timeFmt(tz, { weekday: "short", hour: "2-digit", minute: "2-digit" }).format(ts)}`).join("\n") + "\n\n## Agenda\n- \n\n#meeting" };
+  }, ["event", "link"]));
   function readShared() {
     const m = location.hash.match(/#t=(\d+)&z=([^&]+)/); if (!m) return;
     const ts = +m[1] * 60000, zones = decodeURIComponent(m[2]).split(",").filter((z) => { try { timeFmt(z, {}); return true; } catch (e) { return false; } });

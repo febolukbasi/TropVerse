@@ -186,4 +186,11 @@
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) showTab(b.dataset.tab); });
 
   renderStats();
+  /* connections */
+  document.getElementById("sendText").addEventListener("click", (e) => TV.sendMenu(e.currentTarget, () => { const t = document.getElementById("text").value.trim(); return t ? { kind: "text", title: t.split("\n")[0].slice(0, 60), text: t } : null; }, ["text"]));
+  TV.receive("troptext", (m) => {
+    const t = m.text || (m.items || []).join("\n") || m.url || "";
+    if (!t) return false;
+    const el = document.getElementById("text"); el.value = t; el.dispatchEvent(new Event("input", { bubbles: true }));
+  });
 })();

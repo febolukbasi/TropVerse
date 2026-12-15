@@ -157,6 +157,14 @@
     TV.toast(`${items.length} items added to your shopping list`);
   });
 
+  $("sendRecipe").addEventListener("click", (e) => TV.sendMenu(e.currentTarget, (to) => {
+    const items = scaled.map((s) => (s.plain ? s.text : `${s.q} ${s.text}`.trim())).filter(Boolean);
+    if (!items.length) return null;
+    const name = $("rName").value.trim() || "Recipe";
+    return to === "tropnotes"
+      ? { kind: "text", title: `${name} (${$("to").value} servings)`, text: "## Ingredients\n" + items.map((x) => `- [ ] ${x}`).join("\n") + "\n\n#recipe" }
+      : { kind: "items", title: name, items, text: items.join("\n") };
+  }, ["items"]));
   function renderRecipes() {
     $("recipes").innerHTML = `<option value="">Saved recipes (${state.recipes.length})</option>` + state.recipes.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join("");
     $("delRecipe").hidden = true;

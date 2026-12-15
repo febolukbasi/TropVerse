@@ -223,6 +223,11 @@
   });
   $("resetBtn").addEventListener("click", () => { const l = current(); l.items.forEach((i) => { i.done = false; }); l.celebrated = false; save(); render(); });
   $("printBtn").addEventListener("click", () => window.print());
+  $("sendBtn").addEventListener("click", (e) => TV.sendMenu(e.currentTarget, (to) => {
+    const l = current(); if (!l) return null;
+    const todo = l.items.filter((i) => !i.done).map((i) => i.name);
+    return to === "tropshop" ? { kind: "items", title: `To buy for ${l.name}`, items: todo } : { kind: "items", title: `Packing: ${l.name}`, items: todo, text: todo.map((x) => `- [ ] ${x}`).join("\n") };
+  }, ["items"]));
   $("copyBtn").addEventListener("click", async () => {
     const l = current();
     const text = `${l.name}\n` + CATS.map((cat) => {

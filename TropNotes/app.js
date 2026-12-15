@@ -225,6 +225,25 @@
     TV.toast(`Imported ${added} note${added === 1 ? "" : "s"}`);
   });
   window.addEventListener("beforeunload", save);
+  /* connections: send this note to other tools, receive things from them, open a note from a link */
+  $("sendBtn").addEventListener("click", (e) => {
+    const n = cur(); if (!n) return;
+    TV.sendMenu(e.currentTarget, () => {
+      const lines = n.text.split("\n");
+      const items = lines.map((l) => l.replace(/^\s*[-*+]\s*(\[[ x]\]\s*)?|^\s*\d+[.)]\s*/i, "").trim()).filter((l, i) => l && !/^#/.test(lines[i].trim()) && /^\s*([-*+]|\d+[.)])\s/.test(lines[i]));
+      return { kind: "text", title: titleOf(n.text), text: n.text.replace(/^#\s.*\n+/, ""), items: items.length ? items : undefined };
+    }, ["text", "items"]);
+  });
+  TV.receive("tropnotes", (m) => {
+    const body = m.kind === "items" || (m.items && !m.text) ? (m.items || []).map((x) => `- [ ] ${x}`).join("\n") : m.url && !m.text ? m.url : m.text || "";
+    const from = TV.find(m.from);
+    const text = `# ${m.title || "From " + (from ? from.name : "TropVerse")}\n\n${body}${from && from.id !== "trophub" ? `\n\n_From ${from.name}, ${new Date(m.t).toLocaleDateString()}_` : ""}`;
+    const note = { id: uid(), text, pinned: false, created: Date.now(), updated: Date.now() };
+    state.notes.unshift(note); state.current = note.id; save();
+  });
+  const fromHash = () => { const h = location.hash.match(/#note=([\w-]+)/); if (h && state.notes.some((n) => n.id === h[1])) { state.current = h[1]; history.replaceState(null, "", location.pathname); return true; } return false; };
+  fromHash();
+  window.addEventListener("hashchange", () => { if (fromHash()) { open(state.current); renderList(); } });
   window.TropNotes = { md };
   open(state.current);
   $("wrap").classList.remove("is-editing");
