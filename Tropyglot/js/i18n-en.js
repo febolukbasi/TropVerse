@@ -1,7 +1,7 @@
 // English interface strings (the source for all other languages).
 // Use {name} for variables. Use "one|many" for plurals together with {n}.
 export const EN = {
-  navLearn: 'Learn', navDiscover: 'Discover', navWords: 'Words', navProgress: 'Progress', navLeaderboard: 'Leaderboard',
+  navLearn: 'Learn', navCourses: 'Courses', navDiscover: 'Discover', navWords: 'Words', navProgress: 'Progress', navLeaderboard: 'Leaderboard',
   settings: 'Settings', account: 'Account', logIn: 'Log in', signUp: 'Sign up', logOut: 'Log out', loggedOut: 'You are logged out.',
   close: 'Close', cancel: 'Cancel', confirm: 'Confirm', done: 'Done', save: 'Save', saved: 'Saved', edit: 'Edit', delete: 'Delete',
   back: 'Back', next: 'Next', previous: 'Previous', retry: 'Try again', skip: 'Skip', or: 'or', all: 'All', error: 'Error', day: 'day',

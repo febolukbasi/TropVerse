@@ -751,3 +751,14 @@ a.stat-card:hover { border-color: var(--accent); text-decoration: none; transfor
   .char-detail { flex-direction: column; }
   .cd-info { align-items: center; }
 }
+
+/* Courses (Mandarin course, tones, kana; formerly separate TropVerse tools) */
+.course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 1rem; }
+.course-card { display: flex; flex-direction: column; gap: .75rem; }
+.course-card p { margin: 0; }
+.course-card .btn-row { margin-top: auto; }
+.course-top { display: flex; align-items: center; gap: .9rem; }
+.course-top h2 { margin: 0; font-size: 1.15rem; }
+.course-native { display: grid; place-items: center; min-width: 3.4rem; height: 3.4rem; padding: 0 .5rem; border-radius: 14px; background: var(--accent-soft); color: var(--text); font-size: 1.25rem; font-weight: 700; }
+.back-link { display: inline-flex; align-items: center; gap: .25rem; margin-bottom: .35rem; }
+.tool-host { margin-bottom: 2rem; }

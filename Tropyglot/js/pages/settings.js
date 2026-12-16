@@ -1,5 +1,5 @@
 import { store, cloudSettings } from '../store.js';
-import { t, BUILTIN_UI } from '../i18n.js';
+import { t } from '../i18n.js';
 import { $, esc, icon, toast, go, pickLanguage, confirmDialog, downloadFile } from '../ui.js';
 import { langName } from '../languages.js';
 import { workerUrl, health } from '../services.js';
@@ -26,8 +26,6 @@ export async function settings(view) {
       <h2>${icon('globe', 18)} ${t('languages')}</h2>
       <div class="set-row"><div><div class="set-label">${t('translateTo')}</div><div class="muted small">${t('translateToSub')}</div></div>
         <button class="select-btn" id="setNative">${esc(langName(d.nativeLang))} ${icon('chevron', 14)}</button></div>
-      <div class="set-row"><div><div class="set-label">${t('interfaceLanguage')}</div><div class="muted small">${t('interfaceLanguageSub')}</div></div>
-        <button class="select-btn" id="setUi">${d.uiLang === 'auto' ? t('sameAsTranslation') : esc(langName(d.uiLang))} ${icon('chevron', 14)}</button></div>
       <div class="set-row"><div><div class="set-label">${t('learningLanguages')}</div><div class="muted small">${d.targetLangs.length ? d.targetLangs.map((l) => esc(langName(l))).join(', ') : t('noneYet')}</div></div>
         <button class="btn btn-ghost btn-sm" id="setTargets">${t('edit')}</button></div>
       <div class="set-row"><div class="set-label">${t('yourLevel')}</div>
@@ -89,10 +87,6 @@ export async function settings(view) {
   if (uf) uf.onsubmit = async (e) => { e.preventDefault(); try { await store.updateUsername(uf.u.value); toast(t('saved'), { type: 'success' }); rerender(); } catch (err) { toast(errText(err), { type: 'error' }); } };
   const lo = $('#logout'); if (lo) lo.onclick = async () => { await store.logout(); go(''); };
   $('#setNative').onclick = async () => { const c = await pickLanguage({ title: t('translateToTitle'), subtitle: t('translateToSub'), selected: [d.nativeLang] }); if (c) setNative(c); };
-  $('#setUi').onclick = async () => {
-    const c = await pickLanguage({ title: t('interfaceLanguage'), subtitle: t('interfaceLanguageNote', { list: BUILTIN_UI.map((x) => langName(x)).join(', ') }), selected: [d.uiLang === 'auto' ? d.nativeLang : d.uiLang] });
-    if (c) { d.uiLang = c === d.nativeLang ? 'auto' : c; save(); applyUi(); rerender(); }
-  };
   $('#setTargets').onclick = async () => { const c = await pickLanguage({ title: t('learningLanguages'), multi: true, selected: d.targetLangs }); if (c) { d.targetLangs = c; save(); rerender(); } };
   view.onclick = (e) => {
     const lv = e.target.closest('[data-level]'); if (lv) { d.level = lv.dataset.level; save(); rerender(); return; }

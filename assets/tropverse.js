@@ -35,7 +35,7 @@
   var SITES = [
     { id: "trophub", name: "TropVerse", path: "", icon: "TV", color: "#c9d3cf", cat: "", desc: "Home of every Trop site" },
 
-    { id: "tropyglot", name: "Tropyglot", path: "Tropyglot", icon: "Ty", color: "#86cf6e", cat: "Learn", desc: "Learn languages from YouTube videos" },
+    { id: "tropyglot", name: "Tropyglot", path: "Tropyglot", icon: "Ty", color: "#86cf6e", cat: "Learn", desc: "Learn languages: videos, courses, tones and alphabets" },
     { id: "tropcode", name: "TropCode", path: "TropCode", icon: "</>", color: "#5bb5a2", cat: "Learn", desc: "Learn to code with tiny games" },
     { id: "tropcards", name: "TropCards", path: "TropCards", icon: "Fc", color: "#b8a4ff", cat: "Learn", desc: "Flashcards for any language or topic" },
 
@@ -59,25 +59,23 @@
     { id: "tropfit", name: "TropFit", path: "TropFit", icon: "Ft", color: "#f2879b", cat: "Everyday", desc: "Outfits from your own closet" },
     { id: "tropchef", name: "TropChef", path: "TropChef", icon: "Ch", color: "#efbf6c", cat: "Everyday", desc: "Scale recipes, convert units, shop" },
 
-    { id: "troptones", name: "TropTones", path: "TropTones", icon: "Tn", color: "#ff6f91", cat: "Learn", desc: "Hear and learn the Mandarin tones" },
     { id: "troptype", name: "TropType", path: "TropType", icon: "Kb", color: "#64d2ff", cat: "Skills", desc: "Typing speed test and practice" },
     { id: "tropgeo", name: "TropGeo", path: "TropGeo", icon: "Geo", color: "#5fd3a5", cat: "Skills", desc: "Get better at GeoGuessr" },
     { id: "tropchess", name: "TropChess", path: "TropChess", icon: "Cs", color: "#d9c7a0", cat: "Skills", desc: "Get better at chess" },
     { id: "tropnotes", name: "TropNotes", path: "TropNotes", icon: "Nt", color: "#ffd479", cat: "Organise", desc: "Quick notes with Markdown" },
     { id: "tropshop", name: "TropShop", path: "TropShop", icon: "Sh", color: "#9be36b", cat: "Organise", desc: "Grocery lists sorted by aisle" },
     { id: "tropbudget", name: "TropBudget", path: "TropBudget", icon: "Bg", color: "#6fdc9c", cat: "Money", desc: "Monthly budget and spending" },
-    { id: "tropgym", name: "TropGym", path: "TropGym", icon: "Gy", color: "#ff8a5c", cat: "Health", desc: "Gym programs, food plans and a workout log", isNew: true },
+    { id: "tropgym", name: "TropGym", path: "TropGym", icon: "Gy", color: "#ff8a5c", cat: "Health", desc: "Gym programs, food plans and a workout log" },
     { id: "tropunits", name: "TropUnits", path: "TropUnits", icon: "Un", color: "#b0c7d6", cat: "Everyday", desc: "Convert any unit" },
     { id: "troppass", name: "TropPass", path: "TropPass", icon: "Pw", color: "#e8e070", cat: "Everyday", desc: "Strong passwords and passphrases" },
     { id: "troppick", name: "TropPick", path: "TropPick", icon: "Rd", color: "#ffc35c", cat: "Everyday", desc: "Coin, dice, wheel and team maker" },
     { id: "tropdev", name: "TropDev", path: "TropDev", icon: "{}", color: "#8fd3c0", cat: "Files & text", desc: "JSON, regex, Base64 and more" },
-    { id: "tropkana", name: "TropKana", path: "TropKana", icon: "あ", color: "#ff9eb8", cat: "Learn", desc: "Learn hiragana and katakana", isNew: true },
-    { id: "tropmusic", name: "TropMusic", path: "TropMusic", icon: "♪", color: "#d98cff", cat: "Skills", desc: "Piano, metronome, tuner and ear training", isNew: true },
-    { id: "tropbench", name: "TropBench", path: "TropBench", icon: "⚡", color: "#ffd45c", cat: "Play", desc: "Test your reaction time and memory", isNew: true },
-    { id: "tropdraw", name: "TropDraw", path: "TropDraw", icon: "Dr", color: "#7fd6a8", cat: "Design", desc: "Sketch and save drawings", isNew: true },
-    { id: "tropcss", name: "TropCSS", path: "TropCSS", icon: "CSS", color: "#8fc7ff", cat: "Design", desc: "Gradients, shadows and corners", isNew: true },
-    { id: "tropsudoku", name: "TropSudoku", path: "TropSudoku", icon: "9", color: "#8fb4ff", cat: "Play", desc: "Sudoku with hints", isNew: true },
-    { id: "troptrivia", name: "TropTrivia", path: "TropTrivia", icon: "?", color: "#e7a0ff", cat: "Play", desc: "General knowledge quiz", isNew: true }
+    { id: "tropmusic", name: "TropMusic", path: "TropMusic", icon: "♪", color: "#d98cff", cat: "Skills", desc: "Piano, metronome, tuner and ear training" },
+    { id: "tropbench", name: "TropBench", path: "TropBench", icon: "⚡", color: "#ffd45c", cat: "Play", desc: "Test your reaction time and memory" },
+    { id: "tropdraw", name: "TropDraw", path: "TropDraw", icon: "Dr", color: "#7fd6a8", cat: "Design", desc: "Sketch and save drawings" },
+    { id: "tropcss", name: "TropCSS", path: "TropCSS", icon: "CSS", color: "#8fc7ff", cat: "Design", desc: "Gradients, shadows and corners" },
+    { id: "tropsudoku", name: "TropSudoku", path: "TropSudoku", icon: "9", color: "#8fb4ff", cat: "Play", desc: "Sudoku with hints" },
+    { id: "troptrivia", name: "TropTrivia", path: "TropTrivia", icon: "?", color: "#e7a0ff", cat: "Play", desc: "General knowledge quiz" }
   ];
 
   var KEY_ACTIVITY = "tropverse.activity";

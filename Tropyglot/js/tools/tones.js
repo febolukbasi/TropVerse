@@ -1,72 +1,21 @@
-Hear and learn the Mandarin tones | Hear the tones, | then nail them. | In Mandarin, mā, má, mǎ and mà are four different words. Listen to a syllable, pick the tone, and TropTones shows which tones you mix up so you know what to practise. | Mandarin Chinese tone trainer: listen and pick the tone, read pinyin, practise tone pairs, see pitch diagrams and which tones you confuse.
-===STYLE===
-    .contours { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); }
-    .ct { padding: 12px 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); cursor: pointer; text-align: left; color: var(--tv-text); font: inherit; }
-    .ct:hover { border-color: var(--tv-accent); }
-    .ct svg { width: 100%; height: 56px; display: block; margin: 6px 0; }
-    .ct b { font-size: 16px; } .ct span { display: block; font-size: 13px; color: var(--tv-text-2); line-height: 1.4; }
-    .modes { margin: 18px 0 12px; }
-    .arena { display: grid; place-items: center; gap: 14px; padding: 26px 12px 30px; text-align: center; }
-    .hanzi { font: 700 clamp(72px, 16vw, 120px)/1 "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif; }
-    .py { font: 700 30px var(--tv-mono); color: var(--tv-text-2); min-height: 40px; }
-    .mean { color: var(--tv-text-3); min-height: 22px; }
-    .picks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; width: min(100%, 560px); }
-    .pick { padding: 12px 6px; border-radius: 14px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); color: var(--tv-text); cursor: pointer; font: inherit; display: grid; gap: 2px; justify-items: center; }
-    .pick b { font-size: 26px; font-family: var(--tv-mono); } .pick span { font-size: 12px; color: var(--tv-text-3); }
-    .pick svg { width: 54px; height: 22px; }
-    .pick.right { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
-    .pick.wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
-    .pairsel { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; }
-    .pairsel .picks { width: auto; grid-template-columns: repeat(4, 56px); }
-    .pairsel .pick { padding: 8px 4px; }
-    .pairsel .pick.sel { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
-    .score { display: flex; gap: 22px; font: 700 16px var(--tv-mono); color: var(--tv-text-2); }
-    .score b { color: var(--tv-accent); }
-    .matrix { border-collapse: separate; border-spacing: 4px; font-variant-numeric: tabular-nums; }
-    .matrix td, .matrix th { width: 52px; height: 38px; text-align: center; border-radius: 8px; font-size: 14px; }
-    .matrix td { background: var(--tv-raised); }
-    .matrix th { color: var(--tv-text-3); font-size: 12px; }
-    .rules { margin: 0; padding-left: 20px; line-height: 1.7; color: var(--tv-text-2); }
-    .rules b { color: var(--tv-text); }
-    .warn { padding: 10px 14px; border-radius: 12px; background: var(--tv-warn-soft); color: var(--tv-text); font-size: 14px; }
-    h2.sec { margin: 30px 0 12px; font-size: 20px; font-weight: 800; }
-    .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
-    .sayplot { width: min(100%, 420px); height: 150px; display: block; margin: 6px auto 0; }
-    .saybox { display: grid; gap: 10px; justify-items: center; width: 100%; }
-    .rec.on { background: var(--tv-danger); color: #fff; border-color: var(--tv-danger); }
-===BODY===
-    <div class="contours" id="contours"></div>
-    <div class="tv-segmented modes" id="modes"><button type="button" data-m="hear">🎧 Hear it</button><button type="button" data-m="read">👀 Read it</button><button type="button" data-m="pair">🎧 Tone pairs</button><button type="button" data-m="say">🎙 Say it</button></div>
-    <p class="warn" id="noVoice" hidden>Your browser has no Chinese voice, so “Hear it” can't play sound. Try Chrome or Edge, or add Chinese in your system's speech settings. “Read it” works everywhere.</p>
-    <section class="tv-card">
-      <div class="arena" id="arena">
-        <div class="score" id="score"></div>
-        <div class="hanzi" id="hz" lang="zh-CN"></div>
-        <div class="py" id="py"></div>
-        <div class="mean" id="mean"></div>
-        <div id="answer"></div>
-        <div class="tv-row" style="justify-content:center"><button class="tv-btn" type="button" id="play">🔊 Play again <span class="tv-kbd">R</span></button><button class="tv-btn tv-btn--ghost" type="button" id="slow">🐢 Slower</button><button class="tv-btn tv-btn--primary" type="button" id="next">Next <span class="tv-kbd">Enter</span></button></div>
-      </div>
-    </section>
-    <div class="two" style="margin-top:16px">
-      <section class="tv-card tv-card--pad">
-        <div class="tv-card__head"><h2>What you mix up</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="resetStats">Reset</button></div>
-        <table class="matrix" id="matrix"></table>
-        <p class="tv-small" id="matrixNote" style="margin:10px 0 0"></p>
-      </section>
-      <section class="tv-card tv-card--pad">
-        <div class="tv-card__head"><h2>Rules that change tones</h2></div>
-        <ul class="rules">
-          <li><b>3 + 3 → 2 + 3.</b> Two third tones in a row: the first becomes a rising tone. 你好 nǐ hǎo sounds like “ní hǎo”.</li>
-          <li><b>不 bù → bú</b> before a 4th tone: 不是 búshì, 不要 búyào.</li>
-          <li><b>一 yī</b> becomes yí before a 4th tone (一个 yígè) and yì before tones 1, 2 and 3 (一天 yìtiān).</li>
-          <li><b>Half third tone.</b> In normal speech a 3rd tone before another tone only dips low and doesn't rise again.</li>
-          <li><b>Neutral tone</b> (no mark) is short and light: 谢谢 xièxie, 朋友 péngyou.</li>
-        </ul>
-        <div class="tv-row" style="margin-top:12px"><button class="tv-btn tv-btn--sm" type="button" id="toCards">Add these words to TropCards</button></div>
-      </section>
-    </div>
-===SCRIPT===
+// tones: merged into Tropyglot from TropVerse's TropTones. Mounted in a shadow root by pages/courses.js.
+// Saved progress stays in localStorage under the old key, so nothing is lost.
+export const STYLE = "\n    \n    .contours { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); }\n    .ct { padding: 12px 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-surface); cursor: pointer; text-align: left; color: var(--tv-text); font: inherit; }\n    .ct:hover { border-color: var(--tv-accent); }\n    .ct svg { width: 100%; height: 56px; display: block; margin: 6px 0; }\n    .ct b { font-size: 16px; } .ct span { display: block; font-size: 13px; color: var(--tv-text-2); line-height: 1.4; }\n    .modes { margin: 18px 0 12px; }\n    .arena { display: grid; place-items: center; gap: 14px; padding: 26px 12px 30px; text-align: center; }\n    .hanzi { font: 700 clamp(72px, 16vw, 120px)/1 \"PingFang SC\", \"Hiragino Sans GB\", \"Microsoft YaHei\", \"Noto Sans SC\", sans-serif; }\n    .py { font: 700 30px var(--tv-mono); color: var(--tv-text-2); min-height: 40px; }\n    .mean { color: var(--tv-text-3); min-height: 22px; }\n    .picks { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; width: min(100%, 560px); }\n    .pick { padding: 12px 6px; border-radius: 14px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); color: var(--tv-text); cursor: pointer; font: inherit; display: grid; gap: 2px; justify-items: center; }\n    .pick b { font-size: 26px; font-family: var(--tv-mono); } .pick span { font-size: 12px; color: var(--tv-text-3); }\n    .pick svg { width: 54px; height: 22px; }\n    .pick.right { background: var(--tv-ok-soft); border-color: var(--tv-ok); }\n    .pick.wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }\n    .pairsel { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; }\n    .pairsel .picks { width: auto; grid-template-columns: repeat(4, 56px); }\n    .pairsel .pick { padding: 8px 4px; }\n    .pairsel .pick.sel { border-color: var(--tv-accent); background: var(--tv-accent-soft); }\n    .score { display: flex; gap: 22px; font: 700 16px var(--tv-mono); color: var(--tv-text-2); }\n    .score b { color: var(--tv-accent); }\n    .matrix { border-collapse: separate; border-spacing: 4px; font-variant-numeric: tabular-nums; }\n    .matrix td, .matrix th { width: 52px; height: 38px; text-align: center; border-radius: 8px; font-size: 14px; }\n    .matrix td { background: var(--tv-raised); }\n    .matrix th { color: var(--tv-text-3); font-size: 12px; }\n    .rules { margin: 0; padding-left: 20px; line-height: 1.7; color: var(--tv-text-2); }\n    .rules b { color: var(--tv-text); }\n    .warn { padding: 10px 14px; border-radius: 12px; background: var(--tv-warn-soft); color: var(--tv-text); font-size: 14px; }\n    h2.sec { margin: 30px 0 12px; font-size: 20px; font-weight: 800; }\n    .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }\n    .sayplot { width: min(100%, 420px); height: 150px; display: block; margin: 6px auto 0; }\n    .saybox { display: grid; gap: 10px; justify-items: center; width: 100%; }\n    .rec.on { background: var(--tv-danger); color: #fff; border-color: var(--tv-danger); }\n  ";
+export const HTML = "\n    <div class=\"contours\" id=\"contours\"></div>\n    <div class=\"tv-segmented modes\" id=\"modes\"><button type=\"button\" data-m=\"hear\">🎧 Hear it</button><button type=\"button\" data-m=\"read\">👀 Read it</button><button type=\"button\" data-m=\"pair\">🎧 Tone pairs</button><button type=\"button\" data-m=\"say\">🎙 Say it</button></div>\n    <p class=\"warn\" id=\"noVoice\" hidden>Your browser has no Chinese voice, so “Hear it” can't play sound. Try Chrome or Edge, or add Chinese in your system's speech settings. “Read it” works everywhere.</p>\n    <section class=\"tv-card\">\n      <div class=\"arena\" id=\"arena\">\n        <div class=\"score\" id=\"score\"></div>\n        <div class=\"hanzi\" id=\"hz\" lang=\"zh-CN\"></div>\n        <div class=\"py\" id=\"py\"></div>\n        <div class=\"mean\" id=\"mean\"></div>\n        <div id=\"answer\"></div>\n        <div class=\"tv-row\" style=\"justify-content:center\"><button class=\"tv-btn\" type=\"button\" id=\"play\">🔊 Play again <span class=\"tv-kbd\">R</span></button><button class=\"tv-btn tv-btn--ghost\" type=\"button\" id=\"slow\">🐢 Slower</button><button class=\"tv-btn tv-btn--primary\" type=\"button\" id=\"next\">Next <span class=\"tv-kbd\">Enter</span></button></div>\n      </div>\n    </section>\n    <div class=\"two\" style=\"margin-top:16px\">\n      <section class=\"tv-card tv-card--pad\">\n        <div class=\"tv-card__head\"><h2>What you mix up</h2><button class=\"tv-btn tv-btn--sm tv-btn--ghost\" type=\"button\" id=\"resetStats\">Reset</button></div>\n        <table class=\"matrix\" id=\"matrix\"></table>\n        <p class=\"tv-small\" id=\"matrixNote\" style=\"margin:10px 0 0\"></p>\n      </section>\n      <section class=\"tv-card tv-card--pad\">\n        <div class=\"tv-card__head\"><h2>Rules that change tones</h2></div>\n        <ul class=\"rules\">\n          <li><b>3 + 3 → 2 + 3.</b> Two third tones in a row: the first becomes a rising tone. 你好 nǐ hǎo sounds like “ní hǎo”.</li>\n          <li><b>不 bù → bú</b> before a 4th tone: 不是 búshì, 不要 búyào.</li>\n          <li><b>一 yī</b> becomes yí before a 4th tone (一个 yígè) and yì before tones 1, 2 and 3 (一天 yìtiān).</li>\n          <li><b>Half third tone.</b> In normal speech a 3rd tone before another tone only dips low and doesn't rise again.</li>\n          <li><b>Neutral tone</b> (no mark) is short and light: 谢谢 xièxie, 朋友 péngyou.</li>\n        </ul>\n        <div class=\"tv-row\" style=\"margin-top:12px\"><button class=\"tv-btn tv-btn--sm\" type=\"button\" id=\"toCards\">Add these words to TropCards</button></div>\n      </section>\n    </div>\n  ";
+
+export function mount(root, opts = {}) {
+  const offs = [];
+  const on = (t, ev, fn, o) => { t.addEventListener(ev, fn, o); offs.push(() => t.removeEventListener(ev, fn, o)); };
+
+  const TV = window.TropVerse;
+  const $ = (id) => root.getElementById(id);
+  const esc = TV.esc;
+  const KEY = "troptones.v1";
+  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  const parseDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+
   // [hanzi, pinyin, tone, meaning]
   const SINGLE = [
     ["妈", "mā", 1, "mom"], ["麻", "má", 2, "numb / hemp"], ["马", "mǎ", 3, "horse"], ["骂", "mà", 4, "to scold"],
@@ -193,10 +142,10 @@ Hear and learn the Mandarin tones | Hear the tones, | then nail them. | In Manda
     if (!res.tone) { $("sayFb").textContent = res.why; return; }
     const ok = res.tone === cur[2];
     const k = `${cur[2]}>${res.tone}`; state.conf[k] = (state.conf[k] || 0) + 1;
-    state.total++; if (ok) { state.right++; streak++; } else streak = 0;
+    state.total++; if (ok) { state.right++; streak++; if (opts.xp) opts.xp(1); } else streak = 0;
     save(); renderScore(); renderMatrix();
     $("sayFb").innerHTML = ok ? `<span style="color:var(--tv-ok)">✓ That sounded like tone ${res.tone}.</span> Nice!` : `<span style="color:var(--tv-danger)">That sounded more like tone ${res.tone}</span> (${TONE[res.tone][0].toLowerCase()}). Tone ${cur[2]} is ${TONE[cur[2]][0].toLowerCase()}: listen and try again.`;
-    TV.log("troptones", "Said a tone", `${cur[1]} → ${ok ? "right" : "tone " + res.tone}`);
+    TV.log("tropyglot", "Said a tone", `${cur[1]} → ${ok ? "right" : "tone " + res.tone}`);
   }
   function drawSay(res) {
     const W = 100, H = 56, tgt = CONTOUR[cur[2]];
@@ -243,7 +192,7 @@ Hear and learn the Mandarin tones | Hear the tones, | then nail them. | In Manda
     $("hz").textContent = cur[0];
     $("py").textContent = cur[1];
     $("mean").textContent = cur[3];
-    state.total++; if (ok) { state.right++; streak++; } else streak = 0;
+    state.total++; if (ok) { state.right++; streak++; if (opts.xp) opts.xp(1); } else streak = 0;
     save(); renderScore(); renderMatrix();
     if (state.mode !== "read") say(cur[0]);
     if (!ok) TV.toast(state.mode === "pair" ? `It was ${cur[2].join(" + ")}` : `It was tone ${cur[2]}`);
@@ -304,8 +253,8 @@ Hear and learn the Mandarin tones | Hear the tones, | then nail them. | In Manda
   $("play").addEventListener("click", () => say(cur[0]));
   $("slow").addEventListener("click", () => say(cur[0], 0.5));
   $("next").addEventListener("click", newRound);
-  document.addEventListener("keydown", (e) => {
-    if (/input|textarea|select/i.test(e.target.tagName) || e.ctrlKey || e.metaKey) return;
+  on(document, "keydown", (e) => {
+    if (/input|textarea|select/i.test(((e.composedPath && e.composedPath()[0]) || e.target).tagName || "") || e.ctrlKey || e.metaKey) return;
     if (e.key === "Enter") { e.preventDefault(); newRound(); }
     else if (e.key === "r" || e.key === "R") say(cur[0]);
     else if (/^[1-4]$/.test(e.key) && state.mode !== "pair" && !answered) { const b = $("answer").querySelector(`[data-t="${e.key}"]`); if (b) b.click(); }
@@ -325,3 +274,10 @@ Hear and learn the Mandarin tones | Hear the tones, | then nail them. | In Manda
   window.TropTones = { classify, detectPitch, SINGLE, PAIRS, strip };
   renderMatrix();
   newRound();
+
+  return () => {
+    offs.forEach((f) => f());
+    try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) { /* */ }
+    try { if (typeof recStream !== "undefined" && recStream) recStream.getTracks().forEach((t) => t.stop()); } catch (e) { /* */ }
+  };
+}

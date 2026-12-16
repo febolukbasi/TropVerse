@@ -46,7 +46,7 @@
   }
   // extra words people might search for
   const TAGS = {
-    tropyglot: "language youtube words vocabulary spanish french", tropcode: "programming python javascript java games learn",
+    tropyglot: "language youtube words vocabulary spanish french courses mandarin chinese tones pinyin japanese hiragana katakana kana korean hangul alphabet", tropcode: "programming python javascript java games learn",
     tropcards: "flashcards study memorise memorize spaced repetition anki quiz mandarin chinese japanese kana hiragana korean greek cyrillic russian vocabulary exam",
     trally: "list prices shopping wishlist pdf export spend", tropsplit: "bills group friends trip debt owe currency",  tropsave: "savings goal budget piggy money plan",
     traveltropia: "trip holiday itinerary budget visa map", troppack: "packing list luggage suitcase holiday checklist",
@@ -57,8 +57,8 @@
     tropfit: "clothes outfits wardrobe closet fashion", 
     tropchef: "recipe cooking kitchen grams cups oven shopping",  tropnotes: "notes markdown notebook write ideas checklist",  tropbudget: "budget expenses spending money income monthly categories", 
     troptype: "typing speed test wpm keyboard practice",  tropgeo: "geoguessr geography countries maps flags languages travel guide",
-    tropkana: "japanese hiragana katakana kana alphabet learn japan", tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropsudoku: "sudoku puzzle numbers logic game", troptrivia: "trivia quiz general knowledge questions pub quiz daily", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
-    tropchess: "chess schaak tactics openings endgame puzzles guide", troptones: "mandarin chinese tones pinyin pronunciation listening",  
+    tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropsudoku: "sudoku puzzle numbers logic game", troptrivia: "trivia quiz general knowledge questions pub quiz daily", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
+    tropchess: "chess schaak tactics openings endgame puzzles guide",  
     tropgym: "gym workout program schema plan split diet food meal plan calories macros protein bulk cut lose weight muscle log lifting fitness strength sets reps personal record",  tropshop: "shopping grocery boodschappen list supermarket aisle",  tropdev: "json regex base64 uuid hash timestamp jwt developer code",
     tropunits: "convert units metric imperial length weight temperature", troppass: "password generator passphrase strong security pin",
     troppick: "random wheel spin coin flip dice teams picker shuffle",
@@ -239,6 +239,12 @@
       const due = cards.decks.reduce((a, d) => a + (d.cards || []).filter((c) => c.s === "learn" || (c.s === "review" && c.due <= eod.getTime())).length, 0);
       const fresh = cards.decks.reduce((a, d) => a + Math.min((d.cards || []).filter((c) => c.s === "new").length, d.newPerDay || 15), 0);
       tile("tropcards", due ? `${due} to review` : fresh ? `${fresh} new cards` : "All done ✓", due ? `plus up to ${fresh} new` : fresh ? "nothing to review today" : "come back tomorrow");
+    }
+    // Mandarin course
+    const zh = J("tropmandarin.v1");
+    if (zh && zh.sum && (Object.keys(zh.log || {}).length || Object.keys(zh.cards || {}).length)) {
+      const did = zh.log && zh.log[todayKey];
+      tile("tropyglot", did ? `Mandarin day ${zh.sum.day} ✓` : `Mandarin day ${zh.sum.day}`, `${esc2(zh.sum.title)}${zh.sum.due ? " · " + zh.sum.due + " cards due" : ""}`, "#/mandarin");
     }
     // today's workout
     const gym = J("tropgym.v1");

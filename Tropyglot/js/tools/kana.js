@@ -1,43 +1,21 @@
-Learn hiragana and katakana | Read Japanese kana | in a week. | Pick the rows you want, then type what you see. TropKana remembers which characters you miss and shows them more often. Tap any kana in the chart to hear it. | Hiragana and katakana trainer: type the romaji, choose rows, see your weak characters and hear each kana.
-===STYLE===
-    .setup { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
-    .rows { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
-    .arena { display: grid; place-items: center; gap: 14px; padding: 26px 12px 30px; text-align: center; }
-    .kana { font: 500 clamp(90px, 20vw, 150px)/1 "Hiragino Sans", "Yu Gothic", "Meiryo", "Noto Sans JP", sans-serif; }
-    .kana.word { font-size: clamp(54px, 11vw, 96px); letter-spacing: .04em; }
-    .ans { width: min(100%, 260px); height: 60px; text-align: center; font: 700 28px var(--tv-mono); }
-    .ans.bad { border-color: var(--tv-danger); }
-    .hint { min-height: 24px; color: var(--tv-text-2); }
-    .score { font: 700 15px var(--tv-mono); color: var(--tv-text-2); }
-    .opts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: min(100%, 520px); }
-    .opts button { height: 72px; border-radius: 14px; border: 1px solid var(--tv-line-strong); background: var(--tv-surface); color: var(--tv-text); font: 600 36px "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; cursor: pointer; }
-    .opts button.right { background: var(--tv-ok-soft); border-color: var(--tv-ok); } .opts button.wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
-    .chart { display: grid; grid-template-columns: repeat(5, minmax(0, 64px)); gap: 6px; }
-    .chart.y { grid-template-columns: repeat(3, minmax(0, 64px)); }
-    .cell { padding: 6px 2px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-surface); text-align: center; cursor: pointer; color: var(--tv-text); font: inherit; }
-    .cell b { display: block; font: 500 26px "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
-    .cell span { font-size: 11.5px; color: var(--tv-text-3); }
-    .charts { display: flex; flex-wrap: wrap; gap: 22px; }
-    .charts h3 { margin: 0 0 8px; font-size: 14px; color: var(--tv-text-2); }
-===BODY===
-    <div class="setup">
-      <div class="tv-segmented" id="script"><button type="button" data-v="h">Hiragana あ</button><button type="button" data-v="k">Katakana ア</button><button type="button" data-v="b">Both</button></div>
-      <div class="tv-segmented" id="mode"><button type="button" data-v="type">Type romaji</button><button type="button" data-v="pick">Pick the kana</button><button type="button" data-v="words">Read words</button></div>
-    </div>
-    <div class="rows" id="rows"></div>
-    <section class="tv-card"><div class="arena" id="arena">
-      <div class="score" id="score"></div>
-      <div class="kana" id="kana" lang="ja"></div>
-      <input class="tv-input ans" id="ans" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Romaji">
-      <div class="opts" id="opts" hidden></div>
-      <div class="hint" id="hint"></div>
-      <div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--ghost" type="button" id="skip">Show answer (Esc)</button><button class="tv-btn tv-btn--ghost" type="button" id="say">🔊 Hear it</button></div>
-    </div></section>
-    <section class="tv-card tv-card--pad" style="margin-top:16px">
-      <div class="tv-card__head"><h2>Chart</h2><span class="tv-small">Red = you often miss it. Tap to hear.</span></div>
-      <div class="charts" id="charts"></div>
-    </section>
-===SCRIPT===
+// kana: merged into Tropyglot from TropVerse's TropKana. Mounted in a shadow root by pages/courses.js.
+// Saved progress stays in localStorage under the old key, so nothing is lost.
+export const STYLE = "\n    \n    .setup { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }\n    .rows { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }\n    .arena { display: grid; place-items: center; gap: 14px; padding: 26px 12px 30px; text-align: center; }\n    .kana { font: 500 clamp(90px, 20vw, 150px)/1 \"Hiragino Sans\", \"Yu Gothic\", \"Meiryo\", \"Noto Sans JP\", sans-serif; }\n    .kana.word { font-size: clamp(54px, 11vw, 96px); letter-spacing: .04em; }\n    .ans { width: min(100%, 260px); height: 60px; text-align: center; font: 700 28px var(--tv-mono); }\n    .ans.bad { border-color: var(--tv-danger); }\n    .hint { min-height: 24px; color: var(--tv-text-2); }\n    .score { font: 700 15px var(--tv-mono); color: var(--tv-text-2); }\n    .opts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; width: min(100%, 520px); }\n    .opts button { height: 72px; border-radius: 14px; border: 1px solid var(--tv-line-strong); background: var(--tv-surface); color: var(--tv-text); font: 600 36px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", sans-serif; cursor: pointer; }\n    .opts button.right { background: var(--tv-ok-soft); border-color: var(--tv-ok); } .opts button.wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }\n    .chart { display: grid; grid-template-columns: repeat(5, minmax(0, 64px)); gap: 6px; }\n    .chart.y { grid-template-columns: repeat(3, minmax(0, 64px)); }\n    .cell { padding: 6px 2px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-surface); text-align: center; cursor: pointer; color: var(--tv-text); font: inherit; }\n    .cell b { display: block; font: 500 26px \"Hiragino Sans\", \"Yu Gothic\", \"Noto Sans JP\", sans-serif; }\n    .cell span { font-size: 11.5px; color: var(--tv-text-3); }\n    .charts { display: flex; flex-wrap: wrap; gap: 22px; }\n    .charts h3 { margin: 0 0 8px; font-size: 14px; color: var(--tv-text-2); }\n  ";
+export const HTML = "\n    <div class=\"setup\">\n      <div class=\"tv-segmented\" id=\"script\"><button type=\"button\" data-v=\"h\">Hiragana あ</button><button type=\"button\" data-v=\"k\">Katakana ア</button><button type=\"button\" data-v=\"b\">Both</button></div>\n      <div class=\"tv-segmented\" id=\"mode\"><button type=\"button\" data-v=\"type\">Type romaji</button><button type=\"button\" data-v=\"pick\">Pick the kana</button><button type=\"button\" data-v=\"words\">Read words</button></div>\n    </div>\n    <div class=\"rows\" id=\"rows\"></div>\n    <section class=\"tv-card\"><div class=\"arena\" id=\"arena\">\n      <div class=\"score\" id=\"score\"></div>\n      <div class=\"kana\" id=\"kana\" lang=\"ja\"></div>\n      <input class=\"tv-input ans\" id=\"ans\" autocomplete=\"off\" autocapitalize=\"off\" spellcheck=\"false\" aria-label=\"Romaji\">\n      <div class=\"opts\" id=\"opts\" hidden></div>\n      <div class=\"hint\" id=\"hint\"></div>\n      <div class=\"tv-row\" style=\"justify-content:center\"><button class=\"tv-btn tv-btn--ghost\" type=\"button\" id=\"skip\">Show answer (Esc)</button><button class=\"tv-btn tv-btn--ghost\" type=\"button\" id=\"say\">🔊 Hear it</button></div>\n    </div></section>\n    <section class=\"tv-card tv-card--pad\" style=\"margin-top:16px\">\n      <div class=\"tv-card__head\"><h2>Chart</h2><span class=\"tv-small\">Red = you often miss it. Tap to hear.</span></div>\n      <div class=\"charts\" id=\"charts\"></div>\n    </section>\n  ";
+
+export function mount(root, opts = {}) {
+  const offs = [];
+  const on = (t, ev, fn, o) => { t.addEventListener(ev, fn, o); offs.push(() => t.removeEventListener(ev, fn, o)); };
+
+  const TV = window.TropVerse;
+  const $ = (id) => root.getElementById(id);
+  const esc = TV.esc;
+  const KEY = "tropkana.v1";
+  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  const parseDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+
   const ROWS = [
     ["a", "Vowels", "a i u e o", "あいうえお", "アイウエオ"], ["k", "K", "ka ki ku ke ko", "かきくけこ", "カキクケコ"], ["s", "S", "sa shi su se so", "さしすせそ", "サシスセソ"],
     ["t", "T", "ta chi tsu te to", "たちつてと", "タチツテト"], ["n", "N", "na ni nu ne no", "なにぬねの", "ナニヌネノ"], ["h", "H", "ha hi fu he ho", "はひふへほ", "ハヒフヘホ"],
@@ -117,7 +95,7 @@ Learn hiragana and katakana | Read Japanese kana | in a week. | Pick the rows yo
   }
   function wordDone(ok) {
     const st = (state.wstats = state.wstats || {}); const x = (st[wcur.kana] = st[wcur.kana] || { n: 0, miss: 0 }); x.n++; if (!ok) x.miss++;
-    streak = ok ? streak + 1 : 0; save();
+    streak = ok ? streak + 1 : 0; if (ok && opts.xp) opts.xp(1); save();
     $("hint").innerHTML = `<b>${esc(wcur.hep)}</b> · ${esc(wcur.mean)}`;
     say(wcur.kana);
     setTimeout(nextWord, ok ? 1100 : 1800);
@@ -144,7 +122,7 @@ Learn hiragana and katakana | Read Japanese kana | in a week. | Pick the rows yo
     const st = state.stats[k] || { n: 0, miss: 0 };
     st.n++; if (!ok) st.miss++;
     state.stats[k] = st; save();
-    streak = ok ? streak + 1 : 0;
+    streak = ok ? streak + 1 : 0; if (ok && opts.xp) opts.xp(1);
   }
   const accepts = (x, v) => v === x.r || (ALT[x.r] || []).includes(v);
   $("ans").addEventListener("input", () => {
@@ -176,7 +154,7 @@ Learn hiragana and katakana | Read Japanese kana | in a week. | Pick the rows yo
     if (!b || $("opts").dataset.lock) return;
     const ok = b.dataset.k === ch(cur);
     $("opts").querySelectorAll("button").forEach((x) => { if (x.dataset.k === ch(cur)) x.classList.add("right"); else if (x === b) x.classList.add("wrong"); });
-    record(ok); renderCharts();
+    record(ok); renderCharts(); if (ok && opts.xp) opts.xp(1);
     $("opts").dataset.lock = "1";
     setTimeout(() => { delete $("opts").dataset.lock; next(); }, ok ? 450 : 1200);
   });
@@ -208,3 +186,10 @@ Learn hiragana and katakana | Read Japanese kana | in a week. | Pick the rows yo
   $("mode").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) { state.mode = b.dataset.v; save(); renderRows(); next(); } });
   window.TropKana = { WLIST, collapse, parseWord, ALL, accepts };
   renderRows(); renderCharts(); next();
+
+  return () => {
+    offs.forEach((f) => f());
+    try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) { /* */ }
+    
+  };
+}

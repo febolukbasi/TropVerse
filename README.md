@@ -1,21 +1,21 @@
 # TropVerse
 
-Thirty-seven free tools in one website and one GitHub repo. Every tool shares one look
+Thirty-five free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Category | Tools |
 |---|---|
-| Learn | Tropyglot, TropCode, TropCards, TropTones, **TropKana** |
-| Skills | TropGeo (GeoGuessr guide), TropChess (chess guide), TropType, **TropMusic** |
+| Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
+| Skills | TropGeo (GeoGuessr guide), TropChess (chess guide), TropType, TropMusic |
 | Organise | TropNotes, TropShop |
 | Money | Trally, TropSplit, TropSave, TropBudget |
-| Health | **TropGym** (programs, food plans and a workout log) |
+| Health | TropGym (programs, food plans and a workout log) |
 | Travel | TravelTropia, TropPack, TropZone |
-| Design | TropPalette, Tralue, TropPix, TropQR, **TropCSS**, **TropDraw** |
+| Design | TropPalette, Tralue, TropPix, TropQR, TropCSS, TropDraw |
 | Files & text | FileTrop, TropPDF, TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
-| Play | **TropBench**, **TropSudoku**, **TropTrivia** |
+| Play | TropBench, TropSudoku, TropTrivia |
 
 On the home page you can star ☆ favourites (they move to the top and to the front
 of the site menu) and make your own collections with ＋.
@@ -81,7 +81,7 @@ Edit a token in `assets/tropverse.css` (`--tv-bg`, `--tv-r` for corners,
 2. Change `data-site` in its `index.html`.
 3. Add one line to `SITES` in `assets/tropverse.js`:
    ```js
-   { id: "tropnew", name: "TropNew", path: "TropNew", icon: "Nw", color: "#7fd1c7", cat: "Everyday", desc: "What it does", isNew: true },
+   { id: "tropnew", name: "TropNew", path: "TropNew", icon: "Nw", color: "#7fd1c7", cat: "Everyday", desc: "What it does" },
    ```
    It appears on the home page and in the site menu everywhere.
 
@@ -102,6 +102,18 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## What changed in this version
+
+**December 2026, part 6: one place for languages.** TropTones and TropKana moved into
+Tropyglot, together with a new 30-day Mandarin course. Tropyglot has a new Courses page
+with: Mandarin in 30 days (daily lesson and 60-minute timer, flashcards for about 190 words
+and phrases, shadowing with a pronunciation check, six travel and small-talk role-plays,
+a listening quiz and the sounds Dutch, German, Turkish and English speakers mix up),
+Mandarin tones, a Japanese kana drill and Korean Hangul. Practice there counts toward
+Tropyglot's XP and streak. The old TropTones, TropKana and TropMandarin addresses forward
+to Tropyglot and saved progress is kept. The course tools live in `Tropyglot/js/tools/`
+and run in a shadow root (`Tropyglot/js/pages/courses.js`) so their styles and Tropyglot's
+never mix. Tropyglot's interface is now English only (the "translate to" language for
+subtitles and words still works for every language). The "New" badges are gone.
 
 **December 2026, part 5: the tools talk to each other.**
 - **Send to…** Notes, recipes, packing lists, training plans, meeting times and any text
