@@ -107,7 +107,7 @@ Then open http://localhost:8000.
 Tropyglot, together with a new 30-day Mandarin course. Tropyglot has a new Courses page
 with: Mandarin in 30 days (daily lesson and 60-minute timer, flashcards for about 190 words
 and phrases, shadowing with a pronunciation check, six travel and small-talk role-plays,
-a listening quiz and the sounds Dutch, German, Turkish and English speakers mix up),
+a listening quiz and the sounds English speakers mix up),
 Mandarin tones, a Japanese kana drill and Korean Hangul. Practice there counts toward
 Tropyglot's XP and streak. The old TropTones, TropKana and TropMandarin addresses forward
 to Tropyglot and saved progress is kept. The course tools live in `Tropyglot/js/tools/`
