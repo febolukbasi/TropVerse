@@ -242,7 +242,7 @@ const STYLES = [
  {id:"culture",name:"Culture & History",emoji:"🏛️",w:{h:3,c:1},pace:2.5,mult:1,stay:"Characterful hotel in the old town",
   desc:"Museums, ancient sites and the stories behind them.",
   acts:["Guided history tour of {city}","Main museum of {city}","Old town architecture walk","Local craft workshop","Historic monument visit","Cultural performance"],
-  eve:["Traditional dinner in a historic setting","Evening concert or theatre","Illuminated old town walk"],
+  eve:["Traditional dinner in a historic setting","Evening concert or theatre","Evening walk through the lit-up centre"],
   pack:["Comfortable shoes","Modest clothing for religious sites","Guidebook / audio-guide app","Notebook","Day bag"]},
  {id:"food",name:"Food & Wine",emoji:"🍷",w:{f:3,r:1,c:1},pace:3,mult:1.2,stay:"Boutique guesthouse near the food scene",
   desc:"Markets, tastings and the table as the main attraction.",
