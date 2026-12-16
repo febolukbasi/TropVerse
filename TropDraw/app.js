@@ -214,4 +214,72 @@
   let wip = null; try { wip = JSON.parse(localStorage.getItem(KEY + ".wip") || "null"); } catch {}
   if (wip && wip.img) loadImage(wip.img, () => { currentId = wip.id || null; $("name").value = wip.name || ""; ui(); });
   ui(); drawGrid(); gallery();
+
+  /* ---------- Learn: drawing fundamentals with practice sheets ---------- */
+  const LESSONS = [
+    { id: "lines", em: "✏️", t: "Confident lines", g: "dots",
+      why: "Clean, confident lines make even a simple sketch look good. Short, hairy 'chicken-scratch' strokes usually come from drawing slowly with only the wrist.",
+      tips: ["Long lines come from the shoulder, medium ones from the elbow – keep the wrist for small details.", "Ghost first: hover and rehearse the motion two or three times, then draw it in one go.", "Smooth beats accurate at the start – a fluid line that misses a little is better than a shaky one that hits.", "Rotate the page (or your tablet) so you always pull lines in your most comfortable direction."],
+      ex: "Connect each pair of dots with one smooth stroke. Don't fix or go over a line – just move on to the next pair." },
+    { id: "ellipses", em: "⭕", t: "Circles & ellipses", g: "frames",
+      why: "Ellipses are everywhere – cups, wheels, eyes, the ends of every cylinder. A circle is just an ellipse seen straight on.",
+      tips: ["Draw through the ellipse: go round it two or three times in one continuous motion, so it stays smooth and closed.", "Use your shoulder and keep the speed even – slowing down makes lumps.", "Aim to touch all four sides of the box you're filling, so you practise hitting a target, not just making a shape."],
+      ex: "Fill every box with one ellipse that touches all four sides. Thin boxes give narrow ellipses, square ones give circles." },
+    { id: "forms", em: "🧊", t: "From shapes to forms", g: "forms",
+      why: "Almost everything can be built from four simple forms: sphere, box, cylinder and cone. Shapes are flat; forms have depth.",
+      tips: ["Draw through your forms – sketch the hidden back edges lightly so you understand the whole object.", "A cylinder is a box with ellipses at the ends; a cone is a cylinder that shrinks to a point.", "Add a few curved contour lines across a form to show which way its surface turns."],
+      ex: "Draw each of the four forms in its frame, showing hidden edges lightly. Then draw a mug, a phone or a lamp built only from these forms." },
+    { id: "persp", em: "📐", t: "Perspective basics", g: "persp",
+      why: "Perspective makes things shrink as they move away. Parallel lines that run away from you meet at a vanishing point on the horizon – your eye level.",
+      tips: ["One-point perspective: you look straight at the front of a box; only the depth lines go to one vanishing point.", "Two-point perspective: you look at a corner; each set of side lines goes to its own vanishing point.", "Vertical lines stay vertical in both.", "Objects above the horizon show their underside, objects below it show their top."],
+      ex: "Using the horizon and vanishing points, draw five boxes: some above the horizon, some below, and one crossing it." },
+    { id: "light", em: "💡", t: "Light & shading", g: "value",
+      why: "Shading turns a circle into a ball. Pick one light direction first and stay consistent – that's most of the magic.",
+      tips: ["Learn the light pattern: highlight, light, core shadow (darkest part of the object), reflected light, cast shadow.", "Squint at your drawing: it hides details and shows you the big light and dark shapes.", "Build darks slowly in layers; a full range from white to black makes a drawing pop."],
+      ex: "Fill the 5 value boxes from white to black in even steps. Then shade the sphere with light coming from the arrow, and add its cast shadow on the ground." },
+    { id: "gesture", em: "🤸", t: "Gesture drawing", g: "gesture",
+      why: "Gesture captures movement and energy before any detail. It's the quickest way to make figures, animals and poses feel alive.",
+      tips: ["Start with a single 'line of action' – the curve that runs through the whole pose.", "Work fast: 30 to 60 seconds per pose stops you from getting stuck on details.", "Exaggerate a little – stiff and accurate looks worse than lively and slightly off."],
+      ex: "Find photos of people or animals in motion. In each frame, draw one pose in 30–60 seconds: line of action first, then the big shapes." },
+    { id: "prop", em: "📏", t: "Proportions", g: "prop",
+      why: "Proportions are relative sizes. Measuring against one unit – like the height of the head – keeps a drawing from drifting.",
+      tips: ["Use the head as your unit: an adult stands roughly 7½–8 heads tall; the hips sit about halfway.", "Compare sizes and angles all the time: 'is this wider or taller than that?'", "Check from a distance or flip the image – mistakes jump out when you see it fresh."],
+      ex: "Draw a standing figure using the head-height guide: head in box 1, chest by line 2, hips around 4, knees near 6, feet at 8." },
+    { id: "contour", em: "👁️", t: "Seeing: contours & negative space", g: "contour",
+      why: "Most drawing problems are seeing problems. These exercises train you to draw what's really there, not what you think something looks like.",
+      tips: ["Blind contour: look only at the object (your hand, a plant) and slowly trace its edges without looking at the screen.", "Negative space: draw the shapes between and around things – like the gaps between chair legs. They're easier to see correctly.", "Go slow on purpose: the goal is attention, not a pretty result."],
+      ex: "Left frame: blind contour of your own hand (don't peek!). Right frame: draw only the empty spaces around a chair or a plant." }
+  ];
+  function guideSheet(kind) {
+    blank(); const c = ctx; c.save(); c.globalAlpha = 1; c.globalCompositeOperation = "source-over";
+    c.strokeStyle = c.fillStyle = "#c3ccd8"; c.lineWidth = 2; c.font = "600 22px system-ui, sans-serif"; c.lineCap = "round";
+    const R = (a, b) => a + Math.random() * (b - a);
+    const fr = (x, y, w, h, label) => { c.strokeRect(x, y, w, h); if (label) c.fillText(label, x + 10, y + 28); };
+    const arrow = (x1, y1, x2, y2) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); const a = Math.atan2(y2 - y1, x2 - x1); c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - 18 * Math.cos(a - .4), y2 - 18 * Math.sin(a - .4)); c.lineTo(x2 - 18 * Math.cos(a + .4), y2 - 18 * Math.sin(a + .4)); c.closePath(); c.fill(); };
+    if (kind === "dots") for (let i = 0; i < 14; i++) { const x = R(90, 1190), y = R(70, 730), a = R(0, Math.PI * 2), l = R(160, 520); const x2 = Math.min(1220, Math.max(60, x + Math.cos(a) * l)), y2 = Math.min(760, Math.max(40, y + Math.sin(a) * l)); [[x, y], [x2, y2]].forEach(([px, py]) => { c.beginPath(); c.arc(px, py, 7, 0, 7); c.fill(); }); }
+    if (kind === "frames") { const ws = [[260, 260], [380, 180], [180, 300], [420, 120], [300, 220], [140, 140], [360, 260], [220, 110]]; let x = 50, y = 50, rowH = 0; ws.forEach(([w, h]) => { if (x + w > 1240) { x = 50; y += rowH + 40; rowH = 0; } fr(x, y, w, h); x += w + 40; rowH = Math.max(rowH, h); }); }
+    if (kind === "forms") ["Sphere", "Box", "Cylinder", "Cone"].forEach((l, i) => fr(40 + i * 305, 150, 285, 450, l));
+    if (kind === "persp") { const hy = 330; c.beginPath(); c.moveTo(0, hy); c.lineTo(W, hy); c.stroke(); c.fillText("Horizon (eye level)", 520, hy - 12); [[120, hy], [1160, hy]].forEach(([vx, vy], k) => { c.beginPath(); c.arc(vx, vy, 9, 0, 7); c.fill(); c.fillText("VP " + (k + 1), vx - 22, vy + 40); c.save(); c.globalAlpha = .45; c.lineWidth = 1; for (let j = -5; j <= 5; j++) { c.beginPath(); c.moveTo(vx, vy); c.lineTo(k ? 0 : W, vy + j * 150); c.stroke(); } c.restore(); }); }
+    if (kind === "value") { for (let i = 0; i < 5; i++) fr(60 + i * 130, 120, 120, 120, String(i + 1)); c.fillText("white  →  black", 250, 290); c.beginPath(); c.arc(860, 430, 170, 0, 7); c.stroke(); arrow(1190, 80, 1010, 270); c.fillText("light", 1150, 66); c.beginPath(); c.moveTo(560, 640); c.lineTo(1220, 640); c.stroke(); c.fillText("ground", 1120, 670); }
+    if (kind === "gesture") for (let i = 0; i < 6; i++) fr(40 + (i % 3) * 405, 40 + Math.floor(i / 3) * 370, 385, 350, (i + 1) + " · 45 s");
+    if (kind === "prop") { const top = 40, hh = 88, x = 520, w = 240; for (let i = 0; i <= 8; i++) { c.beginPath(); c.moveTo(x, top + i * hh); c.lineTo(x + w, top + i * hh); c.stroke(); if (i < 8) c.fillText(String(i + 1), x - 36, top + i * hh + 54); } c.beginPath(); c.moveTo(x + w / 2, top); c.lineTo(x + w / 2, top + 8 * hh); c.setLineDash([8, 10]); c.stroke(); c.setLineDash([]); c.fillText("1 head", x + w + 20, top + 54); }
+    if (kind === "contour") { fr(40, 60, 580, 680, "Blind contour – don't look!"); fr(660, 60, 580, 680, "Negative space"); }
+    c.restore(); commit();
+  }
+  function learnUI() {
+    const done = state.learnDone || {}; const cur = LESSONS.find((l) => l.id === state.lesson) || LESSONS[0]; const i = LESSONS.indexOf(cur);
+    $("lprog").textContent = `${LESSONS.filter((l) => done[l.id]).length} / ${LESSONS.length} done`;
+    $("lchips").innerHTML = LESSONS.map((l, k) => `<button type="button" class="lchip" data-l="${l.id}" aria-pressed="${l.id === cur.id}">${done[l.id] ? "✓" : k + 1}. ${l.t}</button>`).join("");
+    $("lbody").innerHTML = `<div class="lesson"><h3>${cur.em} ${cur.t}</h3><p>${cur.why}</p><ul>${cur.tips.map((x) => `<li>${x}</li>`).join("")}</ul><p class="lex"><b>Exercise:</b> ${cur.ex}</p>
+      <div class="bar" style="margin-top:10px"><button class="tv-btn tv-btn--primary" type="button" data-lact="practice">✏️ Start practice sheet</button><button class="tv-btn" type="button" data-lact="done">${done[cur.id] ? "✓ Done (undo)" : "Mark as done"}</button>${LESSONS[i + 1] ? `<button class="tv-btn" type="button" data-lact="next">Next: ${LESSONS[i + 1].t} →</button>` : ""}</div></div>`;
+  }
+  $("learn").addEventListener("click", (e) => {
+    const ch = e.target.closest("[data-l]"); if (ch) { state.lesson = ch.dataset.l; save(); learnUI(); return; }
+    const b = e.target.closest("[data-lact]"); if (!b) return; const cur = LESSONS.find((l) => l.id === state.lesson) || LESSONS[0];
+    if (b.dataset.lact === "practice") { if (dirty && !confirm("Replace the canvas with a practice sheet? (You can undo, and your gallery is safe.)")) return;
+      guideSheet(cur.g); currentId = null; $("name").value = "Practice – " + cur.t; state.tool = "brush"; state.size = Math.min(state.size, 4); save(); ui(); $("board").scrollIntoView({ behavior: "smooth", block: "center" }); TV.toast("Practice sheet ready – the grey guides are part of the sheet"); }
+    if (b.dataset.lact === "done") { state.learnDone = state.learnDone || {}; if (state.learnDone[cur.id]) delete state.learnDone[cur.id]; else state.learnDone[cur.id] = true; save(); learnUI(); }
+    if (b.dataset.lact === "next") { state.lesson = LESSONS[LESSONS.indexOf(cur) + 1].id; save(); learnUI(); $("learn").scrollIntoView({ behavior: "smooth", block: "start" }); }
+  });
+  learnUI();
 })();

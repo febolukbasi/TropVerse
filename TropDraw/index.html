@@ -43,6 +43,11 @@
     .gi img { width: 100%; display: block; aspect-ratio: 1280 / 800; object-fit: cover; background: #fff; cursor: pointer; }
     .gi div { display: flex; justify-content: space-between; align-items: center; padding: 6px 8px; font-size: 12.5px; gap: 4px; }
     .gi span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .lchips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .lchip { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .lchip[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
+    .lesson h3 { margin: 0 0 6px; } .lesson p { margin: 6px 0; line-height: 1.55; } .lesson ul { margin: 6px 0 10px; padding-left: 20px; line-height: 1.6; }
+    .lex { background: var(--tv-raised); border: 1px solid var(--tv-line); border-radius: 12px; padding: 10px 12px; }
   </style>
   <script src="../assets/tropverse.js" data-site="tropdraw"></script>
 </head>
@@ -83,6 +88,9 @@
         <p class="tv-small">Keys: <span class="tv-kbd">B</span> brush, <span class="tv-kbd">M</span> marker, <span class="tv-kbd">E</span> eraser, <span class="tv-kbd">L</span> line, <span class="tv-kbd">A</span> arrow, <span class="tv-kbd">R</span> rectangle, <span class="tv-kbd">O</span> ellipse, <span class="tv-kbd">T</span> text, <span class="tv-kbd">F</span> fill, <span class="tv-kbd">I</span> colour picker, <span class="tv-kbd">[</span> <span class="tv-kbd">]</span> size. Hold <span class="tv-kbd">Shift</span> for straight lines, squares and circles.</p>
       </div>
     </div>
+    <section class="tv-card tv-card--pad" style="margin-top:16px" id="learn"><div class="tv-card__head" style="margin:0 0 6px"><h2>Learn the fundamentals</h2><span class="tv-small" id="lprog"></span></div>
+      <p class="tv-small" style="margin:0 0 12px">Eight short lessons in the order most drawing courses use: lines → ellipses → forms → perspective → light → figures. Each one puts a practice sheet on the canvas – save it to the gallery to watch yourself improve. Go deeper with the free <a href="https://drawabox.com" target="_blank" rel="noopener">Drawabox</a> course.</p>
+      <div class="lchips" id="lchips"></div><div id="lbody"></div></section>
     <section class="tv-card tv-card--pad" style="margin-top:16px"><div class="tv-card__head" style="margin:0 0 10px"><h2>Gallery</h2><span class="tv-small" id="gcount"></span></div><div class="gallery" id="gallery"></div></section>
   </main>
 
