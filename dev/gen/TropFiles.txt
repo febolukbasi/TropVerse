@@ -1,0 +1,35 @@
+Images, conversions and PDFs | Every file job, | one place. | Resize and compress images, convert audio, video and images between formats, and merge, split or build PDFs. Everything runs in your browser – files never leave your device. | Resize images, convert files and edit PDFs in your browser
+===STYLE===
+    .ftabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+    .ftab { flex: 1 1 180px; display: grid; gap: 2px; text-align: left; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); font: inherit; cursor: pointer; }
+    .ftab b { font-size: 16px; } .ftab span { font-size: 13px; color: var(--tv-muted); }
+    .ftab[aria-selected="true"] { border-color: var(--tv-accent); box-shadow: 0 0 0 2px color-mix(in srgb, var(--tv-accent) 35%, transparent); }
+    .fframe { width: 100%; border: 0; display: block; min-height: 620px; background: transparent; border-radius: 16px; }
+===BODY===
+    <div class="ftabs" role="tablist" aria-label="File tools">
+      <button class="ftab" type="button" role="tab" data-t="images" aria-controls="fwrap"><b>🖼️ Images</b><span>Resize, crop, compress, rename in bulk</span></button>
+      <button class="ftab" type="button" role="tab" data-t="convert" aria-controls="fwrap"><b>🔁 Convert</b><span>Audio, video and image formats</span></button>
+      <button class="ftab" type="button" role="tab" data-t="pdf" aria-controls="fwrap"><b>📄 PDF</b><span>Merge, split, reorder, images → PDF</span></button>
+    </div>
+    <div id="fwrap"></div>
+    <p class="tv-small" style="margin-top:10px">Tip: link straight to a tab, e.g. <code>TropFiles/#pdf</code>. Files are processed on your device and never uploaded.</p>
+===SCRIPT===
+  const TABS = { images: "../TropPix/", convert: "../FileTrop/", pdf: "../TropPDF/" };
+  const frames = {};
+  function fit(f) { try { const d = f.contentDocument; if (!d || !d.body) return; f.style.height = Math.max(620, d.documentElement.scrollHeight) + "px"; } catch (e) { /* cross-origin: keep min height */ } }
+  function show(t) {
+    if (!TABS[t]) t = "images";
+    document.querySelectorAll(".ftab").forEach((b) => b.setAttribute("aria-selected", b.dataset.t === t));
+    Object.values(frames).forEach((f) => (f.hidden = true));
+    let f = frames[t];
+    if (!f) {
+      f = frames[t] = document.createElement("iframe"); f.className = "fframe"; f.title = { images: "Images", convert: "Convert files", pdf: "PDF tools" }[t]; f.src = TABS[t];
+      f.addEventListener("load", () => { fit(f); try { const ro = new ResizeObserver(() => fit(f)); ro.observe(f.contentDocument.documentElement); f.contentDocument.addEventListener("click", () => setTimeout(() => fit(f), 60)); } catch (e) {} });
+      $("fwrap").appendChild(f);
+    }
+    f.hidden = false; setTimeout(() => fit(f), 50);
+    if (location.hash.slice(1) !== t) history.replaceState(null, "", "#" + t);
+  }
+  document.querySelector(".ftabs").addEventListener("click", (e) => { const b = e.target.closest("[data-t]"); if (b) show(b.dataset.t); });
+  window.addEventListener("hashchange", () => show(location.hash.slice(1)));
+  show(location.hash.slice(1));

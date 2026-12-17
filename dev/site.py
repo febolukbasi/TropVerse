@@ -174,21 +174,22 @@ json.dump(manifest, open("manifest.webmanifest", "w"), indent=1)
 
 # ---------- service worker ----------
 precache, h = [], hashlib.sha256()
+EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"]}  # tools shown inside another tool
 for s in SITES:
     if s["id"] == "trophub":
         precache.append("index.html"); precache.append("share.html"); continue
-    folder = s["path"]
-    if not os.path.isdir(folder):
+    for folder in [s["path"]] + EMBEDDED.get(s["id"], []):
+      if not os.path.isdir(folder):
         continue
-    for dp, dn, fn in os.walk(folder):
-        dn[:] = [d for d in dn if not d.startswith(".")]
-        for f in fn:
-            p = os.path.normpath(os.path.join(dp, f)).replace(os.sep, "/")
-            if f.startswith(".") or f in ("LICENSE", "README.md", "sw.js") or f.endswith((".md", ".map", ".py")):
-                continue
-            if os.path.getsize(p) > 3_000_000:  # big media loads on demand
-                continue
-            precache.append(p)
+      for dp, dn, fn in os.walk(folder):
+          dn[:] = [d for d in dn if not d.startswith(".")]
+          for f in fn:
+              p = os.path.normpath(os.path.join(dp, f)).replace(os.sep, "/")
+              if f.startswith(".") or f in ("LICENSE", "README.md", "sw.js") or f.endswith((".md", ".map", ".py")):
+                  continue
+              if os.path.getsize(p) > 3_000_000:  # big media loads on demand
+                  continue
+              precache.append(p)
 for p in ["assets/tropverse.css", "assets/tropverse.js", "assets/hub.js", "assets/hub.css", "manifest.webmanifest"] + [f"assets/icons/{x}" for x in os.listdir("assets/icons")] + [f"assets/favicons/{x}" for x in os.listdir("assets/favicons")]:
     if os.path.exists(p) and p not in precache:
         precache.append(p)

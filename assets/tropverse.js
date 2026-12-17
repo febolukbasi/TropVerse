@@ -49,11 +49,9 @@
 
     { id: "troppalette", name: "TropPalette", path: "TropPalette", icon: "Pa", color: "#c194f0", cat: "Design", desc: "Palettes, image colours, contrast" },
     { id: "tralue", name: "TropValue", path: "TropValue", icon: "px", color: "#959cf6", cat: "Design", desc: "Convert px, em, rem, vw and more" },
-    { id: "troppix", name: "TropPix", path: "TropPix", icon: "Im", color: "#e694e6", cat: "Design", desc: "Resize, crop and compress images" },
     { id: "tropqr", name: "TropQR", path: "TropQR", icon: "QR", color: "#97adf7", cat: "Design", desc: "QR codes for links, Wi-Fi and contacts" },
 
-    { id: "filetrop", name: "FileTrop", path: "FileTrop", icon: "Fi", color: "#6fa3f2", cat: "Files & text", desc: "Convert audio, video and images" },
-    { id: "troppdf", name: "TropPDF", path: "TropPDF", icon: "PD", color: "#ed7a6e", cat: "Files & text", desc: "Merge, split and make PDFs" },
+    { id: "tropfiles", name: "TropFiles", path: "TropFiles", icon: "Fi", color: "#6fa3f2", cat: "Files & text", desc: "Images, file conversion and PDFs" },
     { id: "troptext", name: "TropText", path: "TropText", icon: "Tx", color: "#a6bbc9", cat: "Files & text", desc: "Count, clean, convert and compare text" },
 
     { id: "tropfit", name: "TropFit", path: "TropFit", icon: "Ft", color: "#f2879b", cat: "Everyday", desc: "Outfits from your own closet" },
@@ -255,6 +253,7 @@
     return Array.isArray(items) ? items : [];
   }
   function log(site, action, detail) {
+    site = { troppix: "tropfiles", filetrop: "tropfiles", troppdf: "tropfiles" }[site] || site;
     if (!site) return;
     var items = getActivity();
     var now = Date.now();
@@ -621,7 +620,7 @@
   function mount() {
     registerSW();
     offlineBadge();
-    if (framed) return;
+    if (framed) { root.classList.add("tv-framed"); return; }
 
     // A page without data-site gets no shared chrome.
     var isHub = !siteId;

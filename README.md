@@ -12,8 +12,8 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Money | TropTally, TropSplit, TropSave, TropBudget |
 | Health | TropGym (programs, food plans and a workout log) |
 | Travel | TravelTropia, TropPack, TropZone |
-| Design | TropPalette, TropValue, TropPix, TropQR, TropCSS, TropDraw |
-| Files & text | FileTrop, TropPDF, TropText, TropDev |
+| Design | TropPalette, TropValue, TropQR, TropCSS, TropDraw |
+| Files & text | TropFiles (images, file conversion and PDFs), TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
 | Play | TropBench, TropSudoku, TropTrivia |
 

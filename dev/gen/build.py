@@ -22,6 +22,7 @@ SITES = {
   "TropMusic":    ("tropmusic", "♪", "#d98cff", "Skills", "Piano, metronome, tuner and ear training"),
   "TropBench":    ("tropbench", "⚡", "#ffd45c", "Play", "Test your reaction time and memory"),
   "TropTrivia":   ("troptrivia", "?", "#e7a0ff", "Play", "General knowledge quiz"),
+  "TropFiles":    ("tropfiles", "Fi", "#6fa3f2", "Files & text", "Images, file conversion and PDFs"),
 }
 
 def build(name):
