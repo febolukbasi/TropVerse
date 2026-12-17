@@ -235,9 +235,12 @@
           <label class="tv-check learned"><input type="checkbox" data-learn="drills"> I've done the drills</label>
         </section>
 
-        <section class="tv-card tv-card--pad lesson" id="puzzles" data-title="9. Mate-in-one puzzles">
-          <h2>9. Mate-in-one puzzles</h2>
-          <p class="why">Spotting checkmate in one is the first tactic every strong player has on autopilot. Each puzzle has exactly one move that mates. Tap the piece, then the square. Look at every check first: checks, captures, threats.</p>
+        <section class="tv-card tv-card--pad lesson" id="puzzles" data-title="9. Puzzles by rating">
+          <h2>9. Puzzles by rating</h2>
+          <p class="why">259 real puzzles from games played on Lichess, each with its Lichess rating (from 450 to 3000). Pick a level, or let your own puzzle rating choose. The first move is your opponent's – then find the best reply. Longer puzzles keep going: the opponent answers and you find the next move.</p>
+          <div class="tv-row" style="margin-bottom:12px;flex-wrap:wrap;gap:8px"><label class="tv-small" for="pLevel">Difficulty</label><select class="tv-input" id="pLevel" style="max-width:260px">
+            <option value="auto">🎯 Match my rating</option><option value="400-800">Beginner · 400–800</option><option value="800-1200">Casual · 800–1200</option><option value="1200-1600">Club player · 1200–1600</option><option value="1600-2000">Strong · 1600–2000</option><option value="2000-3200">Expert · 2000+</option><option value="mate">♚ Checkmates only (all levels)</option></select>
+            <span class="tv-small" id="pRating"></span></div>
           <div class="drill">
             <div id="pBoard"></div>
             <div class="tv-stack">
@@ -245,7 +248,7 @@
               <div class="target" id="pTitle" style="font-size:22px">—</div>
               <div id="pMsg" style="min-height:44px"></div>
               <div class="tv-row"><button class="tv-btn" type="button" id="pHint">💡 Hint</button><button class="tv-btn" type="button" id="pShow">Show the answer</button><button class="tv-btn tv-btn--primary" type="button" id="pNext">Next puzzle →</button></div>
-              <p class="tv-small" style="margin:0">Puzzles go from simple (few pieces) to busier positions. All 40 were checked by a chess engine.</p>
+              <p class="tv-small" style="margin:0">Puzzles: <a href="https://database.lichess.org/#puzzles" target="_blank" rel="noopener">Lichess puzzle database</a> (public domain). Every solution was checked move by move.</p>
             </div>
           </div>
           <label class="tv-check learned"><input type="checkbox" data-learn="puzzles"> I've solved the puzzles</label>
