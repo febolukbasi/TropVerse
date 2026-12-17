@@ -23,6 +23,9 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
     .clue .sample { font: 700 24px/1.3 var(--tv-font); margin-bottom: 4px; }
     .clue span { display: block; color: var(--tv-text-2); font-size: 14px; }
     .tbl td, .tbl th { font-size: 14px; }
+    #drillPick { flex-wrap: wrap; height: auto; max-width: 100%; }
+    #drillPick button { flex: 1 1 auto; }
+    .land td:first-child { white-space: normal !important; font-family: inherit !important; font-weight: 600 !important; color: inherit !important; }
     .tbl td:first-child { font-family: var(--tv-mono); font-weight: 700; color: var(--tv-accent); white-space: nowrap; }
     .note { padding: 12px 14px; border-radius: 12px; background: var(--tv-accent-soft); font-size: 14.5px; margin: 12px 0 0; }
     .quiz { display: grid; place-items: center; gap: 14px; padding: 20px 8px; text-align: center; }
@@ -144,7 +147,7 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
             <li><b>Soil colour:</b> deep <b>red soil</b> – Brazil, much of Africa (Kenya, Uganda, Madagascar), parts of Australia and Southeast Asia. <b>Black volcanic soil</b> – Iceland, Guatemala, Indonesia's volcano islands.</li>
           </ul>
           <h3>Landscapes</h3>
-          <div class="tv-table-wrap"><table class="tv-table tbl"><thead><tr><th>You see…</th><th>Think…</th></tr></thead><tbody>
+          <div class="tv-table-wrap"><table class="tv-table tbl land"><thead><tr><th>You see…</th><th>Think…</th></tr></thead><tbody>
             <tr><td>Birch and pine forests, lakes, red wooden houses</td><td>Sweden, Finland, Norway, the Baltics, Russia</td></tr>
             <tr><td>Dry hills, olive trees, tall thin cypresses</td><td>Mediterranean: Spain, Portugal, Italy, Greece, Croatia, Albania, Turkey</td></tr>
             <tr><td>Tall eucalyptus with peeling bark</td><td>Australia – but also planted all over Brazil, Uruguay, Portugal, Spain and South Africa</td></tr>

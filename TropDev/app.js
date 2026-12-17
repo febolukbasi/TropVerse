@@ -285,5 +285,20 @@
   $("urlCopy").addEventListener("click", () => copy($("urlIn").value));
   urlRun();
   window.TropDevCron = { parseCron, describe, nextRuns };
-  tab(["json", "regex", "enc", "hash", "uuid", "time", "jwt", "base", "cron", "url"].includes(state.tab) ? state.tab : "json");
+  /* chmod */
+  const WHO = [["Owner", "u"], ["Group", "g"], ["Others", "o"]];
+  $("chTbl").querySelector("tbody").innerHTML = WHO.map(([n], i) => `<tr><th>${n}</th>${[4, 2, 1].map((b) => `<td><input type="checkbox" data-w="${i}" data-b="${b}" aria-label="${n} ${b === 4 ? "read" : b === 2 ? "write" : "execute"}"></td>`).join("")}</tr>`).join("");
+  function chShow(oct) {
+    const d = oct.padStart(3, "0").slice(-3).split("").map(Number);
+    $("chTbl").querySelectorAll("[data-w]").forEach((c) => { c.checked = !!(d[+c.dataset.w] & +c.dataset.b); });
+    const sym = d.map((v) => (v & 4 ? "r" : "-") + (v & 2 ? "w" : "-") + (v & 1 ? "x" : "-")).join("");
+    $("chSym").textContent = sym;
+    const words = d.map((v, i) => `${WHO[i][0].toLowerCase()} can ${[v & 4 && "read", v & 2 && "write", v & 1 && "execute"].filter(Boolean).join(", ") || "do nothing"}`).join("; ");
+    $("chCmd").textContent = `chmod ${d.join("")} file\nchmod u=${sym.slice(0, 3).replace(/-/g, "")},g=${sym.slice(3, 6).replace(/-/g, "")},o=${sym.slice(6).replace(/-/g, "")} file\n\n${words}`;
+  }
+  $("chOct").addEventListener("input", () => { const v = $("chOct").value.replace(/[^0-7]/g, "").slice(-3); if (v.length === 3) chShow(v); });
+  $("chTbl").addEventListener("change", () => { const d = [0, 0, 0]; $("chTbl").querySelectorAll("[data-w]").forEach((c) => { if (c.checked) d[+c.dataset.w] += +c.dataset.b; }); $("chOct").value = d.join(""); chShow(d.join("")); });
+  document.querySelectorAll("[data-ch]").forEach((b) => b.addEventListener("click", () => { $("chOct").value = b.dataset.ch; chShow(b.dataset.ch); }));
+  chShow("755");
+  tab(["json", "regex", "enc", "hash", "uuid", "time", "jwt", "base", "cron", "url", "chmod"].includes(state.tab) ? state.tab : "json");
 })();

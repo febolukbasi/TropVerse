@@ -33,7 +33,7 @@ Typing speed test and practice | Type faster, | make fewer typos. | Start typing
     .focusbar { display: flex; gap: 8px; align-items: center; justify-content: center; margin: 0 0 8px; font-size: 14px; color: var(--tv-text-2); }
 ===BODY===
     <div class="opts">
-      <div class="tv-segmented" id="lang"><button type="button" data-v="en">English</button><button type="button" data-v="nl">Nederlands</button><button type="button" data-v="custom">My text</button></div>
+      <div class="tv-segmented" id="lang"><button type="button" data-v="en">English</button><button type="button" data-v="nl">Nederlands</button><button type="button" data-v="quote">Quotes</button><button type="button" data-v="code">Code</button><button type="button" data-v="custom">My text</button></div>
       <div class="tv-segmented" id="mode"><button type="button" data-v="time">time</button><button type="button" data-v="words">words</button></div>
       <div class="tv-segmented" id="amount"></div>
       <label class="tv-check"><input type="checkbox" id="punct"> punctuation</label>
@@ -65,6 +65,8 @@ Typing speed test and practice | Type faster, | make fewer typos. | Start typing
     </section>
 ===SCRIPT===
   const EN = "the be to of and a in that have it for not on with he as you do at this but his by from they we say her she or an will my one all would there their what so up out if about who get which go me when make can like time no just him know take people into year your good some could them see other than then now look only come its over think also back after use two how our work first well way even new want because any these give day most us is was are been has had did said very much where through long should those while home before here still life great every under last never same another few old small since might house again place world thing find tell ask feel try leave call keep let begin seem help talk turn start show hear play run move live believe hold bring happen write provide sit stand lose pay meet include continue set learn change lead understand watch follow stop create speak read allow add spend grow open walk win offer remember love consider appear buy wait serve die send expect build stay fall cut reach kill remain".split(" ");
+  const QUOTES = ["A journey of a thousand miles begins with a single step.", "Well begun is half done.", "Actions speak louder than words.", "The early bird catches the worm, but the second mouse gets the cheese.", "Practice makes perfect, so keep your fingers moving and your eyes on the screen.", "Fortune favours the bold.", "Knowledge is power.", "Where there is a will, there is a way.", "Rome was not built in a day, and neither is a fast typing speed.", "Do not count your chickens before they hatch.", "The pen is mightier than the sword.", "When in Rome, do as the Romans do.", "All that glitters is not gold.", "Slow and steady wins the race.", "An apple a day keeps the doctor away.", "Better late than never, but never late is better.", "Two heads are better than one.", "Every cloud has a silver lining.", "Necessity is the mother of invention.", "Look before you leap, and check your spelling before you send.", "Time and tide wait for no man.", "Curiosity killed the cat, but satisfaction brought it back.", "Beauty is in the eye of the beholder.", "Many hands make light work.", "Do not judge a book by its cover.", "The quick brown fox jumps over the lazy dog while the five boxing wizards jump quickly."];
+  const CODE = ["const sum = (a, b) => a + b;", "for (let i = 0; i < items.length; i++) { total += items[i].price; }", "if (user && user.isAdmin) { return showDashboard(); }", "def greet(name): return f\"Hello, {name}!\"", "import json; data = json.loads(text)", "SELECT name, email FROM users WHERE active = 1 ORDER BY name;", "<a href=\"/about\" class=\"nav-link\">About us</a>", "git commit -m \"Fix the login bug\" && git push origin main", "fetch(url).then((res) => res.json()).then(console.log);", "const [count, setCount] = useState(0);", "while (queue.length > 0) { const node = queue.shift(); visit(node); }", "public static void main(String[] args) { System.out.println(\"Hi\"); }", "body { margin: 0; font-family: system-ui, sans-serif; }", "numbers = [x * x for x in range(10) if x % 2 == 0]", "export default function App() { return <h1>Hello</h1>; }", "try { await save(doc); } catch (err) { console.error(err); }", "npm install --save-dev vite && npm run dev", "let map = new Map(); map.set(\"key\", 42);"];
   const NL = "de het een en van ik te dat die in is je niet op met voor zijn er maar om hij ook als dan aan bij nog wat of uit door naar zo kan al wel moet heb worden dit was over hier nu hebben we zij hoe waar wie werd geen meer veel kunnen zou alles iets mij hem haar ons jullie hun mijn jouw onze toen tot omdat want dus nooit altijd vaak soms misschien echt goed groot klein nieuw oud lang kort mooi snel langzaam vandaag morgen gisteren tijd dag week jaar uur huis werk school stad land water brood koffie thee fiets auto trein boek vriend familie kind mensen man vrouw hand hoofd oog weer zon regen wind kijken lopen gaan komen zien zeggen doen maken weten denken geven nemen willen zitten staan liggen eten drinken lezen schrijven spreken horen werken spelen leren wonen kopen betalen helpen vragen antwoorden beginnen stoppen blijven houden voelen lachen slapen fietsen koken wachten".split(" ");
   const PUNCT = [",", ".", "?", "!", ";", ":"];
   let state = TV.load(KEY, null);
@@ -75,7 +77,7 @@ Typing speed test and practice | Type faster, | make fewer typos. | Start typing
   const rnd = (n) => Math.floor(Math.random() * n);
 
   function makeWords(n) {
-    if (state.focus && state.focus.length && state.lang !== "custom") {
+    if (state.focus && state.focus.length && !["custom", "quote", "code"].includes(state.lang)) {
       const src0 = state.lang === "nl" ? NL : EN;
       const fw = src0.filter((w) => state.focus.some((k) => w.includes(k)));
       if (fw.length >= 15) {
@@ -83,6 +85,11 @@ Typing speed test and practice | Type faster, | make fewer typos. | Start typing
         for (let i = 0; i < n; i++) { let w = Math.random() < 0.8 ? fw[rnd(fw.length)] : src0[rnd(src0.length)]; if (out.length && w === out[out.length - 1]) w = fw[rnd(fw.length)]; out.push(w); }
         return out;
       }
+    }
+    if (state.lang === "quote" || state.lang === "code") {
+      const bank = state.lang === "code" ? CODE : QUOTES; const out = []; let last = -1;
+      while (out.length < (state.mode === "words" ? n : Math.max(n, 40))) { let k = rnd(bank.length); if (k === last) k = (k + 1) % bank.length; last = k; out.push(...bank[k].split(" ")); if (state.mode === "words" && out.length >= n) break; }
+      return state.mode === "words" ? out.slice(0, Math.max(n, out.length)) : out;
     }
     if (state.lang === "custom") {
       const w = state.custom.trim().split(/\s+/).filter(Boolean);
@@ -120,7 +127,7 @@ Typing speed test and practice | Type faster, | make fewer typos. | Start typing
     $("punct").checked = state.punct; $("nums").checked = state.nums;
     $("customBox").hidden = state.lang !== "custom";
     $("customText").value = state.custom;
-    $("punct").disabled = $("nums").disabled = state.lang === "custom";
+    $("punct").disabled = $("nums").disabled = ["custom", "quote", "code"].includes(state.lang);
   }
   function reset() {
     keyRun = {};
@@ -252,7 +259,7 @@ Typing speed test and practice | Type faster, | make fewer typos. | Start typing
     if (!samples.length || samples.length < Math.floor((now - started) / 1000)) samples.push(Math.round(s.wpm));
     $("box").classList.remove("typing");
     live();
-    const test = `${state.lang === "custom" ? "own text" : state.lang === "nl" ? "Dutch" : "English"} · ${state.amount} ${state.mode === "time" ? "s" : "words"}${state.punct && state.lang !== "custom" ? " · punct" : ""}${state.nums && state.lang !== "custom" ? " · nums" : ""}`;
+    const test = `${state.lang === "custom" ? "own text" : state.lang === "quote" ? "quotes" : state.lang === "code" ? "code" : state.lang === "nl" ? "Dutch" : "English"} · ${state.amount} ${state.mode === "time" ? "s" : "words"}${state.punct && state.lang !== "custom" ? " · punct" : ""}${state.nums && state.lang !== "custom" ? " · nums" : ""}`;
     const prevBest = Math.max(0, ...state.hist.filter((h) => h.test === test).map((h) => h.wpm));
     const rec = { t: Date.now(), test, wpm: Math.round(s.wpm), raw: Math.round(s.raw), acc: Math.round(s.acc * 10) / 10, secs: Math.round((now - started) / 1000) };
     if (s.mins * 60 < 3 || rec.wpm === 0) { reset(); return; }
@@ -278,7 +285,7 @@ Typing speed test and practice | Type faster, | make fewer typos. | Start typing
     return Object.entries(state.keymiss || {}).filter(([, [n]]) => n >= 15).map(([k, [n, m]]) => ({ k, n, rate: m / n })).filter((x) => x.rate > 0.02).sort((a, b) => b.rate - a.rate).slice(0, 8);
   }
   function renderFocus() {
-    const on = state.focus && state.focus.length && state.lang !== "custom";
+    const on = state.focus && state.focus.length && !["custom", "quote", "code"].includes(state.lang);
     $("focusbar").hidden = !on;
     if (on) $("focusbar").innerHTML = `Practising your weak keys: <b style="font-family:var(--tv-mono)">${state.focus.map(esc).join(" ")}</b> <button class="tv-btn tv-btn--sm" type="button" id="focusOff">Back to normal words</button>`;
   }
@@ -299,7 +306,7 @@ Typing speed test and practice | Type faster, | make fewer typos. | Start typing
     $("hist").innerHTML = h.slice(0, 20).map((x) => `<tr><td>${new Date(x.t).toLocaleString(undefined, { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</td><td>${esc(x.test)}</td><td><b>${x.wpm}</b></td><td>${x.acc}%</td><td>${x.raw}</td></tr>`).join("") || `<tr><td colspan="5" class="tv-small">No tests yet.</td></tr>`;
   }
   document.addEventListener("click", (e) => {
-    if (e.target.closest("#practise")) { state.focus = weakKeys().slice(0, 4).map((x) => x.k); if (state.lang === "custom") state.lang = "en"; save(); setupOpts(); renderFocus(); reset(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+    if (e.target.closest("#practise")) { state.focus = weakKeys().slice(0, 4).map((x) => x.k); if (["custom", "quote", "code"].includes(state.lang)) state.lang = "en"; save(); setupOpts(); renderFocus(); reset(); window.scrollTo({ top: 0, behavior: "smooth" }); }
     if (e.target.closest("#focusOff")) { state.focus = []; save(); renderFocus(); reset(); }
   });
   const focus = () => { inp.focus({ preventScroll: true }); $("box").classList.remove("blur"); };

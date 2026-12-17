@@ -27,7 +27,7 @@ JSON, regex, Base64 and more | Small dev tools, | no ads, no upload. | Format JS
     .qtable td { padding: 4px 6px; border-top: 1px solid var(--tv-line); }
     .qtable input { width: 100%; font-family: var(--tv-mono); }
 ===BODY===
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="cron">Cron</button><button type="button" data-tab="url">URL</button><button type="button" data-tab="base">Number base</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="cron">Cron</button><button type="button" data-tab="url">URL</button><button type="button" data-tab="chmod">chmod</button><button type="button" data-tab="base">Number base</button></div>
 
     <section data-p="json" class="tv-card tv-card--pad">
       <div class="bar"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="jFmt">Format</button><button class="tv-btn tv-btn--sm" type="button" id="jMin">Minify</button><label class="tv-check"><input type="checkbox" id="jSort"> Sort keys</label><select class="tv-select" id="jInd" style="width:auto;height:34px"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="t">tabs</option></select><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="jCopy">Copy result</button><span class="msg" id="jMsg"></span></div>
@@ -54,6 +54,14 @@ JSON, regex, Base64 and more | Small dev tools, | no ads, no upload. | Format JS
       <div class="kv" id="hOut"></div>
     </section>
 
+    <section data-p="chmod" class="tv-card tv-card--pad" hidden>
+      <h2 style="margin:0 0 4px">File permissions (chmod)</h2>
+      <p class="tv-small" style="margin:0 0 12px">Tick the boxes or type a number like 755 – both stay in sync.</p>
+      <div class="tv-table-wrap"><table class="tv-table" id="chTbl"><thead><tr><th></th><th>Read (4)</th><th>Write (2)</th><th>Execute (1)</th></tr></thead><tbody></tbody></table></div>
+      <div class="tv-row" style="flex-wrap:wrap;gap:10px;margin-top:12px"><label class="tv-field"><span class="tv-label">Octal</span><input class="tv-input" id="chOct" value="755" maxlength="4" style="width:90px;font-family:var(--tv-mono)"></label><div><span class="tv-label">Symbolic</span><div id="chSym" style="font:20px var(--tv-mono)">rwxr-xr-x</div></div></div>
+      <pre class="out" id="chCmd" style="margin-top:12px"></pre>
+      <div class="tv-row" style="flex-wrap:wrap;gap:6px"><span class="tv-small">Common:</span><button class="tv-btn tv-btn--sm" type="button" data-ch="644">644 files</button><button class="tv-btn tv-btn--sm" type="button" data-ch="755">755 folders & scripts</button><button class="tv-btn tv-btn--sm" type="button" data-ch="600">600 private keys</button><button class="tv-btn tv-btn--sm" type="button" data-ch="700">700 private folder</button><button class="tv-btn tv-btn--sm" type="button" data-ch="775">775 shared group</button></div>
+    </section>
     <section data-p="uuid" class="tv-card tv-card--pad" hidden>
       <div class="bar"><button class="tv-btn tv-btn--primary" type="button" id="uGen">New UUIDs</button><label>How many <input class="tv-input" type="number" id="uN" value="5" min="1" max="500" style="width:90px;display:inline-block"></label><label class="tv-check"><input type="checkbox" id="uUp"> UPPERCASE</label><label class="tv-check"><input type="checkbox" id="uNoDash"> no dashes</label><button class="tv-btn tv-btn--sm" type="button" id="uCopy">Copy all</button></div>
       <pre class="out uuids" id="uOut" style="min-height:120px"></pre>
@@ -377,4 +385,19 @@ JSON, regex, Base64 and more | Small dev tools, | no ads, no upload. | Format JS
   $("urlCopy").addEventListener("click", () => copy($("urlIn").value));
   urlRun();
   window.TropDevCron = { parseCron, describe, nextRuns };
-  tab(["json", "regex", "enc", "hash", "uuid", "time", "jwt", "base", "cron", "url"].includes(state.tab) ? state.tab : "json");
+  /* chmod */
+  const WHO = [["Owner", "u"], ["Group", "g"], ["Others", "o"]];
+  $("chTbl").querySelector("tbody").innerHTML = WHO.map(([n], i) => `<tr><th>${n}</th>${[4, 2, 1].map((b) => `<td><input type="checkbox" data-w="${i}" data-b="${b}" aria-label="${n} ${b === 4 ? "read" : b === 2 ? "write" : "execute"}"></td>`).join("")}</tr>`).join("");
+  function chShow(oct) {
+    const d = oct.padStart(3, "0").slice(-3).split("").map(Number);
+    $("chTbl").querySelectorAll("[data-w]").forEach((c) => { c.checked = !!(d[+c.dataset.w] & +c.dataset.b); });
+    const sym = d.map((v) => (v & 4 ? "r" : "-") + (v & 2 ? "w" : "-") + (v & 1 ? "x" : "-")).join("");
+    $("chSym").textContent = sym;
+    const words = d.map((v, i) => `${WHO[i][0].toLowerCase()} can ${[v & 4 && "read", v & 2 && "write", v & 1 && "execute"].filter(Boolean).join(", ") || "do nothing"}`).join("; ");
+    $("chCmd").textContent = `chmod ${d.join("")} file\nchmod u=${sym.slice(0, 3).replace(/-/g, "")},g=${sym.slice(3, 6).replace(/-/g, "")},o=${sym.slice(6).replace(/-/g, "")} file\n\n${words}`;
+  }
+  $("chOct").addEventListener("input", () => { const v = $("chOct").value.replace(/[^0-7]/g, "").slice(-3); if (v.length === 3) chShow(v); });
+  $("chTbl").addEventListener("change", () => { const d = [0, 0, 0]; $("chTbl").querySelectorAll("[data-w]").forEach((c) => { if (c.checked) d[+c.dataset.w] += +c.dataset.b; }); $("chOct").value = d.join(""); chShow(d.join("")); });
+  document.querySelectorAll("[data-ch]").forEach((b) => b.addEventListener("click", () => { $("chOct").value = b.dataset.ch; chShow(b.dataset.ch); }));
+  chShow("755");
+  tab(["json", "regex", "enc", "hash", "uuid", "time", "jwt", "base", "cron", "url", "chmod"].includes(state.tab) ? state.tab : "json");

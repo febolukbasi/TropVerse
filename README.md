@@ -103,6 +103,17 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 7: sharper tools.** TropChess has 259 rated Lichess puzzles
+(450–3000) with a difficulty picker, multi-move solutions and your own puzzle rating.
+TropMusic can analyse a song: drop in an audio file to get the tempo, key, Camelot code
+and loudness, or tap along to a YouTube video. TropGeo gained a 76-country meta guide,
+look-alike pairs, a coverage list, many more plate and landscape clues and four new drills.
+TropTrivia lost its niche questions and gained 207 general-knowledge ones (419 in total).
+TropPix, FileTrop and TropPDF are now one tool, TropFiles (old links forward). Trally and
+Tralue are now TropTally and TropValue. Smaller additions: Quotes and Code modes in
+TropType, a chmod calculator in TropDev, frequency, force, torque and density in TropUnits,
+drawing lessons in TropDraw, and a much more accurate TravelTropia trip guide.
+
 **December 2026, part 6: one place for languages.** TropTones and TropKana moved into
 Tropyglot, together with a new 30-day Mandarin course. Tropyglot has a new Courses page
 with: Mandarin in 30 days (daily lesson and 60-minute timer, flashcards for about 190 words
