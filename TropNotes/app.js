@@ -179,6 +179,11 @@
     open(n.id, true);
   }
   $("newBtn").addEventListener("click", () => newNote());
+  $("todayBtn").addEventListener("click", () => {
+    const start = new Date(); start.setHours(0, 0, 0, 0);
+    const hit = state.notes.find((n) => n.created >= +start && /#daily\b/.test(n.text));
+    if (hit) { $("search").value = ""; open(hit.id, true); } else newNote("daily");
+  });
   $("tpl").addEventListener("change", () => { const k = $("tpl").value; $("tpl").value = ""; if (k) newNote(k); });
   $("sort").value = state.sort || "updated";
   $("sort").addEventListener("change", () => { state.sort = $("sort").value; save(); renderList(); });

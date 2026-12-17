@@ -1,4 +1,4 @@
-Test your reaction time and memory | Benchmark | your brain. | Seven quick tests of reaction speed, aim and memory, like Human Benchmark but private: every score is saved on your device so you can watch yourself improve. | Brain benchmark: reaction time, aim trainer, number memory, sequence memory, verbal memory, visual memory and the chimp test, with personal bests and history.
+Test your reaction time and memory | Benchmark | your brain. | Eight quick tests of reaction speed, aim and memory, like Human Benchmark but private: every score is saved on your device so you can watch yourself improve. | Brain benchmark: reaction time, aim trainer, number memory, sequence memory, verbal memory, visual memory and the chimp test, with personal bests and history.
 ===STYLE===
     .tests { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); }
     .test { text-align: left; background: var(--tv-surface); border: 1px solid var(--tv-line); border-radius: 18px; padding: 16px; cursor: pointer; color: var(--tv-text); font: inherit; display: flex; flex-direction: column; gap: 6px; transition: border-color .15s, transform .15s; }
@@ -64,6 +64,7 @@ Test your reaction time and memory | Benchmark | your brain. | Seven quick tests
     verbal: { name: "Verbal memory", ic: "📖", d: "Seen this word before, or is it new? 3 lives.", unit: "points" },
     visual: { name: "Visual memory", ic: "🔳", d: "Remember which squares lit up. The grid keeps growing.", unit: "level" },
     chimp: { name: "Chimp test", ic: "🐒", d: "Click the numbers in order — they hide after the first click.", unit: "numbers", note: (v) => (v >= 9 ? "Chimp level! Trained chimpanzees famously do this well." : "") },
+    stroop: { name: "Colour clash", ic: "🎨", d: "Click the INK colour, not the word. As many as you can in 30 seconds.", unit: "correct", note: (v) => (v >= 35 ? "Lightning focus." : v >= 25 ? "Sharp – well above average." : v >= 15 ? "Solid. Keep practising." : "The brain loves reading – it's hard to ignore!") },
   };
   let state = TV.load(KEY, null) || {};
   state = { scores: {}, ...state };
@@ -252,6 +253,21 @@ Test your reaction time and memory | Benchmark | your brain. | Seven quick tests
         }
       },
       cont: round,
+    };
+  })();
+  /* ---------- colour clash (Stroop) ---------- */
+  RUN.stroop = (() => {
+    const COLS = [["RED", "#e5484d"], ["BLUE", "#3e8ef7"], ["GREEN", "#30a46c"], ["YELLOW", "#f5c400"], ["PURPLE", "#8e4ec6"]];
+    let ok = 0, bad = 0, ink = 0, end = 0;
+    function next() {
+      const w = Math.floor(Math.random() * COLS.length); do { ink = Math.floor(Math.random() * COLS.length); } while (ink === w && Math.random() < 0.8);
+      const left = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+      setA("", `<div><p>${left}s · ✓ ${ok} · ✗ ${bad}</p><div style="font-size:64px;font-weight:900;letter-spacing:2px;color:${COLS[ink][1]};margin:10px 0 18px">${COLS[w][0]}</div><div class="tv-row" style="justify-content:center;flex-wrap:wrap;gap:8px">${COLS.map(([n, c], i) => `<button class="tv-btn" type="button" data-ink="${i}" style="min-width:92px;border-color:${c}"><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${c};margin-right:6px"></span>${n.toLowerCase()}</button>`).join("")}</div></div>`);
+    }
+    return {
+      intro() { intro("stroop"); },
+      start() { ok = 0; bad = 0; end = Date.now() + 30000; next(); const t = setInterval(() => { if (Date.now() >= end) { stopAll(); record("stroop", ok, { bad }); result("stroop", ok, `${bad} mistake${bad === 1 ? "" : "s"}`); } }, 200); cleanup.push(() => clearInterval(t)); },
+      hit(e) { const b = e.target.closest("[data-ink]"); if (!b || Date.now() >= end) return; if (+b.dataset.ink === ink) ok++; else bad++; next(); },
     };
   })();
   /* ---------- events ---------- */

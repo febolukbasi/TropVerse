@@ -63,7 +63,7 @@
   </header>
 
   <main class="tv-container tv-tool-main">
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="wheel">🎡 Wheel</button><button type="button" data-tab="coin">🪙 Coin</button><button type="button" data-tab="dice">🎲 Dice</button><button type="button" data-tab="num">🔢 Number</button><button type="button" data-tab="teams">👥 Teams</button><button type="button" data-tab="order">🔀 Shuffle</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="wheel">🎡 Wheel</button><button type="button" data-tab="coin">🪙 Coin</button><button type="button" data-tab="dice">🎲 Dice</button><button type="button" data-tab="num">🔢 Number</button><button type="button" data-tab="teams">👥 Teams</button><button type="button" data-tab="order">🔀 Shuffle</button><button type="button" data-tab="ask">🔮 Yes / No</button><button type="button" data-tab="letter">🔤 Letter</button></div>
 
     <section data-p="wheel" class="pane">
       <div class="tv-card tv-card--pad"><div class="wheelbox"><canvas id="wheel" width="920" height="920"></canvas><span class="pointer"></span></div><div class="winner" id="winner"></div><div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="spin">Spin</button></div></div>
@@ -74,6 +74,12 @@
       </div>
     </section>
 
+    <section data-p="ask" class="tv-card" hidden>
+      <div class="big"><input class="tv-input" id="askQ" placeholder="Ask a yes-or-no question (optional)" style="max-width:420px;text-align:center" aria-label="Your question"><div class="coin" id="askA" style="background:radial-gradient(circle at 35% 30%,#e9dcff,#9c7ce8 55%,#5a3fa8);color:#fff;font-size:30px">?</div><div class="tv-segmented" id="askMode"><button type="button" data-m="yn">Yes / No</button><button type="button" data-m="ynm">Yes / No / Maybe</button><button type="button" data-m="ball">Magic answers</button></div><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="askGo">Ask</button><p class="stat" id="askHist"></p></div>
+    </section>
+    <section data-p="letter" class="tv-card" hidden>
+      <div class="big"><div class="coin" id="letA" style="font-size:64px;background:radial-gradient(circle at 35% 30%,#d8f6ff,#5ec4e6 55%,#2a7c9c);color:#fff">?</div><label class="tv-check"><input type="checkbox" id="letHard"> Leave out hard letters (Q, X, Z, Y)</label><label class="tv-check"><input type="checkbox" id="letNoRep" checked> No repeats until all are used</label><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="letGo">Pick a letter</button><p class="stat" id="letHist">Great for Scattergories, word games and “name a country that starts with…”.</p></div>
+    </section>
     <section data-p="coin" class="tv-card" hidden>
       <div class="big"><div class="coin" id="coin">?</div><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="flip">Flip</button><p class="stat" id="coinStat"></p><div class="hist" id="coinHist"></div></div>
     </section>

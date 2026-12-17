@@ -44,6 +44,7 @@
     .glassbg { position: absolute; inset: 0; background: radial-gradient(circle at 20% 30%, #ff6b9d 0 18%, transparent 19%), radial-gradient(circle at 78% 70%, #4dabf7 0 22%, transparent 23%), radial-gradient(circle at 60% 20%, #ffd43b 0 12%, transparent 13%), linear-gradient(135deg, #6741d9, #1c7ed6); }
     .glass { position: relative; width: min(280px, 80%); padding: 24px; color: #fff; font-weight: 600; }
     .fluid { font-weight: 800; line-height: 1.1; text-align: center; word-break: break-word; }
+    #tabs { flex-wrap: wrap; height: auto; max-width: 100%; }
   </style>
   <script src="../assets/tropverse.js" data-site="tropcss"></script>
 </head>
@@ -57,7 +58,7 @@
   </header>
 
   <main class="tv-container tv-tool-main">
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="grad">Gradient</button><button type="button" data-v="shadow">Box shadow</button><button type="button" data-v="radius">Corners &amp; blobs</button><button type="button" data-v="glass">Glass</button><button type="button" data-v="clamp">Fluid type</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="grad">Gradient</button><button type="button" data-v="shadow">Box shadow</button><button type="button" data-v="radius">Corners &amp; blobs</button><button type="button" data-v="glass">Glass</button><button type="button" data-v="tshadow">Text shadow</button><button type="button" data-v="clamp">Fluid type</button></div>
     <div class="wrap">
       <div><div class="stage" id="stage"></div><pre class="code" id="code"></pre><div class="tv-row" style="margin-top:8px"><button class="tv-btn tv-btn--primary" type="button" id="copy">Copy CSS</button><button class="tv-btn" type="button" id="random">🎲 Random</button><button class="tv-btn" type="button" id="resetT">Reset</button></div></div>
       <section class="tv-card tv-card--pad ctls" id="ctls"></section>

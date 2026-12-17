@@ -62,12 +62,16 @@
   }
   function add(raw) {
     const lines = raw.split(/\n|;/).map((x) => x.trim()).filter(Boolean);
-    lines.forEach((line) => {
+    lines.forEach((line0) => {
+      // optional price at the end: "milk €1.29", "bread 2,50", "cheese $4"
+      let price = null, line = line0;
+      const pm = line0.match(/\s+(?:@\s*)?([€$£])\s?(\d+(?:[.,]\d{1,2})?)\s*$|\s+(?:@\s*)?(\d+[.,]\d{2})\s*([€$£])?\s*$/);
+      if (pm) { price = parseFloat((pm[2] || pm[3]).replace(",", ".")); const sym = pm[1] || pm[4]; if (sym) state.cur$ = sym; line = line0.slice(0, pm.index).trim(); }
       const { name, qty } = parse(line);
       if (!name) return;
       const ex = L().items.find((i) => norm(i.name) === norm(name) && !i.done);
-      if (ex) { if (qty) ex.qty = qty; return; }
-      L().items.push({ id: uid(), name: name[0].toUpperCase() + name.slice(1), qty, aisle: guess(name), done: false, t: Date.now() });
+      if (ex) { if (qty) ex.qty = qty; if (price != null) ex.price = price; return; }
+      L().items.push({ id: uid(), name: name[0].toUpperCase() + name.slice(1), qty, aisle: guess(name), done: false, t: Date.now(), ...(price != null ? { price } : {}) });
       state.counts[norm(name)] = (state.counts[norm(name)] || 0) + 1;
     });
     save(); render();
@@ -76,9 +80,12 @@
     $("lists").innerHTML = state.lists.map((l) => `<button type="button" class="tv-chip" data-list="${l.id}" aria-pressed="${l.id === state.cur}">${esc(l.name)} <b style="opacity:.6">${l.items.filter((i) => !i.done).length}</b></button>`).join("") + `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="newList">＋ List</button>${state.lists.length > 1 ? `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="renList">Rename</button><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="delList">Delete list</button>` : `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="renList">Rename</button>`}`;
     const items = L().items;
     const open = items.filter((i) => !i.done), done = items.filter((i) => i.done);
-    const row = (i) => `<li class="it ${i.done ? "done" : ""}" data-id="${i.id}"><button type="button" class="box" data-act="tick" aria-label="${i.done ? "Untick" : "Tick"} ${esc(i.name)}">✓</button><span class="name" data-act="tick">${i.qty ? `<span class="qty">${esc(i.qty)}</span>` : ""}${esc(i.name)}</span>${i.done ? "" : `<select class="tv-select" data-act="aisle" aria-label="Aisle">${state.order.map((k) => `<option value="${k}" ${k === i.aisle ? "selected" : ""}>${AISLES[k]}</option>`).join("")}</select>`}<button class="tv-icon-btn tv-icon-btn--danger" type="button" data-act="del" aria-label="Remove">✕</button></li>`;
+    const row = (i) => `<li class="it ${i.done ? "done" : ""}" data-id="${i.id}"><button type="button" class="box" data-act="tick" aria-label="${i.done ? "Untick" : "Tick"} ${esc(i.name)}${i.price != null ? ` <span class="qty" style="opacity:.75">${state.cur$ || "€"}${i.price.toFixed(2)}</span>` : ""}">✓</button><span class="name" data-act="tick">${i.qty ? `<span class="qty">${esc(i.qty)}</span>` : ""}${esc(i.name)}</span>${i.done ? "" : `<select class="tv-select" data-act="aisle" aria-label="Aisle">${state.order.map((k) => `<option value="${k}" ${k === i.aisle ? "selected" : ""}>${AISLES[k]}</option>`).join("")}</select>`}<button class="tv-icon-btn tv-icon-btn--danger" type="button" data-act="del" aria-label="Remove">✕</button></li>`;
     let html = state.order.map((k) => { const its = open.filter((i) => i.aisle === k); return its.length ? `<div class="aisle"><h3>${AISLES[k]} <span>${its.length}</span></h3><ul class="items">${its.map(row).join("")}</ul></div>` : ""; }).join("");
     if (done.length) html += `<div class="aisle cart"><h3>🛒 In the cart <span>${done.length}</span></h3><ul class="items">${done.map(row).join("")}</ul></div>`;
+    const money = (v) => `${state.cur$ || "€"}${v.toFixed(2)}`;
+    const priced = items.filter((i) => i.price != null);
+    if (priced.length) { const all = priced.reduce((a, i) => a + i.price, 0), left = priced.filter((i) => !i.done).reduce((a, i) => a + i.price, 0); html = `<div class="tv-small" style="display:flex;gap:14px;flex-wrap:wrap;margin:0 0 10px"><span>💶 Estimated total <b>${money(all)}</b></span><span>Still to buy <b>${money(left)}</b></span>${priced.length < items.length ? `<span>${items.length - priced.length} item${items.length - priced.length === 1 ? "" : "s"} without a price</span>` : ""}</div>` + html; }
     $("aisles").innerHTML = html;
     $("empty").hidden = items.length > 0;
     const have = new Set(open.map((i) => norm(i.name)));

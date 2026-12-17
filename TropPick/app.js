@@ -163,5 +163,26 @@
 
   window.TropPick = { rand };
   renderCoin();
-  tab(["wheel", "coin", "dice", "num", "teams", "order"].includes(state.tab) ? state.tab : "wheel");
+  /* ---- yes / no ---- */
+  const BALL = ["It is certain.", "Without a doubt.", "Yes, definitely.", "Most likely.", "Signs point to yes.", "Ask again later.", "Better not tell you now.", "Cannot predict now.", "Don't count on it.", "My reply is no.", "Very doubtful.", "Outlook not so good."];
+  state.askMode = state.askMode || "yn"; let askLog = [];
+  const askUI = () => $("askMode").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.m === state.askMode));
+  $("askMode").addEventListener("click", (e) => { const b = e.target.closest("[data-m]"); if (b) { state.askMode = b.dataset.m; save(); askUI(); } });
+  $("askGo").addEventListener("click", () => {
+    const opts = state.askMode === "ball" ? BALL : state.askMode === "ynm" ? ["Yes", "No", "Maybe"] : ["Yes", "No"];
+    const a = opts[rand(opts.length)], el = $("askA"); el.classList.remove("flip"); void el.offsetWidth; el.classList.add("flip");
+    el.style.fontSize = a.length > 6 ? "16px" : "30px"; setTimeout(() => (el.textContent = a), 350);
+    const q = $("askQ").value.trim(); askLog.unshift(q ? `${q} → ${a}` : a); askLog = askLog.slice(0, 6);
+    setTimeout(() => ($("askHist").textContent = askLog.join("  ·  ")), 360);
+  });
+  askUI();
+  /* ---- letter ---- */
+  let letUsed = [];
+  $("letGo").addEventListener("click", () => {
+    let pool = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""); if ($("letHard").checked) pool = pool.filter((c) => !"QXZY".includes(c));
+    if ($("letNoRep").checked) { const left = pool.filter((c) => !letUsed.includes(c)); if (!left.length) letUsed = []; else pool = left; }
+    const l = pool[rand(pool.length)]; letUsed.push(l); const el = $("letA"); el.classList.remove("flip"); void el.offsetWidth; el.classList.add("flip");
+    setTimeout(() => (el.textContent = l), 350); setTimeout(() => ($("letHist").textContent = `Used: ${letUsed.join(" ")}`), 360);
+  });
+  tab(["wheel", "coin", "dice", "num", "teams", "order", "ask", "letter"].includes(state.tab) ? state.tab : "wheel");
 })();

@@ -22,8 +22,9 @@ Gradients, shadows and corners | CSS, made | visually. | Build gradients, layere
     .glassbg { position: absolute; inset: 0; background: radial-gradient(circle at 20% 30%, #ff6b9d 0 18%, transparent 19%), radial-gradient(circle at 78% 70%, #4dabf7 0 22%, transparent 23%), radial-gradient(circle at 60% 20%, #ffd43b 0 12%, transparent 13%), linear-gradient(135deg, #6741d9, #1c7ed6); }
     .glass { position: relative; width: min(280px, 80%); padding: 24px; color: #fff; font-weight: 600; }
     .fluid { font-weight: 800; line-height: 1.1; text-align: center; word-break: break-word; }
+    #tabs { flex-wrap: wrap; height: auto; max-width: 100%; }
 ===BODY===
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="grad">Gradient</button><button type="button" data-v="shadow">Box shadow</button><button type="button" data-v="radius">Corners &amp; blobs</button><button type="button" data-v="glass">Glass</button><button type="button" data-v="clamp">Fluid type</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="grad">Gradient</button><button type="button" data-v="shadow">Box shadow</button><button type="button" data-v="radius">Corners &amp; blobs</button><button type="button" data-v="glass">Glass</button><button type="button" data-v="tshadow">Text shadow</button><button type="button" data-v="clamp">Fluid type</button></div>
     <div class="wrap">
       <div><div class="stage" id="stage"></div><pre class="code" id="code"></pre><div class="tv-row" style="margin-top:8px"><button class="tv-btn tv-btn--primary" type="button" id="copy">Copy CSS</button><button class="tv-btn" type="button" id="random">🎲 Random</button><button class="tv-btn" type="button" id="resetT">Reset</button></div></div>
       <section class="tv-card tv-card--pad ctls" id="ctls"></section>
@@ -34,6 +35,7 @@ Gradients, shadows and corners | CSS, made | visually. | Build gradients, layere
     shadow: { bg: "#ffffff", r: 16, layers: [{ x: 0, y: 4, b: 6, s: -1, c: "#000000", a: 10, i: false }, { x: 0, y: 12, b: 24, s: -4, c: "#000000", a: 18, i: false }] },
     radius: { tl: 30, tr: 70, br: 30, bl: 70, blob: true, tl2: 30, tr2: 30, br2: 70, bl2: 70, c1: "#7aa7ff", c2: "#d0a8ff" },
     glass: { blur: 14, alpha: 18, border: 30, r: 20, sat: 160, tint: "#ffffff" },
+    tshadow: { style: "soft", x: 2, y: 3, b: 6, c: "#000000", a: 35, fg: "#ffffff", bg: "#5b6cff", size: 64, text: "Hello there" },
     clamp: { minS: 24, maxS: 56, minW: 375, maxW: 1280, root: 16, text: "Fluid headline" },
   };
   let state = TV.load(KEY, null) || {};
@@ -99,6 +101,23 @@ Gradients, shadows and corners | CSS, made | visually. | Build gradients, layere
         ctl: rng("blur", "Blur", 0, 40, g.blur, "px") + rng("alpha", "Fill", 0, 80, g.alpha, "%") + rng("border", "Border", 0, 100, g.border, "%") + rng("sat", "Saturation", 100, 250, g.sat, "%") + rng("r", "Radius", 0, 48, g.r, "px") + `<label class="tv-row" style="gap:6px">Tint <input type="color" data-k="tint" value="${g.tint}"></label><p class="tv-small" style="margin:0">Works in all modern browsers. Put the glass on top of something colourful.</p>`,
       };
     },
+    tshadow() {
+      const t = state.tshadow; if (t.style === "neon" && t.c === "#000000") t.c = "#29e7ff"; const col = hexA(t.c, t.a);
+      const sh = t.style === "neon" ? `0 0 ${Math.max(2, t.b / 2)}px ${t.c}, 0 0 ${t.b * 2}px ${t.c}, 0 0 ${t.b * 4}px ${col}`
+        : t.style === "retro" ? Array.from({ length: Math.max(1, Math.round(t.b / 2) + 2) }, (_, i) => `${(i + 1) * Math.sign(t.x || 1)}px ${(i + 1) * Math.sign(t.y || 1)}px 0 ${t.c}`).join(", ")
+        : t.style === "outline" ? [[-1, -1], [1, -1], [-1, 1], [1, 1], [0, 2], [2, 0], [0, -2], [-2, 0]].map(([x, y]) => `${x * Math.max(1, Math.round(t.b / 4))}px ${y * Math.max(1, Math.round(t.b / 4))}px 0 ${t.c}`).join(", ")
+        : `${t.x}px ${t.y}px ${t.b}px ${col}`;
+      return {
+        css: `color: ${t.fg};\ntext-shadow: ${sh};`,
+        stageBg: t.bg,
+        stage: `<div class="fluid" style="font-size:${t.size}px;color:${t.fg};text-shadow:${sh}">${esc(t.text)}</div>`,
+        ctl: `<div class="tv-segmented" data-seg="style">${[["soft", "Soft"], ["neon", "Neon"], ["retro", "Retro 3D"], ["outline", "Outline"]].map(([v, n]) => `<button type="button" data-val="${v}" aria-pressed="${t.style === v}">${n}</button>`).join("")}</div>
+          <label class="tv-field"><span class="tv-label">Text</span><input class="tv-input" data-k="text" value="${esc(t.text)}"></label>` +
+          (t.style === "soft" ? rng("x", "X offset", -20, 20, t.x, "px") + rng("y", "Y offset", -20, 20, t.y, "px") : t.style === "retro" ? rng("x", "Direction X", -1, 1, t.x) + rng("y", "Direction Y", -1, 1, t.y) : "") +
+          rng("b", t.style === "soft" ? "Blur" : t.style === "neon" ? "Glow" : "Depth", 0, 40, t.b, "px") + (t.style === "soft" || t.style === "neon" ? rng("a", "Strength", 0, 100, t.a, "%") : "") + rng("size", "Font size", 16, 140, t.size, "px") +
+          `<div class="tv-row" style="gap:12px;flex-wrap:wrap"><label class="tv-field"><span class="tv-label">Shadow</span><input type="color" data-k="c" value="${t.c}"></label><label class="tv-field"><span class="tv-label">Text</span><input type="color" data-k="fg" value="${t.fg}"></label><label class="tv-field"><span class="tv-label">Background</span><input type="color" data-k="bg" value="${t.bg}"></label></div>`,
+      };
+    },
     clamp() {
       const c = state.clamp;
       const slope = (c.maxS - c.minS) / (c.maxW - c.minW), inter = c.minS - slope * c.minW;
@@ -160,6 +179,7 @@ Gradients, shadows and corners | CSS, made | visually. | Build gradients, layere
     else if (t === "shadow") { o.layers = Array.from({ length: rnd(1, 3) }, () => ({ x: rnd(-10, 10), y: rnd(0, 30), b: rnd(4, 60), s: rnd(-8, 4), c: "#000000", a: rnd(8, 30), i: false })); }
     else if (t === "radius") { Object.assign(o, { blob: true, tl: rnd(20, 80), br: rnd(20, 80), tl2: rnd(20, 80), tr2: rnd(20, 80), c1: rndColor(), c2: rndColor() }); }
     else if (t === "glass") { Object.assign(o, { blur: rnd(6, 24), alpha: rnd(8, 35), border: rnd(15, 50) }); }
+    else if (t === "tshadow") { Object.assign(o, { style: ["soft", "neon", "retro", "outline"][rnd(0, 3)], c: rndColor(), fg: rndColor(), bg: rndColor(), b: rnd(2, 16), x: rnd(-6, 6), y: rnd(-6, 6) }); }
     else { o.minS = rnd(16, 32); o.maxS = rnd(40, 96); }
     save(); render();
   });
