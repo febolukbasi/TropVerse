@@ -18,6 +18,10 @@
     ["Documents", "Bank cards and some cash", () => 1],
     ["Documents", "Travel insurance details", (t) => t.abroad && 1],
     ["Documents", "Driving licence", (t) => (t.acts.camping || t.acts.ski) && 1],
+    ["Documents", "Visa or entry permit (check if you need one)", (t) => t.abroad && 1],
+    ["Documents", "Photo or copy of your passport (kept separately)", (t) => t.abroad && 1],
+    ["Documents", "Pen for arrival forms", (t) => t.abroad && t.flying && 1],
+    ["Documents", "Ski pass or lift booking", (t) => t.acts.ski && 1],
     // Clothes
     ["Clothes", "Underwear", (t) => t.pieces(1)],
     ["Clothes", "Socks", (t) => t.pieces(1)],
@@ -59,6 +63,9 @@
     ["Health", "Insect repellent", (t) => (t.w.hot || t.acts.camping || t.acts.hiking) && 1],
     ["Health", "Hand sanitiser", () => 1],
     ["Health", "Earplugs and eye mask", (t) => (t.flying || t.acts.festival || t.acts.camping) && 1],
+    ["Health", "Small first-aid kit", (t) => (t.acts.hiking || t.acts.camping || t.acts.baby) && 1],
+    ["Health", "Motion-sickness tablets", (t) => t.n > 2 && t.flying && 1],
+    ["Health", "Baby thermometer and baby paracetamol", (t) => t.acts.baby && 1],
     // Tech
     ["Tech", "Phone and charger", () => 1],
     ["Tech", "Power bank", (t) => (t.flying || t.acts.festival || t.acts.hiking || t.acts.camping) && 1],
@@ -74,6 +81,12 @@
     ["Activity", "Ski jacket and trousers", (t) => t.acts.ski && 1],
     ["Activity", "Goggles and helmet", (t) => t.acts.ski && 1],
     ["Activity", "Tent and sleeping bag", (t) => t.acts.camping && 1],
+    ["Activity", "Sleeping mat and pillow", (t) => t.acts.camping && 1],
+    ["Activity", "Camping stove, gas and lighter", (t) => t.acts.camping && !t.flying && 1],
+    ["Activity", "Offline maps downloaded", (t) => (t.acts.hiking || t.acts.camping || t.abroad) && 1],
+    ["Activity", "Ski gloves and neck warmer", (t) => t.acts.ski && 1],
+    ["Activity", "Snorkel and mask", (t) => t.acts.beach && t.w.hot && 1],
+    ["Activity", "Gym towel and lock", (t) => t.acts.sport && 1],
     ["Activity", "Head torch", (t) => (t.acts.camping || t.acts.festival) && 1],
     ["Activity", "Pocket knife (checked luggage only)", (t) => t.acts.camping && !t.carry && 1],
     ["Activity", "Festival ticket or wristband", (t) => t.acts.festival && 1],
@@ -82,6 +95,8 @@
     ["Activity", "Nappies and wipes", (t) => t.acts.baby && 1],
     ["Activity", "Baby food and bottles", (t) => t.acts.baby && 1],
     ["Activity", "Pram or carrier", (t) => t.acts.baby && 1],
+    ["Activity", "Changing mat and spare baby clothes", (t) => t.acts.baby && 1],
+    ["Activity", "Baby sunhat and sunscreen for kids", (t) => t.acts.baby && (t.w.hot || t.acts.beach) && 1],
     // Extras
     ["Extras", "Reusable water bottle", (t) => !t.acts.hiking && 1],
     ["Extras", "Snacks for the journey", () => 1],
@@ -90,6 +105,9 @@
     ["Extras", "Umbrella", (t) => t.w.rain && !t.acts.hiking && 1],
     ["Extras", "Laundry bag", (t) => t.n > 3 && 1],
     ["Extras", "Small padlock", (t) => (t.acts.festival || t.acts.camping) && 1],
+    ["Extras", "Foldable tote or shopping bag", () => 1],
+    ["Extras", "Cards or a small game", (t) => (t.acts.camping || t.acts.beach || t.n > 5) && 1],
+    ["Extras", "Gaffer tape and a few zip ties", (t) => (t.acts.festival || t.acts.camping) && 1],
   ];
 
   let state = TV.load(KEY, null);

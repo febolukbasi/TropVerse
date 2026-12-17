@@ -105,6 +105,13 @@
     urldec: ["URL decode", (s) => decodeURIComponent(s.replace(/\+/g, " "))],
     b64enc: ["Base64 encode", b64enc],
     b64dec: ["Base64 decode", b64dec],
+    sortlen: ["Sort by length", (s) => lines(s).sort((a, b) => a.length - b.length || a.localeCompare(b)).join("\n")],
+    accents: ["Remove accents", (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/ß/g, "ss").replace(/[øØ]/g, (c) => (c === "ø" ? "o" : "O")).replace(/[łŁ]/g, (c) => (c === "ł" ? "l" : "L"))],
+    quotes: ["Straight quotes", (s) => s.replace(/[‘’‚′]/g, "'").replace(/[“”„″«»]/g, '"').replace(/[–—]/g, "-").replace(/…/g, "...").replace(/\u00a0/g, " ")],
+    htmlenc: ["HTML escape", (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;")],
+    htmldec: ["HTML unescape", (s) => { const t = document.createElement("textarea"); t.innerHTML = s.replace(/</g, "&lt;"); return t.value; }],
+    bullets: ["Add bullets", perLine((l) => (l.trim() ? "• " + l.replace(/^\s*(?:[-*•]|\d+[.)])\s+/, "") : l))],
+    unbullet: ["Remove bullets/numbers", perLine((l) => l.replace(/^(\s*)(?:[-*•▪◦]|\d+[.)])\s+/, "$1"))],
   };
   document.querySelectorAll("[data-tools]").forEach((row) => {
     row.innerHTML = row.dataset.tools.split(" ").map((k) => `<button class="tv-btn tv-btn--sm" type="button" data-tool="${k}">${TOOLS[k][0]}</button>`).join("");

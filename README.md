@@ -103,6 +103,13 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 8: small upgrades.** TropPick has a yes/no (and magic
+8-ball) mode and a random letter. TropCSS makes text shadows. TropBench has an
+eighth test, "Colour clash" (Stroop). TropNotes has a 📅 Today button for a daily
+note. TropShop reads prices ("cheese €3.49") and shows the list total. TropText
+has 7 new tools (remove accents, straight quotes, sort by length, bullets, HTML
+escape). TropPack suggests 18 more items. TropZone knows ~60 more cities.
+
 **December 2026, part 7: sharper tools.** TropChess has 259 rated Lichess puzzles
 (450–3000) with a difficulty picker, multi-move solutions and your own puzzle rating.
 TropMusic can analyse a song: drop in an audio file to get the tempo, key, Camelot code
