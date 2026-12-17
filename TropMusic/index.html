@@ -76,6 +76,12 @@
     .chords span small { display: block; font: 600 11px var(--tv-font); color: var(--tv-text-3); }
     .chords span.on { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
     .chords span.on small { color: inherit; }
+    .drop { display: grid; place-items: center; gap: 4px; padding: 28px 16px; border: 2px dashed var(--tv-line); border-radius: 16px; cursor: pointer; text-align: center; background: var(--tv-raised); }
+    .drop.over { border-color: var(--tv-accent); }
+    .ana-res { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 14px; }
+    .ana-res > div { background: var(--tv-raised); border: 1px solid var(--tv-line); border-radius: 14px; padding: 12px 14px; }
+    .ana-res b.big { display: block; font-size: 30px; line-height: 1.15; }
+    .ana-yt iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; margin-top: 10px; }
   </style>
   <script src="../assets/tropverse.js" data-site="tropmusic"></script>
 </head>
@@ -89,7 +95,7 @@
   </header>
 
   <main class="tv-container tv-tool-main">
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="piano">🎹 Piano</button><button type="button" data-v="met">Metronome</button><button type="button" data-v="tun">Tuner</button><button type="button" data-v="ear">Ear training</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="piano">🎹 Piano</button><button type="button" data-v="met">Metronome</button><button type="button" data-v="tun">Tuner</button><button type="button" data-v="ear">Ear training</button><button type="button" data-v="ana">🔍 Analyse a song</button></div>
     <section class="tv-card tv-card--pad" id="piano-tab">
       <div class="ctl">
         <label>Root <select class="tv-select" id="root"></select></label>
@@ -150,6 +156,20 @@
       <div class="fb" id="eFb"></div>
       <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600">Your accuracy per answer</summary><div class="estats" id="eStats"></div></details>
       <p class="tv-small" style="margin-top:12px">Tip: link intervals to songs you know. Perfect 4th = “Here comes the bride”, perfect 5th = Star Wars theme, major 6th = “My Bonnie”, octave = “Somewhere over the rainbow”.</p>
+    </section>
+    <section class="tv-card tv-card--pad" id="ana-tab" hidden>
+      <h2 style="margin:0 0 4px">Find the tempo and key of a song</h2>
+      <p class="tv-small" style="margin:0 0 14px">For producers, DJs and anyone learning a song by ear. Drop in an audio file and TropMusic works out the BPM and key on your device – nothing is uploaded.</p>
+      <label class="drop" id="aDrop"><input type="file" id="aFile" accept="audio/*,video/mp4,.mp3,.wav,.m4a,.ogg,.flac,.aac" hidden><b>🎵 Drop an audio file here</b><span class="tv-small">or click to choose · MP3, WAV, M4A, OGG, FLAC</span></label>
+      <div id="aOut"></div>
+      <div class="ana-yt">
+        <h3 style="margin:18px 0 6px">Got a YouTube link instead?</h3>
+        <p class="tv-small" style="margin:0 0 8px">YouTube doesn't let other sites read a video's audio, so automatic detection isn't possible there. Paste the link to play it here and find the tempo by tapping along, and the key by matching a drone.</p>
+        <div class="ctl"><input class="tv-input" id="ytUrl" placeholder="https://www.youtube.com/watch?v=…" style="flex:1;min-width:220px" aria-label="YouTube link"><button class="tv-btn" type="button" id="ytGo">Load</button></div>
+        <div id="ytBox"></div>
+        <div class="ctl" style="margin-top:10px"><button class="tv-btn tv-btn--primary big" type="button" id="tapBtn">👆 Tap the beat</button><div><b id="tapBpm" style="font-size:26px">–</b> <span class="tv-small">BPM · tap 8+ times (or press T)</span></div><button class="tv-btn" type="button" id="tapReset">Reset</button><button class="tv-btn" type="button" id="tapUse" disabled>Use in metronome</button></div>
+        <div class="ctl" style="margin-top:10px"><span class="tv-small">Key drone</span><select class="tv-select" id="dKey" aria-label="Drone key"></select><select class="tv-select" id="dMode" aria-label="Major or minor"><option value="maj">major</option><option value="min">minor</option></select><button class="tv-btn" type="button" id="dPlay">▶ Play drone</button><span class="tv-small">Change the key until the drone sounds “at home” with the music.</span></div>
+      </div>
     </section>
   </main>
 

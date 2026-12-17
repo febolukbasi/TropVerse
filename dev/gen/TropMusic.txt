@@ -54,8 +54,14 @@ Piano, metronome, tuner and ear training | Your music | toolkit. | A piano you c
     .chords span small { display: block; font: 600 11px var(--tv-font); color: var(--tv-text-3); }
     .chords span.on { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
     .chords span.on small { color: inherit; }
+    .drop { display: grid; place-items: center; gap: 4px; padding: 28px 16px; border: 2px dashed var(--tv-line); border-radius: 16px; cursor: pointer; text-align: center; background: var(--tv-raised); }
+    .drop.over { border-color: var(--tv-accent); }
+    .ana-res { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-top: 14px; }
+    .ana-res > div { background: var(--tv-raised); border: 1px solid var(--tv-line); border-radius: 14px; padding: 12px 14px; }
+    .ana-res b.big { display: block; font-size: 30px; line-height: 1.15; }
+    .ana-yt iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; margin-top: 10px; }
 ===BODY===
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="piano">🎹 Piano</button><button type="button" data-v="met">Metronome</button><button type="button" data-v="tun">Tuner</button><button type="button" data-v="ear">Ear training</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="piano">🎹 Piano</button><button type="button" data-v="met">Metronome</button><button type="button" data-v="tun">Tuner</button><button type="button" data-v="ear">Ear training</button><button type="button" data-v="ana">🔍 Analyse a song</button></div>
     <section class="tv-card tv-card--pad" id="piano-tab">
       <div class="ctl">
         <label>Root <select class="tv-select" id="root"></select></label>
@@ -116,6 +122,20 @@ Piano, metronome, tuner and ear training | Your music | toolkit. | A piano you c
       <div class="fb" id="eFb"></div>
       <details style="margin-top:14px"><summary style="cursor:pointer;font-weight:600">Your accuracy per answer</summary><div class="estats" id="eStats"></div></details>
       <p class="tv-small" style="margin-top:12px">Tip: link intervals to songs you know. Perfect 4th = “Here comes the bride”, perfect 5th = Star Wars theme, major 6th = “My Bonnie”, octave = “Somewhere over the rainbow”.</p>
+    </section>
+    <section class="tv-card tv-card--pad" id="ana-tab" hidden>
+      <h2 style="margin:0 0 4px">Find the tempo and key of a song</h2>
+      <p class="tv-small" style="margin:0 0 14px">For producers, DJs and anyone learning a song by ear. Drop in an audio file and TropMusic works out the BPM and key on your device – nothing is uploaded.</p>
+      <label class="drop" id="aDrop"><input type="file" id="aFile" accept="audio/*,video/mp4,.mp3,.wav,.m4a,.ogg,.flac,.aac" hidden><b>🎵 Drop an audio file here</b><span class="tv-small">or click to choose · MP3, WAV, M4A, OGG, FLAC</span></label>
+      <div id="aOut"></div>
+      <div class="ana-yt">
+        <h3 style="margin:18px 0 6px">Got a YouTube link instead?</h3>
+        <p class="tv-small" style="margin:0 0 8px">YouTube doesn't let other sites read a video's audio, so automatic detection isn't possible there. Paste the link to play it here and find the tempo by tapping along, and the key by matching a drone.</p>
+        <div class="ctl"><input class="tv-input" id="ytUrl" placeholder="https://www.youtube.com/watch?v=…" style="flex:1;min-width:220px" aria-label="YouTube link"><button class="tv-btn" type="button" id="ytGo">Load</button></div>
+        <div id="ytBox"></div>
+        <div class="ctl" style="margin-top:10px"><button class="tv-btn tv-btn--primary big" type="button" id="tapBtn">👆 Tap the beat</button><div><b id="tapBpm" style="font-size:26px">–</b> <span class="tv-small">BPM · tap 8+ times (or press T)</span></div><button class="tv-btn" type="button" id="tapReset">Reset</button><button class="tv-btn" type="button" id="tapUse" disabled>Use in metronome</button></div>
+        <div class="ctl" style="margin-top:10px"><span class="tv-small">Key drone</span><select class="tv-select" id="dKey" aria-label="Drone key"></select><select class="tv-select" id="dMode" aria-label="Major or minor"><option value="maj">major</option><option value="min">minor</option></select><button class="tv-btn" type="button" id="dPlay">▶ Play drone</button><span class="tv-small">Change the key until the drone sounds “at home” with the music.</span></div>
+      </div>
     </section>
 ===SCRIPT===
   let state = TV.load(KEY, null) || {};
@@ -407,17 +427,98 @@ Piano, metronome, tuner and ear training | Your music | toolkit. | A piano you c
   $("eMode").addEventListener("click", (e) => { const b = e.target.closest("[data-m]"); if (b) { state.eMode = b.dataset.m; cur = null; $("eAgain").disabled = true; $("eFb").textContent = ""; save(); drawEar(); } });
   $("eLevel").addEventListener("change", () => { state.eLevel = +$("eLevel").value; cur = null; $("eAgain").disabled = true; save(); drawEar(); });
   $("eHarm").addEventListener("change", () => { state.eHarm = $("eHarm").checked; save(); });
+  /* ---------- analyse a song: tempo + key ---------- */
+  const CAMELOT = { maj: ["8B", "3B", "10B", "5B", "12B", "7B", "2B", "9B", "4B", "11B", "6B", "1B"], min: ["5A", "12A", "7A", "2A", "9A", "4A", "11A", "6A", "1A", "8A", "3A", "10A"] };
+  const KMAJ = [6.35, 2.23, 3.48, 2.33, 4.38, 4.09, 2.52, 5.19, 2.39, 3.66, 2.29, 2.88], KMIN = [6.33, 2.68, 3.52, 5.38, 2.6, 3.53, 2.54, 4.75, 3.98, 2.69, 3.34, 3.17];
+  function fft(re, im) { const n = re.length; for (let i = 1, j = 0; i < n; i++) { let b = n >> 1; for (; j & b; b >>= 1) j ^= b; j ^= b; if (i < j) { [re[i], re[j]] = [re[j], re[i]]; [im[i], im[j]] = [im[j], im[i]]; } }
+    for (let len = 2; len <= n; len <<= 1) { const a = -2 * Math.PI / len, wr = Math.cos(a), wi = Math.sin(a); for (let i = 0; i < n; i += len) { let cr = 1, ci = 0; for (let k = 0; k < len / 2; k++) { const ur = re[i + k], ui = im[i + k], vr = re[i + k + len / 2] * cr - im[i + k + len / 2] * ci, vi = re[i + k + len / 2] * ci + im[i + k + len / 2] * cr; re[i + k] = ur + vr; im[i + k] = ui + vi; re[i + k + len / 2] = ur - vr; im[i + k + len / 2] = ui - vi; const t = cr * wr - ci * wi; ci = cr * wi + ci * wr; cr = t; } } } }
+  const corr = (a, b) => { const ma = a.reduce((x, y) => x + y) / 12, mb = b.reduce((x, y) => x + y) / 12; let n = 0, da = 0, db = 0; for (let i = 0; i < 12; i++) { n += (a[i] - ma) * (b[i] - mb); da += (a[i] - ma) ** 2; db += (b[i] - mb) ** 2; } return n / Math.sqrt(da * db || 1); };
+  function analyse(buf) {
+    const sr = buf.sampleRate, ch = buf.numberOfChannels; const total = buf.length;
+    const start = total > sr * 150 ? Math.floor(total / 2 - sr * 60) : 0, len = Math.min(total - start, sr * 120);
+    const ds = Math.max(1, Math.round(buf.sampleRate / 22050)), sr2 = buf.sampleRate / ds, len2 = Math.floor(len / ds);
+    const x = new Float32Array(len2); for (let c = 0; c < ch; c++) { const d = buf.getChannelData(c); for (let i = 0; i < len2; i++) { let v = 0; for (let j = 0; j < ds; j++) v += d[start + i * ds + j]; x[i] += v / ds / ch; } }
+    const N = 4096, H = 256, frames = Math.floor((len2 - N) / H); if (frames < 20) throw new Error("short");
+    const win = new Float32Array(N).map((_, i) => 0.5 - 0.5 * Math.cos(2 * Math.PI * i / N));
+    const chroma = new Float64Array(12), bass = new Float64Array(12), flux = new Float32Array(frames); let prev = null, peak = 0, sumSq = 0;
+    const binPc = new Int8Array(N / 2).fill(-1); for (let k = 1; k < N / 2; k++) { const f = k * sr2 / N; if (f >= 50 && f <= 2000) binPc[k] = ((Math.round(12 * Math.log2(f / 440)) % 12) + 12 + 9) % 12; }
+    const re = new Float32Array(N), im = new Float32Array(N), mag = new Float32Array(N / 2);
+    for (let f = 0; f < frames; f++) {
+      const o = f * H; for (let i = 0; i < N; i++) { re[i] = x[o + i] * win[i]; im[i] = 0; } fft(re, im);
+      let fl = 0; for (let k = 1; k < N / 2; k++) { const a = Math.hypot(re[k], im[k]), m = Math.log1p(100 * a); if (prev) { const d = m - prev[k]; if (d > 0 && k < 700) fl += d; } mag[k] = m; if (binPc[k] >= 0) { const hz = k * sr2 / N; if (hz >= 100) chroma[binPc[k]] += a; if (hz < 260) bass[binPc[k]] += a; } }
+      prev = prev || new Float32Array(N / 2); prev.set(mag); flux[f] = fl;
+    }
+    for (let i = 0; i < len2; i++) { const v = Math.abs(x[i]); if (v > peak) peak = v; sumSq += x[i] * x[i]; }
+    // tempo: autocorrelation of the onset curve (mean removed), weighted toward 120 BPM
+    const fps = sr2 / H, m = flux.reduce((a, b) => a + b) / frames; const on = flux.map((v) => Math.max(0, v - m));
+    const bpmScore = []; for (let bpm = 60; bpm <= 200; bpm += 0.5) { const lag = fps * 60 / bpm; let s = 0; const l0 = Math.floor(lag), fr = lag - l0; for (let i = 0; i + l0 + 1 < frames; i++) s += on[i] * (on[i + l0] * (1 - fr) + on[i + l0 + 1] * fr); bpmScore.push([bpm, s * Math.exp(-0.5 * (Math.log2(bpm / 120) / 0.9) ** 2)]); }
+    bpmScore.sort((a, b) => b[1] - a[1]); let bpm = bpmScore[0][0];
+    // refine with neighbouring half-steps
+    const keys = []; for (let r = 0; r < 12; r++) { const rot = (p) => p.map((_, i) => p[(i - r + 12) % 12]); keys.push({ r, mode: "maj", s: corr(chroma, rot(KMAJ)) }, { r, mode: "min", s: corr(chroma, rot(KMIN)) }); }
+    keys.sort((a, b) => b.s - a.s);
+    // relative major/minor share the same notes: let the bass decide when the scores are close
+    const top = keys[0], relR = top.mode === "maj" ? (top.r + 9) % 12 : (top.r + 3) % 12, rel = keys.find((k) => k.r === relR && k.mode !== top.mode);
+    if (rel && top.s - rel.s < 0.12 && bass[rel.r] > bass[top.r] * 1.08) { keys.splice(keys.indexOf(rel), 1); keys.unshift(rel); }
+    return { bpm: Math.round(bpm), alt: [Math.round(bpm / 2), Math.round(bpm * 2)].filter((v) => v >= 50 && v <= 220), keys, dur: total / sr, peakDb: 20 * Math.log10(peak || 1e-9), rmsDb: 10 * Math.log10(sumSq / len2 || 1e-12), conf: keys[0].s - keys[1].s, bpmConf: bpmScore[0][1] / (bpmScore.find((b) => Math.abs(b[0] - bpm) > 8)?.[1] || 1) };
+  }
+  const KMAJN = ["C", "D♭", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A", "B♭", "B"], KMINN = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "G♯", "A", "B♭", "B"];
+  const keyName = (k) => k.mode === "maj" ? `${KMAJN[k.r]} major` : `${KMINN[k.r]} minor`;
+  let anaRes = null;
+  async function anaFile(file) {
+    if (!file) return; $("aOut").innerHTML = `<p class="tv-small" style="margin-top:12px">⏳ Listening to “${esc(file.name)}”…</p>`;
+    try {
+      const arr = await file.arrayBuffer(); const buf = await ac().decodeAudioData(arr.slice(0));
+      await new Promise((r) => setTimeout(r, 30)); anaRes = analyse(buf); const r = anaRes, k = r.keys[0];
+      const rel = keyName({ r: k.mode === "maj" ? (k.r + 9) % 12 : (k.r + 3) % 12, mode: k.mode === "maj" ? "min" : "maj" });
+      const mm = Math.floor(r.dur / 60), ss = Math.round(r.dur % 60);
+      $("aOut").innerHTML = `<div class="ana-res">
+        <div><span class="tv-small">Tempo</span><b class="big">${r.bpm} BPM</b><span class="tv-small">${r.alt.length ? `could also be felt as ${r.alt.join(" or ")}` : ""}</span></div>
+        <div><span class="tv-small">Key</span><b class="big">${keyName(k)}</b><span class="tv-small">Camelot ${CAMELOT[k.mode][k.r]} · same notes as ${rel}</span></div>
+        <div><span class="tv-small">Confidence</span><b class="big">${r.conf > 0.08 ? "High" : r.conf > 0.03 ? "Medium" : "Low"}</b><span class="tv-small">runner-up: ${keyName(r.keys[1])}</span></div>
+        <div><span class="tv-small">Length · loudness</span><b class="big">${mm}:${String(ss).padStart(2, "0")}</b><span class="tv-small">peak ${r.peakDb.toFixed(1)} dBFS · RMS ${r.rmsDb.toFixed(1)} dBFS</span></div></div>
+        <div class="ctl" style="margin-top:12px"><button class="tv-btn tv-btn--primary" type="button" id="aMet">🥁 Metronome at ${r.bpm} BPM</button><button class="tv-btn" type="button" id="aScale">🎹 Show ${keyName(k)} on the piano</button><button class="tv-btn" type="button" id="aDrone">▶ Check with a drone</button></div>
+        <audio controls src="${URL.createObjectURL(file)}" style="width:100%;margin-top:10px"></audio>
+        <p class="tv-small">Detection is automatic and usually right, but songs that change key or tempo, or have no clear beat, can fool it. Trust your ears: play the drone along with the song.</p>`;
+      $("aMet").onclick = () => { setBpm(r.bpm); save(); tab("met"); };
+      $("aScale").onclick = () => { state.root = k.r; state.kind = k.mode === "maj" ? "Major scale" : "Natural minor scale"; $("root").value = state.root; $("kind").value = state.kind; save(); tab("piano"); highlight(); };
+      $("aDrone").onclick = () => { $("dKey").value = k.r; $("dMode").value = k.mode; drone(true); };
+      TV.log("tropmusic", "Analysed a song", `${r.bpm} BPM · ${keyName(k)}`);
+    } catch (e) { $("aOut").innerHTML = `<p style="color:var(--tv-danger);margin-top:12px">Couldn't read that file${e.message === "short" ? " – it's too short" : ""}. Try an MP3, WAV or M4A.</p>`; }
+  }
+  $("aFile").addEventListener("change", (e) => anaFile(e.target.files[0]));
+  $("aDrop").addEventListener("dragover", (e) => { e.preventDefault(); $("aDrop").classList.add("over"); });
+  $("aDrop").addEventListener("dragleave", () => $("aDrop").classList.remove("over"));
+  $("aDrop").addEventListener("drop", (e) => { e.preventDefault(); $("aDrop").classList.remove("over"); anaFile(e.dataTransfer.files[0]); });
+  // YouTube + tap tempo + drone
+  $("ytGo").addEventListener("click", () => { const u = $("ytUrl").value.trim(); const m = u.match(/(?:youtu\.be\/|v=|shorts\/|embed\/|live\/)([\w-]{11})/) || u.match(/^([\w-]{11})$/);
+    if (!m) { TV.toast("That doesn't look like a YouTube link"); return; } $("ytBox").innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${m[1]}" title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`; });
+  let ytTaps = [];
+  function ytTap() { const t = performance.now(); if (ytTaps.length && t - ytTaps[ytTaps.length - 1] > 2500) ytTaps = []; ytTaps.push(t); if (ytTaps.length > 16) ytTaps.shift();
+    if (ytTaps.length >= 3) { const d = []; for (let i = 1; i < ytTaps.length; i++) d.push(ytTaps[i] - ytTaps[i - 1]); d.sort((a, b) => a - b); const med = d[Math.floor(d.length / 2)]; const bpm = Math.round(60000 / med); $("tapBpm").textContent = bpm; $("tapUse").disabled = ytTaps.length < 6; $("tapUse").dataset.bpm = bpm; } else $("tapBpm").textContent = "…"; }
+  $("tapBtn").addEventListener("click", ytTap); $("tapReset").addEventListener("click", () => { ytTaps = []; $("tapBpm").textContent = "–"; $("tapUse").disabled = true; });
+  $("tapUse").addEventListener("click", () => { setBpm(+$("tapUse").dataset.bpm); save(); tab("met"); });
+  document.addEventListener("keydown", (e) => { if (state.tab === "ana" && (e.key === "t" || e.key === "T") && !e.target.closest("input,select,textarea")) ytTap(); });
+  $("dKey").innerHTML = NAMES.map((n, i) => `<option value="${i}">${n}</option>`).join("");
+  let droneV = null;
+  function drone(on) {
+    if (droneV) { droneV.forEach((o) => { try { o.stop(); } catch (e) {} }); droneV = null; }
+    $("dPlay").textContent = on ? "■ Stop drone" : "▶ Play drone"; if (!on) return;
+    const c = ac(), r = +$("dKey").value, third = $("dMode").value === "min" ? 3 : 4, g = c.createGain(); g.gain.value = 0.06; g.connect(c.destination);
+    droneV = [0, third, 7, 12].map((iv) => { const o = c.createOscillator(); o.type = "triangle"; o.frequency.value = 130.81 * 2 ** ((r + iv) / 12); o.connect(g); o.start(); return o; });
+  }
+  $("dPlay").addEventListener("click", () => drone(!droneV));
+  ["dKey", "dMode"].forEach((id) => $(id).addEventListener("change", () => { if (droneV) drone(true); }));
   /* ---------- tabs ---------- */
   function tab(t) {
     state.tab = t; save();
     $("tabs").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === t));
-    ["piano", "met", "tun", "ear"].forEach((k) => ($(k + "-tab").hidden = k !== t));
+    ["piano", "met", "tun", "ear", "ana"].forEach((k) => ($(k + "-tab").hidden = k !== t)); if (t !== "ana" && typeof drone === "function" && droneV) drone(false);
     if (t !== "tun" && stream) micStop();
     Object.keys(active).forEach((i) => note(+i, false));
   }
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) tab(b.dataset.v); });
   $("root").value = state.root; $("kind").value = state.kind; $("oct").value = state.oct; $("sound").value = state.sound; $("labels").checked = state.labels;
   $("sig").value = state.sig; $("sub").value = state.sub; $("snd").value = state.snd; $("vol").value = state.vol; $("inst").value = state.inst; $("a4").value = state.a4;
-  window.TropMusic = { KINDS, chordOf, PROGS, detect, setBpm, pool, cur: () => cur };
+  window.TropMusic = { KINDS, chordOf, PROGS, detect, setBpm, pool, cur: () => cur, analyse };
   draw(); recUI(); setBpm(state.bpm); drawProg(); drawBeats(); drawStrings(); drawEar();
-  tab(["piano", "met", "tun", "ear"].includes(state.tab) ? state.tab : "piano");
+  tab(["piano", "met", "tun", "ear", "ana"].includes(state.tab) ? state.tab : "piano");
