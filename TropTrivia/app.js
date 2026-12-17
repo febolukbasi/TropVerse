@@ -24,7 +24,6 @@ geo|What is the capital of Turkey?|Ankara|Istanbul|Izmir|Antalya
 geo|Which ocean is the largest?|Pacific|Atlantic|Indian|Arctic
 geo|Which country has the largest population in Africa?|Nigeria|Egypt|Ethiopia|South Africa
 geo|In which country is the city of Marrakesh?|Morocco|Tunisia|Algeria|Egypt
-geo|The Netherlands' parliament and government sit in which city?|The Hague|Amsterdam|Rotterdam|Utrecht
 geo|Which European country is shaped like a boot?|Italy|Greece|Portugal|Croatia
 geo|If the Caucasus counts as Europe, what is Europe's highest mountain?|Mount Elbrus|Mont Blanc|Matterhorn|Mount Olympus
 geo|Which two countries share the longest international border?|Canada and the United States|Russia and Kazakhstan|Argentina and Chile|China and Mongolia
@@ -62,13 +61,11 @@ his|In which year did World War II end?|1945|1944|1946|1939
 his|Who was the first person to walk on the Moon?|Neil Armstrong|Buzz Aldrin|Yuri Gagarin|Michael Collins
 his|The Berlin Wall fell in which year?|1989|1991|1987|1985
 his|Which ancient civilisation built Machu Picchu?|The Inca|The Maya|The Aztecs|The Olmecs
-his|Who founded the Republic of Turkey in 1923?|Mustafa Kemal Atatürk|İsmet İnönü|Suleiman the Magnificent|Mehmed II
 his|In which year did Constantinople fall to the Ottomans?|1453|1492|1204|1571
 his|Who painted the ceiling of the Sistine Chapel?|Michelangelo|Leonardo da Vinci|Raphael|Donatello
 his|Which country gifted the Statue of Liberty to the USA?|France|United Kingdom|Spain|Netherlands
 his|The ship Titanic sank in which year?|1912|1905|1915|1921
 his|Who was the first emperor of Rome?|Augustus|Julius Caesar|Nero|Constantine
-his|What was the name of the Dutch trading company founded in 1602?|VOC (Dutch East India Company)|WIC|Hanseatic League|East India Trading Co.
 his|Which wall was built across northern England by the Romans?|Hadrian's Wall|Antonine Wall|Offa's Dyke|Severan Wall
 his|Who was the British prime minister for most of World War II?|Winston Churchill|Neville Chamberlain|Clement Attlee|Anthony Eden
 his|The French Revolution began in which year?|1789|1776|1799|1815
@@ -92,7 +89,6 @@ nat|What is the only mammal that can truly fly?|Bat|Flying squirrel|Sugar glider
 nat|Which is the tallest animal?|Giraffe|Elephant|Ostrich|Moose
 nat|What is the largest species of shark?|Whale shark|Great white shark|Basking shark|Tiger shark
 nat|Bees make honey from…|Nectar|Pollen|Sap|Water
-nat|Which flower is the national symbol of the Netherlands?|Tulip|Rose|Sunflower|Daisy
 nat|What colour is a polar bear's skin?|Black|White|Pink|Grey
 nat|Which big cat is the largest?|Tiger|Lion|Jaguar|Leopard
 nat|What is the largest living bird?|Ostrich|Emu|Albatross|Condor
@@ -133,29 +129,22 @@ food|Which spice is the most expensive by weight?|Saffron|Vanilla|Cardamom|Cinna
 food|Mozzarella is traditionally made from the milk of which animal?|Water buffalo|Goat|Sheep|Camel
 food|What kind of pastry is used for baklava?|Filo (phyllo)|Puff pastry|Shortcrust|Choux
 food|Which grain is used to make traditional Japanese sake?|Rice|Barley|Wheat|Millet
-food|Gouda cheese comes from which country?|The Netherlands|Belgium|Switzerland|Denmark
 food|Kimchi is a fermented dish from which country?|Korea|Japan|China|Vietnam
 food|Which nut is used to make marzipan?|Almond|Hazelnut|Walnut|Cashew
 food|What is the main ingredient in the Spanish dish paella?|Rice|Pasta|Potatoes|Couscous
-food|A stroopwafel has what in the middle?|Syrup (caramel)|Chocolate|Jam|Cream
 food|Tofu is made from which beans?|Soybeans|Black beans|Mung beans|Kidney beans
 food|Which fruit is known as the "king of fruits" in Southeast Asia?|Durian|Mango|Jackfruit|Lychee
 food|Which country does the dish pho come from?|Vietnam|Thailand|China|Cambodia
 lang|What is the most spoken native language in the world?|Mandarin Chinese|English|Spanish|Hindi
 lang|How many letters are in the English alphabet?|26|24|28|25
 lang|After the Norman Conquest of 1066, English took thousands of words from which language?|French|Latin|German|Danish
-lang|What is the Japanese writing system used mainly for foreign words?|Katakana|Hiragana|Kanji|Hangul
-lang|The Korean alphabet is called…|Hangul|Kana|Pinyin|Hanja
 lang|What does "bonjour" mean?|Hello / good day|Good night|Thank you|Goodbye
 lang|Which word is a palindrome (reads the same backwards)?|Racecar|Rocket|Banana|Kitten
-lang|How many tones does standard Mandarin have (not counting the neutral tone)?|4|5|3|6
 lang|Which is a correct plural of “cactus”?|Cacti|Cactae|Cactes|Cactice
 lang|A word that sounds like what it describes (like "buzz") is called…|Onomatopoeia|Alliteration|Oxymoron|Metaphor
 lang|Which language is spoken in Brazil?|Portuguese|Spanish|French|Italian
 lang|"Danke" means thank you in which language?|German|Dutch|Danish|Swedish
 lang|Which language uses the Cyrillic alphabet?|Russian|Greek|Turkish|Hungarian
-lang|In Turkish, what does "teşekkürler" mean?|Thanks|Hello|Please|Sorry
-lang|"Gezellig" is a famous hard-to-translate word from which language?|Dutch|Danish|German|Swedish
 tech|What does "CPU" stand for?|Central Processing Unit|Computer Power Unit|Central Program Utility|Core Processing Utility
 tech|Which company created the iPhone?|Apple|Samsung|Google|Nokia
 tech|What does "HTML" stand for?|HyperText Markup Language|HighText Machine Language|Hyperlink Text Mode Language|Home Tool Markup Language
@@ -169,10 +158,9 @@ tech|In computing, what does "RAM" stand for?|Random Access Memory|Read Access M
 tech|Which number system do computers use at their lowest level?|Binary|Decimal|Hexadecimal|Octal
 tech|Python, the programming language, is named after…|Monty Python|A snake|Its inventor|A Greek god
 tech|What does "GPS" stand for?|Global Positioning System|General Position Service|Global Path Sensor|Geo Positioning Satellite
-tech|What is the name of the Dutch-born programmer who created Python?|Guido van Rossum|Linus Torvalds|Dennis Ritchie|Bjarne Stroustrup
+tech|Who created the Python programming language?|Guido van Rossum|Linus Torvalds|Dennis Ritchie|Bjarne Stroustrup
 art|Who painted the Mona Lisa?|Leonardo da Vinci|Michelangelo|Raphael|Titian
 art|Who painted "The Starry Night"?|Vincent van Gogh|Claude Monet|Paul Gauguin|Edvard Munch
-art|Rembrandt's "The Night Watch" hangs in which museum?|Rijksmuseum|Louvre|Prado|Uffizi
 art|Who wrote "Romeo and Juliet"?|William Shakespeare|Charles Dickens|Jane Austen|Christopher Marlowe
 art|Which composer became deaf but kept composing?|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Johann Sebastian Bach|Frédéric Chopin
 art|Who painted "Girl with a Pearl Earring"?|Johannes Vermeer|Rembrandt|Frans Hals|Jan Steen
@@ -184,7 +172,6 @@ art|Piet Mondrian is famous for paintings with…|Primary colours and black grid
 art|The Louvre museum is in which city?|Paris|Rome|Madrid|Brussels
 art|Which instrument has 47 strings and pedals in a concert version?|Harp|Cello|Piano|Lute
 art|Who composed "The Four Seasons"?|Antonio Vivaldi|Johann Sebastian Bach|Joseph Haydn|George Frideric Handel
-art|What is the name of the Turkish shadow-puppet theatre?|Karagöz|Kabuki|Wayang|Punch and Judy
 art|Which Greek poet is credited with the Iliad and the Odyssey?|Homer|Sophocles|Virgil|Plato
 geo|What is the capital of Japan?|Tokyo|Kyoto|Osaka|Yokohama
 geo|Which continent has the most countries?|Africa|Asia|Europe|South America
@@ -210,10 +197,240 @@ nat|What do caterpillars turn into?|Butterflies or moths|Beetles|Dragonflies|Bee
 space|What is the name of Earth's natural satellite?|The Moon|Phobos|Titan|Europa
 sport|In which sport would you use a shuttlecock?|Badminton|Squash|Table tennis|Volleyball
 sport|How many squares are on a chessboard?|64|81|49|100
-food|What is the main ingredient of traditional Turkish ayran?|Yoghurt|Milk|Lemon|Cucumber
 lang|What is the opposite of "ancient"?|Modern|Old|Antique|Historic
 tech|Which company makes the Android operating system?|Google|Apple|Microsoft|Samsung
-art|Which instrument did Jimi Hendrix famously play?|Electric guitar|Drums|Saxophone|Piano`;
+art|Which instrument did Jimi Hendrix famously play?|Electric guitar|Drums|Saxophone|Piano
+geo|What is the capital of Egypt?|Cairo|Alexandria|Giza|Luxor
+geo|Which is the longest river in Africa?|Nile|Congo|Niger|Zambezi
+geo|What is the capital of Argentina?|Buenos Aires|Córdoba|Rosario|Montevideo
+geo|Which country has the largest area in the world?|Russia|Canada|China|United States
+geo|Which mountain range is traditionally seen as the border between Europe and Asia in Russia?|Ural Mountains|Caucasus|Carpathians|Altai
+geo|What is the capital of India?|New Delhi|Mumbai|Kolkata|Bengaluru
+geo|Since 2023, which country has the largest population in the world?|India|China|United States|Indonesia
+geo|The Strait of Gibraltar separates Spain from which country?|Morocco|Algeria|Tunisia|Portugal
+geo|What is the largest island in the world (not counting Australia)?|Greenland|New Guinea|Borneo|Madagascar
+geo|Which US state is made up entirely of islands?|Hawaii|Alaska|Florida|Rhode Island
+geo|What is the capital of Kenya?|Nairobi|Mombasa|Kampala|Addis Ababa
+geo|Lake Titicaca lies on the border of Peru and which country?|Bolivia|Chile|Ecuador|Brazil
+geo|Which is the largest country in South America?|Brazil|Argentina|Peru|Colombia
+geo|What is the capital of Thailand?|Bangkok|Chiang Mai|Phuket|Hanoi
+geo|Which body of water is so salty that people float in it easily?|Dead Sea|Red Sea|Black Sea|Baltic Sea
+geo|The Andes run along which side of South America?|West|East|North|Through the centre
+geo|Which African country used to be called Abyssinia?|Ethiopia|Eritrea|Sudan|Somalia
+geo|What is the capital of Mexico?|Mexico City|Guadalajara|Cancún|Monterrey
+geo|Which is the largest lake in Africa?|Lake Victoria|Lake Tanganyika|Lake Malawi|Lake Chad
+geo|What is the capital of Portugal?|Lisbon|Porto|Coimbra|Braga
+geo|Which waterfall on the Zambia–Zimbabwe border is called "the smoke that thunders"?|Victoria Falls|Iguazu Falls|Niagara Falls|Angel Falls
+geo|In which country is the Great Barrier Reef?|Australia|Indonesia|Philippines|Fiji
+geo|What is the capital of Norway?|Oslo|Bergen|Stockholm|Copenhagen
+geo|Which country is completely surrounded by South Africa?|Lesotho|Eswatini|Botswana|Malawi
+geo|What is the highest waterfall in the world?|Angel Falls|Niagara Falls|Victoria Falls|Iguazu Falls
+geo|What is the capital of Vietnam?|Hanoi|Ho Chi Minh City|Da Nang|Huế
+sci|What is the chemical symbol for iron?|Fe|Ir|In|Fi
+sci|What is the most common element in the universe?|Hydrogen|Helium|Oxygen|Carbon
+sci|What is the SI unit of force?|Newton|Joule|Watt|Pascal
+sci|What is the chemical symbol for sodium?|Na|So|Sd|Sn
+sci|Which organ pumps blood around the body?|Heart|Liver|Lungs|Kidneys
+sci|Who developed the theory of relativity?|Albert Einstein|Isaac Newton|Niels Bohr|Galileo Galilei
+sci|Which part of the eye changes size to control how much light gets in?|Iris|Retina|Lens|Cornea
+sci|What is the smallest bone in the human body?|Stapes (in the ear)|Femur|Kneecap|Hyoid
+sci|What is normal human body temperature, roughly?|37 °C|35 °C|39 °C|40 °C
+sci|What kind of energy does a moving object have?|Kinetic energy|Potential energy|Chemical energy|Nuclear energy
+sci|Who is famous for the theory of evolution by natural selection?|Charles Darwin|Gregor Mendel|Louis Pasteur|Alfred Nobel
+sci|What is the chemical symbol for potassium?|K|P|Po|Pt
+sci|How many teeth does an adult usually have, including wisdom teeth?|32|28|30|36
+sci|Which blood cells fight infections?|White blood cells|Red blood cells|Platelets|Plasma
+sci|At sea level, water boils at what temperature in Celsius?|100 °C|90 °C|110 °C|120 °C
+sci|Which gas makes up about 21 % of the air?|Oxygen|Nitrogen|Argon|Carbon dioxide
+sci|Who created the periodic table in 1869?|Dmitri Mendeleev|Antoine Lavoisier|John Dalton|Marie Curie
+sci|What is the largest internal organ of the human body?|Liver|Lungs|Brain|Stomach
+sci|What does a seismograph record?|Earthquakes|Hurricanes|Tides|Radiation
+sci|Citrus fruits are famous for which vitamin?|Vitamin C|Vitamin A|Vitamin D|Vitamin K
+sci|What is the study of earthquakes called?|Seismology|Volcanology|Meteorology|Hydrology
+sci|What is the centre of an atom called?|Nucleus|Electron shell|Neutron|Quark
+sci|Which instrument is used to look at very small things like cells?|Microscope|Telescope|Periscope|Stethoscope
+sci|What does a doctor use a stethoscope for?|Listening to the heart and lungs|Measuring temperature|Checking eyesight|Testing reflexes
+sci|Which metal is the best common conductor of electricity?|Silver|Iron|Aluminium|Lead
+sci|What is the name for animals that eat both plants and meat?|Omnivores|Herbivores|Carnivores|Insectivores
+his|Who was the first President of the United States?|George Washington|Thomas Jefferson|Abraham Lincoln|John Adams
+his|In which year did World War I begin?|1914|1912|1916|1918
+his|Which French emperor was defeated at Waterloo in 1815?|Napoleon Bonaparte|Louis XVI|Louis XIV|Charles X
+his|Which Roman city was buried by the eruption of Mount Vesuvius in 79 AD?|Pompeii|Rome|Ostia|Carthage
+his|Who was the first female Prime Minister of the United Kingdom?|Margaret Thatcher|Theresa May|Indira Gandhi|Golda Meir
+his|The Cold War was mainly between the United States and…|The Soviet Union|China|Germany|Japan
+his|Who led India's non-violent struggle for independence?|Mahatma Gandhi|Jawaharlal Nehru|Muhammad Ali Jinnah|Subhas Chandra Bose
+his|Nelson Mandela became president of which country in 1994?|South Africa|Zimbabwe|Kenya|Namibia
+his|Who built the Colosseum?|The Romans|The Greeks|The Etruscans|The Byzantines
+his|In which year did people first land on the Moon?|1969|1965|1972|1959
+his|Which English queen ruled when the Spanish Armada was defeated in 1588?|Elizabeth I|Mary I|Victoria|Anne
+his|Whose assassination in Sarajevo in 1914 sparked World War I?|Archduke Franz Ferdinand|Kaiser Wilhelm II|Tsar Nicholas II|Otto von Bismarck
+his|In which country did the Renaissance begin?|Italy|France|England|Spain
+his|Whose expedition was the first to sail around the world (1519–1522)?|Ferdinand Magellan|Christopher Columbus|Vasco da Gama|James Cook
+his|Which ship carried the Pilgrims to North America in 1620?|Mayflower|Santa María|Endeavour|Beagle
+his|Who led the Soviet Union during World War II?|Joseph Stalin|Vladimir Lenin|Nikita Khrushchev|Leon Trotsky
+his|What was the ancient trade route between China and the Mediterranean called?|The Silk Road|The Spice Route|The Amber Road|The Royal Road
+his|Which US president issued the Emancipation Proclamation?|Abraham Lincoln|George Washington|Thomas Jefferson|Ulysses S. Grant
+his|In which year was the American Declaration of Independence signed?|1776|1789|1812|1754
+his|Which Egyptian queen allied with Julius Caesar and Mark Antony?|Cleopatra|Nefertiti|Hatshepsut|Nefertari
+his|The Magna Carta of 1215 was agreed in which country?|England|France|Scotland|Spain
+his|Which civilisation invented cuneiform writing?|The Sumerians|The Egyptians|The Chinese|The Maya
+his|Which famous emperor of France crowned himself in 1804?|Napoleon Bonaparte|Charlemagne|Louis XIV|Napoleon III
+his|What was the name of the plague that killed millions in Europe in the 1340s?|The Black Death|The Spanish flu|The Great Fire|The Red Death
+his|Which wall in China was built over centuries to keep out invaders?|The Great Wall|Hadrian's Wall|The Berlin Wall|The Western Wall
+his|The Aztec Empire was centred in which present-day country?|Mexico|Peru|Guatemala|Colombia
+nat|What is the largest land animal?|African elephant|Giraffe|Hippopotamus|White rhinoceros
+nat|How many legs does a crab have, counting its claws?|10|8|6|12
+nat|Which animal is known as the "king of the jungle"?|Lion|Tiger|Gorilla|Elephant
+nat|What is a baby frog called?|Tadpole|Cub|Kit|Fry
+nat|Which mammal lays eggs?|Platypus|Kangaroo|Koala|Hedgehog
+nat|Which bird is a symbol of peace?|Dove|Eagle|Swan|Owl
+nat|Which insect produces silk?|Silkworm|Honeybee|Ant|Ladybird
+nat|How many arms does a starfish usually have?|5|6|8|4
+nat|What do herbivores eat?|Plants|Meat|Insects|Fish
+nat|Which reptile is famous for changing colour?|Chameleon|Iguana|Gecko|Crocodile
+nat|Which is the largest species of penguin?|Emperor penguin|King penguin|Gentoo penguin|Adélie penguin
+nat|What is the largest wild cat of the Americas?|Jaguar|Puma|Ocelot|Lynx
+nat|Which tree's leaf is on the flag of Canada?|Maple|Oak|Birch|Pine
+nat|What is the fastest bird in a dive?|Peregrine falcon|Golden eagle|Swift|Albatross
+nat|A group of lions is called a…|Pride|Pack|Herd|Flock
+nat|Which African animal has black-and-white stripes?|Zebra|Wildebeest|Tapir|Antelope
+nat|What do koalas mainly eat?|Eucalyptus leaves|Bamboo|Grass|Insects
+nat|Which sea animal has eight arms and no tentacles?|Octopus|Jellyfish|Starfish|Crab
+nat|Which is the largest primate?|Gorilla|Chimpanzee|Orangutan|Baboon
+nat|An animal that is active at night is called…|Nocturnal|Diurnal|Migratory|Dormant
+nat|Which part of a plant makes most of its food by photosynthesis?|Leaves|Roots|Stem|Flowers
+nat|Which tree species grows the tallest?|Coast redwood|Giant sequoia|Douglas fir|Baobab
+nat|What does a caterpillar make before it becomes a butterfly?|A chrysalis|A nest|A web|A shell
+space|What was the first artificial satellite, launched in 1957?|Sputnik 1|Explorer 1|Vostok 1|Apollo 1
+space|Which planet is famous for its Great Red Spot?|Jupiter|Mars|Saturn|Neptune
+space|Which planet is farthest from the Sun?|Neptune|Uranus|Saturn|Mars
+space|What is the boundary around a black hole beyond which nothing can escape?|Event horizon|Photon ring|Singularity|Accretion disc
+space|Which planet is known to have the most moons?|Saturn|Jupiter|Uranus|Mars
+space|What was the name of NASA's programme that landed people on the Moon?|Apollo|Gemini|Mercury|Skylab
+space|Who was the first woman in space?|Valentina Tereshkova|Sally Ride|Mae Jemison|Svetlana Savitskaya
+space|What is a "shooting star" really?|A meteor burning up in the air|A star falling to Earth|A comet hitting Earth|A satellite exploding
+space|Which planet is the brightest in the night sky?|Venus|Jupiter|Mars|Mercury
+space|How long does Earth take to go once around the Sun?|About 365 days|About 30 days|About 24 hours|About 1,000 days
+space|What is the nearest large spiral galaxy to the Milky Way?|Andromeda|Triangulum|Whirlpool|Sombrero
+space|What is the Sun mainly made of?|Hydrogen and helium|Oxygen and nitrogen|Iron and nickel|Carbon and oxygen
+space|On which planet is a day longer than a year?|Venus|Mercury|Mars|Jupiter
+space|Roughly how high above Earth does the International Space Station orbit?|About 400 km|About 40 km|About 4,000 km|About 36,000 km
+space|Which mission first landed people on the Moon?|Apollo 11|Apollo 13|Gemini 4|Vostok 1
+space|What is the huge explosion of a dying star called?|Supernova|Pulsar|Quasar|Nebula
+space|Which planet is called Earth's "twin" because of its similar size?|Venus|Mars|Mercury|Neptune
+space|What is the largest object in the asteroid belt?|Ceres|Vesta|Pluto|Eris
+space|Halley's Comet comes back into view about every…|76 years|10 years|150 years|1,000 years
+space|Which spacecraft is the most distant human-made object?|Voyager 1|Voyager 2|Pioneer 10|New Horizons
+space|What do we call a group of stars that forms a pattern in the sky?|Constellation|Galaxy|Nebula|Cluster
+sport|How many players does each basketball team have on the court?|5|6|7|4
+sport|Which country developed the sport of judo?|Japan|China|Korea|Brazil
+sport|The Stanley Cup is the top prize in which sport?|Ice hockey|Baseball|American football|Basketball
+sport|How many holes are in a standard round of golf?|18|9|12|20
+sport|Which tennis Grand Slam is played on grass in London?|Wimbledon|Roland Garros|US Open|Australian Open
+sport|How many players does a volleyball team have on court?|6|5|7|9
+sport|The Ryder Cup is a team competition in which sport?|Golf|Tennis|Sailing|Cricket
+sport|What colour jersey does the overall leader of the Tour de France wear?|Yellow|Green|Pink|White with red polka dots
+sport|How many balls are in a standard over in cricket?|6|5|8|10
+sport|Which country hosted the 2016 Summer Olympics?|Brazil|China|United Kingdom|Japan
+sport|Which boxer called himself "The Greatest"?|Muhammad Ali|Mike Tyson|Joe Frazier|George Foreman
+sport|How many points is a field goal worth in American football?|3|1|2|6
+sport|How many players does each team have on the field in rugby union?|15|13|11|7
+sport|Which swimmer has won the most Olympic medals?|Michael Phelps|Mark Spitz|Ian Thorpe|Ryan Lochte
+sport|Usain Bolt is famous for which event?|Sprinting|Marathon|High jump|Swimming
+sport|In baseball, how many strikes make an out?|3|2|4|5
+sport|In which sport do players hit a puck?|Ice hockey|Lacrosse|Polo|Curling
+sport|How long is an Olympic swimming pool?|50 metres|25 metres|100 metres|75 metres
+sport|Which country won the first FIFA World Cup in 1930?|Uruguay|Brazil|Argentina|Italy
+sport|Which traditional Japanese sport features very heavy wrestlers in a ring?|Sumo|Kendo|Karate|Judo
+sport|In which sport can you score a try?|Rugby|Football|Hockey|Handball
+sport|How many minutes is a standard football (soccer) match, not counting added time?|90|80|100|120
+food|Which country is the home of pizza?|Italy|Greece|France|United States
+food|What kind of food is brie?|Cheese|Bread|Sausage|Wine
+food|Which fruit has its seeds on the outside?|Strawberry|Raspberry|Blueberry|Kiwi
+food|Which vegetable is used to make sauerkraut?|Cabbage|Cucumber|Onion|Carrot
+food|Corn tortillas come from the cooking of which country?|Mexico|Spain|Peru|Argentina
+food|What is the main herb in traditional Genoese pesto?|Basil|Parsley|Spinach|Mint
+food|Which drink is made from fermented grapes?|Wine|Beer|Cider|Mead
+food|Which country produces the most coffee?|Brazil|Colombia|Vietnam|Ethiopia
+food|Which spice gives many curries their yellow colour?|Turmeric|Paprika|Cumin|Cinnamon
+food|Traditional cider is made from which fruit?|Apples|Pears|Grapes|Cherries
+food|Feta cheese comes from which country?|Greece|Italy|Spain|France
+food|Ramen is a noodle soup most associated with which country?|Japan|Thailand|India|Indonesia
+food|What is tzatziki made from?|Yoghurt, cucumber and garlic|Chickpeas and tahini|Avocado and lime|Tomato and basil
+food|Which grain pops to make popcorn?|Maize (corn)|Rice|Wheat|Barley
+food|Which fruit is dried to make raisins?|Grapes|Plums|Figs|Dates
+food|Which fruit is dried to make prunes?|Plums|Grapes|Apricots|Cherries
+food|Which herb is the main ingredient in tabbouleh?|Parsley|Mint|Coriander|Dill
+food|What makes bread dough rise?|Yeast|Salt|Sugar|Butter
+food|Which Italian dish is made of layered pasta sheets, sauce and cheese?|Lasagne|Risotto|Gnocchi|Ravioli
+food|Pad thai is a famous dish from which country?|Thailand|Vietnam|Laos|Malaysia
+food|What is the main ingredient of French fries?|Potatoes|Sweet potatoes|Cassava|Turnips
+lang|What is the plural of "mouse" (the animal)?|Mice|Mouses|Meese|Mousen
+lang|What is the official language of Argentina?|Spanish|Portuguese|Italian|English
+lang|A word that means the opposite of another word is called…|An antonym|A synonym|A homonym|An acronym
+lang|A word with the same meaning as another word is called…|A synonym|An antonym|A homophone|An anagram
+lang|"NASA" and "laser" are examples of what?|Acronyms|Palindromes|Idioms|Similes
+lang|What is the main official language of Egypt?|Arabic|Coptic|French|English
+lang|"Hola" means hello in which language?|Spanish|Italian|Portuguese|Greek
+lang|"Ciao" is an informal greeting in which language?|Italian|Spanish|Portuguese|French
+lang|What is the official language of the Canadian province of Quebec?|French|English|Spanish|Italian
+lang|An anagram is…|A word made by rearranging another word's letters|A word that sounds like another|A short form of a phrase|A word that reads the same backwards
+lang|What is the comparative of "good"?|Better|Gooder|Best|More good
+lang|Alpha, beta and gamma are letters of which alphabet?|Greek|Latin|Cyrillic|Hebrew
+lang|What does "etc." (et cetera) mean?|And so on|For example|That is|In addition
+lang|What does "e.g." stand for?|Exempli gratia – for example|Et cetera – and so on|Id est – that is|Ergo – therefore
+lang|Which is the most spoken native language in India?|Hindi|Bengali|Tamil|English
+lang|What is the official language of Austria?|German|Austrian|Hungarian|Czech
+lang|Which of these words is a noun?|Happiness|Quickly|Beautiful|Run
+lang|A haiku is…|A short three-line poem from Japan|A Japanese dance|A martial art|A kind of sushi
+lang|"Merci" means thank you in which language?|French|Italian|Spanish|Portuguese
+lang|Counting second-language speakers too, which language is spoken by the most people?|English|Mandarin Chinese|Spanish|Hindi
+lang|Which language did the Romans speak?|Latin|Greek|Italian|Etruscan
+lang|What do we call a comparison using "like" or "as" (e.g. "as brave as a lion")?|A simile|A metaphor|An idiom|A pun
+tech|Who co-founded Microsoft with Paul Allen?|Bill Gates|Steve Jobs|Larry Page|Mark Zuckerberg
+tech|What does "PDF" stand for?|Portable Document Format|Printable Data File|Public Document Format|Page Design File
+tech|Which company owns YouTube?|Google|Meta|Microsoft|Amazon
+tech|What does "URL" stand for?|Uniform Resource Locator|Universal Routing Link|User Resource Line|Unified Reference Locator
+tech|Who founded Amazon?|Jeff Bezos|Elon Musk|Larry Ellison|Jack Ma
+tech|Which company makes the Windows operating system?|Microsoft|Apple|Google|IBM
+tech|What does "LED" stand for?|Light-Emitting Diode|Low Energy Display|Light Electric Device|Laser-Emitting Diode
+tech|Which social network did Mark Zuckerberg launch in 2004?|Facebook|Twitter|MySpace|Instagram
+tech|What is the name of Apple's voice assistant?|Siri|Alexa|Cortana|Bixby
+tech|What does "SSD" stand for in computers?|Solid-State Drive|Super Speed Disk|System Storage Device|Single-Sided Disk
+tech|Which programming language shares its name with an Indonesian island?|Java|Ruby|Python|Swift
+tech|What is a firewall mainly for?|Blocking unwanted network traffic|Cooling the computer|Speeding up downloads|Backing up files
+tech|Which company makes PlayStation consoles?|Sony|Nintendo|Microsoft|Sega
+tech|What does "HTTP" stand for?|HyperText Transfer Protocol|High Transfer Text Process|Hyperlink Text Transport Program|Host Transfer Type Protocol
+tech|Which Nintendo character is a plumber?|Mario|Link|Sonic|Kirby
+tech|In email, what does "CC" stand for?|Carbon copy|Computer copy|Common contact|Copy confirmed
+tech|Who co-founded Apple and presented the first iPhone in 2007?|Steve Jobs|Steve Wozniak|Tim Cook|Bill Gates
+tech|What is the binary number 101 in decimal?|5|3|6|101
+tech|Which company created the Android operating system's main rival, iOS?|Apple|Google|Samsung|Microsoft
+tech|What does "VR" stand for?|Virtual reality|Visual rendering|Video recording|Variable resolution
+tech|What does a computer's "GPU" mainly handle?|Graphics|Sound|Storage|Networking
+art|Who wrote "Pride and Prejudice"?|Jane Austen|Charlotte Brontë|Emily Brontë|Mary Shelley
+art|Who painted "The Last Supper"?|Leonardo da Vinci|Michelangelo|Raphael|Caravaggio
+art|Who composed the opera "The Magic Flute"?|Wolfgang Amadeus Mozart|Ludwig van Beethoven|Johann Sebastian Bach|Joseph Haydn
+art|Which band recorded "Hey Jude"?|The Beatles|The Rolling Stones|Queen|The Beach Boys
+art|Who wrote the "Harry Potter" books?|J. K. Rowling|J. R. R. Tolkien|Roald Dahl|C. S. Lewis
+art|Who wrote "The Lord of the Rings"?|J. R. R. Tolkien|C. S. Lewis|George R. R. Martin|Terry Pratchett
+art|Which Spanish artist co-founded Cubism?|Pablo Picasso|Salvador Dalí|Joan Miró|Francisco Goya
+art|Which Tchaikovsky ballet is about a princess turned into a swan?|Swan Lake|The Nutcracker|Giselle|Sleeping Beauty
+art|Who sculpted the marble statue "David" in Florence (1501–1504)?|Michelangelo|Donatello|Bernini|Rodin
+art|Who wrote "Hamlet"?|William Shakespeare|Christopher Marlowe|Ben Jonson|Charles Dickens
+art|Which author created Sherlock Holmes?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Charles Dickens
+art|Who wrote "War and Peace"?|Leo Tolstoy|Fyodor Dostoevsky|Anton Chekhov|Ivan Turgenev
+art|Which singer is known as the "King of Pop"?|Michael Jackson|Elvis Presley|Prince|Freddie Mercury
+art|Which singer is known as the "King of Rock and Roll"?|Elvis Presley|Chuck Berry|Little Richard|Buddy Holly
+art|Who painted "The Persistence of Memory", with its melting clocks?|Salvador Dalí|René Magritte|Pablo Picasso|Joan Miró
+art|Which building has a famous sail-shaped roof?|Sydney Opera House|La Scala|Royal Albert Hall|Burj Khalifa
+art|Who wrote "A Christmas Carol"?|Charles Dickens|Mark Twain|Oscar Wilde|Thomas Hardy
+art|How many strings does a standard guitar have?|6|4|5|8
+art|Who directed the film "Jurassic Park" (1993)?|Steven Spielberg|James Cameron|George Lucas|Ridley Scott
+art|Who is the king of the gods in Greek mythology?|Zeus|Poseidon|Hades|Apollo
+art|Who composed the "Moonlight Sonata"?|Ludwig van Beethoven|Frédéric Chopin|Franz Liszt|Wolfgang Amadeus Mozart
+art|Which city is home to the Prado Museum?|Madrid|Barcelona|Lisbon|Seville
+art|Who wrote "The Adventures of Tom Sawyer"?|Mark Twain|Jack London|Herman Melville|Ernest Hemingway`;
   const BANK = RAW.trim().split("\n").map((l, i) => { const [c, q, a, ...w] = l.split("|"); return { id: "b" + i, c, q, a, w }; });
   let state = TV.load(KEY, null) || {};
   state = { cats: Object.keys(CATS), online: false, stats: {}, seen: [], best: {}, ...state };
