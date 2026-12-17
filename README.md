@@ -9,10 +9,10 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
 | Skills | TropGeo (GeoGuessr guide), TropChess (chess guide), TropType, TropMusic |
 | Organise | TropNotes, TropShop |
-| Money | Trally, TropSplit, TropSave, TropBudget |
+| Money | TropTally, TropSplit, TropSave, TropBudget |
 | Health | TropGym (programs, food plans and a workout log) |
 | Travel | TravelTropia, TropPack, TropZone |
-| Design | TropPalette, Tralue, TropPix, TropQR, TropCSS, TropDraw |
+| Design | TropPalette, TropValue, TropPix, TropQR, TropCSS, TropDraw |
 | Files & text | FileTrop, TropPDF, TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
 | Play | TropBench, TropSudoku, TropTrivia |
@@ -30,9 +30,9 @@ of the site menu) and make your own collections with ＋.
 3. In the repo: **Settings → Pages → Build and deployment → Deploy from a
    branch → `main` / `(root)`**. After a minute the site is live at
    **https://febolukbasi.github.io/TropVerse/**, with every tool in its own
-   folder, e.g. `https://febolukbasi.github.io/TropVerse/Trally/`.
+   folder, e.g. `https://febolukbasi.github.io/TropVerse/TropTally/`.
 
-Your saved data (Trally lists, TropSplit groups, TropFit closet, …) carries
+Your saved data (TropTally lists, TropSplit groups, TropFit closet, …) carries
 over: browsers keep data per site (`febolukbasi.github.io`), not per address.
 
 **The old repos** (Tropyglot, FileTrop, TravelTropia, …) are archived; their
@@ -180,16 +180,16 @@ Duplicate theme buttons and credit footers on the older sites are hidden.
 **Bugs fixed in the existing sites**
 - TravelTropia: the log-in screen had dark text on a dark background in dark
   mode, and its card stayed white. It now follows the theme.
-- TropSplit: links to Trally and TravelTropia pointed at fixed addresses; they
-  are now relative, so "Send to Trally" and "Import from TravelTropia" work on
+- TropSplit: links to TropTally and TravelTropia pointed at fixed addresses; they
+  are now relative, so "Send to TropTally" and "Import from TravelTropia" work on
   any address.
-- Tropyglot, TravelTropia, Trally and TropSplit each had their own theme
+- Tropyglot, TravelTropia, TropTally and TropSplit each had their own theme
   setting that could fight the shared one; they now follow the shared theme.
 - TropCode and TropPalette had colours that only worked in one theme; both
   now work in light and dark.
 - The hub said "press 1–6" with 9 sites and had an "Add site" login that can't
   protect anything on a static site; both are gone (sites come from `SITES`).
-- pdf.js is shared between Trally and TropPDF instead of living inside Trally.
+- pdf.js is shared between TropTally and TropPDF instead of living inside TropTally.
 
 **Checked**
 - TropSplit's own tests: 10/10 pass. TropCode's exercise checker: every

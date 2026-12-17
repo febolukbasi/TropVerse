@@ -39,7 +39,7 @@
     { id: "tropcode", name: "TropCode", path: "TropCode", icon: "</>", color: "#5bb5a2", cat: "Learn", desc: "Learn to code with tiny games" },
     { id: "tropcards", name: "TropCards", path: "TropCards", icon: "Fc", color: "#b8a4ff", cat: "Learn", desc: "Flashcards for any language or topic" },
 
-    { id: "trally", name: "Trally", path: "Trally", icon: "Tl", color: "#e5c55a", cat: "Money", desc: "Price lists you can export as PDF" },
+    { id: "trally", name: "TropTally", path: "TropTally", icon: "Tl", color: "#e5c55a", cat: "Money", desc: "Price lists you can export as PDF" },
     { id: "tropsplit", name: "TropSplit", path: "TropSplit", icon: "Sp", color: "#5cc0e0", cat: "Money", desc: "Split group costs, settle up fast" },
     { id: "tropsave", name: "TropSave", path: "TropSave", icon: "Sv", color: "#b6da6c", cat: "Money", desc: "Savings goals with a weekly plan" },
 
@@ -48,7 +48,7 @@
     { id: "tropzone", name: "TropZone", path: "TropZone", icon: "Tz", color: "#6ad1dc", cat: "Travel", desc: "Time zones and meeting planner" },
 
     { id: "troppalette", name: "TropPalette", path: "TropPalette", icon: "Pa", color: "#c194f0", cat: "Design", desc: "Palettes, image colours, contrast" },
-    { id: "tralue", name: "Tralue", path: "Tralue", icon: "px", color: "#959cf6", cat: "Design", desc: "Convert px, em, rem, vw and more" },
+    { id: "tralue", name: "TropValue", path: "TropValue", icon: "px", color: "#959cf6", cat: "Design", desc: "Convert px, em, rem, vw and more" },
     { id: "troppix", name: "TropPix", path: "TropPix", icon: "Im", color: "#e694e6", cat: "Design", desc: "Resize, crop and compress images" },
     { id: "tropqr", name: "TropQR", path: "TropQR", icon: "QR", color: "#97adf7", cat: "Design", desc: "QR codes for links, Wi-Fi and contacts" },
 

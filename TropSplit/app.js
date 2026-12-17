@@ -8,7 +8,7 @@
 
   /* ---------- Settings ---------- */
   const STORAGE_KEY = "tropsplit.v1";
-  const TRALLY_URL = new URL("../Trally/", location.href).href;
+  const TRALLY_URL = new URL("../TropTally/", location.href).href;
   const TRAVELTROPIA_URL = new URL("../TravelTropia/", location.href).href;
   const RATES_API = "https://open.er-api.com/v6/latest/";
   const CURRENCIES = ["EUR", "USD", "GBP", "CHF", "SEK", "NOK", "DKK", "PLN", "CZK", "HUF", "RON", "BGN", "TRY", "ISK",
@@ -644,7 +644,7 @@
     return L.join("\n");
   }
 
-  /** A Trally backup file with this group as one list (Trally → Import → this file → Add lists). */
+  /** A TropTally backup file with this group as one list (TropTally → Import → this file → Add lists). */
   function trallyBackup(g) {
     const items = g.expenses.filter((e) => e.kind !== "transfer")
       .sort((a, b) => (a.date || "").localeCompare(b.date || "") || a.created - b.created)
@@ -668,10 +668,10 @@
     const sameOrigin = (() => { try { return new URL(TRALLY_URL).origin === location.origin; } catch (e) { return false; } })();
     if (sameOrigin) {
       const choice = await modal({
-        title: "Send to Trally",
-        body: `<p>Adds “${esc(g.name)} (TropSplit)” as a list in Trally, with each expense in ${esc(g.currency)} and the settle-up summary in its notes. Sending again updates that list.</p>
-               <p class="small">If Trally is already open in another tab, reload it after sending.</p>`,
-        buttons: [{ label: "Cancel", value: null }, { label: "Download file instead", value: "file" }, { label: "Send and open Trally", value: "send", primary: true }],
+        title: "Send to TropTally",
+        body: `<p>Adds “${esc(g.name)} (TropSplit)” as a list in TropTally, with each expense in ${esc(g.currency)} and the settle-up summary in its notes. Sending again updates that list.</p>
+               <p class="small">If TropTally is already open in another tab, reload it after sending.</p>`,
+        buttons: [{ label: "Cancel", value: null }, { label: "Download file instead", value: "file" }, { label: "Send and open TropTally", value: "send", primary: true }],
       });
       if (!choice) return;
       if (choice === "send") {
@@ -682,16 +682,16 @@
           cur.activeId = backup.activeId;
           localStorage.setItem("trally.v1", JSON.stringify(cur));
           window.open(TRALLY_URL, "_blank", "noopener");
-          toast("Sent to Trally.");
+          toast("Sent to TropTally.");
           return;
-        } catch (e) { toast("Couldn't write to Trally here — downloading a file instead."); }
+        } catch (e) { toast("Couldn't write to TropTally here — downloading a file instead."); }
       }
     }
     const ok = await download(`${slug(g.name)}-trally.json`, JSON.stringify(backup, null, 2), "application/json");
     if (ok && !sameOrigin) {
       modal({
-        title: "Trally file downloaded",
-        body: `<p>Open <a href="${TRALLY_URL}" target="_blank" rel="noopener">Trally</a>, choose <b>Import</b>, pick the downloaded file and choose <b>Add lists</b>.</p>`,
+        title: "TropTally file downloaded",
+        body: `<p>Open <a href="${TRALLY_URL}" target="_blank" rel="noopener">TropTally</a>, choose <b>Import</b>, pick the downloaded file and choose <b>Add lists</b>.</p>`,
         buttons: [{ label: "Done", value: "ok", primary: true }],
       });
     }
@@ -766,7 +766,7 @@
     if (!f) return;
     let d;
     try { d = JSON.parse(await f.text()); } catch (err) { return toast("That file isn't valid JSON."); }
-    if (d && d.lists && !d.groups) return toast("That's a Trally file — open it in Trally instead.");
+    if (d && d.lists && !d.groups) return toast("That's a TropTally file — open it in TropTally instead.");
     if (!d || !d.groups || typeof d.groups !== "object") return toast("That isn't a TropSplit backup.");
     const groups = Object.values(d.groups).filter((g) => g && typeof g === "object").map(normalizeGroup);
     if (!groups.length) return toast("That backup has no groups.");

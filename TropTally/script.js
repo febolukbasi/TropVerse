@@ -1,12 +1,12 @@
 /* ==========================================================
-   Trally — price list notepad
+   TropTally — price list notepad
    Everything is saved in this browser (localStorage).
    ========================================================== */
 (() => {
   "use strict";
 
   /* ✏️ Change this to your own name / link for the site footer */
-  const MADE_BY = { name: "Trally", url: "" };
+  const MADE_BY = { name: "TropTally", url: "" };
 
   const STORAGE_KEY = "trally.v1";
   const OLD_KEY = "tally.v1";          // data from the earlier "Tally" version is moved over
@@ -241,7 +241,7 @@
     const single = lists.length < 2;
     $("deleteListBtn").disabled = single;
     $("deleteListBtn").style.opacity = single ? .3 : "";
-    document.title = `${list().name} — Trally`;
+    document.title = `${list().name} — TropTally`;
   }
 
   function renderSettings() {
@@ -350,7 +350,7 @@
       empty.innerHTML = `<div class="empty-icon">⌕</div><p><strong>No matches.</strong></p><p>No items match your search or filters.</p>`;
     } else if (!all.length) {
       empty.innerHTML = `<div class="empty-icon">▦</div><p><strong>Your list is empty.</strong></p>
-        <p>Add an item on the left, or <button class="linklike" data-empty="import">import a Trally PDF or CSV</button>.</p>`;
+        <p>Add an item on the left, or <button class="linklike" data-empty="import">import a TropTally PDF or CSV</button>.</p>`;
     }
 
     if (flashId) {
@@ -677,7 +677,7 @@
   /* ==========================================================
      EXPORT: PDF
      ========================================================== */
-  // List data hidden in the PDF (white 2pt text) so Trally can import it back exactly
+  // List data hidden in the PDF (white 2pt text) so TropTally can import it back exactly
   function encodeListData(l) {
     const payload = { v: 1, name: l.name, settings: l.settings, notepad: l.notepad, notepadInPdf: l.notepadInPdf,
       items: l.items.map(({ name, link, price, qty, category, status, notes }) => ({ name, link, price, qty, category, status, notes })) };
@@ -873,7 +873,7 @@
       } else if (name.endsWith(".csv") || file.type.includes("csv") || name.endsWith(".txt")) {
         parsed = parseCSV(await file.text(), file.name);
       } else {
-        return toast("Choose a PDF, CSV or Trally backup (.json).");
+        return toast("Choose a PDF, CSV or TropTally backup (.json).");
       }
       if (!parsed || !parsed.items.length) {
         return toast(parsed && parsed.reason ? parsed.reason : "No items found in that file.");
@@ -935,7 +935,7 @@
   async function importBackup(file) {
     let data;
     try { data = JSON.parse(await file.text()); } catch (e) { return toast("That file isn't valid JSON."); }
-    if (!data || !data.lists || typeof data.lists !== "object") return toast("That file isn't a Trally backup.");
+    if (!data || !data.lists || typeof data.lists !== "object") return toast("That file isn't a TropTally backup.");
     const lists = {};
     Object.values(data.lists).forEach((l) => {
       const id = l.id || uid();
@@ -1033,7 +1033,7 @@
     })().catch((e) => {
       pdfjsReady = null;
       const err = new Error("pdfjs");
-      err.userMessage = "Couldn't load the PDF reader. Keep the “assets” folder of the TropVerse next to Trally, or go online.";
+      err.userMessage = "Couldn't load the PDF reader. Keep the “assets” folder of the TropVerse next to TropTally, or go online.";
       throw err;
     });
     return pdfjsReady;
@@ -1052,7 +1052,7 @@
       })));
     }
 
-    // 1) Exact: data hidden by Trally inside the PDF
+    // 1) Exact: data hidden by TropTally inside the PDF
     const all = pages.flat().map((i) => i.str).join("").replace(/\s+/g, "");
     const m = all.match(new RegExp(DATA_TAG + ":([A-Za-z0-9+/=]+):END"));
     if (m) {
@@ -1066,7 +1066,7 @@
 
     // 2) Best effort: read the visible table (PDFs from the earlier version)
     const res = readTableFromPdf(pages);
-    if (!res.items.length) res.reason = "No Trally table found in that PDF. Only PDFs exported from Trally (or Tally) can be imported.";
+    if (!res.items.length) res.reason = "No TropTally table found in that PDF. Only PDFs exported from TropTally (or Tally) can be imported.";
     return res;
   }
 
