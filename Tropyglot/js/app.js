@@ -15,10 +15,10 @@ import { login, signup } from './pages/auth.js';
 import { maybeOnboard } from './pages/onboarding.js';
 import { button, importPage } from './pages/helper.js';
 import { scripts } from './pages/scripts.js';
-import { courses, mandarin, tones, kana } from './pages/courses.js';
+import { courses, mandarin, tones, kana, japanese, korean } from './pages/courses.js';
 import { CONFIG } from './config.js';
 
-const routes = { '': home, study, discover, vocab, review, progress, leaderboard, settings, login, signup, button, import: importPage, scripts, courses, mandarin, tones, kana };
+const routes = { '': home, study, discover, vocab, review, progress, leaderboard, settings, login, signup, button, import: importPage, scripts, courses, mandarin, tones, kana, japanese, korean };
 let current = { path: '', params: {} };
 let cleanup = null;
 let renderSeq = 0;
@@ -59,7 +59,7 @@ const NAV = () => [
   ['', 'home', t('navLearn')], ['courses', 'book', t('navCourses')], ['discover', 'compass', t('navDiscover')], ['vocab', 'cards', t('navWords')], ['scripts', 'alpha', t('navScripts')],
   ['progress', 'chart', t('navProgress')], ['leaderboard', 'trophy', t('navLeaderboard')],
 ];
-const isActive = (r) => current.path === r || (r === '' && current.path === 'study') || (r === 'vocab' && current.path === 'review') || (r === 'courses' && ['mandarin', 'tones', 'kana'].includes(current.path));
+const isActive = (r) => current.path === r || (r === '' && current.path === 'study') || (r === 'vocab' && current.path === 'review') || (r === 'courses' && ['mandarin', 'tones', 'kana', 'japanese', 'korean'].includes(current.path));
 const MOBILE_NAV = ['', 'courses', 'vocab', 'scripts', 'progress'];
 
 function renderHeader() {
