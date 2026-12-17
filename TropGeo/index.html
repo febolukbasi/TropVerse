@@ -57,6 +57,12 @@
     .lr { display: flex; gap: 10px; }
     .lr button { min-width: 140px; }
     .stack > * + * { margin-top: 16px; }
+    .metalist { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); max-height: 640px; overflow: auto; padding-right: 4px; }
+    .metac { border: 1px solid var(--tv-line); border-radius: 14px; padding: 10px 12px; background: var(--tv-raised); }
+    .metac b { display: block; margin-bottom: 4px; } .metac ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.5; }
+    .metac .tag { font-size: 11px; color: var(--tv-muted); float: right; }
+    .alike { border-left: 3px solid var(--tv-accent); padding: 4px 0 4px 12px; margin: 10px 0; } .alike p { margin: 4px 0; }
+    .cov { margin: 6px 0 10px; line-height: 1.7; } .cov b { display: inline-block; min-width: 120px; }
   </style>
   <script src="../assets/tropverse.js" data-site="tropgeo"></script>
 </head>
@@ -129,13 +135,29 @@
 
         <section class="tv-card tv-card--pad lesson" id="plates" data-title="5. Licence plates">
           <h2>5. Licence plates</h2>
-          <p class="why">Even blurred plates show their shape and colour.</p>
+          <p class="why">Even a blurred plate shows its colour and shape – and colour is often enough.</p>
+          <h3>Yellow plates</h3>
           <ul>
-            <li><b>Blue strip on the left</b> with stars: a European Union country (also seen in a few countries near the EU).</li>
-            <li><b>Yellow plates front and back:</b> the Netherlands and Luxembourg. Israel also has yellow plates.</li>
-            <li><b>White front, yellow back:</b> the United Kingdom.</li>
-            <li><b>Red letters on white:</b> Belgium. <b>White with a red border:</b> Denmark.</li>
-            <li><b>Short, almost square plates</b> are common in the Americas and Japan; long, thin plates are typical for Europe.</li>
+            <li><b>Yellow front and back:</b> the Netherlands, Luxembourg, Israel and <b>Colombia</b> (Colombia's are short and squarish; the Dutch and Luxembourg ones are long EU plates).</li>
+            <li><b>White front, yellow back:</b> United Kingdom, Cyprus, Hong Kong, Kenya and Botswana. Look at the back of a car before you decide.</li>
+            <li><b>Yellow means commercial</b> in India (white = private) and for taxis in many countries, so one yellow car isn't proof.</li>
+          </ul>
+          <h3>Black plates</h3>
+          <ul><li><b>Black with white letters:</b> Malaysia, Indonesia (many newer ones are white), Macau, and many cars in Singapore. Vietnam's private plates are white.</li></ul>
+          <h3>Plate details in Europe</h3>
+          <ul>
+            <li><b>Blue strip on the left:</b> an EU country (Turkey and Ukraine have a similar strip with “TR” or their flag).</li>
+            <li><b>Blue strips on both ends:</b> Italy and France (France's right strip shows a region logo and department number).</li>
+            <li><b>Yellow strip on the right:</b> Portugal (on most plates before 2020).</li>
+            <li><b>Red letters on white:</b> Belgium. <b>White with a thin red border:</b> Denmark.</li>
+            <li><b>Red-white-red bands top and bottom:</b> Austria. <b>A small coat of arms on the right:</b> Switzerland (a canton badge) and Russia (flag in the corner, region number on the right).</li>
+          </ul>
+          <h3>Rest of the world</h3>
+          <ul>
+            <li><b>Mercosur plates</b> (white with a blue band on top): Brazil, Argentina, Uruguay and Paraguay. Older Brazilian plates are grey; older Argentine ones black.</li>
+            <li><b>Peru:</b> white with a blue band saying “PERÚ”. <b>Chile:</b> plain white with black letters.</li>
+            <li><b>USA, Canada, Mexico, Australia, South Africa:</b> colours change by state or province – the shape (short, square) says “Americas/Oceania”, not the country.</li>
+            <li><b>Japan:</b> small white plates; yellow plates are tiny “kei” cars, green are commercial.</li>
           </ul>
           <label class="tv-check learned"><input type="checkbox" data-learn="plates"> I've learned this</label>
         </section>
@@ -150,16 +172,51 @@
 
         <section class="tv-card tv-card--pad lesson" id="nature" data-title="7. Sun, soil and plants">
           <h2>7. Sun, soil and plants</h2>
-          <p class="why">When there's no text, the landscape still talks.</p>
+          <p class="why">When there's no text, the landscape still talks. Learn to read the big picture first, then the plants.</p>
           <ul>
-            <li><b>The sun's direction:</b> outside the tropics, the midday sun is in the <b>south</b> in the northern hemisphere and in the <b>north</b> in the southern hemisphere. Use the compass: if the sun is roughly north, you're probably south of the equator. Near the equator the sun is high and shadows are short.</li>
-            <li><b>Red soil</b> shows up in Brazil, much of Africa, parts of Australia and Southeast Asia.</li>
-            <li><b>Eucalyptus trees</b> (tall, peeling bark, greyish leaves) are native to Australia but are planted widely in Brazil, South Africa, Portugal and Spain.</li>
-            <li><b>Palm trees</b> mean warm climates, but some are planted along European coasts too, so combine with other clues.</li>
-            <li><b>Birch and pine forests</b> with lots of lakes suggest Scandinavia, Finland, the Baltics or Russia.</li>
-            <li><b>Rice fields and dense green hills</b> point to Southeast Asia; <b>dry grass and wide open spaces</b> to places like the US interior, Argentina, South Africa or Australia.</li>
+            <li><b>The sun:</b> outside the tropics the midday sun is in the <b>south</b> in the northern hemisphere and the <b>north</b> in the southern hemisphere. Near the equator it's high and shadows are short.</li>
+            <li><b>Soil colour:</b> deep <b>red soil</b> – Brazil, much of Africa (Kenya, Uganda, Madagascar), parts of Australia and Southeast Asia. <b>Black volcanic soil</b> – Iceland, Guatemala, Indonesia's volcano islands.</li>
           </ul>
+          <h3>Landscapes</h3>
+          <div class="tv-table-wrap"><table class="tv-table tbl"><thead><tr><th>You see…</th><th>Think…</th></tr></thead><tbody>
+            <tr><td>Birch and pine forests, lakes, red wooden houses</td><td>Sweden, Finland, Norway, the Baltics, Russia</td></tr>
+            <tr><td>Dry hills, olive trees, tall thin cypresses</td><td>Mediterranean: Spain, Portugal, Italy, Greece, Croatia, Albania, Turkey</td></tr>
+            <tr><td>Tall eucalyptus with peeling bark</td><td>Australia – but also planted all over Brazil, Uruguay, Portugal, Spain and South Africa</td></tr>
+            <tr><td>Rice paddies and very green hills</td><td>Southeast Asia (Thailand, Indonesia, Philippines, Vietnam), Bangladesh, Sri Lanka</td></tr>
+            <tr><td>Endless rows of oil palms</td><td>Malaysia and Indonesia (also Colombia, Ecuador, Thailand)</td></tr>
+            <tr><td>Neat tea bushes on steep slopes</td><td>Sri Lanka, India (Kerala, Darjeeling), Kenya, Rwanda</td></tr>
+            <tr><td>Baobab trees</td><td>Senegal, Madagascar, southern Africa (Botswana, South Africa's far north)</td></tr>
+            <tr><td>Tall cactus and agave</td><td>Mexico and the US southwest; prickly pear also in Chile, the Mediterranean and South Africa</td></tr>
+            <tr><td>Treeless, grassy steppe with gers or herds</td><td>Mongolia, Kyrgyzstan, Patagonia (Argentina, Chile)</td></tr>
+            <tr><td>Moss, lava fields, no trees at all</td><td>Iceland (also Faroe Islands and Greenland)</td></tr>
+            <tr><td>High, dry plateau over 3,500 m, little grass</td><td>Bolivia and southern Peru (the Altiplano)</td></tr>
+            <tr><td>Flat farmland to the horizon</td><td>US Midwest, Canadian prairies, Argentina's Pampas, Ukraine, Russia</td></tr>
+          </tbody></table></div>
+          <p class="note">Plants are best combined with one more clue: a palm tree alone can be anywhere from Spain to Florida.</p>
           <label class="tv-check learned"><input type="checkbox" data-learn="nature"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="meta" data-title="7b. Country-by-country meta">
+          <h2>7b. Country-by-country meta</h2>
+          <p class="why">The small, learnable clues for each country: road lines, plates, language quirks and the overall “look”. Type to filter.</p>
+          <div class="tv-row" style="flex-wrap:wrap;gap:8px;margin-bottom:10px"><input class="tv-input" id="metaQ" placeholder="Search a country or a clue (e.g. yellow, Cyrillic, left)" style="flex:1;min-width:220px" aria-label="Filter countries"><select class="tv-select" id="metaR" aria-label="Region"><option value="">All regions</option><option>Europe</option><option>Americas</option><option>Asia</option><option>Africa</option><option>Oceania</option></select></div>
+          <div id="metaList" class="metalist"></div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="meta"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="alike" data-title="7c. Look-alike countries">
+          <h2>7c. Look-alike countries</h2>
+          <p class="why">Most lost points come from mixing up neighbours that look the same. These are the classic pairs and how to tell them apart.</p>
+          <div id="alikeList"></div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="alike"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="coverage" data-title="7d. Where is there coverage?">
+          <h2>7d. Where is there Street View at all?</h2>
+          <p class="why">GeoGuessr's official maps only use places Google has driven. If a country isn't on this list, don't guess it – however much the landscape fits. (Huge countries like China, Egypt, Saudi Arabia and most of Central Africa have no car coverage.)</p>
+          <div id="covList"></div>
+          <p class="note">Based on the official-coverage list on geohints.com. Google keeps adding countries – in mid-2025 it confirmed coverage in Kuwait and Georgia – so new countries can appear. Parts of Germany and Austria still show old, blurry coverage from 2008–2010, though Google has re-driven parts of Germany since 2023.</p>
+          <label class="tv-check learned"><input type="checkbox" data-learn="coverage"> I've learned this</label>
         </section>
 
         <section class="tv-card tv-card--pad lesson" id="map" data-title="8. Placing the pin">
@@ -191,7 +248,7 @@
         <section class="tv-card tv-card--pad lesson" id="drills" data-title="10. Drills">
           <h2>10. Drills</h2>
           <p class="why">Quick-fire practice. Your best streak is saved.</p>
-          <div class="tv-segmented" id="drillPick" style="margin-bottom:6px"><button type="button" data-d="letters">Letters → country</button><button type="button" data-d="side">Left or right?</button><button type="button" data-d="codes">Phone code → country</button><button type="button" data-d="streets">Street word → country</button><button type="button" data-d="mixed">🎲 Mixed</button></div>
+          <div class="tv-segmented" id="drillPick" style="margin-bottom:6px"><button type="button" data-d="letters">Letters → country</button><button type="button" data-d="side">Left or right?</button><button type="button" data-d="codes">Phone code → country</button><button type="button" data-d="streets">Street word → country</button><button type="button" data-d="plates">Plate → country</button><button type="button" data-d="meta">Clue → country</button><button type="button" data-d="alike">Look-alikes</button><button type="button" data-d="cov">Coverage or not?</button><button type="button" data-d="mixed">🎲 Mixed</button></div>
           <div class="quiz" id="quiz"></div>
           <div class="tv-row" style="justify-content:center;flex-wrap:wrap">
             <button class="tv-btn tv-btn--sm" type="button" data-deck="letters">Add “letters & scripts” deck to TropCards</button>

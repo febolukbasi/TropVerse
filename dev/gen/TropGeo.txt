@@ -35,6 +35,12 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
     .lr { display: flex; gap: 10px; }
     .lr button { min-width: 140px; }
     .stack > * + * { margin-top: 16px; }
+    .metalist { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); max-height: 640px; overflow: auto; padding-right: 4px; }
+    .metac { border: 1px solid var(--tv-line); border-radius: 14px; padding: 10px 12px; background: var(--tv-raised); }
+    .metac b { display: block; margin-bottom: 4px; } .metac ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.5; }
+    .metac .tag { font-size: 11px; color: var(--tv-muted); float: right; }
+    .alike { border-left: 3px solid var(--tv-accent); padding: 4px 0 4px 12px; margin: 10px 0; } .alike p { margin: 4px 0; }
+    .cov { margin: 6px 0 10px; line-height: 1.7; } .cov b { display: inline-block; min-width: 120px; }
 ===BODY===
     <div class="layout">
       <nav class="tv-card tv-card--pad toc" id="toc" aria-label="Lessons"></nav>
@@ -95,13 +101,29 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
 
         <section class="tv-card tv-card--pad lesson" id="plates" data-title="5. Licence plates">
           <h2>5. Licence plates</h2>
-          <p class="why">Even blurred plates show their shape and colour.</p>
+          <p class="why">Even a blurred plate shows its colour and shape – and colour is often enough.</p>
+          <h3>Yellow plates</h3>
           <ul>
-            <li><b>Blue strip on the left</b> with stars: a European Union country (also seen in a few countries near the EU).</li>
-            <li><b>Yellow plates front and back:</b> the Netherlands and Luxembourg. Israel also has yellow plates.</li>
-            <li><b>White front, yellow back:</b> the United Kingdom.</li>
-            <li><b>Red letters on white:</b> Belgium. <b>White with a red border:</b> Denmark.</li>
-            <li><b>Short, almost square plates</b> are common in the Americas and Japan; long, thin plates are typical for Europe.</li>
+            <li><b>Yellow front and back:</b> the Netherlands, Luxembourg, Israel and <b>Colombia</b> (Colombia's are short and squarish; the Dutch and Luxembourg ones are long EU plates).</li>
+            <li><b>White front, yellow back:</b> United Kingdom, Cyprus, Hong Kong, Kenya and Botswana. Look at the back of a car before you decide.</li>
+            <li><b>Yellow means commercial</b> in India (white = private) and for taxis in many countries, so one yellow car isn't proof.</li>
+          </ul>
+          <h3>Black plates</h3>
+          <ul><li><b>Black with white letters:</b> Malaysia, Indonesia (many newer ones are white), Macau, and many cars in Singapore. Vietnam's private plates are white.</li></ul>
+          <h3>Plate details in Europe</h3>
+          <ul>
+            <li><b>Blue strip on the left:</b> an EU country (Turkey and Ukraine have a similar strip with “TR” or their flag).</li>
+            <li><b>Blue strips on both ends:</b> Italy and France (France's right strip shows a region logo and department number).</li>
+            <li><b>Yellow strip on the right:</b> Portugal (on most plates before 2020).</li>
+            <li><b>Red letters on white:</b> Belgium. <b>White with a thin red border:</b> Denmark.</li>
+            <li><b>Red-white-red bands top and bottom:</b> Austria. <b>A small coat of arms on the right:</b> Switzerland (a canton badge) and Russia (flag in the corner, region number on the right).</li>
+          </ul>
+          <h3>Rest of the world</h3>
+          <ul>
+            <li><b>Mercosur plates</b> (white with a blue band on top): Brazil, Argentina, Uruguay and Paraguay. Older Brazilian plates are grey; older Argentine ones black.</li>
+            <li><b>Peru:</b> white with a blue band saying “PERÚ”. <b>Chile:</b> plain white with black letters.</li>
+            <li><b>USA, Canada, Mexico, Australia, South Africa:</b> colours change by state or province – the shape (short, square) says “Americas/Oceania”, not the country.</li>
+            <li><b>Japan:</b> small white plates; yellow plates are tiny “kei” cars, green are commercial.</li>
           </ul>
           <label class="tv-check learned"><input type="checkbox" data-learn="plates"> I've learned this</label>
         </section>
@@ -116,16 +138,51 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
 
         <section class="tv-card tv-card--pad lesson" id="nature" data-title="7. Sun, soil and plants">
           <h2>7. Sun, soil and plants</h2>
-          <p class="why">When there's no text, the landscape still talks.</p>
+          <p class="why">When there's no text, the landscape still talks. Learn to read the big picture first, then the plants.</p>
           <ul>
-            <li><b>The sun's direction:</b> outside the tropics, the midday sun is in the <b>south</b> in the northern hemisphere and in the <b>north</b> in the southern hemisphere. Use the compass: if the sun is roughly north, you're probably south of the equator. Near the equator the sun is high and shadows are short.</li>
-            <li><b>Red soil</b> shows up in Brazil, much of Africa, parts of Australia and Southeast Asia.</li>
-            <li><b>Eucalyptus trees</b> (tall, peeling bark, greyish leaves) are native to Australia but are planted widely in Brazil, South Africa, Portugal and Spain.</li>
-            <li><b>Palm trees</b> mean warm climates, but some are planted along European coasts too, so combine with other clues.</li>
-            <li><b>Birch and pine forests</b> with lots of lakes suggest Scandinavia, Finland, the Baltics or Russia.</li>
-            <li><b>Rice fields and dense green hills</b> point to Southeast Asia; <b>dry grass and wide open spaces</b> to places like the US interior, Argentina, South Africa or Australia.</li>
+            <li><b>The sun:</b> outside the tropics the midday sun is in the <b>south</b> in the northern hemisphere and the <b>north</b> in the southern hemisphere. Near the equator it's high and shadows are short.</li>
+            <li><b>Soil colour:</b> deep <b>red soil</b> – Brazil, much of Africa (Kenya, Uganda, Madagascar), parts of Australia and Southeast Asia. <b>Black volcanic soil</b> – Iceland, Guatemala, Indonesia's volcano islands.</li>
           </ul>
+          <h3>Landscapes</h3>
+          <div class="tv-table-wrap"><table class="tv-table tbl"><thead><tr><th>You see…</th><th>Think…</th></tr></thead><tbody>
+            <tr><td>Birch and pine forests, lakes, red wooden houses</td><td>Sweden, Finland, Norway, the Baltics, Russia</td></tr>
+            <tr><td>Dry hills, olive trees, tall thin cypresses</td><td>Mediterranean: Spain, Portugal, Italy, Greece, Croatia, Albania, Turkey</td></tr>
+            <tr><td>Tall eucalyptus with peeling bark</td><td>Australia – but also planted all over Brazil, Uruguay, Portugal, Spain and South Africa</td></tr>
+            <tr><td>Rice paddies and very green hills</td><td>Southeast Asia (Thailand, Indonesia, Philippines, Vietnam), Bangladesh, Sri Lanka</td></tr>
+            <tr><td>Endless rows of oil palms</td><td>Malaysia and Indonesia (also Colombia, Ecuador, Thailand)</td></tr>
+            <tr><td>Neat tea bushes on steep slopes</td><td>Sri Lanka, India (Kerala, Darjeeling), Kenya, Rwanda</td></tr>
+            <tr><td>Baobab trees</td><td>Senegal, Madagascar, southern Africa (Botswana, South Africa's far north)</td></tr>
+            <tr><td>Tall cactus and agave</td><td>Mexico and the US southwest; prickly pear also in Chile, the Mediterranean and South Africa</td></tr>
+            <tr><td>Treeless, grassy steppe with gers or herds</td><td>Mongolia, Kyrgyzstan, Patagonia (Argentina, Chile)</td></tr>
+            <tr><td>Moss, lava fields, no trees at all</td><td>Iceland (also Faroe Islands and Greenland)</td></tr>
+            <tr><td>High, dry plateau over 3,500 m, little grass</td><td>Bolivia and southern Peru (the Altiplano)</td></tr>
+            <tr><td>Flat farmland to the horizon</td><td>US Midwest, Canadian prairies, Argentina's Pampas, Ukraine, Russia</td></tr>
+          </tbody></table></div>
+          <p class="note">Plants are best combined with one more clue: a palm tree alone can be anywhere from Spain to Florida.</p>
           <label class="tv-check learned"><input type="checkbox" data-learn="nature"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="meta" data-title="7b. Country-by-country meta">
+          <h2>7b. Country-by-country meta</h2>
+          <p class="why">The small, learnable clues for each country: road lines, plates, language quirks and the overall “look”. Type to filter.</p>
+          <div class="tv-row" style="flex-wrap:wrap;gap:8px;margin-bottom:10px"><input class="tv-input" id="metaQ" placeholder="Search a country or a clue (e.g. yellow, Cyrillic, left)" style="flex:1;min-width:220px" aria-label="Filter countries"><select class="tv-select" id="metaR" aria-label="Region"><option value="">All regions</option><option>Europe</option><option>Americas</option><option>Asia</option><option>Africa</option><option>Oceania</option></select></div>
+          <div id="metaList" class="metalist"></div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="meta"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="alike" data-title="7c. Look-alike countries">
+          <h2>7c. Look-alike countries</h2>
+          <p class="why">Most lost points come from mixing up neighbours that look the same. These are the classic pairs and how to tell them apart.</p>
+          <div id="alikeList"></div>
+          <label class="tv-check learned"><input type="checkbox" data-learn="alike"> I've learned this</label>
+        </section>
+
+        <section class="tv-card tv-card--pad lesson" id="coverage" data-title="7d. Where is there coverage?">
+          <h2>7d. Where is there Street View at all?</h2>
+          <p class="why">GeoGuessr's official maps only use places Google has driven. If a country isn't on this list, don't guess it – however much the landscape fits. (Huge countries like China, Egypt, Saudi Arabia and most of Central Africa have no car coverage.)</p>
+          <div id="covList"></div>
+          <p class="note">Based on the official-coverage list on geohints.com. Google keeps adding countries – in mid-2025 it confirmed coverage in Kuwait and Georgia – so new countries can appear. Parts of Germany and Austria still show old, blurry coverage from 2008–2010, though Google has re-driven parts of Germany since 2023.</p>
+          <label class="tv-check learned"><input type="checkbox" data-learn="coverage"> I've learned this</label>
         </section>
 
         <section class="tv-card tv-card--pad lesson" id="map" data-title="8. Placing the pin">
@@ -157,7 +214,7 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
         <section class="tv-card tv-card--pad lesson" id="drills" data-title="10. Drills">
           <h2>10. Drills</h2>
           <p class="why">Quick-fire practice. Your best streak is saved.</p>
-          <div class="tv-segmented" id="drillPick" style="margin-bottom:6px"><button type="button" data-d="letters">Letters → country</button><button type="button" data-d="side">Left or right?</button><button type="button" data-d="codes">Phone code → country</button><button type="button" data-d="streets">Street word → country</button><button type="button" data-d="mixed">🎲 Mixed</button></div>
+          <div class="tv-segmented" id="drillPick" style="margin-bottom:6px"><button type="button" data-d="letters">Letters → country</button><button type="button" data-d="side">Left or right?</button><button type="button" data-d="codes">Phone code → country</button><button type="button" data-d="streets">Street word → country</button><button type="button" data-d="plates">Plate → country</button><button type="button" data-d="meta">Clue → country</button><button type="button" data-d="alike">Look-alikes</button><button type="button" data-d="cov">Coverage or not?</button><button type="button" data-d="mixed">🎲 Mixed</button></div>
           <div class="quiz" id="quiz"></div>
           <div class="tv-row" style="justify-content:center;flex-wrap:wrap">
             <button class="tv-btn tv-btn--sm" type="button" data-deck="letters">Add “letters & scripts” deck to TropCards</button>
@@ -175,6 +232,105 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
   const STREETS = [["straat · weg", "Netherlands, Belgium (Flanders)"], ["Straße · Str.", "Germany, Austria"], ["rue", "France, Belgium (Wallonia)"], ["via · viale", "Italy"], ["calle · avenida", "Spain, Latin America"], ["rua · avenida", "Portugal, Brazil"], ["ulica · ul.", "Poland (also Croatia, Slovakia…)"], ["ulice", "Czechia"], ["utca", "Hungary"], ["strada", "Romania"], ["sokak · cadde", "Turkey"], ["gatan · vägen", "Sweden"], ["vej · gade", "Denmark"], ["vei · gate", "Norway"], ["tie · katu", "Finland"], ["tänav · maantee", "Estonia"], ["iela", "Latvia"], ["gatvė", "Lithuania"], ["jalan · Jl.", "Indonesia, Malaysia"], ["ถนน thanon", "Thailand"]];
   const LEFT = ["United Kingdom", "Ireland", "Isle of Man", "Jersey", "Malta", "Cyprus", "South Africa", "Lesotho", "Eswatini", "Botswana", "Namibia", "Kenya", "Uganda", "Tanzania", "Mozambique", "Zambia", "Zimbabwe", "Japan", "Thailand", "Malaysia", "Singapore", "Indonesia", "India", "Sri Lanka", "Bangladesh", "Bhutan", "Nepal", "Hong Kong", "Macau", "Australia", "New Zealand", "Christmas Island", "US Virgin Islands"];
   const RIGHT = ["Netherlands", "Germany", "France", "Spain", "Portugal", "Italy", "Poland", "Sweden", "Norway", "Finland", "Turkey", "Greece", "Russia", "USA", "Canada", "Mexico", "Brazil", "Argentina", "Chile", "Colombia", "Peru", "South Korea", "Taiwan", "Philippines", "Vietnam", "Cambodia", "Israel", "Ghana", "Senegal", "Nigeria", "Mongolia", "Kazakhstan", "Ukraine", "Romania", "Hungary", "Czechia"];
+
+  /* country meta: [country, region, side, [clues]] */
+  const META = [
+    ["Netherlands", "Europe", "R", ["Yellow plates front and back, long EU style", "Red-brick or red asphalt cycle paths everywhere", "Totally flat, canals, “straat / weg / laan”"]],
+    ["Belgium", "Europe", "R", ["Plates: red letters on white", "Many old concrete roads with seams", "Dutch in the north, French in the south – often both"]],
+    ["Luxembourg", "Europe", "R", ["Yellow plates like the Netherlands, but hilly and wooded", "French street names, German-looking villages"]],
+    ["Germany", "Europe", "R", ["Much of it is old, blurry 2008–2010 coverage (newer imagery since 2023)", "“Straße”, yellow town-name signs", "Plates: EU strip, round stickers in the middle"]],
+    ["Austria", "Europe", "R", ["Plates with red-white-red bands top and bottom", "Alps, “Straße”, onion-domed churches"]],
+    ["Switzerland", "Europe", "R", ["Plates: white with a canton coat of arms", "German, French or Italian – sometimes all three"]],
+    ["France", "Europe", "R", ["Plates with blue strips on both ends (department number on the right)", "“rue”, “route”, long straight tree-lined roads"]],
+    ["Italy", "Europe", "R", ["Plates with blue strips on both ends", "“via”, cypress trees, terracotta roofs"]],
+    ["Spain", "Europe", "R", ["Plates: 4 digits then 3 letters (1234 BCD)", "“calle”, Catalan “carrer” in Catalonia", "Dry, dusty plateau in the interior"]],
+    ["Portugal", "Europe", "R", ["Yellow strip on the right of most plates", "“rua”, tiled house fronts, ã and õ", "Eucalyptus forests"]],
+    ["United Kingdom", "Europe", "L", ["White front plate, yellow rear plate", "Drives left, hedgerows, double yellow lines", "Give way markings: white triangles"]],
+    ["Ireland", "Europe", "L", ["Plates start with the year and a county code (e.g. 191-D-…)", "Bilingual Irish/English signs", "Yellow broken lines at the road edge"]],
+    ["Denmark", "Europe", "R", ["White plates with a thin red border", "“vej / gade”, æ ø å, flat farmland"]],
+    ["Norway", "Europe", "R", ["Yellow centre lines (Sweden uses white)", "Fjords, steep mountains, “vei / gate”"]],
+    ["Sweden", "Europe", "R", ["White road lines, red wooden houses", "“gatan / vägen”, å ä ö", "Birch and pine forests"]],
+    ["Finland", "Europe", "R", ["Yellow centre lines", "Double vowels (“katu”, “tie”, “järvi”), ä ö", "Lakes and forests everywhere"]],
+    ["Iceland", "Europe", "R", ["No trees, moss and lava fields", "ð and þ in place names"]],
+    ["Poland", "Europe", "R", ["Letters ł ą ę ś ź ż", "“ulica (ul.)”, flat land with birch"]],
+    ["Czech Republic", "Europe", "R", ["Letters ř ů ě", "“ulice”, rolling hills"]],
+    ["Hungary", "Europe", "R", ["Letters ő ű, very long words", "“utca”, flat plains"]],
+    ["Romania", "Europe", "R", ["Letters ș ț ă î â", "“strada”, horse carts in villages, Carpathian mountains"]],
+    ["Bulgaria", "Europe", "R", ["Cyrillic with lots of ъ (no ы or э)", "Plates with EU strip but Cyrillic signs"]],
+    ["Serbia", "Europe", "R", ["Cyrillic and Latin mixed, ј љ њ ћ ђ", "“ulica”, hilly farmland"]],
+    ["Greece", "Europe", "R", ["Greek alphabet (Ω, Σ, Δ)", "Dry hills, olive groves, white chapels"]],
+    ["Turkey", "Europe", "R", ["Plate strip says “TR”", "Letters ğ ş ı İ, “sokak / cadde”", "Mosques with thin minarets"]],
+    ["Ukraine", "Europe", "R", ["Cyrillic with і ї є ґ (no ы, э)", "Flat farmland, blue-yellow plate flag"]],
+    ["Russia", "Europe", "R", ["Cyrillic with ы and э", "Plates with a little flag and region number", "Birch forests, huge distances"]],
+    ["Estonia / Latvia / Lithuania", "Europe", "R", ["Estonian õ ä ö ü · Latvian ā ē ī ū ķ ļ ņ · Lithuanian ė į ų ū", "Flat, forests, wooden houses"]],
+    ["United States", "Americas", "R", ["Yellow centre lines, white edge lines", "Plates vary by state, some states have no front plate", "Wide roads, big pickups, wooden utility poles"]],
+    ["Canada", "Americas", "R", ["Yellow centre lines like the US", "Bilingual or French signs in Quebec and New Brunswick", "Kilometres instead of miles"]],
+    ["Mexico", "Americas", "R", ["OXXO shops and speed bumps (“topes”)", "Plates differ by state", "Cactus and agave in the north"]],
+    ["Guatemala", "Americas", "R", ["Volcanoes and steep green hills", "Spanish, colourful “chicken buses”"]],
+    ["Colombia", "Americas", "R", ["Yellow plates front and back", "Very green, steep Andes, lots of motorbikes"]],
+    ["Ecuador", "Americas", "R", ["Andes with volcanoes; Spanish", "Right on the equator: the sun is almost straight overhead"]],
+    ["Peru", "Americas", "R", ["Plates: white with a blue “PERÚ” band", "Dry desert coast, Andes inland", "Many three-wheeled mototaxis"]],
+    ["Bolivia", "Americas", "R", ["High, dry Altiplano with almost no trees", "Spanish, adobe houses"]],
+    ["Chile", "Americas", "R", ["Plain white plates", "Long and thin: desert north, green south, Andes always to the east"]],
+    ["Argentina", "Americas", "R", ["Mercosur plates or old black ones", "“Ruta”, flat Pampas, Patagonian steppe in the south"]],
+    ["Uruguay", "Americas", "R", ["Mercosur plates, gently rolling grassland", "Eucalyptus everywhere"]],
+    ["Brazil", "Americas", "R", ["Portuguese (“rua”, ã, ç), Mercosur or grey plates", "Red soil, eucalyptus and sugar cane"]],
+    ["Japan", "Asia", "L", ["Small white plates (yellow kei cars, green commercial)", "Vending machines, dense power lines, kana signs"]],
+    ["South Korea", "Asia", "R", ["Hangul (circles and squares in syllable blocks)", "Apartment towers, green mountains"]],
+    ["Taiwan", "Asia", "R", ["Traditional Chinese characters", "Scooters everywhere, tropical green hills"]],
+    ["Hong Kong", "Asia", "L", ["White front, yellow rear plates", "Traditional Chinese with English, dense high-rises"]],
+    ["Macau", "Asia", "L", ["Black plates with white letters", "Portuguese street names (Rua, Avenida, Travessa) next to Chinese – it's Portuguese, not Spanish"]],
+    ["Thailand", "Asia", "L", ["Thai script, white plates with Thai writing", "Golden temples, “Soi” side streets"]],
+    ["Malaysia", "Asia", "L", ["Black plates with white letters", "“Jalan”, oil palm plantations, English mixed in"]],
+    ["Singapore", "Asia", "L", ["Black plates, or white front/yellow rear", "Very tidy, high-rise public housing"]],
+    ["Indonesia", "Asia", "L", ["Drives LEFT; black plates (newer ones white)", "“Jalan / Jl.”, “Gang” for alleys, mosques, rice paddies"]],
+    ["Philippines", "Asia", "R", ["Drives RIGHT, unlike Indonesia", "Jeepneys and motorbike tricycles", "Spanish-sounding names and churches everywhere; “Barangay” signs"]],
+    ["Cambodia", "Asia", "R", ["Khmer script (curly, with hooks on top)", "Flat rice fields, red dirt roads"]],
+    ["Laos", "Asia", "R", ["Lao script (rounder than Thai, fewer loops)", "Hilly, few cars"]],
+    ["Vietnam", "Asia", "R", ["Latin letters with many accents (ư ơ ă ê đ)", "Scooters everywhere, narrow tube houses"]],
+    ["India", "Asia", "L", ["Plates: white private, yellow commercial", "Hindi or regional scripts, auto-rickshaws, cows on roads"]],
+    ["Sri Lanka", "Asia", "L", ["Sinhala script (very round) and Tamil", "Tea hills and palms"]],
+    ["Bangladesh", "Asia", "L", ["Bengali script (letters hang from a top line)", "Flat, wet, cycle rickshaws"]],
+    ["Bhutan", "Asia", "L", ["Dzongkha script, mountain roads", "Traditional painted buildings"]],
+    ["Mongolia", "Asia", "R", ["Cyrillic with ө and ү", "Treeless steppe, white gers"]],
+    ["Kyrgyzstan", "Asia", "R", ["Cyrillic, huge mountains", "Yurts and herds in summer pastures"]],
+    ["Israel", "Asia", "R", ["Yellow plates, Hebrew script (right to left, square letters)", "Dry hills, stone buildings"]],
+    ["Jordan", "Asia", "R", ["Arabic script, desert and limestone towns"]],
+    ["United Arab Emirates", "Asia", "R", ["Arabic + English signs, desert, wide motorways"]],
+    ["South Africa", "Africa", "L", ["Drives left, plates vary by province", "Wide roads with yellow edge lines, dry grassland"]],
+    ["Kenya", "Africa", "L", ["White front, yellow rear plates", "Red soil, matatu minibuses"]],
+    ["Uganda", "Africa", "L", ["Very green, red soil, boda-boda motorbikes"]],
+    ["Rwanda", "Africa", "R", ["Drives RIGHT (unlike Kenya and Uganda)", "Steep green hills, terraced farms"]],
+    ["Botswana", "Africa", "L", ["White front, yellow rear plates", "Flat, dry savanna"]],
+    ["Lesotho", "Africa", "L", ["High mountains, few trees, round stone huts"]],
+    ["Eswatini", "Africa", "L", ["Green hills, sugar cane, drives left"]],
+    ["Nigeria", "Africa", "R", ["Red soil, busy roadside markets", "Yellow minibuses and keke tricycles in cities"]],
+    ["Ghana", "Africa", "R", ["Drives right, red soil, English signs"]],
+    ["Senegal", "Africa", "R", ["French signs, baobab trees, sandy roadsides"]],
+    ["Tunisia", "Africa", "R", ["Arabic + French, white houses with blue doors, olive groves"]],
+    ["Madagascar", "Africa", "R", ["French/Malagasy, red soil, rice paddies"]],
+    ["Australia", "Oceania", "L", ["Eucalyptus, red soil inland", "Yellow diamond warning signs"]],
+    ["New Zealand", "Oceania", "L", ["Very green sheep country, ferns", "Maori place names (wh-, ng-, lots of vowels)"]]
+  ];
+  const ALIKE = [
+    ["Philippines vs Indonesia", "Both tropical islands with mosques/churches and rice. The <b>Philippines drives on the right</b>, has jeepneys and tricycles, English signs and Spanish-sounding names (it was a Spanish colony). <b>Indonesia drives on the left</b>, writes in Indonesian (“Jalan”, “Gang”) and has mostly mosques."],
+    ["Hong Kong vs Macau", "Both drive left with Chinese signs. <b>Macau</b> has black plates and <b>Portuguese</b> street names (Rua, Avenida, Travessa). <b>Hong Kong</b> has white-front/yellow-rear plates and English."],
+    ["Malaysia vs Indonesia", "Both drive left and say “Jalan”. Malaysia has black plates, more English and many oil palm estates; Indonesia uses “Jl.” and “Gang”, and plates are black or new white ones."],
+    ["Portugal vs Spain vs Brazil", "Portugal: ã/õ, “rua”, yellow strip on plates. Spain: ñ, “calle”, 4 digits + 3 letters. Brazil: Portuguese too, but red soil and Mercosur plates."],
+    ["Norway vs Sweden vs Finland", "Norway and Finland: yellow centre lines. Sweden: white. Finnish words have double vowels (“katu”, “tie”); Norwegian has ø and “vei”."],
+    ["Russia vs Ukraine vs Bulgaria", "Russian has ы and э. Ukrainian has і, ї, є. Bulgarian uses lots of ъ and has EU plates."],
+    ["Colombia vs Ecuador vs Peru", "Colombia: yellow plates and steep, very green hills. Peru: blue “PERÚ” band on plates and dry coastal desert. Ecuador: volcanoes, and the sun stands almost straight overhead."],
+    ["Kenya vs Uganda vs Rwanda", "Kenya and Uganda drive on the left; Rwanda drives on the right. Kenya's plates are yellow at the back."],
+    ["Argentina vs Uruguay", "Both have Mercosur plates and flat grassland. Uruguay is smaller, greener and full of eucalyptus; Argentina says “Ruta”, and the far south is dry Patagonian steppe."],
+    ["Netherlands vs Belgium", "Both flat. Dutch plates are yellow; Belgian plates are white with red letters, and many Belgian roads are concrete."]
+  ];
+  const COV = { "Europe": "Albania, Andorra, Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Latvia, Lithuania, Luxembourg, Malta, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, Ukraine, United Kingdom",
+    "Asia": "Bangladesh, Bhutan, Cambodia, Christmas Island, Hong Kong, India, Indonesia, Israel, Japan, Jordan, Kyrgyzstan, Laos, Macau, Malaysia, Mongolia, Philippines, Qatar, Singapore, South Korea, Sri Lanka, Taiwan, Thailand, United Arab Emirates, Vietnam",
+    "Africa": "Botswana, Eswatini, Ghana, Kenya, Lesotho, Madagascar, Nigeria, Rwanda, Senegal, South Africa, Tunisia, Uganda",
+    "Americas": "Argentina, Bolivia, Brazil, Canada, Chile, Colombia, Curaçao, Dominican Republic, Ecuador, Greenland, Guatemala, Mexico, Peru, Puerto Rico, United States, US Virgin Islands, Uruguay",
+    "Oceania": "American Samoa, Australia, Guam, New Zealand, Northern Mariana Islands" };
+  const NOCOV = ["China", "Egypt", "Saudi Arabia", "Iran", "Pakistan", "Afghanistan", "Algeria", "Morocco", "Ethiopia", "Venezuela", "Paraguay", "Belarus", "North Korea", "Democratic Republic of the Congo", "Angola", "Sudan"];
+  const PLATES = [["Yellow, front and back, long EU plate", "Netherlands"], ["Yellow, front and back, short square plate", "Colombia"], ["White front, yellow rear, drives left in Europe", "United Kingdom"], ["Red letters on a white plate", "Belgium"], ["White plate with a thin red border", "Denmark"], ["Yellow strip on the right of an EU plate", "Portugal"], ["Blue strips on both ends of the plate", "Italy"], ["Red-white-red bands on the plate", "Austria"], ["Black plate, Portuguese street names", "Macau"], ["Black plate, “Jalan”, lots of English", "Malaysia"], ["White plate with a blue “PERÚ” band", "Peru"], ["White front, yellow rear, red soil in East Africa", "Kenya"], ["Yellow plates with Hebrew signs", "Israel"], ["Blue band on top (Mercosur), Portuguese signs", "Brazil"], ["Plate strip says “TR”", "Turkey"], ["Tiny yellow plate on a tiny car", "Japan"]];
   const CODES = [["+31", "Netherlands", ".nl"], ["+32", "Belgium", ".be"], ["+33", "France", ".fr"], ["+34", "Spain", ".es"], ["+39", "Italy", ".it"], ["+44", "United Kingdom", ".uk"], ["+353", "Ireland", ".ie"], ["+49", "Germany", ".de"], ["+43", "Austria", ".at"], ["+41", "Switzerland", ".ch"], ["+45", "Denmark", ".dk"], ["+46", "Sweden", ".se"], ["+47", "Norway", ".no"], ["+358", "Finland", ".fi"], ["+48", "Poland", ".pl"], ["+420", "Czechia", ".cz"], ["+36", "Hungary", ".hu"], ["+40", "Romania", ".ro"], ["+30", "Greece", ".gr"], ["+90", "Turkey", ".tr"], ["+351", "Portugal", ".pt"], ["+7", "Russia, Kazakhstan", ".ru / .kz"], ["+380", "Ukraine", ".ua"], ["+1", "USA, Canada", ".us / .ca"], ["+52", "Mexico", ".mx"], ["+55", "Brazil", ".br"], ["+54", "Argentina", ".ar"], ["+56", "Chile", ".cl"], ["+57", "Colombia", ".co"], ["+51", "Peru", ".pe"], ["+27", "South Africa", ".za"], ["+254", "Kenya", ".ke"], ["+61", "Australia", ".au"], ["+64", "New Zealand", ".nz"], ["+81", "Japan", ".jp"], ["+82", "South Korea", ".kr"], ["+886", "Taiwan", ".tw"], ["+66", "Thailand", ".th"], ["+60", "Malaysia", ".my"], ["+62", "Indonesia", ".id"], ["+63", "Philippines", ".ph"], ["+91", "India", ".in"], ["+972", "Israel", ".il"]];
   let state = TV.load(KEY, null) || {};
   state = { learned: {}, best: {}, drill: "letters", ...state };
@@ -186,6 +342,16 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
   $("streetGrid").innerHTML = STREETS.map(card).join("");
   $("leftGrid").innerHTML = [["Europe", "United Kingdom, Ireland, Isle of Man, Jersey, Malta, Cyprus"], ["Africa", "South Africa, Lesotho, Eswatini, Botswana, Namibia, Kenya, Uganda, Tanzania, Mozambique, Zambia, Zimbabwe"], ["Asia", "Japan, Thailand, Malaysia, Singapore, Indonesia, India, Sri Lanka, Bangladesh, Bhutan, Nepal, Hong Kong, Macau"], ["Oceania", "Australia, New Zealand, Christmas Island"], ["Americas", "Almost all drive on the right. Exceptions are small Caribbean islands like the US Virgin Islands."]].map(([r, l]) => `<div class="clue"><div class="sample" style="font-size:18px">⬅ ${r}</div><span>${l}</span></div>`).join("");
   $("codeTable").innerHTML = CODES.map(([c, n, d]) => `<tr><td>${c}</td><td>${n}</td><td>${d}</td></tr>`).join("");
+  function renderMeta() {
+    const q = ($("metaQ").value || "").toLowerCase(), r = $("metaR").value;
+    const list = META.filter(([c, reg, side, cl]) => (!r || reg === r) && (!q || (c + " " + cl.join(" ") + (side === "L" ? " left" : " right")).toLowerCase().includes(q)));
+    $("metaList").innerHTML = list.map(([c, reg, side, cl]) => `<div class="metac"><span class="tag">${reg} · ${side === "L" ? "⬅ drives left" : "drives right ➡"}</span><b>${esc(c)}</b><ul>${cl.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("") || `<p class="tv-small">No country matches.</p>`;
+  }
+  $("metaQ").addEventListener("input", renderMeta); $("metaR").addEventListener("change", renderMeta); renderMeta();
+  $("alikeList").innerHTML = ALIKE.map(([t, d]) => `<div class="alike"><b>${t}</b><p>${d}</p></div>`).join("");
+  $("covList").innerHTML = Object.entries(COV).map(([k, v]) => `<p class="cov"><b>${k}</b> ${v}</p>`).join("") + `<p class="cov"><b>No coverage</b> ${NOCOV.join(", ")} (at most a few tourist spots)</p>`;
+  const COVALL = Object.values(COV).join(", ").split(", ");
+
 
   /* table of contents + progress */
   const lessons = [...document.querySelectorAll(".lesson")];
@@ -207,7 +373,11 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
   let q = null, streak = 0, answered = false;
   function makeQ() {
     let d = state.drill;
-    if (d === "mixed") d = pick(["letters", "side", "codes", "streets"]);
+    if (d === "mixed") d = pick(["letters", "side", "codes", "streets", "plates", "meta", "alike", "cov"]);
+    if (d === "plates") { const it = pick(PLATES); const wrong = shuffle(PLATES.filter((x) => x[1] !== it[1])).slice(0, 3).map((x) => x[1]); return { prompt: it[0], answer: it[1], opts: shuffle([it[1], ...wrong]) }; }
+    if (d === "meta") { const it = pick(META); const clue = pick(it[3]); const wrong = shuffle(META.filter((x) => x[0] !== it[0] && x[1] === it[1])).slice(0, 3).map((x) => x[0]); return { prompt: clue, answer: it[0], opts: shuffle([it[0], ...wrong]) }; }
+    if (d === "alike") { const P = [["Drives on the right, jeepneys, churches", "Philippines", "Indonesia"], ["Drives on the left, “Jalan / Gang”, mosques", "Indonesia", "Philippines"], ["Black plates, Portuguese street names", "Macau", "Hong Kong"], ["White front/yellow rear plates, English and Chinese", "Hong Kong", "Macau"], ["Yellow centre lines, “vei”, fjords", "Norway", "Sweden"], ["White centre lines, red houses, “vägen”", "Sweden", "Norway"], ["Cyrillic with ы and э", "Russia", "Ukraine"], ["Cyrillic with і, ї and є", "Ukraine", "Russia"], ["Drives right, steep green hills in East Africa", "Rwanda", "Uganda"], ["Yellow plates, Dutch signs", "Netherlands", "Belgium"], ["Red letters on white plates, concrete roads", "Belgium", "Netherlands"], ["Yellow plates, steep Andes", "Colombia", "Ecuador"]]; const it = pick(P); return { prompt: it[0], answer: it[1], opts: shuffle([it[1], it[2]]) }; }
+    if (d === "cov") { const yes = Math.random() < 0.5; const c = yes ? pick(COVALL) : pick(NOCOV); return { prompt: `Official Street View in ${c}?`, answer: yes ? "✅ Yes" : "❌ No", opts: ["✅ Yes", "❌ No"] }; }
     if (d === "streets") {
       const it = pick(STREETS);
       const wrong = shuffle(STREETS.filter((x) => x[1] !== it[1])).slice(0, 3).map((x) => x[1]);
