@@ -48,6 +48,16 @@
     .pace span { font-size: 12.5px; color: var(--tv-text-3); }
     .pace[aria-pressed="true"] { border-color: var(--tv-accent); box-shadow: 0 0 0 2px var(--tv-accent-soft); }
     .pace[aria-pressed="true"] b { color: var(--tv-accent); }
+    .slide { display: grid; gap: 4px; }
+    .sl-h { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .sl-h b { font: 700 15px var(--tv-mono); color: var(--tv-accent); }
+    .rng { width: 100%; accent-color: var(--tv-accent); height: 28px; }
+    .sl-ends { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--tv-text-3); }
+    .zone { font-size: 11.5px; font-weight: 800; padding: 2px 9px; border-radius: 999px; background: var(--tv-ok-soft); }
+    .zone.z2 { background: var(--tv-accent-soft); } .zone.z3 { background: var(--tv-warn-soft); } .zone.z4 { background: var(--tv-danger-soft); }
+    .xtra { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 4px 10px; padding: 10px 0; border-top: 1px solid var(--tv-line); font-size: 13.5px; line-height: 1.45; align-items: start; }
+    .xtra .ic { font-size: 20px; }
+    .xtra small { display: block; color: var(--tv-text-3); font-size: 12.5px; }
     .fpick { display: grid; gap: 10px; }
     .fpick h4 { margin: 0; font-size: 13px; color: var(--tv-text-2); }
     .fpick .chips button { font-size: 13px; }
@@ -171,12 +181,15 @@
       <div class="step">
         <h3>1 · Your goal</h3>
         <div class="chips" data-one="goal"><button type="button" class="tv-chip" data-val="fatloss">🔥 Lose fat</button><button type="button" class="tv-chip" data-val="recomp">⚖️ Lose fat and build muscle</button><button type="button" class="tv-chip" data-val="muscle">💪 Build muscle</button><button type="button" class="tv-chip" data-val="strength">🏋️ Get stronger</button><button type="button" class="tv-chip" data-val="general">❤️ Fit and healthy</button><button type="button" class="tv-chip" data-val="endurance">🏃 Endurance / sport</button></div>
-        <div id="goalBox" hidden class="q" style="gap:10px">
-          <div class="qs"><label class="tv-field"><span class="tv-label" id="tLabel">Goal weight (kg)</span><input class="tv-input" id="tIn" type="number" min="30" max="400" step="0.1" inputmode="decimal" placeholder="optional"></label>
-          <label class="tv-field"><span class="tv-label">…or reach it by (optional)</span><input class="tv-input" type="date" data-p="tdate"></label></div>
-          <span class="qh">How fast? <small>(tap one, see when you get there)</small></span>
-          <div class="paces" id="paces"></div>
+        <span class="qh">The look you're going for <small>(optional, pick any)</small></span>
+        <div class="chips" data-many="looks"><button type="button" class="tv-chip" data-val="belly">🎯 Flatter stomach / less belly fat</button><button type="button" class="tv-chip" data-val="lean">✨ Lean and defined</button><button type="button" class="tv-chip" data-val="jacked">🦍 Jacked (chest, shoulders, arms)</button><button type="button" class="tv-chip" data-val="vtaper">🔻 V-taper (wide back and shoulders)</button><button type="button" class="tv-chip" data-val="glutes">🍑 Bigger glutes</button><button type="button" class="tv-chip" data-val="posture">🧍 Better posture</button></div>
+        <div id="goalBox" hidden class="q" style="gap:12px">
+          <div class="qs"><label class="tv-field"><span class="tv-label" id="tLabel">Goal weight (kg)</span><input class="tv-input" id="tIn" type="number" min="30" max="400" step="0.1" inputmode="decimal" placeholder="optional"></label></div>
+          <div class="slide"><div class="sl-h"><span class="qh" id="rateLbl">How fast</span><b id="rateV"></b></div><input type="range" class="rng" id="rateS" aria-label="Weight change per week"><div class="sl-ends"><span id="rateMin"></span><span id="rateMax"></span></div></div>
+          <div class="slide" id="weeksWrap"><div class="sl-h"><span class="qh">Time to your goal</span><b id="weeksV"></b></div><input type="range" class="rng" id="weeksS" min="2" max="104" step="1" aria-label="Weeks to goal"><div class="sl-ends"><span>2 weeks</span><span>2 years</span></div></div>
           <div id="goalPrev" class="tip"></div>
+          <div class="tv-row"><button type="button" class="tv-btn tv-btn--sm" id="paceReset">Use the recommended pace</button></div>
+          <div id="paces" hidden></div>
         </div>
       </div>
 

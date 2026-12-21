@@ -112,7 +112,11 @@ prep, with recipes, swaps, favourites and a shopping list. New: food log, weight
 log with a 7-day trend and coach check-ins that adjust calories, cardio sessions
 with heart-rate zones on set days, warm-ups and cool-downs, split choice, training
 blocks with RIR and lighter weeks, starting weights, and "next time" suggestions
-in the workout log. Every tool header now shows the tool's name.
+in the workout log. Every tool header now shows the tool's name. Then: two linked
+sliders (kg per week from 0.2 to 1.6, and weeks to your goal) with honest zones and
+the extra cardio a fast pace needs, "the look you're going for" (flatter stomach with
+oblique work, lean, jacked, V-taper, glutes, posture), supplements and extras with
+doses and a shopping-list tick, and rest days with step goals and a mobility routine.
 
 **December 2026, part 8: small upgrades.** TropPick has a yes/no (and magic
 8-ball) mode and a random letter. TropCSS makes text shadows. TropBench has an

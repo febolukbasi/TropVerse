@@ -117,10 +117,14 @@
     ["Hanging knee raise", "core", "gbar", "", "Hang from the bar, bring your knees up without swinging."],
     ["Cable crunch", "core", "g", "l", "Kneel, crunch your ribs towards your hips."],
     ["Ab wheel rollout", "core", "gbd", "l", "From your knees, roll out only as far as your back stays flat."],
-    ["Pallof press", "core", "gband", "", "Resist the cable or band pulling you sideways; great for the lower back."],
-    ["Side plank", "core", "gbdw", "", "Hips high, hold each side."],
+    ["Pallof press", "obl", "gband", "", "Resist the cable or band pulling you sideways; great for the lower back."],
+    ["Side plank", "obl", "gbdw", "", "Hips high, hold each side."],
+    ["Cable woodchopper", "obl", "g", "", "Rotate from your hips and upper back with long arms, control it back."],
+    ["Suitcase carry", "obl", "gbd", "", "Heavy dumbbell in one hand, walk tall without leaning to the side."],
+    ["Bicycle crunch", "obl", "gbdw", "", "Slowly: elbow towards the opposite knee, lower back pressed down."],
+    ["Hanging oblique knee raise", "obl", "gbar", "", "Hang and raise your knees up to one side, then the other."],
   ].map(([name, pat, eq, fl, cue]) => ({ name, pat, eq, fl, cue }));
-  const PATNAME = { squat: "squat", hinge: "hinge", hpush: "chest press", ipush: "incline press", vpush: "shoulder press", hpull: "row", vpull: "pull-down / pull-up", lunge: "single-leg", quad: "quads", ham: "hamstrings", glute: "glutes", calf: "calves", fly: "chest", side: "side delts", rear: "rear delts", bi: "biceps", tri: "triceps", core: "core" };
+  const PATNAME = { squat: "squat", hinge: "hinge", hpush: "chest press", ipush: "incline press", vpush: "shoulder press", hpull: "row", vpull: "pull-down / pull-up", lunge: "single-leg", quad: "quads", ham: "hamstrings", glute: "glutes", calf: "calves", fly: "chest", side: "side delts", rear: "rear delts", bi: "biceps", tri: "triceps", core: "core", obl: "obliques" };
   // slot: [pattern, tier(1 main / 2 secondary / 3 accessory), priority (lower = cut last)]
   const DAYS = {
     fullA: ["Full body A", [["squat", 1, 1], ["hpush", 1, 2], ["hpull", 2, 3], ["hinge", 2, 4], ["side", 3, 7], ["bi", 3, 8], ["core", 3, 6]]],
@@ -133,7 +137,7 @@
     legs: ["Legs", [["squat", 1, 1], ["hinge", 2, 2], ["lunge", 2, 3], ["ham", 3, 4], ["quad", 3, 5], ["calf", 3, 6], ["core", 3, 7]]],
     chest: ["Chest and triceps", [["hpush", 1, 1], ["ipush", 1, 2], ["fly", 3, 3], ["hpush", 2, 4], ["tri", 3, 5], ["tri", 3, 6]]],
     back: ["Back and biceps", [["vpull", 1, 1], ["hpull", 1, 2], ["hpull", 2, 3], ["vpull", 2, 4], ["rear", 3, 5], ["bi", 3, 6]]],
-    shoulders: ["Shoulders and core", [["vpush", 1, 1], ["side", 2, 2], ["rear", 3, 3], ["side", 3, 4], ["core", 3, 5], ["core", 3, 6]]],
+    shoulders: ["Shoulders and core", [["vpush", 1, 1], ["side", 2, 2], ["rear", 3, 3], ["side", 3, 4], ["core", 3, 5], ["obl", 3, 6]]],
     arms: ["Arms", [["bi", 2, 1], ["tri", 2, 2], ["bi", 3, 3], ["tri", 3, 4], ["rear", 3, 5], ["core", 3, 6]]],
     circuit: ["Full-body circuit", [["squat", 2, 1], ["hpush", 2, 2], ["hpull", 2, 3], ["hinge", 2, 4], ["lunge", 3, 5], ["core", 3, 6], ["rear", 3, 7]]],
   };
@@ -147,10 +151,18 @@
     7: [["push", "pull", "legs", "push", "pull", "legs", "circuit"]],
   };
   const LOWER = new Set(["lower", "legs", "fullA", "fullB", "fullC", "circuit"]);
-  const FOCUS_PATS = { chest: ["hpush", "fly"], back: ["vpull", "hpull"], shoulders: ["side", "rear"], arms: ["bi", "tri"], legs: ["quad", "ham"], glutes: ["glute", "hinge"], core: ["core"] };
+  const FOCUS_PATS = { chest: ["hpush", "fly"], back: ["vpull", "hpull"], shoulders: ["side", "rear"], arms: ["bi", "tri"], legs: ["quad", "ham"], glutes: ["glute", "hinge"], core: ["core", "obl"] };
   // areas you're already strong in: these patterns get fewer sets and are cut first
-  const STRONG_PATS = { chest: ["fly", "ipush"], back: ["rear"], shoulders: ["side", "rear"], arms: ["bi", "tri"], legs: ["quad", "ham", "calf", "lunge"], glutes: ["glute"], core: ["core"] };
+  const STRONG_PATS = { chest: ["fly", "ipush"], back: ["rear"], shoulders: ["side", "rear"], arms: ["bi", "tri"], legs: ["quad", "ham", "calf", "lunge"], glutes: ["glute"], core: ["core", "obl"] };
   const AREA = { chest: "chest", back: "back", shoulders: "shoulders", arms: "arms", legs: "legs", glutes: "glutes", core: "core" };
+  const LOOKS = {
+    belly: { label: "Flatter stomach", focus: ["core"], cardio: 1, steps: 1000, said: "Flatter stomach: fat loss first, plus core and obliques", tip: "You can't burn fat from one spot: belly and side fat (love handles) go as your overall body fat drops, and for most people it's the last place to go. That's why your plan puts calories, steps and cardio first. The extra core and oblique work (side planks, Pallof presses, woodchoppers, knee raises) makes the muscles underneath stronger and more visible once the fat comes off. Track your waist, not just the scale." },
+    lean: { label: "Lean and defined", focus: [], cardio: 1, steps: 1000, said: "Look lean: fat loss, steps and cardio", tip: "Looking lean is mostly about body fat: a calorie deficit, plenty of protein, steps and cardio do the work. Keep lifting heavy so the muscle you have stays; that's what makes you look “toned” instead of just smaller." },
+    jacked: { label: "Jacked", focus: ["shoulders", "chest", "arms", "back"], said: "Look jacked: extra shoulders, chest, arms and back", tip: "The “jacked” look comes from the muscles people see first: side delts (shoulder width), upper chest, arms and upper back. Your plan adds sets for them. Aim for 10–20 hard sets per muscle a week, train each twice a week, and eat enough: muscle needs at least maintenance calories, ideally a small surplus." },
+    vtaper: { label: "V-taper", focus: ["back", "shoulders"], said: "V-taper: extra back and shoulders", tip: "A V-taper is wide lats and side delts over a tight waist. Pull-ups or pulldowns, rows and lateral raises get extra sets, and a lower body fat makes the shape show." },
+    glutes: { label: "Bigger glutes", focus: ["glutes"], said: "Bigger glutes: extra hip thrusts, RDLs and glute work", tip: "Glutes grow from heavy hip work: hip thrusts, Romanian deadlifts, split squats and abduction, 2–3 times a week, 10–20 sets a week. Push the weight up over time and go deep on split squats and lunges." },
+    posture: { label: "Better posture", focus: ["back"], posture: true, said: "Posture: rows, face pulls, rear delts", tip: "Rows, face pulls and rear-delt work strengthen your upper back; the chest and hip-flexor stretches in your cool-downs undo sitting. Set a reminder to stand up every hour." },
+  };
   const WEEKDAY = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 
   // per 100 g: name, kcal, protein, carbs, fat, tags, picker group, log-only
@@ -306,17 +318,18 @@
   /* =====================================================================
      STATE
      ===================================================================== */
-  const DEF = { sex: "m", age: "", height: "", weight: "", job: "1.2", steps: "", goal: "", target: "", pace: "", tdate: "", level: "beg", mins: "60", equip: "gym", split: "auto", cardio: "some", cardioLikes: [], bar: false, bands: false, days: [0, 2, 4], focus: [], strong: [], limits: [], lifts: {}, diet: "omni", meals: "4", cook: "30", cookWe: "60", prep: false, wake: "07:00", bed: "23:00", train: "18:00", avoid: [], foods: {}, exPref: {}, kcalAdj: 0, note: "", units: "metric" };
+  const DEF = { sex: "m", age: "", height: "", weight: "", job: "1.2", steps: "", goal: "", target: "", pace: "", tdate: "", rateKg: "", looks: [], level: "beg", mins: "60", equip: "gym", split: "auto", cardio: "some", cardioLikes: [], bar: false, bands: false, days: [0, 2, 4], focus: [], strong: [], limits: [], lifts: {}, diet: "omni", meals: "4", cook: "30", cookWe: "60", prep: false, wake: "07:00", bed: "23:00", train: "18:00", avoid: [], foods: {}, exPref: {}, kcalAdj: 0, note: "", units: "metric" };
   let state = TV.load(KEY, null);
   if (!state || !Array.isArray(state.workouts)) state = { workouts: [], unit: "kg", rest: "auto", prog: "" };
   function normalise() {
     state.profile = { ...DEF, ...(state.profile || {}) };
-    ["cardioLikes", "focus", "strong", "limits", "avoid", "days"].forEach((k) => { if (!Array.isArray(state.profile[k])) state.profile[k] = []; });
+    ["cardioLikes", "focus", "strong", "limits", "avoid", "days", "looks"].forEach((k) => { if (!Array.isArray(state.profile[k])) state.profile[k] = []; });
     ["foods", "exPref", "lifts"].forEach((k) => { if (!state.profile[k] || typeof state.profile[k] !== "object") state.profile[k] = {}; });
     if (!Array.isArray(state.weights)) state.weights = [];
     if (!state.flog || typeof state.flog !== "object") state.flog = {};
     if (!Array.isArray(state.custom)) state.custom = [];
     if (!state.mealPref || typeof state.mealPref !== "object") state.mealPref = {};
+    if (!state.extras || typeof state.extras !== "object") state.extras = {};
     if (!state.food || typeof state.food !== "object") state.food = { seed: 0 };
     if (!state.food.swaps) state.food.swaps = {};
     if (state.rest === undefined) state.rest = "auto";
@@ -457,7 +470,7 @@
   const CARDIONAME = { walk: "walking", run: "running", bike: "cycling", row: "rowing", swim: "swimming", stairs: "the stair climber", elliptical: "the cross-trainer", rope: "jump rope", sport: "sport and classes" };
   function readNote(text) {
     const t = " " + String(text || "").toLowerCase().replace(/[’']/g, "'") + " ";
-    const out = { focus: [], strong: [], limits: [], avoid: [], diet: null, noRun: false, run: false, fasting: false, pullup: false, equip: null, posture: false, foods: {}, exLike: [], exHate: [], cardioLike: [], cardioHate: [], target: null, said: [] };
+    const out = { looks: [], focus: [], strong: [], limits: [], avoid: [], diet: null, noRun: false, run: false, fasting: false, pullup: false, equip: null, posture: false, foods: {}, exLike: [], exHate: [], cardioLike: [], cardioHate: [], target: null, said: [] };
     const has = (re) => re.test(t);
     const say = (txt, cls = "") => out.said.push({ txt, cls });
     // injuries (only when a pain word is near the joint)
@@ -468,6 +481,9 @@
     body.weak.forEach((k) => { out.focus.push(k); say(`Extra ${AREA[k]} work`, "lk"); });
     body.strong.forEach((k) => { out.strong.push(k); say(`${AREA[k][0].toUpperCase() + AREA[k].slice(1)} already strong: less extra work`); });
     if (has(/\bposture|hunch|rounded shoulders/)) { out.posture = true; say("Posture work (rows, face pulls)"); }
+    out.looks = [];
+    const LOOKRE = { belly: /\b(?:belly fat|lose (?:my |the )?belly|flat(?:ter)? (?:stomach|belly|tummy)|love handles|muffin top|stomach fat|tummy fat|side fat|swimming (?:ring|band)|spare tyre|smaller waist)\b/, lean: /\b(?:look )?(?:lean|toned|shredded|ripped|defined|definition)\b/, jacked: /\b(?:jacked|aesthetic|bulky|buff|muscular|swole)\b/, vtaper: /\bv[- ]?taper|wider shoulders|broad(?:er)? shoulders|wider back\b/, glutes: /\b(?:bigger|grow(?: my)?|build(?: my)?|round(?:er)?) (?:my )?(?:butt|booty|bum|glutes)\b|\bglute (?:gains|growth)\b/ };
+    Object.entries(LOOKRE).forEach(([k, re]) => { const m = t.match(re); if (m && !/(?:not|n't|never|no)\s+(?:\w+\s+){0,3}$/.test(t.slice(Math.max(0, m.index - 30), m.index))) { out.looks.push(k); say(LOOKS[k].said, "lk"); } });
     if (has(/\b(?:first|more|my|get|do|a|unassisted) (?:pull|chin)[- ]?ups?\b|\b(?:pull|chin)[- ]?ups? (?:goal|is my goal)\b/)) { out.pullup = true; say("Pull-up practice", "lk"); }
     // exercises
     scanPolarity(t, EXALIAS).forEach((r) => { const id = EXALIAS[r.idx].id; if (r.pol === "like") { if (!out.exLike.includes(id)) { out.exLike.push(id); say(`👍 ${r.phrase}`, "lk"); } } else if (!out.exHate.includes(id)) { out.exHate.push(id); say(`🚫 ${r.phrase}`, "no"); } });
@@ -564,13 +580,17 @@
     if (n === 3) return SPLITS[3][(p.level !== "beg" && (goal === "muscle" || goal === "recomp")) ? 1 : 0];
     return SPLITS[Math.max(1, Math.min(7, n))][0];
   }
+  const looksOf = (p, notes) => [...new Set([...(p.looks || []), ...((notes && notes.looks) || [])])].filter((k) => LOOKS[k]);
   function areas(p, notes) {
-    const strong = new Set([...p.strong, ...notes.strong.filter((x) => !p.focus.includes(x))]);
-    const focus = new Set([...p.focus, ...notes.focus, ...(notes.posture ? ["back"] : [])].filter((x) => !strong.has(x) || p.focus.includes(x)));
+    const lookFocus = looksOf(p, notes).flatMap((k) => LOOKS[k].focus);
+    const strong = new Set([...p.strong, ...notes.strong.filter((x) => !p.focus.includes(x) && !lookFocus.includes(x))]);
+    const focus = new Set([...p.focus, ...notes.focus, ...lookFocus, ...(notes.posture ? ["back"] : [])].filter((x) => !strong.has(x) || p.focus.includes(x)));
     p.focus.forEach((x) => strong.delete(x));
     return { focus: [...focus], strong: [...strong] };
   }
   function buildProgram(p, notes) {
+    const looks = looksOf(p, notes);
+    if (looks.some((k) => LOOKS[k].posture)) notes = { ...notes, posture: true };
     const goal = p.goal, days = [...p.days].sort((a, b) => a - b), n = days.length;
     const limits = [...new Set([...p.limits, ...notes.limits])];
     const { focus, strong } = areas(p, notes);
@@ -589,6 +609,7 @@
         const pats = FOCUS_PATS[f];
         let here = pats.filter((x) => slots.some((s) => s.pat === x && !s.focus));
         if (!here.length && (kind.startsWith("full") || kind === "circuit")) here = [pats[0]];
+        if (f === "core" && here.length) here = ["obl", "core"];
         here.slice(0, 2).forEach((pat) => { if (slots.filter((s) => s.pat === pat).length < 3) slots.push({ pat, tier: 3, prio: 2.5, focus: true }); });
       });
       // strong areas: keep the main lifts, trim the extras
@@ -609,6 +630,7 @@
         if (s.maint) sc.sets = Math.max(2, sc.sets - 1);
         let reps = sc.reps;
         if (/Plank|Side plank|Wall sit/.test(e.name)) reps = goal === "strength" ? "30–45 s" : "30–60 s";
+        if (/carry/i.test(e.name)) reps = "30–45 s each side";
         if (/Pull-up/.test(e.name) && p.level === "beg") reps = "3–6 (or negatives)";
         return { name: e.name, cue: e.cue, sets: sc.sets, reps, rest: sc.rest, tier: s.tier, prio: s.prio, focus: !!s.focus, maint: !!s.maint, pat: s.pat };
       }).filter(Boolean);
@@ -620,7 +642,7 @@
       return { wd: d, title: name, kind, exs, est: Math.round(estMin(exs)), circuit: kind === "circuit" };
     });
     const cw = cardioWeek(p, notes);
-    return { days: out, made: Date.now(), goal, level: p.level, limits, focus, strong, notes, cardioWeek: cw, cardio: cardioSummary(p, cw) };
+    return { days: out, made: Date.now(), goal, level: p.level, limits, focus, strong, looks, notes, cardioWeek: cw, cardio: cardioSummary(p, cw) };
   }
   function warmup(d, p) {
     const lower = /squat|hinge|lunge/.test(d.exs[0]?.pat || "") || ["lower", "legs"].includes(d.kind);
@@ -693,6 +715,8 @@
     else if (lossy) types = beg ? ["easy", "easy"] : ["easy", "hiit"];
     else if (goal === "strength") types = ["easy"];
     else types = ["easy", "easy"];
+    const looks = looksOf(p, notes);
+    if (!low && types.length < 4 && looks.some((k) => LOOKS[k].cardio)) types.push("easy");
     const easyMin = goal === "endurance" ? 40 : lossy ? 35 : goal === "general" ? 30 : 25;
     const training = new Set(p.days), rest = [0, 1, 2, 3, 4, 5, 6].filter((d) => !training.has(d));
     // spread over rest days first, then after lifting
@@ -726,8 +750,10 @@
       sessions.push(s);
     });
     const cur = num(p.steps);
-    const stepsTxt = cur ? (() => { const tgt = Math.min(12000, Math.max(lossyStepsMin(goal), Math.round((cur + 2000) / 500) * 500)); return cur >= tgt ? `${cur.toLocaleString()} a day — keep it up` : `${tgt.toLocaleString()} a day (you do about ${cur.toLocaleString()} now: add 1,000 a week until you get there)`; })() : lossy ? "8,000–10,000 a day" : "7,000–9,000 a day";
-    return { sessions: sessions.sort((a, b) => a.wd - b.wd), steps: stepsTxt, hrmax, mods, dropped };
+    const base = cur ? Math.min(12000, Math.max(lossyStepsMin(goal), Math.round((cur + 2000) / 500) * 500)) : lossy ? 9000 : 8000;
+    const stepsTrain = Math.min(14000, Math.max(cur || 0, base + Math.max(0, ...looks.map((k) => LOOKS[k].steps || 0)))), stepsRest = Math.min(15000, stepsTrain + 2000);
+    const stepsTxt = `${stepsTrain.toLocaleString()} on training days, ${stepsRest.toLocaleString()} on rest days${cur && cur < stepsTrain ? ` (you do about ${cur.toLocaleString()} now: add about 1,000 a week until you get there)` : ""}`;
+    return { sessions: sessions.sort((a, b) => a.wd - b.wd), steps: stepsTxt, stepsTrain, stepsRest, hrmax, mods, dropped };
   }
   const lossyStepsMin = (goal) => (goal === "fatloss" || goal === "recomp" ? 8000 : 7000);
   function cardioSummary(p, cw) {
@@ -768,6 +794,16 @@
     return [];
   }
   const defPace = (p) => (p.goal === "fatloss" ? "steady" : p.goal === "recomp" ? "gentle" : p.goal === "muscle" ? (p.level === "beg" ? "steady" : "lean") : "");
+  // the two goal sliders work in kg per week
+  const RATE = (p) => (p.goal === "muscle" ? { min: 0.05, max: 0.5, step: 0.05 } : p.goal === "recomp" ? { min: 0.1, max: 0.5, step: 0.05 } : { min: 0.2, max: 1.6, step: 0.05 });
+  const clampStep = (v, R) => r1(Math.min(R.max, Math.max(R.min, Math.round(v / R.step) * R.step)) * 100) / 100;
+  function recRate(p) { const w = curWeight(p) || 70, R = RATE(p); return clampStep(p.goal === "muscle" ? (w * (p.level === "beg" ? 0.01 : 0.005) * 7) / 30.44 : w * (p.goal === "recomp" ? 0.0025 : 0.005), R); }
+  const rateOf = (p) => (num(p.rateKg) > 0 ? clampStep(num(p.rateKg), RATE(p)) : recRate(p));
+  function zoneOf(p, kgw, w) {
+    if (p.goal === "muscle") { const m = (kgw * 30.44) / 7 / w * 100; return m <= 0.6 ? ["Lean bulk", 1] : m <= 1.2 ? ["Steady", 2] : ["Fast: more of it will be fat", 3]; }
+    const pc = (kgw / w) * 100;
+    return pc < 0.5 ? ["Gentle", 1] : pc < 0.8 ? ["Steady", 2] : pc <= 1 ? ["Fast", 3] : ["Aggressive", 4];
+  }
   function energy(p, notes) {
     const w = curWeight(p), h = num(p.height), a = num(p.age);
     const bmr = 10 * w + 6.25 * h - 5 * a + (p.sex === "f" ? -161 : 5);
@@ -785,26 +821,18 @@
     if (paceList(p).length && pace !== "date" && !paceList(p).includes(pace)) pace = defPace(p);
     let kcal = tdee, why = "", warn = "", rate = 0, note = "";
     const lossMax = bmi >= 25 ? 1 : 0.75;
+    let kgw = 0;
+    pace = num(p.rateKg) > 0 ? "custom" : "auto";
     if (goal === "fatloss" || goal === "recomp") {
-      if (pace === "date" && tgt && p.tdate && tgt < w) {
-        const weeks = (parseDay(p.tdate) - parseDay(dayKey())) / (7 * 864e5);
-        const need = weeks > 0 ? (1 - Math.pow(tgt / w, 1 / weeks)) * 100 : 99;
-        rate = Math.max(0.1, Math.min(goal === "recomp" ? 0.5 : lossMax, need));
-        if (need > rate + 0.01) note = `To make that date you'd need to lose ${need.toFixed(2)}% a week, which is too fast to keep your muscle. The plan uses ${rate}% a week instead.`;
-      } else rate = Math.min(LOSS_PACE[pace] || 0.5, lossMax);
-      if (pace === "max" && bmi < 25) note = "The fastest pace is only for a BMI over 25, so this uses 0.75% a week.";
-      kcal = tdee - (w * rate / 100 * 7700) / 7;
-      why = goal === "recomp" ? `a small deficit (${rate}% of your weight a week) with high protein, so you lose fat and still build muscle` : `a deficit to lose about ${rate}% of your weight a week`;
+      kgw = rateOf(p); rate = r1((kgw / w) * 1000) / 10;
+      kcal = tdee - (kgw * 7700) / 7;
+      why = goal === "recomp" ? `a small deficit to lose about ${kgTxt(kgw, 2)} a week with high protein, so you lose fat and still build muscle` : `a deficit to lose about ${kgTxt(kgw, 2)} a week (${((kgw / w) * 100).toFixed(2)}% of your weight)`;
+      if (kgw / w > 0.01) note = `Aggressive pace (over 1% of your weight a week). It can work for experienced lifters with more fat to lose, for a few weeks at a time: keep protein high, keep lifting heavy and expect more hunger and lower energy. If you're already lean, you'll lose muscle too.`;
     } else if (goal === "muscle") {
-      if (pace === "date" && tgt && p.tdate && tgt > w) {
-        const months = (parseDay(p.tdate) - parseDay(dayKey())) / (30.44 * 864e5);
-        const need = months > 0 ? (Math.pow(tgt / w, 1 / months) - 1) * 100 : 99;
-        const mx = p.level === "beg" ? 1.5 : 1;
-        rate = Math.max(0.25, Math.min(mx, need));
-        if (need > rate + 0.01) note = `That date needs ${need.toFixed(1)}% a month, faster than muscle can grow, so most of it would be fat. The plan uses ${rate}% a month.`;
-      } else rate = GAIN_PACE[pace] || 0.5;
-      kcal = tdee + (w * rate / 100 * 7700) / 30.44;
-      why = `a small surplus to gain about ${rate}% of your weight a month, mostly muscle`;
+      kgw = rateOf(p); rate = r1(((kgw * 30.44) / 7 / w) * 1000) / 10;
+      kcal = tdee + (kgw * 7700) / 7;
+      why = `a surplus to gain about ${kgTxt(kgw, 2)} a week (${rate}% of your weight a month), mostly muscle`;
+      if (rate > 1.5) note = "That's faster than muscle can grow (even beginners gain about 1–1.5% a month), so much of the extra will be fat.";
     } else if (goal === "strength") { kcal = tdee + 150; why = "a small surplus to support strength"; }
     else { kcal = tdee; why = "maintenance: fuel your training and stay at this weight"; }
     if ((goal === "fatloss" || goal === "recomp") && bmi < 18.5) { kcal = tdee; rate = 0; why = "maintenance"; warn = "Your BMI is under 18.5, so this plan does not put you in a calorie deficit. If you still want to lose weight, please talk to a doctor or dietitian first."; }
@@ -812,6 +840,7 @@
     // safe minimum: never below 1,300 / 1,600 kcal or a 35% deficit
     const floor = Math.max(p.sex === "f" ? 1300 : 1600, tdee * 0.65);
     let floored = false;
+    const wanted = kcal;
     if (kcal < floor) { kcal = floor; floored = true; warn = warn || "Your calories were kept at a safe minimum, so you'll lose a bit slower than the pace you picked. Slow and steady keeps your muscle and energy."; }
     const ref = bmi > 30 ? 25 * Math.pow(h / 100, 2) : w;
     const pk = { fatloss: 2.0, recomp: 2.0, muscle: 1.8, strength: 1.8, general: 1.6, endurance: 1.6 }[goal] || 1.6;
@@ -825,7 +854,7 @@
     let eta = null;
     const pct = Math.abs(weekly) / w;
     if (tgt && pct > 0.0004 && ((weekly < 0 && tgt < w) || (weekly > 0 && tgt > w))) {
-      const weeks = Math.log(tgt / w) / Math.log(1 + Math.sign(weekly) * pct);
+      const weeks = Math.abs(tgt - w) / Math.abs(weekly);
       const d = new Date(); d.setDate(d.getDate() + Math.round(weeks * 7));
       eta = { weeks, date: d };
     }
@@ -833,7 +862,8 @@
     let tgtWarn = "";
     if (tgt && tgt < lo) tgtWarn = `A goal of ${kgTxt(tgt)} is under a healthy weight for your height (BMI 18.5 = ${kgTxt(lo)}). The plan won't take you below that; please talk to a doctor if you want to go lower.`;
     if (tgt && tgtWarn && eta && tgt < w) eta = null;
-    return { ...E, floored, bmr: Math.round(bmr), tdee: Math.round(tdee), kcal, protein, fat, carbs, fibre: Math.round((kcal / 1000) * 14), water, why, warn, note, weekly, bmi, rate, pace, tgt, eta, healthy: [lo, hi], tgtWarn };
+    const gap = floored ? Math.round(floor - wanted) : 0;
+    return { ...E, kgw, floored, gap, walkMin: gap ? Math.round(gap / (4 * w / 60) / 5) * 5 : 0, extraSteps: gap ? Math.round((gap / (0.5 * w)) * 1000 / 500) * 500 : 0, bmr: Math.round(bmr), tdee: Math.round(tdee), kcal, protein, fat, carbs, fibre: Math.round((kcal / 1000) * 14), water, why, warn, note, weekly, bmi, rate, pace, tgt, eta, healthy: [lo, hi], tgtWarn };
   }
 
   // food rules: diet, allergies, your 👍/🚫 list and your note
@@ -1050,21 +1080,35 @@
     const p = P(), show = ["fatloss", "recomp", "muscle"].includes(p.goal);
     $("goalBox").hidden = !show;
     if (!show) return;
-    if (num(p.age) && num(p.age) < 18) { $("paces").innerHTML = ""; $("goalPrev").innerHTML = `<div class="note">You're under 18, so TropGym doesn't set a weight-change pace. Train, eat well and grow; talk to a doctor if you want to change your weight.</div>`; return; }
-    if (!(num(p.weight) && num(p.height) && num(p.age))) { $("paces").innerHTML = ""; $("goalPrev").innerHTML = `<span class="tv-small">Fill in your age, height and weight to see your timeline.</span>`; return; }
-    const notes = readNote(p.note);
-    const list = paceList(p).concat(p.tdate && targetKg(p, notes) ? ["date"] : []);
-    const cur = p.pace && list.includes(p.pace) ? p.pace : defPace(p);
-    $("paces").innerHTML = list.map((id) => {
-      const T = targets(p, notes, id);
-      const per = p.goal === "muscle" ? `${T.rate}% a month (≈ ${kgTxt(T.w * T.rate / 100)})` : `${T.rate}% a week (≈ ${kgTxt(T.w * T.rate / 100)})`;
-      return `<button type="button" class="pace" data-pace="${id}" aria-pressed="${id === cur}"><b>${PACE_NAME[id]}${id === defPace(p) ? " · recommended" : ""}</b><span>${per}</span><span>${T.kcal.toLocaleString()} kcal a day${T.floored ? " (safe minimum)" : ""}</span><span>${T.eta ? `Goal around <b>${fmtDate(T.eta.date)}</b> (${Math.round(T.eta.weeks)} weeks)` : T.tgt ? "No goal date at this pace" : "Add a goal weight to see a date"}</span></button>`;
-    }).join("");
-    const T = targets(p, notes, cur), tgt = T.tgt;
+    const box = $("goalBox"), parts = box.querySelectorAll(".slide, #paceReset");
+    if (num(p.age) && num(p.age) < 18) { parts.forEach((x) => (x.hidden = true)); $("goalPrev").innerHTML = `<div class="note">You're under 18, so TropGym doesn't set a weight-change pace. Train, eat well and grow; talk to a doctor if you want to change your weight.</div>`; return; }
+    if (!(num(p.weight) && num(p.height) && num(p.age))) { parts.forEach((x) => (x.hidden = true)); $("goalPrev").innerHTML = `<span class="tv-small">Fill in your age, height and weight to see your timeline.</span>`; return; }
+    parts.forEach((x) => (x.hidden = false));
+    const notes = readNote(p.note), R = RATE(p), kgw = rateOf(p), T = targets(p, notes), tgt = T.tgt, w = T.w;
+    const rs = $("rateS");
+    rs.min = R.min; rs.max = R.max; rs.step = R.step;
+    if (document.activeElement !== rs) rs.value = kgw;
+    const per = (v) => (imp() ? `${r1(v * 2.20462)} lb` : `${v} kg`);
+    $("rateLbl").textContent = p.goal === "muscle" ? "How fast to gain" : "How fast to lose";
+    $("rateMin").textContent = per(R.min) + " a week"; $("rateMax").textContent = per(R.max) + " a week";
+    const [zn, zl] = zoneOf(p, kgw, w);
+    $("rateV").innerHTML = `${esc(kgTxt(kgw, 2))} / week <span class="zone z${zl}">${esc(zn)}</span>`;
+    const dirOk = tgt && Math.abs(tgt - w) > 0.2 && (p.goal === "muscle" ? tgt > w : tgt < w);
+    $("weeksWrap").hidden = !dirOk;
+    if (dirOk) {
+      const wk = Math.abs(tgt - w) / kgw;
+      if (document.activeElement !== $("weeksS")) $("weeksS").value = Math.max(2, Math.min(104, Math.round(wk)));
+      const d = new Date(); d.setDate(d.getDate() + Math.round(wk * 7));
+      $("weeksV").textContent = `${wk > 104 ? "104+" : Math.round(wk)} weeks · ${fmtDate(d)}`;
+    }
     const bits = [];
-    bits.push(`Now: <b>${kgTxt(T.w)}</b>${weightTrend() ? " (from your weight log)" : ""}${tgt ? ` → goal <b>${kgTxt(tgt)}</b> (${tgt < T.w ? "−" : "+"}${kgTxt(Math.abs(tgt - T.w))})` : ""}. Healthy range for your height: ${kgTxt(T.healthy[0], 0)}–${kgTxt(T.healthy[1], 0)} (BMI 18.5–25; muscular people can be above it and still be lean).`);
-    if (tgt && p.goal !== "muscle" && tgt > T.w) bits.push("Your goal weight is above your current weight: pick “Build muscle” to gain.");
-    if (tgt && p.goal === "muscle" && tgt < T.w) bits.push("Your goal weight is below your current weight: pick “Lose fat” to lose weight.");
+    bits.push(`<b>${T.kcal.toLocaleString()} kcal a day</b> (you burn about ${T.tdee.toLocaleString()}). ${p.goal === "muscle" ? "" : `That's ${((kgw / w) * 100).toFixed(2)}% of your weight a week. `}Recommended for you: ${kgTxt(recRate(p), 2)} a week.`);
+    if (T.floored) bits.push(`<span style="color:var(--tv-danger)">Your calories stop at the safe minimum (${T.kcal.toLocaleString()} kcal), so from food alone expect about <b>${kgTxt(Math.abs(T.weekly), 2)} a week</b>${T.eta ? ` and your goal around <b>${fmtDate(T.eta.date)}</b>` : ""}. To go faster, add steps and cardio instead of eating less.</span>`);
+    if (T.floored && T.gap > 50) bits.push(`To really hit ${kgTxt(kgw, 2)} a week you'd have to burn about <b>${T.gap.toLocaleString()} kcal a day more</b>: roughly <b>${T.walkMin} minutes of brisk walking</b> (≈ ${T.extraSteps.toLocaleString()} extra steps) or ${Math.round(T.walkMin * 4 / 7 / 5) * 5} minutes of harder cardio, every day. ${T.walkMin > 90 ? "That's a lot, which is why very fast paces rarely last: they work best as a short push of 2–4 weeks." : "Doable if you plan it in."}`);
+    else if (T.eta) bits.push(`📅 Goal <b>${kgTxt(tgt)}</b> around <b>${fmtDate(T.eta.date)}</b>.`);
+    bits.push(`Now: <b>${kgTxt(w)}</b>${weightTrend() ? " (from your weight log)" : ""}${tgt ? ` → goal <b>${kgTxt(tgt)}</b> (${tgt < w ? "−" : "+"}${kgTxt(Math.abs(tgt - w))})` : " · add a goal weight to see the date"}. Healthy range for your height: ${kgTxt(T.healthy[0], 0)}–${kgTxt(T.healthy[1], 0)} (BMI 18.5–25; muscular people can be above it and still be lean).`);
+    if (tgt && p.goal !== "muscle" && tgt > w) bits.push("Your goal weight is above your current weight: pick “Build muscle” to gain.");
+    if (tgt && p.goal === "muscle" && tgt < w) bits.push("Your goal weight is below your current weight: pick “Lose fat” to lose weight.");
     if (p.goal === "recomp") bits.push("Recomposition is slow on the scale on purpose: you lose fat and add muscle at the same time, so also watch your waist and your lifts.");
     if (T.note) bits.push(`<b>${esc(T.note)}</b>`);
     if (T.tgtWarn) bits.push(`<span style="color:var(--tv-danger)">${esc(T.tgtWarn)}</span>`);
@@ -1088,6 +1132,8 @@
     if (el.dataset.p) { p[el.dataset.p] = el.type === "checkbox" ? el.checked : el.value; if (el.dataset.p === "note") { clearTimeout(noteTimer); noteTimer = setTimeout(() => { showPicked(); renderFoodPick(); renderGoalBox(); }, 250); } }
     if (el.id === "wIn") p.weight = el.value ? String(r1(fromUser(el.value))) : "";
     if (el.id === "tIn") p.target = el.value ? String(r1(fromUser(el.value))) : "";
+    if (el.id === "rateS") { p.rateKg = String(num(el.value)); save(); renderGoalBox(); if (state.plan) markChanged(); return; }
+    if (el.id === "weeksS") { const T = targets(p, readNote(p.note)); if (T.tgt) { p.rateKg = String(clampStep(Math.abs(T.tgt - T.w) / Math.max(1, num(el.value)), RATE(p))); save(); renderGoalBox(); $("weeksV").textContent = `${el.value} weeks · ${fmtDate(new Date(Date.now() + num(el.value) * 7 * 864e5))}${Math.abs(num(p.rateKg) - Math.abs(T.tgt - T.w) / num(el.value)) > 0.03 ? " (closest the pace slider allows)" : ""}`; if (state.plan) markChanged(); } return; }
     if (el.id === "hFt" || el.id === "hIn") p.height = String(Math.round((num($("hFt").value) * 12 + num($("hIn").value)) * 2.54));
     if (el.dataset.lift) { const v = (p.lifts[el.dataset.lift] = p.lifts[el.dataset.lift] || {}); v[el.dataset.lf] = el.value; }
     save();
@@ -1096,6 +1142,7 @@
   });
   ask.addEventListener("change", (e) => { if (e.target.type === "checkbox" && e.target.dataset.p) { P()[e.target.dataset.p] = e.target.checked; save(); } if (e.target.dataset.p === "level" || e.target.dataset.p === "tdate") renderGoalBox(); });
   ask.addEventListener("click", (e) => {
+    if (e.target.closest("#paceReset")) { P().rateKg = ""; save(); renderGoalBox(); if (state.plan) markChanged(); return; }
     const pc = e.target.closest("[data-pace]");
     if (pc) { P().pace = pc.dataset.pace; save(); renderGoalBox(); if (state.plan) markChanged(); return; }
     const fd = e.target.closest("[data-food]");
@@ -1109,7 +1156,7 @@
     }
     const b = e.target.closest("[data-val]"); if (!b) return;
     const one = b.closest("[data-one]"), many = b.closest("[data-many]"), p = P();
-    if (one) { p[one.dataset.one] = b.dataset.val; if (one.dataset.one === "goal") p.pace = ""; }
+    if (one) { if (one.dataset.one === "goal" && p.goal !== b.dataset.val) p.rateKg = ""; p[one.dataset.one] = b.dataset.val; }
     if (many) { const key = many.dataset.many, v = key === "days" ? +b.dataset.val : b.dataset.val, arr = p[key] || []; p[key] = arr.includes(v) ? arr.filter((x) => x !== v) : [...arr, v]; if (key === "focus") p.strong = p.strong.filter((x) => x !== v || !p.focus.includes(v)); if (key === "strong") p.focus = p.focus.filter((x) => x !== v || !p.strong.includes(v)); }
     save(); fillAsk(); if (state.plan) markChanged();
   });
@@ -1171,7 +1218,7 @@
     if (!state.plan) { el.innerHTML = `<div class="tv-empty">Answer the questions above and press <b>Make my plan</b>. Your day will show up here: today's workout, cardio, meals and what's left to eat.</div>`; return; }
     const p = P(), notes = readNote(p.note), wd = todayWd(), key = dayKey();
     const pl = state.plan, d = pl.days.find((x) => x.wd === wd), blk = blockInfo(pl.made, pl.level);
-    const cw = pl.cardioWeek || cardioWeek(p, notes);
+    const cw = pl.cardioWeek && pl.cardioWeek.stepsRest ? pl.cardioWeek : cardioWeek(p, notes);
     const sess = cw.sessions.filter((s) => s.wd === wd);
     const wk = state.workouts.find((w) => w.date === key);
     const trained = wk && wk.items.some((i) => i.sets.some((s) => s.done));
@@ -1185,11 +1232,11 @@
       <div class="todo">
         <section class="tv-card tv-card--pad"><div class="tv-card__head" style="margin:0 0 8px"><h2>🏋️ Training</h2>${trained ? `<span class="tag ok">Done ✓</span>` : ""}</div>
           ${d ? `<p style="margin:0 0 8px"><b>${esc(d.title)}</b> · ~${d.est} min · ${d.exs.length} exercises</p><ul class="tip" style="margin:0 0 10px;padding-left:18px">${d.exs.map((x) => `<li>${esc(x.name)} <span style="color:var(--tv-text-3)">${x.sets} × ${esc(x.reps)}</span></li>`).join("")}</ul><button class="tv-btn tv-btn--primary" type="button" data-start="${wd}">▶ ${trained ? "Open today's workout" : "Start today's workout"}</button>`
-            : `<p class="tip" style="margin:0">Rest day. Recovery is when you get stronger. ${sess.length ? "Do your cardio below, then relax." : "Go for a walk and stretch for 10 minutes."}</p>`}
+            : `<p class="tip" style="margin:0 0 8px"><b>Rest day.</b> Recovery is when you get stronger.</p><details class="more"><summary>10-minute mobility routine</summary><ol class="tip" style="margin:0;padding-left:18px"><li>Cat-cow × 10</li><li>World's greatest stretch × 5 each side</li><li>90/90 hip switches × 10</li><li>Thoracic rotations × 8 each side</li><li>Couch stretch 45 s each side</li><li>${p.bar || p.equip === "gym" ? "Dead hang 30 s" : "Doorway chest stretch 30 s"}</li></ol></details><p class="tip" style="margin:8px 0 0">Same protein as on training days, 7–9 hours of sleep. ${d ? "" : `Tomorrow: ${(() => { const nx = pl.days.find((x) => x.wd === (wd + 1) % 7); return nx ? esc(nx.title) : "another rest day"; })()}.`}</p>`}
         </section>
         <section class="tv-card tv-card--pad"><div class="tv-card__head" style="margin:0 0 8px"><h2>🫀 Cardio and steps</h2></div>
           <div class="tv-stack" style="gap:8px">${sess.map(cardioHTML).join("") || `<p class="tip" style="margin:0">No cardio session today.</p>`}
-          <p class="tip" style="margin:0">👣 Steps: ${esc(cw.steps)}.</p></div>
+          <p class="tip" style="margin:0">👣 Steps today: <b>${(d ? cw.stepsTrain : cw.stepsRest).toLocaleString()}</b>${d ? "" : " (rest days get more)"}.</p></div>
         </section>
         <section class="tv-card tv-card--pad"><div class="tv-card__head" style="margin:0 0 8px"><h2>🍽️ Food today</h2><button class="tv-btn tv-btn--sm" type="button" data-goto="flog">Food log →</button></div>
           ${young ? "" : `<div class="bars" style="margin-bottom:10px">${bar("Calories", tot.kcal, tg.kcal)}${bar("Protein", tot.p, tg.protein, " g")}</div>
@@ -1223,7 +1270,7 @@
     const byDay = Object.fromEntries(pl.days.map((d) => [d.wd, d]));
     const beg = pl.level === "beg";
     const blk = blockInfo(pl.made, pl.level);
-    const cw = pl.cardioWeek || { sessions: [], steps: "" };
+    const cw = pl.cardioWeek && pl.cardioWeek.stepsRest ? pl.cardioWeek : cardioWeek(p, readNote(p.note));
     const restTxt = (s) => (s >= 120 ? `${s / 60} min` : `${s} s`);
     const area = (a) => a.map((x) => AREA[x]).join(", ");
     const wdNow = todayWd();
@@ -1231,16 +1278,17 @@
       <div class="note noprint" id="changedNote" style="margin-bottom:12px" ${state.planFor === JSON.stringify(p) ? "hidden" : ""}>You changed your answers. Press <b>Make my plan</b> again to update the plan.</div>
       <section class="tv-card tv-card--pad">
         <div class="tv-card__head" style="margin:0 0 6px"><h2>Your week · ${esc(GOALNAME[pl.goal] || "")}</h2><div class="tv-row noprint"><button class="tv-btn tv-btn--sm" type="button" data-edit>✎ Change my answers</button><button class="tv-btn tv-btn--sm tv-send-btn" type="button" id="sendPlan">↗ Send to…</button><button class="tv-btn tv-btn--sm" type="button" id="reshuffle">🔁 Other exercises</button><button class="tv-btn tv-btn--sm" type="button" onclick="print()">Print</button></div></div>
-        <p class="tv-small" style="margin:0 0 8px">${pl.days.length} training day${pl.days.length === 1 ? "" : "s"} · about ${Math.round(pl.days.reduce((a, d) => a + d.est, 0) / pl.days.length)} min of lifting each${pl.limits.length ? ` · avoiding exercises that are hard on your ${pl.limits.map((l) => ({ knee: "knees", back: "lower back", shoulder: "shoulders", wrist: "wrists", elbow: "elbows" })[l]).join(", ")}` : ""}${pl.focus.length ? ` · extra ${area(pl.focus)}` : ""}${(pl.strong || []).length ? ` · less extra ${area(pl.strong)} (already strong)` : ""}</p>
+        <p class="tv-small" style="margin:0 0 8px">${pl.days.length} training day${pl.days.length === 1 ? "" : "s"} · about ${Math.round(pl.days.reduce((a, d) => a + d.est, 0) / pl.days.length)} min of lifting each${pl.limits.length ? ` · avoiding exercises that are hard on your ${pl.limits.map((l) => ({ knee: "knees", back: "lower back", shoulder: "shoulders", wrist: "wrists", elbow: "elbows" })[l]).join(", ")}` : ""}${pl.focus.length ? ` · extra ${area(pl.focus)}` : ""}${(pl.strong || []).length ? ` · less extra ${area(pl.strong)} (already strong)` : ""}${(pl.looks || []).length ? ` · look: ${pl.looks.map((k) => LOOKS[k].label.toLowerCase()).join(", ")}` : ""}</p>
         <p class="note" style="margin:0 0 12px"><b>${esc(blk.label)}:</b> aim for <b>${esc(blk.rir)} reps in reserve</b> (RIR: how many more reps you could have done). ${esc(blk.tip)}</p>
         <div class="week">${[0, 1, 2, 3, 4, 5, 6].map((wd) => {
           const d = byDay[wd], sess = cw.sessions.filter((s) => s.wd === wd);
-          if (!d) return `<div class="day rest ${wd === wdNow ? "today" : ""}"><h3>${WEEKDAY[wd]} <small>rest${wd === wdNow ? " · today" : ""}</small></h3>${sess.map(cardioHTML).join("") || `<p class="tip" style="margin:0">Active recovery: a 30–45 min walk and 10 minutes of stretching. Rest is when you grow.</p>`}</div>`;
+          if (!d) return `<div class="day rest ${wd === wdNow ? "today" : ""}"><h3>${WEEKDAY[wd]} <small>rest${wd === wdNow ? " · today" : ""}</small></h3>${restHTML(p, cw, sess)}</div>`;
           return `<div class="day ${wd === wdNow ? "today" : ""}"><h3>${WEEKDAY[wd]} <small>${esc(d.title)} · ~${d.est} min${wd === wdNow ? " · today" : ""}</small></h3>
             <details class="more"><summary>Warm-up (8 min)</summary><p class="tip" style="margin:0">${esc(warmup(d, p))}</p></details>
             ${d.circuit ? `<p class="tip" style="margin:0">Do the exercises back to back, rest ${restTxt(60)} after each round.</p>` : ""}
             ${d.exs.map((x, k) => { const sw = startWeight(x, blk.rir); return `<div class="exr"><b>${esc(x.name)}${x.focus ? `<span class="tag">focus</span>` : ""}${x.maint ? `<span class="tag">maintain</span>` : ""}</b><span class="sr">${x.sets} × ${esc(x.reps)}</span><small>${esc(x.cue)}${d.circuit ? "" : ` Rest ${restTxt(x.rest)}.`} ${x.tier === 1 ? `RIR ${esc(blk.rir)}.` : "Last set can go close to failure."}${sw ? ` <b>Start around ${esc(kgTxt(sw))}.</b>` : ""}</small><span class="acts noprint"><button type="button" data-swap="${wd}-${k}" title="Swap for another ${esc(PATNAME[x.pat])} exercise">🔁 swap</button><button type="button" data-never="${wd}-${k}" title="Never suggest this one">🚫 not for me</button>${(p.exPref || {})[x.name] === 1 ? `<button type="button" data-unlove="${esc(x.name)}">💚 favourite</button>` : `<button type="button" data-love="${esc(x.name)}">♡ keep</button>`}</span></div>`; }).join("")}
             ${sess.map(cardioHTML).join("")}
+            <p class="tip" style="margin:0">👣 ${(cw.stepsTrain || 8000).toLocaleString()} steps today.</p>
             <details class="more"><summary>Cool-down</summary><p class="tip" style="margin:0">${esc(cooldown(d))}</p></details>
             <button class="tv-btn tv-btn--sm noprint" type="button" data-start="${wd}" style="margin-top:auto">▶ Start this workout</button></div>`; }).join("")}</div>
       </section>
@@ -1258,6 +1306,7 @@
         <section class="tv-card tv-card--pad tip"><h2>Cardio and recovery</h2><ul style="padding-left:18px;margin:0">${(pl.cardio || []).map((l) => `<li>${esc(l)}</li>`).join("")}
           <li><b>Sleep 7–9 hours.</b> It's when you actually build muscle and recover.</li>
           <li><b>Eat enough protein</b> every day; see the Meal plan tab.</li></ul></section>
+        ${(pl.looks || []).length ? `<section class="tv-card tv-card--pad tip"><h2>For the look you want</h2>${pl.looks.map((k) => `<p style="margin:0 0 8px"><b>${esc(LOOKS[k].label)}:</b> ${esc(LOOKS[k].tip)}</p>`).join("")}</section>` : ""}
         <details class="tv-card tv-card--pad tip more" ${beg ? "open" : ""}><summary style="font-size:17px;color:var(--tv-text)">New to the gym? Start here</summary><ul style="padding-left:18px;margin:0">
           <li><b>Week 1 is for learning.</b> Use light weights, watch a video of each exercise (search its name), and write down what you lift.</li>
           <li><b>Choosing a weight:</b> pick one you can lift for the reps with good form and 2–3 reps left. Too easy? Go up next set. Too hard? Go down. Two sessions in, you'll know.</li>
@@ -1268,6 +1317,35 @@
           <li><b>Bring</b> water, a towel, your phone with this plan, and shoes with a flat sole for squats and deadlifts.</li>
         </ul></details>
       </div>`;
+  }
+
+  /* =====================================================================
+     SUPPLEMENTS, EXTRAS AND REST DAYS
+     ===================================================================== */
+  function extrasList(p, notes, tg, pref) {
+    const young = num(p.age) < 18, diet = notes.diet || p.diet, L = [];
+    const okWhey = allowedFood("whey", p, notes, pref), okPea = allowedFood("pea", p, notes, pref);
+    const lossy = p.goal === "fatloss" || p.goal === "recomp";
+    if (okWhey || okPea) L.push({ id: "powder", icon: "🥤", name: okWhey ? "Whey protein powder" : "Vegan protein powder (pea, or pea and rice)", dose: "1 scoop (about 25 g protein) on days you're short; most people need 0–2 a day.", why: `Food first, but a shake makes ${tg.protein} g of protein a day much easier, after training or as a snack.`, extra: "Flavour tip: chocolate or vanilla also works in oats, skyr or quark and smoothies; unflavoured goes into cooking.", shop: okWhey ? "Whey protein powder (1 kg, about 33 scoops)" : "Vegan protein powder (1 kg)" });
+    if (lossy || p.goal === "general") L.push({ id: "flavour", icon: "🍫", name: "Flavour drops or sugar-free flavour powder", dose: "A few drops or a teaspoon.", why: "Turns plain quark, skyr, oats and water into dessert for almost 0 kcal. It helps a lot in a deficit.", shop: "Flavour drops (chocolate, vanilla or strawberry)" });
+    if (!young) L.push({ id: "creatine", icon: "💪", name: "Creatine monohydrate", dose: "3–5 g every day, any time, with water. No loading phase or breaks needed.", why: "The best-researched supplement for strength and muscle. You may gain 1–2 kg of water in your muscles at the start: that's not fat.", extra: "Skip it with kidney disease, and check with your doctor if you take medication.", shop: "Creatine monohydrate (300 g, about 2 months)" });
+    L.push({ id: "vitd", icon: "☀️", name: "Vitamin D3", dose: "10–25 µg (400–1,000 IU) a day from October to March.", why: "In northern Europe the winter sun is too weak to make enough, and low vitamin D is common.", shop: "Vitamin D3 (10–25 µg)" });
+    if (!["salmon", "sardines", "smokedsalmon"].some((k) => allowedFood(k, p, notes, pref))) L.push({ id: "omega", icon: "🐟", name: diet === "vegan" || diet === "veg" ? "Algae omega-3" : "Omega-3 (fish oil or algae)", dose: "250–500 mg EPA + DHA a day.", why: "Your plan has no oily fish, the main source of these fats.", shop: diet === "vegan" || diet === "veg" ? "Algae omega-3 capsules" : "Omega-3 capsules (fish oil or algae)" });
+    if (diet === "vegan") L.push({ id: "b12", icon: "🌱", name: "Vitamin B12", dose: "25–100 µg a day, or 2,000 µg once a week.", why: "Essential on a vegan diet: plants don't contain it.", shop: "Vitamin B12" });
+    const cw = cardioWeek(p, notes);
+    if (p.goal === "endurance" || p.cardio === "lots" || cw.sessions.some((x) => x.mins >= 45)) L.push({ id: "electro", icon: "🧂", name: "Electrolytes", dose: "1 serving in your bottle for sessions over an hour or in the heat.", why: "Replaces the salt you sweat out; helps against cramps and feeling drained.", shop: "Electrolyte tablets or powder" });
+    if (!young) { const bed = toMin(p.bed), tr = toMin(p.train), gap = (bed <= tr ? bed + 1440 : bed) - tr; L.push({ id: "caffeine", icon: "☕", name: "Caffeine before training (optional)", dose: gap < 480 ? `You train at ${p.train} and sleep at ${p.bed}, less than 8 hours apart: skip it or go decaf. Sleep matters more.` : "A coffee, or 1–3 mg per kg of bodyweight, 30–60 minutes before training.", why: "Makes training feel easier and can add a rep or two. Most pre-workouts are mostly caffeine at a higher price." }); }
+    if (["fatloss", "recomp", "muscle"].includes(p.goal)) L.push({ id: "scale", icon: "⚖️", name: "Kitchen scale", dose: "Weigh rice, pasta, oil and peanut butter for a week or two.", why: "Portions by eye are often 20–30% off. A cheap scale makes the food log and this plan accurate.", shop: "Digital kitchen scale" });
+    if (L.some((x) => x.id === "powder")) L.push({ id: "shaker", icon: "🧴", name: "Shaker bottle", dose: "", why: "Lump-free shakes in 10 seconds, also for creatine.", shop: "Shaker bottle" });
+    if (p.prep) L.push({ id: "boxes", icon: "🥡", name: "Meal-prep containers", dose: "8–10 boxes with lids, microwave- and freezer-safe.", why: "For your batch-cooked lunches and dinners.", shop: "Meal-prep containers (8–10)" });
+    if (p.level !== "beg" && p.equip !== "bw") L.push({ id: "straps", icon: "🏋️", name: "Lifting straps", dose: "Only for heavy pulls (deadlifts, rows) once your grip gives out before your back.", why: "Lets the target muscles do the work instead of your grip.", shop: "Lifting straps" });
+    return L;
+  }
+  function restHTML(p, cw, sess) {
+    return `${sess.map(cardioHTML).join("")}
+      <p class="tip" style="margin:0"><b>👣 ${(cw.stepsRest || 10000).toLocaleString()} steps</b> today: rest days are for moving gently, not for the sofa.${sess.length ? "" : " Optional: a 30–45 min walk or easy bike ride if you feel fresh."}</p>
+      <details class="more"><summary>10-minute mobility routine</summary><ol class="tip" style="margin:0;padding-left:18px"><li>Cat-cow × 10</li><li>World's greatest stretch × 5 each side</li><li>90/90 hip switches × 10</li><li>Thoracic rotations × 8 each side</li><li>Couch stretch 45 s each side</li><li>${p.bar || p.equip === "gym" ? "Dead hang 30 s" : "Doorway chest stretch 30 s"}</li></ol></details>
+      <p class="tip" style="margin:0">🍽️ Same protein as on training days. 😴 7–9 hours of sleep. Sore? Light movement helps more than sitting still.</p>`;
   }
 
   /* =====================================================================
@@ -1317,6 +1395,9 @@
         <div class="macts noprint"><button class="tv-btn tv-btn--sm" type="button" data-mswap="${sel}-${i}" ${m.alts > 1 ? "" : "disabled"}>🔁 Swap${m.alts > 1 ? ` (${m.alts - 1} more)` : ""}</button><button class="tv-btn tv-btn--sm" type="button" data-mlove="${esc(m.base)}">${state.mealPref[m.base] === 1 ? "💚 Favourite" : "♡ Love it"}</button><button class="tv-btn tv-btn--sm" type="button" data-mhate="${esc(m.base)}">🚫 Never</button>${realKey <= dayKey() ? ateBtn(realKey, sel, i) : ""}</div></div>`).join("");
     const sum = D.meals.reduce((a, m) => (m.tot ? { kcal: a.kcal + m.tot.kcal, p: a.p + m.tot.p, c: a.c + m.tot.c, f: a.f + m.tot.f } : a), { kcal: 0, p: 0, c: 0, f: 0 });
     const groups = shopping(F);
+    const XL = extrasList(p, notes, tg, F.pref);
+    const xsel = XL.filter((x) => x.shop && state.extras[x.id]);
+    if (xsel.length) groups["Supplements and extras"] = xsel.map((x) => x.shop);
     state.lastShop = Object.values(groups).flat();
     const goalTxt = tg.eta ? ` You reach ${kgTxt(tg.tgt)} around <b>${fmtDate(tg.eta.date)}</b> (${Math.round(tg.eta.weeks)} weeks).` : "";
     $("food-tab").innerHTML = `
@@ -1335,6 +1416,9 @@
       <div class="grid2" style="margin-top:16px">
         <section class="tv-card tv-card--pad"><div class="tv-card__head" style="margin:0 0 8px"><h2>Shopping list for the week</h2></div><div class="shop">${Object.entries(groups).map(([g, l]) => `<h4>${esc(g)}</h4>${l.map((s) => `<div>${esc(s)}</div>`).join("")}`).join("")}</div>
           <div class="tv-row noprint" style="margin-top:10px"><button class="tv-btn tv-btn--primary" type="button" id="toShop">Send to TropShop →</button><button class="tv-btn tv-send-btn" type="button" id="sendFood">↗ Other tools…</button><button class="tv-btn" type="button" id="copyShop">Copy</button></div></section>
+        <section class="tv-card tv-card--pad"><div class="tv-card__head" style="margin:0 0 4px"><h2>🧴 Supplements and extras</h2></div><p class="tv-small" style="margin:0 0 6px">All optional and picked for your plan. Tick what you want on your shopping list.</p>
+          ${XL.map((x) => `<div class="xtra"><span class="ic">${x.icon}</span><div><b>${esc(x.name)}</b><small>${esc(x.dose)}</small><span class="tip">${esc(x.why)}</span>${x.extra ? `<small>${esc(x.extra)}</small>` : ""}</div>${x.shop ? `<label class="tv-check noprint" title="Add to shopping list"><input type="checkbox" data-extra="${x.id}" ${state.extras[x.id] ? "checked" : ""}> 🛒</label>` : "<span></span>"}</div>`).join("")}
+          <p class="tv-small" style="margin:8px 0 0">Not medical advice. Pregnant, on medication or with a health condition? Ask your doctor or pharmacist first.</p></section>
         <section class="tv-card tv-card--pad tip"><h2>Good to know</h2><ul style="padding-left:18px;margin:0">
           <li><b>Protein</b> spread over the day (${young ? "a palm-sized portion" : `about ${Math.round(tg.protein / D.meals.length)} g`} per meal) builds more muscle than one big serving.</li>
           <li><b>Before training</b> eat carbs and some protein 1.5–3 hours before. <b>After</b>, a normal meal with protein within a couple of hours is enough.</li>
@@ -1344,7 +1428,6 @@
           ${diet === "vegan" ? "<li><b>Vegan:</b> take vitamin B12, and consider vitamin D and an algae omega-3.</li>" : ""}
           ${avoid.includes("gluten") ? "<li><b>Gluten-free:</b> oats are often contaminated with wheat, so buy oats labelled gluten-free. Use tamari instead of soy sauce.</li>" : ""}
           ${avoid.includes("halal") ? "<li><b>Halal:</b> buy halal-certified chicken, turkey and beef; the plan leaves out pork and ham.</li>" : ""}
-          <li><b>Supplements are optional:</b> protein powder just makes protein easier; creatine monohydrate 3–5 g a day helps strength; vitamin D in winter if you get little sun.</li>
           <li>This is general guidance, not medical advice. With a health condition, pregnancy or an eating disorder history, talk to a doctor or dietitian first.</li></ul></section>
       </div>`;
   }
@@ -1529,10 +1612,10 @@
             ${young ? "<p>You're under 18, so TropGym doesn't plan weight loss or gain. Focus on training, sleep and good food.</p>"
               : !ok ? "<p>Fill in your details and press <b>Make my plan</b>.</p>"
               : !["fatloss", "recomp", "muscle"].includes(p.goal) ? `<p>Your goal is <b>${esc(GOALNAME[p.goal] || "")}</b>, so the plan keeps your weight about the same. Pick “Lose fat”, “Lose fat and build muscle” or “Build muscle” to set a goal weight and a timeline.</p>`
-              : `<p>Pace: <b>${esc(PACE_NAME[T.pace] || "")}</b> · ${T.weekly < 0 ? "−" : "+"}${kgTxt(Math.abs(T.weekly), 2)} a week · ${T.kcal.toLocaleString()} kcal a day.</p>
+              : `<p>Pace: <b>${T.weekly < 0 ? "−" : "+"}${kgTxt(Math.abs(T.weekly), 2)} a week</b> <span class="zone z${zoneOf(p, Math.abs(T.weekly), T.w)[1]}">${esc(zoneOf(p, Math.abs(T.weekly), T.w)[0])}</span> · ${T.kcal.toLocaleString()} kcal a day.</p>
                 ${tgt ? (T.eta ? `<p>📅 You reach <b>${kgTxt(tgt)}</b> around <b>${fmtDate(T.eta.date)}</b>, in about ${Math.round(T.eta.weeks)} weeks.</p>${milestones(T)}` : `<p>Goal ${kgTxt(tgt)}: ${T.tgtWarn ? esc(T.tgtWarn) : "this pace doesn't move you towards it. Check your goal in the questions."}</p>`) : `<p>Add a goal weight in the questions to get a date.</p>`}
                 <p class="tv-small">Healthy weight for your height: ${kgTxt(T.healthy[0], 0)}–${kgTxt(T.healthy[1], 0)} (BMI 18.5–25).</p>
-                <button class="tv-btn tv-btn--sm" type="button" data-edit>Change goal or pace</button>`}
+                <button class="tv-btn tv-btn--sm" type="button" data-edit>Change goal or pace (sliders)</button>`}
           </section>
           ${C ? `<section class="tv-card tv-card--pad tip"><h2>Coach check-in</h2>${C.wait ? `<p>Keep weighing in: ${C.wait} more day${C.wait === 1 ? "" : "s"} of data and I'll compare your real trend with the plan.</p>`
             : `<p>Over the last ${Math.round(C.days)} days your average moved <b>${C.actual > 0 ? "+" : "−"}${kgTxt(Math.abs(C.actual), 2)} a week</b>; the plan expects ${C.planned > 0 ? "+" : "−"}${kgTxt(Math.abs(C.planned), 2)}.</p>
@@ -1547,8 +1630,8 @@
     const w = T.w, tgt = T.tgt, dir = tgt < w ? -1 : 1, pct = Math.abs(T.weekly) / w;
     const steps = []; const gap = Math.abs(tgt - w); const step = gap > 12 ? 5 : gap > 5 ? 2 : 1;
     for (let k = step; k < gap - 0.2 && steps.length < 5; k += step) steps.push(w + dir * k);
-    if (!steps.length) return "";
-    return `<ul style="padding-left:18px;margin:6px 0">${steps.map((v) => { const weeks = Math.log(v / w) / Math.log(1 + dir * pct); const d = new Date(); d.setDate(d.getDate() + Math.round(weeks * 7)); return `<li>${kgTxt(v)} around ${fmtDate(d, { day: "numeric", month: "short" })}</li>`; }).join("")}</ul>`;
+    if (!steps.length || !pct) return "";
+    return `<ul style="padding-left:18px;margin:6px 0">${steps.map((v) => { const weeks = Math.abs(v - w) / Math.abs(T.weekly); const d = new Date(); d.setDate(d.getDate() + Math.round(weeks * 7)); return `<li>${kgTxt(v)} around ${fmtDate(d, { day: "numeric", month: "short" })}</li>`; }).join("")}</ul>`;
   }
   function weeklyCheck(T) {
     const keys = Array.from({ length: 7 }, (_, i) => addDays(dayKey(), i - 6));
@@ -1736,6 +1819,8 @@
     if (never) state.planFor = state.planFor && JSON.stringify({ ...JSON.parse(state.planFor), exPref: p.exPref });
     save(); renderPlan(); TV.toast(`${x.name} → ${c.name}`);
   }
+  document.addEventListener("change", (e) => { const x = e.target.closest("[data-extra]"); if (x) { if (x.checked) state.extras[x.dataset.extra] = true; else delete state.extras[x.dataset.extra]; save(); renderFood(); } });
+  const shopItems = () => (state.lastShop || []).map((x) => { const [n, q] = x.split(": "); return q ? `${q} ${n}` : n; });
   document.addEventListener("click", (e) => {
     const s = e.target.closest("[data-start]"); if (s) { if (state.tab !== "log") { date = dayKey(); $("wDate").value = date; } startDay(s.dataset.start); return; }
     const go = e.target.closest("[data-goto]"); if (go) { tab(go.dataset.goto); window.scrollTo({ top: 0, behavior: "smooth" }); return; }
@@ -1753,17 +1838,16 @@
     const sp = e.target.closest("#sendPlan");
     if (sp) { TV.sendMenu(sp, () => { const pl = state.plan; if (!pl) return null; const cw = pl.cardioWeek || { sessions: [] }; return { kind: "text", title: "My training week", text: pl.days.map((d) => `## ${WEEKDAY[d.wd]} · ${d.title}\n` + d.exs.map((x) => `- [ ] ${x.name}: ${x.sets} × ${x.reps}`).join("\n") + cw.sessions.filter((s) => s.wd === d.wd).map((s) => `\n- [ ] ${s.title}`).join("")).join("\n\n") + cw.sessions.filter((s) => !pl.days.some((d) => d.wd === s.wd)).map((s) => `\n\n## ${WEEKDAY[s.wd]} · cardio\n- [ ] ${s.title}`).join("") }; }, ["text"]); return; }
     const sf = e.target.closest("#sendFood");
-    if (sf) { TV.sendMenu(sf, () => ({ kind: "items", title: "Food for the week", items: (state.lastShop || []).map((x) => { const [n, q] = x.split(": "); return `${q} ${n}`; }) }), ["items"]); return; }
+    if (sf) { TV.sendMenu(sf, () => ({ kind: "items", title: "Food for the week", items: shopItems() }), ["items"]); return; }
     if (e.target.closest("[data-edit]")) { state.editAsk = !state.editAsk; save(); const t = ["today", "plan", "food"].includes(state.tab) ? state.tab : "plan"; tab(t); if (state.editAsk) ask.scrollIntoView({ behavior: "smooth" }); return; }
     if (e.target.closest("#otherMeals")) { state.food = { seed: (state.food.seed || 0) + 1, swaps: {}, day: state.food.day }; save(); renderFood(); return; }
     if (e.target.closest("#copyShop")) { navigator.clipboard?.writeText((state.lastShop || []).map((x) => "- " + x).join("\n")).then(() => TV.toast("Copied"), () => TV.toast("Couldn't copy")); return; }
     if (e.target.closest("#toShop")) {
-      const items = (state.lastShop || []).map((x) => { const [n, q] = x.split(": "); return `${q} ${n}`; });
-      TV.send("tropshop", { kind: "items", title: "Food for the week", items });
+      TV.send("tropshop", { kind: "items", title: "Food for the week", items: shopItems() });
     }
   });
   seg("restSel", state.rest); seg("unitSel", state.unit);
-  window.TropGym = { e1rm, readNote, buildProgram, targets, buildWeek, buildFood: (p, n, s) => { const W = buildWeek(p, n, s); return { tg: W.tg, meals: W.days[todayWd()].meals, seed: s }; }, schedule, cardioWeek, allowedFood, foodPrefs, scanBody, blockInfo, nextTime, EX, MEALS, FOOD, state: () => state };
+  window.TropGym = { extrasList, rateOf, recRate, zoneOf, LOOKS, e1rm, readNote, buildProgram, targets, buildWeek, buildFood: (p, n, s) => { const W = buildWeek(p, n, s); return { tg: W.tg, meals: W.days[todayWd()].meals, seed: s }; }, schedule, cardioWeek, allowedFood, foodPrefs, scanBody, blockInfo, nextTime, EX, MEALS, FOOD, state: () => state };
   fillAsk();
   tab(state.tab);
 })();
