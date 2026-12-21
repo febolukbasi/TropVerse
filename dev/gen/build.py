@@ -50,7 +50,7 @@ def build(name):
 <body>
   <header class="tv-tool-head">
     <div class="tv-container">
-      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">{html.escape(icon)}</span><span class="tv-eyebrow">{html.escape(cat)}</span></div>
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">{html.escape(icon)}</span><span class="tv-eyebrow">{html.escape(name)} · {html.escape(cat)}</span></div>
       <h1 class="tv-h1">{h1a} <span class="tv-accent">{h1b}</span></h1>
       <p class="tv-lead">{lead}</p>
     </div>

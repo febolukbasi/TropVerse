@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="../manifest.webmanifest">
   <meta property="og:title" content="TropGym · Gym programs, food plans and a workout log">
-  <meta property="og:description" content="Personal gym program generator and food plan: training split, exercises, sets and reps for your goal and equipment, calories, protein, meal times and meals, plus a workout log with records.">
+  <meta property="og:description" content="Personal gym coach and meal planner: training program, cardio with heart-rate zones, goal weight timeline, 7-day meal plan with recipes and shopping list, food and calorie log, workout log with progression and bodyweight tracking.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://febolukbasi.github.io/TropVerse/assets/og/tropgym.png">
   <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -17,51 +17,113 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
   <!-- /tv:head -->
-  <meta name="description" content="Personal gym program generator and food plan: training split, exercises, sets and reps for your goal and equipment, calories, protein, meal times and meals, plus a workout log with records.">
+  <meta name="description" content="Personal gym coach and meal planner: training program, cardio with heart-rate zones, goal weight timeline, 7-day meal plan with recipes and shopping list, food and calorie log, workout log with progression and bodyweight tracking.">
   <meta name="theme-color" content="#0e1215">
   <link rel="stylesheet" href="../assets/tropverse.css">
   <style>
     [hidden] { display: none !important; }
-    .tabs { margin-bottom: 14px; }
+    .tabs { margin-bottom: 14px; flex-wrap: wrap; max-width: 100%; }
+    .tabs > * { flex: 0 0 auto; }
     .tv-card__head { flex-wrap: wrap; gap: 8px; }
     .wrap { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(0, 380px); align-items: start; }
     @media (max-width: 960px) { .wrap { grid-template-columns: 1fr; } }
+    .grid2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); align-items: start; }
     .q { display: grid; gap: 16px; }
     .qs { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
     .qh { font-size: 13px; font-weight: 700; color: var(--tv-text-2); text-transform: uppercase; letter-spacing: .05em; margin: 0; }
+    .qh small { text-transform: none; font-weight: 500; letter-spacing: 0; }
+    .step { border-top: 1px solid var(--tv-line); padding-top: 16px; display: grid; gap: 12px; }
+    .step > h3 { margin: 0; font-size: 17px; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; }
     .chips button[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
     .picked { display: flex; flex-wrap: wrap; gap: 6px; font-size: 13px; min-height: 22px; }
     .picked span { padding: 3px 9px; border-radius: 999px; background: var(--tv-ok-soft); }
-    .week { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+    .picked span.no { background: var(--tv-danger-soft); }
+    .picked span.al { background: var(--tv-danger-soft); font-weight: 700; }
+    .picked span.lk { background: var(--tv-accent-soft); }
+    .picked span.lbl { background: none; padding-left: 0; color: var(--tv-text-3); }
+    .paces { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
+    .pace { text-align: left; border: 1px solid var(--tv-line); border-radius: 12px; padding: 10px 12px; background: var(--tv-surface); color: var(--tv-text); cursor: pointer; font: inherit; display: grid; gap: 2px; }
+    .pace b { font-size: 14.5px; }
+    .pace span { font-size: 12.5px; color: var(--tv-text-3); }
+    .pace[aria-pressed="true"] { border-color: var(--tv-accent); box-shadow: 0 0 0 2px var(--tv-accent-soft); }
+    .pace[aria-pressed="true"] b { color: var(--tv-accent); }
+    .fpick { display: grid; gap: 10px; }
+    .fpick h4 { margin: 0; font-size: 13px; color: var(--tv-text-2); }
+    .fpick .chips button { font-size: 13px; }
+    .fpick .chips button[data-fs="1"] { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
+    .fpick .chips button[data-fs="-1"] { background: var(--tv-danger-soft); border-color: var(--tv-danger); text-decoration: line-through; }
+    .fpick .chips button[data-fs="-2"] { background: var(--tv-danger); color: #fff; border-color: var(--tv-danger); text-decoration: line-through; }
+    details.more > summary { cursor: pointer; font-weight: 600; font-size: 14px; color: var(--tv-text-2); }
+    details.more[open] > summary { margin-bottom: 10px; }
+    .week { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr)); }
     .day { border: 1px solid var(--tv-line); border-radius: 16px; padding: 14px; background: var(--tv-surface); display: flex; flex-direction: column; gap: 8px; min-width: 0; }
     .day.rest { background: var(--tv-raised); }
-    .day h3 { margin: 0; font-size: 16px; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+    .day.today { border-color: var(--tv-accent); }
+    .day h3 { margin: 0; font-size: 16px; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; flex-wrap: wrap; }
     .day h3 small { font-weight: 500; color: var(--tv-text-3); font-size: 12.5px; }
+    .blk { font-size: 11.5px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--tv-text-3); margin: 4px 0 0; }
     .exr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; padding: 7px 0; border-top: 1px solid var(--tv-line); font-size: 14px; }
     .exr b { font-weight: 600; overflow-wrap: anywhere; }
-    .exr .sr { font: 600 13px var(--tv-mono); color: var(--tv-accent); white-space: nowrap; }
-    .exr small { grid-column: 1 / -1; color: var(--tv-text-3); font-size: 12px; }
+    .exr .sr { font: 600 13px var(--tv-mono); color: var(--tv-accent); white-space: nowrap; text-align: right; }
+    .exr small { grid-column: 1 / -1; color: var(--tv-text-3); font-size: 12px; line-height: 1.45; }
+    .exr .acts { grid-column: 1 / -1; display: flex; gap: 4px; flex-wrap: wrap; }
+    .exr .acts button { font-size: 11.5px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--tv-line); background: transparent; color: var(--tv-text-3); cursor: pointer; }
+    .exr .acts button:hover { color: var(--tv-text); border-color: var(--tv-line-strong); }
+    .cardio { border-radius: 12px; padding: 10px 12px; background: var(--tv-accent-soft); font-size: 13.5px; line-height: 1.5; }
+    .cardio b { display: block; }
+    .cardio small { display: block; color: var(--tv-text-2); font-size: 12.5px; }
     .tip { font-size: 13.5px; line-height: 1.5; color: var(--tv-text-2); }
     .tip li { margin: 4px 0; }
+    .tip h2 { margin: 0 0 8px; font-size: 17px; color: var(--tv-text); }
     .note { padding: 12px 14px; border-radius: 12px; background: var(--tv-accent-soft); font-size: 14px; line-height: 1.5; }
     .warn { padding: 12px 14px; border-radius: 12px; background: var(--tv-danger-soft); font-size: 14px; line-height: 1.5; }
+    .good { padding: 12px 14px; border-radius: 12px; background: var(--tv-ok-soft); font-size: 14px; line-height: 1.5; }
     .meals { display: grid; gap: 10px; }
     .meal { border: 1px solid var(--tv-line); border-radius: 14px; padding: 12px 14px; background: var(--tv-surface); }
+    .meal.ate { border-color: var(--tv-ok); }
     .meal header { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; flex-wrap: wrap; }
     .meal header b { font-size: 15.5px; }
-    .meal header .tm { font: 700 14px var(--tv-mono); color: var(--tv-accent); }
+    .meal header .tm { font: 700 13px var(--tv-mono); color: var(--tv-text-3); }
     .meal ul { margin: 8px 0 4px; padding-left: 18px; font-size: 14px; line-height: 1.6; }
     .meal .mac { font: 12.5px var(--tv-mono); color: var(--tv-text-3); }
-    .tag { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--tv-accent-soft); margin-left: 6px; }
+    .meal details { margin-top: 6px; font-size: 13.5px; color: var(--tv-text-2); line-height: 1.5; }
+    .meal details summary { cursor: pointer; font-weight: 600; }
+    .meal .macts { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+    .tag { font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: var(--tv-accent-soft); margin-left: 6px; white-space: nowrap; }
+    .tag.ok { background: var(--tv-ok-soft); }
     .shop { columns: 2 170px; font-size: 14px; line-height: 1.8; }
+    .shop h4 { margin: 6px 0 0; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: var(--tv-text-3); break-after: avoid; }
+    .daypick { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .daypick button[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
+    .bars { display: grid; gap: 10px; }
+    .barrow { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 10px; align-items: center; font-size: 13.5px; }
+    .barrow .tr { height: 10px; border-radius: 99px; background: var(--tv-hover); overflow: hidden; }
+    .barrow .fl { height: 100%; border-radius: 99px; background: var(--tv-accent); }
+    .barrow .fl.over { background: var(--tv-warn); }
+    .barrow .v { font: 600 12.5px var(--tv-mono); white-space: nowrap; }
+    .flog { display: grid; gap: 4px; }
+    .fgrp { font-size: 12px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: var(--tv-text-3); margin: 10px 0 2px; display: flex; justify-content: space-between; }
+    .fitem { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; align-items: center; padding: 7px 0; border-top: 1px solid var(--tv-line); font-size: 14px; }
+    .fitem small { display: block; color: var(--tv-text-3); font: 12px var(--tv-mono); }
+    .addrow { display: grid; gap: 8px; grid-template-columns: minmax(0, 2fr) minmax(70px, .6fr) minmax(90px, .8fr) minmax(100px, .8fr) auto; align-items: end; }
+    @media (max-width: 700px) { .addrow { grid-template-columns: 1fr 1fr; } .addrow > :first-child { grid-column: 1 / -1; } }
+    .water { display: flex; gap: 4px; flex-wrap: wrap; }
+    .water button { width: 30px; height: 36px; border-radius: 8px; border: 1px solid var(--tv-line); background: var(--tv-raised); cursor: pointer; font-size: 16px; padding: 0; }
+    .water button.on { background: var(--tv-accent-soft); border-color: var(--tv-accent); }
+    .wk7 { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; align-items: end; height: 120px; }
+    .wk7 div { display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; font-size: 11px; color: var(--tv-text-3); }
+    .wk7 i { width: 100%; max-width: 30px; border-radius: 6px 6px 2px 2px; background: var(--tv-accent); display: block; min-height: 2px; }
+    .wk7 i.over { background: var(--tv-warn); }
+    .todo { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); align-items: start; }
     /* log */
     .wbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
     .wbar .tv-input { width: auto; }
     .ex { border: 1px solid var(--tv-line); border-radius: 16px; padding: 14px; background: var(--tv-surface); display: grid; gap: 8px; }
-    .ex__top { display: flex; align-items: center; gap: 8px; }
-    .ex__top b { flex: 1; font-size: 16.5px; }
-    .last { font-size: 12.5px; color: var(--tv-text-3); }
+    .ex__top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .ex__top b { flex: 1; font-size: 16.5px; min-width: 140px; }
+    .last { font-size: 12.5px; color: var(--tv-text-3); line-height: 1.5; }
+    .last .nx { color: var(--tv-accent); font-weight: 700; }
     .set { display: grid; grid-template-columns: 34px 1fr 1fr 40px 32px; gap: 8px; align-items: center; }
     .set .n { font: 700 13px var(--tv-mono); color: var(--tv-text-3); text-align: center; }
     .set .tv-input { height: 40px; text-align: center; font-weight: 700; }
@@ -73,6 +135,7 @@
     .timer b { font: 800 24px var(--tv-mono); }
     .timer .tv-btn { background: rgba(0,0,0,.15); color: inherit; border-color: transparent; }
     .chart { width: 100%; height: 170px; }
+    .bchart { width: 100%; height: 220px; }
     .prs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; }
     .prs div { padding: 10px; border-radius: 12px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
     .prs span { display: block; font-size: 11.5px; color: var(--tv-text-3); }
@@ -85,14 +148,14 @@
 <body>
   <header class="tv-tool-head">
     <div class="tv-container">
-      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Gy</span><span class="tv-eyebrow">Health</span></div>
-      <h1 class="tv-h1">Your own program, <span class="tv-accent">built around you.</span></h1>
-      <p class="tv-lead">Answer a few questions (your goal, days, equipment, injuries, what you eat, and anything else you want) and TropGym builds a weekly training program and a food plan with a meal schedule. Then log your workouts and watch your records grow.</p>
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Gy</span><span class="tv-eyebrow">TropGym · Health</span></div>
+      <h1 class="tv-h1">Your own coach, <span class="tv-accent">built around you.</span></h1>
+      <p class="tv-lead">Tell TropGym your goal, your body, your days, what you love and what you won't eat. You get a weekly program with warm-ups and cardio, a goal-weight timeline, a 7-day meal plan that fits your cooking time, a food log and a workout log that tells you what to lift next.</p>
     </div>
   </header>
 
   <main class="tv-container tv-tool-main">
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="plan">🏋️ Program</button><button type="button" data-v="food">🍽️ Food</button><button type="button" data-v="log">📒 Log</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="today">📅 Today</button><button type="button" data-v="plan">🏋️ Program</button><button type="button" data-v="food">🍽️ Meal plan</button><button type="button" data-v="flog">🥗 Food log</button><button type="button" data-v="log">📒 Workouts</button><button type="button" data-v="body">📈 Body &amp; goal</button></div>
     <section id="ask" class="tv-card tv-card--pad q">
       <div class="tv-card__head" style="margin:0"><h2>About you</h2><div class="tv-segmented" id="units"><button type="button" data-v="metric">kg · cm</button><button type="button" data-v="imperial">lb · ft</button></div></div>
       <div class="qs">
@@ -102,37 +165,83 @@
         <label class="tv-field" id="hImp" hidden><span class="tv-label">Height (ft, in)</span><span class="tv-row" style="gap:6px;flex-wrap:nowrap"><input class="tv-input" id="hFt" type="number" min="4" max="7" aria-label="Feet"><input class="tv-input" id="hIn" type="number" min="0" max="11" aria-label="Inches"></span></label>
         <label class="tv-field"><span class="tv-label" id="wLabel">Weight (kg)</span><input class="tv-input" id="wIn" type="number" min="30" max="400" step="0.1" inputmode="decimal"></label>
         <label class="tv-field"><span class="tv-label">Daily life (outside the gym)</span><select class="tv-select" data-p="job"><option value="1.2">Mostly sitting</option><option value="1.3">On my feet some of the day</option><option value="1.45">Active job / lots of walking</option><option value="1.6">Physical labour</option></select></label>
+        <label class="tv-field"><span class="tv-label">Steps a day now (optional)</span><input class="tv-input" data-p="steps" type="number" min="0" max="40000" step="500" inputmode="numeric" placeholder="e.g. 6000"></label>
       </div>
-      <h3 class="qh">Goal</h3>
-      <div class="chips" data-one="goal"><button type="button" class="tv-chip" data-val="muscle">💪 Build muscle</button><button type="button" class="tv-chip" data-val="fatloss">🔥 Lose fat</button><button type="button" class="tv-chip" data-val="recomp">⚖️ Lose fat and build muscle</button><button type="button" class="tv-chip" data-val="strength">🏋️ Get stronger</button><button type="button" class="tv-chip" data-val="general">❤️ Fit and healthy</button><button type="button" class="tv-chip" data-val="endurance">🏃 Endurance / sport</button></div>
-      <div class="qs">
-        <label class="tv-field"><span class="tv-label">Experience</span><select class="tv-select" data-p="level"><option value="beg">Beginner (under 6 months)</option><option value="int">Intermediate (6 months – 2 years)</option><option value="adv">Advanced (2+ years)</option></select></label>
-        <label class="tv-field"><span class="tv-label">Time per workout</span><select class="tv-select" data-p="mins"><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="75">75 min</option><option value="90">90 min</option></select></label>
-        <label class="tv-field"><span class="tv-label">Equipment</span><select class="tv-select" data-p="equip"><option value="gym">Full gym</option><option value="bb">Home: barbell, rack and dumbbells</option><option value="db">Home: dumbbells and a bench</option><option value="bw">No equipment (bodyweight)</option></select></label>
-        <label class="tv-field"><span class="tv-label">Cardio</span><select class="tv-select" data-p="cardio"><option value="low">As little as possible</option><option value="some">Some</option><option value="lots">I like cardio</option></select></label>
+
+      <div class="step">
+        <h3>1 · Your goal</h3>
+        <div class="chips" data-one="goal"><button type="button" class="tv-chip" data-val="fatloss">🔥 Lose fat</button><button type="button" class="tv-chip" data-val="recomp">⚖️ Lose fat and build muscle</button><button type="button" class="tv-chip" data-val="muscle">💪 Build muscle</button><button type="button" class="tv-chip" data-val="strength">🏋️ Get stronger</button><button type="button" class="tv-chip" data-val="general">❤️ Fit and healthy</button><button type="button" class="tv-chip" data-val="endurance">🏃 Endurance / sport</button></div>
+        <div id="goalBox" hidden class="q" style="gap:10px">
+          <div class="qs"><label class="tv-field"><span class="tv-label" id="tLabel">Goal weight (kg)</span><input class="tv-input" id="tIn" type="number" min="30" max="400" step="0.1" inputmode="decimal" placeholder="optional"></label>
+          <label class="tv-field"><span class="tv-label">…or reach it by (optional)</span><input class="tv-input" type="date" data-p="tdate"></label></div>
+          <span class="qh">How fast? <small>(tap one, see when you get there)</small></span>
+          <div class="paces" id="paces"></div>
+          <div id="goalPrev" class="tip"></div>
+        </div>
       </div>
-      <div class="tv-row"><label class="tv-check"><input type="checkbox" data-p="bar"> I have a pull-up bar</label><label class="tv-check"><input type="checkbox" data-p="bands"> I have resistance bands</label></div>
-      <h3 class="qh">Which days can you train?</h3>
-      <div class="chips" data-many="days"><button type="button" class="tv-chip" data-val="0">Mon</button><button type="button" class="tv-chip" data-val="1">Tue</button><button type="button" class="tv-chip" data-val="2">Wed</button><button type="button" class="tv-chip" data-val="3">Thu</button><button type="button" class="tv-chip" data-val="4">Fri</button><button type="button" class="tv-chip" data-val="5">Sat</button><button type="button" class="tv-chip" data-val="6">Sun</button></div>
-      <h3 class="qh">Extra focus <span style="text-transform:none;font-weight:500">(optional)</span></h3>
-      <div class="chips" data-many="focus"><button type="button" class="tv-chip" data-val="chest">Chest</button><button type="button" class="tv-chip" data-val="back">Back</button><button type="button" class="tv-chip" data-val="shoulders">Shoulders</button><button type="button" class="tv-chip" data-val="arms">Arms</button><button type="button" class="tv-chip" data-val="legs">Legs</button><button type="button" class="tv-chip" data-val="glutes">Glutes</button><button type="button" class="tv-chip" data-val="core">Core / abs</button></div>
-      <h3 class="qh">Anything that hurts or needs care? <span style="text-transform:none;font-weight:500">(optional)</span></h3>
-      <div class="chips" data-many="limits"><button type="button" class="tv-chip" data-val="knee">Knees</button><button type="button" class="tv-chip" data-val="back">Lower back</button><button type="button" class="tv-chip" data-val="shoulder">Shoulders</button><button type="button" class="tv-chip" data-val="wrist">Wrists</button></div>
-      <h3 class="qh">Food</h3>
-      <div class="qs">
-        <label class="tv-field"><span class="tv-label">Diet</span><select class="tv-select" data-p="diet"><option value="omni">I eat everything</option><option value="pesc">Pescatarian (fish, no meat)</option><option value="veg">Vegetarian</option><option value="vegan">Vegan</option></select></label>
-        <label class="tv-field"><span class="tv-label">Meals per day</span><select class="tv-select" data-p="meals"><option value="3">3 meals</option><option value="4">3 meals + 1 snack</option><option value="5">3 meals + 2 snacks</option></select></label>
-        <label class="tv-field"><span class="tv-label">Wake up</span><input class="tv-input" type="time" data-p="wake"></label>
-        <label class="tv-field"><span class="tv-label">Bedtime</span><input class="tv-input" type="time" data-p="bed"></label>
-        <label class="tv-field"><span class="tv-label">Usual training time</span><input class="tv-input" type="time" data-p="train"></label>
+
+      <div class="step">
+        <h3>2 · Training</h3>
+        <div class="qs">
+          <label class="tv-field"><span class="tv-label">Experience</span><select class="tv-select" data-p="level"><option value="beg">Beginner (under 6 months)</option><option value="int">Intermediate (6 months – 2 years)</option><option value="adv">Advanced (2+ years)</option></select></label>
+          <label class="tv-field"><span class="tv-label">Time per workout</span><select class="tv-select" data-p="mins"><option value="30">30 min</option><option value="45">45 min</option><option value="60">60 min</option><option value="75">75 min</option><option value="90">90 min</option></select></label>
+          <label class="tv-field"><span class="tv-label">Equipment</span><select class="tv-select" data-p="equip"><option value="gym">Full gym</option><option value="bb">Home: barbell, rack and dumbbells</option><option value="db">Home: dumbbells and a bench</option><option value="bw">No equipment (bodyweight)</option></select></label>
+          <label class="tv-field"><span class="tv-label">Split</span><select class="tv-select" data-p="split"><option value="auto">Pick the best for me</option><option value="full">Full body every session</option><option value="ul">Upper / lower</option><option value="ppl">Push / pull / legs</option><option value="bro">One muscle group a day</option></select></label>
+        </div>
+        <div class="tv-row"><label class="tv-check"><input type="checkbox" data-p="bar"> I have a pull-up bar</label><label class="tv-check"><input type="checkbox" data-p="bands"> I have resistance bands</label></div>
+        <span class="qh">Which days can you train?</span>
+        <div class="chips" data-many="days"><button type="button" class="tv-chip" data-val="0">Mon</button><button type="button" class="tv-chip" data-val="1">Tue</button><button type="button" class="tv-chip" data-val="2">Wed</button><button type="button" class="tv-chip" data-val="3">Thu</button><button type="button" class="tv-chip" data-val="4">Fri</button><button type="button" class="tv-chip" data-val="5">Sat</button><button type="button" class="tv-chip" data-val="6">Sun</button></div>
+        <span class="qh">Want to improve <small>(gets extra work)</small></span>
+        <div class="chips" data-many="focus"><button type="button" class="tv-chip" data-val="chest">Chest</button><button type="button" class="tv-chip" data-val="back">Back</button><button type="button" class="tv-chip" data-val="shoulders">Shoulders</button><button type="button" class="tv-chip" data-val="arms">Arms</button><button type="button" class="tv-chip" data-val="legs">Legs</button><button type="button" class="tv-chip" data-val="glutes">Glutes</button><button type="button" class="tv-chip" data-val="core">Core / abs</button></div>
+        <span class="qh">Already strong or big <small>(kept, but less extra work)</small></span>
+        <div class="chips" data-many="strong"><button type="button" class="tv-chip" data-val="chest">Chest</button><button type="button" class="tv-chip" data-val="back">Back</button><button type="button" class="tv-chip" data-val="shoulders">Shoulders</button><button type="button" class="tv-chip" data-val="arms">Arms</button><button type="button" class="tv-chip" data-val="legs">Legs</button><button type="button" class="tv-chip" data-val="glutes">Glutes</button><button type="button" class="tv-chip" data-val="core">Core / abs</button></div>
+        <span class="qh">Anything that hurts or needs care? <small>(optional)</small></span>
+        <div class="chips" data-many="limits"><button type="button" class="tv-chip" data-val="knee">Knees</button><button type="button" class="tv-chip" data-val="back">Lower back</button><button type="button" class="tv-chip" data-val="shoulder">Shoulders</button><button type="button" class="tv-chip" data-val="elbow">Elbows</button><button type="button" class="tv-chip" data-val="wrist">Wrists</button></div>
+        <details class="more"><summary>Your current lifts (optional, gives you starting weights)</summary>
+          <div class="qs" id="lifts"></div>
+          <p class="tv-small" style="margin:6px 0 0">A recent good set, like 60 × 8. Leave empty if you don't know; the workout log learns your weights as you go.</p>
+        </details>
       </div>
-      <div class="chips" data-many="avoid"><button type="button" class="tv-chip" data-val="halal">Halal</button><button type="button" class="tv-chip" data-val="dairy">No dairy / lactose</button><button type="button" class="tv-chip" data-val="gluten">Gluten-free</button><button type="button" class="tv-chip" data-val="nuts">No nuts or peanuts</button><button type="button" class="tv-chip" data-val="egg">No eggs</button><button type="button" class="tv-chip" data-val="soy">No soy</button><button type="button" class="tv-chip" data-val="fish">No fish</button></div>
-      <label class="tv-field"><span class="tv-label">Anything else? Tell it in your own words</span><textarea class="tv-textarea" data-p="note" rows="3" placeholder="e.g. I want bigger arms and my first pull-up, my left knee hurts on lunges, I hate running, no breakfast (I do 16:8), allergic to salmon"></textarea></label>
-      <div class="picked" id="picked" aria-live="polite"></div>
+
+      <div class="step">
+        <h3>3 · Cardio</h3>
+        <div class="qs"><label class="tv-field"><span class="tv-label">How much cardio?</span><select class="tv-select" data-p="cardio"><option value="low">As little as possible</option><option value="some">Some</option><option value="lots">I like cardio</option></select></label></div>
+        <span class="qh">Cardio you like <small>(pick any)</small></span>
+        <div class="chips" data-many="cardioLikes"><button type="button" class="tv-chip" data-val="walk">🚶 Walking / incline walk</button><button type="button" class="tv-chip" data-val="run">🏃 Running</button><button type="button" class="tv-chip" data-val="bike">🚴 Bike</button><button type="button" class="tv-chip" data-val="row">🚣 Rower</button><button type="button" class="tv-chip" data-val="swim">🏊 Swimming</button><button type="button" class="tv-chip" data-val="stairs">🪜 Stair climber</button><button type="button" class="tv-chip" data-val="elliptical">⛷️ Cross-trainer</button><button type="button" class="tv-chip" data-val="rope">🪢 Jump rope</button><button type="button" class="tv-chip" data-val="sport">⚽ Sport or classes</button></div>
+      </div>
+
+      <div class="step">
+        <h3>4 · Food</h3>
+        <div class="qs">
+          <label class="tv-field"><span class="tv-label">Diet</span><select class="tv-select" data-p="diet"><option value="omni">I eat everything</option><option value="pesc">Pescatarian (fish, no meat)</option><option value="veg">Vegetarian</option><option value="vegan">Vegan</option></select></label>
+          <label class="tv-field"><span class="tv-label">Meals per day</span><select class="tv-select" data-p="meals"><option value="3">3 meals</option><option value="4">3 meals + 1 snack</option><option value="5">3 meals + 2 snacks</option></select></label>
+          <label class="tv-field"><span class="tv-label">Cooking time on a weekday</span><select class="tv-select" data-p="cook"><option value="5">5 min: no cooking</option><option value="15">Up to 15 min</option><option value="30">Up to 30 min</option><option value="60">I like cooking (up to 1 h)</option></select></label>
+          <label class="tv-field"><span class="tv-label">Cooking time at the weekend</span><select class="tv-select" data-p="cookWe"><option value="5">5 min: no cooking</option><option value="15">Up to 15 min</option><option value="30">Up to 30 min</option><option value="60">Up to 1 hour</option></select></label>
+          <label class="tv-field"><span class="tv-label">Wake up</span><input class="tv-input" type="time" data-p="wake"></label>
+          <label class="tv-field"><span class="tv-label">Bedtime</span><input class="tv-input" type="time" data-p="bed"></label>
+          <label class="tv-field"><span class="tv-label">Usual training time</span><input class="tv-input" type="time" data-p="train"></label>
+        </div>
+        <label class="tv-check"><input type="checkbox" data-p="prep"> I'm happy to batch-cook (meal prep) once or twice a week</label>
+        <span class="qh">Allergies and rules <small>(never in your plan)</small></span>
+        <div class="chips" data-many="avoid"><button type="button" class="tv-chip" data-val="halal">Halal</button><button type="button" class="tv-chip" data-val="dairy">No dairy / lactose</button><button type="button" class="tv-chip" data-val="gluten">Gluten-free</button><button type="button" class="tv-chip" data-val="nuts">No nuts or peanuts</button><button type="button" class="tv-chip" data-val="egg">No eggs</button><button type="button" class="tv-chip" data-val="soy">No soy</button><button type="button" class="tv-chip" data-val="fish">No fish or seafood</button><button type="button" class="tv-chip" data-val="shellfish">No shellfish</button></div>
+        <details class="more" id="fpWrap"><summary>Foods you love and foods you won't eat <span id="fpCount" class="tv-small"></span></summary>
+          <p class="tv-small" style="margin:0 0 10px">Tap a food once for 👍 love it (used more often), twice for 🚫 won't eat it, three times to reset. Only that exact food changes: no cottage cheese doesn't remove other cheese.</p>
+          <div class="fpick" id="fpick"></div>
+        </details>
+      </div>
+
+      <div class="step">
+        <h3>5 · Anything else?</h3>
+        <label class="tv-field"><span class="tv-label">Tell it in your own words</span><textarea class="tv-textarea" data-p="note" rows="3" placeholder="e.g. I have good legs but small arms, I want my first pull-up, my left knee hurts on lunges, I hate running but love cycling, no cottage cheese or yoghurt, I love chicken and rice, allergic to prawns, I skip breakfast (16:8), I want to lose 8 kg"></textarea></label>
+        <div class="picked" id="picked" aria-live="polite"></div>
+      </div>
       <div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="build" style="min-width:200px;height:48px;font-size:16px">Make my plan</button><span class="tv-small" id="askErr" style="color:var(--tv-danger)"></span></div>
     </section>
-    <div id="plan-tab" style="margin-top:16px"></div>
+    <div id="today-tab" style="margin-top:16px"></div>
+    <div id="plan-tab" style="margin-top:16px" hidden></div>
     <div id="food-tab" style="margin-top:16px" hidden></div>
+    <div id="flog-tab" style="margin-top:16px" hidden></div>
+    <div id="body-tab" style="margin-top:16px" hidden></div>
     <div id="log-tab" hidden>
       <div class="tv-kpis" id="kpis"></div>
       <div class="timer" id="timer" hidden style="margin-top:12px"><span>Rest</span><b id="tLeft">1:30</b><span class="tv-spacer"></span><button class="tv-btn tv-btn--sm" type="button" data-t="-15">−15</button><button class="tv-btn tv-btn--sm" type="button" data-t="15">+15</button><button class="tv-btn tv-btn--sm" type="button" id="tStop">Skip</button></div>
@@ -140,6 +249,7 @@
         <section class="tv-stack">
           <div class="tv-card tv-card--pad tv-stack">
             <div class="wbar"><h2 style="margin:0;font-size:19px;flex:1" id="wTitle">Today's workout</h2><input class="tv-input" type="date" id="wDate" aria-label="Workout date"></div>
+            <div class="note" id="blockNote" hidden></div>
             <div class="wbar" id="startBar"></div>
             <div class="wbar"><input class="tv-input" id="exIn" list="exNames" placeholder="Add an exercise…" style="flex:1;min-width:180px" aria-label="Exercise"><datalist id="exNames"></datalist><button class="tv-btn tv-btn--primary" type="button" id="addEx">Add</button></div>
             <div class="exlist" id="exlist"></div>
@@ -155,7 +265,7 @@
             <p class="tv-small" style="margin:6px 0 0">Line: estimated 1-rep max per workout (Epley formula).</p>
           </section>
           <section class="tv-card tv-card--pad"><div class="tv-card__head"><h2>History</h2></div><ul class="tv-list hist" id="hist"></ul></section>
-          <section class="tv-card tv-card--pad tv-row"><button class="tv-btn tv-btn--sm" type="button" id="csvBtn">Export CSV</button><button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button><label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label></section>
+          <section class="tv-card tv-card--pad tv-row"><button class="tv-btn tv-btn--sm" type="button" id="csvBtn">Export CSV</button><button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup everything</button><label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label></section>
         </aside>
       </div>
     </div>

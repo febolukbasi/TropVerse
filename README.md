@@ -103,6 +103,17 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 9: TropGym becomes a coach.** Your notes are read phrase by
+phrase: "no cottage cheese" only removes cottage cheese, "good legs" means less
+extra leg work (not more), and you can mark foods 👍 / 🚫 / allergy one by one. A
+goal planner shows calories and the date you reach your goal weight at each pace
+(or works back from a date). A 7-day meal plan fits your cooking time and meal
+prep, with recipes, swaps, favourites and a shopping list. New: food log, weight
+log with a 7-day trend and coach check-ins that adjust calories, cardio sessions
+with heart-rate zones on set days, warm-ups and cool-downs, split choice, training
+blocks with RIR and lighter weeks, starting weights, and "next time" suggestions
+in the workout log. Every tool header now shows the tool's name.
+
 **December 2026, part 8: small upgrades.** TropPick has a yes/no (and magic
 8-ball) mode and a random letter. TropCSS makes text shadows. TropBench has an
 eighth test, "Colour clash" (Stroop). TropNotes has a 📅 Today button for a daily
