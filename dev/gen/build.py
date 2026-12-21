@@ -15,7 +15,7 @@ SITES = {
   "TropPick":    ("troppick", "Rd", "#ffc35c", "Everyday", "Coin, dice, wheel and team maker"),
   "TropGym":     ("tropgym", "Gym", "#ff8a5c", "Health", "Gym programs, food plans and a workout log"),
   "TropShop":    ("tropshop", "Sh", "#9be36b", "Organise", "Grocery lists sorted by aisle"),
-  "TropDev":     ("tropdev", "{}", "#8fd3c0", "Files & text", "JSON, regex, Base64 and more"),
+  "TropDev":     ("tropdev", "{}", "#8fd3c0", "Files & text", "Toolbox for coders: tidy JSON, test regex, decode tokens"),
   "TropDraw":     ("tropdraw", "Dr", "#7fd6a8", "Design", "Sketch and save drawings"),
   "TropCSS":      ("tropcss", "CSS", "#8fc7ff", "Design", "Gradients, shadows and corners"),
   "TropSudoku":   ("tropsudoku", "9", "#8fb4ff", "Play", "Sudoku with hints"),

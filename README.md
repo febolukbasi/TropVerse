@@ -103,6 +103,12 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 10: icons.** TropVerse has its own app icon (a planet with a
+ring and a moon) for your home screen, and every tool has a simple symbol (a pin
+for TropGeo, a dumbbell for TropGym, a question mark for TropTrivia…) in its header,
+tab icon, the hub, the Sites menu and its share image. The symbols live in
+`dev/icons.py`; `dev/site.py` builds everything from there.
+
 **December 2026, part 9: TropGym becomes a coach.** Your notes are read phrase by
 phrase: "no cottage cheese" only removes cottage cheese, "good legs" means less
 extra leg work (not more), and you can mark foods 👍 / 🚫 / allergy one by one. A

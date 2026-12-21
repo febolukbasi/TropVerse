@@ -242,3 +242,5 @@ mark.hub-hit {
 .hub-tile__dot { width: 22px; height: 22px; border-radius: 7px; background: var(--c); color: #10131a; display: grid; place-items: center; font-size: 10px; font-weight: 800; }
 .hub-tile b { font-size: 20px; letter-spacing: -.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hub-tile small { font-size: 12.5px; color: var(--tv-text-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.hub-tile__dot .tv-glyph { width: 66%; height: 66%; }

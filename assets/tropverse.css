@@ -1359,3 +1359,10 @@ input[type="checkbox"], input[type="radio"] { min-width: 18px; min-height: 18px;
 /* A tool shown inside another tool (e.g. TropFiles tabs): drop its own big header */
 html.tv-framed .tv-tool-head, html.tv-framed header.header { display: none; }
 html.tv-framed body { padding-top: 0; }
+
+/* ---- tool symbols (dev/icons.py) ---- */
+.tv-glyph { width: 58%; height: 58%; display: block; flex: none; }
+.tv-tile .tv-glyph { width: 56%; height: 56%; }
+.tv-switcher__dot .tv-glyph, .tv-switcher__icon .tv-glyph { width: 62%; height: 62%; }
+.tv-bar .tv-bar__mark { background: linear-gradient(135deg, #1b1446, #08191f); color: #ff8a5c; }
+.tv-bar .tv-bar__mark .tv-glyph { width: 86%; height: 86%; }

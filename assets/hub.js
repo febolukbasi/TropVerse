@@ -32,7 +32,7 @@
     $("recent").innerHTML = seen.slice(0, 4).map((id) => {
       const s = TV.find(id);
       const last = act.find((a) => a.site === id);
-      return `<a href="${TV.url(id)}" style="--c:${s.color}"><span class="tv-tile" aria-hidden="true">${esc(s.icon)}</span><span>${esc(s.name)}<small>${ago(last.t)}</small></span></a>`;
+      return `<a href="${TV.url(id)}" style="--c:${s.color}"><span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span><span>${esc(s.name)}<small>${ago(last.t)}</small></span></a>`;
     }).join("");
   }
 
@@ -67,7 +67,7 @@
   const card = (s, q) => `
         <div class="hub-cell">
           <a class="hub-card" href="${TV.url(s.id)}" style="--c:${s.color}">
-            <div class="hub-card__top"><span class="tv-tile" aria-hidden="true">${esc(s.icon)}</span><span class="hub-card__name">${mark(s.name, q)}</span>${s.isNew ? '<span class="hub-new">New</span>' : ""}</div>
+            <div class="hub-card__top"><span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span><span class="hub-card__name">${mark(s.name, q)}</span>${s.isNew ? '<span class="hub-new">New</span>' : ""}</div>
             <p class="hub-card__desc">${mark(s.desc, q)}</p>
             <span class="hub-card__go">Open ${esc(s.name)} →</span>
           </a>
@@ -215,7 +215,7 @@
     const items = TV.getActivity().filter((a) => TV.find(a.site)).slice(0, 25);
     $("feed").innerHTML = items.map((a) => {
       const s = TV.find(a.site);
-      return `<li class="tv-item" style="--c:${s.color}"><span class="tv-tile" aria-hidden="true">${esc(s.icon)}</span>
+      return `<li class="tv-item" style="--c:${s.color}"><span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span>
         <div class="tv-item__main"><div class="tv-item__title" style="font-weight:600">${esc(a.action === "Visited" ? "Opened " + s.name : a.action)}${a.detail ? ` <span class="tv-muted">· ${esc(a.detail)}</span>` : ""}</div><div class="tv-item__meta">${esc(s.name)} · ${ago(a.t)}</div></div>
         <a class="tv-btn tv-btn--sm tv-btn--ghost" href="${TV.url(s.id)}">Open</a></li>`;
     }).join("");
@@ -231,7 +231,7 @@
     const now = new Date(), todayKey = dk(now), wd = (now.getDay() + 6) % 7, ym = todayKey.slice(0, 7);
     const eod = new Date(now); eod.setHours(23, 59, 59, 999);
     const tiles = [];
-    const tile = (id, big, small, extra) => { const s = TV.find(id); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${esc(s.icon)}</span>${esc(s.name)}</span><b>${big}</b><small>${small}</small></a>`); };
+    const tile = (id, big, small, extra) => { const s = TV.find(id); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${TV.glyph(s)}</span>${esc(s.name)}</span><b>${big}</b><small>${small}</small></a>`); };
     const esc2 = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     // flashcards due
     const cards = J("tropcards.v1");

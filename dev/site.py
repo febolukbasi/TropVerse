@@ -13,6 +13,15 @@ It (re)generates, for every tool listed in assets/tropverse.js:
 """
 import hashlib, html, json, os, re, sys
 from PIL import Image, ImageDraw, ImageFont
+import io
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+import icons
+try:
+    import cairosvg
+except Exception:  # pip install cairosvg
+    cairosvg = None
+def svg_png(svg, size):
+    return Image.open(io.BytesIO(cairosvg.svg2png(bytestring=svg.encode(), output_width=size, output_height=size))).convert("RGBA")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_URL = "https://febolukbasi.github.io/TropVerse/"
@@ -58,23 +67,15 @@ def ink_for(rgb):
     r, g, b = [c / 255 for c in rgb]
     return (16, 19, 26) if 0.299 * r + 0.587 * g + 0.114 * b > 0.55 else (255, 255, 255)
 
-# ---------- app icons (TropVerse mark) ----------
-def mark_icon(size, maskable=False):
-    im = Image.new("RGBA", (size, size), (0, 0, 0, 0))
-    d = ImageDraw.Draw(im)
-    pad = 0 if maskable else int(size * 0.06)
-    radius = 0 if maskable else int(size * 0.22)
-    d.rounded_rectangle([pad, pad, size - pad, size - pad], radius=radius, fill=(255, 138, 92))
-    inner = size * (0.5 if maskable else 0.62)
-    f = ImageFont.truetype(FONT_X, int(inner))
-    d.text((size / 2, size / 2 + size * 0.02), "T", font=f, fill=(16, 19, 26), anchor="mm")
-    return im
-
+# ---------- app icons (TropVerse orbit artwork, assets/icons/tropverse.svg) ----------
 os.makedirs("assets/icons", exist_ok=True)
-mark_icon(192).save("assets/icons/icon-192.png")
-mark_icon(512).save("assets/icons/icon-512.png")
-mark_icon(512, maskable=True).save("assets/icons/icon-maskable-512.png")
-ap = Image.new("RGB", (180, 180), (255, 138, 92)); ImageDraw.Draw(ap).text((90, 94), "T", font=ImageFont.truetype(FONT_X, 120), fill=(16, 19, 26), anchor="mm"); ap.save("assets/icons/apple-touch-icon.png")
+ART = open("assets/icons/tropverse.svg", encoding="utf-8").read()
+if cairosvg:
+    # full-bleed squares: iOS and Android round the corners themselves; the artwork keeps to the maskable safe zone
+    svg_png(ART, 192).save("assets/icons/icon-192.png")
+    svg_png(ART, 512).save("assets/icons/icon-512.png")
+    svg_png(ART, 512).save("assets/icons/icon-maskable-512.png")
+    svg_png(ART, 180).convert("RGB").save("assets/icons/apple-touch-icon.png")
 
 # ---------- per-tool favicons + share images ----------
 os.makedirs("assets/favicons", exist_ok=True)
@@ -83,7 +84,14 @@ for s in SITES:
     rgb = hex2rgb(s["color"]); ink = "#%02x%02x%02x" % ink_for(rgb)
     label = s["icon"] if s["id"] != "trophub" else "T"
     fs = 34 if len(label) <= 1 else 24 if len(label) == 2 else 17
-    svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="{s["color"]}"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central" font-family="Inter,system-ui,-apple-system,Segoe UI,sans-serif" font-weight="800" font-size="{fs}" fill="{ink}">{html.escape(label)}</text></svg>'
+    g = icons.GLYPHS.get(s["id"])
+    if s["id"] == "trophub":
+        inner = re.sub(r"^<svg[^>]*>|</svg>$", "", ART.strip())
+        svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><defs><clipPath id="r"><rect width="1024" height="1024" rx="230"/></clipPath></defs><g clip-path="url(#r)">{inner}</g></svg>'
+    elif g:
+        svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="{s["color"]}"/><g transform="translate(13 13) scale(1.583)" fill="none" stroke="{ink}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">{g.replace("currentColor", ink)}</g></svg>'
+    else:
+        svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="{s["color"]}"/><text x="32" y="33" text-anchor="middle" dominant-baseline="central" font-family="Inter,system-ui,-apple-system,Segoe UI,sans-serif" font-weight="800" font-size="{fs}" fill="{ink}">{html.escape(label)}</text></svg>'
     open(f"assets/favicons/{s['id']}.svg", "w", encoding="utf-8").write(svg)
     # share image
     W, H = 1200, 630
@@ -92,9 +100,12 @@ for s in SITES:
     for i in range(H):  # soft glow in the tool colour
         t = max(0, 1 - i / H)
         d.line([(0, i), (W, i)], fill=tuple(int(14 + (c - 14) * 0.18 * t) for c in rgb))
-    d.rounded_rectangle([80, 80, 240, 240], radius=40, fill=rgb)
-    lf = font_for(label, 86 if len(label) <= 1 else 64 if len(label) == 2 else 46)
-    d.text((160, 162), label, font=lf, fill=ink_for(rgb), anchor="mm")
+    if cairosvg and (g or s["id"] == "trophub"):
+        tile = svg_png(svg, 160); im.paste(tile, (80, 80), tile)
+    else:
+        d.rounded_rectangle([80, 80, 240, 240], radius=40, fill=rgb)
+        lf = font_for(label, 86 if len(label) <= 1 else 64 if len(label) == 2 else 46)
+        d.text((160, 162), label, font=lf, fill=ink_for(rgb), anchor="mm")
     name = s["name"] if s["id"] != "trophub" else "TropVerse"
     d.text((80, 300), name, font=ImageFont.truetype(FONT_X, 96), fill=(240, 242, 245))
     desc = s["desc"] if s["id"] != "trophub" else "Free tools for learning, money, health and everyday life"
@@ -108,6 +119,20 @@ for s in SITES:
         d.text((80, 430 + k * 58), ln, font=fm, fill=rgb if k == 0 else (200, 205, 212))
     d.text((80, 560), "TropVerse · free, private, in your browser", font=ImageFont.truetype(FONT_M, 28), fill=(140, 148, 158))
     im.save(f"assets/og/{s['id']}.png", optimize=False)
+
+# ---------- icon symbols: GLYPHS table in tropverse.js and the tile in every tool header ----------
+tvjs = open("assets/tropverse.js", encoding="utf-8").read()
+table = "  var GLYPHS = " + json.dumps(icons.GLYPHS, ensure_ascii=False) + "; /*GLYPHS*/"
+tvjs2 = re.sub(r"  var GLYPHS = .*?; /\*GLYPHS\*/", lambda m: table, tvjs, flags=re.S)
+if tvjs2 != tvjs: open("assets/tropverse.js", "w", encoding="utf-8").write(tvjs2)
+for s in SITES:
+    f = os.path.join(s["path"] or ".", "index.html")
+    if not os.path.exists(f): continue
+    t = open(f, encoding="utf-8").read()
+    g = icons.svg(s["id"])
+    if not g: continue
+    t2 = re.sub(r'(<div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">)(.*?)(</span><span class="tv-eyebrow">)', lambda m: m.group(1) + g + m.group(3), t, count=1)
+    if t2 != t: open(f, "w", encoding="utf-8").write(t2)
 
 # ---------- head tags ----------
 def head_block(s, page, prefix):

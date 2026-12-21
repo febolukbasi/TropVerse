@@ -67,7 +67,7 @@
     { id: "tropunits", name: "TropUnits", path: "TropUnits", icon: "Un", color: "#b0c7d6", cat: "Everyday", desc: "Convert any unit" },
     { id: "troppass", name: "TropPass", path: "TropPass", icon: "Pw", color: "#e8e070", cat: "Everyday", desc: "Strong passwords and passphrases" },
     { id: "troppick", name: "TropPick", path: "TropPick", icon: "Rd", color: "#ffc35c", cat: "Everyday", desc: "Coin, dice, wheel and team maker" },
-    { id: "tropdev", name: "TropDev", path: "TropDev", icon: "{}", color: "#8fd3c0", cat: "Files & text", desc: "JSON, regex, Base64 and more" },
+    { id: "tropdev", name: "TropDev", path: "TropDev", icon: "{}", color: "#8fd3c0", cat: "Files & text", desc: "Toolbox for coders: tidy JSON, test regex, decode tokens" },
     { id: "tropmusic", name: "TropMusic", path: "TropMusic", icon: "♪", color: "#d98cff", cat: "Skills", desc: "Piano, metronome, tuner and ear training" },
     { id: "tropbench", name: "TropBench", path: "TropBench", icon: "⚡", color: "#ffd45c", cat: "Play", desc: "Test your reaction time and memory" },
     { id: "tropdraw", name: "TropDraw", path: "TropDraw", icon: "Dr", color: "#7fd6a8", cat: "Design", desc: "Sketch and save drawings" },
@@ -154,8 +154,10 @@
   // Pages without their own icon get a tile in the site colour.
   if (mine && !document.querySelector('link[rel~="icon"]')) {
     try {
-      var svg =
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="' + mine.color +
+      var G0 = typeof GLYPHS === "object" && GLYPHS ? GLYPHS[mine.id] : null;
+      var svg = G0
+        ? '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="' + mine.color + '"/><g transform="translate(13 13) scale(1.583)" fill="none" stroke="#0e1215" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">' + G0.replace(/currentColor/g, "#0e1215") + "</g></svg>"
+        : '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="' + mine.color +
         '"/><text x="32" y="42" font-family="ui-monospace,Menlo,monospace" font-size="' + (mine.icon.length > 2 ? 22 : 28) +
         '" font-weight="700" text-anchor="middle" fill="#0e1215">' + mine.icon.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;") + "</text></svg>";
       var link = document.createElement("link");
@@ -295,8 +297,15 @@
   }
 
   /* ---- Shared chrome -------------------------------------------------- */
-  var ICON_MARK =
-    '<svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M1 2.5h10M6 2.5V11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+  var GLYPHS = {"trophub": "<circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10.5\" ry=\"3.6\" transform=\"rotate(-22 12 12)\"/>", "tropyglot": "<path d=\"M3 5.5A2.5 2.5 0 0 1 5.5 3h7A2.5 2.5 0 0 1 15 5.5v4A2.5 2.5 0 0 1 12.5 12H8l-3.5 3v-3.2A2.5 2.5 0 0 1 3 9.5z\"/><path d=\"M18 8.5h.5A2.5 2.5 0 0 1 21 11v4a2.5 2.5 0 0 1-2.5 2.5V21L15 17.5h-3.5A2.5 2.5 0 0 1 9 15v-.5\"/>", "tropcode": "<path d=\"M8 7l-5 5 5 5\"/><path d=\"M16 7l5 5-5 5\"/><path d=\"M13.5 4l-3 16\"/>", "tropcards": "<path d=\"M8.5 3.5h9A2.5 2.5 0 0 1 20 6v11.5\"/><rect x=\"4\" y=\"6.5\" width=\"12.5\" height=\"14\" rx=\"2.5\"/>", "trally": "<path d=\"M3 12.6V4.5A1.5 1.5 0 0 1 4.5 3h8.1a1.5 1.5 0 0 1 1.06.44l7 7a1.5 1.5 0 0 1 0 2.12l-8.1 8.1a1.5 1.5 0 0 1-2.12 0l-7-7A1.5 1.5 0 0 1 3 12.6z\"/><circle cx=\"8\" cy=\"8\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/>", "tropsplit": "<path d=\"M12 21v-7\"/><path d=\"M12 14L6 6\"/><path d=\"M12 14l6-8\"/><path d=\"M4 9V5h4\"/><path d=\"M20 9V5h-4\"/>", "tropsave": "<ellipse cx=\"12\" cy=\"6\" rx=\"7\" ry=\"2.8\"/><path d=\"M5 6v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6\"/><path d=\"M5 10v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4\"/><path d=\"M5 14v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4\"/>", "traveltropia": "<path d=\"M21 3L3 10.5l7.2 2.8L13 20.5z\"/><path d=\"M21 3L10.2 13.3\"/>", "troppack": "<rect x=\"3.5\" y=\"7\" width=\"17\" height=\"13\" rx=\"2.5\"/><path d=\"M9 7V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V7\"/><path d=\"M8 7v13\"/><path d=\"M16 7v13\"/>", "tropzone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3.5 2\"/>", "troppalette": "<path d=\"M12 3a9 9 0 0 0 0 18c1.4 0 2-1 2-2 0-.6-.3-1-.6-1.4-.3-.4-.6-.8-.6-1.4 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10\" cy=\"7\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"14.8\" cy=\"7.2\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>", "tralue": "<rect x=\"2.5\" y=\"8\" width=\"19\" height=\"8\" rx=\"1.5\"/><path d=\"M6.5 8v3\"/><path d=\"M10 8v4.5\"/><path d=\"M13.5 8v3\"/><path d=\"M17 8v4.5\"/>", "tropqr": "<rect x=\"3.5\" y=\"3.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14.5\" y=\"3.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"3.5\" y=\"14.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"3\" height=\"3\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"18\" y=\"18\" width=\"3\" height=\"3\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"18\" y=\"14\" width=\"2.5\" height=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"18\" width=\"2.5\" height=\"2.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropfiles": "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5\"/><path d=\"M9 13h6\"/><path d=\"M9 17h4\"/>", "troptext": "<path d=\"M4 6h16\"/><path d=\"M4 10.5h16\"/><path d=\"M4 15h16\"/><path d=\"M4 19.5h9\"/>", "tropfit": "<path d=\"M12 7.5a2.2 2.2 0 1 1 2.2-2.2c0 1-.8 1.5-1.5 1.9-.5.3-.7.6-.7 1.1V9\"/><path d=\"M12 9l-8.6 6.2c-.9.7-.4 2 .7 2h15.8c1.1 0 1.6-1.3.7-2z\"/>", "tropchef": "<path d=\"M7 14.5a4 4 0 0 1-.6-7.9A5.5 5.5 0 0 1 17.6 6.6 4 4 0 0 1 17 14.5V20H7z\"/><path d=\"M7 17h10\"/>", "troptype": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"2\"/><path d=\"M7.5 14.5h9\"/><circle cx=\"6.5\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"13.5\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>", "tropgeo": "<path d=\"M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.6\"/>", "tropchess": "<path d=\"M7 20h11\"/><path d=\"M8 20c0-3 1.6-4.6 3.5-6.2-1.5.1-3.3.9-4.4 1.6L5.6 13.6C7 10 9 6.5 11 5l.6-2 2 2.3c2.6 1.1 4.2 4.1 4.2 7.2V20\"/><circle cx=\"12.3\" cy=\"8.4\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/>", "tropnotes": "<path d=\"M5 3.5h14A1.5 1.5 0 0 1 20.5 5v10l-5.5 5.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5z\"/><path d=\"M20.5 15H16.5a1.5 1.5 0 0 0-1.5 1.5v4\"/><path d=\"M7.5 8.5h9\"/><path d=\"M7.5 12.5h6\"/>", "tropshop": "<path d=\"M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6\"/><circle cx=\"9.5\" cy=\"20\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17\" cy=\"20\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropbudget": "<path d=\"M21 12.5A9 9 0 1 1 11.5 3v9.5z\"/><path d=\"M15 2.8A9 9 0 0 1 21.2 9H15z\"/>", "tropgym": "<path d=\"M6.5 7v10\"/><path d=\"M17.5 7v10\"/><path d=\"M3.5 9.5v5\"/><path d=\"M20.5 9.5v5\"/><path d=\"M6.5 12h11\"/>", "tropunits": "<path d=\"M4 8h15\"/><path d=\"M15.5 4.5L19 8l-3.5 3.5\"/><path d=\"M20 16H5\"/><path d=\"M8.5 12.5L5 16l3.5 3.5\"/>", "troppass": "<rect x=\"4.5\" y=\"10.5\" width=\"15\" height=\"10.5\" rx=\"2.5\"/><path d=\"M8 10.5V7.5a4 4 0 0 1 8 0v3\"/><circle cx=\"12\" cy=\"15.7\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "troppick": "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"3.5\"/><circle cx=\"8.3\" cy=\"8.3\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.7\" cy=\"15.7\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropdev": "<path d=\"M8.5 3.5H8A2.5 2.5 0 0 0 5.5 6v3.2c0 1-.8 2-2 2.8 1.2.8 2 1.8 2 2.8V18A2.5 2.5 0 0 0 8 20.5h.5\"/><path d=\"M15.5 3.5h.5A2.5 2.5 0 0 1 18.5 6v3.2c0 1 .8 2 2 2.8-1.2.8-2 1.8-2 2.8V18a2.5 2.5 0 0 1-2.5 2.5h-.5\"/>", "tropmusic": "<path d=\"M9 18V5.5l11-2.2V16\"/><path d=\"M9 9.2l11-2.2\"/><ellipse cx=\"6.3\" cy=\"18\" rx=\"2.8\" ry=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><ellipse cx=\"17.3\" cy=\"16\" rx=\"2.8\" ry=\"2.3\" fill=\"currentColor\" stroke=\"none\"/>", "tropbench": "<path d=\"M13.5 2.5L4.5 14h7l-1 7.5 9-11.5h-7z\" stroke-linejoin=\"round\"/>", "tropdraw": "<path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4.5 1.5L5 15z\"/><path d=\"M14.5 5.5l3 3\"/>", "tropcss": "<rect x=\"7.5\" y=\"7.5\" width=\"13\" height=\"13\" rx=\"3.5\" stroke-dasharray=\"2.2 2.4\"/><rect x=\"3.5\" y=\"3.5\" width=\"13\" height=\"13\" rx=\"3.5\"/>", "tropsudoku": "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"2\"/><path d=\"M9.2 3.5v17\"/><path d=\"M14.8 3.5v17\"/><path d=\"M3.5 9.2h17\"/><path d=\"M3.5 14.8h17\"/>", "troptrivia": "<path d=\"M7.8 8.2a4.2 4.2 0 1 1 6.3 3.6c-1.3.8-2.1 1.7-2.1 3.2v.4\"/><circle cx=\"12\" cy=\"19.6\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/>"}; /*GLYPHS*/
+  // a tool's symbol as inline SVG (falls back to its short text icon)
+  function glyph(s) {
+    if (typeof s === "string") s = SITES.filter(function (x) { return x.id === s; })[0];
+    if (!s) return "";
+    var g = GLYPHS[s.id];
+    return g ? '<svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + g + "</svg>" : esc(s.icon);
+  }
+  var ICON_MARK = '<svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><path d="M2.3 15.9A10.5 3.6 -22 0 1 21.7 8.1" stroke="#3ff0cb" stroke-width="2" opacity=".55" transform="rotate(0)"/><circle cx="12" cy="12" r="5.2" fill="#ff8a5c"/><path d="M21.7 8.1A10.5 3.6 -22 0 1 2.3 15.9" stroke="#3ff0cb" stroke-width="2"/></svg>';
   var ICON_GRID =
     '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="2" y="2" width="5" height="5" rx="1.4"/><rect x="9" y="2" width="5" height="5" rx="1.4"/><rect x="2" y="9" width="5" height="5" rx="1.4"/><rect x="9" y="9" width="5" height="5" rx="1.4"/></svg>';
   var ICON_SUN =
@@ -331,7 +340,7 @@
         return (
           '<a class="tv-switcher__item" href="' + siteUrl(s) + '" data-q="' + esc((s.name + " " + s.desc + " " + s.cat).toLowerCase()) + '"' +
           (mine && s.id === mine.id ? ' aria-current="page"' : "") + ">" +
-          '<span class="tv-switcher__icon" aria-hidden="true" style="--c:' + esc(s.color) + '">' + esc(s.icon) + "</span>" +
+          '<span class="tv-switcher__icon" aria-hidden="true" style="--c:' + esc(s.color) + '">' + glyph(s) + "</span>" +
           '<span class="tv-switcher__text"><span class="tv-switcher__name">' + esc(s.name) + (favs.indexOf(s.id) >= 0 ? ' <span class="tv-switcher__fav" title="Favourite">★</span>' : recent.indexOf(s.id) >= 0 ? ' <span class="tv-switcher__recent" title="Used recently">recent</span>' : "") +
           '</span><span class="tv-switcher__desc">' + esc(s.desc) + "</span></span></a>"
         );
@@ -380,7 +389,7 @@
       stuffBox.hidden = !found.length;
       stuffBox.innerHTML = found.length ? '<div class="tv-switcher__label">In your tools</div>' + found.map(function (r) {
         var site = find(r.site);
-        return '<a class="tv-switcher__hit" href="' + (site ? siteUrl(site) : "#") + (r.hash || "") + '"><span class="tv-switcher__dot" style="background:' + (site ? site.color : "#888") + '">' + esc(site ? site.icon : "") + '</span><span class="tv-switcher__hittext"><b>' + esc(r.title) + "</b><small>" + esc((site ? site.name : "") + (r.sub ? " · " + r.sub : "")) + "</small></span></a>";
+        return '<a class="tv-switcher__hit" href="' + (site ? siteUrl(site) : "#") + (r.hash || "") + '"><span class="tv-switcher__dot" style="background:' + (site ? site.color : "#888") + '">' + (site ? glyph(site) : "") + '</span><span class="tv-switcher__hittext"><b>' + esc(r.title) + "</b><small>" + esc((site ? site.name : "") + (r.sub ? " · " + r.sub : "")) + "</small></span></a>";
       }).join("") : "";
       none.hidden = shown > 0 || found.length > 0;
     }
@@ -506,7 +515,7 @@
     m.className = "tv-sendmenu"; m.setAttribute("role", "menu"); m._anchor = anchor;
     m.innerHTML = '<div class="tv-sendmenu__head">Send to another tool</div>' + ids.map(function (id) {
       var s2 = find(id);
-      return '<button type="button" role="menuitem" data-send="' + id + '"><span class="tv-switcher__dot" style="background:' + s2.color + '">' + esc(s2.icon) + '</span><span><b>' + esc(s2.name) + "</b><small>" + esc(TARGET_LABEL[id] || s2.desc) + (TARGET_HINT[id] ? " · " + TARGET_HINT[id] : "") + "</small></span></button>";
+      return '<button type="button" role="menuitem" data-send="' + id + '"><span class="tv-switcher__dot" style="background:' + s2.color + '">' + glyph(s2) + '</span><span><b>' + esc(s2.name) + "</b><small>" + esc(TARGET_LABEL[id] || s2.desc) + (TARGET_HINT[id] ? " · " + TARGET_HINT[id] : "") + "</small></span></button>";
     }).join("");
     document.body.appendChild(m);
     var r = anchor.getBoundingClientRect();
@@ -653,6 +662,7 @@
     categories: CATEGORIES,
     site: mine,
     find: find,
+    glyph: glyph,
     send: send,
     receive: receive,
     sendMenu: sendMenu,
