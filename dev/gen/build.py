@@ -13,7 +13,7 @@ SITES = {
   "TropUnits":   ("tropunits", "Un", "#b0c7d6", "Everyday", "Convert any unit"),
   "TropPass":    ("troppass", "Pw", "#e8e070", "Everyday", "Strong passwords and passphrases"),
   "TropPick":    ("troppick", "Rd", "#ffc35c", "Everyday", "Coin, dice, wheel and team maker"),
-  "TropGym":     ("tropgym", "Gy", "#ff8a5c", "Health", "Gym programs, food plans and a workout log"),
+  "TropGym":     ("tropgym", "Gym", "#ff8a5c", "Health", "Gym programs, food plans and a workout log"),
   "TropShop":    ("tropshop", "Sh", "#9be36b", "Organise", "Grocery lists sorted by aisle"),
   "TropDev":     ("tropdev", "{}", "#8fd3c0", "Files & text", "JSON, regex, Base64 and more"),
   "TropDraw":     ("tropdraw", "Dr", "#7fd6a8", "Design", "Sketch and save drawings"),
