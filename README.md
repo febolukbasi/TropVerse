@@ -103,6 +103,14 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 11: accuracy pass.** TravelTropia's visa rules were re-checked
+on 22 Dec 2026 (China visa-free to 2028, K-ETA exemption to 2027, Vietnam list fixed,
+Turkey visa-free for Australians, US visa for BG/CY/RO, ETIAS planned Q2 2027, Mongolia,
+Kazakhstan and Kyrgyzstan added) and about 100 country fields were corrected (currencies
+such as Bulgaria's euro, capitals, main languages), plus exchange rates, prices, trivia
+and city lists. TropGeo, TropChess and Tropyglot were checked line by line (chess
+diagrams with an engine, Chinese/Japanese/Korean against reference romanisers).
+
 **December 2026, part 10: icons.** TropVerse has its own app icon (a planet with a
 ring and a moon) for your home screen, and every tool has a simple symbol (a pin
 for TropGeo, a dumbbell for TropGym, a question mark for TropTrivia…) in its header,

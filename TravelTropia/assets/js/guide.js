@@ -127,7 +127,7 @@ const COUNTRY_INFO={
       if(d==="MN"){
         if(g==="us") return ["free","Visa-free up to 90 days for US citizens."];
         if(g==="ca") return ["free","Visa-free up to 30 days for Canadian citizens."];
-        if(g){const dt=(typeof window!=="undefined"&&window.TT_TRIP_DATE)||"";
+        if(g){const dt=(typeof window!=="undefined"&&window.TT_TRIP_DATE)||new Date().toISOString().slice(0,10);
           if(dt&&dt<"2027-01-01") return ["free","Visa-free up to 30 days for tourism (temporary scheme for EU/UK/AU/NZ passports, valid until 31 Dec 2026).","MN"];
           return ["evisa","The 30-day visa-free scheme for EU/UK/AU/NZ passports ran until 31 Dec 2026 and no 2027 extension had been announced by mid-December 2026. Check evisa.mn – if it wasn't renewed, apply online for a K2 tourist e-visa (≈ 3 working days, passport valid 6+ months).","MN"];}
       }

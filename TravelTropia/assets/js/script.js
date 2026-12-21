@@ -761,7 +761,7 @@ function docsHTML(countries,group,compact){
   return `<div class="spread" style="margin-bottom:8px"><h3>Visa, entry & safety</h3><span class="muted">Passports: ${[...new Set(pass.flatMap(p=>p.pps))].map(flag).join(" ")}</span></div>
   ${html}
   <div class="muted" style="margin-top:10px">📌 Most countries want your passport valid 6 months beyond your trip. ${euTrip&&DB.profile.passports.some(p=>EU_EFTA.includes(p))?"Bring your EHIC health card for EU trips. ":""}Get travel insurance & keep digital copies of documents.</div>
-  <div class="muted" style="margin-top:6px">ℹ️ Indicative info (checked 11 Nov 2026) – rules change. Always confirm on official sites before booking: <a href="${adv[1]}" target="_blank" rel="noopener">${esc(adv[0])} ↗</a></div>`;
+  <div class="muted" style="margin-top:6px">ℹ️ Indicative info (checked 22 Dec 2026) – rules change. Always confirm on official sites before booking: <a href="${adv[1]}" target="_blank" rel="noopener">${esc(adv[0])} ↗</a></div>`;
 }
 
 /* ---------- What you need ---------- */
