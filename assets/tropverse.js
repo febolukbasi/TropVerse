@@ -68,9 +68,9 @@
     { id: "troppass", name: "TropPass", path: "TropPass", icon: "Pw", color: "#e8e070", cat: "Everyday", desc: "Strong passwords and passphrases" },
     { id: "troppick", name: "TropPick", path: "TropPick", icon: "Rd", color: "#ffc35c", cat: "Everyday", desc: "Coin, dice, wheel and team maker" },
     { id: "tropdev", name: "TropDev", path: "TropDev", icon: "{}", color: "#8fd3c0", cat: "Files & text", desc: "Toolbox for coders: tidy JSON, test regex, decode tokens" },
-    { id: "tropmusic", name: "TropMusic", path: "TropMusic", icon: "♪", color: "#d98cff", cat: "Skills", desc: "Piano, metronome, tuner and ear training" },
+    { id: "tropmusic", name: "TropMusic", path: "TropMusic", icon: "♪", color: "#d98cff", cat: "Skills", desc: "Piano, beat maker, metronome, tuner and ear training" },
     { id: "tropbench", name: "TropBench", path: "TropBench", icon: "⚡", color: "#ffd45c", cat: "Play", desc: "Test your reaction time and memory" },
-    { id: "tropdraw", name: "TropDraw", path: "TropDraw", icon: "Dr", color: "#7fd6a8", cat: "Design", desc: "Sketch and save drawings" },
+    { id: "tropdraw", name: "TropDraw", path: "TropDraw", icon: "Dr", color: "#7fd6a8", cat: "Design", desc: "Drawing board and pixel art animations" },
     { id: "tropcss", name: "TropCSS", path: "TropCSS", icon: "CSS", color: "#8fc7ff", cat: "Design", desc: "Gradients, shadows and corners" },
     { id: "tropsudoku", name: "TropSudoku", path: "TropSudoku", icon: "9", color: "#8fb4ff", cat: "Play", desc: "Sudoku with hints" },
     { id: "troptrivia", name: "TropTrivia", path: "TropTrivia", icon: "?", color: "#e7a0ff", cat: "Play", desc: "General knowledge quiz" }

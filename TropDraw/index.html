@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TropDraw · Sketch and save drawings</title>
+  <title>TropDraw · Draw, sketch and make pixel art</title>
   <!-- tv:head -->
   <link rel="icon" href="../assets/favicons/tropdraw.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="../manifest.webmanifest">
-  <meta property="og:title" content="TropDraw · Sketch and save drawings">
-  <meta property="og:description" content="Online drawing app: brush with pressure, shapes, arrows, text, fill bucket, undo, gallery saved in your browser and PNG export.">
+  <meta property="og:title" content="TropDraw · Drawing board and pixel art animations">
+  <meta property="og:description" content="Online drawing app: brush with pressure, shapes, arrows, text, fill bucket, undo, pixel art with animated GIF export, and a gallery saved in your browser.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://febolukbasi.github.io/TropVerse/assets/og/tropdraw.png">
   <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
   <!-- /tv:head -->
-  <meta name="description" content="Online drawing app: brush with pressure, shapes, arrows, text, fill bucket, undo, gallery saved in your browser and PNG export.">
+  <meta name="description" content="Online drawing app: brush with pressure, shapes, arrows, text, fill bucket, undo, pixel art with animated GIF export, and a gallery saved in your browser.">
   <meta name="theme-color" content="#0e1215">
   <link rel="stylesheet" href="../assets/tropverse.css">
   <style>
@@ -48,6 +48,27 @@
     .lchip[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
     .lesson h3 { margin: 0 0 6px; } .lesson p { margin: 6px 0; line-height: 1.55; } .lesson ul { margin: 6px 0 10px; padding-left: 20px; line-height: 1.6; }
     .lex { background: var(--tv-raised); border: 1px solid var(--tv-line); border-radius: 12px; padding: 10px 12px; }
+    /* pixel art */
+    #modes { margin-bottom: 14px; }
+    .px { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 16px 20px; align-items: start; }
+    .px > * { min-width: 0; }
+    .pxside { display: grid; gap: 12px; }
+    .pxside h2 { font-size: 14px; margin: 0 0 8px; }
+    .pxtools { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pxboard { position: relative; width: 100%; aspect-ratio: 1; border-radius: 14px; overflow: hidden; border: 1px solid var(--tv-line); box-shadow: 0 6px 24px rgba(0,0,0,.18); background: repeating-conic-gradient(#e3e6e8 0 25%, #f7f8f8 0 50%) 0 0 / 20px 20px; }
+    #pxCv { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+    .pxunder { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+    #pxSw button { width: 32px; height: 32px; border-radius: 8px; }
+    #modes button, .pxunder .tv-btn, .pxside .tv-btn { white-space: nowrap; }
+    .px .tv-btn[aria-pressed="true"] { background: var(--tv-accent-soft); border-color: var(--tv-accent); }
+    .px .tv-select { width: auto; }
+    .pxframes { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 8px; position: relative; }
+    .pxf { flex: none; width: 60px; padding: 3px; border-radius: 10px; border: 2px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text-2); font: 600 11px var(--tv-mono); cursor: pointer; }
+    .pxf[aria-pressed="true"] { border-color: var(--tv-accent); color: var(--tv-text); }
+    .pxf canvas { display: block; width: 100%; aspect-ratio: 1; image-rendering: pixelated; border-radius: 6px; background: #f1f3f3; margin-bottom: 2px; }
+    .gi img.pxi { image-rendering: pixelated; object-fit: contain; background: repeating-conic-gradient(#e3e6e8 0 25%, #f7f8f8 0 50%) 0 0 / 14px 14px; }
+    @media (max-width: 560px) { .pxtools { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 5px; } .pxtools .tool { width: 100%; font-size: 18px; } .pxunder { gap: 6px; } .pxunder .tv-btn { padding-inline: 13px; } }
+    @media (max-width: 860px) { .px { grid-template-columns: minmax(0, 1fr); } }
   </style>
   <script src="../assets/tropverse.js" data-site="tropdraw"></script>
 </head>
@@ -56,12 +77,35 @@
     <div class="tv-container">
       <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4.5 1.5L5 15z"/><path d="M14.5 5.5l3 3"/></svg></span><span class="tv-eyebrow">TropDraw · Design</span></div>
       <h1 class="tv-h1">Draw, sketch, <span class="tv-accent">doodle.</span></h1>
-      <p class="tv-lead">A simple drawing board with brush, marker, eraser, lines, arrows, shapes, text and paint bucket. Works with mouse, finger or stylus (with pressure), saves drawings in your own gallery and exports PNG.</p>
+      <p class="tv-lead">A simple drawing board with brush, marker, shapes, text and paint bucket, plus a pixel art maker for small animations you can save as a GIF. Works with mouse, finger or stylus (with pressure) and keeps everything in your own gallery.</p>
     </div>
   </header>
 
   <main class="tv-container tv-tool-main">
-    <div class="studio">
+    <div class="tv-segmented" id="modes"><button type="button" data-mode="draw">🖌️ Drawing board</button><button type="button" data-mode="pixel">👾 Pixel art</button></div>
+    <div class="px" id="pixelMode" hidden>
+      <div>
+        <div class="pxboard"><canvas id="pxCv" aria-label="Pixel canvas"></canvas></div>
+        <div class="pxunder"><button class="tv-btn" type="button" id="pxUndo" title="Undo (Ctrl Z)" aria-label="Undo">↶</button><button class="tv-btn" type="button" id="pxRedo" title="Redo (Ctrl Y)" aria-label="Redo">↷</button><button class="tv-btn" type="button" id="pxClear">Clear</button><span class="tv-spacer"></span><button class="tv-btn" type="button" id="pxOut" aria-label="Zoom out">−</button><button class="tv-btn" type="button" id="pxFit" title="Show everything">100%</button><button class="tv-btn" type="button" id="pxIn" aria-label="Zoom in">＋</button></div>
+      </div>
+      <div class="pxside">
+        <div class="pxtools" id="pxTools"></div>
+        <div class="bar" style="margin:0"><label class="rng">Pencil <select class="tv-select" id="pxBrush"><option value="1">1 px</option><option value="2">2 px</option><option value="3">3 px</option><option value="4">4 px</option></select></label><button class="tv-btn" type="button" id="pxMirror" title="Draw both sides at once (M)">⇋ Mirror</button><button class="tv-btn" type="button" id="pxGridBtn">▦ Grid</button></div>
+        <div class="bar" style="margin:0"><label class="rng">Colours <select class="tv-select" id="pxPal"></select></label><input type="color" id="pxColor" aria-label="Your own colour" title="Your own colour" style="width:38px;height:34px;border:0;background:none;padding:0;cursor:pointer"></div>
+        <div class="sw" id="pxSw"></div>
+        <div class="bar" style="margin:0"><label class="rng">Size <select class="tv-select" id="pxSize"></select></label><select class="tv-select" id="pxEx" aria-label="Open an example"><option value="">Try an example…</option><option value="heart">Beating heart</option><option value="ghost">Floating ghost</option></select><label class="tv-btn" style="cursor:pointer">📷 Photo to pixels<input type="file" id="pxPhoto" accept="image/*" hidden></label></div>
+        <div class="tv-card" style="padding:14px"><h2>Animation</h2>
+          <div class="pxframes" id="pxFrames"></div>
+          <div class="bar" style="margin:4px 0 0;gap:8px"><button class="tv-btn tv-btn--primary" type="button" id="pxPlay">▶ Play</button><button class="tv-btn" type="button" id="pxDup" title="Copy this frame, then change it a little">Copy frame</button><button class="tv-btn" type="button" id="pxAdd">Empty frame</button><button class="tv-btn" type="button" id="pxL" aria-label="Move frame earlier">←</button><button class="tv-btn" type="button" id="pxR" aria-label="Move frame later">→</button><button class="tv-btn" type="button" id="pxDel" aria-label="Delete this frame">✕</button></div>
+          <div class="bar" style="margin:10px 0 0"><label class="rng">Speed <input type="range" id="pxFps" min="1" max="20"><b id="pxFpsV">6</b> per second</label><button class="tv-btn" type="button" id="pxOnion" title="Show the frame before this one faintly">Ghost of last frame</button></div>
+        </div>
+      </div>
+      <div style="grid-column:1/-1">
+        <div class="bar" style="margin:0"><input class="tv-input" id="pxName" placeholder="Untitled pixel art" maxlength="60" style="max-width:220px" aria-label="Pixel art name"><button class="tv-btn tv-btn--primary" type="button" id="pxSave">Save to gallery</button><button class="tv-btn" type="button" id="pxGif">⬇ GIF</button><button class="tv-btn" type="button" id="pxPng">⬇ PNG</button><button class="tv-btn" type="button" id="pxSheet" title="All frames next to each other, for games">⬇ All frames</button><label class="rng">Background <select class="tv-select" id="pxBg"><option value="none">See-through</option><option value="white">White</option><option value="black">Black</option></select></label><button class="tv-btn" type="button" id="pxNew">New</button><span class="tv-small" id="pxStatus"></span></div>
+        <p class="tv-small" style="margin:10px 0 0">To animate: draw a picture, press <b>Copy frame</b>, change it a little, repeat, then press <b>Play</b>. On a phone, pinch with two fingers to zoom in. Keys: <span class="tv-kbd">B</span> pencil, <span class="tv-kbd">E</span> eraser, <span class="tv-kbd">F</span> fill, <span class="tv-kbd">M</span> mirror, <span class="tv-kbd">←</span> <span class="tv-kbd">→</span> frames, <span class="tv-kbd">Space</span> play.</p>
+      </div>
+    </div>
+    <div class="studio" id="drawMode">
       <div class="tools" id="tools"></div>
       <div>
         <div class="bar">
@@ -92,6 +136,8 @@
       <p class="tv-small" style="margin:0 0 12px">Eight short lessons in the order most drawing courses use: lines → ellipses → forms → perspective → light → figures. Each one puts a practice sheet on the canvas – save it to the gallery to watch yourself improve. Go deeper with the free <a href="https://drawabox.com" target="_blank" rel="noopener">Drawabox</a> course.</p>
       <div class="lchips" id="lchips"></div><div id="lbody"></div></section>
     <section class="tv-card tv-card--pad" style="margin-top:16px"><div class="tv-card__head" style="margin:0 0 10px"><h2>Gallery</h2><span class="tv-small" id="gcount"></span></div><div class="gallery" id="gallery"></div></section>
+  <script src="gif.js"></script>
+  <script src="pixel.js"></script>
   </main>
 
   <script src="app.js"></script>

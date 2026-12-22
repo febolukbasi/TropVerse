@@ -103,6 +103,14 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 19: beats and pixel art.** TropMusic has a Beats tab (`TropMusic/beats.js`):
+drums, bass and melody on a 16-step grid, ten styles, a song made of parts A to D, recording by
+tapping, WAV files and share links (`#beat=…`). Every sound is made in the browser, without samples.
+TropDraw has a Pixel art tab (`TropDraw/pixel.js`, GIF writer in `TropDraw/gif.js`): 8 to 64 pixels
+wide, up to 24 frames, photo to pixels, and PNG, GIF and sprite sheet export. Saved beats sync with
+the account; pixel art stays on the device, like drawings. `TropMusic/#beats` and `TropDraw/#pixel`
+open them directly.
+
 **December 2026, part 18: trip mode.** Every trip in TravelTropia has a Trip mode tab. One tap makes
 a packing list in TropPack (weather, activities, plug type, visa papers), a trip budget in
 TropBudget (planned against spent, per category and per day), clocks in TropZone and a deck of
@@ -110,6 +118,7 @@ travel phrases in TropCards (41 languages, paced to the departure date). Updatin
 ticks, your own items, spending and learned cards, and there is an undo. The phrases are in
 `TravelTropia/assets/js/phrases.js`, the time zones in `timezones.js`; the tools receive a trip
 through `assets/connect.js` (`packtrip`, `budgettrip`, `zones`, `cards`).
+
 **December 2026, part 17: levels and friend battles.** Things you do in any tool earn XP
 (`TropVerse.log` gives 10, `TropVerse.award(site, xp, why)` gives extra), with levels, a day
 streak and badges (`assets/levels.js`) on the home page and in the account window. They sync

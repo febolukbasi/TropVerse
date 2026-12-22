@@ -1,4 +1,4 @@
-/* TropDraw — Sketch and save drawings. Data stays in this browser (localStorage "tropdraw.v1"). */
+/* TropDraw — Drawing board and pixel art animations. Data stays in this browser (localStorage "tropdraw.v1"). */
 (() => {
   "use strict";
   const TV = window.TropVerse;
@@ -168,6 +168,7 @@
   /* ---------- keyboard ---------- */
   document.addEventListener("keydown", (e) => {
     if (e.target.closest("input[type=text],input:not([type]),textarea,select,[contenteditable]")) return;
+    if (state.mode === "pixel") return window.TropPixel.key(e);
     if (txt) { if (e.key.length === 1 && !e.ctrlKey && !e.metaKey) { e.preventDefault(); txt.el.focus(); document.execCommand("insertText", false, e.key); } return; }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z") { e.preventDefault(); e.shiftKey ? redo() : undo(); return; }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "y") { e.preventDefault(); redo(); return; }
@@ -182,8 +183,8 @@
   async function gallery() {
     let items = [];
     try { items = (await DB.all()).sort((a, b) => b.t - a.t); } catch { $("gallery").innerHTML = `<p class="tv-muted">Your browser blocks storage here (private mode?). Use Download PNG instead.</p>`; return; }
-    $("gcount").textContent = items.length ? `${items.length} drawing${items.length === 1 ? "" : "s"}` : "";
-    $("gallery").innerHTML = items.map((a) => `<div class="gi"><img src="${a.thumb}" alt="${esc(a.name)}" data-open="${a.id}"><div><span title="${esc(a.name)}">${esc(a.name)}</span><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-del="${a.id}" aria-label="Delete ${esc(a.name)}">✕</button></div></div>`).join("") || `<p class="tv-muted" style="margin:0;grid-column:1/-1">Saved drawings appear here.</p>`;
+    $("gcount").textContent = items.length ? `${items.length} picture${items.length === 1 ? "" : "s"}` : "";
+    $("gallery").innerHTML = items.map((a) => `<div class="gi"><img${a.kind === "pixel" ? ' class="pxi"' : ""} src="${a.thumb}" alt="${esc(a.name)}" data-open="${a.id}"><div><span title="${esc(a.name)}">${esc(a.name)}</span><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-del="${a.id}" aria-label="Delete ${esc(a.name)}">✕</button></div></div>`).join("") || `<p class="tv-muted" style="margin:0;grid-column:1/-1">Saved drawings and pixel art appear here.</p>`;
   }
   function thumb() { const c = document.createElement("canvas"); c.width = 320; c.height = 200; c.getContext("2d").drawImage(cv, 0, 0, 320, 200); return c.toDataURL("image/jpeg", 0.8); }
   async function saveArt() {
@@ -198,9 +199,10 @@
   function loadImage(src, then) { const img = new Image(); img.onload = () => { blank(); const s = Math.min(W / img.width, H / img.height); ctx.drawImage(img, (W - img.width * s) / 2, (H - img.height * s) / 2, img.width * s, img.height * s); undoStack = [snap()]; redoStack = []; ui(); then && then(); }; img.src = src; }
   $("gallery").addEventListener("click", async (e) => {
     const o = e.target.closest("[data-open]");
-    if (o) { if (dirty && !confirm("Open this drawing? Unsaved changes to the current one will be lost.")) return; const a = await DB.get(o.dataset.open); const url = URL.createObjectURL(a.blob); loadImage(url, () => { URL.revokeObjectURL(url); currentId = a.id; $("name").value = a.name; dirty = false; ui(); autosave(); window.scrollTo({ top: 0, behavior: "smooth" }); }); return; }
+    if (o) { const it = await DB.get(o.dataset.open); if (it && it.kind === "pixel") { if (window.TropPixel.open(it)) { setMode("pixel"); window.scrollTo({ top: 0, behavior: "smooth" }); } return; }
+      if (dirty && !confirm("Open this drawing? Unsaved changes to the current one will be lost.")) return; const a = it; setMode("draw"); const url = URL.createObjectURL(a.blob); loadImage(url, () => { URL.revokeObjectURL(url); currentId = a.id; $("name").value = a.name; dirty = false; ui(); autosave(); window.scrollTo({ top: 0, behavior: "smooth" }); }); return; }
     const d = e.target.closest("[data-del]");
-    if (d && confirm("Delete this drawing from the gallery?")) { await DB.del(d.dataset.del); if (currentId === d.dataset.del) currentId = null; gallery(); ui(); }
+    if (d && confirm("Delete this picture from the gallery?")) { await DB.del(d.dataset.del); if (currentId === d.dataset.del) currentId = null; window.TropPixel.deleted(d.dataset.del); gallery(); ui(); }
   });
   $("saveBtn").addEventListener("click", saveArt);
   $("png").addEventListener("click", () => { finishText(); cv.toBlob((b) => { const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = ($("name").value.trim() || "drawing").replace(/[^\w\- ]+/g, "") + ".png"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }); });
@@ -282,4 +284,16 @@
     if (b.dataset.lact === "next") { state.lesson = LESSONS[LESSONS.indexOf(cur) + 1].id; save(); learnUI(); $("learn").scrollIntoView({ behavior: "smooth", block: "start" }); }
   });
   learnUI();
+  /* ---------- drawing board or pixel art (TropDraw/#pixel opens pixel art) ---------- */
+  function setMode(m) {
+    state.mode = m === "pixel" ? "pixel" : "draw"; save(); const px = state.mode === "pixel"; if (px) finishText();
+    $("pixelMode").hidden = !px; $("drawMode").hidden = $("learn").hidden = px;
+    $("modes").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.mode === state.mode));
+    px ? window.TropPixel.show() : window.TropPixel.hide();
+  }
+  window.TropPixel.init({ DB, gallery, state, save });
+  $("modes").addEventListener("click", (e) => { const b = e.target.closest("[data-mode]"); if (b) { if (location.hash) history.replaceState(null, "", location.pathname + location.search); setMode(b.dataset.mode); } });
+  const hashMode = () => (location.hash === "#pixel" ? "pixel" : location.hash === "#draw" ? "draw" : "");
+  window.addEventListener("hashchange", () => { if (hashMode()) setMode(hashMode()); });
+  setMode(hashMode() || state.mode);
 })();
