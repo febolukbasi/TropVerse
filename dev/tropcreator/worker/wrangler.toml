@@ -1,0 +1,22 @@
+# Cloudflare Worker for TropCreator' AI ideas. Set up: ../README.md
+# The API key is NOT here. It is added in the Cloudflare dashboard as a Secret called ANTHROPIC_API_KEY.
+name = "tropcreator"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGIN = "https://febolukbasi.github.io"  # only this website may ask for ideas
+MODEL = "claude-haiku-5-5"
+PER_MINUTE = "5"      # per visitor
+PER_DAY = "30"        # per visitor
+DAILY_MAX = "200"     # everyone together
+
+# counts the requests, so the limits can't be beaten by many clicks at once
+[[durable_objects.bindings]]
+name = "LIMITER"
+class_name = "Limiter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Limiter"]

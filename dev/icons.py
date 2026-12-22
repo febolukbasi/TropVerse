@@ -58,6 +58,8 @@ GLYPHS = {
     "troppick": f'<rect x="3.5" y="3.5" width="17" height="17" rx="3.5"/><circle cx="8.3" cy="8.3" r="1.5" {F}/><circle cx="12" cy="12" r="1.5" {F}/><circle cx="15.7" cy="15.7" r="1.5" {F}/>',
     # dev tools: curly braces
     "tropdev": '<path d="M8.5 3.5H8A2.5 2.5 0 0 0 5.5 6v3.2c0 1-.8 2-2 2.8 1.2.8 2 1.8 2 2.8V18A2.5 2.5 0 0 0 8 20.5h.5"/><path d="M15.5 3.5h.5A2.5 2.5 0 0 1 18.5 6v3.2c0 1 .8 2 2 2.8-1.2.8-2 1.8-2 2.8V18a2.5 2.5 0 0 1-2.5 2.5h-.5"/>',
+    # video ideas: a light bulb with a play triangle
+    "tropcreator": f'<path d="M9 18h6"/><path d="M10 21.500h4"/><path d="M12 2.500a7 7 0 0 0-4 12.700c.700.500 1 1.200 1 2h6c0-.800.300-1.500 1-2a7 7 0 0 0-4-12.700z"/><path d="M10.500 7l4 2.800-4 2.800z" {F}/>',
     # music: two beamed notes
     "tropmusic": f'<path d="M9 18V5.5l11-2.2V16"/><path d="M9 9.2l11-2.2"/><ellipse cx="6.3" cy="18" rx="2.8" ry="2.3" {F}/><ellipse cx="17.3" cy="16" rx="2.8" ry="2.3" {F}/>',
     # benchmark: a lightning bolt

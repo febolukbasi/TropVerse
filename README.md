@@ -1,13 +1,13 @@
 # TropVerse
 
-Thirty-three free tools in one website and one GitHub repo. Every tool shares one look
+Thirty-four free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Category | Tools |
 |---|---|
 | Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
-| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic |
+| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic, **TropCreator** |
 | Organise | TropNotes, TropShop |
 | Money | TropMoney (Tally, Split, Save, Budget and the Margin Calculator) |
 | Health | TropGym (programs, food plans and a workout log) |
@@ -15,12 +15,14 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Design | TropPalette, TropValue, TropQR, TropCSS, TropDraw |
 | Files & text | TropFiles (images, file conversion and PDFs), TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
-| Play | **TropGames** (with daily challenges, Sudoku and Trivia), TropBench |
+| Play | TropGames (with daily challenges, Sudoku and Trivia), TropBench |
 
 On the home page you filter the grid by category, star ☆ favourites (they move to the
 front) and make your own collections with ＋.
 
 **Bold** = new.
+
+**TropCreator.** For YouTubers and streamers. Shuffle five video ideas, save and copy them. 224 are built in (`TropCreator/ideas.js`); the optional AI ideas need the Worker in `dev/tropcreator/`.
 
 ## Put it online (one repo)
 
