@@ -1204,7 +1204,7 @@ function loadPath(lang) {
   return pathLoads[lang] || (pathLoads[lang] = Promise.all([
     addAsset("link", { rel: "stylesheet", href: "css/path.css" }),
     window.acorn ? null : script("acorn.min"), lang === "py" ? script("py-engine") : null, window.TropPath && window.TropPath.view ? null : script("engine"),
-  ]).then(() => Promise.all(NEEDS[lang].flatMap(l => PATHS[l]).concat("guided", "finals", EXTRA[lang] || []).map(script))).catch(e => { delete pathLoads[lang]; throw e; }));
+  ]).then(() => Promise.all(NEEDS[lang].flatMap(l => PATHS[l]).concat("guided", "finals", "capstone", EXTRA[lang] || []).map(script))).catch(e => { delete pathLoads[lang]; throw e; }));
 }
 const pathApi = { runPy: (...a) => runPy(...a), LANGS, explain, explainBtn, explainNote, mapHtml: c => mapHtml(c), esc, hlCode, editorKeys, addXP, beep, confetti, checkAch, save, modal: (h, b) => modal(h, b), closeModal: () => closeModal(), state: () => S };
 function viewPathPage(lang, page, lab) {

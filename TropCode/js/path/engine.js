@@ -374,6 +374,11 @@ function viewPath(lang, app) {
     if (u.project) { const st = projState(projId(lang, u)); nodes.push({ type: "project", label: "Project: " + u.project.title, meta: st.done ? "built" : st.step ? `step ${st.step + 1} of ${u.project.steps.length}` : "", href: href(lang, "p" + u.n), done: !!st.done }); }
     return { title: u.title, sub: u.blurb, nodes };
   });
+  // the HTML and CSS paths both end in the portfolio website
+  if ((lang === "html" || lang === "css") && P.capstone) {
+    const p = P.capstone, st = projState(p.id);
+    chapters.push({ title: "Final project", sub: p.blurb, nodes: [{ type: "project", label: "Project: " + p.title, meta: st.done ? "built" : st.step ? `step ${st.step + 1} of ${p.steps.length}` : "", href: "#css-path/final", done: !!st.done }] });
+  }
   app.innerHTML = `<section class="band"><div class="wrap tp">
     <div class="gtop"><a href="#${lang}" class="btn sm ghost">← ${esc(A.LANGS[lang].name)}</a></div>
     <div class="sechead"><div><h2>${esc(A.LANGS[lang].name)} path</h2><p>${c.lessons} lessons and ${c.projects} real projects. ${done}/${c.lessons} lessons and ${pdone}/${c.projects} projects done.</p></div></div>
@@ -649,6 +654,7 @@ P.lab = (api, lang, sub, app) => {
 
 P.view = (api, lang, page, app) => {
   A = P.api = api; P.stop();
+  if (page === "final" && lang === "css" && P.capstone) return viewProject(lang, app, { id: P.capstone.id, lessons: [], project: P.capstone }, null, { href: href(lang), label: "Path", tag: "Final project" });
   const m = String(page || "").match(/^(?:u(\d+)l(\d+)|p(\d+))$/);
   if (m) {
     const u = units(lang).find(x => x.n === +(m[1] || m[3]));

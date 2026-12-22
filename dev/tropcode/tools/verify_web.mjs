@@ -37,19 +37,20 @@ const res = await page.evaluate(async ({ cases, lang, only }) => {
       const a = await run(x, c[0], x.checks); if (!a.ok) bad.push(`${id} alternative rejected: ${a.why}`);
       if ((await run(x, c[1], x.checks)).ok) bad.push(`${id} wrong answer accepted`);
     }));
-    const p = u.project;
-    if (p && (!only || only === "p" + u.n)) jobs.push(async () => {
+    if (u.project && (!only || only === "p" + u.n)) jobs.push(project(l, u.n, u.project));
+  }
+  if (P.capstone && (!lang || lang === "css") && (!only || only === "final")) jobs.push(project("css", "final", P.capstone));
+  function project(l, n, p) { return async () => {
       let now = p.carry ? P.carried(p.carry) : { html: p.html || "", css: p.css || "", js: p.start || "" };
       const done = [];
       for (const [k, s] of p.steps.entries()) {
         steps++;
-        const id = `${l}-p${u.n} step ${k + 1}`, item = f => ({ html: f.html, css: f.css, file: "js" });
+        const id = `${l}-p${n} step ${k + 1}`, item = f => ({ html: f.html, css: f.css, file: "js" });
         if ((await run(item(now), now.js, s.checks)).ok) bad.push(id + " passes before the step is done");
         now = Object.assign({}, now, s.files, s.sol == null ? {} : { js: s.sol }); done.push(...s.checks);
         const sol = await run(item(now), now.js, done); if (!sol.ok) bad.push(id + " solution fails: " + sol.why);
       }
-    });
-  }
+  }; }
   // a few at a time: each check has its own hidden frame
   let at = 0; await Promise.all([0, 1, 2, 3].map(async () => { while (at < jobs.length) await jobs[at++](); }));
   return { bad: bad.sort(), lessons, steps };
