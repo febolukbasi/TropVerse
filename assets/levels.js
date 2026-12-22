@@ -69,6 +69,11 @@
     const level = levelOf(xp), from = startOf(level), to = startOf(level + 1);
     return { xp, level, title: titleOf(level), from, to, left: to - xp, pct: Math.round(((xp - from) / (to - from)) * 100), today: all[TV.today()] || 0, streak: streaks(all), badges: got.length, of: BADGES.length, x };
   }
+  /* themes: what you get at which level (the lists are SKINS in tropverse.js) */
+  const GIFTS = Object.entries(TV.skins).flatMap(([kind, list]) => list.filter((g) => g.lv > 1).map((g) => ({ ...g, kind }))).sort((a, b) => a.lv - b.lv);
+  const giftsIn = (from, to) => GIFTS.filter((g) => g.lv > from && g.lv <= to);
+  const nextGift = (lv) => GIFTS.find((g) => g.lv > lv);
+  const WHAT = { color: "colours", logo: "logo animation", frame: "profile frame" };
   /* hand out new badges; returns the names */
   function check() {
     if (TV.isFrozen()) return [];
@@ -88,7 +93,7 @@
     const html = `<div class="tv-lv">${medal(s)}<div class="tv-lv__main"><div class="tv-lv__top"><b>Level ${s.level} · ${esc(s.title)}</b><span>${num(s.xp)} XP</span></div>
       <div class="tv-progress" style="--p:${s.pct}%" role="progressbar" aria-valuenow="${s.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Progress to level ${s.level + 1}"><i></i></div>
       <div class="tv-lv__sub">${num(s.left)} XP to level ${s.level + 1}${s.today ? ` · ${num(s.today)} today` : ""}${s.streak.now > 1 ? ` · ${s.streak.now} days in a row` : ""}</div></div>
-      <button type="button" class="tv-btn tv-btn--sm" data-tv-badges>Badges ${s.badges}/${s.of}</button></div>`;
+      <div class="tv-lv__btns"><button type="button" class="tv-btn tv-btn--sm" data-tv-themes>Themes</button><button type="button" class="tv-btn tv-btn--sm" data-tv-badges>Badges ${s.badges}/${s.of}</button></div></div>`;
     if (el.__tvLv !== html) { el.__tvLv = html; el.innerHTML = html; }
   }
   const spots = () => document.querySelectorAll("[data-tv-levels]");
@@ -112,7 +117,11 @@
     if (!d.open) d.showModal();
     d.scrollTop = 0;
   }
-  document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("[data-tv-badges]")) { e.preventDefault(); open(); } });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest) return;
+    if (e.target.closest("[data-tv-badges]")) { e.preventDefault(); open(); }
+    if (e.target.closest("[data-tv-themes]")) { e.preventDefault(); TV.openThemes(); }
+  });
 
   /* ---- telling you ---- */
   let pop = null, popSum = 0, popTimer = 0;
@@ -128,7 +137,10 @@
     render();
     if (silent) return;
     if (first) { if (names.length || lv > 1) TV.toast(`Levels are here: you start at level ${lv}${names.length ? ` with ${plural(names.length, "badge")}` : ""}.`, 5000); return; }
-    if (lv > seen) TV.toast(titleOf(lv) === titleOf(seen) ? `Level ${lv}!` : `Level ${lv}! New title: ${titleOf(lv)}.`, 4000);
+    if (lv > seen) {
+      const got = giftsIn(seen, lv), gift = !got.length ? "" : got.length > 2 ? ` You unlocked ${got.length} new themes.` : ` You unlocked ${got.map((g) => `${g.name} (${WHAT[g.kind]})`).join(" and ")}.`;
+      TV.toast(`Level ${lv}!${titleOf(lv) === titleOf(seen) ? "" : ` New title: ${titleOf(lv)}.`}${gift}`, gift ? 6000 : 4000);
+    }
     if (names.length) TV.toast(names.length > 2 ? `${names.length} new badges` : `New badge: ${names.join(" and ")}`, 4000);
   }
   let timer = 0;
@@ -140,6 +152,6 @@
   // the card also works in windows that are made later, such as the account window
   new MutationObserver((l) => { if (l.some((m) => [...m.addedNodes].some((n) => n.nodeType === 1 && (n.matches("[data-tv-levels]") || n.querySelector("[data-tv-levels]"))))) render(); }).observe(document.body, { childList: true, subtree: true });
 
-  window.TropLevels = { summary, check, open, render, badges: BADGES, levelOf, startOf };
+  window.TropLevels = { summary, nextGift, WHAT, check, open, render, badges: BADGES, levelOf, startOf };
   news(false);
 })();

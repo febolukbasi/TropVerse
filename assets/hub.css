@@ -208,6 +208,8 @@ mark.hub-hit {
 :root[data-theme="light"] .hub-hero .tv-accent {
   background-image: linear-gradient(90deg, #2c7a6b, #2f61b8 30%, #7b46b8 55%, #b8405a 78%, #b0601f);
 }
+/* a colour theme you unlocked */
+:root[data-tv-skin] .hub-hero { background: radial-gradient(900px 380px at 88% 10%, color-mix(in srgb, var(--sk-a) 15%, transparent), transparent 60%), radial-gradient(700px 320px at 10% 100%, color-mix(in srgb, var(--sk-b) 11%, transparent), transparent 60%); }
 
 /* favourites and collections */
 .hub-cell { position: relative; display: flex; min-width: 0; }

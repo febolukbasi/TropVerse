@@ -169,6 +169,103 @@
     } catch (e) {}
   }
 
+  /* ---- Unlockable themes: colours, logo animations and profile frames ---- */
+  // Picked in assets/themes.js, unlocked by level (assets/levels.js), kept in "tropverse.skin": { color, logo, frame, own }.
+  // The first one of each list is the house style. To add one: a line here, and for a logo or frame its drawing
+  // in logoMark() or FRAMES (moving parts are in tropverse.css).
+  // Colours: lv = the level it unlocks at, a = accent, b = second colour, h and c = hue and strength of the tint
+  // in the backgrounds. The brightness of every token stays the same as in tropverse.css, so text stays readable.
+  var KEY_SKIN = "tropverse.skin";
+  var SKINS = {
+    color: [
+      { id: "house", name: "House style", lv: 1 },
+      { id: "lagoon", name: "Lagoon", lv: 2, a: "#4fc3e8", b: "#4fe0b0", h: 225, c: 0.032 },
+      { id: "sunset", name: "Sunset", lv: 4, a: "#ff9166", b: "#ff6fa3", h: 12, c: 0.03 },
+      { id: "forest", name: "Forest", lv: 6, a: "#8fcf6a", b: "#e0c45c", h: 145, c: 0.028 },
+      { id: "blossom", name: "Blossom", lv: 8, a: "#ff9ec4", b: "#c9a2ff", h: 350, c: 0.034 },
+      { id: "midnight", name: "Midnight", lv: 10, a: "#aab8ff", b: "#7ee0ff", h: 270, c: 0.006, black: true },
+      { id: "nebula", name: "Nebula", lv: 13, a: "#b79bff", b: "#ff7ad1", h: 295, c: 0.05 },
+      { id: "ember", name: "Ember", lv: 16, a: "#ff7a63", b: "#ffc04d", h: 45, c: 0.024 },
+      { id: "aurora", name: "Aurora", lv: 20, a: "#5df0b5", b: "#a58bff", h: 185, c: 0.036 },
+      { id: "gold", name: "Gold rush", lv: 25, a: "#f2c84b", b: "#ff9d5c", h: 85, c: 0.03 },
+      { id: "supernova", name: "Supernova", lv: 35, a: "#ff8df0", b: "#6ff2ff", h: 325, c: 0.055 }
+    ],
+    logo: [
+      { id: "orbit", name: "Orbit", lv: 1 }, { id: "moons", name: "Two moons", lv: 3 }, { id: "pulse", name: "Heartbeat", lv: 5 },
+      { id: "bounce", name: "Bouncy", lv: 7 }, { id: "comet", name: "Comet", lv: 9 }, { id: "night", name: "Day and night", lv: 12 },
+      { id: "atom", name: "Atom", lv: 15 }, { id: "stars", name: "Starlight", lv: 18 }, { id: "nova", name: "Big bang", lv: 28 }
+    ],
+    frame: [
+      { id: "none", name: "No frame", lv: 1 }, { id: "ring", name: "Ring", lv: 2 }, { id: "stitch", name: "Stitches", lv: 5 },
+      { id: "petals", name: "Petals", lv: 8 }, { id: "duo", name: "Two-tone", lv: 11 }, { id: "laurel", name: "Laurel", lv: 14 },
+      { id: "moon", name: "Own moon", lv: 17 }, { id: "rainbow", name: "Rainbow", lv: 22 }, { id: "crown", name: "Crown", lv: 30 },
+      { id: "cosmic", name: "Cosmic", lv: 45 }
+    ]
+  };
+  function skinItem(kind, id) {
+    return SKINS[kind].filter(function (x) { return x.id === id; })[0] || SKINS[kind][0];
+  }
+  var trying = null; // a locked one you're trying out: shown, never saved
+  function getSkin() {
+    var s = trying || read(KEY_SKIN, null);
+    if (!isObj(s)) s = {};
+    return { color: skinItem("color", s.color).id, logo: skinItem("logo", s.logo).id, frame: skinItem("frame", s.frame).id, own: s.own === true };
+  }
+  // the backgrounds, lines and text of tropverse.css as [brightness dark, brightness light, how much tint]
+  var TOKENS = {
+    bg: [0.181, 0.968, 1], bar: [0.199, 0.983, 1], surface: [0.219, 1, 1], raised: [0.25, 0.978, 1], hover: [0.286, 0.945, 1.1],
+    line: [0.306, 0.919, 1.1], "line-strong": [0.352, 0.876, 1.1], "line-bold": [0.4, 0.792, 1.1],
+    text: [0.905, 0.232, 0.5], "text-2": [0.68, 0.488, 0.7], "text-3": [0.652, 0.533, 0.7]
+  };
+  function oklch(l, c, h) {
+    var a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
+    var L = Math.pow(l + 0.3963377774 * a + 0.2158037573 * b, 3), M = Math.pow(l - 0.1055613458 * a - 0.0638541728 * b, 3), S = Math.pow(l - 0.0894841775 * a - 1.291485548 * b, 3);
+    return "#" + [4.0767416621 * L - 3.3077115913 * M + 0.2309699292 * S, -1.2684380046 * L + 2.6097574011 * M - 0.3413193965 * S, -0.0041960863 * L - 0.7034186147 * M + 1.707614701 * S].map(function (v) {
+      v = Math.min(1, Math.max(0, v));
+      v = Math.round(255 * (v <= 0.0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - 0.055));
+      return (v < 16 ? "0" : "") + v.toString(16);
+    }).join("");
+  }
+  function skinTokens(id, theme) { // null for the house style
+    var s = skinItem("color", id), out = {};
+    if (!s.a) return null;
+    Object.keys(TOKENS).forEach(function (k) {
+      var t = TOKENS[k], dark = theme === "dark", l = dark ? t[0] : t[1];
+      if (dark && s.black && l < 0.5) l = k === "bg" ? 0 : 0.11 + (l - 0.199) * 1.4;
+      out["--tv-" + k] = oklch(l, s.c * t[2] * (dark ? 1 : k.indexOf("text") ? 0.42 : 0.9), s.h);
+    });
+    out["--sk-a"] = s.a; out["--sk-b"] = s.b;
+    return out;
+  }
+  function applySkin(theme) {
+    var s = getSkin(), t = skinTokens(s.color, theme), st = root.style;
+    Object.keys(TOKENS).map(function (k) { return "--tv-" + k; }).concat("--sk-a", "--sk-b").forEach(function (k) {
+      if (t) st.setProperty(k, t[k]); else st.removeProperty(k);
+    });
+    if (t) root.setAttribute("data-tv-skin", s.color); else root.removeAttribute("data-tv-skin");
+    var keep = !t || (s.own && siteId && siteId !== "trophub"), col = keep ? siteColor : t["--sk-a"];
+    root.classList.toggle("tv-skin-own", !!t && !!keep);
+    if (/^#[0-9a-f]{3,8}$/i.test(col)) st.setProperty("--tv-site", col); else st.removeProperty("--tv-site");
+    return t ? t["--tv-bg"] : theme === "dark" ? "#0e1215" : "#f2f5f4";
+  }
+  function skinChanged() {
+    applyTheme(getTheme());
+    try { window.dispatchEvent(new CustomEvent("tropverse:theme", { detail: getTheme() })); } catch (e) {}
+    try { document.dispatchEvent(new CustomEvent("tropverse:skin")); } catch (e) {}
+  }
+  function setSkin(patch) {
+    trying = null;
+    var s = getSkin();
+    ["color", "logo", "frame", "own"].forEach(function (k) { if (k in patch) s[k] = patch[k]; });
+    write(KEY_SKIN, s);
+    skinChanged();
+  }
+  function trySkin(patch) {
+    trying = null;
+    if (patch) { var s = getSkin(); Object.keys(patch).forEach(function (k) { s[k] = patch[k]; }); trying = s; }
+    skinChanged();
+  }
+
   /* ---- Theme ---------------------------------------------------------- */
   // Sites that used to switch with @media (prefers-color-scheme) follow the
   // shared theme instead: those media rules are rewritten to match it.
@@ -211,8 +308,9 @@
     root.setAttribute("data-theme", theme);
     root.style.colorScheme = theme;
     syncMediaRules(theme);
+    var bg = applySkin(theme);
     var metas = document.querySelectorAll('meta[name="theme-color"]');
-    for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", theme === "dark" ? "#0e1215" : "#f2f5f4");
+    for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", bg);
     applying = false;
   }
   function setTheme(theme) {
@@ -249,7 +347,9 @@
   } catch (e) {}
   window.addEventListener("storage", function (e) {
     if (e.key === KEY_THEME) applyTheme(getTheme());
+    if (e.key === KEY_SKIN) skinChanged();
   });
+  document.addEventListener("tropverse:synced", function () { if (!trying) skinChanged(); });
 
   /* ---- Activity ------------------------------------------------------- */
   function getActivity() {
@@ -374,13 +474,64 @@
   }
   /* The logo: a planet in the colour of the tool you're in, with a moon that passes in front of it and behind it.
      The moving parts are in tropverse.css (.tv-logo). */
-  var MOON = '<g class="tv-logo__x"><g class="tv-logo__y"><circle r="2.1" class="tv-logo__moon"/></g></g>';
-  var ICON_MARK = '<svg class="tv-logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs>' +
-    '<linearGradient id="tvLogoP" x1=".2" y1=".05" x2=".8" y2=".95"><stop offset="0" class="tv-logo__p1"/><stop offset=".5" class="tv-logo__p2"/><stop offset="1" class="tv-logo__p3"/></linearGradient>' +
-    '<linearGradient id="tvLogoR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="tv-logo__r1"/><stop offset="1" class="tv-logo__r2"/></linearGradient></defs>' +
-    '<g transform="translate(24 24)"><g class="tv-logo__tilt"><path d="M-19 0A19 6.4 0 0 1 19 0" stroke="url(#tvLogoR)" stroke-width="2.3" stroke-linecap="round" opacity=".5"/><g class="tv-logo__back">' + MOON + "</g></g>" +
-    '<circle r="11.4" fill="url(#tvLogoP)"/><ellipse cx="-3.9" cy="-5.4" rx="4.6" ry="2.7" fill="#fff" opacity=".28" transform="rotate(-32 -3.9 -5.4)"/>' +
-    '<g class="tv-logo__tilt"><path d="M19 0A19 6.4 0 0 1-19 0" stroke="url(#tvLogoR)" stroke-width="2.3" stroke-linecap="round"/><g class="tv-logo__front">' + MOON + "</g></g></g></svg>";
+  // which: an animation from SKINS.logo
+  var logoCount = 0;
+  function logoMark(which) {
+    var id = "tvLogo" + ++logoCount;
+    var moon = function (r, style) { return '<g class="tv-logo__x"' + (style ? ' style="' + style + '"' : "") + '><g class="tv-logo__y"><circle r="' + (r || 2.1) + '" class="tv-logo__moon"/></g></g>'; };
+    // one ring with its moons: the half behind the planet and the half in front of it
+    var ring = function (front, moons, cls) {
+      return '<g class="tv-logo__tilt' + (cls || "") + '"><path d="' + (front ? "M19 0A19 6.4 0 0 1-19 0" : "M-19 0A19 6.4 0 0 1 19 0") + '" stroke="url(#' + id + 'R)" stroke-width="2.3" stroke-linecap="round"' + (front ? "" : ' opacity=".5"') + "/>" +
+        moons.map(function (m) { return '<g class="tv-logo__' + (front ? "front" : "back") + '"' + (m[1] ? ' style="' + m[1] + '"' : "") + ">" + moon(m[0], m[1]) + "</g>"; }).join("") + "</g>";
+    };
+    var HALF = "--o:calc(var(--t) / -2);--f:-1", moons = [[2.1, ""]], under = "", over = "", rings = [""];
+    if (which === "moons") moons.push([1.5, HALF]);
+    if (which === "comet") for (var i = 1; i < 7; i++) moons.unshift([2.1 - i * 0.24, "--o:calc(var(--t) / -1 + " + (i * 0.075).toFixed(3) + "s)"]);
+    if (which === "atom") rings.push(" is-2");
+    if (which === "pulse") under = '<circle r="11.4" class="tv-logo__wave"/><circle r="11.4" class="tv-logo__wave is-2"/>';
+    if (which === "night") over = '<clipPath id="' + id + 'C"><circle r="11.4"/></clipPath><g clip-path="url(#' + id + 'C)"><circle r="13" class="tv-logo__night"/></g>';
+    if (which === "stars") over = [[-17, -15, 3.4], [16, -17, 2.6], [20, 9, 3], [-20, 12, 2.4], [2, 20, 2.8], [1, -21, 2]].map(function (p, n) {
+      return '<g transform="translate(' + p[0] + " " + p[1] + ") scale(" + p[2] + ')"><path class="tv-logo__star" style="animation-delay:' + -n * 0.55 + 's" d="M0-1.3Q.18-.18 1.3 0 .18.18 0 1.3-.18.18-1.3 0-.18-.18 0-1.3z"/></g>';
+    }).join("");
+    if (which === "nova") {
+      for (var a = 0; a < 12; a++) under += '<path d="M0-13.5V' + (a % 2 ? -18 : -22) + '" transform="rotate(' + a * 30 + ')"/>';
+      under = '<g class="tv-logo__rays">' + under + "</g>";
+    }
+    var draw = function (front) { return rings.map(function (c, n) { return ring(front, n ? [[1.8, HALF]] : moons, c); }).join(""); };
+    return '<svg class="tv-logo tv-logo--' + which + '" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs>' +
+      '<linearGradient id="' + id + 'P" x1=".2" y1=".05" x2=".8" y2=".95"><stop offset="0" class="tv-logo__p1"/><stop offset=".5" class="tv-logo__p2"/><stop offset="1" class="tv-logo__p3"/></linearGradient>' +
+      '<linearGradient id="' + id + 'R" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="tv-logo__r1"/><stop offset="1" class="tv-logo__r2"/></linearGradient></defs>' +
+      '<g transform="translate(24 24)"><g class="tv-logo__all">' + under + draw(false) +
+      '<g class="tv-logo__planet"><circle r="11.4" fill="url(#' + id + 'P)"/><ellipse cx="-3.9" cy="-5.4" rx="4.6" ry="2.7" fill="#fff" opacity=".28" transform="rotate(-32 -3.9 -5.4)"/></g>' +
+      (which === "night" ? over : "") + draw(true) + (which === "night" ? "" : over) + "</g></g></svg>";
+  }
+  /* Profile frames, drawn around a picture with radius 38 in the middle of a 100 by 100 square */
+  var FRAMES = (function () {
+    var around = function (n, f) { for (var i = 0, o = ""; i < n; i++) o += f((i * 360) / n, i); return o; };
+    var arc = function (from, to, r) {
+      var p = function (d) { return (r * Math.sin(d * Math.PI / 180)).toFixed(2) + " " + (-r * Math.cos(d * Math.PI / 180)).toFixed(2); };
+      return "M" + p(from) + "A" + r + " " + r + " 0 " + (to - from > 180 ? 1 : 0) + " 1 " + p(to);
+    };
+    var spin = function (inside, time) { return '<g class="tv-frame__spin" style="--t:' + time + 's">' + inside + "</g>"; };
+    var star = function (x, y, k, n) { return '<g transform="translate(' + x + " " + y + ") scale(" + k + ')"><path class="tv-logo__star" style="animation-delay:' + -n * 0.6 + 's" d="M0-1.3Q.18-.18 1.3 0 .18.18 0 1.3-.18.18-1.3 0-.18-.18 0-1.3z"/></g>'; };
+    var gold = "#e9b93c";
+    return {
+      ring: '<circle r="44" stroke="var(--tv-accent)" stroke-width="5"/>',
+      stitch: spin('<circle r="44" stroke="var(--tv-accent)" stroke-width="5" stroke-linecap="round" pathLength="120" stroke-dasharray="5 5"/>', 24),
+      petals: spin(around(10, function (d) { return '<path d="M-13-38Q-13-50 0-50T13-38A40 40 0 0 0-13-38z" fill="' + (d % 72 ? "#ff9ec4" : "#ffc2da") + '" transform="rotate(' + d + ')"/>'; }), 40),
+      duo: spin('<path d="' + arc(6, 174, 44) + '" stroke="#ff8a5c" stroke-width="6" stroke-linecap="round"/><path d="' + arc(186, 354, 44) + '" stroke="#2fc4a8" stroke-width="6" stroke-linecap="round"/>', 9),
+      laurel: '<path d="' + arc(198, 330, 43) + '" stroke="#4f9a4a" stroke-width="1.8"/><path d="' + arc(30, 162, 43) + '" stroke="#4f9a4a" stroke-width="1.8"/>' +
+        [1, -1].map(function (m) { return '<g transform="scale(' + m + ' 1)">' + [34, 54, 74, 94, 114, 134, 154].map(function (d, i) { return '<g transform="rotate(' + d + ') translate(0 -44)"><path d="M4 2Q-6 6-10-1-2-7 4 2z" fill="' + (i % 2 ? "#63b45b" : "#86cf6e") + '"/><path d="M4-2Q-3-10-8-6-6 0 4-2z" fill="#4f9a4a"/></g>'; }).join("") + "</g>"; }).join(""),
+      moon: '<circle r="44" stroke="var(--tv-line-bold)" stroke-width="2"/>' + spin('<circle cy="-44" r="6" fill="var(--tv-accent)"/><circle cx="-1.8" cy="-45.6" r="1.7" fill="#fff" opacity=".55"/>', 7),
+      rainbow: spin(around(24, function (d) { return '<path d="' + arc(d - 0.5, d + 15.5, 44) + '" stroke="hsl(' + d + ' 85% 62%)" stroke-width="6"/>'; }), 10),
+      crown: '<circle r="43" stroke="' + gold + '" stroke-width="4.5"/><path d="M-19-37L-22-57-10-48 0-61 10-48 22-57 19-37Q0-44-19-37z" fill="' + gold + '" stroke="#a87812" stroke-width="1.6" stroke-linejoin="round"/><circle cy="-47" r="2.6" fill="#d9486a"/><circle cx="-12" cy="-44.5" r="1.9" fill="#4aa8e0"/><circle cx="12" cy="-44.5" r="1.9" fill="#4aa8e0"/>',
+      cosmic: spin(around(24, function (d) { var k = Math.abs(d - 180) / 180; return '<path d="' + arc(d - 0.5, d + 15.5, 43.5) + '" stroke="hsl(' + (190 + 130 * k) + ' 90% 64%)" stroke-width="7"/>'; }), 14) +
+        spin('<circle cy="-44" r="6.5" fill="#ff8a5c"/><ellipse cy="-44" rx="10" ry="2.8" stroke="#ffd9a8" stroke-width="1.6" transform="rotate(-20 0 -44)"/><circle cy="45" r="4.2" fill="#8ff0dc"/>', 11) + star(-37, -33, 7, 0) + star(40, 27, 6, 1) + star(-28, 40, 5, 2) + star(33, -37, 5, 3)
+    };
+  })();
+  function frameArt(id) {
+    return FRAMES[id] ? '<svg class="tv-frame" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g transform="translate(50 50)">' + FRAMES[id] + "</g></svg>" : "";
+  }
   var ICON_GRID =
     '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="2" y="2" width="5" height="5" rx="1.4"/><rect x="9" y="2" width="5" height="5" rx="1.4"/><rect x="2" y="9" width="5" height="5" rx="1.4"/><rect x="9" y="9" width="5" height="5" rx="1.4"/></svg>';
   var ICON_SUN =
@@ -429,7 +580,7 @@
       ICON_GRID + '<span class="tv-bar__label">Tools</span></button>' +
       (mine && mine.id !== "trophub" ? '<a class="tv-bar__site" href="' + siteUrl(mine) + '">' + esc(mine.name) + "</a>" : "") +
       "</div>" +
-      '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' + ICON_MARK + '<span class="tv-bar__word">TropVerse</span></a>' +
+      '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' + logoMark(getSkin().logo) + '<span class="tv-bar__word">TropVerse</span></a>' +
       '<div class="tv-bar__side tv-bar__side--end">' +
       '<button class="tv-bar__btn tv-bar__btn--icon" type="button" data-tv="theme" aria-label="Switch light or dark theme" title="Light or dark">' +
       ICON_SUN + ICON_MOON + "</button>" +
@@ -530,6 +681,11 @@
     bar.querySelector('[data-tv="theme"]').addEventListener("click", toggleTheme);
     bar.querySelector('[data-tv="account"]').addEventListener("click", function () { openAccount(); });
     showMe(bar);
+    document.addEventListener("tropverse:skin", function () {
+      var l = bar.querySelector(".tv-bar__home .tv-logo"), now = getSkin().logo;
+      if (l && !l.classList.contains("tv-logo--" + now)) l.outerHTML = logoMark(now);
+      showMe(bar);
+    });
     ["tropverse:sync", "tropverse:synced", "tropverse:profile"].forEach(function (t) { document.addEventListener(t, function () { showMe(bar); }); });
     window.addEventListener("storage", function (e) { if (e.key === KEY_PROFILE || e.key === "tropverse.auth") showMe(bar); });
     window.addEventListener("pageshow", function (e) { if (e.persisted) showMe(bar); });
@@ -563,10 +719,11 @@
       photo: typeof p.photo === "string" && p.photo.length < 200000 && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(p.photo) ? p.photo : ""
     };
   }
-  function avatar() {
+  function avatar(withFrame) { // withFrame: another frame than the one you picked
+    var frame = frameArt(withFrame || getSkin().frame);
     var p = getProfile(), letter = Array.from(p.name || p.email || "?")[0].toUpperCase();
     var inside = p.look === "photo" && p.photo ? '<img src="' + p.photo + '" alt="">' : p.look === "emoji" && p.emoji ? "<i>" + esc(p.emoji) + "</i>" : "<b>" + esc(letter) + "</b>";
-    return '<span class="tv-avatar" style="--c:' + p.color + '" aria-hidden="true">' + inside + "</span>";
+    return '<span class="tv-avatar' + (frame ? " has-frame" : "") + '" style="--c:' + p.color + '" aria-hidden="true">' + inside + frame + "</span>";
   }
   function showMe(bar) {
     var b = bar.querySelector('[data-tv="account"]'), on = signedIn(), p = getProfile();
@@ -584,6 +741,10 @@
       sc.onload = function () { ready() ? ok() : no(); }; sc.onerror = function () { sc.remove(); no(); };
       document.head.appendChild(sc);
     });
+  }
+  function openThemes() {
+    return loadScript("themes.js", function () { return !!window.TropThemes; })
+      .then(function () { window.TropThemes.open(); }, function () { toast("Couldn't open the themes. Check your connection and try again."); });
   }
   function openAccount(view) {
     return loadScript("cloud.js", function () { return !!window.TropCloud; })
@@ -919,6 +1080,13 @@
     profile: getProfile,
     avatar: avatar,
     openAccount: openAccount,
+    openThemes: openThemes,
+    skins: SKINS,
+    getSkin: getSkin,
+    setSkin: setSkin,
+    trySkin: trySkin,
+    skinTokens: skinTokens,
+    logoMark: logoMark,
     updateBar: updateBar,
     base: base,
     sendMenu: sendMenu,

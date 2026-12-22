@@ -149,6 +149,7 @@
         <h3>Colour</h3>
         <div class="a-sw" role="group" aria-label="Colour">${COLORS.map(([c, n]) => `<button type="button" data-color="${c}" style="--c:${c}" aria-label="${n}" title="${n}"></button>`).join("")}</div>
       </div>
+      <div class="a-sec"><h3>Themes</h3><p>Colours, logo animations and frames for your picture. You unlock more as you level up.</p><div class="a-row"><button type="button" class="a-b" data-do="themes">Choose a theme</button></div></div>
       <div class="a-sec"><h3>Sync</h3><p id="tvAccSync" role="status"></p><div class="a-row"><button type="button" class="a-b" data-do="sync">Sync now</button><a class="a-b" href="${TV.base}#backup" data-do="backup">Back up my data</a></div>
         <p>Not synced: TropPass, TropQR, TropDev, TropText, drawings and closet photos.</p></div>
       <div class="a-sec"><h3>Account</h3>
@@ -211,6 +212,7 @@
     use: () => { const url = $("canvas").toDataURL("image/jpeg", 0.86); crop = null; change({ look: "photo", photo: url, emoji: "" }); drawIn(); },
     back: () => { crop = null; drawIn(); },
     sync: () => C.sync(),
+    themes: () => { TV.openThemes(); },
     backup: () => box.close(),
     out: () => { $("[data-out]").innerHTML = '<p>Your data stays on this device and in your account.</p><button type="button" class="a-b a-b--red" data-do="really">Sign out</button><button type="button" class="a-b" data-do="stay">Stay signed in</button>'; $('[data-do="really"]').focus(); },
     stay: () => drawIn(),
@@ -246,6 +248,7 @@
   box.addEventListener("close", () => { crop = null; box.innerHTML = ""; if (timer) { clearTimeout(timer); timer = 0; C.sync(); } }); // passwords don't stay in the page
   ["keydown", "keyup", "keypress", "paste", "drop"].forEach((t) => box.addEventListener(t, (e) => e.stopPropagation())); // a tool's shortcuts stay quiet while you type here
 
+  document.addEventListener("tropverse:skin", () => { const a = $(".a-who .tv-avatar"); if (a) a.outerHTML = TV.avatar(); });
   let was = !!C.user();
   document.addEventListener("tropverse:sync", () => {
     const now = !!C.user();

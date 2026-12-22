@@ -1134,6 +1134,9 @@
   transition: transform 0.35s var(--tv-ease);
 }
 [data-tv-site="trophub"] .tv-logo { --p: #ff8a5c; }
+:root[data-tv-skin] .tv-logo { --p: var(--sk-a); --r1: var(--sk-b); --r2: var(--sk-a); }
+:root[data-tv-skin].tv-skin-own .tv-logo { --p: var(--tv-site); }
+:root[data-theme="light"][data-tv-skin] .tv-logo { --r1: color-mix(in oklab, var(--sk-b) 65%, #000); --r2: color-mix(in oklab, var(--sk-a) 65%, #000); --moon: var(--tv-text); }
 :root[data-theme="light"] .tv-logo { --r1: #12a58a; --r2: #3f63d8; --moon: #14201c; }
 .tv-bar.is-scrolled .tv-logo { transform: scale(0.84); }
 .tv-bar .tv-bar__home:hover .tv-logo { transform: scale(1.1); }
@@ -1147,14 +1150,40 @@
 .tv-logo__tilt { transform: rotate(var(--tv-tilt, -22deg)); transition: transform 0.3s ease-out; }
 /* x and y each swing on their own, a quarter turn apart: together that's an ellipse */
 .tv-logo { --t: 9s; }
-.tv-logo__x { transform: translateX(13px); animation: tv-orbit-x calc(var(--t) / 2) cubic-bezier(0.37, 0, 0.63, 1) infinite alternate; }
-.tv-logo__y { transform: translateY(4.7px); animation: tv-orbit-y calc(var(--t) / 2) cubic-bezier(0.37, 0, 0.63, 1) calc(var(--t) / -4) infinite alternate; }
-.tv-logo__back { opacity: 0; animation: tv-orbit-back var(--t) step-end infinite; }
-.tv-logo__front { animation: tv-orbit-front var(--t) step-end infinite; }
+/* --o shifts a moon along its ring, --f: -1 puts it on the other side when nothing moves */
+.tv-logo__x { transform: translateX(calc(13px * var(--f, 1))); animation: tv-orbit-x calc(var(--t) / 2) cubic-bezier(0.37, 0, 0.63, 1) var(--o, 0s) infinite alternate; }
+.tv-logo__y { transform: translateY(calc(4.7px * var(--f, 1))); animation: tv-orbit-y calc(var(--t) / 2) cubic-bezier(0.37, 0, 0.63, 1) calc(var(--t) / -4 + var(--o, 0s)) infinite alternate; }
+.tv-logo__back { opacity: 0; animation: tv-orbit-back var(--t) step-end var(--o, 0s) infinite; }
+.tv-logo__front { animation: tv-orbit-front var(--t) step-end var(--o, 0s) infinite; }
 @keyframes tv-orbit-x { from { transform: translateX(19px); } to { transform: translateX(-19px); } }
 @keyframes tv-orbit-y { from { transform: translateY(-6.4px); } to { transform: translateY(6.4px); } }
 @keyframes tv-orbit-front { 0% { opacity: 1; } 50% { opacity: 0; } }
 @keyframes tv-orbit-back { 0% { opacity: 0; } 50% { opacity: 1; } }
+/* the logo animations you unlock (drawn by logoMark in tropverse.js) */
+.tv-logo--comet { --t: 3.6s; }
+.tv-logo--atom { --t: 5s; }
+.tv-logo__tilt.is-2 { transform: rotate(calc(var(--tv-tilt, -22deg) + 76deg)); }
+.tv-logo--pulse .tv-logo__planet { animation: tv-beat 2.4s ease-in-out infinite; }
+.tv-logo__wave { fill: none; stroke: var(--p); stroke-width: 1.2; opacity: 0; animation: tv-wave 2.4s ease-out 0.12s infinite; }
+.tv-logo__wave.is-2 { animation-delay: 0.42s; }
+.tv-logo--bounce .tv-logo__all { animation: tv-hop 2.8s infinite; }
+.tv-logo__night { fill: #070b18; opacity: 0.74; transform: translateX(15px); animation: tv-night 10s linear infinite; }
+.tv-logo__star { fill: #f5c542; animation: tv-twinkle 3.3s ease-in-out infinite; }
+.tv-logo__rays { stroke: var(--r1); stroke-width: 1.8; stroke-linecap: round; animation: tv-spin 16s linear infinite; }
+.tv-logo__rays path:nth-child(even) { stroke: var(--p); }
+.tv-logo--nova .tv-logo__planet { animation: tv-beat 3.6s ease-in-out infinite; }
+@keyframes tv-spin { to { transform: rotate(360deg); } }
+@keyframes tv-beat { 0%, 40%, 100% { transform: none; } 10% { transform: scale(1.13); } 20% { transform: scale(0.98); } 29% { transform: scale(1.08); } }
+@keyframes tv-wave { 0% { opacity: 0.8; transform: none; } 70%, 100% { opacity: 0; transform: scale(2); } }
+@keyframes tv-hop {
+  0%, 46%, 100% { transform: none; animation-timing-function: ease-in-out; }
+  54% { transform: translateY(2.4px) scale(1.1, 0.86); animation-timing-function: cubic-bezier(0.2, 0.7, 0.4, 1); }
+  68% { transform: translateY(-7px) scale(0.95, 1.06); animation-timing-function: cubic-bezier(0.6, 0, 0.8, 0.4); }
+  80% { transform: translateY(2px) scale(1.09, 0.88); animation-timing-function: ease-out; }
+  88% { transform: translateY(-1.6px); }
+}
+@keyframes tv-night { from { transform: translateX(-26px); } to { transform: translateX(26px); } }
+@keyframes tv-twinkle { 0%, 100% { opacity: 1; transform: none; } 50% { opacity: 0.25; transform: scale(0.55) rotate(45deg); } }
 
 /* you */
 .tv-avatar {
@@ -1174,6 +1203,13 @@
 .tv-avatar b { font-weight: 800; }
 .tv-avatar i { font-style: normal; font-size: 1.2em; }
 .tv-avatar img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; border-radius: 0; }
+/* a profile frame sits around the picture and sticks out a little */
+.tv-avatar.has-frame { position: relative; overflow: visible; }
+.tv-avatar.has-frame img { border-radius: 50%; }
+.tv-frame { position: absolute; left: -15.8%; top: -15.8%; width: 131.6%; height: 131.6%; max-width: none; overflow: visible; pointer-events: none; }
+.tv-frame__spin { animation: tv-spin var(--t) linear infinite; }
+.tv-bar .tv-avatar.has-frame { width: 30px; height: 30px; font-size: 13.5px; }
+.tv-bar .tv-bar__me.is-in:has(.has-frame):not(:hover) { box-shadow: none; }
 .tv-bar .tv-bar__me {
   position: relative;
   flex: none;
@@ -1562,3 +1598,4 @@ button.tv-do__row:hover, button.tv-do__row:focus-visible { background: var(--tv-
 .tv-lv-dialog .tv-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .tv-lv-dialog .tv-kpi { padding: 10px 12px; }
 .tv-lv-dialog .tv-kpi b { font-size: 19px; }
+.tv-lv__btns { display: flex; gap: 8px; flex-wrap: wrap; }
