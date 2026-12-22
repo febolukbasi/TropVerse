@@ -22,3 +22,16 @@
 .m-total { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; border-color: var(--tv-accent); }
 .m-total span { font-size: 18px; font-weight: 700; }
 .m-total b { font-size: clamp(28px, 8vw, 40px); font-weight: 800; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.m-dup { margin-top: 4px; min-height: 32px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--tv-text-3); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
+.m-dup:hover { background: var(--tv-hover); color: var(--tv-text); }
+.m-sum { margin-top: 6px; font-size: 12px; font-weight: 600; color: var(--tv-text-3); overflow-wrap: anywhere; }
+.m-sum b { color: var(--tv-text); font-variant-numeric: tabular-nums; }
+.m-over { margin-top: 16px; }
+.m-over h2 { margin: 0 0 10px; font-size: 18px; font-weight: 800; }
+.m-over p { margin: 12px 0 0; }
+.m-list { width: 100%; border-collapse: collapse; font-size: 13px; }
+.m-list th, .m-list td { padding: 8px 6px; border-bottom: 1px solid var(--tv-line); text-align: right; white-space: nowrap; }
+.m-list th:first-child { text-align: left; max-width: 110px; overflow: hidden; text-overflow: ellipsis; }
+.m-list thead th { white-space: normal; vertical-align: bottom; color: var(--tv-text-3); font-size: 12px; }
+.m-list tbody tr:last-child > * { border-bottom: 0; }
+.neg, .m-table .out td.neg { color: var(--tv-danger); }

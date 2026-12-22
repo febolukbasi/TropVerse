@@ -32,16 +32,26 @@
 
     <section class="tv-card tv-card--pad">
       <ul class="m-help tv-small">
-        <li><b>Units</b>: how many units one item of this category has.</li>
-        <li><b>Multiplier %</b>: 100 counts it once, 150 counts it one and a half times.</li>
+        <li><b>Units</b>: how many units one item of this category has. It is 1 unless you change it.</li>
+        <li><b>Multiplier %</b>: 100 counts it once, 150 counts it one and a half times. It is 100 unless you change it.</li>
         <li><b>Quantity</b>: how many of that category in that period.</li>
-        <li><b>Extra</b> is added and <b>Deduction %</b> is then taken off, per period.</li>
+        <li><b>Extra</b> is added, then <b>Deduction %</b> and then <b>Deduction (€)</b> are taken off, per period.</li>
       </ul>
       <div class="m-scroll"><table class="m-table" id="grid"></table></div>
       <div class="tv-row m-actions">
         <button class="tv-btn" type="button" id="addCat">+ Category</button>
         <button class="tv-btn" type="button" id="addPer">+ Period</button>
         <button class="tv-btn tv-btn--ghost" type="button" id="reset">Reset</button>
+      </div>
+    </section>
+
+    <section class="tv-card tv-card--pad m-over">
+      <h2>Overview</h2>
+      <div class="m-scroll"><table class="m-list num" id="over"></table></div>
+      <p>Average margin per period <b class="num" id="average"></b></p>
+      <div class="tv-row m-actions">
+        <button class="tv-btn" type="button" id="copy">Copy overview</button>
+        <button class="tv-btn" type="button" id="csv">Download CSV</button>
       </div>
     </section>
 
