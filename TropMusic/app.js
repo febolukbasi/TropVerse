@@ -1,4 +1,4 @@
-/* TropMusic — Piano, metronome, tuner and ear training. Data stays in this browser (localStorage "tropmusic.v1"). */
+/* TropMusic — Piano, beat maker, metronome, tuner and ear training. Data stays in this browser (localStorage "tropmusic.v1"). */
 (() => {
   "use strict";
   const TV = window.TropVerse;
@@ -14,7 +14,7 @@
   state = { tab: "piano", root: 0, kind: "Major scale", oct: 4, sound: "piano", labels: true, bpm: 100, sig: 4, sub: 1, snd: "click", vol: 80, acc: [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], inst: "guitar", a4: 440, eMode: "int", eLevel: 1, eHarm: false, eStats: {}, ...state };
   const save = () => TV.save(KEY, state);
   let actx = null;
-  const ac = () => { if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)(); if (actx.state === "suspended") actx.resume(); return actx; };
+  const ac = () => { if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)(); if (actx.state !== "running") actx.resume(); return actx; };
   const NAMES = ["C", "C♯", "D", "D♯", "E", "F", "F♯", "G", "G♯", "A", "A♯", "B"];
   const FLATS = { "C♯": "D♭", "D♯": "E♭", "F♯": "G♭", "G♯": "A♭", "A♯": "B♭" };
   const freq = (midi) => (state.a4 || 440) * Math.pow(2, (midi - 69) / 12);
@@ -193,7 +193,9 @@
   $("vol").addEventListener("input", () => { state.vol = +$("vol").value; save(); });
   /* ---------- keyboard (depends on the open tab) ---------- */
   document.addEventListener("keydown", (e) => {
-    if (e.target.closest("input,select,textarea") || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (e.target.closest("input,select,textarea")) return;
+    if (state.tab === "beats") return window.TropBeats.key(e);
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
     const k = e.key.toLowerCase();
     if (state.tab === "piano") {
       if (e.repeat) return;
@@ -354,10 +356,11 @@
         <div><span class="tv-small">Key</span><b class="big">${keyName(k)}</b><span class="tv-small">Camelot ${CAMELOT[k.mode][k.r]} · same notes as ${rel}</span></div>
         <div><span class="tv-small">Confidence</span><b class="big">${r.conf > 0.08 ? "High" : r.conf > 0.03 ? "Medium" : "Low"}</b><span class="tv-small">runner-up: ${keyName(r.keys[1])}</span></div>
         <div><span class="tv-small">Length · loudness</span><b class="big">${mm}:${String(ss).padStart(2, "0")}</b><span class="tv-small">peak ${r.peakDb.toFixed(1)} dBFS · RMS ${r.rmsDb.toFixed(1)} dBFS</span></div></div>
-        <div class="ctl" style="margin-top:12px"><button class="tv-btn tv-btn--primary" type="button" id="aMet">🥁 Metronome at ${r.bpm} BPM</button><button class="tv-btn" type="button" id="aScale">🎹 Show ${keyName(k)} on the piano</button><button class="tv-btn" type="button" id="aDrone">▶ Check with a drone</button></div>
+        <div class="ctl" style="margin-top:12px"><button class="tv-btn tv-btn--primary" type="button" id="aMet">🥁 Metronome at ${r.bpm} BPM</button><button class="tv-btn" type="button" id="aBeat">🥁 Make a beat that fits</button><button class="tv-btn" type="button" id="aScale">🎹 Show ${keyName(k)} on the piano</button><button class="tv-btn" type="button" id="aDrone">▶ Check with a drone</button></div>
         <audio controls src="${URL.createObjectURL(file)}" style="width:100%;margin-top:10px"></audio>
         <p class="tv-small">Detection is automatic and usually right, but songs that change key or tempo, or have no clear beat, can fool it. Trust your ears: play the drone along with the song.</p>`;
       $("aMet").onclick = () => { setBpm(r.bpm); save(); tab("met"); };
+      $("aBeat").onclick = () => { window.TropBeats.setTempo(r.bpm); window.TropBeats.setKey(k.r, k.mode !== "maj"); tab("beats"); TV.toast(`Beats set to ${r.bpm} BPM in ${keyName(k)}`); };
       $("aScale").onclick = () => { state.root = k.r; state.kind = k.mode === "maj" ? "Major scale" : "Natural minor scale"; $("root").value = state.root; $("kind").value = state.kind; save(); tab("piano"); highlight(); };
       $("aDrone").onclick = () => { $("dKey").value = k.r; $("dMode").value = k.mode; drone(true); };
       TV.log("tropmusic", "Analysed a song", `${r.bpm} BPM · ${keyName(k)}`);
@@ -390,14 +393,20 @@
   function tab(t) {
     state.tab = t; save();
     $("tabs").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.v === t));
-    ["piano", "met", "tun", "ear", "ana"].forEach((k) => ($(k + "-tab").hidden = k !== t)); if (t !== "ana" && typeof drone === "function" && droneV) drone(false);
+    ["piano", "beats", "met", "tun", "ear", "ana"].forEach((k) => ($(k + "-tab").hidden = k !== t)); if (t !== "ana" && typeof drone === "function" && droneV) drone(false);
     if (t !== "tun" && stream) micStop();
+    if (t === "beats" && playing) stop();
+    window.TropBeats.leave(t === "beats" ? "piano" : t);
     Object.keys(active).forEach((i) => note(+i, false));
   }
-  $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) tab(b.dataset.v); });
+  $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) { if (location.hash) history.replaceState(null, "", location.pathname + location.search); tab(b.dataset.v); } });
   $("root").value = state.root; $("kind").value = state.kind; $("oct").value = state.oct; $("sound").value = state.sound; $("labels").checked = state.labels;
   $("sig").value = state.sig; $("sub").value = state.sub; $("snd").value = state.snd; $("vol").value = state.vol; $("inst").value = state.inst; $("a4").value = state.a4;
   window.TropMusic = { KINDS, chordOf, PROGS, detect, setBpm, pool, cur: () => cur, analyse };
   draw(); recUI(); setBpm(state.bpm); drawProg(); drawBeats(); drawStrings(); drawEar();
-  tab(["piano", "met", "tun", "ear", "ana"].includes(state.tab) ? state.tab : "piano");
+  // a link can open a tab directly: TropMusic/#beats
+  const TABS = ["piano", "beats", "met", "tun", "ear", "ana"], fromHash = () => TABS.find((t) => location.hash === "#" + t);
+  const shared = window.TropBeats.init({ ac, state, save, open: tab });
+  tab(shared ? "beats" : fromHash() || (TABS.includes(state.tab) ? state.tab : "piano"));
+  window.addEventListener("hashchange", () => { const t = fromHash(); if (t) tab(t); });
 })();
