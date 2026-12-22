@@ -256,4 +256,13 @@
   });
 
   render();
+  // sent from the hub box, the Ctrl K panel or the Claude chat
+  TV.receive("troppack", (m) => {
+    const x = m.data; if (m.kind !== "pack" || !x || !x.items) return false;
+    const l = current() || state.lists[state.lists.length - 1]; if (!l) return { ok: false, info: "Make a packing list in TropPack first." };
+    const have = new Set(l.items.map((i) => i.name.toLowerCase())), add = x.items.filter((n) => !have.has(n.toLowerCase()));
+    add.forEach((name) => l.items.push({ id: uid(), cat: "Extras", name, qty: 1, done: false }));
+    if (!add.length) return { ok: false, info: `Already on “${l.name}”.` };
+    state.active = l.id; save(); render(); return `${add.join(", ")} on “${l.name}”`;
+  });
 })();

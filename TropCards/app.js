@@ -219,6 +219,12 @@
   window.addEventListener("hashchange", render);
   // notes, lists and text sent from other tools become a new deck
   TV.receive("tropcards", (m) => {
+    if (m.kind === "cards" && m.data) { // ready-made cards; the same title adds to that deck
+      const name = String(m.data.title || "New cards").slice(0, 60), have = state.decks.find((x) => x.name.toLowerCase() === name.toLowerCase());
+      const deck = have || createDeck(name, "📥"), n = addCards(deck, m.data.cards); save();
+      if (window.top === window.self) setTimeout(() => go("#/deck/" + deck.id), 0);
+      return n ? `${n} card${n === 1 ? "" : "s"} in “${name}”` : { ok: false, info: `“${name}” already has ${m.data.cards.length === 1 ? "that card" : "those cards"}.` };
+    }
     const text = m.text || (m.items || []).join("\n");
     if (!text) return false;
     const res = parse(text.replace(/^#.*$/gm, "").replace(/^\s*[-*+]\s*(\[[ x]\]\s*)?/gm, ""), "auto", "frb", false);

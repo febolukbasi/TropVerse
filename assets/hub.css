@@ -244,3 +244,6 @@ mark.hub-hit {
 .hub-tile small { font-size: 12.5px; color: var(--tv-text-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 .hub-tile__dot .tv-glyph { width: 66%; height: 66%; }
+
+.hub-do { max-width: 640px; margin: 8px 0 0; }
+.hub-ask { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }

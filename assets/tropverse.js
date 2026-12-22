@@ -140,6 +140,7 @@
   }
   function saveCollections(list) { write(KEY_COLS, list); }
   function write(key, value) {
+    if (frozen) return;
     try {
       localStorage.setItem(key, JSON.stringify(value));
     } catch (e) {}
@@ -364,7 +365,8 @@
       ICON_SUN + ICON_MOON + "</button>" +
       "</div>" +
       '<div class="tv-switcher" id="tv-switcher" role="dialog" aria-label="All TropVerse sites" hidden>' +
-      '<input class="tv-switcher__search" type="search" placeholder="Search ' + (SITES.length - 1) + ' sites…" aria-label="Search sites" autocomplete="off">' +
+      '<input class="tv-switcher__search" type="search" placeholder="Search, or type anything: 2 eggs, €12 lunch…" aria-label="Search sites or add something" autocomplete="off">' +
+      '<div class="tv-do" hidden></div>' +
       '<nav class="tv-switcher__grid">' + items + '<p class="tv-switcher__none" hidden>No site matches.</p></nav>' +
       '<div class="tv-switcher__stuff" hidden></div>' +
       '<div class="tv-switcher__foot"><span><span class="tv-kbd">Ctrl</span> <span class="tv-kbd">K</span> opens this anywhere</span><a href="' + siteUrl(hub) + '">TropVerse home →</a></div>' +
@@ -391,7 +393,7 @@
         var site = find(r.site);
         return '<a class="tv-switcher__hit" href="' + (site ? siteUrl(site) : "#") + (r.hash || "") + '"><span class="tv-switcher__dot" style="background:' + (site ? site.color : "#888") + '">' + (site ? glyph(site) : "") + '</span><span class="tv-switcher__hittext"><b>' + esc(r.title) + "</b><small>" + esc((site ? site.name : "") + (r.sub ? " · " + r.sub : "")) + "</small></span></a>";
       }).join("") : "";
-      none.hidden = shown > 0 || found.length > 0;
+      none.hidden = shown > 0 || found.length > 0 || q.length > 2;
     }
     function open(v) {
       sw.hidden = !v;
@@ -403,6 +405,15 @@
       }
     }
     search.addEventListener("input", filter);
+    // "2 eggs", "€12 lunch", "buy milk": quick add from any page (assets/connect.js, loaded when first needed)
+    var doBox = bar.querySelector(".tv-do"), quick = null;
+    function loadQuick() {
+      if (quick || !base) return; quick = {};
+      var sc = document.createElement("script"); sc.src = base + "assets/connect.js";
+      sc.onload = function () { if (window.TropConnect) quick = window.TropConnect.attach(search, doBox); };
+      document.head.appendChild(sc);
+    }
+    search.addEventListener("focus", loadQuick);
     function visibleLinks() { return Array.prototype.filter.call(links, function (l) { return !l.hidden; }); }
     sw.addEventListener("keydown", function (e) {
       if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
@@ -417,6 +428,7 @@
     });
     search.addEventListener("keydown", function (e) {
       if (e.key === "Enter") {
+        if (e.defaultPrevented || (quick && quick.run && quick.run())) return;
         for (var i = 0; i < links.length; i++) {
           if (!links[i].hidden) {
             location.href = links[i].href;
@@ -487,22 +499,52 @@
     var box = readInbox().filter(function (m) { return Date.now() - m.t < 7 * 864e5; });
     box.push(msg);
     try { localStorage.setItem(INBOX, JSON.stringify(box)); } catch (e) { toast("Couldn't send: storage is full"); return false; }
+    if (opts.stay) return msg.id;
     log(siteId || "trophub", "Sent to " + site.name, payload.title || "");
-    if (!opts.stay) location.href = siteUrl(site);
+    location.href = siteUrl(site);
     return true;
   }
+  /* A handler may return nothing (fine), false or {ok:false, info} (didn't work), or a string / {info} that says what it did.
+     Inside a hidden frame (assets/connect.js) the outcome is told to the page that framed it. */
   function receive(target, handler) {
     var box = readInbox(), mine = box.filter(function (m) { return m.to === target; });
     if (!mine.length) return 0;
     try { localStorage.setItem(INBOX, JSON.stringify(box.filter(function (m) { return m.to !== target; }))); } catch (e) {}
-    var n = 0;
-    mine.forEach(function (m) { try { if (handler(m) !== false) n++; } catch (e) { console.error(e); } });
+    var n = 0, results = [];
+    mine.forEach(function (m) {
+      var r;
+      try { r = handler(m); } catch (e) { console.error(e); r = { ok: false, info: "Something went wrong there." }; }
+      var ok = r !== false && !(r && r.ok === false);
+      if (ok) n++;
+      results.push({ id: m.id, ok: ok, info: typeof r === "string" ? r : (r && r.info) || "" });
+    });
+    if (framed) {
+      if (n) markChanged(target);
+      try { window.parent.postMessage({ tropverse: "received", to: target, results: results }, location.origin); } catch (e) {}
+      return n;
+    }
+    var bad = results.filter(function (r) { return !r.ok && r.info; })[0];
     if (n) {
       var from = find(mine[0].from);
-      toast((n === 1 ? (mine[0].title ? "“" + mine[0].title + "”" : "1 item") : n + " things") + " received" + (from && from.id !== "trophub" ? " from " + from.name : ""), 3500);
-    }
+      toast((n === 1 ? (results[0].info || (mine[0].title ? "“" + mine[0].title + "”" : "1 item")) : n + " things") + (n === 1 && results[0].info ? "" : " received" + (from && from.id !== "trophub" ? " from " + from.name : "")), 3500);
+    } else if (bad) toast(bad.info, 4500);
     return n;
   }
+  /* A tool that is open in another tab holds its data in memory. When something else changes that data, reload it,
+     and don't let the old copy save over the new one on the way out. */
+  var CHANGED = "tropverse.changed", bornAt = Date.now(), frozen = false;
+  function markChanged(id) {
+    var c = {}; try { c = JSON.parse(localStorage.getItem(CHANGED) || "{}") || {}; } catch (e) {}
+    c[id] = Date.now();
+    try { localStorage.setItem(CHANGED, JSON.stringify(c)); } catch (e) {}
+  }
+  function reloadIfChanged() {
+    if (framed || frozen || !siteId || siteId === "trophub") return;
+    var c = {}; try { c = JSON.parse(localStorage.getItem(CHANGED) || "{}") || {}; } catch (e) {}
+    if (c[siteId] > bornAt) { frozen = true; location.reload(); }
+  }
+  window.addEventListener("storage", function (e) { if (e.key === CHANGED) reloadIfChanged(); });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) reloadIfChanged(); });
   var openMenu = null;
   function closeSendMenu() { if (openMenu) { openMenu.remove(); openMenu = null; } }
   function sendMenu(anchor, getPayload, kinds) {
@@ -665,6 +707,8 @@
     glyph: glyph,
     send: send,
     receive: receive,
+    markChanged: markChanged,
+    base: base,
     sendMenu: sendMenu,
     searchStuff: searchStuff,
     exportAll: exportAll,

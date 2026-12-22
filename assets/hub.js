@@ -193,7 +193,16 @@
 
   const q = $("q");
   q.addEventListener("input", () => render(q.value));
+  // type anything: "2 eggs" goes to TropGym, "€12 lunch" to TropBudget… (assets/connect.js)
+  const known = (v) => { v = v.trim().toLowerCase(); return sites.some((s) => `${s.name} ${s.desc} ${s.cat} ${TAGS[s.id] || ""}`.toLowerCase().includes(v)); };
+  const quick = window.TropConnect.attach(q, $("do"), { matches: known, after: () => { renderToday(); renderFeed(); showUsed(); } });
+  $("askClaude").href = window.TropConnect.chat;
+  $("pasteAns").addEventListener("click", async () => {
+    let t = ""; try { t = await navigator.clipboard.readText(); } catch (e) { TV.toast("Paste it in the box above"); q.focus(); return; }
+    if (!quick.deliverCode(t)) TV.toast("No answer from the chat on your clipboard. Press Copy there first.", 4000);
+  });
   q.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && quick.run()) return;
     if (e.key === "Enter") { const first = document.querySelector("#cats .hub-card"); if (first) location.href = first.href; }
     if (e.key === "Escape") { q.value = ""; render(""); }
   });

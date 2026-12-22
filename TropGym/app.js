@@ -1847,7 +1847,92 @@
     }
   });
   seg("restSel", state.rest); seg("unitSel", state.unit);
-  window.TropGym = { extrasList, rateOf, recRate, zoneOf, LOOKS, e1rm, readNote, buildProgram, targets, buildWeek, buildFood: (p, n, s) => { const W = buildWeek(p, n, s); return { tg: W.tg, meals: W.days[todayWd()].meals, seed: s }; }, schedule, cardioWeek, allowedFood, foodPrefs, scanBody, blockInfo, nextTime, EX, MEALS, FOOD, state: () => state };
+  window.TropGym = { readFoods: (t) => readFoods(t), extrasList, rateOf, recRate, zoneOf, LOOKS, e1rm, readNote, buildProgram, targets, buildWeek, buildFood: (p, n, s) => { const W = buildWeek(p, n, s); return { tg: W.tg, meals: W.days[todayWd()].meals, seed: s }; }, schedule, cardioWeek, allowedFood, foodPrefs, scanBody, blockInfo, nextTime, EX, MEALS, FOOD, state: () => state };
   fillAsk();
   tab(state.tab);
+
+  /* =====================================================================
+     THINGS SENT HERE: from the hub box, the Ctrl K panel and the Claude chat
+     ===================================================================== */
+  const LOGALIAS = [["pizzas?", "pizza"], ["fries|french fries|friet|patat", "fries"], ["burgers?|hamburgers?|cheeseburgers?", "burger"], ["cornflakes|cereal", "cereal"], ["croissants?", "croissant"], ["crisps|potato chips", "crisps"], ["ice ?cream", "icecream"], ["milk chocolate", "milkchoc"], ["protein bars?", "probar"], ["orange juice|oj", "oj"], ["cola|coke", "cola"], ["beers?", "beer"], ["wine|red wine|white wine", "wine"], ["lattes?|cappuccinos?", "latte"], ["rice", "ricecooked"], ["pasta|spaghetti|penne", "pastacooked"], ["chicken|chicken breasts?", "chickcooked"], ["shakes?|protein shakes?|whey|protein powder", "whey"]].map(([src, k]) => [new RegExp(`\\b(?:${src})\\b`), k]);
+  // foods in general words ("cheese") or that mean something else on a plate ("sandwich", "bacon") are left to Claude
+  const LOGSKIP = /\b(?:meat|red meat|seafood|fish|dairy|legumes|pulses|fruit|nuts|seeds|sandwich(?:es)?|bacon|pork|noodles|zero|diet|light|sugar ?free|curry|fried|soup|stew)\b/;
+  const FILLER = /\b(?:grilled|boiled|scrambled|poached|cooked|roasted|roast|baked|steamed|toasted|raw|dry|dried|uncooked|plain|fresh|ripe|wholegrain|whole|wheat|brown|white|basmati|large|medium|small|big|semi|skimmed|low|fat|mixed|of|some|a|an|the|my|and)\b/g;
+  const PORTION = { ricecooked: 180, pastacooked: 220, chickcooked: 150, chickthigh: 150, oats: 50, potato: 200, sweetpot: 200, fries: 150, salad: 100, veg: 150, broccoli: 150, spinach: 80, peppers: 100, mushrooms: 80, cheese: 30, feta: 40, mozz: 60, halloumi: 80, almonds: 30, seeds: 20, chia: 15, avocado: 150, berries: 100, hummus: 40, icecream: 100, crisps: 30, cereal: 40, salmon: 130, smokedsalmon: 75, tuna: 110, cod: 150, sardines: 90, shrimp: 120, beef: 150, steak: 200, turkey: 100, turkeymince: 150, ham: 40, tofu: 150, tempeh: 100, seitan: 100, edamame: 80, lentils: 150, chickpeas: 130, beans: 130, blackbeans: 130, skyr: 200, quark: 200, greekyog: 200, soyog: 200, cottage: 150, quinoa: 170, couscous: 170, ricenoodles: 200, passata: 150, eggwhite: 100, coconut: 100 };
+  const NUMW = { a: 1, an: 1, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, half: 0.5 };
+  function readFood(part) {
+    const raw = part.trim().toLowerCase();
+    const own = state.custom.find((c) => raw.includes(c.name.toLowerCase()));
+    let k = "", rest = raw, name = "", per = null, u = null;
+    if (own) { per = [own.name, own.kcal, own.p, own.c, own.f]; name = own.name; k = "c:" + own.id; rest = raw.replace(own.name.toLowerCase(), " "); }
+    else {
+      if (LOGSKIP.test(raw)) return null;
+      const dry = /\b(?:raw|dry|uncooked)\b/.test(raw); let best = null;
+      if (!dry) LOGALIAS.forEach(([re, key]) => { const m = raw.match(re); if (m && (!best || m[0].length > best.m[0].length)) best = { m, k: key }; });
+      FALIAS.forEach((a) => { const m = raw.match(new RegExp(a.re.source)); if (m && (!best || m[0].length > best.m[0].length)) best = { m, k: a.keys[0] }; });
+      if (!best || !FOOD[best.k]) return null;
+      k = best.k; per = FOOD[k]; name = per[0]; u = UNIT[k]; rest = raw.replace(best.m[0], " ");
+      if (["quinoa", "couscous", "ricenoodles"].includes(k) && !dry) { per = [name.replace("(dry)", "(cooked)"), ...per.slice(1, 5).map((x) => x / 3.1)]; name = per[0]; } // plates hold cooked food
+    }
+    let g = 0, amt = "", m = rest.match(/(\d+(?:[.,]\d+)?)\s*(kg|g|gr|grams?|ml|cl|l|litres?|liters?)\b/), typical = false;
+    if (m) { g = num(m[1]) * ({ kg: 1000, l: 1000, cl: 10 }[m[2]] || (/^lit/.test(m[2]) ? 1000 : 1)); rest = rest.replace(m[0], " "); amt = `${Math.round(g)} ${/^(?:ml|cl|l)/.test(m[2]) ? "ml" : "g"}`; }
+    else {
+      m = rest.match(/(?:^|\s)(\d+(?:[.,]\d+)?|half|an?|one|two|three|four|five|six)(?=\s|$|x)\s*x?/); const n = m ? NUMW[m[1]] || num(m[1]) : 1;
+      if (m) rest = rest.replace(m[0], " ");
+      const un = rest.match(/\b(slices?|scoops?|glass(?:es)?|cups?|mugs?|tbsp|tablespoons?|tsp|teaspoons?|cans?|tins?|bars?|squares?|pieces?|portions?|servings?|plates?|bowls?)\b/);
+      if (un) rest = rest.replace(un[0], " ");
+      const uw = !un ? "" : un[0] === "glasses" ? "glass" : un[0].replace(/([^s])s$/, "$1");
+      const spoon = /^tbsp|^table/.test(uw) ? 15 : /^tsp|^tea/.test(uw) ? 5 : 0;
+      if (spoon && !(u && u[1] === uw)) { g = n * spoon * (k === "oil" || k === "butter" ? 0.92 : 1); amt = `${n} ${uw}`; }
+      else if (u) { if (uw && uw !== u[1] && !/^(?:piece|portion|serving|glas|cup|mug|can)/.test(uw)) return null; g = n * u[0]; amt = `${n} ${u[1]}${n === 1 || u[1] === "tbsp" || u[1] === "tsp" ? "" : u[1] === "glass" ? "es" : "s"}`; }
+      else if (PORTION[k] && n <= 4 && (!uw || /^(?:portion|serving|plate|bowl|piece|cup)/.test(uw) || (/^(?:can|tin)/.test(uw) && /^(?:tuna|sardines|beans|blackbeans|chickpeas|lentils)$/.test(k)))) { g = n * PORTION[k]; typical = true; amt = `${Math.round(g)} g`; }
+      else return null;
+    }
+    if (rest.replace(FILLER, " ").replace(/[^a-z]+/g, " ").trim()) return null; // words we don't understand: better not to guess
+    if (!(g > 0) || g > 5000) return null;
+    return { typical, item: { name, k: per === FOOD[k] || own ? k : undefined, grams: per === FOOD[k] || own ? g : undefined, amt, kcal: Math.round(per[1] * g / 100), p: r1(per[2] * g / 100), c: r1(per[3] * g / 100), f: r1(per[4] * g / 100) } };
+  }
+  const readFoods = (text) => String(text).split(/\s*(?:\n|;|,(?!\d)|\+|&|\s(?:and|with|plus|en)\s)\s*/i).map((x) => x.trim()).filter(Boolean).map((x) => ({ x, r: readFood(x) }));
+  const dayTxt = (d) => (d === dayKey() ? "today" : fmtDate(parseDay(d), { day: "numeric", month: "short" }));
+  const totTxt = (l) => { const t = sumItems(l); return `${Math.round(t.kcal)} kcal, ${Math.round(t.p)} g protein`; };
+  function findExercise(name) {
+    const n = name.toLowerCase().trim(), all = allNames(), words = n.split(/[\s-]+/).filter(Boolean);
+    return all.find((x) => x.toLowerCase() === n) || all.filter((x) => { const l = x.toLowerCase(); return words.every((w) => l.includes(w.replace(/s$/, ""))); }).sort((a, b) => a.length - b.length)[0] || name;
+  }
+  TV.receive("tropgym", (m) => {
+    const x = m.data || {}, d = /^\d{4}-\d{2}-\d{2}$/.test(x.date || "") ? x.date : dayKey();
+    const show = (t) => { state.tab = t; if (t === "flog") flDate = d; if (t === "log") date = d; };
+    if (m.kind === "food" && Array.isArray(x.items)) {
+      const l = x.items.map((i) => ({ name: String(i.name).slice(0, 60), amt: String(i.amt || "estimate").slice(0, 40), meal: x.meal || mealOfNow(), kcal: Math.round(num(i.kcal)), p: r1(num(i.p)), c: r1(num(i.c)), f: r1(num(i.f)) }));
+      if (!l.length) return false;
+      l.forEach((i) => logItem(d, i)); show("flog"); save(); TV.log("tropgym", "Logged food", l.map((i) => i.name).join(", ").slice(0, 60));
+      return `${l.map((i) => i.name).join(", ")}: ${totTxt(l)} (${dayTxt(d)})`;
+    }
+    if (m.kind === "eat") {
+      const got = readFoods(x.text || ""), no = got.filter((g) => !g.r);
+      if (!got.length || no.length) return { ok: false, info: `I don't know “${(no[0] || { x: x.text }).x}” well enough to count it. Claude can estimate it.` };
+      const l = got.map((g) => ({ ...g.r.item, meal: x.meal || mealOfNow() }));
+      l.forEach((i) => logItem(d, i)); show("flog"); save(); TV.log("tropgym", "Logged food", l.map((i) => i.name).join(", ").slice(0, 60));
+      return `${l.map((i) => `${i.name} ${i.amt}`).join(", ")}: ${totTxt(l)}${got.some((g) => g.r.typical) ? ". Typical portions, change them if yours was different" : ""} (${dayTxt(d)})`;
+    }
+    if (m.kind === "water") { const f = (state.flog[d] = state.flog[d] || { items: [], water: 0 }); f.water = Math.min(10, num(f.water) + num(x.n)); show("flog"); save(); return `${f.water} glass${f.water === 1 ? "" : "es"} of water ${dayTxt(d)}`; }
+    if (m.kind === "weight") {
+      const kg = num(x.kg); if (!(kg >= 30 && kg <= 300)) return false;
+      state.weights = state.weights.filter((w) => w.date !== d); state.weights.push({ date: d, kg: r1(kg) });
+      if (!state.weights.some((w) => w.date > d)) { P().weight = String(r1(kg)); state.planFor = state.planFor && JSON.stringify({ ...JSON.parse(state.planFor), weight: P().weight }); }
+      state.tab = "body"; save(); TV.log("tropgym", "Weighed in", kgTxt(kg)); return `${kgTxt(kg)} saved (${dayTxt(d)})`;
+    }
+    if (m.kind === "workout" && Array.isArray(x.items)) {
+      const w = workout(d, true), names = [];
+      x.items.forEach((i) => {
+        const ex = findExercise(String(i.ex)); let it = w.items.find((y) => y.ex.toLowerCase() === ex.toLowerCase());
+        if (!it) { it = { ex, target: "", rest: 0, sets: [] }; w.items.push(it); }
+        it.sets = it.sets.filter((s) => s.done || s.r); i.sets.forEach((s) => it.sets.push({ r: String(s.r), w: s.w ? String(s.w) : "", done: true }));
+        names.push(`${ex} ${i.sets.length}×${i.sets[0].r}${i.sets[0].w ? ` @ ${i.sets[0].w} ${state.unit}` : ""}`);
+      });
+      show("log"); save(); TV.log("tropgym", "Trained", names[0]); return `${names.join(", ")} (${dayTxt(d)})`;
+    }
+    return false;
+  });
+  if (window.top === window.self) tab(state.tab);
 })();

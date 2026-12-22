@@ -281,4 +281,14 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
   $("form").elements.date.value = dayKey();
   fillCats();
   materialize();
+  // sent from the hub box, the Ctrl K panel or the Claude chat
+  TV.receive("tropbudget", (m) => {
+    const x = m.data || {}, amount = Math.round(x.amount * 100) / 100;
+    if (m.kind !== "spend" || !(amount > 0)) return false;
+    if (x.currency && x.currency !== state.currency) return { ok: false, info: `Your budget is in ${state.currency} and this is in ${x.currency}. Convert it first.` };
+    const t = { id: uid(), amount, cat: CAT[x.cat] ? x.cat : x.kind === "in" ? "otherin" : "other", note: String(x.note || "").slice(0, 60), date: x.date, kind: x.kind === "in" ? "in" : "out" };
+    state.tx.push(t); ym = ymOf(t.date); save();
+    TV.log("tropbudget", t.kind === "in" ? "Logged income" : "Logged an expense", `${money(amount)} ${CAT[t.cat].n}`);
+    return `${money(amount)}${t.note ? " " + t.note : ""} · ${CAT[t.cat].n}${t.date === dayKey() ? "" : " · " + t.date}`;
+  });
   render();

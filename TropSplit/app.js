@@ -962,4 +962,24 @@
   applyTheme();
   render();
   readShareHash();
+  /* ---------- Sent from the hub box, the Ctrl K panel or the Claude chat ---------- */
+  if (window.TropVerse) window.TropVerse.receive("tropsplit", (m) => {
+    const x = m.data; if (m.kind !== "split" || !x || !(x.amount > 0)) return false;
+    const low = (s) => String(s || "").trim().toLowerCase(), isMe = (n) => ["me", "i", "myself", "you", "ik"].includes(low(n));
+    const others = (x.people || []).filter((n) => !isMe(n)), has = (g, n) => g.members.find((y) => low(y.name) === low(n));
+    const all = [group(), ...Object.values(state.groups)].filter(Boolean);
+    let g = x.group ? all.find((y) => low(y.name).includes(low(x.group))) : null;
+    if (!g) g = others.length ? all.find((y) => others.every((n) => has(y, n))) : x.group ? null : all[0];
+    if (!g && !others.length) return { ok: false, info: x.group ? `There's no group called “${x.group}”.` : "Say who you split it with, or make a group in TropSplit first." };
+    if (!g) { g = normalizeGroup({ id: uid(), name: x.group || "With " + others.join(", "), currency: x.currency || "EUR", members: [], expenses: [] }); addMember(g, "Me", true); others.forEach((n) => addMember(g, n, true)); state.groups[g.id] = g; }
+    others.forEach((n) => { if (!has(g, n)) addMember(g, n, true); });
+    const me = g.members.find((y) => isMe(y.name)) || g.members[0], payer = (x.paidBy && !isMe(x.paidBy) && has(g, x.paidBy)) || me;
+    if (x.paidBy && !isMe(x.paidBy) && payer === me && low(me.name) !== low(x.paidBy)) return { ok: false, info: `${x.paidBy} isn't in “${g.name}”.` };
+    const c = x.currency || g.currency, rate = c === g.currency ? 1 : Number(state.rates[`${c}>${g.currency}`]) || 0;
+    if (!rate) return { ok: false, info: `“${g.name}” is in ${g.currency}. Add this one in TropSplit with the ${c} rate.` };
+    const ids = others.length ? [...new Set([me.id, ...others.map((n) => has(g, n).id)])] : g.members.map((y) => y.id);
+    g.expenses.push({ id: uid(), created: Date.now(), kind: "expense", title: String(x.title || "Expense").slice(0, 80), amount: C.fromMinor(C.toMinor(x.amount, c), c), currency: c, rate, paidBy: payer.id, date: x.date || todayISO(), category: "other", split: { mode: "equal", members: ids } });
+    state.activeId = g.id; save(); render();
+    return `${x.title}: ${money(C.toMinor(x.amount, c), c)}, paid by ${payer.name}, split ${ids.length} ways in “${g.name}”`;
+  });
 })();

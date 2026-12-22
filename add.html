@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Add to TropVerse</title>
+  <meta name="description" content="Puts an answer from the TropVerse chat into the right tools.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="assets/favicons/trophub.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/tropverse.css">
+  <script src="assets/tropverse.js" data-site="trophub"></script>
+  <style>
+    .add { max-width: 640px; margin: 0 auto; padding: 28px 0 60px; display: grid; gap: 16px; }
+    .add h1 { margin: 0; font-size: clamp(28px, 6vw, 40px); }
+    .add .tv-do { margin: 0; }
+  </style>
+</head>
+<body>
+  <main class="tv-container add">
+    <h1 id="head">Adding…</h1>
+    <div class="tv-do" id="out" role="status"><div class="tv-do__row"><span class="tv-do__spin"></span><span class="tv-switcher__hittext"><b>Putting it in the right place</b></span></div></div>
+    <div class="tv-row">
+      <button class="tv-btn" type="button" id="undo" hidden>Undo</button>
+      <button class="tv-btn" type="button" id="again" hidden>Add it again anyway</button>
+      <a class="tv-btn tv-btn--primary" href="./">TropVerse home</a>
+    </div>
+    <p class="tv-small">This is saved in this browser only. If you use TropVerse as an app on an iPhone, the app keeps its own data: press Copy in the chat and “Paste its answer” on the app's home page instead.</p>
+  </main>
+  <script src="assets/connect.js"></script>
+  <script>
+    (function () {
+      var TV = window.TropVerse, C = window.TropConnect, $ = function (id) { return document.getElementById(id); };
+      function row(b, s) { $("out").innerHTML = '<div class="tv-do__row"><span class="tv-switcher__hittext"><b>' + TV.esc(b) + "</b><small>" + TV.esc(s) + "</small></span></div>"; }
+      function go(j) {
+        $("again").hidden = true; $("head").textContent = "Adding…";
+        C.deliver(j.actions).then(function (out) {
+          C.seen(j.id, true);
+          var good = out.results.filter(function (r) { return r.ok; }).length;
+          $("head").textContent = good === out.results.length ? "Done" : good ? "Partly added" : "That didn't work";
+          $("out").innerHTML = C.resultRows(out); C.hookQr($("out"), out);
+          $("undo").hidden = !good;
+          $("undo").onclick = function () { var n = out.undo(); C.seen(j.id, false); $("undo").hidden = true; $("head").textContent = n ? "Undone" : "Nothing to undo"; row(n ? "Everything is back as it was" : "It was changed since, so nothing was touched", ""); };
+        });
+      }
+      function start() {
+        var j = C.decode(location.hash);
+        history.replaceState(null, "", location.pathname);
+        if (!j) { $("head").textContent = "Nothing to add"; row("This link has no answer in it", "Open the chat, type something, then press Add to TropVerse."); return; }
+        if (C.seen(j.id)) { $("head").textContent = "Already added"; row("You added this answer before", j.actions.map(function (x) { return C.describe(x)[1]; }).join(" · ")); $("again").hidden = false; $("again").onclick = function () { go(j); }; return; }
+        go(j);
+      }
+      window.addEventListener("hashchange", start);
+      start();
+    })();
+  </script>
+</body>
+</html>

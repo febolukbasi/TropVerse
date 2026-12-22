@@ -181,4 +181,15 @@
 
   setFmt();
   render();
+  // sent from the hub box, the Ctrl K panel or the Claude chat
+  TV.receive("tropsave", (m) => {
+    const x = m.data; if (m.kind !== "save" || !x || !(x.amount > 0)) return false;
+    if (!state.goals.length) return { ok: false, info: "Make a savings goal in TropSave first." };
+    if (x.currency && x.currency !== state.currency) return { ok: false, info: `Your goals are in ${state.currency} and this is in ${x.currency}.` };
+    const q = String(x.goal || "").toLowerCase(), hit = q ? state.goals.filter((g) => { const n = g.name.toLowerCase(); return n.includes(q) || q.includes(n) || q.split(/\s+/).some((w) => w.length > 3 && n.includes(w)); }) : state.goals;
+    if (hit.length !== 1) return { ok: false, info: `Which goal? You have ${state.goals.map((g) => "“" + g.name + "”").slice(0, 5).join(", ")}.` };
+    const g = hit[0]; g.log.push({ t: Date.now(), amount: x.out ? -x.amount : x.amount }); save(); render();
+    TV.log("tropsave", x.out ? "Took out" : "Saved", `${money(x.amount)} ${g.name}`);
+    return `${money(x.amount)} ${x.out ? "out of" : "to"} “${g.name}”: ${money(saved(g))} of ${money(g.target)}`;
+  });
 })();

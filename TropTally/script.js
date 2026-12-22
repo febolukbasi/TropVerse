@@ -1317,4 +1317,10 @@
   render();
   save();
   $("fLink").focus();
+  // sent from the hub box, the Ctrl K panel or the Claude chat
+  if (window.TropVerse) window.TropVerse.receive("trally", (m) => {
+    const x = m.data; if (m.kind !== "wish" || !x || !x.name) return false;
+    list().items.push({ id: uid(), created: Date.now(), name: x.name, price: x.price || 0, qty: x.qty || 1, category: "", link: x.link || "", status: "planned", notes: x.notes || "" });
+    save(); render(); return `${x.name}${x.price ? " " + money(x.price) : ""} on “${list().name}”`;
+  });
 })();

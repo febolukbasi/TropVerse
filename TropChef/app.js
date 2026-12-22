@@ -273,4 +273,13 @@
   $("from").value = state.from; $("to").value = state.to; $("metric").checked = state.metric;
   renderScale(); renderRecipes(); renderConvert(); renderShop();
   if (["scale", "convert", "shop"].includes(location.hash.slice(1))) showTab(location.hash.slice(1));
+  // a recipe sent from the Claude chat
+  TV.receive("tropchef", (m) => {
+    const x = m.data; if (m.kind !== "recipe" || !x || !x.text) return false;
+    const have = state.recipes.find((r) => r.name.toLowerCase() === x.name.toLowerCase()), r = { name: x.name, text: x.text, servings: x.servings };
+    if (have) Object.assign(have, r); else state.recipes.push({ id: uid(), ...r });
+    state.name = $("rName").value = x.name; state.text = $("rText").value = x.text; state.from = $("from").value = x.servings;
+    renderScale(); save(); renderRecipes(); TV.log("tropchef", "Saved a recipe", x.name);
+    return `Saved “${x.name}” for ${x.servings}`;
+  });
 })();

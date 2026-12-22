@@ -1366,3 +1366,19 @@ html.tv-framed body { padding-top: 0; }
 .tv-switcher__dot .tv-glyph, .tv-switcher__icon .tv-glyph { width: 62%; height: 62%; }
 .tv-bar .tv-bar__mark { background: linear-gradient(135deg, #1b1446, #08191f); color: #ff8a5c; }
 .tv-bar .tv-bar__mark .tv-glyph { width: 86%; height: 86%; }
+
+/* ---- type anything: suggestions and results (assets/connect.js) ---- */
+.tv-do { display: grid; gap: 2px; padding: 6px; margin: 0 0 8px; border: 1px solid var(--tv-line-strong); border-radius: 14px; background: var(--tv-raised); text-align: left; }
+.tv-do[hidden] { display: none; }
+.tv-do__row { display: flex; gap: 10px; align-items: center; width: 100%; min-height: 48px; padding: 7px 8px; border: 0; border-radius: 10px; background: none; color: var(--tv-text); font: inherit; text-align: left; }
+button.tv-do__row { cursor: pointer; }
+button.tv-do__row:hover, button.tv-do__row:focus-visible { background: var(--tv-hover); }
+.tv-do__row .tv-switcher__hittext { flex: 1; }
+.tv-do__row .tv-switcher__hittext small { white-space: normal; color: var(--tv-text-2); font-size: 13px; }
+.tv-do__row.is-bad b { color: var(--tv-danger); }
+.tv-do__ai { background: var(--tv-accent); color: var(--tv-accent-ink); }
+.tv-do__foot { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 8px 4px; }
+.tv-do__spin { width: 22px; height: 22px; flex: none; border-radius: 50%; border: 2.5px solid var(--tv-line-bold); border-top-color: var(--tv-accent); animation: tv-do-spin .8s linear infinite; }
+@keyframes tv-do-spin { to { transform: rotate(1turn); } }
+@media (prefers-reduced-motion: reduce) { .tv-do__spin { animation: none; } }
+@media (max-width: 560px) { .tv-do__row .tv-kbd { display: none; } }

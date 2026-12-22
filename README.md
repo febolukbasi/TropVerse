@@ -103,6 +103,14 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 12: type anything.** The hub's box (and Ctrl K on every tool)
+reads things like "2 eggs and toast", "€12 lunch", "buy milk", "bench press 3x8 80kg" and
+adds them to the right tool, on the device, with undo (`assets/connect.js`). A separate
+Claude chat page (source in `dev/chat/`, private to the owner's Claude account) handles
+photos and anything unclear; its answers come in through `add.html` or by pasting.
+TropGym, TropBudget, TropSave, TropSplit, TropTally, TropCards, TropChef and TropPack can
+now receive things.
+
 **December 2026, part 11: accuracy pass.** TravelTropia's visa rules were re-checked
 on 22 Dec 2026 (China visa-free to 2028, K-ETA exemption to 2027, Vietnam list fixed,
 Turkey visa-free for Australians, US visa for BG/CY/RO, ETIAS planned Q2 2027, Mongolia,
