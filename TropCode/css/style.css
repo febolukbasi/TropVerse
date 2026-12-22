@@ -157,7 +157,7 @@ details summary { cursor: pointer; color: var(--mute); min-height: 32px; }
 .order { display: grid; gap: 12px; }
 .olist { background: var(--codebg); border: 1px solid var(--line); border-radius: 14px; padding: 8px; min-height: 58px; display: flex; flex-direction: column; gap: 6px; }
 .olist .lab { font: 600 12px Outfit, sans-serif; color: var(--faint); padding: 2px 6px; }
-.oline { display: block; width: 100%; text-align: left; border: 1px solid var(--line); background: var(--card); color: var(--codeink); border-radius: 9px; font: 14px/1.5 "JetBrains Mono", monospace; padding: 7px 10px; white-space: pre; overflow-x: auto; min-height: 38px; }
+.oline { display: block; width: 100%; text-align: left; border: 1px solid var(--line); background: color-mix(in srgb, var(--codeink) 7%, var(--codebg)); color: var(--codeink); border-radius: 9px; font: 14px/1.5 "JetBrains Mono", monospace; padding: 7px 10px; white-space: pre; overflow-x: auto; min-height: 38px; }
 .oline:hover:not(:disabled) { border-color: var(--accent); }
 .oline.bad { border-color: var(--coral); background: rgb(212 122 106 / .12); }
 .oline.good { border-color: var(--ok); }
@@ -294,4 +294,12 @@ footer a { color: var(--mute); }
   .lvchip small { display: none; }
   .q { font-size: 20px; }
 }
+/* polish: pages ease in, answers pop. All of it is switched off below for reduced motion. */
+#app > section, #app > .wrap, .tp-chapter { animation: rise .28s ease-out backwards; }
+.fb.good, .tp-pop { animation: bounce .34s cubic-bezier(.2, 1.4, .4, 1) backwards; }
+.opt.good, .ln.good, .oline.good, input.blank.good, .checks .pass { animation: bounce .34s cubic-bezier(.2, 1.4, .4, 1); }
+.btn:active:not(:disabled), .opt:active:not(:disabled) { transform: scale(.97); }
+.pbar i { transition: width .5s ease-out; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+@keyframes bounce { from { transform: scale(.96); } 60% { transform: scale(1.015); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

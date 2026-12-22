@@ -58,8 +58,7 @@
     { id: "tropchef", name: "TropChef", path: "TropChef", icon: "Ch", color: "#efbf6c", cat: "Everyday", desc: "Scale recipes, convert units, shop" },
 
     { id: "troptype", name: "TropType", path: "TropType", icon: "Kb", color: "#64d2ff", cat: "Skills", desc: "Typing speed test and practice" },
-    { id: "tropgeo", name: "TropGeo", path: "TropGeo", icon: "Geo", color: "#5fd3a5", cat: "Skills", desc: "Get better at GeoGuessr" },
-    { id: "tropchess", name: "TropChess", path: "TropChess", icon: "Cs", color: "#d9c7a0", cat: "Skills", desc: "Get better at chess" },
+    { id: "tropmeta", name: "TropMeta", path: "TropMeta", icon: "Mt", color: "#5fd3a5", cat: "Skills", desc: "Get better at chess and GeoGuessr" },
     { id: "tropnotes", name: "TropNotes", path: "TropNotes", icon: "Nt", color: "#ffd479", cat: "Organise", desc: "Quick notes with Markdown" },
     { id: "tropshop", name: "TropShop", path: "TropShop", icon: "Sh", color: "#9be36b", cat: "Organise", desc: "Grocery lists sorted by aisle" },
     { id: "tropbudget", name: "TropBudget", path: "TropBudget", icon: "Bg", color: "#6fdc9c", cat: "Money", desc: "Monthly budget and spending" },
@@ -100,10 +99,13 @@
   try {
     if (script && script.src) base = new URL("../", script.src).href;
   } catch (e) {}
+  // Tools that became a page of another tool. Favourites, collections, activity and links with the old id keep working.
+  var MOVED = { tropgeo: ["tropmeta", "geo.html"], tropchess: ["tropmeta", "chess.html"] };
   function siteUrl(s) {
     return base + (s.path ? s.path + "/" : "");
   }
   function find(id) {
+    if (MOVED.hasOwnProperty(id)) id = MOVED[id][0];
     for (var i = 0; i < SITES.length; i++) if (SITES[i].id === id) return SITES[i];
     return null;
   }
@@ -119,9 +121,13 @@
   /* Favourites and your own collections (shared by the home page and the switcher) */
   var KEY_FAVS = "tropverse.favs";
   var KEY_COLS = "tropverse.collections";
+  // ids of tools that exist, each once, with old ids turned into the new ones
+  function known(ids) {
+    return ids.map(function (id) { var s = typeof id === "string" && find(id); return s ? s.id : ""; }).filter(function (id, i, a) { return id && a.indexOf(id) === i; });
+  }
   function getFavs() {
     var f = read(KEY_FAVS, []);
-    return Array.isArray(f) ? f.filter(function (id) { return typeof id === "string" && find(id); }) : [];
+    return Array.isArray(f) ? known(f) : [];
   }
   function setFavs(list) { write(KEY_FAVS, list); }
   function toggleFav(id) {
@@ -136,7 +142,7 @@
     var c = read(KEY_COLS, []);
     if (!Array.isArray(c)) return [];
     return c.filter(function (x) { return x && x.id && x.name && Array.isArray(x.sites); }).map(function (x) {
-      return { id: String(x.id), name: String(x.name).slice(0, 40), emoji: String(x.emoji || "📁").slice(0, 4), sites: x.sites.filter(function (id) { return typeof id === "string" && find(id); }) };
+      return { id: String(x.id), name: String(x.name).slice(0, 40), emoji: String(x.emoji || "📁").slice(0, 4), sites: known(x.sites) };
     });
   }
   function saveCollections(list) { write(KEY_COLS, list); }
@@ -167,6 +173,103 @@
       link.href = "data:image/svg+xml," + encodeURIComponent(svg);
       document.head.appendChild(link);
     } catch (e) {}
+  }
+
+  /* ---- Unlockable themes: colours, logo animations and profile frames ---- */
+  // Picked in assets/themes.js, unlocked by level (assets/levels.js), kept in "tropverse.skin": { color, logo, frame, own }.
+  // The first one of each list is the house style. To add one: a line here, and for a logo or frame its drawing
+  // in logoMark() or FRAMES (moving parts are in tropverse.css).
+  // Colours: lv = the level it unlocks at, a = accent, b = second colour, h and c = hue and strength of the tint
+  // in the backgrounds. The brightness of every token stays the same as in tropverse.css, so text stays readable.
+  var KEY_SKIN = "tropverse.skin";
+  var SKINS = {
+    color: [
+      { id: "house", name: "House style", lv: 1 },
+      { id: "lagoon", name: "Lagoon", lv: 2, a: "#4fc3e8", b: "#4fe0b0", h: 225, c: 0.032 },
+      { id: "sunset", name: "Sunset", lv: 4, a: "#ff9166", b: "#ff6fa3", h: 12, c: 0.03 },
+      { id: "forest", name: "Forest", lv: 6, a: "#8fcf6a", b: "#e0c45c", h: 145, c: 0.028 },
+      { id: "blossom", name: "Blossom", lv: 8, a: "#ff9ec4", b: "#c9a2ff", h: 350, c: 0.034 },
+      { id: "midnight", name: "Midnight", lv: 10, a: "#aab8ff", b: "#7ee0ff", h: 270, c: 0.006, black: true },
+      { id: "nebula", name: "Nebula", lv: 13, a: "#b79bff", b: "#ff7ad1", h: 295, c: 0.05 },
+      { id: "ember", name: "Ember", lv: 16, a: "#ff7a63", b: "#ffc04d", h: 45, c: 0.024 },
+      { id: "aurora", name: "Aurora", lv: 20, a: "#5df0b5", b: "#a58bff", h: 185, c: 0.036 },
+      { id: "gold", name: "Gold rush", lv: 25, a: "#f2c84b", b: "#ff9d5c", h: 85, c: 0.03 },
+      { id: "supernova", name: "Supernova", lv: 35, a: "#ff8df0", b: "#6ff2ff", h: 325, c: 0.055 }
+    ],
+    logo: [
+      { id: "orbit", name: "Orbit", lv: 1 }, { id: "moons", name: "Two moons", lv: 3 }, { id: "pulse", name: "Heartbeat", lv: 5 },
+      { id: "bounce", name: "Bouncy", lv: 7 }, { id: "comet", name: "Comet", lv: 9 }, { id: "night", name: "Day and night", lv: 12 },
+      { id: "atom", name: "Atom", lv: 15 }, { id: "stars", name: "Starlight", lv: 18 }, { id: "nova", name: "Big bang", lv: 28 }
+    ],
+    frame: [
+      { id: "none", name: "No frame", lv: 1 }, { id: "ring", name: "Ring", lv: 2 }, { id: "stitch", name: "Stitches", lv: 5 },
+      { id: "petals", name: "Petals", lv: 8 }, { id: "duo", name: "Two-tone", lv: 11 }, { id: "laurel", name: "Laurel", lv: 14 },
+      { id: "moon", name: "Own moon", lv: 17 }, { id: "rainbow", name: "Rainbow", lv: 22 }, { id: "crown", name: "Crown", lv: 30 },
+      { id: "cosmic", name: "Cosmic", lv: 45 }
+    ]
+  };
+  function skinItem(kind, id) {
+    return SKINS[kind].filter(function (x) { return x.id === id; })[0] || SKINS[kind][0];
+  }
+  var trying = null; // a locked one you're trying out: shown, never saved
+  function getSkin() {
+    var s = trying || read(KEY_SKIN, null);
+    if (!isObj(s)) s = {};
+    return { color: skinItem("color", s.color).id, logo: skinItem("logo", s.logo).id, frame: skinItem("frame", s.frame).id, own: s.own === true };
+  }
+  // the backgrounds, lines and text of tropverse.css as [brightness dark, brightness light, how much tint]
+  var TOKENS = {
+    bg: [0.181, 0.968, 1], bar: [0.199, 0.983, 1], surface: [0.219, 1, 1], raised: [0.25, 0.978, 1], hover: [0.286, 0.945, 1.1],
+    line: [0.306, 0.919, 1.1], "line-strong": [0.352, 0.876, 1.1], "line-bold": [0.4, 0.792, 1.1],
+    text: [0.905, 0.232, 0.5], "text-2": [0.68, 0.488, 0.7], "text-3": [0.652, 0.533, 0.7]
+  };
+  function oklch(l, c, h) {
+    var a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
+    var L = Math.pow(l + 0.3963377774 * a + 0.2158037573 * b, 3), M = Math.pow(l - 0.1055613458 * a - 0.0638541728 * b, 3), S = Math.pow(l - 0.0894841775 * a - 1.291485548 * b, 3);
+    return "#" + [4.0767416621 * L - 3.3077115913 * M + 0.2309699292 * S, -1.2684380046 * L + 2.6097574011 * M - 0.3413193965 * S, -0.0041960863 * L - 0.7034186147 * M + 1.707614701 * S].map(function (v) {
+      v = Math.min(1, Math.max(0, v));
+      v = Math.round(255 * (v <= 0.0031308 ? 12.92 * v : 1.055 * Math.pow(v, 1 / 2.4) - 0.055));
+      return (v < 16 ? "0" : "") + v.toString(16);
+    }).join("");
+  }
+  function skinTokens(id, theme) { // null for the house style
+    var s = skinItem("color", id), out = {};
+    if (!s.a) return null;
+    Object.keys(TOKENS).forEach(function (k) {
+      var t = TOKENS[k], dark = theme === "dark", l = dark ? t[0] : t[1];
+      if (dark && s.black && l < 0.5) l = k === "bg" ? 0 : 0.11 + (l - 0.199) * 1.4;
+      out["--tv-" + k] = oklch(l, s.c * t[2] * (dark ? 1 : k.indexOf("text") ? 0.42 : 0.9), s.h);
+    });
+    out["--sk-a"] = s.a; out["--sk-b"] = s.b;
+    return out;
+  }
+  function applySkin(theme) {
+    var s = getSkin(), t = skinTokens(s.color, theme), st = root.style;
+    Object.keys(TOKENS).map(function (k) { return "--tv-" + k; }).concat("--sk-a", "--sk-b").forEach(function (k) {
+      if (t) st.setProperty(k, t[k]); else st.removeProperty(k);
+    });
+    if (t) root.setAttribute("data-tv-skin", s.color); else root.removeAttribute("data-tv-skin");
+    var keep = !t || (s.own && siteId && siteId !== "trophub"), col = keep ? siteColor : t["--sk-a"];
+    root.classList.toggle("tv-skin-own", !!t && !!keep);
+    if (/^#[0-9a-f]{3,8}$/i.test(col)) st.setProperty("--tv-site", col); else st.removeProperty("--tv-site");
+    return t ? t["--tv-bg"] : theme === "dark" ? "#0e1215" : "#f2f5f4";
+  }
+  function skinChanged() {
+    applyTheme(getTheme());
+    try { window.dispatchEvent(new CustomEvent("tropverse:theme", { detail: getTheme() })); } catch (e) {}
+    try { document.dispatchEvent(new CustomEvent("tropverse:skin")); } catch (e) {}
+  }
+  function setSkin(patch) {
+    trying = null;
+    var s = getSkin();
+    ["color", "logo", "frame", "own"].forEach(function (k) { if (k in patch) s[k] = patch[k]; });
+    write(KEY_SKIN, s);
+    skinChanged();
+  }
+  function trySkin(patch) {
+    trying = null;
+    if (patch) { var s = getSkin(); Object.keys(patch).forEach(function (k) { s[k] = patch[k]; }); trying = s; }
+    skinChanged();
   }
 
   /* ---- Theme ---------------------------------------------------------- */
@@ -211,8 +314,9 @@
     root.setAttribute("data-theme", theme);
     root.style.colorScheme = theme;
     syncMediaRules(theme);
+    var bg = applySkin(theme);
     var metas = document.querySelectorAll('meta[name="theme-color"]');
-    for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", theme === "dark" ? "#0e1215" : "#f2f5f4");
+    for (var i = 0; i < metas.length; i++) metas[i].setAttribute("content", bg);
     applying = false;
   }
   function setTheme(theme) {
@@ -249,15 +353,19 @@
   } catch (e) {}
   window.addEventListener("storage", function (e) {
     if (e.key === KEY_THEME) applyTheme(getTheme());
+    if (e.key === KEY_SKIN) skinChanged();
   });
+  document.addEventListener("tropverse:synced", function () { if (!trying) skinChanged(); });
 
   /* ---- Activity ------------------------------------------------------- */
   function getActivity() {
     var items = read(KEY_ACTIVITY, []);
-    return Array.isArray(items) ? items : [];
+    if (!Array.isArray(items)) return [];
+    items.forEach(function (a) { if (a && MOVED.hasOwnProperty(a.site)) a.site = MOVED[a.site][0]; });
+    return items;
   }
   function log(site, action, detail) {
-    site = { troppix: "tropfiles", filetrop: "tropfiles", troppdf: "tropfiles" }[site] || site;
+    site = { troppix: "tropfiles", filetrop: "tropfiles", troppdf: "tropfiles", tropgeo: "tropmeta", tropchess: "tropmeta" }[site] || site;
     if (!site) return;
     if (action && action !== "Visited") { if (action.indexOf("Sent to ")) give(site, XP_LOG, action, { id: site + "|" + action, max: 5 }); }
     else give(site, XP_VISIT, "", { id: "visit", max: 5, once: "v:" + site }); // the first five tools you open each day
@@ -364,7 +472,7 @@
   }
 
   /* ---- Shared chrome -------------------------------------------------- */
-  var GLYPHS = {"trophub": "<circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10.5\" ry=\"3.6\" transform=\"rotate(-22 12 12)\"/>", "tropyglot": "<path d=\"M3 5.5A2.5 2.5 0 0 1 5.5 3h7A2.5 2.5 0 0 1 15 5.5v4A2.5 2.5 0 0 1 12.5 12H8l-3.5 3v-3.2A2.5 2.5 0 0 1 3 9.5z\"/><path d=\"M18 8.5h.5A2.5 2.5 0 0 1 21 11v4a2.5 2.5 0 0 1-2.5 2.5V21L15 17.5h-3.5A2.5 2.5 0 0 1 9 15v-.5\"/>", "tropcode": "<path d=\"M8 7l-5 5 5 5\"/><path d=\"M16 7l5 5-5 5\"/><path d=\"M13.5 4l-3 16\"/>", "tropcards": "<path d=\"M8.5 3.5h9A2.5 2.5 0 0 1 20 6v11.5\"/><rect x=\"4\" y=\"6.5\" width=\"12.5\" height=\"14\" rx=\"2.5\"/>", "trally": "<path d=\"M3 12.6V4.5A1.5 1.5 0 0 1 4.5 3h8.1a1.5 1.5 0 0 1 1.06.44l7 7a1.5 1.5 0 0 1 0 2.12l-8.1 8.1a1.5 1.5 0 0 1-2.12 0l-7-7A1.5 1.5 0 0 1 3 12.6z\"/><circle cx=\"8\" cy=\"8\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/>", "tropsplit": "<path d=\"M12 21v-7\"/><path d=\"M12 14L6 6\"/><path d=\"M12 14l6-8\"/><path d=\"M4 9V5h4\"/><path d=\"M20 9V5h-4\"/>", "tropsave": "<ellipse cx=\"12\" cy=\"6\" rx=\"7\" ry=\"2.8\"/><path d=\"M5 6v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6\"/><path d=\"M5 10v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4\"/><path d=\"M5 14v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4\"/>", "traveltropia": "<path d=\"M21 3L3 10.5l7.2 2.8L13 20.5z\"/><path d=\"M21 3L10.2 13.3\"/>", "troppack": "<rect x=\"3.5\" y=\"7\" width=\"17\" height=\"13\" rx=\"2.5\"/><path d=\"M9 7V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V7\"/><path d=\"M8 7v13\"/><path d=\"M16 7v13\"/>", "tropzone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3.5 2\"/>", "troppalette": "<path d=\"M12 3a9 9 0 0 0 0 18c1.4 0 2-1 2-2 0-.6-.3-1-.6-1.4-.3-.4-.6-.8-.6-1.4 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10\" cy=\"7\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"14.8\" cy=\"7.2\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>", "tralue": "<rect x=\"2.5\" y=\"8\" width=\"19\" height=\"8\" rx=\"1.5\"/><path d=\"M6.5 8v3\"/><path d=\"M10 8v4.5\"/><path d=\"M13.5 8v3\"/><path d=\"M17 8v4.5\"/>", "tropqr": "<rect x=\"3.5\" y=\"3.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14.5\" y=\"3.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"3.5\" y=\"14.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"3\" height=\"3\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"18\" y=\"18\" width=\"3\" height=\"3\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"18\" y=\"14\" width=\"2.5\" height=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"18\" width=\"2.5\" height=\"2.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropfiles": "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5\"/><path d=\"M9 13h6\"/><path d=\"M9 17h4\"/>", "troptext": "<path d=\"M4 6h16\"/><path d=\"M4 10.5h16\"/><path d=\"M4 15h16\"/><path d=\"M4 19.5h9\"/>", "tropfit": "<path d=\"M12 7.5a2.2 2.2 0 1 1 2.2-2.2c0 1-.8 1.5-1.5 1.9-.5.3-.7.6-.7 1.1V9\"/><path d=\"M12 9l-8.6 6.2c-.9.7-.4 2 .7 2h15.8c1.1 0 1.6-1.3.7-2z\"/>", "tropchef": "<path d=\"M7 14.5a4 4 0 0 1-.6-7.9A5.5 5.5 0 0 1 17.6 6.6 4 4 0 0 1 17 14.5V20H7z\"/><path d=\"M7 17h10\"/>", "troptype": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"2\"/><path d=\"M7.5 14.5h9\"/><circle cx=\"6.5\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"13.5\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>", "tropgeo": "<path d=\"M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z\"/><circle cx=\"12\" cy=\"9.5\" r=\"2.6\"/>", "tropchess": "<path d=\"M7 20h11\"/><path d=\"M8 20c0-3 1.6-4.6 3.5-6.2-1.5.1-3.3.9-4.4 1.6L5.6 13.6C7 10 9 6.5 11 5l.6-2 2 2.3c2.6 1.1 4.2 4.1 4.2 7.2V20\"/><circle cx=\"12.3\" cy=\"8.4\" r=\".9\" fill=\"currentColor\" stroke=\"none\"/>", "tropnotes": "<path d=\"M5 3.5h14A1.5 1.5 0 0 1 20.5 5v10l-5.5 5.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5z\"/><path d=\"M20.5 15H16.5a1.5 1.5 0 0 0-1.5 1.5v4\"/><path d=\"M7.5 8.5h9\"/><path d=\"M7.5 12.5h6\"/>", "tropshop": "<path d=\"M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6\"/><circle cx=\"9.5\" cy=\"20\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17\" cy=\"20\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropbudget": "<path d=\"M21 12.5A9 9 0 1 1 11.5 3v9.5z\"/><path d=\"M15 2.8A9 9 0 0 1 21.2 9H15z\"/>", "tropgym": "<path d=\"M6.5 7v10\"/><path d=\"M17.5 7v10\"/><path d=\"M3.5 9.5v5\"/><path d=\"M20.5 9.5v5\"/><path d=\"M6.5 12h11\"/>", "tropunits": "<path d=\"M4 8h15\"/><path d=\"M15.5 4.5L19 8l-3.5 3.5\"/><path d=\"M20 16H5\"/><path d=\"M8.5 12.5L5 16l3.5 3.5\"/>", "troppass": "<rect x=\"4.5\" y=\"10.5\" width=\"15\" height=\"10.5\" rx=\"2.5\"/><path d=\"M8 10.5V7.5a4 4 0 0 1 8 0v3\"/><circle cx=\"12\" cy=\"15.7\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "troppick": "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"3.5\"/><circle cx=\"8.3\" cy=\"8.3\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.7\" cy=\"15.7\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropdev": "<path d=\"M8.5 3.5H8A2.5 2.5 0 0 0 5.5 6v3.2c0 1-.8 2-2 2.8 1.2.8 2 1.8 2 2.8V18A2.5 2.5 0 0 0 8 20.5h.5\"/><path d=\"M15.5 3.5h.5A2.5 2.5 0 0 1 18.5 6v3.2c0 1 .8 2 2 2.8-1.2.8-2 1.8-2 2.8V18a2.5 2.5 0 0 1-2.5 2.5h-.5\"/>", "tropmusic": "<path d=\"M9 18V5.5l11-2.2V16\"/><path d=\"M9 9.2l11-2.2\"/><ellipse cx=\"6.3\" cy=\"18\" rx=\"2.8\" ry=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><ellipse cx=\"17.3\" cy=\"16\" rx=\"2.8\" ry=\"2.3\" fill=\"currentColor\" stroke=\"none\"/>", "tropbench": "<path d=\"M13.5 2.5L4.5 14h7l-1 7.5 9-11.5h-7z\" stroke-linejoin=\"round\"/>", "tropdraw": "<path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4.5 1.5L5 15z\"/><path d=\"M14.5 5.5l3 3\"/>", "tropcss": "<rect x=\"7.5\" y=\"7.5\" width=\"13\" height=\"13\" rx=\"3.5\" stroke-dasharray=\"2.2 2.4\"/><rect x=\"3.5\" y=\"3.5\" width=\"13\" height=\"13\" rx=\"3.5\"/>", "tropsudoku": "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"2\"/><path d=\"M9.2 3.5v17\"/><path d=\"M14.8 3.5v17\"/><path d=\"M3.5 9.2h17\"/><path d=\"M3.5 14.8h17\"/>", "tropdaily": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"3\"/><path d=\"M8 2.8v4\"/><path d=\"M16 2.8v4\"/><path d=\"M8.3 13.2l2.6 2.6 4.8-5\"/>", "troptrivia": "<path d=\"M7.8 8.2a4.2 4.2 0 1 1 6.3 3.6c-1.3.8-2.1 1.7-2.1 3.2v.4\"/><circle cx=\"12\" cy=\"19.6\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/>"}; /*GLYPHS*/
+  var GLYPHS = {"trophub": "<circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/><ellipse cx=\"12\" cy=\"12\" rx=\"10.5\" ry=\"3.6\" transform=\"rotate(-22 12 12)\"/>", "tropyglot": "<path d=\"M3 5.5A2.5 2.5 0 0 1 5.5 3h7A2.5 2.5 0 0 1 15 5.5v4A2.5 2.5 0 0 1 12.5 12H8l-3.5 3v-3.2A2.5 2.5 0 0 1 3 9.5z\"/><path d=\"M18 8.5h.5A2.5 2.5 0 0 1 21 11v4a2.5 2.5 0 0 1-2.5 2.5V21L15 17.5h-3.5A2.5 2.5 0 0 1 9 15v-.5\"/>", "tropcode": "<path d=\"M8 7l-5 5 5 5\"/><path d=\"M16 7l5 5-5 5\"/><path d=\"M13.5 4l-3 16\"/>", "tropcards": "<path d=\"M8.5 3.5h9A2.5 2.5 0 0 1 20 6v11.5\"/><rect x=\"4\" y=\"6.5\" width=\"12.5\" height=\"14\" rx=\"2.5\"/>", "trally": "<path d=\"M3 12.6V4.5A1.5 1.5 0 0 1 4.5 3h8.1a1.5 1.5 0 0 1 1.06.44l7 7a1.5 1.5 0 0 1 0 2.12l-8.1 8.1a1.5 1.5 0 0 1-2.12 0l-7-7A1.5 1.5 0 0 1 3 12.6z\"/><circle cx=\"8\" cy=\"8\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/>", "tropsplit": "<path d=\"M12 21v-7\"/><path d=\"M12 14L6 6\"/><path d=\"M12 14l6-8\"/><path d=\"M4 9V5h4\"/><path d=\"M20 9V5h-4\"/>", "tropsave": "<ellipse cx=\"12\" cy=\"6\" rx=\"7\" ry=\"2.8\"/><path d=\"M5 6v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6\"/><path d=\"M5 10v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4\"/><path d=\"M5 14v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4\"/>", "traveltropia": "<path d=\"M21 3L3 10.5l7.2 2.8L13 20.5z\"/><path d=\"M21 3L10.2 13.3\"/>", "troppack": "<rect x=\"3.5\" y=\"7\" width=\"17\" height=\"13\" rx=\"2.5\"/><path d=\"M9 7V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V7\"/><path d=\"M8 7v13\"/><path d=\"M16 7v13\"/>", "tropzone": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7v5l3.5 2\"/>", "troppalette": "<path d=\"M12 3a9 9 0 0 0 0 18c1.4 0 2-1 2-2 0-.6-.3-1-.6-1.4-.3-.4-.6-.8-.6-1.4 0-1 .8-1.7 1.8-1.7H17a4 4 0 0 0 4-4C21 6.6 17 3 12 3z\"/><circle cx=\"7.5\" cy=\"11\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10\" cy=\"7\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"14.8\" cy=\"7.2\" r=\"1.4\" fill=\"currentColor\" stroke=\"none\"/>", "tralue": "<rect x=\"2.5\" y=\"8\" width=\"19\" height=\"8\" rx=\"1.5\"/><path d=\"M6.5 8v3\"/><path d=\"M10 8v4.5\"/><path d=\"M13.5 8v3\"/><path d=\"M17 8v4.5\"/>", "tropqr": "<rect x=\"3.5\" y=\"3.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14.5\" y=\"3.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"3.5\" y=\"14.5\" width=\"6\" height=\"6\" rx=\"1\"/><rect x=\"14\" y=\"14\" width=\"3\" height=\"3\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"18\" y=\"18\" width=\"3\" height=\"3\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"18\" y=\"14\" width=\"2.5\" height=\"2.5\" fill=\"currentColor\" stroke=\"none\"/><rect x=\"14\" y=\"18\" width=\"2.5\" height=\"2.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropfiles": "<path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5\"/><path d=\"M9 13h6\"/><path d=\"M9 17h4\"/>", "troptext": "<path d=\"M4 6h16\"/><path d=\"M4 10.5h16\"/><path d=\"M4 15h16\"/><path d=\"M4 19.5h9\"/>", "tropfit": "<path d=\"M12 7.5a2.2 2.2 0 1 1 2.2-2.2c0 1-.8 1.5-1.5 1.9-.5.3-.7.6-.7 1.1V9\"/><path d=\"M12 9l-8.6 6.2c-.9.7-.4 2 .7 2h15.8c1.1 0 1.6-1.3.7-2z\"/>", "tropchef": "<path d=\"M7 14.5a4 4 0 0 1-.6-7.9A5.5 5.5 0 0 1 17.6 6.6 4 4 0 0 1 17 14.5V20H7z\"/><path d=\"M7 17h10\"/>", "troptype": "<rect x=\"2.5\" y=\"6\" width=\"19\" height=\"12\" rx=\"2\"/><path d=\"M7.5 14.5h9\"/><circle cx=\"6.5\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"10\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"13.5\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17\" cy=\"10\" r=\"1\" fill=\"currentColor\" stroke=\"none\"/>", "tropmeta": "<path d=\"M4 4l5 5\"/><path d=\"M9 4L4 9\"/><circle cx=\"17.5\" cy=\"17.5\" r=\"3\"/><path d=\"M6.5 14v2.5a3 3 0 0 0 3 3H11\"/><path d=\"M13.5 6.5H19\"/><path d=\"M16.5 3.5l3 3-3 3\"/>", "tropnotes": "<path d=\"M5 3.5h14A1.5 1.5 0 0 1 20.5 5v10l-5.5 5.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5z\"/><path d=\"M20.5 15H16.5a1.5 1.5 0 0 0-1.5 1.5v4\"/><path d=\"M7.5 8.5h9\"/><path d=\"M7.5 12.5h6\"/>", "tropshop": "<path d=\"M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6\"/><circle cx=\"9.5\" cy=\"20\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"17\" cy=\"20\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropbudget": "<path d=\"M21 12.5A9 9 0 1 1 11.5 3v9.5z\"/><path d=\"M15 2.8A9 9 0 0 1 21.2 9H15z\"/>", "tropgym": "<path d=\"M6.5 7v10\"/><path d=\"M17.5 7v10\"/><path d=\"M3.5 9.5v5\"/><path d=\"M20.5 9.5v5\"/><path d=\"M6.5 12h11\"/>", "tropunits": "<path d=\"M4 8h15\"/><path d=\"M15.5 4.5L19 8l-3.5 3.5\"/><path d=\"M20 16H5\"/><path d=\"M8.5 12.5L5 16l3.5 3.5\"/>", "troppass": "<rect x=\"4.5\" y=\"10.5\" width=\"15\" height=\"10.5\" rx=\"2.5\"/><path d=\"M8 10.5V7.5a4 4 0 0 1 8 0v3\"/><circle cx=\"12\" cy=\"15.7\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "troppick": "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"3.5\"/><circle cx=\"8.3\" cy=\"8.3\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"12\" cy=\"12\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"15.7\" cy=\"15.7\" r=\"1.5\" fill=\"currentColor\" stroke=\"none\"/>", "tropdev": "<path d=\"M8.5 3.5H8A2.5 2.5 0 0 0 5.5 6v3.2c0 1-.8 2-2 2.8 1.2.8 2 1.8 2 2.8V18A2.5 2.5 0 0 0 8 20.5h.5\"/><path d=\"M15.5 3.5h.5A2.5 2.5 0 0 1 18.5 6v3.2c0 1 .8 2 2 2.8-1.2.8-2 1.8-2 2.8V18a2.5 2.5 0 0 1-2.5 2.5h-.5\"/>", "tropmusic": "<path d=\"M9 18V5.5l11-2.2V16\"/><path d=\"M9 9.2l11-2.2\"/><ellipse cx=\"6.3\" cy=\"18\" rx=\"2.8\" ry=\"2.3\" fill=\"currentColor\" stroke=\"none\"/><ellipse cx=\"17.3\" cy=\"16\" rx=\"2.8\" ry=\"2.3\" fill=\"currentColor\" stroke=\"none\"/>", "tropbench": "<path d=\"M13.5 2.5L4.5 14h7l-1 7.5 9-11.5h-7z\" stroke-linejoin=\"round\"/>", "tropdraw": "<path d=\"M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4.5 1.5L5 15z\"/><path d=\"M14.5 5.5l3 3\"/>", "tropcss": "<rect x=\"7.5\" y=\"7.5\" width=\"13\" height=\"13\" rx=\"3.5\" stroke-dasharray=\"2.2 2.4\"/><rect x=\"3.5\" y=\"3.5\" width=\"13\" height=\"13\" rx=\"3.5\"/>", "tropsudoku": "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"2\"/><path d=\"M9.2 3.5v17\"/><path d=\"M14.8 3.5v17\"/><path d=\"M3.5 9.2h17\"/><path d=\"M3.5 14.8h17\"/>", "tropdaily": "<rect x=\"3.5\" y=\"5\" width=\"17\" height=\"15.5\" rx=\"3\"/><path d=\"M8 2.8v4\"/><path d=\"M16 2.8v4\"/><path d=\"M8.3 13.2l2.6 2.6 4.8-5\"/>", "troptrivia": "<path d=\"M7.8 8.2a4.2 4.2 0 1 1 6.3 3.6c-1.3.8-2.1 1.7-2.1 3.2v.4\"/><circle cx=\"12\" cy=\"19.6\" r=\"1.6\" fill=\"currentColor\" stroke=\"none\"/>"}; /*GLYPHS*/
   // a tool's symbol as inline SVG (falls back to its short text icon)
   function glyph(s) {
     if (typeof s === "string") s = SITES.filter(function (x) { return x.id === s; })[0];
@@ -374,19 +482,70 @@
   }
   /* The logo: a planet in the colour of the tool you're in, with a moon that passes in front of it and behind it.
      The moving parts are in tropverse.css (.tv-logo). */
-  var MOON = '<g class="tv-logo__x"><g class="tv-logo__y"><circle r="2.1" class="tv-logo__moon"/></g></g>';
-  var ICON_MARK = '<svg class="tv-logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs>' +
-    '<linearGradient id="tvLogoP" x1=".2" y1=".05" x2=".8" y2=".95"><stop offset="0" class="tv-logo__p1"/><stop offset=".5" class="tv-logo__p2"/><stop offset="1" class="tv-logo__p3"/></linearGradient>' +
-    '<linearGradient id="tvLogoR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="tv-logo__r1"/><stop offset="1" class="tv-logo__r2"/></linearGradient></defs>' +
-    '<g transform="translate(24 24)"><g class="tv-logo__tilt"><path d="M-19 0A19 6.4 0 0 1 19 0" stroke="url(#tvLogoR)" stroke-width="2.3" stroke-linecap="round" opacity=".5"/><g class="tv-logo__back">' + MOON + "</g></g>" +
-    '<circle r="11.4" fill="url(#tvLogoP)"/><ellipse cx="-3.9" cy="-5.4" rx="4.6" ry="2.7" fill="#fff" opacity=".28" transform="rotate(-32 -3.9 -5.4)"/>' +
-    '<g class="tv-logo__tilt"><path d="M19 0A19 6.4 0 0 1-19 0" stroke="url(#tvLogoR)" stroke-width="2.3" stroke-linecap="round"/><g class="tv-logo__front">' + MOON + "</g></g></g></svg>";
-  var ICON_GRID =
-    '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="2" y="2" width="5" height="5" rx="1.4"/><rect x="9" y="2" width="5" height="5" rx="1.4"/><rect x="2" y="9" width="5" height="5" rx="1.4"/><rect x="9" y="9" width="5" height="5" rx="1.4"/></svg>';
+  // which: an animation from SKINS.logo
+  var logoCount = 0;
+  function logoMark(which) {
+    var id = "tvLogo" + ++logoCount;
+    var moon = function (r, style) { return '<g class="tv-logo__x"' + (style ? ' style="' + style + '"' : "") + '><g class="tv-logo__y"><circle r="' + (r || 2.1) + '" class="tv-logo__moon"/></g></g>'; };
+    // one ring with its moons: the half behind the planet and the half in front of it
+    var ring = function (front, moons, cls) {
+      return '<g class="tv-logo__tilt' + (cls || "") + '"><path d="' + (front ? "M19 0A19 6.4 0 0 1-19 0" : "M-19 0A19 6.4 0 0 1 19 0") + '" stroke="url(#' + id + 'R)" stroke-width="2.3" stroke-linecap="round"' + (front ? "" : ' opacity=".5"') + "/>" +
+        moons.map(function (m) { return '<g class="tv-logo__' + (front ? "front" : "back") + '"' + (m[1] ? ' style="' + m[1] + '"' : "") + ">" + moon(m[0], m[1]) + "</g>"; }).join("") + "</g>";
+    };
+    var HALF = "--o:calc(var(--t) / -2);--f:-1", moons = [[2.1, ""]], under = "", over = "", rings = [""];
+    if (which === "moons") moons.push([1.5, HALF]);
+    if (which === "comet") for (var i = 1; i < 7; i++) moons.unshift([2.1 - i * 0.24, "--o:calc(var(--t) / -1 + " + (i * 0.075).toFixed(3) + "s)"]);
+    if (which === "atom") rings.push(" is-2");
+    if (which === "pulse") under = '<circle r="11.4" class="tv-logo__wave"/><circle r="11.4" class="tv-logo__wave is-2"/>';
+    if (which === "night") over = '<clipPath id="' + id + 'C"><circle r="11.4"/></clipPath><g clip-path="url(#' + id + 'C)"><circle r="13" class="tv-logo__night"/></g>';
+    if (which === "stars") over = [[-17, -15, 3.4], [16, -17, 2.6], [20, 9, 3], [-20, 12, 2.4], [2, 20, 2.8], [1, -21, 2]].map(function (p, n) {
+      return '<g transform="translate(' + p[0] + " " + p[1] + ") scale(" + p[2] + ')"><path class="tv-logo__star" style="animation-delay:' + -n * 0.55 + 's" d="M0-1.3Q.18-.18 1.3 0 .18.18 0 1.3-.18.18-1.3 0-.18-.18 0-1.3z"/></g>';
+    }).join("");
+    if (which === "nova") {
+      for (var a = 0; a < 12; a++) under += '<path d="M0-13.5V' + (a % 2 ? -18 : -22) + '" transform="rotate(' + a * 30 + ')"/>';
+      under = '<g class="tv-logo__rays">' + under + "</g>";
+    }
+    var draw = function (front) { return rings.map(function (c, n) { return ring(front, n ? [[1.8, HALF]] : moons, c); }).join(""); };
+    return '<svg class="tv-logo tv-logo--' + which + '" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs>' +
+      '<linearGradient id="' + id + 'P" x1=".2" y1=".05" x2=".8" y2=".95"><stop offset="0" class="tv-logo__p1"/><stop offset=".5" class="tv-logo__p2"/><stop offset="1" class="tv-logo__p3"/></linearGradient>' +
+      '<linearGradient id="' + id + 'R" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="tv-logo__r1"/><stop offset="1" class="tv-logo__r2"/></linearGradient></defs>' +
+      '<g transform="translate(24 24)"><g class="tv-logo__all">' + under + draw(false) +
+      '<g class="tv-logo__planet"><circle r="11.4" fill="url(#' + id + 'P)"/><ellipse cx="-3.9" cy="-5.4" rx="4.6" ry="2.7" fill="#fff" opacity=".28" transform="rotate(-32 -3.9 -5.4)"/></g>' +
+      (which === "night" ? over : "") + draw(true) + (which === "night" ? "" : over) + "</g></g></svg>";
+  }
+  /* Profile frames, drawn around a picture with radius 38 in the middle of a 100 by 100 square */
+  var FRAMES = (function () {
+    var around = function (n, f) { for (var i = 0, o = ""; i < n; i++) o += f((i * 360) / n, i); return o; };
+    var arc = function (from, to, r) {
+      var p = function (d) { return (r * Math.sin(d * Math.PI / 180)).toFixed(2) + " " + (-r * Math.cos(d * Math.PI / 180)).toFixed(2); };
+      return "M" + p(from) + "A" + r + " " + r + " 0 " + (to - from > 180 ? 1 : 0) + " 1 " + p(to);
+    };
+    var spin = function (inside, time) { return '<g class="tv-frame__spin" style="--t:' + time + 's">' + inside + "</g>"; };
+    var star = function (x, y, k, n) { return '<g transform="translate(' + x + " " + y + ") scale(" + k + ')"><path class="tv-logo__star" style="animation-delay:' + -n * 0.6 + 's" d="M0-1.3Q.18-.18 1.3 0 .18.18 0 1.3-.18.18-1.3 0-.18-.18 0-1.3z"/></g>'; };
+    var gold = "#e9b93c";
+    return {
+      ring: '<circle r="44" stroke="var(--tv-accent)" stroke-width="5"/>',
+      stitch: spin('<circle r="44" stroke="var(--tv-accent)" stroke-width="5" stroke-linecap="round" pathLength="120" stroke-dasharray="5 5"/>', 24),
+      petals: spin(around(10, function (d) { return '<path d="M-13-38Q-13-50 0-50T13-38A40 40 0 0 0-13-38z" fill="' + (d % 72 ? "#ff9ec4" : "#ffc2da") + '" transform="rotate(' + d + ')"/>'; }), 40),
+      duo: spin('<path d="' + arc(6, 174, 44) + '" stroke="#ff8a5c" stroke-width="6" stroke-linecap="round"/><path d="' + arc(186, 354, 44) + '" stroke="#2fc4a8" stroke-width="6" stroke-linecap="round"/>', 9),
+      laurel: '<path d="' + arc(198, 330, 43) + '" stroke="#4f9a4a" stroke-width="1.8"/><path d="' + arc(30, 162, 43) + '" stroke="#4f9a4a" stroke-width="1.8"/>' +
+        [1, -1].map(function (m) { return '<g transform="scale(' + m + ' 1)">' + [34, 54, 74, 94, 114, 134, 154].map(function (d, i) { return '<g transform="rotate(' + d + ') translate(0 -44)"><path d="M4 2Q-6 6-10-1-2-7 4 2z" fill="' + (i % 2 ? "#63b45b" : "#86cf6e") + '"/><path d="M4-2Q-3-10-8-6-6 0 4-2z" fill="#4f9a4a"/></g>'; }).join("") + "</g>"; }).join(""),
+      moon: '<circle r="44" stroke="var(--tv-line-bold)" stroke-width="2"/>' + spin('<circle cy="-44" r="6" fill="var(--tv-accent)"/><circle cx="-1.8" cy="-45.6" r="1.7" fill="#fff" opacity=".55"/>', 7),
+      rainbow: spin(around(24, function (d) { return '<path d="' + arc(d - 0.5, d + 15.5, 44) + '" stroke="hsl(' + d + ' 85% 62%)" stroke-width="6"/>'; }), 10),
+      crown: '<circle r="43" stroke="' + gold + '" stroke-width="4.5"/><path d="M-19-37L-22-57-10-48 0-61 10-48 22-57 19-37Q0-44-19-37z" fill="' + gold + '" stroke="#a87812" stroke-width="1.6" stroke-linejoin="round"/><circle cy="-47" r="2.6" fill="#d9486a"/><circle cx="-12" cy="-44.5" r="1.9" fill="#4aa8e0"/><circle cx="12" cy="-44.5" r="1.9" fill="#4aa8e0"/>',
+      cosmic: spin(around(24, function (d) { var k = Math.abs(d - 180) / 180; return '<path d="' + arc(d - 0.5, d + 15.5, 43.5) + '" stroke="hsl(' + (190 + 130 * k) + ' 90% 64%)" stroke-width="7"/>'; }), 14) +
+        spin('<circle cy="-44" r="6.5" fill="#ff8a5c"/><ellipse cy="-44" rx="10" ry="2.8" stroke="#ffd9a8" stroke-width="1.6" transform="rotate(-20 0 -44)"/><circle cy="45" r="4.2" fill="#8ff0dc"/>', 11) + star(-37, -33, 7, 0) + star(40, 27, 6, 1) + star(-28, 40, 5, 2) + star(33, -37, 5, 3)
+    };
+  })();
+  function frameArt(id) {
+    return FRAMES[id] ? '<svg class="tv-frame" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g transform="translate(50 50)">' + FRAMES[id] + "</g></svg>" : "";
+  }
   var ICON_SUN =
     '<svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
   var ICON_MOON =
     '<svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+
+  var ICON_SEARCH = '<svg class="tv-find__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>';
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -425,18 +584,21 @@
     bar.innerHTML =
       '<div class="tv-bar__inner">' +
       '<div class="tv-bar__side">' +
-      '<button class="tv-bar__btn" type="button" data-tv="switch" aria-haspopup="true" aria-expanded="false" aria-controls="tv-switcher" aria-label="All tools" title="All tools (Ctrl K)">' +
-      ICON_GRID + '<span class="tv-bar__label">Tools</span></button>' +
+      '<div class="tv-find">' +
+      '<button class="tv-bar__btn tv-find__open" type="button" data-tv="switch" aria-haspopup="true" aria-expanded="false" aria-controls="tv-switcher" aria-label="Search all tools or add something">' +
+      ICON_SEARCH + '<span class="tv-find__label">Search</span></button>' +
+      '<div class="tv-find__box">' + ICON_SEARCH +
+      '<input class="tv-switcher__search" type="search" placeholder="Find a tool or add…" title="Find a tool by name, or add something (Ctrl K)" aria-label="Find a tool or add something" aria-controls="tv-switcher" autocomplete="off">' +
+      '<button class="tv-find__close" type="button" aria-label="Close search">✕</button></div></div>' +
       (mine && mine.id !== "trophub" ? '<a class="tv-bar__site" href="' + siteUrl(mine) + '">' + esc(mine.name) + "</a>" : "") +
       "</div>" +
-      '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' + ICON_MARK + '<span class="tv-bar__word">TropVerse</span></a>' +
+      '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' + logoMark(getSkin().logo) + '<span class="tv-bar__word">TropVerse</span></a>' +
       '<div class="tv-bar__side tv-bar__side--end">' +
       '<button class="tv-bar__btn tv-bar__btn--icon" type="button" data-tv="theme" aria-label="Switch light or dark theme" title="Light or dark">' +
       ICON_SUN + ICON_MOON + "</button>" +
       '<button class="tv-bar__me" type="button" data-tv="account" aria-haspopup="dialog"></button>' +
       "</div>" +
       '<div class="tv-switcher" id="tv-switcher" role="dialog" aria-label="All TropVerse sites" hidden>' +
-      '<input class="tv-switcher__search" type="search" placeholder="Search, or type anything: 2 eggs, €12 lunch…" aria-label="Search sites or add something" autocomplete="off">' +
       '<div class="tv-do" hidden></div>' +
       '<nav class="tv-switcher__grid">' + items + '<p class="tv-switcher__none" hidden>No site matches.</p></nav>' +
       '<div class="tv-switcher__stuff" hidden></div>' +
@@ -466,16 +628,25 @@
       }).join("") : "";
       none.hidden = shown > 0 || found.length > 0 || q.length > 2;
     }
+    var findBox = bar.querySelector(".tv-find");
     function open(v) {
+      var was = !sw.hidden;
       sw.hidden = !v;
+      bar.classList.toggle("is-searching", v);
       btn.setAttribute("aria-expanded", v ? "true" : "false");
       if (v) {
-        search.value = "";
-        filter();
+        if (!was) filter();
         search.focus();
+      } else {
+        search.value = "";
+        search.blur();
       }
     }
-    search.addEventListener("input", filter);
+    function show() { if (sw.hidden) open(true); }
+    search.addEventListener("focus", show);
+    search.addEventListener("click", show);
+    search.addEventListener("input", function () { if (document.activeElement === search) show(); filter(); });
+    bar.querySelector(".tv-find__close").addEventListener("click", function (e) { e.stopPropagation(); open(false); });
     // "2 eggs", "€12 lunch", "buy milk": quick add from any page (assets/connect.js, loaded when first needed)
     var doBox = bar.querySelector(".tv-do"), quick = null;
     function loadQuick() {
@@ -486,7 +657,7 @@
     }
     search.addEventListener("focus", loadQuick);
     function visibleLinks() { return Array.prototype.filter.call(links, function (l) { return !l.hidden; }); }
-    sw.addEventListener("keydown", function (e) {
+    function arrows(e) {
       if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
       var vis = visibleLinks(); if (!vis.length) return;
       e.preventDefault();
@@ -496,7 +667,9 @@
       var j = e.key === "ArrowDown" ? i + cols : i - cols;
       if (j < 0) { search.focus(); return; }
       vis[Math.min(vis.length - 1, j)].focus();
-    });
+    }
+    sw.addEventListener("keydown", arrows);
+    search.addEventListener("keydown", arrows);
     search.addEventListener("keydown", function (e) {
       if (e.key === "Enter") {
         if (e.defaultPrevented || (quick && quick.run && quick.run())) return;
@@ -515,21 +688,29 @@
       open(sw.hidden);
     });
     document.addEventListener("click", function (e) {
-      if (!sw.hidden && !sw.contains(e.target)) open(false);
+      if (!sw.hidden && !sw.contains(e.target) && !findBox.contains(e.target)) open(false);
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && !sw.hidden) {
+        e.preventDefault();
         open(false);
         btn.focus();
       }
       if ((e.ctrlKey || e.metaKey) && !e.altKey && !e.shiftKey && (e.key === "k" || e.key === "K")) {
         e.preventDefault();
-        open(sw.hidden);
+        var mid = bar.classList.contains("is-findaway") && document.querySelector(".hub-search input");
+        if (mid) { mid.focus(); mid.select(); mid.scrollIntoView({ block: "center" }); }
+        else open(sw.hidden);
       }
     });
     bar.querySelector('[data-tv="theme"]').addEventListener("click", toggleTheme);
     bar.querySelector('[data-tv="account"]').addEventListener("click", function () { openAccount(); });
     showMe(bar);
+    document.addEventListener("tropverse:skin", function () {
+      var l = bar.querySelector(".tv-bar__home .tv-logo"), now = getSkin().logo;
+      if (l && !l.classList.contains("tv-logo--" + now)) l.outerHTML = logoMark(now);
+      showMe(bar);
+    });
     ["tropverse:sync", "tropverse:synced", "tropverse:profile"].forEach(function (t) { document.addEventListener(t, function () { showMe(bar); }); });
     window.addEventListener("storage", function (e) { if (e.key === KEY_PROFILE || e.key === "tropverse.auth") showMe(bar); });
     window.addEventListener("pageshow", function (e) { if (e.persisted) showMe(bar); });
@@ -539,15 +720,20 @@
 
   /* the bar gets a little lower and less see-through once you scroll, and the logo's ring tilts along */
   function followScroll(bar) {
-    var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, due = false;
+    // on the home page the header search only shows once the big one in the middle has scrolled away
+    var mid = null, calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, due = false;
     function step() {
       due = false;
       var y = Math.max(0, window.scrollY);
       bar.classList.toggle("is-scrolled", y > 8);
+      mid = mid || document.querySelector(".hub-search");
+      if (mid) bar.classList.toggle("is-findaway", mid.getBoundingClientRect().bottom > bar.getBoundingClientRect().bottom);
       if (!calm) bar.style.setProperty("--tv-tilt", (-22 + 16 * Math.sin(y / 320)).toFixed(1) + "deg");
     }
     window.addEventListener("scroll", function () { if (!due) { due = true; requestAnimationFrame(step); } }, { passive: true });
+    window.addEventListener("resize", step);
     step();
+    requestAnimationFrame(step); // the bar is not in the page yet on the first call
   }
 
   /* ---- you: name, picture and colour (synced by assets/cloud.js, changed in assets/account.js) ---- */
@@ -563,10 +749,11 @@
       photo: typeof p.photo === "string" && p.photo.length < 200000 && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(p.photo) ? p.photo : ""
     };
   }
-  function avatar() {
+  function avatar(withFrame) { // withFrame: another frame than the one you picked
+    var frame = frameArt(withFrame || getSkin().frame);
     var p = getProfile(), letter = Array.from(p.name || p.email || "?")[0].toUpperCase();
     var inside = p.look === "photo" && p.photo ? '<img src="' + p.photo + '" alt="">' : p.look === "emoji" && p.emoji ? "<i>" + esc(p.emoji) + "</i>" : "<b>" + esc(letter) + "</b>";
-    return '<span class="tv-avatar" style="--c:' + p.color + '" aria-hidden="true">' + inside + "</span>";
+    return '<span class="tv-avatar' + (frame ? " has-frame" : "") + '" style="--c:' + p.color + '" aria-hidden="true">' + inside + frame + "</span>";
   }
   function showMe(bar) {
     var b = bar.querySelector('[data-tv="account"]'), on = signedIn(), p = getProfile();
@@ -584,6 +771,10 @@
       sc.onload = function () { ready() ? ok() : no(); }; sc.onerror = function () { sc.remove(); no(); };
       document.head.appendChild(sc);
     });
+  }
+  function openThemes() {
+    return loadScript("themes.js", function () { return !!window.TropThemes; })
+      .then(function () { window.TropThemes.open(); }, function () { toast("Couldn't open the themes. Check your connection and try again."); });
   }
   function openAccount(view) {
     return loadScript("cloud.js", function () { return !!window.TropCloud; })
@@ -919,6 +1110,13 @@
     profile: getProfile,
     avatar: avatar,
     openAccount: openAccount,
+    openThemes: openThemes,
+    skins: SKINS,
+    getSkin: getSkin,
+    setSkin: setSkin,
+    trySkin: trySkin,
+    skinTokens: skinTokens,
+    logoMark: logoMark,
     updateBar: updateBar,
     base: base,
     sendMenu: sendMenu,
@@ -935,7 +1133,7 @@
     },
     url: function (id) {
       var s = find(id);
-      return s ? siteUrl(s) : null;
+      return s ? siteUrl(s) + (MOVED.hasOwnProperty(id) ? MOVED[id][1] : "") : null;
     },
     log: log,
     award: award,

@@ -129,6 +129,31 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
     .prs span { display: block; font-size: 11.5px; color: var(--tv-text-3); }
     .prs b { font-size: 17px; font-variant-numeric: tabular-nums; }
     .exlist { display: grid; gap: 12px; }
+    .gdlg { width: min(520px, calc(100vw - 24px)); max-height: min(88vh, 88dvh); overflow-y: auto; }
+    .gdlg h2 { margin: 0; font-size: 19px; }
+    .gdlg h3 { margin: 12px 0 4px; font-size: 14px; }
+    .gdlg ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; }
+    .gdlg__top { display: flex; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .gfig { display: block; width: 100%; max-height: 40vh; background: var(--tv-raised); border: 1px solid var(--tv-line); border-radius: 14px; margin-top: 10px; cursor: pointer; }
+    .gfig .g-body, .gfig .g-far { fill: none; stroke: var(--tv-text); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .gfig .g-far { stroke: var(--tv-text-3); }
+    .gfig .g-head { fill: var(--tv-text); }
+    .gfig .g-floor, .gfig .g-bar, .gfig .g-eq { stroke: var(--tv-line-strong); stroke-width: 2.5; fill: var(--tv-line-strong); }
+    .gfig .g-acc { fill: var(--tv-accent); }
+    .gfig .g-plate, .gfig .g-weight { fill: none; stroke: var(--tv-accent); stroke-width: 3; }
+    .gfig .g-cable, .gfig .g-band { fill: none; stroke: var(--tv-accent); stroke-width: 1.2; }
+    .mmap { display: block; width: 100%; max-width: 300px; margin: 0 auto; }
+    .mmap .b { fill: var(--tv-raised); stroke: var(--tv-line-strong); stroke-width: 1; }
+    .mmap .m0 { fill: var(--tv-hover); stroke: var(--tv-line-strong); stroke-width: 1; }
+    .mmap .m1 { fill: var(--tv-accent); opacity: .45; }
+    .mmap .m2 { fill: var(--tv-accent); }
+    .mmap text { font-size: 10px; fill: var(--tv-text-3); }
+    .mkey { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: center; font-size: 12px; color: var(--tv-text-3); margin: 6px 0 10px; }
+    .mkey i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; background: var(--tv-accent); }
+    .mkey i.m0 { background: var(--tv-hover); border: 1px solid var(--tv-line-strong); }
+    .mkey i.m1 { opacity: .45; }
+    .eat { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--tv-line); font-size: 14px; }
+    .eat small { display: block; color: var(--tv-text-3); font: 12px var(--tv-mono); }
     @media print { .tv-bar, .tabs, #ask, .tv-footer, .noprint { display: none !important; } .day, .meal { break-inside: avoid; } }
 ===BODY===
     <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="today">📅 Today</button><button type="button" data-v="plan">🏋️ Program</button><button type="button" data-v="food">🍽️ Meal plan</button><button type="button" data-v="flog">🥗 Food log</button><button type="button" data-v="log">📒 Workouts</button><button type="button" data-v="body">📈 Body &amp; goal</button></div>
@@ -230,6 +255,7 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
             <div class="wbar"><h2 style="margin:0;font-size:19px;flex:1" id="wTitle">Today's workout</h2><input class="tv-input" type="date" id="wDate" aria-label="Workout date"></div>
             <div class="note" id="blockNote" hidden></div>
             <div class="wbar" id="startBar"></div>
+            <div class="wbar"><button class="tv-btn tv-btn--sm" type="button" data-guide="">📖 Exercise guide</button></div>
             <div class="wbar"><input class="tv-input" id="exIn" list="exNames" placeholder="Add an exercise…" style="flex:1;min-width:180px" aria-label="Exercise"><datalist id="exNames"></datalist><button class="tv-btn tv-btn--primary" type="button" id="addEx">Add</button></div>
             <div class="exlist" id="exlist"></div>
             <p class="tv-small" id="noEx" style="margin:0">Start a day from your program, or add an exercise. Tick a set when it's done; the rest timer starts by itself.</p>
@@ -237,6 +263,7 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
           </div>
         </section>
         <aside class="tv-stack">
+          <section class="tv-card tv-card--pad" id="muscles"></section>
           <section class="tv-card tv-card--pad">
             <div class="tv-card__head" style="margin:0 0 8px"><h2>Progress</h2><select class="tv-select" id="progEx" style="width:auto;max-width:190px" aria-label="Exercise"></select></div>
             <div class="prs" id="prs"></div>
@@ -1112,11 +1139,13 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
     return pref;
   }
   function allowedFood(k, p, notes, pref) {
-    const tags = FOOD[k][5];
-    const diet = notes.diet || p.diet;
-    const avoid = new Set([...p.avoid, ...notes.avoid]);
     pref = pref || foodPrefs(p, notes);
     if (pref[k] === -2 || pref[k] === -1) return false;
+    return tagsOK(FOOD[k][5], p, notes);
+  }
+  function tagsOK(tags, p, notes) {
+    const diet = notes.diet || p.diet;
+    const avoid = new Set([...p.avoid, ...notes.avoid]);
     if (diet === "vegan" && /[mpfcdew]/.test(tags)) return false;
     if (diet === "veg" && /[mpfc]/.test(tags)) return false;
     if (diet === "pesc" && /[mp]/.test(tags)) return false;
@@ -1516,7 +1545,7 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
     $("plan-tab").innerHTML = `
       <div class="note noprint" id="changedNote" style="margin-bottom:12px" ${state.planFor === JSON.stringify(p) ? "hidden" : ""}>You changed your answers. Press <b>Make my plan</b> again to update the plan.</div>
       <section class="tv-card tv-card--pad">
-        <div class="tv-card__head" style="margin:0 0 6px"><h2>Your week · ${esc(GOALNAME[pl.goal] || "")}</h2><div class="tv-row noprint"><button class="tv-btn tv-btn--sm" type="button" data-edit>✎ Change my answers</button><button class="tv-btn tv-btn--sm tv-send-btn" type="button" id="sendPlan">↗ Send to…</button><button class="tv-btn tv-btn--sm" type="button" id="reshuffle">🔁 Other exercises</button><button class="tv-btn tv-btn--sm" type="button" onclick="print()">Print</button></div></div>
+        <div class="tv-card__head" style="margin:0 0 6px"><h2>Your week · ${esc(GOALNAME[pl.goal] || "")}</h2><div class="tv-row noprint"><button class="tv-btn tv-btn--sm" type="button" data-edit>✎ Change my answers</button><button class="tv-btn tv-btn--sm" type="button" data-guide="">📖 Exercise guide</button><button class="tv-btn tv-btn--sm tv-send-btn" type="button" id="sendPlan">↗ Send to…</button><button class="tv-btn tv-btn--sm" type="button" id="reshuffle">🔁 Other exercises</button><button class="tv-btn tv-btn--sm" type="button" onclick="print()">Print</button></div></div>
         <p class="tv-small" style="margin:0 0 8px">${pl.days.length} training day${pl.days.length === 1 ? "" : "s"} · about ${Math.round(pl.days.reduce((a, d) => a + d.est, 0) / pl.days.length)} min of lifting each${pl.limits.length ? ` · avoiding exercises that are hard on your ${pl.limits.map((l) => ({ knee: "knees", back: "lower back", shoulder: "shoulders", wrist: "wrists", elbow: "elbows" })[l]).join(", ")}` : ""}${pl.focus.length ? ` · extra ${area(pl.focus)}` : ""}${(pl.strong || []).length ? ` · less extra ${area(pl.strong)} (already strong)` : ""}${(pl.looks || []).length ? ` · look: ${pl.looks.map((k) => LOOKS[k].label.toLowerCase()).join(", ")}` : ""}</p>
         <p class="note" style="margin:0 0 12px"><b>${esc(blk.label)}:</b> aim for <b>${esc(blk.rir)} reps in reserve</b> (RIR: how many more reps you could have done). ${esc(blk.tip)}</p>
         <div class="week">${[0, 1, 2, 3, 4, 5, 6].map((wd) => {
@@ -1525,7 +1554,7 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
           return `<div class="day ${wd === wdNow ? "today" : ""}"><h3>${WEEKDAY[wd]} <small>${esc(d.title)} · ~${d.est} min${wd === wdNow ? " · today" : ""}</small></h3>
             <details class="more"><summary>Warm-up (8 min)</summary><p class="tip" style="margin:0">${esc(warmup(d, p))}</p></details>
             ${d.circuit ? `<p class="tip" style="margin:0">Do the exercises back to back, rest ${restTxt(60)} after each round.</p>` : ""}
-            ${d.exs.map((x, k) => { const sw = startWeight(x, blk.rir); return `<div class="exr"><b>${esc(x.name)}${x.focus ? `<span class="tag">focus</span>` : ""}${x.maint ? `<span class="tag">maintain</span>` : ""}</b><span class="sr">${x.sets} × ${esc(x.reps)}</span><small>${esc(x.cue)}${d.circuit ? "" : ` Rest ${restTxt(x.rest)}.`} ${x.tier === 1 ? `RIR ${esc(blk.rir)}.` : "Last set can go close to failure."}${sw ? ` <b>Start around ${esc(kgTxt(sw))}.</b>` : ""}</small><span class="acts noprint"><button type="button" data-swap="${wd}-${k}" title="Swap for another ${esc(PATNAME[x.pat])} exercise">🔁 swap</button><button type="button" data-never="${wd}-${k}" title="Never suggest this one">🚫 not for me</button>${(p.exPref || {})[x.name] === 1 ? `<button type="button" data-unlove="${esc(x.name)}">💚 favourite</button>` : `<button type="button" data-love="${esc(x.name)}">♡ keep</button>`}</span></div>`; }).join("")}
+            ${d.exs.map((x, k) => { const sw = startWeight(x, blk.rir); return `<div class="exr"><b>${esc(x.name)}${x.focus ? `<span class="tag">focus</span>` : ""}${x.maint ? `<span class="tag">maintain</span>` : ""}</b><span class="sr">${x.sets} × ${esc(x.reps)}</span><small>${esc(x.cue)}${d.circuit ? "" : ` Rest ${restTxt(x.rest)}.`} ${x.tier === 1 ? `RIR ${esc(blk.rir)}.` : "Last set can go close to failure."}${sw ? ` <b>Start around ${esc(kgTxt(sw))}.</b>` : ""}</small><span class="acts noprint"><button type="button" data-guide="${esc(x.name)}">📖 how to</button><button type="button" data-swap="${wd}-${k}" title="Swap for another ${esc(PATNAME[x.pat])} exercise">🔁 swap</button><button type="button" data-never="${wd}-${k}" title="Never suggest this one">🚫 not for me</button>${(p.exPref || {})[x.name] === 1 ? `<button type="button" data-unlove="${esc(x.name)}">💚 favourite</button>` : `<button type="button" data-love="${esc(x.name)}">♡ keep</button>`}</span></div>`; }).join("")}
             ${sess.map(cardioHTML).join("")}
             <p class="tip" style="margin:0">👣 ${(cw.stepsTrain || 8000).toLocaleString()} steps today.</p>
             <details class="more"><summary>Cool-down</summary><p class="tip" style="margin:0">${esc(cooldown(d))}</p></details>
@@ -1547,7 +1576,7 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
           <li><b>Eat enough protein</b> every day; see the Meal plan tab.</li></ul></section>
         ${(pl.looks || []).length ? `<section class="tv-card tv-card--pad tip"><h2>For the look you want</h2>${pl.looks.map((k) => `<p style="margin:0 0 8px"><b>${esc(LOOKS[k].label)}:</b> ${esc(LOOKS[k].tip)}</p>`).join("")}</section>` : ""}
         <details class="tv-card tv-card--pad tip more" ${beg ? "open" : ""}><summary style="font-size:17px;color:var(--tv-text)">New to the gym? Start here</summary><ul style="padding-left:18px;margin:0">
-          <li><b>Week 1 is for learning.</b> Use light weights, watch a video of each exercise (search its name), and write down what you lift.</li>
+          <li><b>Week 1 is for learning.</b> Use light weights, tap 📖 how to on each exercise, and write down what you lift.</li>
           <li><b>Choosing a weight:</b> pick one you can lift for the reps with good form and 2–3 reps left. Too easy? Go up next set. Too hard? Go down. Two sessions in, you'll know.</li>
           <li><b>Sets × reps:</b> “3 × 8–12” means 3 rounds of 8 to 12 repetitions, resting the time shown in between.</li>
           <li><b>Soreness</b> for 1–3 days after the first sessions is normal and fades quickly. Keep moving.</li>
@@ -1719,6 +1748,7 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
           <section class="tv-card tv-card--pad"><div class="tv-card__head" style="margin:0 0 8px"><h2>Last 7 days</h2></div>
             <div class="wk7">${last7.map((x) => `<div title="${x.d}: ${Math.round(x.t.kcal)} kcal"><i class="${tg && x.t.kcal > tg.kcal * 1.05 ? "over" : ""}" style="height:${(x.t.kcal / maxK) * 100}%"></i>${WEEKDAY[wdOf(x.d)].slice(0, 2)}</div>`).join("")}</div>
             <p class="tip" style="margin:8px 0 0">${avg ? `Average on ${logged.length} logged day${logged.length === 1 ? "" : "s"}: <b>${Math.round(avg.kcal).toLocaleString()} kcal</b>, <b>${Math.round(avg.p)} g protein</b>${tg ? ` (target ${tg.kcal.toLocaleString()} · ${tg.protein} g)` : ""}.` : "Log a few days to see your weekly average."}</p></section>
+          <section class="tv-card tv-card--pad"><button class="tv-btn" type="button" data-eatout style="width:100%">🍔 Eating out: quick picks</button></section>
           <section class="tv-card tv-card--pad"><details class="more"><summary>Quick add (restaurant, takeaway…)</summary>
             <div class="qs"><label class="tv-field"><span class="tv-label">What</span><input class="tv-input" id="qName" placeholder="e.g. Sushi lunch"></label><label class="tv-field"><span class="tv-label">kcal</span><input class="tv-input" id="qK" type="number" min="0" inputmode="numeric"></label><label class="tv-field"><span class="tv-label">Protein (g)</span><input class="tv-input" id="qP" type="number" min="0" inputmode="numeric"></label></div>
             <button class="tv-btn" type="button" id="qAdd" style="margin-top:8px">Add</button></details></section>
@@ -1938,7 +1968,7 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
     const cue = (n) => (EX.find((e) => e.name === n) || {}).cue || "";
     $("exlist").innerHTML = items.map((it, k) => {
       const last = lastTime(it.ex, date), pb = bests(it.ex, date), nx = nextTime(it, last);
-      return `<div class="ex" data-k="${k}"><div class="ex__top"><b>${esc(it.ex)}</b><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-act="copy" ${last ? "" : "disabled"}>Same as last time</button><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-act="delex" aria-label="Remove exercise">✕</button></div>
+      return `<div class="ex" data-k="${k}"><div class="ex__top"><b>${esc(it.ex)}</b>${EX.some((e) => e.name === it.ex) ? `<button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-guide="${esc(it.ex)}">📖 How to</button>` : ""}<button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-act="copy" ${last ? "" : "disabled"}>Same as last time</button><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-act="delex" aria-label="Remove exercise">✕</button></div>
         <div class="last">${it.target ? `Target ${esc(it.target)} reps · ` : ""}${last ? `Last time: ${last.sets.filter((s) => s.done || s.r).map((s) => `${esc(s.r)}×${esc(s.w || 0)}`).join(", ")}` : "First time logging this one"}${pb.e ? ` · best e1RM ${pb.e.toFixed(1)} ${state.unit}` : ""}${nx ? `<br>${nx}` : ""}${cue(it.ex) ? `<br>💡 ${esc(cue(it.ex))}` : ""}</div>
         <div class="set sethead"><span>Set</span><span>Reps</span><span>${state.unit}</span><span>Done</span><span></span></div>
         ${it.sets.map((s, j) => { const isPr = s.done && pb.e && e1rm(num(s.w), num(s.r)) > pb.e + 1e-9; return `<div class="set ${isPr ? "pr" : ""}" data-j="${j}"><span class="n">${j + 1}${isPr ? "🏆" : ""}</span><input class="tv-input" inputmode="numeric" data-f="r" value="${esc(s.r)}" placeholder="${last && last.sets[j] ? esc(last.sets[j].r) : esc((it.target || "8").split(/[–-]/).pop().replace(/\D.*/, "") || "8")}" aria-label="Reps"><input class="tv-input" inputmode="decimal" data-f="w" value="${esc(s.w)}" placeholder="${last && last.sets[j] ? esc(last.sets[j].w) : it.start ? esc(it.start) : "0"}" aria-label="Weight"><button type="button" class="chk ${s.done ? "on" : ""}" data-act="done" aria-label="Set done" aria-pressed="${!!s.done}">✓</button><button class="tv-icon-btn" type="button" data-act="delset" aria-label="Remove set">−</button></div>`; }).join("")}
@@ -1971,7 +2001,7 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
     } else $("chart").innerHTML = `<text x="170" y="90" text-anchor="middle" font-size="13" fill="var(--tv-text-3)">Finish some sets to see your progress</text>`;
     $("hist").innerHTML = done.sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, 12).map((w) => `<li class="tv-item"><div class="tv-item__main"><div class="tv-item__title">${parseDay(w.date).toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" })}</div><div class="tv-item__meta">${w.items.filter((i) => i.sets.some((s) => s.done)).map((i) => esc(i.ex)).join(" · ")}</div></div><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" data-open="${w.date}">Open</button></li>`).join("") || `<li class="tv-small">Your workouts appear here.</li>`;
   }
-  const renderLog = () => { renderWorkout(); renderSide(); };
+  const renderLog = () => { renderWorkout(); renderSide(); renderMuscles(); };
   function addExercise(name, opts = {}) {
     name = name.trim().slice(0, 60);
     if (!name) return;
@@ -2029,6 +2059,114 @@ Gym programs, food plans and a workout log | Your own coach, | built around you.
   $("csvBtn").addEventListener("click", () => { const rows = []; state.workouts.slice().sort((a, b) => (a.date < b.date ? -1 : 1)).forEach((w) => w.items.forEach((i) => i.sets.forEach((s, j) => { if (s.done) rows.push([w.date, `"${i.ex.replace(/"/g, '""')}"`, j + 1, s.r, s.w, state.unit].join(",")); }))); TV.download("workouts.csv", "date,exercise,set,reps,weight,unit\r\n" + rows.join("\r\n"), "text/csv"); });
   $("backupBtn").addEventListener("click", () => TV.download(`tropgym-${dayKey()}.json`, JSON.stringify(state, null, 1), "application/json"));
   $("importFile").addEventListener("change", async (e) => { const f = e.target.files[0]; e.target.value = ""; if (!f) return; try { const j = JSON.parse(await f.text()); if (!Array.isArray(j.workouts)) throw 0; state = { unit: "kg", rest: "auto", prog: "", ...j }; normalise(); save(); fillAsk(); tab(state.tab || "today"); TV.toast("Imported"); } catch (err) { TV.toast("That file isn't a TropGym backup"); } });
+
+  /* =====================================================================
+     MUSCLE MAP
+     ===================================================================== */
+  const MUSCLE = { chest: "Chest", shoulders: "Shoulders", rear: "Rear shoulders", biceps: "Biceps", triceps: "Triceps", abs: "Abs", obliques: "Sides (obliques)", upback: "Upper back", lats: "Lats", lowback: "Lower back", glutes: "Glutes", quads: "Quads", hams: "Hamstrings", calves: "Calves" };
+  // movement pattern → [main muscles (a set counts 1), helpers (a set counts half)]
+  const WORKS = { squat: [["quads", "glutes"], ["hams", "lowback"]], hinge: [["glutes", "hams"], ["lowback"]], hpush: [["chest"], ["triceps", "shoulders"]], ipush: [["chest", "shoulders"], ["triceps"]], vpush: [["shoulders"], ["triceps", "upback"]], hpull: [["upback", "lats"], ["biceps", "rear"]], vpull: [["lats"], ["biceps", "upback"]], lunge: [["quads", "glutes"], ["hams"]], quad: [["quads"], []], ham: [["hams"], []], glute: [["glutes"], []], calf: [["calves"], []], fly: [["chest"], []], side: [["shoulders"], []], rear: [["rear"], ["upback"]], bi: [["biceps"], []], tri: [["triceps"], []], core: [["abs"], []], obl: [["obliques"], ["abs"]] };
+  const WORKS_EX = { "Back extension (45°)": [["lowback"], ["glutes", "hams"]], "Deadlift": [["glutes", "hams", "lowback"], ["upback", "quads"]] };
+  const worksOf = (e) => WORKS_EX[e.name] || WORKS[e.pat];
+  // simple body drawing, front and back: [muscle, shape] for one half; the other half is mirrored
+  const BODYMAP = {
+    front: [["shoulders", "<ellipse cx='21' cy='46' rx='8' ry='7'/>"], ["chest", "<path d='M1 41h12q5 6 1 16q-7 4-13 0z'/>"], ["biceps", "<ellipse cx='27' cy='65' rx='4.5' ry='11' transform='rotate(-13 27 65)'/>"], ["abs", "<rect x='0.8' y='61' width='7' height='36' rx='3'/>"], ["obliques", "<path d='M10 61l5 -1l-3 35l-3 3z'/>"], ["quads", "<path d='M2 108h14q2 20-3 40h-7q-5-20-4-40z'/>"], ["calves", "<ellipse cx='10' cy='175' rx='4' ry='14'/>"]],
+    back: [["upback", "<path d='M0.8 32l13 8l-6 14l-7 10z'/>"], ["rear", "<ellipse cx='21' cy='46' rx='8' ry='7'/>"], ["triceps", "<ellipse cx='27' cy='65' rx='4.5' ry='11' transform='rotate(-13 27 65)'/>"], ["lats", "<path d='M9 57q5-5 8-6l-4 30l-9 -8z'/>"], ["lowback", "<rect x='0.8' y='77' width='9' height='18' rx='3'/>"], ["glutes", "<ellipse cx='8.8' cy='107' rx='8' ry='9'/>"], ["hams", "<path d='M2 119h14q1 16-3 31h-8q-4-16-3-31z'/>"], ["calves", "<ellipse cx='10' cy='172' rx='5' ry='15'/>"]],
+  };
+  const SILHOUETTE = "<circle class='b' cx='0' cy='15' r='11'/><path class='b' d='M-5 25L-6 32Q-24 34-28 44L-33 72L-39 100Q-36 106-32 101L-23 75L-18 58L-15 92L-19 112Q-20 140-12 158Q-17 172-12 192L-13 203H-4L-3 185Q0 170-4 158L-1 112H1L4 158Q0 170 3 185L4 203H13L12 192Q17 172 12 158Q20 140 19 112L15 92L18 58L23 75L32 101Q36 106 39 100L33 72L28 44Q24 34 6 32L5 25Z'/>";
+  function renderMuscles() {
+    const el = $("muscles"), d0 = parseDay(date);
+    const mon = addDays(date, -((d0.getDay() + 6) % 7)), sun = addDays(mon, 6), now = dayKey(), current = now >= mon && now <= sun;
+    const sets = Object.fromEntries(Object.keys(MUSCLE).map((k) => [k, 0]));
+    let unknown = 0;
+    state.workouts.filter((w) => w.date >= mon && w.date <= sun).forEach((w) => w.items.forEach((it) => {
+      const n = it.sets.filter((s) => s.done).length; if (!n) return;
+      const e = EX.find((x) => x.name === it.ex); if (!e) { unknown++; return; }
+      const [main, help] = worksOf(e);
+      main.forEach((m) => (sets[m] += n)); help.forEach((m) => (sets[m] += n / 2));
+    }));
+    const cls = (m) => (sets[m] >= 6 ? "m2" : sets[m] > 0 ? "m1" : "m0");
+    const body = (side, x, label) => `<g transform="translate(${x} 0)">${SILHOUETTE}${[1, -1].map((mx) => `<g transform="scale(${mx} 1)">${BODYMAP[side].map(([m, shape]) => `<g class="${cls(m)}"><title>${MUSCLE[m]}: ${sets[m]} sets</title>${shape}</g>`).join("")}</g>`).join("")}<text x="0" y="216" text-anchor="middle">${label}</text></g>`;
+    const p = P(), notes = readNote(p.note), prefs = exPrefs(p, notes), equip = notes.equip || p.equip;
+    const planned = state.plan ? state.plan.days.flatMap((d) => d.exs.map((x) => EX.find((e) => e.name === x.name)).filter(Boolean)) : [];
+    const suggest = (m) => { const main = (e) => worksOf(e)[0].includes(m); return planned.find(main) || EX.find((e) => main(e) && equipOK(e, { ...p, equip }) && !prefs.hate.has(e.name)); };
+    const keys = Object.keys(MUSCLE), trained = keys.filter((m) => sets[m] > 0), missed = keys.filter((m) => !sets[m]);
+    el.innerHTML = `<div class="tv-card__head" style="margin:0 0 8px"><h2>Muscle map</h2><span class="tv-small">${current ? "This week" : `Week of ${fmtDate(parseDay(mon), { day: "numeric", month: "short" })}`}</span></div>
+      <svg class="mmap" viewBox="0 0 190 220" role="img" aria-label="Muscles trained: ${trained.map((m) => MUSCLE[m]).join(", ") || "none yet"}">${body("front", 48, "Front")}${body("back", 142, "Back")}</svg>
+      <div class="mkey"><span><i class="m0"></i>missed</span><span><i class="m1"></i>under 6 sets</span><span><i></i>6 sets or more</span></div>
+      ${trained.length ? `<p class="tip" style="margin:0 0 6px"><b>Trained:</b> ${trained.map((m) => `${MUSCLE[m]} ${sets[m]}`).join(" · ")} <span class="tv-small">(sets; helper muscles count half)</span></p>` : `<p class="tip" style="margin:0 0 6px">No finished sets ${current ? "yet this week" : "that week"}. Tick a set and the muscle lights up.</p>`}
+      ${trained.length && missed.length ? `<p class="tip" style="margin:0 0 6px"><b>Missed.</b> Tap one to see an exercise for it:</p><div class="chips">${missed.map((m) => { const e = suggest(m); return e ? `<button type="button" class="tv-chip" data-guide="${esc(e.name)}">${MUSCLE[m]}</button>` : `<span class="tv-chip">${MUSCLE[m]}</span>`; }).join("")}</div>` : trained.length ? `<p class="good" style="margin:0">You've hit every muscle group. 💪</p>` : ""}
+      ${unknown ? `<p class="tv-small" style="margin:8px 0 0">Exercises you typed yourself aren't on the map.</p>` : ""}`;
+  }
+
+  /* =====================================================================
+     EXERCISE GUIDE + EATING OUT (their data loads only when first opened)
+     ===================================================================== */
+  const loading = {};
+  function loadPart(src, name) {
+    if (window[name]) return Promise.resolve(window[name]);
+    return (loading[src] = loading[src] || new Promise((ok, fail) => { const s = document.createElement("script"); s.src = src; s.onload = () => ok(window[name]); s.onerror = () => { delete loading[src]; s.remove(); fail(); }; document.head.appendChild(s); }));
+  }
+  function dialog(id) {
+    let d = $(id);
+    if (!d) {
+      d = document.createElement("dialog"); d.id = id; d.className = "tv-dialog gdlg"; document.body.appendChild(d);
+      d.addEventListener("click", (e) => { if (e.target === d || e.target.closest("[data-close]")) d.close(); });
+    }
+    return d;
+  }
+  const closeBtn = `<button class="tv-icon-btn" type="button" data-close aria-label="Close">✕</button>`;
+  let stopFig = null;
+  async function openGuide(name) {
+    let G; try { G = await loadPart("guide.js", "TropGymGuide"); } catch (e) { TV.toast("Couldn't load the guide. Check your connection."); return; }
+    const d = dialog("guideDlg");
+    const show = (n) => {
+      const e = EX.find((x) => x.name === n) || EX[0], [, tips, miss] = G.G[e.name], [main, help] = worksOf(e);
+      const li = (t) => t.split("|").map((x) => `<li>${esc(x)}</li>`).join("");
+      const names = (a) => a.map((m) => MUSCLE[m].toLowerCase()).join(", ");
+      d.innerHTML = `<div class="gdlg__top"><h2>${esc(e.name)}</h2>${closeBtn}</div>
+        <select class="tv-select" aria-label="Exercise">${Object.keys(PATNAME).map((k) => `<optgroup label="${PATNAME[k]}">${EX.filter((x) => x.pat === k).map((x) => `<option ${x === e ? "selected" : ""}>${esc(x.name)}</option>`).join("")}</optgroup>`).join("")}</select>
+        <svg class="gfig" viewBox="0 -12 120 110" role="img" aria-label="Animation of ${esc(e.name)}"></svg>
+        <p class="tv-small" style="margin:6px 0 0;text-align:center">Tap the picture to pause or play. Works: ${names(main)}${help.length ? `; also ${names(help)}` : ""}.</p>
+        <h3>✅ Form tips</h3><ul><li>${esc(e.cue)}</li>${li(tips)}</ul>
+        <h3>⚠️ Common mistakes</h3><ul>${li(miss)}</ul>`;
+      d.querySelector("select").onchange = (ev) => show(ev.target.value);
+      if (stopFig) stopFig();
+      stopFig = G.play(d.querySelector("svg"), e.name);
+    };
+    show(name);
+    if (!d.open) { d.showModal(); d.addEventListener("close", () => stopFig && stopFig(), { once: true }); }
+    d.scrollTop = 0;
+  }
+  async function openEatOut() {
+    let list; try { list = await loadPart("eatout.js", "TropGymEatOut"); } catch (e) { TV.toast("Couldn't load the list. Check your connection."); return; }
+    const d = dialog("eatDlg"), p = P(), notes = readNote(p.note), pref = foodPrefs(p, notes);
+    const ok = list.filter((x) => tagsOK(x[6], p, notes) && !x[7].some((k) => pref[k] < 0));
+    const hidden = list.length - ok.length, halal = [...p.avoid, ...notes.avoid].includes("halal");
+    d.innerHTML = `<div class="gdlg__top"><h2>Eating out</h2>${closeBtn}</div>
+      <p class="tv-small" style="margin:0 0 8px">Estimates for one portion; real meals often differ by a few hundred kcal. ${hidden ? `${hidden} dishes hidden because of your diet, allergies or foods you won't eat. ` : ""}Always tell the staff about allergies.${halal ? " Check that meat is halal." : ""}</p>
+      <div class="qs"><label class="tv-field"><span class="tv-label">Search</span><input class="tv-input" id="eatQ" placeholder="pizza, sushi, Subway…" autocomplete="off"></label><label class="tv-field"><span class="tv-label">Add as</span><select class="tv-select" id="eatMeal">${["breakfast", "lunch", "snack", "dinner"].map((m) => `<option ${m === mealOfNow() ? "selected" : ""}>${m}</option>`).join("")}</select></label></div>
+      <div id="eatList"></div>`;
+    const draw = () => {
+      const q = d.querySelector("#eatQ").value.trim().toLowerCase();
+      const found = ok.filter((x) => !q || `${x[0]} ${x[1]}`.toLowerCase().includes(q));
+      d.querySelector("#eatList").innerHTML = [...new Set(found.map((x) => x[0]))].map((g) => `<div class="fgrp">${esc(g)}</div>${found.filter((x) => x[0] === g).map((x) => `<div class="eat"><div>${esc(x[1])}<small>~${x[2]} kcal · P ${x[3]} · C ${x[4]} · F ${x[5]}</small></div><button class="tv-btn tv-btn--sm" type="button" data-pick="${list.indexOf(x)}">＋ Add</button></div>`).join("")}`).join("") || `<p class="tv-small">Nothing matches. Use Quick add for anything else.</p>`;
+    };
+    d.querySelector("#eatQ").oninput = draw;
+    d.querySelector("#eatList").onclick = (e) => {
+      const b = e.target.closest("[data-pick]"); if (!b) return;
+      const x = list[+b.dataset.pick];
+      logItem(flDate, { name: x[1], amt: "eating out, estimate", meal: d.querySelector("#eatMeal").value, kcal: x[2], p: x[3], c: x[4], f: x[5] });
+      TV.log("tropgym", "Logged food", x[1]); TV.toast(`Added ${x[1]}`); b.textContent = "✓ Added"; renderFlog();
+    };
+    draw();
+    d.showModal();
+  }
+  document.addEventListener("click", (e) => {
+    const g = e.target.closest("[data-guide]");
+    if (g) { openGuide(g.dataset.guide || (state.plan && state.plan.days[0] && state.plan.days[0].exs[0] && state.plan.days[0].exs[0].name) || EX[0].name); return; }
+    if (e.target.closest("[data-eatout]")) openEatOut();
+  });
 
   /* =====================================================================
      TABS + GLOBAL EVENTS

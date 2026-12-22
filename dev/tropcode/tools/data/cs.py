@@ -136,7 +136,7 @@ dict(title="Collections and LINQ", body=[
 dict(title="Classes, properties and interfaces", body=[
  "Classes bundle state and behaviour. Properties ({ get; set; }) expose data with control over reading and writing. Constructors initialise objects.",
  "Interfaces define a contract; a class implements one with a colon. Records are compact types with value-based equality, ideal for data."],
- code='interface IShape { double Area(); }\nclass Circle : IShape\n{\n    public double Radius { get; init; }\n    public double Area() => Math.PI * Radius * Radius;\n}\nrecord Point(int X, int Y);\n\nIShape s = new Circle { Radius = 2 };\nConsole.WriteLine(s.Area().ToString("F1"));',
+ code='IShape s = new Circle { Radius = 2 };\nConsole.WriteLine(s.Area().ToString("F1"));\n\ninterface IShape { double Area(); }\nclass Circle : IShape\n{\n    public double Radius { get; init; }\n    public double Area() => Math.PI * Radius * Radius;\n}\nrecord Point(int X, int Y);',
  points=["Properties instead of public fields", "init allows setting only at creation", ": for inheritance and interfaces", "virtual/override for polymorphism"]),
 ]
 

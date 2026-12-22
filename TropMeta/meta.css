@@ -1,0 +1,8 @@
+.m-nav { margin-bottom: 16px; }
+.m-nav .tv-segmented { max-width: 100%; overflow-x: auto; }
+.m-nav .tv-segmented > a { display: inline-flex; align-items: center; white-space: nowrap; text-decoration: none; }
+.m-cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.m-cards h2 { margin: 0 0 4px; font-size: 20px; font-weight: 800; }
+.m-cards p { margin: 0 0 14px; color: var(--tv-text-2); line-height: 1.55; }
+.m-cards .tv-card { color: inherit; text-decoration: none; }
+.m-cards .n { display: block; margin-top: 8px; }

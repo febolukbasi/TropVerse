@@ -1,13 +1,13 @@
 # TropVerse
 
-Thirty-four free tools in one website and one GitHub repo. Every tool shares one look
+Thirty-three free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Category | Tools |
 |---|---|
 | Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
-| Skills | TropGeo (GeoGuessr guide), TropChess (chess guide), TropType, TropMusic |
+| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic |
 | Organise | TropNotes, TropShop |
 | Money | TropTally, TropSplit, TropSave, TropBudget |
 | Health | TropGym (programs, food plans and a workout log) |
@@ -54,6 +54,7 @@ index.html            the TropVerse home page (search, categories, activity)
 assets/
   tropverse.css       the design system: colours, fonts, components
   tropverse.js        the shared bar, site menu (Ctrl K), theme, footer, activity
+  levels.js, themes.js  levels and badges; the window where you pick unlocked themes
   hub.css, hub.js     the home page
   bridges/            one small file per older site that maps its colours to the design system
   vendor/             pdf.js, pdf-lib, qrcode-generator (local copies, no CDN needed)
@@ -102,6 +103,12 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## What changed in this version
+
+**December 2026, part 21: unlockable themes.** Levelling up unlocks colours, logo animations and frames
+for your profile picture: 27 in all, from level 2 to 45. Pick them with the Themes button on the level card
+or in the account window; a locked one can be tried on first. The house style stays the default. A colour
+theme replaces the tool's colour, unless you tick "Keep each tool's own colour". The choice syncs with the
+account. To add one: a line in `SKINS` in `assets/tropverse.js` (plus its drawing there, for a logo or frame).
 
 **December 2026, part 20: TropDaily.** Fourteen short games that are new every day and the same for
 everyone: Warmer, Roadside, Outline, Pinpoint, Versus, Fiver, Quartets, Ladder, Rare Catch, Timeline,

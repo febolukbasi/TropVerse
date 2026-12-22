@@ -199,7 +199,7 @@ json.dump(manifest, open("manifest.webmanifest", "w"), indent=1)
 
 # ---------- service worker ----------
 precache, h = [], hashlib.sha256()
-EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"]}  # tools shown inside another tool
+EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"], "tropmeta": ["TropGeo", "TropChess"]}  # tools shown inside another tool, or old addresses that forward
 for s in SITES:
     if s["id"] == "trophub":
         precache.append("index.html"); precache.append("share.html"); precache.append("add.html"); continue
@@ -215,7 +215,7 @@ for s in SITES:
               if os.path.getsize(p) > 3_000_000:  # big media loads on demand
                   continue
               precache.append(p)
-for p in ["assets/tropverse.css", "assets/tropverse.js", "assets/hub.js", "assets/connect.js", "assets/cloud.js", "assets/account.js", "assets/levels.js", "assets/battle.js", "assets/hub.css", "manifest.webmanifest"] + [f"assets/icons/{x}" for x in os.listdir("assets/icons")] + [f"assets/favicons/{x}" for x in os.listdir("assets/favicons")]:
+for p in ["assets/tropverse.css", "assets/tropverse.js", "assets/hub.js", "assets/connect.js", "assets/cloud.js", "assets/account.js", "assets/levels.js", "assets/themes.js", "assets/battle.js", "assets/hub.css", "manifest.webmanifest"] + [f"assets/icons/{x}" for x in os.listdir("assets/icons")] + [f"assets/favicons/{x}" for x in os.listdir("assets/favicons")]:
     if os.path.exists(p) and p not in precache:
         precache.append(p)
 for d in ["assets/bridges"]:

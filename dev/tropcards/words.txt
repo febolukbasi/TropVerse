@@ -1,0 +1,148 @@
+# English|Spanish|French|German|Italian|Portuguese (Portugal)|Dutch|Turkish|Russian
+## numbers|Numbers
+zero|cero|zéro|null|zero|zero|nul|sıfır|ноль
+one|uno|un|eins|uno|um|een|bir|один
+two|dos|deux|zwei|due|dois|twee|iki|два
+three|tres|trois|drei|tre|três|drie|üç|три
+four|cuatro|quatre|vier|quattro|quatro|vier|dört|четыре
+five|cinco|cinq|fünf|cinque|cinco|vijf|beş|пять
+six|seis|six|sechs|sei|seis|zes|altı|шесть
+seven|siete|sept|sieben|sette|sete|zeven|yedi|семь
+eight|ocho|huit|acht|otto|oito|acht|sekiz|восемь
+nine|nueve|neuf|neun|nove|nove|negen|dokuz|девять
+ten|diez|dix|zehn|dieci|dez|tien|on|десять
+eleven|once|onze|elf|undici|onze|elf|on bir|одиннадцать
+twelve|doce|douze|zwölf|dodici|doze|twaalf|on iki|двенадцать
+twenty|veinte|vingt|zwanzig|venti|vinte|twintig|yirmi|двадцать
+thirty|treinta|trente|dreißig|trenta|trinta|dertig|otuz|тридцать
+fifty|cincuenta|cinquante|fünfzig|cinquanta|cinquenta|vijftig|elli|пятьдесят
+one hundred|cien|cent|hundert|cento|cem|honderd|yüz|сто
+one thousand|mil|mille|tausend|mille|mil|duizend|bin|тысяча
+first|primero|premier|erste|primo|primeiro|eerste|birinci|первый
+second (2nd)|segundo|deuxième|zweite|secondo|segundo|tweede|ikinci|второй
+## people|People & family
+I|yo|je|ich|io|eu|ik|ben|я
+you (informal)|tú|tu|du|tu|tu|jij|sen|ты
+he|él|il|er|lui|ele|hij|o (he)|он
+she|ella|elle|sie (she)|lei|ela|zij (she)|o (she)|она
+we|nosotros|nous|wir|noi|nós|wij|biz|мы
+they|ellos|ils|sie (they)|loro|eles|zij (they)|onlar|они
+the person|la persona|la personne|der Mensch|la persona|a pessoa|de persoon|kişi|человек
+the man|el hombre|l'homme (m)|der Mann|l'uomo (m)|o homem|de man|adam|мужчина
+the woman|la mujer|la femme|die Frau|la donna|a mulher|de vrouw|kadın|женщина
+the child|el niño|l'enfant (m)|das Kind|il bambino|a criança|het kind|çocuk|ребёнок
+the friend|el amigo|l'ami (m)|der Freund|l'amico (m)|o amigo|de vriend|arkadaş|друг
+the family|la familia|la famille|die Familie|la famiglia|a família|de familie|aile|семья
+the mother|la madre|la mère|die Mutter|la madre|a mãe|de moeder|anne|мать
+the father|el padre|le père|der Vater|il padre|o pai|de vader|baba|отец
+the brother|el hermano|le frère|der Bruder|il fratello|o irmão|de broer|erkek kardeş|брат
+the sister|la hermana|la sœur|die Schwester|la sorella|a irmã|de zus|kız kardeş|сестра
+the son|el hijo|le fils|der Sohn|il figlio|o filho|de zoon|oğul|сын
+the daughter|la hija|la fille|die Tochter|la figlia|a filha|de dochter|kız evlat|дочь
+the husband|el marido|le mari|der Ehemann|il marito|o marido|de echtgenoot|koca|муж
+the wife|la esposa|l'épouse (f)|die Ehefrau|la moglie|a esposa|de echtgenote|karı|жена
+## food|Food & drink
+water|el agua (f)|l'eau (f)|das Wasser|l'acqua (f)|a água|het water|su|вода
+bread|el pan|le pain|das Brot|il pane|o pão|het brood|ekmek|хлеб
+coffee|el café|le café|der Kaffee|il caffè|o café|de koffie|kahve|кофе
+tea|el té|le thé|der Tee|il tè|o chá|de thee|çay|чай
+milk|la leche|le lait|die Milch|il latte|o leite|de melk|süt|молоко
+beer|la cerveza|la bière|das Bier|la birra|a cerveja|het bier|bira|пиво
+wine|el vino|le vin|der Wein|il vino|o vinho|de wijn|şarap|вино
+meat|la carne|la viande|das Fleisch|la carne|a carne|het vlees|et|мясо
+fish|el pescado|le poisson|der Fisch|il pesce|o peixe|de vis|balık|рыба
+chicken (food)|el pollo|le poulet|das Hähnchen|il pollo|o frango|de kip|tavuk|курица
+egg|el huevo|l'œuf (m)|das Ei|l'uovo (m)|o ovo|het ei|yumurta|яйцо
+cheese|el queso|le fromage|der Käse|il formaggio|o queijo|de kaas|peynir|сыр
+rice|el arroz|le riz|der Reis|il riso|o arroz|de rijst|pirinç|рис
+fruit|la fruta|les fruits (m)|das Obst|la frutta|a fruta|het fruit|meyve|фрукты
+apple|la manzana|la pomme|der Apfel|la mela|a maçã|de appel|elma|яблоко
+vegetables|las verduras|les légumes (m)|das Gemüse|le verdure|os legumes|de groente|sebze|овощи
+salt|la sal|le sel|das Salz|il sale|o sal|het zout|tuz|соль
+sugar|el azúcar|le sucre|der Zucker|lo zucchero|o açúcar|de suiker|şeker|сахар
+breakfast|el desayuno|le petit-déjeuner|das Frühstück|la colazione|o pequeno-almoço|het ontbijt|kahvaltı|завтрак
+dinner|la cena|le dîner|das Abendessen|la cena|o jantar|het avondeten|akşam yemeği|ужин
+## places|Places & travel
+house|la casa|la maison|das Haus|la casa|a casa|het huis|ev|дом
+hotel|el hotel|l'hôtel (m)|das Hotel|l'albergo (m)|o hotel|het hotel|otel|гостиница
+room|la habitación|la chambre|das Zimmer|la camera|o quarto|de kamer|oda|комната
+street|la calle|la rue|die Straße|la strada|a rua|de straat|sokak|улица
+city|la ciudad|la ville|die Stadt|la città|a cidade|de stad|şehir|город
+country|el país|le pays|das Land|il paese|o país|het land|ülke|страна
+station|la estación|la gare|der Bahnhof|la stazione|a estação|het station|istasyon|вокзал
+airport|el aeropuerto|l'aéroport (m)|der Flughafen|l'aeroporto (m)|o aeroporto|de luchthaven|havalimanı|аэропорт
+train|el tren|le train|der Zug|il treno|o comboio|de trein|tren|поезд
+bus|el autobús|le bus|der Bus|l'autobus (m)|o autocarro|de bus|otobüs|автобус
+car|el coche|la voiture|das Auto|la macchina|o carro|de auto|araba|машина
+shop|la tienda|le magasin|der Laden|il negozio|a loja|de winkel|dükkân|магазин
+market|el mercado|le marché|der Markt|il mercato|o mercado|de markt|pazar|рынок
+restaurant|el restaurante|le restaurant|das Restaurant|il ristorante|o restaurante|het restaurant|restoran|ресторан
+bank|el banco|la banque|die Bank|la banca|o banco|de bank|banka|банк
+hospital|el hospital|l'hôpital (m)|das Krankenhaus|l'ospedale (m)|o hospital|het ziekenhuis|hastane|больница
+toilet|el baño|les toilettes (f)|die Toilette|il bagno|a casa de banho|het toilet|tuvalet|туалет
+ticket|el billete|le billet|die Fahrkarte|il biglietto|o bilhete|het kaartje|bilet|билет
+left|a la izquierda|à gauche|links|a sinistra|à esquerda|links|sol|налево
+right|a la derecha|à droite|rechts|a destra|à direita|rechts|sağ|направо
+## time|Time & days
+today|hoy|aujourd'hui|heute|oggi|hoje|vandaag|bugün|сегодня
+tomorrow|mañana|demain|morgen|domani|amanhã|morgen|yarın|завтра
+yesterday|ayer|hier|gestern|ieri|ontem|gisteren|dün|вчера
+now|ahora|maintenant|jetzt|adesso|agora|nu|şimdi|сейчас
+day|el día|le jour|der Tag|il giorno|o dia|de dag|gün|день
+week|la semana|la semaine|die Woche|la settimana|a semana|de week|hafta|неделя
+month|el mes|le mois|der Monat|il mese|o mês|de maand|ay|месяц
+year|el año|l'an (m)|das Jahr|l'anno (m)|o ano|het jaar|yıl|год
+morning|la mañana|le matin|der Morgen|la mattina|a manhã|de ochtend|sabah|утро
+evening|la tarde|le soir|der Abend|la sera|a noite (evening)|de avond|akşam|вечер
+night|la noche|la nuit|die Nacht|la notte|a noite|de nacht|gece|ночь
+hour|la hora|l'heure (f)|die Stunde|l'ora (f)|a hora|het uur|saat|час
+Monday|lunes|lundi|Montag|lunedì|segunda-feira|maandag|pazartesi|понедельник
+Tuesday|martes|mardi|Dienstag|martedì|terça-feira|dinsdag|salı|вторник
+Wednesday|miércoles|mercredi|Mittwoch|mercoledì|quarta-feira|woensdag|çarşamba|среда
+Thursday|jueves|jeudi|Donnerstag|giovedì|quinta-feira|donderdag|perşembe|четверг
+Friday|viernes|vendredi|Freitag|venerdì|sexta-feira|vrijdag|cuma|пятница
+Saturday|sábado|samedi|Samstag|sabato|sábado|zaterdag|cumartesi|суббота
+Sunday|domingo|dimanche|Sonntag|domenica|domingo|zondag|pazar|воскресенье
+minute|el minuto|la minute|die Minute|il minuto|o minuto|de minuut|dakika|минута
+## verbs|Everyday verbs
+to be|ser|être|sein|essere|ser|zijn|olmak|быть
+to have|tener|avoir|haben|avere|ter|hebben|sahip olmak|иметь
+to go|ir|aller|gehen|andare|ir|gaan|gitmek|идти
+to come|venir|venir|kommen|venire|vir|komen|gelmek|приходить
+to eat|comer|manger|essen|mangiare|comer|eten|yemek|есть
+to drink|beber|boire|trinken|bere|beber|drinken|içmek|пить
+to see|ver|voir|sehen|vedere|ver|zien|görmek|видеть
+to speak|hablar|parler|sprechen|parlare|falar|spreken|konuşmak|говорить
+to do|hacer|faire|machen|fare|fazer|doen|yapmak|делать
+to want|querer|vouloir|wollen|volere|querer|willen|istemek|хотеть
+to be able to|poder|pouvoir|können|potere|poder|kunnen|-ebilmek|мочь
+to know (a fact)|saber|savoir|wissen|sapere|saber|weten|bilmek|знать
+to buy|comprar|acheter|kaufen|comprare|comprar|kopen|satın almak|покупать
+to sleep|dormir|dormir|schlafen|dormire|dormir|slapen|uyumak|спать
+to read|leer|lire|lesen|leggere|ler|lezen|okumak|читать
+to write|escribir|écrire|schreiben|scrivere|escrever|schrijven|yazmak|писать
+to understand|entender|comprendre|verstehen|capire|entender|begrijpen|anlamak|понимать
+to work|trabajar|travailler|arbeiten|lavorare|trabalhar|werken|çalışmak|работать
+to give|dar|donner|geben|dare|dar|geven|vermek|давать
+to take|tomar|prendre|nehmen|prendere|tomar|nemen|almak|брать
+## adjectives|Describing words
+good|bueno|bon|gut|buono|bom|goed|iyi|хороший
+bad|malo|mauvais|schlecht|cattivo|mau|slecht|kötü|плохой
+big|grande|grand|groß|grande|grande|groot|büyük|большой
+small|pequeño|petit|klein|piccolo|pequeno|klein|küçük|маленький
+new|nuevo|nouveau|neu|nuovo|novo|nieuw|yeni|новый
+old (thing)|viejo|vieux|alt|vecchio|velho|oud|eski|старый
+hot|caliente|chaud|heiß|caldo|quente|heet|sıcak|горячий
+cold|frío|froid|kalt|freddo|frio|koud|soğuk|холодный
+expensive|caro|cher|teuer|caro|caro|duur|pahalı|дорогой
+cheap|barato|bon marché|billig|economico|barato|goedkoop|ucuz|дешёвый
+beautiful|bonito|beau|schön|bello|bonito|mooi|güzel|красивый
+fast|rápido|rapide|schnell|veloce|rápido|snel|hızlı|быстрый
+slow|lento|lent|langsam|lento|lento|langzaam|yavaş|медленный
+easy|fácil|facile|einfach|facile|fácil|makkelijk|kolay|лёгкий
+difficult|difícil|difficile|schwierig|difficile|difícil|moeilijk|zor|трудный
+open|abierto|ouvert|offen|aperto|aberto|open|açık|открытый
+closed|cerrado|fermé|geschlossen|chiuso|fechado|gesloten|kapalı|закрытый
+happy|feliz|heureux|glücklich|felice|feliz|blij|mutlu|счастливый
+tired|cansado|fatigué|müde|stanco|cansado|moe|yorgun|усталый
+hungry|hambriento|affamé|hungrig|affamato|esfomeado|hongerig|aç|голодный

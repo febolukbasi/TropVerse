@@ -170,3 +170,31 @@ html.d-playing main { padding-top: 14px; }
   .g-bar .day { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { .d-ring circle + circle { transition: none; } }
+
+/* ---- boss of the week ---- */
+.d-boss { display: grid; grid-template-columns: 74px minmax(0, 1fr) auto; gap: 14px; align-items: center; margin-top: 12px; padding: 12px 16px; border-radius: 18px; border: 1px solid var(--tv-line); background: linear-gradient(110deg, hsl(var(--h) 60% 55% / .22), transparent 65%), var(--tv-surface); color: var(--tv-text); text-decoration: none; }
+.d-boss:hover { border-color: hsl(var(--h) 60% 60%); }
+.d-boss b { font-size: 17px; } .d-boss span.t { display: block; color: var(--tv-text-2); font-size: 14px; line-height: 1.4; }
+.d-boss .go { font-weight: 700; color: var(--tv-accent); }
+.boss { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 16px; align-items: center; padding: 12px 16px; margin-bottom: 14px; border-radius: 18px; background: linear-gradient(110deg, hsl(var(--h) 60% 55% / .25), transparent 80%), var(--tv-raised); }
+.boss-f svg, .d-boss svg { display: block; width: 100%; }
+.boss-i { display: grid; gap: 8px; } .boss-i > b { font-size: 20px; }
+.boss-hp { height: 12px; border-radius: 6px; background: var(--tv-hover); overflow: hidden; }
+.boss-hp i { display: block; height: 100%; background: hsl(var(--h) 60% 58%); transition: width .4s var(--tv-ease); }
+.hearts { display: flex; gap: 5px; } .hearts svg { width: 22px; height: 22px; fill: #e2574c; } .hearts svg.off { fill: var(--tv-line-strong); }
+@media (prefers-reduced-motion: no-preference) {
+  .boss-f.hurt { animation: d-shake .4s; } .boss-f.bite { animation: d-bite .4s; }
+  @keyframes d-shake { 25% { transform: translateX(-7px) rotate(-6deg); } 60% { transform: translateX(6px) rotate(5deg); } }
+  @keyframes d-bite { 50% { transform: scale(1.18); } }
+}
+.boss-o { display: grid; gap: 8px; }
+.boss-o button { text-align: left; min-height: 50px; padding: 11px 15px; border-radius: 14px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); color: var(--tv-text); font: 500 16.5px var(--tv-font); cursor: pointer; }
+.boss-o button:hover:not(:disabled) { border-color: var(--tv-accent); }
+.boss-o .right { background: var(--tv-ok-soft); border-color: var(--tv-ok); } .boss-o .wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
+.bd { display: grid; grid-template-columns: repeat(8, 1fr); width: min(100%, 420px); border-radius: 10px; overflow: hidden; user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+.bd button { aspect-ratio: 1; border: 0; border-radius: 0; padding: 0; cursor: pointer; display: grid; place-items: center; font: 400 clamp(26px, 8.6vw, 40px)/1 "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", sans-serif; }
+.bd .l { background: #ebdcbf; } .bd .d { background: #b08a63; } .bd .hl.l { background: #f3e489; } .bd .hl.d { background: #d6c05a; }
+.bd .pw { color: #fff; text-shadow: 0 0 1px #000, 0 0 1px #000, 0 1px 2px rgba(0, 0, 0, .8); } .bd .pb { color: #1d1d1d; }
+.bd .sel { box-shadow: inset 0 0 0 4px var(--tv-accent); } .bd .good { box-shadow: inset 0 0 0 4px #2f8f5f; }
+.arena { position: relative; height: min(340px, 48vh); border-radius: 18px; background: var(--tv-raised); display: grid; place-items: center; overflow: hidden; touch-action: manipulation; user-select: none; -webkit-user-select: none; color: var(--tv-text-2); }
+.tgt { position: absolute; width: 64px; height: 64px; margin: -32px 0 0 -32px; border: 0; padding: 0; border-radius: 50%; cursor: pointer; background: radial-gradient(circle, #fff 0 20%, #e2574c 21% 45%, #fff 46% 68%, #e2574c 69%); }

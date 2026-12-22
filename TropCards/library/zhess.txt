@@ -1,0 +1,142 @@
+## zhess-greet
+您好 | nín hǎo | hello (polite)
+早上好 | zǎoshang hǎo | good morning
+晚安 | wǎn'ān | good night
+不客气 | bú kèqi | you're welcome
+对不起 | duìbuqǐ | sorry
+没关系 | méi guānxi | it's okay / never mind
+不好意思 | bù hǎoyìsi | excuse me / sorry (light)
+请问 | qǐngwèn | excuse me, may I ask…
+好的 | hǎo de | okay
+可以 | kěyǐ | can / may / that's fine
+没问题 | méi wèntí | no problem
+你好吗？ | nǐ hǎo ma? | how are you?
+我很好 | wǒ hěn hǎo | I'm good
+还行 | hái xíng | not bad
+很高兴认识你 | hěn gāoxìng rènshi nǐ | nice to meet you
+## zhess-talk
+你叫什么名字？ | nǐ jiào shénme míngzi? | what's your name?
+我叫…… | wǒ jiào … | my name is …
+你是哪国人？ | nǐ shì nǎ guó rén? | which country are you from?
+我是……人 | wǒ shì … rén | I'm from … (nationality)
+我住在…… | wǒ zhù zài … | I live in …
+我在学中文 | wǒ zài xué Zhōngwén | I'm learning Chinese
+我会说一点儿中文 | wǒ huì shuō yìdiǎnr Zhōngwén | I speak a little Chinese
+你会说英文吗？ | nǐ huì shuō Yīngwén ma? | can you speak English?
+我不知道 | wǒ bù zhīdào | I don't know
+我明白了 | wǒ míngbai le | I understand now
+我听不懂 | wǒ tīng bu dǒng | I don't understand (what I hear)
+请再说一遍 | qǐng zài shuō yí biàn | please say it again
+请说慢一点 | qǐng shuō màn yìdiǎn | please speak a bit slower
+……用中文怎么说？ | … yòng Zhōngwén zěnme shuō? | how do you say … in Chinese?
+这是什么意思？ | zhè shì shénme yìsi? | what does this mean?
+## zhess-questions
+什么 | shénme | what
+谁 | shéi | who
+哪里 | nǎlǐ | where
+什么时候 | shénme shíhou | when
+为什么 | wèishénme | why
+怎么 | zěnme | how
+多少 | duōshao | how many / how much
+几 | jǐ | how many (small numbers)
+哪个 | nǎge | which one
+吗 | ma | (turns a sentence into a yes/no question)
+呢 | ne | and you? / what about…?
+我们 | wǒmen | we
+他们 | tāmen | they
+这个 | zhège | this one
+那个 | nàge | that one
+## zhess-verbs
+有 | yǒu | to have / there is
+没有 | méiyǒu | don't have / there isn't
+要 | yào | to want / to need / will
+想 | xiǎng | to want to / to think / to miss
+喜欢 | xǐhuan | to like
+去 | qù | to go
+来 | lái | to come
+在 | zài | at / in / (doing) right now
+吃 | chī | to eat
+喝 | hē | to drink
+看 | kàn | to look / to watch / to read
+说 | shuō | to speak / to say
+做 | zuò | to do / to make
+买 | mǎi | to buy
+知道 | zhīdào | to know (a fact)
+觉得 | juéde | to feel / to think (opinion)
+能 | néng | can / be able to
+会 | huì | can (learned skill) / will
+## zhess-glue
+很 | hěn | very
+太……了 | tài … le | too … / so …!
+也 | yě | also
+都 | dōu | all / both
+还 | hái | still / also
+就 | jiù | just / then / right away
+但是 | dànshì | but
+因为 | yīnwèi | because
+所以 | suǒyǐ | so / therefore
+如果 | rúguǒ | if
+和 | hé | and (between nouns)
+了 | le | (completed action or a change)
+过 | guo | (have ever done something)
+的 | de | (possessive, like 's)
+一点儿 | yìdiǎnr | a little
+大 | dà | big
+小 | xiǎo | small
+多 | duō | many / much
+少 | shǎo | few / little
+贵 | guì | expensive
+便宜 | piányi | cheap
+快 | kuài | fast
+慢 | màn | slow
+新 | xīn | new
+忙 | máng | busy
+累 | lèi | tired
+## zhess-numbers
+今天 | jīntiān | today
+明天 | míngtiān | tomorrow
+昨天 | zuótiān | yesterday
+现在 | xiànzài | now
+以后 | yǐhòu | later / after
+以前 | yǐqián | before
+早上 | zǎoshang | morning
+晚上 | wǎnshang | evening
+几点？ | jǐ diǎn? | what time is it?
+分钟 | fēnzhōng | minute
+小时 | xiǎoshí | hour
+星期 | xīngqī | week
+年 | nián | year
+零 | líng | zero
+两 | liǎng | two (of something)
+百 | bǎi | hundred
+千 | qiān | thousand
+万 | wàn | ten thousand
+个 | gè | (general measure word: 一个人 = one person)
+块 | kuài | yuan (spoken)
+## zhess-out
+多少钱？ | duōshao qián? | how much is it?
+太贵了 | tài guì le | too expensive!
+便宜一点吧 | piányi yìdiǎn ba | a bit cheaper, please
+我要这个 | wǒ yào zhège | I want this one
+菜单 | càidān | menu
+买单 | mǎidān | the bill, please
+好吃 | hǎochī | tasty
+不要辣 | bú yào là | not spicy, please
+我吃素 | wǒ chī sù | I'm vegetarian
+米饭 | mǐfàn | cooked rice
+洗手间在哪里？ | xǐshǒujiān zài nǎlǐ? | where's the toilet?
+地铁站 | dìtiě zhàn | metro station
+机场 | jīchǎng | airport
+酒店 | jiǔdiàn | hotel
+左边 | zuǒbian | left
+右边 | yòubian | right
+一直走 | yìzhí zǒu | go straight
+远 | yuǎn | far
+近 | jìn | near
+等一下 | děng yíxià | wait a moment
+能帮我一下吗？ | néng bāng wǒ yíxià ma? | could you help me?
+我迷路了 | wǒ mílù le | I'm lost
+我想…… | wǒ xiǎng … | I'd like to …
+……在哪里？ | … zài nǎlǐ? | where is …?
+有没有……？ | yǒu méiyǒu …? | do you have …?
+我正在…… | wǒ zhèngzài … | I'm (doing) … right now

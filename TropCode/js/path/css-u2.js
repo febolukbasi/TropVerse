@@ -1,0 +1,75 @@
+/* CSS path, unit 2: the box model. */
+(function () {
+const C = TropPath.ck;
+const L = (t, body, html, ex, task, start, sol, hint, checks) => ({ t, body, html, ex, task, start, sol, hint, checks });
+const card = '<div class="card">\n  <h2>Lake walk</h2>\n  <p>3 km, mostly flat.</p>\n</div>';
+const pic = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='200'%3E%3Crect width='600' height='200' fill='%232a9d8f'/%3E%3Ccircle cx='300' cy='100' r='70' fill='%23e9c46a'/%3E%3C/svg%3E";
+const base = "body {\n  background: #faf7f2;\n  color: #222831;\n  font-family: system-ui, sans-serif;\n  line-height: 1.6;\n}\nh1 {\n  font-size: 2.5rem;\n  line-height: 1.2;\n}\nh2 {\n  color: #1d6f64;\n}\na {\n  color: #a23c22;\n}\nnav a:hover {\n  color: #1d6f64;\n}\n";
+const s1 = base + "main {\n  max-width: 700px;\n  margin: 0 auto;\n}\n";
+const s2 = s1 + "section {\n  background: white;\n  border: 1px solid #e3ddd2;\n  border-radius: 12px;\n  padding: 20px;\n  margin-bottom: 20px;\n}\n";
+const s3 = s2 + "img {\n  max-width: 100%;\n  height: auto;\n}\ntable {\n  border-collapse: collapse;\n  width: 100%;\n}\nth, td {\n  border-bottom: 1px solid #e3ddd2;\n  padding: 8px;\n  text-align: left;\n}\n";
+TropPath.unit("css", { n: 2, title: "Boxes and space", blurb: "Padding, borders, margins, sizes and states.",
+lessons: [
+L("Padding", ["Every element is a box. `padding` is the space inside it, between the content and the edge, and takes the background colour.",
+  "`padding: 10px` is all sides; `padding: 10px 20px` is top and bottom, then left and right."],
+  card, ".card { background: khaki; padding: 24px; }",
+  "Give `.card` 12px of padding above and below and 24px left and right.", ".card {\n  background: wheat;\n}\n", ".card { background: wheat; padding: 12px 24px; }", "`padding: 12px 24px;`",
+  [C.css("12px top and bottom", ".card", "padding-top", "12px"), C.css("…and bottom", ".card", "padding-bottom", "12px"), C.css("24px at the sides", ".card", "padding-left", "24px"), C.css("…both sides", ".card", "padding-right", "24px")]),
+L("Borders and rounded corners", ["`border: 2px solid teal` sets width, style and colour at once. Without a style, such as `solid` or `dashed`, no border shows.",
+  "`border-radius` rounds the corners; `50%` turns a square into a circle."],
+  card + '\n<div class="dot"></div>', ".card { border: 2px dashed teal; border-radius: 16px; }\n.dot { width: 50px; height: 50px; background: coral; border-radius: 50%; }",
+  "Give `.card` a solid 3px `steelblue` border with 10px rounded corners.", ".card {\n}\n", ".card {\n  border-width: 3px;\n  border-style: solid;\n  border-color: steelblue;\n  border-radius: 10px;\n}", "`border: 3px solid steelblue;`",
+  [C.css("A solid border", ".card", "border-top-style", "solid"), C.css("3px wide", ".card", "border-left-width", "3px"), C.css("Steel blue", ".card", "border-top-color", "steelblue"), C.css("Rounded by 10px", ".card", "border-top-left-radius", "10px")]),
+L("Margins and centring", ["`margin` is the space outside a box, pushing its neighbours away.",
+  "A box with a width can be centred with `margin: 0 auto`: the browser shares the spare space on both sides. Vertical margins that touch merge into the larger one."],
+  '<div class="panel">Centred</div>\n<div class="panel">Me too</div>', ".panel { width: 200px; background: thistle; margin: 30px auto; }",
+  "Make each `.panel` 180px wide, centred, with 16px below it.", ".panel {\n  background: lavender;\n}\n", ".panel { background: lavender; width: 180px; margin: 0 auto 16px; }", "`margin: 0 auto 16px;` means top, sides, bottom.",
+  [C.css("180px wide", ".panel", "width", "180px"), C.run("Centred", "const p = t.box('.panel'), w = document.body.getBoundingClientRect(); t.ok(Math.abs((p.left - w.left) - (w.right - p.right)) < 2, 'Use auto for the left and right margins.');"), C.css("16px below", ".panel", "margin-bottom", "16px")]),
+L("Width and box-sizing", ["By default, `width` is the content only: padding and border are added on top.",
+  "`box-sizing: border-box` makes `width` include them, which is far easier. `max-width` lets a box shrink on small screens."],
+  '<div class="box">Exactly 200px</div>', ".box { width: 200px; padding: 20px; border: 5px solid; }",
+  "Make `.box` 240px wide in total, including 20px padding and a 5px border.", ".box {\n  width: 240px;\n  padding: 20px;\n  border: 5px solid teal;\n}\n", ".box {\n  width: 240px;\n  padding: 20px;\n  border: 5px solid teal;\n  box-sizing: border-box;\n}", "Add `box-sizing: border-box;`",
+  [C.run("240px across, edge to edge", "t.is(Math.round(t.box('.box').width), 240, 'The total width');"), C.css("Still 20px padding", ".box", "padding-left", "20px"), C.css("Still a 5px border", ".box", "border-left-width", "5px")]),
+L("Block, inline and none", ["Block elements (`div`, `p`) take a full line. Inline ones (`span`, `a`) flow with text and ignore width and height.",
+  "`display: inline-block` flows like text but accepts a size. `display: none` removes it from the page."],
+  '<a class="tag" href="#">Maps</a> <a class="tag" href="#">Art</a>\n<p class="old">Old notice</p>', ".tag { display: inline-block; width: 80px; background: peachpuff; text-align: center; }",
+  "Make the `.tag` links 100px wide and 40px tall, side by side, and hide `.old`.", "", ".tag { display: inline-block; width: 100px; height: 40px; }\n.old { display: none; }", "`inline-block` for the tags, `none` for the notice.",
+  [C.run("Tags are 100 by 40", "const r = t.box('.tag'); t.is([Math.round(r.width), Math.round(r.height)], [100, 40], '[width, height]');"), C.run("…side by side", "const a = t.$$('.tag').map(e => e.getBoundingClientRect()); t.ok(Math.abs(a[0].top - a[1].top) < 2, 'The tags should sit on one line.');"), C.css("The old notice is gone", ".old", "display", "none")]),
+L("Shadows and outlines", ["`box-shadow: 0 4px 12px rgb(0 0 0 / .2)` means: right offset, down offset, blur, colour.",
+  "`outline` draws round a box without taking space, which is why browsers use it to show keyboard focus."],
+  card, ".card { padding: 16px; box-shadow: 0 6px 16px rgb(0 0 0 / .25); border-radius: 12px; }",
+  "Give `.card` a soft shadow that falls downwards, with some blur.", ".card {\n  padding: 16px;\n}\n", ".card {\n  padding: 16px;\n  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);\n}", "`box-shadow: 0 8px 20px rgb(0 0 0 / .15);`",
+  [C.run("A blurred shadow falling down", "const v = t.css('.card', 'box-shadow'); t.ok(v !== 'none', 'Add a box-shadow.'); const n = v.replace(/(rgba?|hsla?|color)\\([^)]*\\)/g, '').match(/-?[\\d.]+px/g).map(parseFloat); t.ok(!/inset/.test(v) && n[1] > 0 && n[2] > 0, 'Use a positive down offset and some blur.');")]),
+L("Pictures that fit", ["A big picture can burst out of a phone screen. `max-width: 100%` and `height: auto` keep it inside.",
+  "With a fixed width and height, `object-fit: cover` fills the box without squashing, trimming the edges."],
+  `<img class="wide" src="${pic}" alt="Sun over water">\n<img class="thumb" src="${pic}" alt="Sun thumbnail">`, "img { max-width: 100%; height: auto; }\n.thumb { width: 90px; height: 90px; object-fit: cover; }",
+  "Make `.wide` never wider than its container, and `.thumb` an 80px square that isn't squashed.", "", ".wide { max-width: 100%; height: auto; }\n.thumb { width: 80px; height: 80px; object-fit: cover; border-radius: 8px; }", "`max-width: 100%;` and `object-fit: cover;`",
+  [C.run("The wide picture fits", "t.ok(t.box('.wide').width <= document.body.getBoundingClientRect().width + 1, 'Give .wide max-width: 100%.');"), C.run("An 80px square", "const r = t.box('.thumb'); t.is([Math.round(r.width), Math.round(r.height)], [80, 80], '[width, height]');"), C.css("Not squashed", ".thumb", "object-fit", "cover")]),
+L("Hover and focus", ["A pseudo-class styles a state. `a:hover` applies while the pointer is over a link.",
+  "`:focus-visible` applies when someone reaches it with the keyboard. Never remove focus styles without replacing them."],
+  '<button class="go">Book</button>', ".go:hover { background: gold; }\n.go:focus-visible { outline: 3px solid teal; }",
+  "Give `.go` a new background on hover, and a 3px outline on keyboard focus.", ".go {\n  padding: 10px 18px;\n}\n", ".go { padding: 10px 18px; }\n.go:hover { background-color: #ffd166; }\n.go:focus-visible { outline: 3px solid #1d3557; outline-offset: 2px; }", "Two more rules: `.go:hover` and `.go:focus-visible`.",
+  [C.run("A hover background", "t.ok(t.rules().some(r => /\\.go[^,]*:hover|button[^,]*:hover/.test(r.sel) && (r.style.background || r.style.backgroundColor)), 'Add .go:hover with a background.');"), C.run("A keyboard focus outline", "t.ok(t.rules().some(r => /:focus(-visible)?/.test(r.sel) && /3px/.test(r.style.outline + r.style.outlineWidth)), 'Add .go:focus-visible with a 3px outline.');")]),
+L("Extra pieces with ::before", ["`::before` and `::after` add decoration inside an element. They need `content`, even an empty `\"\"`.",
+  "`li::marker` colours list bullets. Keep real information in the HTML, not in CSS."],
+  '<h2 class="new">Night tour</h2>\n<ul><li>Lamp</li><li>Coat</li></ul>', '.new::before { content: "★ "; color: orange; }\nli::marker { color: teal; }',
+  "Put `→ ` before the `.new` heading, and make the bullets `crimson`.", "", '.new::before { content: "→ "; }\nli::marker { color: crimson; }', "`content: \"→ \";`",
+  [C.run("An arrow before the heading", "t.ok(getComputedStyle(t.$('.new'), '::before').content.includes('→'), 'Use .new::before with content.');"), C.run("Crimson bullets", "t.is(getComputedStyle(t.$('li'), '::marker').color, t.rgb('crimson'), 'The bullet colour');")]),
+L("Styling lists and links", ["`list-style: none` removes bullets, handy for menus. Then remove the list's padding too.",
+  "`text-decoration: none` removes underlines. Only do that where it's obviously a link, such as a menu."],
+  '<ul class="menu">\n  <li><a href="#">Home</a></li>\n  <li><a href="#">Visit</a></li>\n</ul>\n<p><a class="text" href="#">A link in text</a></p>', ".menu { list-style: none; padding: 0; }\n.menu a { text-decoration: none; }",
+  "Remove the menu's bullets and left padding, and the underlines on its links. Keep the text link underlined.", "a {\n  text-decoration: none;\n}\n", ".menu { list-style-type: none; padding-left: 0; }\n.menu a { text-decoration: none; }", "Target `.menu a`, not every `a`.",
+  [C.css("No bullets", ".menu li", "list-style-type", "none"), C.css("No left padding", ".menu", "padding-left", "0px"), C.css("Menu links not underlined", ".menu a", "text-decoration-line", "none"), C.css("The text link still is", "a.text", "text-decoration-line", "underline")]),
+],
+project: { title: "Space and cards", plain: true, carry: "css-p1", tall: true, blurb: "Give your sections room to breathe.",
+  intro: "Carry on styling your website: a readable column, sections as cards, and pictures and tables that fit.",
+  steps: [
+  { title: "A centred column", task: ["Give `main` a `max-width` of 800px or less and centre it."], hint: "`main { max-width: 700px; margin: 0 auto; }`",
+    files: { css: s1 }, checks: [C.run("A centred column on wide screens", "const m = t.box('main'), b = document.body.getBoundingClientRect(); t.ok(m.width <= 801, 'Give main a max-width of 800px or less.'); t.ok(Math.abs((m.left - b.left) - (b.right - m.right)) < 2, 'Centre main with margin: 0 auto.');", { width: 1100 })] },
+  { title: "Sections as cards", task: ["Make each `section` a card: at least 16px padding, a border or shadow, corners rounded by 8px or more, and space below."], hint: "`section { padding: 20px; border: 1px solid #ddd; border-radius: 12px; margin-bottom: 20px; }`",
+    files: { css: s2 }, checks: [C.num("Padding inside", "main section", "padding-left", 16, null), C.num("Rounded corners", "main section", "border-top-left-radius", 8, null), C.run("An edge you can see", "t.ok(t.$$('main section').every(s => { const c = getComputedStyle(s); return c.boxShadow !== 'none' || (c.borderTopStyle !== 'none' && parseFloat(c.borderTopWidth) > 0); }), 'Add a border or a box-shadow.');"), C.num("Space between cards", "main section", "margin-bottom", 8, null)] },
+  { title: "Pictures and tables", task: ["Stop pictures overflowing with `max-width: 100%`. Tidy your table: `border-collapse: collapse` and some padding in `th` and `td`."], hint: "`img { max-width: 100%; height: auto; }` and `th, td { padding: 8px; }`",
+    files: { css: s3 }, checks: [C.css("Pictures stay inside", "img", "max-width", "100%"), C.css("Single table lines", "table", "border-collapse", "collapse"), C.num("Cells have padding", "th, td", "padding-left", 4, null)] },
+  ] },
+});
+})();

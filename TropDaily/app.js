@@ -4,9 +4,9 @@
    s = score (only once it's finished), late = played after its own day, so it doesn't count for the streak. */
 (() => {
   "use strict";
-  const TV = window.TropVerse, TD = window.TD, GAMES = window.TD_GAMES, { esc, dayKey, parseDay, addDays } = TD;
+  const TV = window.TropVerse, TD = window.TD, GAMES = window.TD_GAMES, BOSS = window.TD_BOSS, { esc, dayKey, parseDay, addDays } = TD;
   const $ = (id) => document.getElementById(id), KEY = "tropdaily.v1", GOAL = 3, FIRST = "2026-12-01", ALL = GAMES.length * 100;
-  const load = () => { const s = TV.load(KEY, null) || {}; return { ...s, days: s.days && typeof s.days === "object" ? s.days : {}, aw: s.aw || {} }; };
+  const load = () => { const s = TV.load(KEY, null) || {}; return { ...s, days: s.days && typeof s.days === "object" ? s.days : {}, aw: s.aw || {}, boss: s.boss && typeof s.boss === "object" ? s.boss : {} }; };
   let state = load(), today = dayKey(), day = today, leave = [], onKey = null, cur = null;
   const save = () => TV.save(KEY, state);
   const nice = (d, o) => parseDay(d).toLocaleDateString(undefined, o || { weekday: "long", day: "numeric", month: "long" });
@@ -59,6 +59,7 @@
     [...new Set(GAMES.map((g) => g.group))].forEach((k) => {
       html += `<h2 class="d-h">${k}</h2><div class="d-grid">${GAMES.filter((g) => g.group === k).map((g) => { const e = entry(day, g.id); return `<a class="d-card ${isDone(e) ? "done" : ""}" href="${link(day, g.id)}"><span class="ic">${svg(g.icon)}</span><span><b>${g.name}</b><span class="t">${g.blurb}</span></span><span class="sc">${isDone(e) ? e.s : e && e.p ? "…" : ""}</span></a>`; }).join("")}</div>`;
     });
+    if (now) html = html.replace("</section>", "</section>" + bossCard()); // right under today
     if (now) {
       const pr = TD.deal(window.TD_DATA.prompts, 1, today, "draw")[0];
       html += `<h2 class="d-h">In your other tools</h2><div class="d-grid">${EXTRA.map((x) => { const s = TV.find(x.site), e = isDone(entry(today, x.id)); return `<a class="d-card ${e ? "done" : ""}" href="${TV.url(x.site)}${x.id === "draw" ? "#prompt=" + encodeURIComponent(pr) : x.hash}"><span class="ic">${TV.glyph(s)}</span><span><b>${x.name}</b><span class="t">${x.id === "draw" ? esc(pr) : esc(s.name)}</span></span><span class="sc">${e ? "✓" : ""}</span></a>`; }).join("")}</div>`;
@@ -71,6 +72,24 @@
     $("home").innerHTML = html;
   }
   $("home").addEventListener("click", (e) => { if (e.target.closest("#share")) return shareDay(); const b = e.target.closest("[data-day]"); if (b) location.hash = link(b.dataset.day) || "#"; });
+
+  /* ---- the boss of the week ---- */
+  function bossCard() {
+    const w = BOSS.weekOf(today), b = BOSS.boss(w), e = state.boss[w] || {}, left = BOSS.TRIES - (e.n || 0);
+    return `<a class="d-boss" href="#boss" style="--h:${b.hue}">${BOSS.face(b, e.w ? "out" : "")}<span><b>Boss of the week: ${b.name}</b><span class="t">${e.w ? "Beaten! A new one comes on Monday." : e.c ? "You're in the middle of a fight." : left ? `Trivia, chess, map and reaction. ${left} ${left === 1 ? "try" : "tries"} left.` : `Out of tries, best ${e.b || 0} of ${BOSS.ALL}. A new one comes on Monday.`}</span></span><span class="go">${e.w || (!left && !e.c) ? "" : e.c ? "Go on" : "Fight"}</span></a>`;
+  }
+  function openBoss() {
+    const w = BOSS.weekOf(today); document.title = "Boss of the week · TropDaily";
+    $("game").innerHTML = `<div class="g-wrap"><div class="g-bar"><a class="tv-btn tv-btn--sm" href="#" aria-label="All games">←</a><h1>Boss of the week</h1></div><div id="play"></div></div>`;
+    BOSS.play($("play"), {
+      week: w, onLeave: (f) => leave.push(f), save, entry: () => (state.boss[w] = state.boss[w] || {}),
+      ended(won, hits, all, hearts) { // a finished fight counts as one of today's games
+        const d = dayKey(), had = (state.days[d] || {}).boss; (state.days[d] = state.days[d] || {}).boss = { s: Math.max(had ? had.s : 0, won ? 100 : Math.round((90 * hits) / all)) }; save();
+        TV.log("tropdaily", won ? "Beat the boss" : "Fought the boss", BOSS.boss(w).name); if (won && TV.award) TV.award("tropdaily", 50, `${BOSS.boss(w).name} is beaten`); reward();
+        if (won) TV.toast(hearts === 3 ? "Flawless!" : "You did it!");
+      }
+    });
+  }
 
   /* ---- one game ---- */
   const cheer = (s) => (s >= 95 ? "Perfect, or as good as." : s >= 80 ? "Very strong." : s >= 60 ? "Nicely done." : s >= 35 ? "Not bad at all." : s > 0 ? "A tough one today." : "Not today. Tomorrow there's a new one.");
@@ -100,9 +119,9 @@
   /* ---- where are we: #warmer, #2026-12-20 or #2026-12-20/warmer ---- */
   function show() {
     const m = location.hash.match(/^#(?:(\d{4}-\d\d-\d\d)\/?)?([a-z]*)$/) || [];
-    day = m[1] && m[1] >= FIRST && m[1] <= today && dayKey(parseDay(m[1])) === m[1] ? m[1] : today; cur = GAMES.find((g) => g.id === m[2]) || null;
+    day = m[1] && m[1] >= FIRST && m[1] <= today && dayKey(parseDay(m[1])) === m[1] ? m[1] : today; cur = m[2] === "boss" ? "boss" : GAMES.find((g) => g.id === m[2]) || null; if (cur === "boss") day = today;
     clear(); document.documentElement.classList.toggle("d-playing", !!cur); $("home").hidden = !!cur; $("game").hidden = !cur;
-    if (cur) open(cur); else { $("game").innerHTML = ""; document.title = "TropDaily · Fourteen little challenges a day"; collect(); home(); reward(); }
+    if (cur === "boss") openBoss(); else if (cur) open(cur); else { $("game").innerHTML = ""; document.title = "TropDaily · Fourteen little challenges a day"; collect(); home(); reward(); }
   }
   window.addEventListener("hashchange", () => { show(); window.scrollTo(0, 0); });
   const wake = () => { if (document.hidden) return; const now = dayKey(); if (now !== today && !cur) { today = now; state = load(); show(); } else if (now !== today) { today = now; } else if (!cur) { state = load(); collect(); home(); reward(); } };

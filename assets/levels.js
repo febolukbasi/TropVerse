@@ -16,7 +16,7 @@
   /* ---- levels: 100 XP to level 2, then 100 more for each next one ---- */
   const startOf = (lv) => 50 * lv * (lv - 1);
   const levelOf = (xp) => Math.floor((1 + Math.sqrt(1 + xp / 12.5)) / 2);
-  const TITLES = [[1, "Sprout"], [3, "Explorer"], [5, "Adventurer"], [8, "Pathfinder"], [12, "Navigator"], [16, "Captain"], [22, "Champion"], [30, "Legend"], [45, "Cosmic legend"]];
+  const TITLES = [[1, "Amateur"], [3, "Intermediate"], [5, "Advanced"], [8, "Expert"], [12, "Professional"], [16, "World-class"], [22, "Intergalactic"], [30, "Extraterrestrial"], [45, "Cosmic legend"]];
   const titleOf = (lv) => TITLES.filter((t) => lv >= t[0]).pop()[1];
 
   /* ---- everything at a glance ---- */
@@ -50,8 +50,8 @@
     ["trivia10", "Perfect ten", "10 out of 10 in a Classic quiz", "troptrivia", 10, () => +obj(get("troptrivia.v1").best).classic || 0],
     ["sudoku10", "Number cruncher", "Solve 10 sudokus", "tropsudoku", 10, () => sum(get("tropsudoku.v1").bests, (b) => b && b.n)],
     ["type60", "Fast fingers", "Type 60 words a minute", "troptype", 60, () => most((get("troptype.v1").hist || []).map((h) => obj(h).wpm || 0))],
-    ["geo5", "Map reader", "Learn 5 TropGeo lessons", "tropgeo", 5, () => count(get("tropgeo.v1").learned, Boolean)],
-    ["chess5", "Tactician", "Learn 5 TropChess lessons", "tropchess", 5, () => count(get("tropchess.v1").learned, Boolean)],
+    ["geo5", "Map reader", "Learn 5 GeoGuessr lessons in TropMeta", "tropmeta", 5, () => count(get("tropgeo.v1").learned, Boolean)],
+    ["chess5", "Tactician", "Learn 5 chess lessons in TropMeta", "tropmeta", 5, () => count(get("tropchess.v1").learned, Boolean)],
     ["cards7", "Good memory", "Study flashcards on 7 days", "tropcards", 7, () => keys(get("tropcards.v1").history)],
     ["lang7", "Polyglot", "Practise a language course on 7 days", "tropyglot", 7, () => most(["mandarin", "japanese", "korean"].map((l) => keys(get("trop" + l + ".v1").log)))],
     ["code25", "Coder", "Solve 25 TropCode exercises", "tropcode", 25, () => keys(get("tropcode:local").s)],
@@ -59,7 +59,10 @@
     ["gym10", "Strong start", "Log 10 workouts", "tropgym", 10, () => len(get("tropgym.v1").workouts)],
     ["gym50", "Iron habit", "Log 50 workouts", "tropgym", 50, () => len(get("tropgym.v1").workouts)],
     ["save1", "Goal reached", "Fill a savings goal in TropSave", "tropsave", 1, () => (get("tropsave.v1").goals || []).filter((g) => g && g.target > 0 && (g.log || []).reduce((a, l) => a + (+l.amount || 0), 0) >= g.target).length],
-    ["daily10", "Daily player", "Play TropDaily on 10 days", "tropdaily", 10, () => count(get("tropdaily.v1").days, (d) => count(d, (g) => g && typeof g.s === "number" && !g.late) > 0)]
+    ["daily10", "Daily player", "Play TropDaily on 10 days", "tropdaily", 10, () => count(get("tropdaily.v1").days, (d) => count(d, (g) => g && typeof g.s === "number" && !g.late) > 0)],
+    ["boss1", "Boss slayer", "Beat the boss of the week in TropDaily", "tropdaily", 1, () => count(get("tropdaily.v1").boss, (b) => b && b.w === 1)],
+    ["boss5", "Giant killer", "Beat 5 weekly bosses", "tropdaily", 5, () => count(get("tropdaily.v1").boss, (b) => b && b.w === 1)],
+    ["bossp", "Untouchable", "Beat a weekly boss without losing a heart", "tropdaily", 1, () => count(get("tropdaily.v1").boss, (b) => b && b.p === 1)]
   ].filter((b) => TV.find(b[3]));
   const at = (b, x) => { try { return +b[5](x) || 0; } catch (e) { return 0; } };
 
@@ -69,6 +72,11 @@
     const level = levelOf(xp), from = startOf(level), to = startOf(level + 1);
     return { xp, level, title: titleOf(level), from, to, left: to - xp, pct: Math.round(((xp - from) / (to - from)) * 100), today: all[TV.today()] || 0, streak: streaks(all), badges: got.length, of: BADGES.length, x };
   }
+  /* themes: what you get at which level (the lists are SKINS in tropverse.js) */
+  const GIFTS = Object.entries(TV.skins).flatMap(([kind, list]) => list.filter((g) => g.lv > 1).map((g) => ({ ...g, kind }))).sort((a, b) => a.lv - b.lv);
+  const giftsIn = (from, to) => GIFTS.filter((g) => g.lv > from && g.lv <= to);
+  const nextGift = (lv) => GIFTS.find((g) => g.lv > lv);
+  const WHAT = { color: "colours", logo: "logo animation", frame: "profile frame" };
   /* hand out new badges; returns the names */
   function check() {
     if (TV.isFrozen()) return [];
@@ -88,7 +96,7 @@
     const html = `<div class="tv-lv">${medal(s)}<div class="tv-lv__main"><div class="tv-lv__top"><b>Level ${s.level} · ${esc(s.title)}</b><span>${num(s.xp)} XP</span></div>
       <div class="tv-progress" style="--p:${s.pct}%" role="progressbar" aria-valuenow="${s.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Progress to level ${s.level + 1}"><i></i></div>
       <div class="tv-lv__sub">${num(s.left)} XP to level ${s.level + 1}${s.today ? ` · ${num(s.today)} today` : ""}${s.streak.now > 1 ? ` · ${s.streak.now} days in a row` : ""}</div></div>
-      <button type="button" class="tv-btn tv-btn--sm" data-tv-badges>Badges ${s.badges}/${s.of}</button></div>`;
+      <div class="tv-lv__btns"><button type="button" class="tv-btn tv-btn--sm" data-tv-themes>Themes</button><button type="button" class="tv-btn tv-btn--sm" data-tv-badges>Badges ${s.badges}/${s.of}</button></div></div>`;
     if (el.__tvLv !== html) { el.__tvLv = html; el.innerHTML = html; }
   }
   const spots = () => document.querySelectorAll("[data-tv-levels]");
@@ -112,7 +120,11 @@
     if (!d.open) d.showModal();
     d.scrollTop = 0;
   }
-  document.addEventListener("click", (e) => { if (e.target.closest && e.target.closest("[data-tv-badges]")) { e.preventDefault(); open(); } });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest) return;
+    if (e.target.closest("[data-tv-badges]")) { e.preventDefault(); open(); }
+    if (e.target.closest("[data-tv-themes]")) { e.preventDefault(); TV.openThemes(); }
+  });
 
   /* ---- telling you ---- */
   let pop = null, popSum = 0, popTimer = 0;
@@ -128,7 +140,10 @@
     render();
     if (silent) return;
     if (first) { if (names.length || lv > 1) TV.toast(`Levels are here: you start at level ${lv}${names.length ? ` with ${plural(names.length, "badge")}` : ""}.`, 5000); return; }
-    if (lv > seen) TV.toast(titleOf(lv) === titleOf(seen) ? `Level ${lv}!` : `Level ${lv}! New title: ${titleOf(lv)}.`, 4000);
+    if (lv > seen) {
+      const got = giftsIn(seen, lv), gift = !got.length ? "" : got.length > 2 ? ` You unlocked ${got.length} new themes.` : ` You unlocked ${got.map((g) => `${g.name} (${WHAT[g.kind]})`).join(" and ")}.`;
+      TV.toast(`Level ${lv}!${titleOf(lv) === titleOf(seen) ? "" : ` New title: ${titleOf(lv)}.`}${gift}`, gift ? 6000 : 4000);
+    }
     if (names.length) TV.toast(names.length > 2 ? `${names.length} new badges` : `New badge: ${names.join(" and ")}`, 4000);
   }
   let timer = 0;
@@ -140,6 +155,6 @@
   // the card also works in windows that are made later, such as the account window
   new MutationObserver((l) => { if (l.some((m) => [...m.addedNodes].some((n) => n.nodeType === 1 && (n.matches("[data-tv-levels]") || n.querySelector("[data-tv-levels]"))))) render(); }).observe(document.body, { childList: true, subtree: true });
 
-  window.TropLevels = { summary, check, open, render, badges: BADGES, levelOf, startOf };
+  window.TropLevels = { summary, nextGift, WHAT, check, open, render, badges: BADGES, levelOf, startOf };
   news(false);
 })();

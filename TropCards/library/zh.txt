@@ -1,0 +1,516 @@
+## zh-people
+爸爸 | bàba | dad
+妈妈 | māma | mom
+哥哥 | gēge | older brother
+姐姐 | jiějie | older sister
+弟弟 | dìdi | younger brother
+妹妹 | mèimei | younger sister
+儿子 | érzi | son
+女儿 | nǚ'ér | daughter
+孩子 | háizi | child
+丈夫 | zhàngfu | husband
+妻子 | qīzi | wife
+家人 | jiārén | family members
+男朋友 | nán péngyou | boyfriend
+女朋友 | nǚ péngyou | girlfriend
+同学 | tóngxué | classmate
+同事 | tóngshì | colleague
+医生 | yīshēng | doctor
+服务员 | fúwùyuán | waiter / service staff
+司机 | sījī | driver
+老板 | lǎobǎn | boss / shop owner
+先生 | xiānsheng | Mr. / sir / husband
+男人 | nánrén | man
+女人 | nǚrén | woman
+大家 | dàjiā | everyone
+别人 | biéren | other people
+自己 | zìjǐ | oneself
+名字 | míngzi | name
+## zh-body
+身体 | shēntǐ | body / health
+头 | tóu | head
+眼睛 | yǎnjing | eye
+嘴 | zuǐ | mouth
+手 | shǒu | hand
+脚 | jiǎo | foot
+生病 | shēngbìng | to get sick
+疼 | téng | to hurt / painful
+发烧 | fāshāo | to have a fever
+感冒 | gǎnmào | a cold / to catch a cold
+药 | yào | medicine
+医院 | yīyuàn | hospital
+休息 | xiūxi | to rest
+睡觉 | shuìjiào | to sleep
+起床 | qǐchuáng | to get up
+## zh-food
+饭 | fàn | meal / food
+早饭 | zǎofàn | breakfast
+午饭 | wǔfàn | lunch
+晚饭 | wǎnfàn | dinner
+面条 | miàntiáo | noodles
+饺子 | jiǎozi | dumplings
+包子 | bāozi | steamed bun
+面包 | miànbāo | bread
+鸡蛋 | jīdàn | egg
+肉 | ròu | meat
+牛肉 | niúròu | beef
+猪肉 | zhūròu | pork
+鸡肉 | jīròu | chicken (meat)
+鱼 | yú | fish
+菜 | cài | dish / vegetable
+水果 | shuǐguǒ | fruit
+苹果 | píngguǒ | apple
+香蕉 | xiāngjiāo | banana
+牛奶 | niúnǎi | milk
+咖啡 | kāfēi | coffee
+啤酒 | píjiǔ | beer
+酒 | jiǔ | alcohol / liquor
+果汁 | guǒzhī | juice
+糖 | táng | sugar / candy
+盐 | yán | salt
+辣 | là | spicy
+甜 | tián | sweet
+饿 | è | hungry
+渴 | kě | thirsty
+饱 | bǎo | full (after eating)
+餐厅 | cāntīng | restaurant
+筷子 | kuàizi | chopsticks
+杯子 | bēizi | cup / glass
+做饭 | zuòfàn | to cook
+点菜 | diǎncài | to order food
+外卖 | wàimài | takeaway / delivery
+## zh-home
+房子 | fángzi | house
+房间 | fángjiān | room
+门 | mén | door
+窗户 | chuānghu | window
+桌子 | zhuōzi | table / desk
+椅子 | yǐzi | chair
+床 | chuáng | bed
+厨房 | chúfáng | kitchen
+钥匙 | yàoshi | key
+手机 | shǒujī | mobile phone
+电脑 | diànnǎo | computer
+电视 | diànshì | TV
+电话 | diànhuà | telephone
+书 | shū | book
+笔 | bǐ | pen
+包 | bāo | bag
+衣服 | yīfu | clothes
+裤子 | kùzi | trousers
+鞋 | xié | shoes
+眼镜 | yǎnjìng | glasses
+钱 | qián | money
+钱包 | qiánbāo | wallet
+东西 | dōngxi | thing / stuff
+礼物 | lǐwù | gift
+照片 | zhàopiàn | photo
+伞 | sǎn | umbrella
+## zh-places
+学校 | xuéxiào | school
+大学 | dàxué | university
+公司 | gōngsī | company
+办公室 | bàngōngshì | office
+商店 | shāngdiàn | shop
+超市 | chāoshì | supermarket
+银行 | yínháng | bank
+公园 | gōngyuán | park
+图书馆 | túshūguǎn | library
+火车站 | huǒchēzhàn | train station
+城市 | chéngshì | city
+国家 | guójiā | country
+北京 | Běijīng | Beijing
+路 | lù | road
+楼 | lóu | building / floor
+附近 | fùjìn | nearby
+这里 | zhèlǐ | here
+那里 | nàlǐ | there
+上面 | shàngmian | on top / above
+下面 | xiàmian | below
+里面 | lǐmian | inside
+外面 | wàimian | outside
+前面 | qiánmian | in front
+后面 | hòumian | behind
+旁边 | pángbiān | next to
+## zh-transport
+车 | chē | car / vehicle
+出租车 | chūzūchē | taxi
+公交车 | gōngjiāochē | bus
+地铁 | dìtiě | metro
+火车 | huǒchē | train
+飞机 | fēijī | airplane
+自行车 | zìxíngchē | bicycle
+开车 | kāichē | to drive
+坐 | zuò | to sit / to take (transport)
+走路 | zǒulù | to walk
+到 | dào | to arrive / to (a place)
+从 | cóng | from
+票 | piào | ticket
+护照 | hùzhào | passport
+行李 | xíngli | luggage
+旅游 | lǚyóu | to travel (as a tourist)
+回 | huí | to return
+回家 | huíjiā | to go home
+上车 | shàngchē | to get on (a vehicle)
+下车 | xiàchē | to get off
+换 | huàn | to change / exchange
+停 | tíng | to stop / to park
+## zh-time
+时间 | shíjiān | time
+时候 | shíhou | (the) time / moment
+天 | tiān | day / sky
+月 | yuè | month / moon
+周末 | zhōumò | weekend
+星期一 | xīngqīyī | Monday
+星期二 | xīngqī'èr | Tuesday
+星期三 | xīngqīsān | Wednesday
+星期四 | xīngqīsì | Thursday
+星期五 | xīngqīwǔ | Friday
+星期六 | xīngqīliù | Saturday
+星期天 | xīngqītiān | Sunday
+上午 | shàngwǔ | morning (before noon)
+中午 | zhōngwǔ | noon
+下午 | xiàwǔ | afternoon
+今年 | jīnnián | this year
+明年 | míngnián | next year
+去年 | qùnián | last year
+半 | bàn | half
+号 | hào | day of the month / number
+生日 | shēngrì | birthday
+已经 | yǐjīng | already
+马上 | mǎshàng | right away
+刚才 | gāngcái | just now
+一会儿 | yíhuìr | a moment / a while
+经常 | jīngcháng | often
+有时候 | yǒu shíhou | sometimes
+总是 | zǒngshì | always
+最近 | zuìjìn | recently / lately
+先 | xiān | first
+然后 | ránhòu | then / afterwards
+最后 | zuìhòu | finally / last
+每天 | měitiān | every day
+每 | měi | every
+## zh-nature
+天气 | tiānqì | weather
+热 | rè | hot
+冷 | lěng | cold
+下雨 | xiàyǔ | to rain
+下雪 | xiàxuě | to snow
+风 | fēng | wind
+太阳 | tàiyáng | sun
+春天 | chūntiān | spring
+夏天 | xiàtiān | summer
+秋天 | qiūtiān | autumn
+冬天 | dōngtiān | winter
+山 | shān | mountain
+海 | hǎi | sea
+花 | huā | flower / to spend
+狗 | gǒu | dog
+猫 | māo | cat
+动物 | dòngwù | animal
+颜色 | yánsè | colour
+红色 | hóngsè | red
+蓝色 | lánsè | blue
+绿色 | lǜsè | green
+白色 | báisè | white
+黑色 | hēisè | black
+## zh-verbs1
+听 | tīng | to listen
+写 | xiě | to write
+学习 | xuéxí | to study
+学 | xué | to learn
+问 | wèn | to ask
+告诉 | gàosu | to tell
+叫 | jiào | to be called / to call
+认识 | rènshi | to know (a person)
+懂 | dǒng | to understand
+明白 | míngbai | to understand / clear
+记得 | jìde | to remember
+忘记 | wàngjì | to forget
+找 | zhǎo | to look for
+给 | gěi | to give / for
+拿 | ná | to take / to hold
+带 | dài | to bring / to carry
+用 | yòng | to use
+开 | kāi | to open / to turn on
+关 | guān | to close / to turn off
+等 | děng | to wait
+帮助 | bāngzhù | to help
+帮 | bāng | to help (spoken)
+工作 | gōngzuò | to work / job
+上班 | shàngbān | to go to work
+下班 | xiàbān | to finish work
+上课 | shàngkè | to go to class
+玩 | wán | to play / have fun
+唱歌 | chànggē | to sing
+跳舞 | tiàowǔ | to dance
+运动 | yùndòng | sport / to exercise
+跑步 | pǎobù | to go running
+游泳 | yóuyǒng | to swim
+打 | dǎ | to hit / to play (ball games)
+打电话 | dǎ diànhuà | to make a phone call
+发 | fā | to send
+卖 | mài | to sell
+付钱 | fùqián | to pay
+花钱 | huāqián | to spend money
+住 | zhù | to live / to stay
+走 | zǒu | to walk / to leave
+跑 | pǎo | to run
+进 | jìn | to enter
+出 | chū | to go out / to exit
+进来 | jìnlái | to come in
+出去 | chūqù | to go out
+上 | shàng | up / to go up / last (上个月 = last month)
+下 | xià | down / next (下个星期 = next week)
+起来 | qǐlai | to get up / to stand up
+坐下 | zuòxia | to sit down
+站 | zhàn | to stand / station
+洗 | xǐ | to wash
+洗澡 | xǐzǎo | to shower / to bathe
+穿 | chuān | to wear (clothes)
+## zh-verbs2
+准备 | zhǔnbèi | to prepare
+开始 | kāishǐ | to start
+结束 | jiéshù | to end
+完 | wán | to finish (吃完 = finish eating)
+试 | shì | to try
+变 | biàn | to change
+希望 | xīwàng | to hope
+需要 | xūyào | to need
+应该 | yīnggāi | should
+必须 | bìxū | must
+得 | děi | to have to
+怕 | pà | to be afraid
+笑 | xiào | to laugh / to smile
+哭 | kū | to cry
+生气 | shēngqì | to be angry
+担心 | dānxīn | to worry
+相信 | xiāngxìn | to believe
+同意 | tóngyì | to agree
+决定 | juédìng | to decide
+选 | xuǎn | to choose
+借 | jiè | to borrow / to lend
+还钱 | huán qián | to pay back money
+送 | sòng | to give (as a gift) / to deliver
+请 | qǐng | please / to invite / to treat
+见 | jiàn | to see / to meet
+见面 | jiànmiàn | to meet up
+聊天 | liáotiān | to chat
+结婚 | jiéhūn | to get married
+旅行 | lǚxíng | to travel
+上网 | shàngwǎng | to go online
+练习 | liànxí | to practise
+考试 | kǎoshì | exam / to take an exam
+认为 | rènwéi | to believe / to think
+感觉 | gǎnjué | to feel / feeling
+爱好 | àihào | hobby
+欢迎 | huānyíng | to welcome
+祝 | zhù | to wish (祝你生日快乐)
+加油 | jiāyóu | come on! / go for it!
+## zh-describe
+漂亮 | piàoliang | pretty
+帅 | shuài | handsome
+可爱 | kě'ài | cute
+高 | gāo | tall / high
+长 | cháng | long
+短 | duǎn | short (length)
+老 | lǎo | old
+年轻 | niánqīng | young
+好看 | hǎokàn | good-looking
+难 | nán | difficult
+容易 | róngyì | easy
+简单 | jiǎndān | simple
+重要 | zhòngyào | important
+有意思 | yǒu yìsi | interesting
+高兴 | gāoxìng | happy / glad
+快乐 | kuàilè | happy (in wishes)
+开心 | kāixīn | happy / cheerful
+难过 | nánguò | sad
+舒服 | shūfu | comfortable
+干净 | gānjìng | clean
+安静 | ānjìng | quiet
+早 | zǎo | early
+晚 | wǎn | late
+真 | zhēn | really / real
+错 | cuò | wrong
+清楚 | qīngchu | clear
+方便 | fāngbiàn | convenient
+安全 | ānquán | safe
+健康 | jiànkāng | healthy
+聪明 | cōngming | clever
+努力 | nǔlì | hard-working / to make an effort
+厉害 | lìhai | amazing / formidable
+不错 | búcuò | not bad / pretty good
+一样 | yíyàng | the same
+不同 | bùtóng | different
+有名 | yǒumíng | famous
+特别 | tèbié | special / especially
+好玩 | hǎowán | fun
+非常 | fēicháng | extremely
+比较 | bǐjiào | relatively / quite
+最 | zuì | most
+更 | gèng | even more
+## zh-linking
+真的 | zhēn de | really / truly
+一起 | yìqǐ | together
+一定 | yídìng | definitely
+可能 | kěnéng | maybe / possible
+也许 | yěxǔ | perhaps
+只 | zhǐ | only
+才 | cái | only then / not until
+又 | yòu | again (already happened)
+再 | zài | again (in the future)
+一直 | yìzhí | always / continuously
+正在 | zhèngzài | (in progress) right now
+别 | bié | don't (别走 = don't go)
+不用 | búyòng | no need
+没 | méi | not (past) / don't have
+比 | bǐ | than (A 比 B 大 = A is bigger than B)
+跟 | gēn | with / and
+把 | bǎ | (moves the object before the verb)
+吧 | ba | (suggestion: let's… / right?)
+啊 | a | (adds feeling / softens)
+虽然 | suīrán | although
+还是 | háishi | or (in questions) / still
+或者 | huòzhě | or (in statements)
+一……就…… | yī … jiù … | as soon as … then …
+越来越 | yuè lái yuè | more and more
+为了 | wèile | in order to
+可是 | kěshì | but
+不过 | búguò | however
+那么 | nàme | so / then / that (much)
+这么 | zhème | so / this (much)
+怎么样 | zěnmeyàng | how is it? / how about…?
+其实 | qíshí | actually
+当然 | dāngrán | of course
+差不多 | chàbuduō | almost / about the same
+大概 | dàgài | probably / roughly
+突然 | tūrán | suddenly
+终于 | zhōngyú | finally (at last)
+一共 | yígòng | altogether
+## zh-measure
+一下 | yíxià | (a quick try: 看一下 = have a look)
+本 | běn | (measure word for books)
+张 | zhāng | (measure word for flat things: tickets, tables)
+件 | jiàn | (measure word for clothes, matters)
+杯 | bēi | (a) cup of
+瓶 | píng | (a) bottle of
+条 | tiáo | (measure word for long things: roads, fish)
+位 | wèi | (polite measure word for people)
+次 | cì | time(s) / occurrence
+岁 | suì | years old
+双 | shuāng | (a) pair of
+口 | kǒu | mouth / (measure word for family members)
+些 | xiē | some
+种 | zhǒng | kind / type
+元 | yuán | yuan (written)
+毛 | máo | 0.1 yuan (spoken)
+第 | dì | (makes ordinals: 第一 = first)
+## zh-phrases
+生日快乐 | shēngrì kuàilè | happy birthday
+新年快乐 | xīnnián kuàilè | happy new year
+祝你好运 | zhù nǐ hǎoyùn | good luck
+一路平安 | yílù píng'ān | have a safe trip
+慢走 | mànzǒu | take care (to a leaving guest)
+辛苦了 | xīnkǔ le | thanks for your hard work
+干杯 | gānbēi | cheers!
+随便 | suíbiàn | whatever / as you like
+真的吗？ | zhēn de ma? | really?
+太好了 | tài hǎo le | great!
+没事 | méishì | it's nothing / I'm fine
+小心 | xiǎoxīn | be careful
+救命 | jiùmìng | help! (emergency)
+算了 | suàn le | forget it
+当然可以 | dāngrán kěyǐ | of course you can
+我也是 | wǒ yě shì | me too
+你呢？ | nǐ ne? | and you?
+怎么了？ | zěnme le? | what's wrong?
+你在做什么？ | nǐ zài zuò shénme? | what are you doing?
+你去哪儿？ | nǐ qù nǎr? | where are you going?
+你多大了？ | nǐ duō dà le? | how old are you?
+我今年……岁 | wǒ jīnnián … suì | I'm … years old
+你做什么工作？ | nǐ zuò shénme gōngzuò? | what's your job?
+我是学生 | wǒ shì xuésheng | I'm a student
+你有微信吗？ | nǐ yǒu Wēixìn ma? | do you have WeChat?
+我加你微信 | wǒ jiā nǐ Wēixìn | I'll add you on WeChat
+可以刷卡吗？ | kěyǐ shuākǎ ma? | can I pay by card?
+可以用手机付吗？ | kěyǐ yòng shǒujī fù ma? | can I pay with my phone?
+我要一杯咖啡 | wǒ yào yì bēi kāfēi | I'd like a cup of coffee
+请给我一瓶水 | qǐng gěi wǒ yì píng shuǐ | a bottle of water, please
+打包 | dǎbāo | to take away (food)
+在这儿吃 | zài zhèr chī | to eat here
+几位？ | jǐ wèi? | how many people? (restaurant)
+请等一下 | qǐng děng yíxià | please wait a moment
+我到了 | wǒ dào le | I've arrived
+去……多少钱？ | qù … duōshao qián? | how much to go to …?
+请带我去这里 | qǐng dài wǒ qù zhèlǐ | please take me here
+在这儿停 | zài zhèr tíng | stop here
+我不舒服 | wǒ bù shūfu | I don't feel well
+我头疼 | wǒ tóuténg | I have a headache
+请叫医生 | qǐng jiào yīshēng | please call a doctor
+我的手机丢了 | wǒ de shǒujī diū le | I've lost my phone
+可以拍照吗？ | kěyǐ pāizhào ma? | can I take photos?
+你说得对 | nǐ shuō de duì | you're right
+我同意 | wǒ tóngyì | I agree
+我觉得…… | wǒ juéde … | I think …
+我喜欢这个 | wǒ xǐhuan zhège | I like this
+我不喜欢 | wǒ bù xǐhuan | I don't like it
+你喜欢什么？ | nǐ xǐhuan shénme? | what do you like?
+一起去吧 | yìqǐ qù ba | let's go together
+明天见 | míngtiān jiàn | see you tomorrow
+回头见 | huítóu jiàn | see you later
+欢迎光临 | huānyíng guānglín | welcome (said in shops)
+不行 | bùxíng | no way / not allowed
+慢慢来 | mànmàn lái | take your time
+好久不见 | hǎojiǔ bú jiàn | long time no see
+我饿了 | wǒ è le | I'm hungry
+## zh-ideas
+中文 | Zhōngwén | Chinese (language)
+英语 | Yīngyǔ | English (language)
+汉字 | Hànzì | Chinese characters
+拼音 | pīnyīn | pinyin
+词 | cí | word
+句子 | jùzi | sentence
+问题 | wèntí | question / problem
+意思 | yìsi | meaning
+事 | shì | matter / thing to do
+事情 | shìqing | matter / affair
+办法 | bànfǎ | way / method
+机会 | jīhuì | chance
+经验 | jīngyàn | experience
+文化 | wénhuà | culture
+历史 | lìshǐ | history
+音乐 | yīnyuè | music
+电影 | diànyǐng | movie
+游戏 | yóuxì | game
+新闻 | xīnwén | news
+故事 | gùshi | story
+歌 | gē | song
+画 | huà | painting / to draw
+足球 | zúqiú | football (soccer)
+作业 | zuòyè | homework
+课 | kè | class / lesson
+会议 | huìyì | meeting
+工资 | gōngzī | salary
+价格 | jiàgé | price
+声音 | shēngyīn | sound / voice
+世界 | shìjiè | world
+## zh-world
+美国 | Měiguó | USA
+英国 | Yīngguó | UK
+日本 | Rìběn | Japan
+韩国 | Hánguó | South Korea
+荷兰 | Hélán | the Netherlands
+德国 | Déguó | Germany
+法国 | Fǎguó | France
+土耳其 | Tǔ'ěrqí | Turkey
+西 | xī | west
+南 | nán | south
+北 | běi | north
+心 | xīn | heart
+地方 | dìfang | place
+号码 | hàomǎ | number (phone etc.)
+电子邮件 | diànzǐ yóujiàn | email
+微信 | Wēixìn | WeChat
+信用卡 | xìnyòngkǎ | credit card
+电梯 | diàntī | elevator

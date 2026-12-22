@@ -1,0 +1,147 @@
+## words-pt-numbers
+zero |  | zero
+um |  | one
+dois |  | two
+três |  | three
+quatro |  | four
+cinco |  | five
+seis |  | six
+sete |  | seven
+oito |  | eight
+nove |  | nine
+dez |  | ten
+onze |  | eleven
+doze |  | twelve
+vinte |  | twenty
+trinta |  | thirty
+cinquenta |  | fifty
+cem |  | one hundred
+mil |  | one thousand
+primeiro |  | first
+segundo |  | second (2nd)
+## words-pt-people
+eu |  | I
+tu |  | you (informal)
+ele |  | he
+ela |  | she
+nós |  | we
+eles |  | they
+a pessoa |  | the person
+o homem |  | the man
+a mulher |  | the woman
+a criança |  | the child
+o amigo |  | the friend
+a família |  | the family
+a mãe |  | the mother
+o pai |  | the father
+o irmão |  | the brother
+a irmã |  | the sister
+o filho |  | the son
+a filha |  | the daughter
+o marido |  | the husband
+a esposa |  | the wife
+## words-pt-food
+a água |  | water
+o pão |  | bread
+o café |  | coffee
+o chá |  | tea
+o leite |  | milk
+a cerveja |  | beer
+o vinho |  | wine
+a carne |  | meat
+o peixe |  | fish
+o frango |  | chicken (food)
+o ovo |  | egg
+o queijo |  | cheese
+o arroz |  | rice
+a fruta |  | fruit
+a maçã |  | apple
+os legumes |  | vegetables
+o sal |  | salt
+o açúcar |  | sugar
+o pequeno-almoço |  | breakfast
+o jantar |  | dinner
+## words-pt-places
+a casa |  | house
+o hotel |  | hotel
+o quarto |  | room
+a rua |  | street
+a cidade |  | city
+o país |  | country
+a estação |  | station
+o aeroporto |  | airport
+o comboio |  | train
+o autocarro |  | bus
+o carro |  | car
+a loja |  | shop
+o mercado |  | market
+o restaurante |  | restaurant
+o banco |  | bank
+o hospital |  | hospital
+a casa de banho |  | toilet
+o bilhete |  | ticket
+à esquerda |  | left
+à direita |  | right
+## words-pt-time
+hoje |  | today
+amanhã |  | tomorrow
+ontem |  | yesterday
+agora |  | now
+o dia |  | day
+a semana |  | week
+o mês |  | month
+o ano |  | year
+a manhã |  | morning
+a noite (evening) |  | evening
+a noite |  | night
+a hora |  | hour
+segunda-feira |  | Monday
+terça-feira |  | Tuesday
+quarta-feira |  | Wednesday
+quinta-feira |  | Thursday
+sexta-feira |  | Friday
+sábado |  | Saturday
+domingo |  | Sunday
+o minuto |  | minute
+## words-pt-verbs
+ser |  | to be
+ter |  | to have
+ir |  | to go
+vir |  | to come
+comer |  | to eat
+beber |  | to drink
+ver |  | to see
+falar |  | to speak
+fazer |  | to do
+querer |  | to want
+poder |  | to be able to
+saber |  | to know (a fact)
+comprar |  | to buy
+dormir |  | to sleep
+ler |  | to read
+escrever |  | to write
+entender |  | to understand
+trabalhar |  | to work
+dar |  | to give
+tomar |  | to take
+## words-pt-adjectives
+bom |  | good
+mau |  | bad
+grande |  | big
+pequeno |  | small
+novo |  | new
+velho |  | old (thing)
+quente |  | hot
+frio |  | cold
+caro |  | expensive
+barato |  | cheap
+bonito |  | beautiful
+rápido |  | fast
+lento |  | slow
+fácil |  | easy
+difícil |  | difficult
+aberto |  | open
+fechado |  | closed
+feliz |  | happy
+cansado |  | tired
+esfomeado |  | hungry

@@ -45,8 +45,10 @@
       <h2 class="sec-title">Your decks</h2>
       <div class="decks" id="decks"></div>
       <div class="tv-empty" id="noDecks"><strong>No decks yet</strong><span>Start with a ready-made deck below, or make your own and paste a list into it.</span></div>
-      <h2 class="sec-title">Ready-made decks <small>one click to add</small></h2>
+      <h2 class="sec-title">Ready-made decks <small>tap one to look inside</small></h2>
+      <input class="tv-input lib-search" type="search" id="libSearch" placeholder="Search decks: Japanese, food, capitals…" aria-label="Search ready-made decks">
       <div class="library" id="library"></div>
+      <dialog class="lib-dialog tv-card" id="libDialog" aria-labelledby="libTitle"></dialog>
     </section>
 
     <!-- DECK -->
@@ -173,6 +175,8 @@
   </template>
 
   <script src="decks.js"></script>
+  <script src="library/index.js"></script>
+  <script src="library.js"></script>
   <script src="script-pad.js"></script>
   <script src="app.js"></script>
 </body>
