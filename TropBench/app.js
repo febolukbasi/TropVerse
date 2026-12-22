@@ -20,6 +20,12 @@
     chimp: { name: "Chimp test", ic: "🐒", d: "Click the numbers in order — they hide after the first click.", unit: "numbers", note: (v) => (v >= 9 ? "Chimp level! Trained chimpanzees famously do this well." : "") },
     stroop: { name: "Colour clash", ic: "🎨", d: "Click the INK colour, not the word. As many as you can in 30 seconds.", unit: "correct", note: (v) => (v >= 35 ? "Lightning focus." : v >= 25 ? "Sharp – well above average." : v >= 15 ? "Solid. Keep practising." : "The brain loves reading – it's hard to ignore!") },
   };
+  const B = window.TropBattle.setup({
+    game: "tropbench", box: $("battle"),
+    describe: (t) => (Object.hasOwn(TESTS, t) ? { name: TESTS[t].name, unit: TESTS[t].unit, low: TESTS[t].low } : null),
+    valid: () => true,
+    home: () => home(), play: (b) => open(b.t, true), again: (t) => open(t),
+  });
   let state = TV.load(KEY, null) || {};
   state = { scores: {}, ...state };
   Object.keys(TESTS).forEach((k) => (state.scores[k] = state.scores[k] || []));
@@ -39,20 +45,22 @@
   function result(k, v, sub) {
     const t = TESTS[k], b = best(k);
     const isBest = b === v && state.scores[k].length > 1;
-    setA("", `<div><p>${t.name}</p><h2>${v} ${t.unit}</h2>${sub ? `<p>${sub}</p>` : ""}${isBest ? `<p style="color:var(--tv-ok);font-weight:700">🏆 New personal best!</p>` : ""}${t.note && t.note(v) ? `<p class="rank">${t.note(v)}</p>` : ""}<button class="tv-btn tv-btn--primary" type="button" data-again>Try again</button></div>`);
+    const vs = B.finish(k, v);
+    setA("", `<div><p>${t.name}</p><h2>${v} ${t.unit}</h2>${sub ? `<p>${sub}</p>` : ""}${isBest ? `<p style="color:var(--tv-ok);font-weight:700">🏆 New personal best!</p>` : ""}${t.note && t.note(v) ? `<p class="rank">${t.note(v)}</p>` : ""}${vs}<div class="tv-row" style="justify-content:center"><button class="tv-btn${vs ? "" : " tv-btn--primary"}" type="button" data-again>Try again</button>${!vs && v > 0 ? B.offer({ t: k, s: v }) : ""}</div></div>`);
     A().querySelector("[data-again]").focus();
   }
   function home() {
-    stopAll(); curTest = null;
+    stopAll(); curTest = null; B.drop();
     $("home").hidden = false; $("run").hidden = true;
     $("tests").innerHTML = Object.entries(TESTS).map(([k, t]) => { const b = best(k); return `<button class="test" type="button" data-t="${k}"><span class="ic">${t.ic}</span><h3>${t.name}</h3><p>${t.d}</p><div class="best">${b === null ? `<span>Not played yet</span>` : `${b} <span>${t.unit} · best</span>`}</div></button>`; }).join("");
   }
-  function open(k) { curTest = k; $("home").hidden = true; $("run").hidden = false; $("tName").textContent = TESTS[k].ic + " " + TESTS[k].name; stats(); RUN[k].intro(); window.scrollTo({ top: 0 }); }
+  function open(k, vs) { if (!vs) B.drop(); curTest = k; $("home").hidden = true; $("run").hidden = false; $("tName").textContent = TESTS[k].ic + " " + TESTS[k].name; stats(); RUN[k].intro(); window.scrollTo({ top: 0 }); }
   function stats() {
     const k = curTest; if (!k) return;
     const t = TESTS[k], list = state.scores[k], vals = list.map((x) => x.v), b = best(k);
     const last5 = vals.slice(-5), avg5 = last5.length ? Math.round((last5.reduce((p, q) => p + q, 0) / last5.length) * 10) / 10 : null;
     $("kpis").innerHTML = `<div class="tv-kpi"><span>Best</span><b>${b ?? "—"}</b></div><div class="tv-kpi"><span>Last 5 average</span><b>${avg5 ?? "—"}</b></div><div class="tv-kpi"><span>Tries</span><b>${vals.length}</b></div>${k === "aim" && list.length ? `<div class="tv-kpi"><span>Last accuracy</span><b>${list[list.length - 1].acc}%</b></div>` : ""}`;
+    $("dare").hidden = !b;
     const h = vals.slice(-30), mx = Math.max(1, ...h);
     $("hist").innerHTML = h.map((v) => `<i style="height:${(v / mx) * 100}%" title="${v} ${t.unit}"></i>`).join("");
     $("histLabel").textContent = h.length ? `Last ${h.length} tries in ${t.unit} (${t.low ? "lower" : "higher"} is better)` : "No scores yet";
@@ -227,6 +235,7 @@
   /* ---------- events ---------- */
   A().addEventListener("pointerdown", (e) => {
     const k = curTest; if (!k) return;
+    if (e.target.closest(".tv-battle-end, [data-battle]")) return;
     if (e.target.closest("[data-again]")) { e.preventDefault(); stopAll(); k === "react" ? (RUN.react.intro(), RUN.react.hit()) : RUN[k].start(); return; }
     if (e.target.closest("[data-start]")) { e.preventDefault(); RUN[k].start(); return; }
     if (e.target.closest("[data-cont]")) { e.preventDefault(); RUN[k].cont(); return; }
@@ -243,9 +252,11 @@
   });
   $("tests").addEventListener("click", (e) => { const b = e.target.closest("[data-t]"); if (b) open(b.dataset.t); });
   $("back").addEventListener("click", home);
+  $("dare").addEventListener("click", () => B.send({ t: curTest, s: best(curTest) }));
   $("reset").addEventListener("click", () => { if (!curTest || !confirm(`Delete all ${TESTS[curTest].name} scores?`)) return; state.scores[curTest] = []; save(); stats(); });
   // let the old TropReact scores carry over
   try { const old = JSON.parse(localStorage.getItem("tropreact.v1") || "null"); if (old && !state.migrated) { ["react", "aim"].forEach((k) => (state.scores[k] = [...(old[k] || []), ...state.scores[k]])); state.scores.num = [...(old.mem || []), ...state.scores.num]; state.migrated = true; save(); } } catch (e) {}
   window.TropBench = { TESTS, RUN, open, home, state: () => state };
   home();
+  B.incoming();
 })();

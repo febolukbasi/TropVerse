@@ -358,6 +358,7 @@
     const rec = { id: uid(), ids: { ...o.ids }, total: o.total, scheme: o.scheme, good: o.good.slice(), warn: o.warn.slice(),
       occasion: state.gen.occasion, weather: state.gen.weather, createdAt: Date.now() };
     try { await S.put('outfits', rec); } catch (e) { toast('Couldn’t save the outfit. Your browser storage may be full.'); return; }
+    window.TropVerse.log('tropfit', 'Saved an outfit', '');
     state.saved.unshift(rec);
     $('#saved-count').textContent = String(state.saved.length);
     renderResults();

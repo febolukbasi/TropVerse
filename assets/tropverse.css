@@ -1526,3 +1526,39 @@ button.tv-do__row:hover, button.tv-do__row:focus-visible { background: var(--tv-
 .tv-btn, .tv-chip, .tv-segmented > *, .tv-kpi b { overflow-wrap: normal; }
 .tv-toasts { width: max-content; max-width: calc(100vw - 24px); }
 .tv-toast { max-width: 100%; }
+
+/* ---- levels and badges (assets/levels.js) ---- */
+.tv-lv { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.tv-lv__ring { flex: none; width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background: radial-gradient(closest-side, var(--tv-surface) 79%, transparent 80%), conic-gradient(var(--tv-accent) var(--p), var(--tv-line-strong) 0); }
+.tv-lv__ring b { font: 800 19px var(--tv-font); color: var(--tv-text); }
+.tv-lv__main { flex: 1 1 200px; min-width: 0; display: grid; gap: 6px; }
+.tv-lv__top { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
+.tv-lv__top b { font-size: 16.5px; }
+.tv-lv__top span { font: 600 13px var(--tv-mono); color: var(--tv-text-2); white-space: nowrap; }
+.tv-lv__sub { font-size: 13px; color: var(--tv-text-2); }
+.tv-lv-dialog { width: min(720px, calc(100% - 24px)); max-height: min(86vh, 86dvh); overflow: auto; overscroll-behavior: contain; }
+.tv-lv-dialog > * + * { margin-top: 14px; }
+.tv-lv-dialog .tv-card__head h2 { margin: 0; }
+.tv-lv-badges { list-style: none; padding: 0; margin-bottom: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); }
+.tv-lv-badges li { display: flex; gap: 12px; align-items: flex-start; padding: 12px; border: 1px solid var(--tv-line); border-radius: 14px; background: var(--tv-raised); min-width: 0; }
+.tv-lv-badges li > div { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.tv-lv-badges .tv-tile { flex: none; background: var(--tv-hover); color: var(--tv-text-3); }
+.tv-lv-badges .is-got { border-color: color-mix(in srgb, var(--c) 55%, var(--tv-line)); }
+.tv-lv-badges .is-got .tv-tile { background: var(--c); color: #10131a; }
+.tv-lv-badges b { font-size: 14.5px; }
+.tv-lv-badges small { font-size: 12.5px; color: var(--tv-text-2); }
+.tv-lv-badges .tv-lv-when { color: var(--tv-ok); }
+.tv-xp-pop { position: fixed; right: calc(14px + env(safe-area-inset-right, 0px)); top: calc(66px + env(safe-area-inset-top, 0px)); z-index: 930; padding: 5px 12px; border-radius: 999px; background: var(--tv-accent); color: var(--tv-accent-ink); font: 800 14px var(--tv-font); pointer-events: none; opacity: 0; transform: translateY(8px); transition: opacity .25s, transform .25s var(--tv-ease); }
+.tv-xp-pop.is-on { opacity: 1; transform: none; }
+
+/* ---- friend battles (assets/battle.js) ---- */
+.tv-battle { margin-bottom: 16px; border-color: var(--tv-accent); }
+.tv-battle h2 { margin: 0 0 6px; font-size: 20px; overflow-wrap: anywhere; }
+.tv-battle p { margin: 0 0 14px; color: var(--tv-text-2); overflow-wrap: anywhere; }
+.tv-battle-end { display: grid; gap: 6px; justify-items: center; margin: 14px auto 0; padding: 14px; max-width: 420px; border: 1px solid var(--tv-line-strong); border-radius: 14px; background: var(--tv-surface); overflow-wrap: anywhere; }
+.tv-battle-end b { font-size: 20px; }
+.tv-battle-end b.is-win { color: var(--tv-ok); }
+.tv-battle-end span { font-size: 14px; color: var(--tv-text-2); }
+.tv-lv-dialog .tv-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tv-lv-dialog .tv-kpi { padding: 10px 12px; }
+.tv-lv-dialog .tv-kpi b { font-size: 19px; }

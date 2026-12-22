@@ -497,6 +497,7 @@
     } else {
       id = uid();
       list().items.push({ id, created: Date.now(), ...data });
+      window.TropVerse.log("trally", "Added an item", data.name);
     }
     save();
     resetForm(true);

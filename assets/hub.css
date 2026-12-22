@@ -258,3 +258,5 @@ mark.hub-hit {
 .hub-main > * { min-width: 0; }
 .hub-h2 { flex-wrap: wrap; overflow-wrap: anywhere; }
 .hub-h2 > span { min-width: 0; }
+
+.hub-level { margin-bottom: 26px; }

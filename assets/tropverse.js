@@ -258,6 +258,8 @@
   function log(site, action, detail) {
     site = { troppix: "tropfiles", filetrop: "tropfiles", troppdf: "tropfiles" }[site] || site;
     if (!site) return;
+    if (action && action !== "Visited") { if (action.indexOf("Sent to ")) give(site, XP_LOG, action, { id: site + "|" + action, max: 5 }); }
+    else give(site, XP_VISIT, "", { id: "visit", max: 5, once: "v:" + site }); // the first five tools you open each day
     var items = getActivity();
     var now = Date.now();
     var last = items[0];
@@ -277,6 +279,69 @@
   function clearActivity() {
     write(KEY_ACTIVITY, []);
   }
+
+  /* ---- XP -------------------------------------------------------------- */
+  // Every log() except "Visited" earns 10 XP, opening a tool 3. Tools give more with TropVerse.award(site, xp, why).
+  // Each device only writes its own part of "tropverse.xp", so two devices never overwrite each other when they sync:
+  //   { d: { <device>: { xp, s: {site: xp}, day: {"2026-12-22": xp} }, start: {…} }, b: { <badge>: when } }
+  // Levels, badges and the card are in assets/levels.js.
+  var KEY_XP = "tropverse.xp", KEY_XPDAY = "tropverse.xpday", KEY_DEVICE = "tropverse.device";
+  var XP_LOG = 10, XP_VISIT = 3, XP_DAY = 20; // XP_DAY: the first thing you do each day
+  function today() {
+    var d = new Date();
+    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  }
+  function device() {
+    var id = read(KEY_DEVICE, "");
+    if (typeof id !== "string" || !id) write(KEY_DEVICE, (id = "d" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6)));
+    return id;
+  }
+  function isObj(x) { return !!x && typeof x === "object" && !Array.isArray(x); }
+  // What you had already done before XP existed counts for something: at most 600 XP.
+  function startCredit() {
+    var len = function (a) { return Array.isArray(a) ? a.length : 0; }, keys = function (o) { return isObj(o) ? Object.keys(o).length : 0; };
+    var sum = function (o, f) { return isObj(o) ? Object.keys(o).reduce(function (a, k) { return a + (+f(o[k]) || 0); }, 0) : 0; };
+    var get = function (k) { var v = read(k, null); return isObj(v) ? v : {}; };
+    var xp = len(get("tropgym.v1").workouts) * 10 + keys(get("tropcards.v1").history) * 10 + sum(get("troptrivia.v1").stats, function (s) { return s && s[0]; }) +
+      sum(get("tropbench.v1").scores, len) * 5 + sum(get("tropsudoku.v1").bests, function (b) { return b && b.n; }) * 10 + len(get("troptype.v1").hist) * 5 +
+      keys(get("tropgeo.v1").learned) * 5 + keys(get("tropchess.v1").learned) * 5 + keys(get("tropmandarin.v1").log) * 10 + (+get("tropcode:local").xp || 0) / 3 + len(get("tropbudget.v1").tx) * 2;
+    return Math.min(600, Math.round(xp));
+  }
+  function getXp() {
+    var x = read(KEY_XP, null);
+    if (!isObj(x) || !isObj(x.d)) {
+      x = { d: {}, b: {} };
+      var s = startCredit();
+      if (s) x.d.start = { xp: s, s: {}, day: {} };
+    }
+    if (!isObj(x.b)) x.b = {};
+    return x;
+  }
+  function give(site, amount, why, cap) {
+    amount = Math.round(+amount);
+    if (frozen || !(amount > 0) || !find(site) || site === "trophub") return 0;
+    var day = today(), c = read(KEY_XPDAY, null);
+    if (!isObj(c) || c.day !== day || !isObj(c.n)) c = { day: day, n: {} };
+    if (cap && ((c.n[cap.id] || 0) >= cap.max || (cap.once && c.n[cap.once]))) return 0;
+    amount = Math.min(amount, 200 - (c.n["xp:" + site] || 0)); // one tool gives at most 200 a day
+    if (amount <= 0) return 0;
+    if (cap) c.n[cap.id] = (c.n[cap.id] || 0) + 1;
+    if (cap && cap.once) c.n[cap.once] = 1;
+    c.n["xp:" + site] = (c.n["xp:" + site] || 0) + amount;
+    var visit = cap && cap.id === "visit", total = amount;
+    if (!visit && !c.n.first) { c.n.first = 1; total += XP_DAY; }
+    write(KEY_XPDAY, c);
+    var x = getXp(), id = device(), me = isObj(x.d[id]) ? x.d[id] : (x.d[id] = {});
+    if (!isObj(me.s)) me.s = {};
+    if (!isObj(me.day)) me.day = {};
+    me.xp = (+me.xp || 0) + total;
+    me.s[site] = (+me.s[site] || 0) + total;
+    me.day[day] = (+me.day[day] || 0) + total;
+    write(KEY_XP, x);
+    try { document.dispatchEvent(new CustomEvent("tropverse:xp", { detail: { site: site, xp: total, why: why || "", quiet: visit } })); } catch (e) {}
+    return total;
+  }
+  function award(site, amount, why) { return give(site, Math.min(50, amount), why); }
 
   /* ---- Toast ---------------------------------------------------------- */
   function toast(message, ms) {
@@ -709,7 +774,7 @@
   window.addEventListener("offline", offlineBadge);
 
   /* ---- backup and restore of everything TropVerse keeps in this browser ---- */
-  var SKIP_KEYS = /^(firebase|__|_grecaptcha|debug$|tropverse\.(sync|changed|profile)$)|token|auth/i;
+  var SKIP_KEYS = /^(firebase|__|_grecaptcha|debug$|tropverse\.(sync|changed|profile|device|xpday)$)|token|auth/i;
   function exportAll() {
     var data = {};
     for (var i = 0; i < localStorage.length; i++) {
@@ -788,6 +853,10 @@
     });
   }
   /* ---- sync between devices (assets/cloud.js), only once you've signed in ---- */
+  function loadLevels() {
+    if (framed || !siteId || !base) return;
+    var sc = document.createElement("script"); sc.src = base + "assets/levels.js"; document.head.appendChild(sc);
+  }
   function loadCloud() {
     if (framed || !siteId || !base) return;
     if (!signedIn()) return;
@@ -799,6 +868,7 @@
     watchVersion();
     watchCharts();
     loadCloud();
+    loadLevels();
     offlineBadge();
     if (!framed) lateToast();
     if (framed) { root.classList.add("tv-framed"); return; }
@@ -867,6 +937,9 @@
       return s ? siteUrl(s) : null;
     },
     log: log,
+    award: award,
+    getXp: getXp,
+    today: today,
     getActivity: getActivity,
     clearActivity: clearActivity,
     getTheme: getTheme,

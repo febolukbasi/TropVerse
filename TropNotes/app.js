@@ -174,6 +174,7 @@
   function newNote(kind, title) {
     const n = { id: uid(), text: typeof kind === "string" ? template(kind, title) : "", pinned: false, created: Date.now(), updated: Date.now() };
     state.notes.push(n);
+    TV.log("tropnotes", "Made a note", "");
     $("search").value = "";
     if (state.mode === "view") state.mode = "edit";
     open(n.id, true);

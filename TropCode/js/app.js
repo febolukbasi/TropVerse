@@ -286,6 +286,7 @@ function award(kind, item, quality, el) {
   if (first || (S.s[item.id] === 2 && quality === 1)) S.s[item.id] = quality === 1 ? 1 : 2;
   if (new Date().getHours() < 5) unlock("owl");
   addXP(xp, el); beep("good");
+  if (first && window.TropVerse && TropVerse.award) TropVerse.award("tropcode", Math.max(5, xp / 3), "TropCode");
   if (ctx.daily && ctx.item === item.id) markDaily(kind);
   checkAch(); save();
   return xp;

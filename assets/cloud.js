@@ -25,7 +25,7 @@
     "troppick.v1": "troppick", "tropmusic.v1": "tropmusic", "tropgeo.v1": "tropgeo", "tropchess.v1": "tropchess", "tropbench.v1": "tropbench",
     "tropcss.v1": "tropcss", "px-em-rem-settings": "tralue", "tropcode:local": "tropcode",
     "tropmandarin.v1": "tropyglot", "tropjapanese.v1": "tropyglot", "tropkorean.v1": "tropyglot", "tropkana.v1": "tropyglot", "troptones.v1": "tropyglot", "tg.data.guest": "tropyglot",
-    "tropverse.profile": "", "tropverse.favs": "", "tropverse.collections": "", "tropverse.chatseen": ""
+    "tropverse.profile": "", "tropverse.favs": "", "tropverse.xp": "", "tropverse.battles": "", "tropverse.collections": "", "tropverse.chatseen": ""
   };
   const HERE = TV.site ? TV.site.id : "";
   const BY = { "tropgym.v1/workouts": "date", "tropgym.v1/weights": "date" }; // one per day, whatever the id

@@ -562,7 +562,7 @@
     };
     if (cur !== g.currency) state.rates[`${cur}>${g.currency}`] = exp.rate;
     if (editing) g.expenses[g.expenses.findIndex((x) => x.id === editing.id)] = exp;
-    else g.expenses.push(exp);
+    else { g.expenses.push(exp); window.TropVerse.log("tropsplit", k === "transfer" ? "Recorded a payment" : "Added an expense", g.name); }
     save(); dlg.close(); render();
     toast(editing ? "Saved." : k === "transfer" ? "Payment recorded." : "Expense added.");
     editing = null;

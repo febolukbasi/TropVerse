@@ -76,6 +76,7 @@
   </header>
 
   <main class="tv-container tv-tool-main">
+    <div id="battle" hidden></div>
     <div id="home">
       <div class="tests" id="tests"></div>
       <p class="tv-small" style="margin-top:14px">Want a typing test too? That's in <a href="../TropType/">TropType</a>. Scores stay in this browser.</p>
@@ -86,9 +87,10 @@
       <section class="tv-card tv-card--pad stats">
         <div class="tv-kpis" id="kpis"></div>
         <div class="hist" id="hist" aria-hidden="true"></div>
-        <div class="tv-row" style="justify-content:space-between;margin-top:10px"><span class="tv-small" id="histLabel"></span><button class="tv-btn tv-btn--sm" type="button" id="reset">Reset scores</button></div>
+        <div class="tv-row" style="justify-content:space-between;margin-top:10px"><span class="tv-small" id="histLabel"></span><button class="tv-btn tv-btn--sm" type="button" id="dare" hidden>Challenge a friend with your best</button><button class="tv-btn tv-btn--sm" type="button" id="reset">Reset scores</button></div>
       </section>
     </div>
+  <script src="../assets/battle.js"></script>
   </main>
 
   <script src="app.js"></script>

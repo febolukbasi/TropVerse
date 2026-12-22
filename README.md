@@ -103,6 +103,12 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 17: levels and friend battles.** Things you do in any tool earn XP
+(`TropVerse.log` gives 10, `TropVerse.award(site, xp, why)` gives extra), with levels, a day
+streak and badges (`assets/levels.js`) on the home page and in the account window. They sync
+with the account. TropBench and TropTrivia have friend battles (`assets/battle.js`): the link
+itself holds the score, the name and the questions, so nobody needs an account.
+
 **December 2026, part 16: account window, new top bar, one grid.** The top bar is see-through
 and sticky, with a moving logo in the middle (the planet takes the colour of the tool you're in).
 **Sign in** sits in the bar on every page and turns into your picture. It opens the account window

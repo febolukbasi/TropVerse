@@ -100,7 +100,7 @@
     const el = e.target.closest("[data-act]");
     if (!el || el.tagName === "SELECT") return;
     const it = L().items.find((i) => i.id === el.closest("[data-id]").dataset.id);
-    if (el.dataset.act === "tick") { it.done = !it.done; if (navigator.vibrate) navigator.vibrate(15); }
+    if (el.dataset.act === "tick") { it.done = !it.done; if (navigator.vibrate) navigator.vibrate(15); if (it.done && L().items.length > 1 && L().items.every((i) => i.done)) TV.log("tropshop", "Finished a list", L().name); }
     if (el.dataset.act === "del") L().items = L().items.filter((i) => i !== it);
     save(); render();
   });
