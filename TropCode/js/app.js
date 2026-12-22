@@ -958,7 +958,7 @@ function renderPlayground(lang) {
       o.innerHTML = r.logs.map(x => x.err ? `<span class="err">${esc(x.text)}</span>` : esc(x.text)).join("\n") + (r.error ? `\n<span class="err">${esc(r.error)}</span>` : "");
     }
     if (!o.textContent.trim()) o.textContent = "(no output)";
-    $("#prun").disabled = false;
+    const pb = $("#prun"); if (pb) pb.disabled = false; // you may have left the page while it ran
   };
   $("#prun").onclick = run; $("#pclr").onclick = () => { $("#pout").textContent = ""; }; editorKeys(ed, run, kind === "py" ? "    " : "  ");
 }

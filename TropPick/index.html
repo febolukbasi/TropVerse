@@ -50,6 +50,8 @@
     .stat { color: var(--tv-text-2); font-size: 14px; }
     .hist { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; max-width: 520px; }
     .hist span { width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; font-size: 12px; font-weight: 700; background: var(--tv-raised); }
+    .pane > *, .big > * { min-width: 0; max-width: 100%; }
+    .pane, .big { overflow-wrap: anywhere; }
   </style>
   <script src="../assets/tropverse.js" data-site="troppick"></script>
 </head>

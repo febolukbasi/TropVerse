@@ -29,6 +29,8 @@
     .ing-out li { display: flex; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--tv-line); font-size: 15px; }
     .ing-out li:last-child { border-bottom: 0; }
     .ing-out .q { min-width: 92px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--tv-accent); }
+    .ing-out li > * { min-width: 0; overflow-wrap: anywhere; }
+    .ing-out li { overflow-wrap: anywhere; }
     .ing-out .plain { color: var(--tv-text-2); }
     textarea.recipe { min-height: 260px; font-family: var(--tv-mono); font-size: 13.5px; }
     .conv-out { font: 800 clamp(30px, 6vw, 44px)/1.1 var(--tv-font); letter-spacing: -0.02em; margin: 6px 0; }
@@ -62,7 +64,7 @@
         <div class="tv-card tv-card--pad tv-stack">
           <div class="tv-card__head" style="margin:0"><h2>Ingredients</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="exampleBtn">Example</button></div>
           <input class="tv-input" id="rName" placeholder="Recipe name (optional)" maxlength="60" aria-label="Recipe name">
-          <textarea class="tv-textarea recipe" id="rText" placeholder="One ingredient per line, for example:&#10;2 cups flour&#10;1 1/2 tsp baking powder&#10;3 eggs&#10;200 g butter&#10;½ cup sugar"></textarea>
+          <textarea class="tv-textarea recipe" id="rText" aria-label="Ingredients, one per line" placeholder="One ingredient per line, for example:&#10;2 cups flour&#10;1 1/2 tsp baking powder&#10;3 eggs&#10;200 g butter&#10;½ cup sugar"></textarea>
           <div class="serv">
             <span class="tv-label">Serves</span><input class="tv-input" type="number" id="from" min="1" max="200" value="4" aria-label="Original servings">
             <span class="tv-muted">→</span>
@@ -78,7 +80,7 @@
           <div class="tv-empty" id="outEmpty"><strong>Paste ingredients on the left</strong><span>Quantities like 1 ½, 3/4 and 2–3 are understood.</span></div>
           <div class="tv-row" style="margin-top:16px">
             <button class="tv-btn tv-btn--sm" type="button" id="saveRecipe">Save recipe</button>
-            <select class="tv-select" id="recipes" style="width:auto;height:36px" aria-label="Saved recipes"></select>
+            <select class="tv-select" id="recipes" style="width:auto;max-width:200px;height:36px" aria-label="Saved recipes"></select>
             <button class="tv-btn tv-btn--sm tv-btn--ghost tv-btn--danger" type="button" id="delRecipe" hidden>Delete</button>
           </div>
         </div>

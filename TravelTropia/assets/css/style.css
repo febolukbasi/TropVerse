@@ -630,3 +630,6 @@ table.cmp tr.hl td.win{background:#DDF0E4}
 .bl .muted{font-size:12.5px}
 .bl>b{white-space:nowrap}
 @media (max-width:560px){.dest-h{flex-wrap:wrap}.dest-h>div[style*="flex:1"]{flex:1 1 calc(100% - 60px)!important;min-width:0}}
+
+@media (max-width:560px){.prof{flex-wrap:wrap}.prof>*{min-width:0}}
+select.inp{max-width:min(100%,260px)}.field select.inp{max-width:100%}

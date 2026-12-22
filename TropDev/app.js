@@ -1,4 +1,4 @@
-/* TropDev — JSON, regex, Base64 and more. Data stays in this browser (localStorage "tropdev.v1"). */
+/* TropDev — Toolbox for coders: tidy JSON, test regex, decode tokens. Data stays in this browser (localStorage "tropdev.v1"). */
 (() => {
   "use strict";
   const TV = window.TropVerse;

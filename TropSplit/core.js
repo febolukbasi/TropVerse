@@ -33,6 +33,12 @@
     return Number(s);
   }
 
+  /** Like parseAmount, but for money: "1.250" and "1,250" are twelve hundred and fifty, not 1.25. */
+  function parseMoney(v) {
+    const s = String(v == null ? "" : v).trim().replace(/\s|'/g, "");
+    return /^[1-9]\d{0,2}([.,])\d{3}(\1\d{3})*$/.test(s) ? Number(s.replace(/[.,]/g, "")) : parseAmount(v);
+  }
+
   const toMinor = (amount, code) => Math.round(Number(amount) * Math.pow(10, decimals(code)) + 1e-9 * Math.sign(Number(amount)));
   const fromMinor = (minor, code) => minor / Math.pow(10, decimals(code));
 
@@ -150,7 +156,7 @@
     return n;
   }
 
-  const api = { decimals, parseAmount, toMinor, fromMinor, splitMinor, convertedMinor, expenseShares, exactGap, balances, settle, netsOf };
+  const api = { decimals, parseAmount, parseMoney, toMinor, fromMinor, splitMinor, convertedMinor, expenseShares, exactGap, balances, settle, netsOf };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.TropCore = api;
 })(typeof window !== "undefined" ? window : globalThis);

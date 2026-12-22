@@ -1,5 +1,5 @@
 // Tropyglot — app entry: router, header, navigation, global events.
-import { store } from './store.js';
+import { store, verseIn, toVerse, VERSE_ACCOUNT } from './store.js';
 import { t } from './i18n.js';
 import { $, esc, icon, toast, go, pickLanguage, floatXP, LOGO, openModal } from './ui.js';
 import { langName } from './languages.js';
@@ -26,6 +26,10 @@ let renderSeq = 0;
 function parseHash() {
   const h = location.hash.replace(/^#\/?/, '');
   const [path, qs] = h.split('?');
+  if (!store.isCloud) { // no separate accounts any more: old links go to the TropVerse account
+    if (path === 'login' || path === 'signup') { if (!verseIn()) toVerse(); return { path: '', params: {} }; }
+    if (path === 'leaderboard') return { path: 'progress', params: {} };
+  }
   return { path: routes[path] ? path : '', params: Object.fromEntries(new URLSearchParams(qs || '')) };
 }
 
@@ -57,7 +61,7 @@ function renderChrome() { renderHeader(); renderBottomNav(); renderFooter(); }
 
 const NAV = () => [
   ['', 'home', t('navLearn')], ['courses', 'book', t('navCourses')], ['discover', 'compass', t('navDiscover')], ['vocab', 'cards', t('navWords')], ['scripts', 'alpha', t('navScripts')],
-  ['progress', 'chart', t('navProgress')], ['leaderboard', 'trophy', t('navLeaderboard')],
+  ['progress', 'chart', t('navProgress')], ...(store.isCloud ? [['leaderboard', 'trophy', t('navLeaderboard')]] : []),
 ];
 const isActive = (r) => current.path === r || (r === '' && current.path === 'study') || (r === 'vocab' && current.path === 'review') || (r === 'courses' && ['mandarin', 'tones', 'kana', 'japanese', 'korean'].includes(current.path));
 const MOBILE_NAV = ['', 'courses', 'vocab', 'scripts', 'progress'];
@@ -72,7 +76,8 @@ function renderHeader() {
       <button class="lang-btn" id="nativeBtn" title="${t('translateTo')}: ${esc(langName(d.nativeLang))}">${icon('globe', 16)}<span class="lang-btn-label">${esc(langName(d.nativeLang))}</span><span class="lang-btn-code">${esc(d.nativeLang.split('-')[0].toUpperCase())}</span>${icon('chevron', 12)}</button>
       <a href="#/progress" class="streak-chip ${streak ? 'on' : ''}" id="streakChip" title="${t('streak')}">🔥 <span>${streak}</span></a>
       ${u ? `<button class="avatar" id="avatarBtn" aria-label="${t('account')}" aria-haspopup="menu">${esc(u.username.slice(0, 1).toUpperCase())}</button>`
-    : `<a href="#/login" class="btn btn-ghost btn-sm hide-sm">${t('logIn')}</a><a href="#/signup" class="btn btn-primary btn-sm">${t('signUp')}</a>`}
+    : store.isCloud ? `<a href="#/login" class="btn btn-ghost btn-sm hide-sm">${t('logIn')}</a><a href="#/signup" class="btn btn-primary btn-sm">${t('signUp')}</a>`
+      : verseIn() ? '' : `<a href="${VERSE_ACCOUNT}" data-verse class="btn btn-primary btn-sm">${t('signIn')}</a>`}
       <a href="#/settings" class="icon-btn ${u ? 'hide-sm' : ''}" aria-label="${t('settings')}" title="${t('settings')}">${icon('settings')}</a>
     </div></div>`;
   $('#nativeBtn').onclick = async () => {

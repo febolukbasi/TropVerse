@@ -541,7 +541,7 @@
     return `<div class="cf-front-big ${sizeClass(c.f)}">${esc(c.f)}</div>${c.r ? `<div class="cf-reading">${esc(c.r)}</div>` : ""}`;
   }
   function reveal() {
-    if (!S || S.revealed) return;
+    if (!S || !S.cur || S.revealed) return;
     S.revealed = true;
     $("cfAnswer").innerHTML = answerHTML();
     $("cfAnswer").hidden = false;
@@ -676,7 +676,7 @@
     S.choice = { ok: S.opts[i] === right };
     document.querySelectorAll("[data-choice]").forEach((b, k) => { b.classList.toggle("is-right", S.opts[k] === right); b.classList.toggle("is-wrong", k === i && S.opts[k] !== right); b.disabled = true; });
     $("cardFace").classList.add(S.choice.ok ? "is-right" : "is-wrong");
-    setTimeout(reveal, S.choice.ok ? 250 : 650);
+    const card = S.cur; setTimeout(() => { if (S && S.cur === card) reveal(); }, S.choice.ok ? 250 : 650); // not if you've moved on already
   }
   $("cardFace").addEventListener("click", (e) => { if (!e.target.closest("#speakBtn") && state.mode === "flip") reveal(); });
   $("modes").addEventListener("click", (e) => {
@@ -685,7 +685,7 @@
     state.mode = b.dataset.mode;
     save();
     $("modes").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
-    if (!S.revealed) renderAnswerArea();
+    if (S.cur && !S.revealed) renderAnswerArea();
   });
   $("quitStudy").addEventListener("click", () => go(S && S.deckId !== "all" ? `#/deck/${S.deckId}` : "#/"));
 
@@ -694,7 +694,7 @@
   const loadVoices = () => { try { voices = speechSynthesis.getVoices(); } catch (e) {} };
   if ("speechSynthesis" in window) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
   function speak() {
-    if (!S || !S.cur.d.lang || !("speechSynthesis" in window)) return;
+    if (!S || !S.cur || !S.cur.d.lang || !("speechSynthesis" in window)) return;
     const lang = S.cur.d.lang;
     const u = new SpeechSynthesisUtterance(S.cur.c.f.replace(/[|/]/g, " "));
     u.lang = lang;

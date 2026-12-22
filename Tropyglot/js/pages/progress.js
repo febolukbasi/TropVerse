@@ -1,4 +1,4 @@
-import { store, dayKey, addDays, ACHIEVEMENTS, levelFromXP } from '../store.js';
+import { store, dayKey, addDays, ACHIEVEMENTS, levelFromXP, verseIn } from '../store.js';
 import { t, uiLang } from '../i18n.js';
 import { esc, icon, ring, fmtNum, relTime } from '../ui.js';
 import { langName } from '../languages.js';
@@ -15,8 +15,8 @@ export async function progress(view) {
 
   view.innerHTML = `
   <div class="page-head row-between">
-    <div><h1>${store.user ? esc(store.user.username) : t('yourProgress')}</h1><p class="muted">${store.user ? t('progressSub') : t('guestProgress')}</p></div>
-    <div class="btn-row"><a class="btn btn-ghost" href="#/leaderboard">🏆 ${t('navLeaderboard')}</a>${!store.user ? `<a class="btn btn-primary" href="#/signup">${t('createAccount')}</a>` : ''}</div>
+    <div><h1>${store.user ? esc(store.user.username) : t('yourProgress')}</h1><p class="muted">${store.user || (!store.isCloud && verseIn()) ? t('progressSub') : t('guestProgress')}</p></div>
+    <div class="btn-row">${store.isCloud ? `<a class="btn btn-ghost" href="#/leaderboard">🏆 ${t('navLeaderboard')}</a>${!store.user ? `<a class="btn btn-primary" href="#/signup">${t('createAccount')}</a>` : ''}` : verseIn() ? '' : `<a class="btn btn-primary" href="../#syncCard" data-verse>${t('signIn')}</a>`}</div>
   </div>
 
   <section class="level-card card">

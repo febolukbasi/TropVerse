@@ -407,7 +407,7 @@
     // switching to "exact" with an amount entered: start from an equal split
     const prefill = {};
     if (m === "exact" && split.mode !== "exact" && $("fAmount").value) {
-      const cur = $("fCurrency").value, amt = C.parseAmount($("fAmount").value);
+      const cur = $("fCurrency").value, amt = C.parseMoney($("fAmount").value);
       const ids = g.members.map((p) => p.id).filter(inSet);
       if (amt > 0 && ids.length) C.splitMinor(C.toMinor(amt, cur), ids.map(() => 1)).forEach((v, i) => { prefill[ids[i]] = formatInput(C.fromMinor(v, cur), cur); });
     }
@@ -435,14 +435,14 @@
       return { mode: "shares", weights };
     }
     const exact = {};
-    $("splitRows").querySelectorAll("[data-x]").forEach((i) => { const v = C.parseAmount(i.value); if (v > 0) exact[i.dataset.x] = v; });
+    $("splitRows").querySelectorAll("[data-x]").forEach((i) => { const v = C.parseMoney(i.value); if (v > 0) exact[i.dataset.x] = v; });
     return { mode: "exact", exact };
   }
 
   function draft() {
     const g = group();
     const cur = $("fCurrency").value;
-    const amount = C.parseAmount($("fAmount").value);
+    const amount = C.parseMoney($("fAmount").value);
     const rate = cur === g.currency ? 1 : C.parseAmount($("fRate").value);
     return { cur, amount, rate };
   }

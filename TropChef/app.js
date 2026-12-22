@@ -110,6 +110,10 @@
     return ml >= 1000 ? [ml / 1000, "l"] : [ml, "ml"];
   }
 
+  // "3 cups", "2 cloves", but "1 cup" and "½ cup"
+  const PLURAL = { cup: "cups", pinch: "pinches", clove: "cloves", can: "cans", slice: "slices", handful: "handfuls", bunch: "bunches" };
+  const unitWord = (u, n) => (n > 1.05 && PLURAL[u]) || u;
+
   /* ---- scale ---- */
   let scaled = [];
   function renderScale() {
@@ -124,12 +128,12 @@
       let q = p.q * k, q2 = p.q2 != null ? p.q2 * k : null, unit = p.unit;
       if ($("metric").checked && unit) {
         const [mq, mu] = toMetric(q, unit, p.rest);
-        if (q2 != null) q2 = toMetric(q2, unit, p.rest)[0];
+        if (q2 != null) q2 = q ? (q2 * mq) / q : toMetric(q2, unit, p.rest)[0]; // same unit as the first number
         q = mq; unit = mu;
       }
       const isCount = !unit;
       const qs = isCount && q < 20 ? nice(Math.round(q * 2) / 2 || q) : nice(q, unit);
-      const qty = `${qs}${q2 != null ? "–" + nice(q2, unit) : ""}${unit ? " " + unit : ""}`;
+      const qty = `${qs}${q2 != null ? "–" + nice(q2, unit) : ""}${unit ? " " + unitWord(unit, q2 != null ? q2 : q) : ""}`;
       return { q: qty, text: p.rest, plain: false };
     });
     $("out").innerHTML = scaled.map((s) => s.plain ? `<li class="plain">${esc(s.text)}</li>` : `<li><span class="q">${esc(s.q)}</span><span>${esc(s.text)}</span></li>`).join("");

@@ -237,7 +237,8 @@
     }).then((ok) => { status.busy = false; running = null; tell(); if (again) { again = false; soon(); } return ok; });
     return running;
   }
-  const soon = (ms) => { if (!auth) return; clearTimeout(timer); timer = setTimeout(sync, ms || 2500); };
+  // a few seconds after a change, and at most every 15 seconds while you're busy (a running timer saves all the time)
+  const soon = () => { if (!auth) return; clearTimeout(timer); timer = setTimeout(() => sync(), Math.max(2500, 15000 - (Date.now() - status.at))); };
 
   /* ---- when ---- */
   let on = false, awayAt = 0;

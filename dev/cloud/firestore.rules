@@ -26,7 +26,8 @@ service cloud.firestore {
     match /trips/{trip} {
       function now() { return resource.data; }
       function next() { return request.resource.data; }
-      allow read: if now().get('public', false) == true || (signedIn() && me() in now().members);
+      allow get: if now().get('public', false) == true || (signedIn() && me() in now().members);
+      allow list: if signedIn() && me() in now().members; // a public trip opens with its link, but can't be searched for
       allow create: if signedIn() && next().owner == me() && me() in next().members && next().members.size() <= 50;
       allow update: if signedIn() && me() in now().members && next().owner == now().owner && next().members.size() <= 50
         && (now().owner == me()

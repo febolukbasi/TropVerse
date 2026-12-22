@@ -28,6 +28,8 @@ Coin, dice, wheel and team maker | Can't decide? | Let chance pick. | Spin a whe
     .stat { color: var(--tv-text-2); font-size: 14px; }
     .hist { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; max-width: 520px; }
     .hist span { width: 26px; height: 26px; border-radius: 7px; display: grid; place-items: center; font-size: 12px; font-weight: 700; background: var(--tv-raised); }
+    .pane > *, .big > * { min-width: 0; max-width: 100%; }
+    .pane, .big { overflow-wrap: anywhere; }
 ===BODY===
     <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="wheel">🎡 Wheel</button><button type="button" data-tab="coin">🪙 Coin</button><button type="button" data-tab="dice">🎲 Dice</button><button type="button" data-tab="num">🔢 Number</button><button type="button" data-tab="teams">👥 Teams</button><button type="button" data-tab="order">🔀 Shuffle</button><button type="button" data-tab="ask">🔮 Yes / No</button><button type="button" data-tab="letter">🔤 Letter</button></div>
 

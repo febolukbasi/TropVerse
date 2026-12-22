@@ -35,7 +35,8 @@
     .matches { font: 13px var(--tv-mono); }
     .matches td { vertical-align: top; }
     .kv { display: grid; gap: 8px; }
-    .kv .row { display: grid; grid-template-columns: 130px 1fr auto; gap: 8px; align-items: center; }
+    .kv .row { display: grid; grid-template-columns: minmax(80px, 130px) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+    .kv .row > * { min-width: 0; }
     .kv .tv-input { font: 14px var(--tv-mono); height: 40px; }
     .kv span { font-size: 13px; color: var(--tv-text-2); }
     .uuids { font: 15px/1.9 var(--tv-mono); }
@@ -64,14 +65,14 @@
     <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="json">JSON</button><button type="button" data-tab="regex">Regex</button><button type="button" data-tab="enc">Encode</button><button type="button" data-tab="hash">Hash</button><button type="button" data-tab="uuid">UUID</button><button type="button" data-tab="time">Timestamp</button><button type="button" data-tab="jwt">JWT</button><button type="button" data-tab="cron">Cron</button><button type="button" data-tab="url">URL</button><button type="button" data-tab="chmod">chmod</button><button type="button" data-tab="base">Number base</button></div>
 
     <section data-p="json" class="tv-card tv-card--pad">
-      <div class="bar"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="jFmt">Format</button><button class="tv-btn tv-btn--sm" type="button" id="jMin">Minify</button><label class="tv-check"><input type="checkbox" id="jSort"> Sort keys</label><select class="tv-select" id="jInd" style="width:auto;height:34px"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="t">tabs</option></select><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="jCopy">Copy result</button><span class="msg" id="jMsg"></span></div>
-      <div class="io"><textarea class="tv-textarea code" id="jIn" spellcheck="false" placeholder='{"paste": "your JSON here"}'></textarea><pre class="out" id="jOut"></pre></div>
+      <div class="bar"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="jFmt">Format</button><button class="tv-btn tv-btn--sm" type="button" id="jMin">Minify</button><label class="tv-check"><input type="checkbox" id="jSort"> Sort keys</label><select class="tv-select" id="jInd" aria-label="Indent" style="width:auto;height:34px"><option value="2">2 spaces</option><option value="4">4 spaces</option><option value="t">tabs</option></select><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="jCopy">Copy result</button><span class="msg" id="jMsg"></span></div>
+      <div class="io"><textarea class="tv-textarea code" id="jIn" aria-label="JSON to check" spellcheck="false" placeholder='{"paste": "your JSON here"}'></textarea><pre class="out" id="jOut"></pre></div>
     </section>
 
     <section data-p="regex" class="tv-card tv-card--pad" hidden>
       <div class="rx"><span>/</span><input class="tv-input" id="rPat" value="(\w+)@(\w+)\.com" spellcheck="false" aria-label="Pattern"><span>/</span><input class="tv-input" id="rFlags" value="g" style="width:80px" aria-label="Flags"></div>
       <p class="msg" id="rMsg"></p>
-      <div class="io"><textarea class="tv-textarea code" id="rText" spellcheck="false">Mail anna@example.com or bram@test.com, not carl@site.org.</textarea><pre class="out hl" id="rOut"></pre></div>
+      <div class="io"><textarea class="tv-textarea code" id="rText" aria-label="Text to search" spellcheck="false">Mail anna@example.com or bram@test.com, not carl@site.org.</textarea><pre class="out hl" id="rOut"></pre></div>
       <div class="bar" style="margin-top:12px"><label class="tv-field" style="flex:1"><span class="tv-label">Replace with ($1, $2 for groups)</span><input class="tv-input" id="rRep" value="$1 at $2" spellcheck="false" style="font-family:var(--tv-mono)"></label></div>
       <pre class="out" id="rRepOut" style="min-height:60px"></pre>
       <div class="tv-table-wrap" style="margin-top:12px"><table class="tv-table matches"><thead><tr><th>#</th><th>Match</th><th>At</th><th>Groups</th></tr></thead><tbody id="rTable"></tbody></table></div>
@@ -79,11 +80,11 @@
 
     <section data-p="enc" class="tv-card tv-card--pad" hidden>
       <div class="bar"><div class="tv-segmented" id="eKind"><button type="button" data-v="b64">Base64</button><button type="button" data-v="url">URL</button><button type="button" data-v="html">HTML entities</button><button type="button" data-v="hex">Hex</button></div><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" id="eEnc">Encode →</button><button class="tv-btn tv-btn--sm" type="button" id="eDec">← Decode</button><span class="msg" id="eMsg"></span></div>
-      <div class="io"><textarea class="tv-textarea code" id="eA" spellcheck="false" placeholder="Plain text">Hello wereld! Ça va? 你好 👋</textarea><textarea class="tv-textarea code" id="eB" spellcheck="false" placeholder="Encoded"></textarea></div>
+      <div class="io"><textarea class="tv-textarea code" id="eA" aria-label="Plain text" spellcheck="false" placeholder="Plain text">Hello wereld! Ça va? 你好 👋</textarea><textarea class="tv-textarea code" id="eB" aria-label="Encoded text" spellcheck="false" placeholder="Encoded"></textarea></div>
     </section>
 
     <section data-p="hash" class="tv-card tv-card--pad" hidden>
-      <textarea class="tv-textarea code" id="hIn" spellcheck="false" style="min-height:140px" placeholder="Text to hash">hello</textarea>
+      <textarea class="tv-textarea code" id="hIn" aria-label="Text to hash" spellcheck="false" style="min-height:140px" placeholder="Text to hash">hello</textarea>
       <div class="bar" style="margin-top:10px"><label class="tv-btn tv-btn--sm">Hash a file instead<input type="file" id="hFile" hidden></label><span class="tv-small" id="hFileName"></span></div>
       <div class="kv" id="hOut"></div>
     </section>

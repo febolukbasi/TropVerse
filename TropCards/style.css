@@ -142,3 +142,5 @@ kbd { font: 600 11px var(--tv-mono); padding: 1px 6px; border-radius: 5px; borde
 .cp-bars div { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 3px; height: 100%; }
 .cp-bars i { width: 70%; border-radius: 5px 5px 2px 2px; background: var(--tv-accent); }
 .cp-n { font: 700 12px var(--tv-mono); color: var(--tv-text-2); }
+
+#dName, .deck-name { overflow-wrap: anywhere; }

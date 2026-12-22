@@ -92,7 +92,7 @@ his|Who painted the ceiling of the Sistine Chapel?|Michelangelo|Leonardo da Vinc
 his|Which country gifted the Statue of Liberty to the USA?|France|United Kingdom|Spain|Netherlands
 his|The ship Titanic sank in which year?|1912|1905|1915|1921
 his|Who was the first emperor of Rome?|Augustus|Julius Caesar|Nero|Constantine
-his|Which wall was built across northern England by the Romans?|Hadrian's Wall|Antonine Wall|Offa's Dyke|Severan Wall
+his|Which wall was built across northern England by the Romans?|Hadrian's Wall|Antonine Wall|Offa's Dyke|Servian Wall
 his|Who was the British prime minister for most of World War II?|Winston Churchill|Neville Chamberlain|Clement Attlee|Anthony Eden
 his|The French Revolution began in which year?|1789|1776|1799|1815
 his|Which empire was ruled by Genghis Khan?|Mongol Empire|Ottoman Empire|Persian Empire|Mughal Empire
@@ -209,7 +209,7 @@ nat|Which animal is called the “ship of the desert”?|Camel|Horse|Donkey|Llam
 space|Which dwarf planet was reclassified from planet in 2006?|Pluto|Ceres|Eris|Haumea
 sport|In basketball, how many points is a shot from behind the arc?|3|2|4|1
 food|Poutine (fries, cheese curds and gravy) comes from which country?|Canada|United States|Belgium|Ireland
-lang|Which is the most widely spoken language in South America?|Spanish|Portuguese|English|Quechua
+lang|Which language is an official language in the most South American countries?|Spanish|Portuguese|English|Quechua
 tech|What does "AI" stand for?|Artificial Intelligence|Automated Interface|Advanced Internet|Analog Input
 art|Which famous Norwegian painting shows a figure holding its face?|The Scream|The Kiss|Guernica|The Sick Child
 geo|Which country has the city of Kyoto?|Japan|China|South Korea|Taiwan
@@ -339,7 +339,7 @@ space|Which planet is the brightest in the night sky?|Venus|Jupiter|Mars|Mercury
 space|How long does Earth take to go once around the Sun?|About 365 days|About 30 days|About 24 hours|About 1,000 days
 space|What is the nearest large spiral galaxy to the Milky Way?|Andromeda|Triangulum|Whirlpool|Sombrero
 space|What is the Sun mainly made of?|Hydrogen and helium|Oxygen and nitrogen|Iron and nickel|Carbon and oxygen
-space|On which planet is a day longer than a year?|Venus|Mercury|Mars|Jupiter
+space|Which planet takes longer to spin around once than to go around the Sun?|Venus|Mercury|Mars|Jupiter
 space|Roughly how high above Earth does the International Space Station orbit?|About 400 km|About 40 km|About 4,000 km|About 36,000 km
 space|Which mission first landed people on the Moon?|Apollo 11|Apollo 13|Gemini 4|Vostok 1
 space|What is the huge explosion of a dying star called?|Supernova|Pulsar|Quasar|Nebula

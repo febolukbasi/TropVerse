@@ -103,6 +103,13 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 15: full check.** Every tool was clicked through at random on phone and
+desktop sizes, its sums and content checked, and the finds fixed: TropCSS's Random gradient,
+TropQR and TropText on phones, note names in TropMusic, 1.250 read as a thousand in TropSplit
+and TropTally, double replies in TropChess puzzles, three ambiguous trivia questions, plurals
+in TropChef, faint grey text and long words everywhere. Tropyglot's own accounts are gone too:
+it uses the TropVerse account.
+
 **December 2026, part 14: one login.** TravelTropia's own login (e-mail, Google and local
 accounts) is gone. It opens straight away, and trips, friends, chat and meet-ups use the
 TropVerse account in the same Firebase project. Trips from an old TravelTropia account can be

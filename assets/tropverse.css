@@ -44,7 +44,7 @@
   --tv-line-bold: #3a4a55;
   --tv-text: #d9e2de;
   --tv-text-2: #8a9a94;
-  --tv-text-3: #5f6e68;
+  --tv-text-3: #81918a;
   --tv-accent: var(--tv-site);
   --tv-accent-ink: #0e1215;
   --tv-accent-hover: color-mix(in srgb, var(--tv-site) 82%, #ffffff);
@@ -71,7 +71,7 @@
   --tv-line-bold: #b3bfba;
   --tv-text: #14201c;
   --tv-text-2: #55645e;
-  --tv-text-3: #86948e;
+  --tv-text-3: #62716a;
   --tv-accent: color-mix(in oklab, var(--tv-site) 58%, #000000);
   --tv-accent-ink: #ffffff;
   --tv-accent-hover: color-mix(in oklab, var(--tv-site) 48%, #000000);
@@ -727,7 +727,7 @@
 }
 @media (max-width: 860px) {
   .tv-split {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 .tv-hstack {
@@ -1386,3 +1386,15 @@ button.tv-do__row:hover, button.tv-do__row:focus-visible { background: var(--tv-
 /* ---- "newer data / newer version" bar ---- */
 .tv-update { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 940; display: flex; align-items: center; gap: 12px; width: max-content; max-width: calc(100vw - 24px); padding: 8px 8px 8px 16px; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line-bold); color: var(--tv-text); font-size: 14.5px; box-shadow: var(--tv-shadow-lg); }
 .tv-update .tv-btn { flex: none; }
+
+/* ---- long words, names and links never push a page wider than the screen ---- */
+.tv-stack > *, .tv-split > *, .tv-grid > *, .tv-field { min-width: 0; }
+.tv-row > *, .tv-card__head > * { max-width: 100%; }
+.tv-card__head { flex-wrap: wrap; row-gap: 8px; }
+@media (max-width: 860px) { .tv-split { grid-template-columns: minmax(0, 1fr) !important; } } /* also when a page sets its own columns */
+@media (max-width: 560px) { .tv-segmented.tabs { flex-wrap: wrap; max-width: 100%; } .tv-segmented.tabs > * { flex: 0 0 auto; white-space: nowrap; } }
+.tv-select, .tv-input { max-width: 100%; }
+.tv-card, .tv-toast, .tv-h1, .tv-empty { overflow-wrap: break-word; }
+.tv-btn, .tv-chip, .tv-segmented > *, .tv-kpi b { overflow-wrap: normal; }
+.tv-toasts { width: max-content; max-width: calc(100vw - 24px); }
+.tv-toast { max-width: 100%; }

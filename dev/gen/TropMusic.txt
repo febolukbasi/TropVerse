@@ -193,8 +193,13 @@ Piano, metronome, tuner and ear training | Your music | toolkit. | A piano you c
     const iv = KINDS[state.kind] || KINDS["Major scale"];
     const set = new Set(iv.map((x) => state.root + x));
     $("piano").querySelectorAll("[data-i]").forEach((el) => { const i = +el.dataset.i; el.classList.toggle("hl", set.has(i)); el.classList.toggle("root", i === state.root || i === state.root + 12); });
-    const useFlats = [5, 10, 3, 8, 1].includes(state.root) || (/minor/i.test(state.kind) && [2, 7, 0, 5].includes(state.root));
-    $("notes").textContent = iv.map((x) => { const n = NAMES[(state.root + x) % 12]; return useFlats && FLATS[n] ? FLATS[n] : n; }).join("  ");
+    // spell it the way it's written in music: a scale uses each letter once (C minor has E♭, not D♯), a chord is stacked in thirds
+    const spell = (flat) => iv.map((x) => { const n = NAMES[(state.root + x) % 12]; return flat && FLATS[n] ? FLATS[n] : n; });
+    const fit = (names) => { const l = names.map((n) => "CDEFGAB".indexOf(n[0])); return /chord/i.test(state.kind) && !/sus/i.test(state.kind) ? l.filter((x, n) => n && (x - l[n - 1] + 7) % 7 === 2).length : new Set(l).size; };
+    const a = fit(spell(false)), b = fit(spell(true)), rule = [5, 10, 3, 8, 1].includes(state.root) || (/minor|blues/i.test(state.kind) && [2, 7, 0, 5].includes(state.root));
+    const out = spell(a === b ? rule : b > a), has = (n) => out.includes(n), letter = (l) => out.some((n) => n[0] === l);
+    if (iv.length === 8) { if (has("F") && has("F♯") && !letter("E")) out.forEach((n, i) => n === "F" && (out[i] = "E♯")); if (has("C") && has("C♯") && !letter("B")) out.forEach((n, i) => n === "C" && (out[i] = "B♯")); }
+    $("notes").textContent = out.join("  ");
   }
   let down = false, last = null;
   const keyAt = (x, y) => { const el = document.elementFromPoint(x, y); return el && el.closest("[data-i]") && $("piano").contains(el) ? +el.closest("[data-i]").dataset.i : null; };
@@ -402,7 +407,8 @@ Piano, metronome, tuner and ear training | Your music | toolkit. | A piano you c
   function playQ() {
     if (!cur) return;
     const harm = state.eMode === "chord" || state.eHarm;
-    cur.semis.forEach((s, k) => setTimeout(() => tone(cur.base + s, harm ? 1500 : 700), harm ? 0 : k * 750));
+    const q = cur;
+    q.semis.forEach((s, k) => setTimeout(() => cur === q && tone(q.base + s, harm ? 1500 : 700), harm ? 0 : k * 750));
   }
   function newQ() {
     const p = pool(), pick = p[Math.floor(Math.random() * p.length)];

@@ -87,15 +87,17 @@
     $("pRating").textContent = `${pool().length} puzzles at this level`;
   }
   const sol = () => cur[2].split(" ");
+  let turn = 0; // each puzzle gets its own number: a reply that was still on its way for the last one is dropped
+  const later = (fn, ms) => { const t = turn; setTimeout(() => { if (t === turn) fn(); }, ms); };
   function oppMove() {
-    const m = sol()[ply]; pFen = fenMove(pFen, m); pLast = [m.slice(0, 2), m.slice(2, 4)]; ply++; drawPuz(); pBusy = false;
+    const m = sol()[ply]; if (!m) return; pFen = fenMove(pFen, m); pLast = [m.slice(0, 2), m.slice(2, 4)]; ply++; drawPuz(); pBusy = false;
   }
   function loadPuz(p) {
-    cur = p || pickNext(); RP.i = PUZ.indexOf(cur); save();
+    turn++; cur = p || pickNext(); RP.i = PUZ.indexOf(cur); save();
     pFen = cur[1]; ply = 0; pSel = null; pDone = false; pMiss = 0; pBusy = true; pLast = [];
     $("pTitle").textContent = `${mover() === "w" ? "White" : "Black"} to play – find the best move`;
     $("pMsg").innerHTML = `<span class="tv-small">Watch your opponent's move…</span>`;
-    drawPuz(); puzStats(); setTimeout(() => { oppMove(); $("pMsg").innerHTML = RP.done[cur[0]] === 1 ? `<span class="tv-small">You solved this one before.</span>` : ""; }, 650);
+    drawPuz(); puzStats(); later(() => { oppMove(); $("pMsg").innerHTML = RP.done[cur[0]] === 1 ? `<span class="tv-small">You solved this one before.</span>` : ""; }, 650);
   }
   function finish(ok) {
     pDone = true; const first = RP.done[cur[0]] === undefined;
@@ -114,14 +116,14 @@
     if (ok) {
       pFen = fenMove(pFen, want); pLast = [want.slice(0, 2), want.slice(2, 4)]; ply++;
       if (ply >= sol().length) { drawPuz({ [pLast[0]]: "good", [pLast[1]]: "good" }); finish(pMiss === 0); return; }
-      drawPuz({ [pLast[1]]: "good" }); $("pMsg").innerHTML = `<b style="color:var(--tv-ok)">✓ Good move!</b> Keep going…`; pBusy = true; setTimeout(oppMove, 550);
+      drawPuz({ [pLast[1]]: "good" }); $("pMsg").innerHTML = `<b style="color:var(--tv-ok)">✓ Good move!</b> Keep going…`; pBusy = true; later(oppMove, 550);
     } else {
       pMiss++; drawPuz({ [tryMove.slice(0, 2)]: "bad", [tryMove.slice(2, 4)]: "bad" });
       $("pMsg").innerHTML = `<span style="color:var(--tv-danger)">Not the best move.</span> Try again – look at checks, captures and threats first.`;
     }
   });
   $("pHint").addEventListener("click", () => { if (pDone || pBusy) return; pMiss++; const f = sol()[ply].slice(0, 2); pSel = null; drawPuz({ [f]: "sel" }); const th = cur[4].map((t) => THEME[t]).filter(Boolean)[0]; $("pMsg").innerHTML = `Hint: move the piece on <b>${f}</b>${th ? ` (idea: ${esc(th)})` : ""}.`; });
-  $("pShow").addEventListener("click", () => { if (pDone || pBusy) return; pMiss++; const m = sol()[ply]; pFen = fenMove(pFen, m); pLast = [m.slice(0, 2), m.slice(2, 4)]; ply++; drawPuz({ [pLast[0]]: "good", [pLast[1]]: "good" }); if (ply >= sol().length) finish(false); else { pBusy = true; $("pMsg").innerHTML = "That was the move. Your turn again after the reply…"; setTimeout(oppMove, 700); } });
+  $("pShow").addEventListener("click", () => { if (pDone || pBusy) return; pMiss++; const m = sol()[ply]; pFen = fenMove(pFen, m); pLast = [m.slice(0, 2), m.slice(2, 4)]; ply++; drawPuz({ [pLast[0]]: "good", [pLast[1]]: "good" }); if (ply >= sol().length) finish(false); else { pBusy = true; $("pMsg").innerHTML = "That was the move. Your turn again after the reply…"; later(oppMove, 700); } });
   $("pNext").addEventListener("click", () => loadPuz());
   $("pLevel").value = RP.level; $("pLevel").addEventListener("change", (e) => { RP.level = e.target.value; save(); loadPuz(); });
   loadPuz(PUZ[RP.i] && pool().includes(PUZ[RP.i]) && !RP.done[PUZ[RP.i][0]] ? PUZ[RP.i] : null);

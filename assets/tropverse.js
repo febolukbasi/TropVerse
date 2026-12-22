@@ -686,6 +686,26 @@
     b.querySelector("button").addEventListener("click", function () { b.remove(); delete bars[id]; run(); });
     document.body.appendChild(b);
   }
+  /* ---- charts that stretch to the width of the page (data-chart): keep their text at its normal shape and size ---- */
+  function fitText(svg) {
+    var b = svg.viewBox.baseVal, r = svg.getBoundingClientRect();
+    if (!b || !b.width || !r.width) return;
+    var sx = b.width / r.width, sy = b.height / r.height;
+    svg.querySelectorAll("text").forEach(function (t) {
+      var x = +t.getAttribute("x") || 0, y = +t.getAttribute("y") || 0;
+      t.setAttribute("transform", "translate(" + x + " " + y + ") scale(" + sx + " " + sy + ") translate(" + -x + " " + -y + ")");
+    });
+  }
+  function watchCharts() {
+    if (!window.ResizeObserver) return;
+    var seen = new WeakSet(), ro = new ResizeObserver(function (l) { l.forEach(function (e) { fitText(e.target); }); });
+    var look = function () { document.querySelectorAll("svg[data-chart]").forEach(function (s) {
+      if (seen.has(s)) return; seen.add(s); fitText(s); ro.observe(s);
+      new MutationObserver(function () { fitText(s); }).observe(s, { childList: true });
+    }); };
+    look(); new MutationObserver(look).observe(document.body, { childList: true, subtree: true });
+  }
+
   /* ---- an app that stayed open (iPhone home screen): look for a newer version when you come back ---- */
   function watchVersion() {
     if (framed || !("serviceWorker" in navigator)) return;
@@ -712,6 +732,7 @@
   function mount() {
     registerSW();
     watchVersion();
+    watchCharts();
     loadCloud();
     offlineBadge();
     if (framed) { root.classList.add("tv-framed"); return; }

@@ -1,4 +1,4 @@
-import { store, cloudSettings } from '../store.js';
+import { store, cloudSettings, verseIn } from '../store.js';
 import { t } from '../i18n.js';
 import { $, esc, icon, toast, go, pickLanguage, confirmDialog, downloadFile } from '../ui.js';
 import { langName } from '../languages.js';
@@ -19,7 +19,7 @@ export async function settings(view) {
           <form class="inline-form" id="unameForm"><input class="input" name="u" value="${esc(u.username)}" maxlength="24"><button class="btn btn-ghost btn-sm">${t('save')}</button></form></div>
         <div class="set-row"><div class="set-label">${t('storageMode')}</div><span class="badge">${store.isCloud ? t('modeCloud') : t('modeLocal')}</span></div>
         <div class="set-row"><button class="btn btn-ghost" id="logout">${icon('logout', 16)} ${t('logOut')}</button></div>`
-      : `<p class="muted">${t('guestInfo')}</p><div class="btn-row"><a class="btn btn-primary" href="#/signup">${t('createAccount')}</a><a class="btn btn-ghost" href="#/login">${t('logIn')}</a></div>`}
+      : `<p class="muted">${t(!store.isCloud && verseIn() ? 'verseInfo' : 'guestInfo')}</p><div class="btn-row">${store.isCloud ? `<a class="btn btn-primary" href="#/signup">${t('createAccount')}</a><a class="btn btn-ghost" href="#/login">${t('logIn')}</a>` : `<a class="btn ${verseIn() ? 'btn-ghost' : 'btn-primary'}" href="../#syncCard" ${verseIn() ? '' : 'data-verse'}>${t(verseIn() ? 'manageAccount' : 'signIn')}</a>`}</div>`}
     </section>
 
     <section class="card set-section">

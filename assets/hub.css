@@ -66,6 +66,7 @@
   padding-top: 36px;
   padding-bottom: 24px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 40px;
 }
 .hub-h2 {
@@ -255,3 +256,6 @@ mark.hub-hit {
 .hub-sync__msg { color: var(--tv-danger); font-size: 14.5px; }
 .hub-sync__msg.is-ok { color: var(--tv-ok); }
 @media (max-width: 640px) { .hub-sync__row { grid-template-columns: 1fr; } .hub-sync .tv-input { font-size: 16px; } }
+.hub-main > *, .hub-cat { min-width: 0; }
+.hub-h2 { flex-wrap: wrap; overflow-wrap: anywhere; }
+.hub-h2 > span { min-width: 0; }

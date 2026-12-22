@@ -109,7 +109,8 @@
     let s = String(v ?? "").trim().replace(/[^\d.,-]/g, "");
     if (!s || !/\d/.test(s)) return d;
     const lc = s.lastIndexOf(","), ld = s.lastIndexOf(".");
-    if (lc > -1 && ld > -1) s = lc > ld ? s.replace(/\./g, "").replace(",", ".") : s.replace(/,/g, "");
+    if (/^-?[1-9]\d{0,2}([.,])\d{3}(\1\d{3})*$/.test(s)) s = s.replace(/[.,]/g, ""); // 1.250 or 1,250 is a thousand
+    else if (lc > -1 && ld > -1) s = lc > ld ? s.replace(/\./g, "").replace(",", ".") : s.replace(/,/g, "");
     else if (lc > -1) s = /,\d{3}$/.test(s) && (s.match(/,/g) || []).length > 1 ? s.replace(/,/g, "") : s.replace(",", ".");
     const n = parseFloat(s);
     return Number.isFinite(n) ? n : d;

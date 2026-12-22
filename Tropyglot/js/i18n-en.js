@@ -22,7 +22,9 @@ export const EN = {
   dueBanner: '1 word is ready for review.|{n} words are ready for review.', reviewNow: 'Review now',
   continueLearning: 'Continue learning', history: 'History', recommendedForYou: 'Recommended for you', seeAll: 'See all',
   ctaTitle: 'Save your progress', ctaSub: 'Create a free account to keep your streak, words and XP, and to join the leaderboard.',
-  createAccount: 'Create account',
+  createAccount: 'Create account', signIn: 'Sign in', manageAccount: 'TropVerse account',
+  ctaVerse: 'Sign in to TropVerse to keep your streak, words and XP safe and the same on all your devices.',
+  verseInfo: 'You’re signed in to TropVerse, so your progress is on all your devices.',
   how1Title: 'Paste a link', how1: 'Any YouTube video with subtitles: a vlog, a podcast, the news, a cooking show.',
   how2Title: 'Read, listen and tap', how2: 'Subtitles appear in both languages. Tap a word to hear it, see what it means and save it.',
   how3Title: 'Practise and grow', how3: 'Quizzes, dictation and smart flashcards are made from the video. Earn XP and keep your streak.',
@@ -105,7 +107,7 @@ export const EN = {
   keepLearning: 'Keep learning', reviewDone: 'Review complete!', reviewDoneSub: 'You reviewed 1 card.|You reviewed {n} cards.',
   grade_again: 'Again', grade_hard: 'Hard', grade_good: 'Good', grade_easy: 'Easy',
 
-  yourProgress: 'Your progress', progressSub: 'Everything you’ve achieved so far.', guestProgress: 'Saved in this browser. Create an account to keep it safe.',
+  yourProgress: 'Your progress', progressSub: 'Everything you’ve achieved so far.', guestProgress: 'Saved in this browser. Sign in to TropVerse to have it on all your devices.',
   level: 'Level', levelN: 'Level {n}', xpToNext: '{n} XP to the next level', thisWeek: 'This week', best: 'best',
   videosCompleted: 'Videos completed', minutesWatched: 'Minutes watched', wordsSaved: 'Words saved', quizzesTaken: 'Quizzes',
   accuracy: 'Quiz accuracy', dictations: 'Dictations', reviews: 'Reviews', last30Days: 'Last 30 days', dailyGoalLine: 'Line = daily goal ({n} XP)',
@@ -162,7 +164,7 @@ export const EN = {
   configuredInFile: 'Set in js/config.js:', workerHelp: 'Paste your Cloudflare Worker URL to try it in this browser. To enable it for everyone, put it in js/config.js.',
   supabaseHelp: 'For worldwide accounts and leaderboard. For everyone, put these in js/config.js.',
   aboutLine: 'Made for curious learners. Not affiliated with YouTube.',
-  privacyLine: 'Your data stays in your browser unless you create a cloud account. Translations are done by third-party services.',
+  privacyLine: 'Your data stays in your browser, and in your TropVerse account if you sign in. Translations are done by third-party services.',
 
   obWelcome: 'Welcome to Tropyglot!', obSpeak: 'Which language do you speak? Everything will be translated into it.',
   obLearn: 'What do you want to learn?', obLearnSub: 'Choose one or more languages. You can change this any time.',

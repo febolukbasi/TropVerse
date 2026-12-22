@@ -1,4 +1,4 @@
-import { store } from '../store.js';
+import { store, verseIn } from '../store.js';
 import { t } from '../i18n.js';
 import { $, esc, icon, toast, go, pickLanguage, videoCard, sampleCard, skeletonCards, ring, fmtNum } from '../ui.js';
 import { langName } from '../languages.js';
@@ -41,7 +41,7 @@ export async function home(view) {
       <div><div class="stat-label">${t('todayGoal')}</div><div class="stat-value">${today} / ${d.dailyGoal} XP</div></div></a>
     <a class="stat-card" href="#/progress"><div class="stat-emoji">🔥</div><div><div class="stat-label">${t('streak')}</div><div class="stat-value">${t('nDays', { n: streak })}</div></div></a>
     <a class="stat-card" href="#/review"><div class="stat-emoji">🧠</div><div><div class="stat-label">${t('wordsToReview')}</div><div class="stat-value">${due}</div></div></a>
-    <a class="stat-card" href="#/leaderboard"><div class="stat-emoji">⭐</div><div><div class="stat-label">${t('totalXP')}</div><div class="stat-value">${fmtNum(store.totalXP())}</div></div></a>
+    <a class="stat-card" href="#/${store.isCloud ? 'leaderboard' : 'progress'}"><div class="stat-emoji">⭐</div><div><div class="stat-label">${t('totalXP')}</div><div class="stat-value">${fmtNum(store.totalXP())}</div></div></a>
   </section>`}
 
   ${due > 0 ? `<a class="banner" href="#/review"><span>🧠 ${t('dueBanner', { n: due })}</span><span class="btn btn-primary btn-sm">${t('reviewNow')}</span></a>` : ''}
@@ -54,7 +54,7 @@ export async function home(view) {
   <section class="section"><div class="section-head"><h2>${t('recommendedForYou')}</h2><a href="#/discover" class="link">${t('seeAll')} ${icon('chevronRight', 16)}</a></div>
     <div id="recBody" class="grid-cards"></div></section>
 
-  ${!store.user ? `<section class="cta card"><div><h3>${t('ctaTitle')}</h3><p class="muted">${t('ctaSub')}</p></div><a class="btn btn-primary" href="#/signup">${t('createAccount')}</a></section>` : ''}
+  ${!store.user && !(!store.isCloud && verseIn()) ? `<section class="cta card"><div><h3>${t('ctaTitle')}</h3><p class="muted">${t(store.isCloud ? 'ctaSub' : 'ctaVerse')}</p></div>${store.isCloud ? `<a class="btn btn-primary" href="#/signup">${t('createAccount')}</a>` : `<a class="btn btn-primary" href="../#syncCard" data-verse>${t('signIn')}</a>`}</section>` : ''}
   `;
 
   $('#urlForm').onsubmit = (e) => {

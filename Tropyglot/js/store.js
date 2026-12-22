@@ -16,6 +16,12 @@ const K = {
   guest: 'tg.data.guest',
 };
 
+/* The TropVerse account (one login for every tool, on the TropVerse home page) */
+export const verseIn = () => { try { return !!JSON.parse(localStorage.getItem('tropverse.auth')).uid; } catch { return false; } };
+export const VERSE_ACCOUNT = '../#syncCard';
+export function toVerse() { try { sessionStorage.setItem('tropverse.next', location.href.split('#')[0]); } catch { /* */ } location.href = VERSE_ACCOUNT; }
+document.addEventListener('click', (e) => { const a = e.target.closest && e.target.closest('a[data-verse]'); if (a) { e.preventDefault(); toVerse(); } });
+
 export function dayKey(d = new Date()) {
   const z = (n) => String(n).padStart(2, '0');
   return `${d.getFullYear()}-${z(d.getMonth() + 1)}-${z(d.getDate())}`;
@@ -137,8 +143,13 @@ class Store {
     this.mode = 'local';
     const sid = ls.get(K.session);
     const acc = sid && Object.values(this._accounts()).find((a) => a.id === sid);
-    if (acc) { this.user = { id: acc.id, username: acc.username, email: acc.email }; this.data = withDefaults(ls.get(K.data(acc.id))); }
-    else this.data = withDefaults(ls.get(K.guest));
+    // Tropyglot used to have its own accounts in this browser. The TropVerse account replaced them: their progress becomes the normal progress.
+    if (acc) {
+      const own = ls.get(K.data(acc.id)), g = ls.get(K.guest);
+      if (own && (!hasProgress(g) || hasProgress(own))) { if (hasProgress(g)) ls.set('tg.data.guest.before', g); ls.set(K.guest, own); }
+      ls.del(K.session);
+    }
+    this.data = withDefaults(ls.get(K.guest));
   }
 
   async _initCloud(c) {

@@ -66,7 +66,7 @@ function scene(id,h){
   }
   return `<svg class="scene" viewBox="0 0 320 140" preserveAspectRatio="xMidYMid slice" style="${h?`height:${h}px`:""}"><defs><linearGradient id="${g}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="320" height="140" fill="url(#${g})"/>${art}</svg>`;
 }
-const LOGO=(s=36)=>`<svg width="${s}" height="${s}" viewBox="0 0 48 48"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9ED8B8"/><stop offset="1" stop-color="#8CC6EC"/></linearGradient></defs><circle cx="24" cy="24" r="20" fill="url(#lg1)"/><path d="M12 18c4-2 7 1 9 4s0 6 3 7 4 4 2 7M30 9c-1 3 1 5 4 5s4 3 3 6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".9"/><ellipse cx="24" cy="24" rx="23" ry="9" transform="rotate(-25 24 24)" stroke="#2F7F79" stroke-width="1.6" fill="none" stroke-dasharray="3 3"/><path d="M40 12l5-1-2 5-1.4-1.6z" fill="#2F7F79"/></svg>`;
+let lgN=0;const LOGO=(s=36)=>{const g="lg"+(++lgN);return `<svg width="${s}" height="${s}" viewBox="0 0 48 48"><defs><linearGradient id="${g}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9ED8B8"/><stop offset="1" stop-color="#8CC6EC"/></linearGradient></defs><circle cx="24" cy="24" r="20" fill="url(#${g})"/><path d="M12 18c4-2 7 1 9 4s0 6 3 7 4 4 2 7M30 9c-1 3 1 5 4 5s4 3 3 6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" opacity=".9"/><ellipse cx="24" cy="24" rx="23" ry="9" transform="rotate(-25 24 24)" stroke="#2F7F79" stroke-width="1.6" fill="none" stroke-dasharray="3 3"/><path d="M40 12l5-1-2 5-1.4-1.6z" fill="#2F7F79"/></svg>`;};
 
 
 
@@ -1264,9 +1264,9 @@ function settingsModal(){
   <div class="grid" style="gap:14px">
     <div class="row"><label class="avatar-up" title="Upload a profile picture">${avatar(meP(),64)}<span class="cam">${ic("camera","sm")}</span><input type="file" accept="image/*" data-photo="me" hidden></label><div class="row" style="gap:4px;flex:1">${av.map(a=>`<button class="chip ${pr.avatar===a&&!pr.photo?"on":""}" data-a="set-av" data-v="${a}" style="font-size:18px">${a}</button>`).join("")}</div></div>
     <div class="grid g3"><div class="field" style="grid-column:span 2"><label>Your name</label><input class="inp" data-s="name" value="${esc(pr.name)}"></div><div class="field"><label>Age</label><input class="inp" type="number" min="0" max="110" data-s="age" value="${pr.age||""}"></div></div>
-    <div class="grid g3"><div class="field"><label>Home country</label><select class="inp" data-s="home">${ALL_CC.map(c=>`<option value="${c}" ${pr.home===c?"selected":""}>${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select></div>
+    <div class="grid g3"><div class="field"><label>Home country</label><select class="inp" aria-label="Home country" data-s="home">${ALL_CC.map(c=>`<option value="${c}" ${pr.home===c?"selected":""}>${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select></div>
     <div class="field"><label>Home city / airport</label><input class="inp" data-s="homeCity" list="allc" value="${esc(pr.homeCity||"")}"><datalist id="allc">${Object.keys(CITY_DATA).flatMap(cc=>CITY_DATA[cc].map(r=>`<option value="${esc(r[0])}">`)).join("")}</datalist></div>
-    <div class="field"><label>Passports</label><div class="row" style="gap:6px">${pr.passports.map((c,i)=>`<span class="chip on">${flag(c)} ${esc(cname(c))}${i===0?" <span class=\"muted\">main</span>":""}${pr.passports.length>1?` <span class="x" data-a="pp-rm" data-cc="${c}">✕</span>`:""}</span>`).join("")}<select class="inp" style="width:auto" data-ppadd><option value="">+ Add passport</option>${ALL_CC.filter(c=>CTRY[c].sov&&!pr.passports.includes(c)).map(c=>`<option value="${c}">${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select></div></div></div>
+    <div class="field"><label>Passports</label><div class="row" style="gap:6px">${pr.passports.map((c,i)=>`<span class="chip on">${flag(c)} ${esc(cname(c))}${i===0?" <span class=\"muted\">main</span>":""}${pr.passports.length>1?` <span class="x" data-a="pp-rm" data-cc="${c}">✕</span>`:""}</span>`).join("")}<select class="inp" style="width:auto;max-width:100%" aria-label="Add passport" data-ppadd><option value="">+ Add passport</option>${ALL_CC.filter(c=>CTRY[c].sov&&!pr.passports.includes(c)).map(c=>`<option value="${c}">${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select></div></div></div>
     <div class="grid g3"><div class="field"><label>Currency</label><select class="inp" data-s="currency">${["€","$","£","¥","CHF ","kr "].map(c=>`<option ${DB.settings.currency===c?"selected":""}>${c}</option>`).join("")}</select></div>
     <div class="field"><label>Distance</label><select class="inp" data-s="units"><option value="km" ${DB.settings.units==="km"?"selected":""}>Kilometres</option><option value="mi" ${DB.settings.units==="mi"?"selected":""}>Miles</option></select></div>
     <div class="field"><label>Theme</label><select class="inp" data-s="theme"><option value="auto" ${DB.settings.theme==="auto"?"selected":""}>🖥️ Match my device</option><option value="light" ${DB.settings.theme==="light"?"selected":""}>☀️ Light</option><option value="dark" ${DB.settings.theme==="dark"?"selected":""}>🌙 Dark</option></select></div></div>
@@ -1738,12 +1738,15 @@ function applyAdjust(){
 }
 
 /* ---------- Welcome ---------- */
+// give every field its label as an accessible name (screen readers)
+const nameFields=()=>document.querySelectorAll(".field>label").forEach(l=>{const i=l.parentElement.querySelector("input,select,textarea");if(i&&!i.getAttribute("aria-label"))i.setAttribute("aria-label",l.textContent.trim());});
+new MutationObserver(()=>{clearTimeout(nameFields.t);nameFields.t=setTimeout(nameFields,120);}).observe(document.body,{childList:true,subtree:true});
 function authErr(m){const e=$("#autherr");if(e)e.textContent=m;}
 function maybeWelcome(){
   if(DB.seen)return;DB.seen=true;save();
   modal(`<div style="text-align:center">${LOGO(72)}<h2 style="margin-top:10px">Welcome to TravelTropia${ACCOUNT&&ACCOUNT.id!=="guest"?", "+esc(DB.profile.name):""}!</h2><p class="sub">Plan smarter trips, travel with friends, meet people on the road – and watch your world map fill up.</p>
-  <div class="grid g2" style="text-align:left;margin:16px 0;gap:12px"><div class="field"><label>What should we call you?</label><input class="inp" data-s="name" placeholder="Your name" value="${esc(DB.profile.name==="Traveler"?"":DB.profile.name)}" autofocus></div><div class="field"><label>Age</label><input class="inp" type="number" data-s="age" placeholder="30"></div>
-  <div class="field"><label>Home country</label><select class="inp" data-s="home">${ALL_CC.filter(c=>CTRY[c].sov).map(c=>`<option value="${c}" ${DB.profile.home===c?"selected":""}>${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select></div><div class="field"><label>Main passport</label><select class="inp" data-s="passport">${ALL_CC.filter(c=>CTRY[c].sov).map(c=>`<option value="${c}" ${DB.profile.passports[0]===c?"selected":""}>${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select><span class="muted">Got more passports? Add them in Settings.</span></div></div>
+  <div class="grid g2" style="text-align:left;margin:16px 0;gap:12px"><div class="field"><label>What should we call you?</label><input class="inp" aria-label="What should we call you?" data-s="name" placeholder="Your name" value="${esc(DB.profile.name==="Traveler"?"":DB.profile.name)}" autofocus></div><div class="field"><label>Age</label><input class="inp" type="number" data-s="age" placeholder="30"></div>
+  <div class="field"><label>Home country</label><select class="inp" aria-label="Home country" data-s="home">${ALL_CC.filter(c=>CTRY[c].sov).map(c=>`<option value="${c}" ${DB.profile.home===c?"selected":""}>${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select></div><div class="field"><label>Main passport</label><select class="inp" data-s="passport">${ALL_CC.filter(c=>CTRY[c].sov).map(c=>`<option value="${c}" ${DB.profile.passports[0]===c?"selected":""}>${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select><span class="muted">Got more passports? Add them in Settings.</span></div></div>
   <div class="row" style="justify-content:center"><button class="btn pri" data-a="close-settings">${ic("compass","sm")} Let's go</button></div></div>`);
 }
 
@@ -1836,7 +1839,7 @@ function bestMonths(cc){const s=BEST[cc];if(!s)return null;const set=new Set();s
 
 /* ---------- Leaflet maps ---------- */
 const LMAPS=[];
-function dropMaps(){while(LMAPS.length){try{LMAPS.pop().remove();}catch(e){}}}
+function dropMaps(){while(LMAPS.length){const m=LMAPS.pop();try{m.stop();m._animatingZoom=false;}catch(e){}try{m.off();m.remove();}catch(e){}}}
 function leafletOK(){return !!window.L;}
 function baseMap(el,opts){
   const map=L.map(el,Object.assign({preferCanvas:true,worldCopyJump:true,zoomSnap:.5,attributionControl:true,center:[25,10],zoom:2},opts||{}));LMAPS.push(map);

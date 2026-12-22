@@ -33,6 +33,7 @@
     .tool-group .tv-row { gap: 6px; }
     .words { list-style: none; margin: 0; padding: 0; columns: 2; font-size: 14px; }
     .words li { display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; break-inside: avoid; }
+    .words span { min-width: 0; overflow-wrap: anywhere; }
     .words b { color: var(--tv-text-3); font-weight: 600; font-variant-numeric: tabular-nums; }
     .diff { margin: 0; font: 13.5px/1.6 var(--tv-mono); border: 1px solid var(--tv-line); border-radius: 12px; overflow: auto; max-height: 520px; }
     .diff div { padding: 1px 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -65,7 +66,7 @@
       <div class="tv-split" style="grid-template-columns: minmax(0, 1fr) minmax(280px, 360px)">
         <div class="tv-stack">
           <div class="stats" id="stats"></div>
-          <textarea class="tv-textarea editor" id="text" placeholder="Paste or type your text here…" spellcheck="true"></textarea>
+          <textarea class="tv-textarea editor" id="text" aria-label="Your text" placeholder="Paste or type your text here…" spellcheck="true"></textarea>
           <div class="tv-row">
             <button class="tv-btn tv-btn--sm" type="button" id="undo" disabled>↶ Undo</button>
             <button class="tv-btn tv-btn--sm" type="button" id="copy">Copy</button>

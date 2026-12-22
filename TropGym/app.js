@@ -1600,7 +1600,7 @@
           <div class="tv-card tv-card--pad tv-stack">
             <div class="tv-card__head" style="margin:0"><h2>Your weight</h2><span class="tv-small">Morning, after the toilet, before eating</span></div>
             <div class="wbar"><input class="tv-input" type="date" id="bDate" value="${bDate}" aria-label="Date"><input class="tv-input" id="bW" type="number" step="0.1" inputmode="decimal" placeholder="Weight (${imp() ? "lb" : "kg"})" style="width:140px" aria-label="Weight"><input class="tv-input" id="bWaist" type="number" step="0.5" inputmode="decimal" placeholder="Waist (cm, optional)" style="width:170px" aria-label="Waist in cm"><button class="tv-btn tv-btn--primary" type="button" id="bSave">Save</button></div>
-            <svg class="bchart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-label="Weight over time">${chart}</svg>
+            <svg class="bchart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" data-chart aria-label="Weight over time">${chart}</svg>
             <p class="tv-small" style="margin:0">Dots: daily weigh-ins · line: 7-day average (this is the number that matters) · dashed: your plan to the goal.</p>
             <div class="tv-kpis"><div class="tv-kpi"><span>7-day average</span><b>${last ? kgTxt(last.avg) : "—"}</b></div><div class="tv-kpi"><span>Last 7 days</span><b>${c7 === null ? "—" : (c7 > 0 ? "+" : "") + kgTxt(c7)}</b></div><div class="tv-kpi"><span>Last 4 weeks</span><b>${c28 === null ? "—" : (c28 > 0 ? "+" : "") + kgTxt(c28)}</b></div><div class="tv-kpi"><span>Goal</span><b>${tgt ? kgTxt(tgt) : "—"}</b></div></div>
           </div>
