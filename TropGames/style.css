@@ -192,10 +192,12 @@ html.g-playing main { padding-top: 14px; }
 .sbar div { min-width: 86px; padding: 6px 12px; border-radius: 12px; background: var(--tv-raised); text-align: center; }
 .sbar span { display: block; font-size: 12px; color: var(--tv-text-3); }
 .sbar b { font: 700 18px var(--tv-mono); }
-.t2048 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; max-width: 420px; margin: 0 auto 12px; padding: 8px; border-radius: 18px; background: var(--tv-raised); border: 1px solid var(--tv-line); touch-action: none; user-select: none; -webkit-user-select: none; }
-.t2048 i { aspect-ratio: 1; border-radius: 12px; display: grid; place-items: center; font: 800 clamp(20px, 7vw, 34px) var(--tv-font); font-style: normal; background: var(--tv-bg); color: #14201c; }
+.t2048 { container-type: inline-size; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 1.8cqw; gap: calc(8px - (var(--n) - 4) * 1px); max-width: 420px; margin: 0 auto 12px; padding: 8px; border-radius: 18px; background: var(--tv-raised); border: 1px solid var(--tv-line); touch-action: none; user-select: none; -webkit-user-select: none; }
+.t2048 i { position: relative; aspect-ratio: 1; border-radius: calc(16px - var(--n) * 1px); background: var(--tv-bg); font-style: normal; }
+.t2048 b { position: absolute; inset: 0; display: grid; place-items: center; border-radius: inherit; font: 800 min(34px, calc(var(--f) * 1cqw))/1 var(--tv-font); color: #14201c; }
+.t2048 b.ghost { z-index: 1; }
 .t2048 .v2 { background: #f3ece2; } .t2048 .v4 { background: #efdfbe; } .t2048 .v8 { background: #ffc078; } .t2048 .v16 { background: #ffa266; } .t2048 .v32 { background: #ff8a70; } .t2048 .v64 { background: #ff6b5b; }
-.t2048 .v128 { background: #ffe066; } .t2048 .v256 { background: #ffd43b; } .t2048 .v512 { background: #fcc419; } .t2048 .v1024 { background: #8ce99a; font-size: clamp(17px, 5.5vw, 28px); } .t2048 .v2048 { background: #51cf66; font-size: clamp(17px, 5.5vw, 28px); } .t2048 .v4096 { background: #4dabf7; font-size: clamp(17px, 5.5vw, 28px); }
+.t2048 .v128 { background: #ffe066; } .t2048 .v256 { background: #ffd43b; } .t2048 .v512 { background: #fcc419; } .t2048 .v1024 { background: #8ce99a; } .t2048 .v2048 { background: #51cf66; } .t2048 .v4096 { background: #4dabf7; }
 .paperless { position: relative; max-width: min(440px, 62vh); margin: 0 auto 10px; display: grid; place-items: center; touch-action: none; user-select: none; -webkit-user-select: none; }
 .snake { grid-area: 1 / 1; display: block; width: 100%; aspect-ratio: 1; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line-strong); box-sizing: content-box; }
 .paperless .tv-btn { grid-area: 1 / 1; }
