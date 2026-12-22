@@ -151,6 +151,31 @@
     .prs span { display: block; font-size: 11.5px; color: var(--tv-text-3); }
     .prs b { font-size: 17px; font-variant-numeric: tabular-nums; }
     .exlist { display: grid; gap: 12px; }
+    .gdlg { width: min(520px, calc(100vw - 24px)); max-height: min(88vh, 88dvh); overflow-y: auto; }
+    .gdlg h2 { margin: 0; font-size: 19px; }
+    .gdlg h3 { margin: 12px 0 4px; font-size: 14px; }
+    .gdlg ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6; }
+    .gdlg__top { display: flex; gap: 8px; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+    .gfig { display: block; width: 100%; max-height: 40vh; background: var(--tv-raised); border: 1px solid var(--tv-line); border-radius: 14px; margin-top: 10px; cursor: pointer; }
+    .gfig .g-body, .gfig .g-far { fill: none; stroke: var(--tv-text); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    .gfig .g-far { stroke: var(--tv-text-3); }
+    .gfig .g-head { fill: var(--tv-text); }
+    .gfig .g-floor, .gfig .g-bar, .gfig .g-eq { stroke: var(--tv-line-strong); stroke-width: 2.5; fill: var(--tv-line-strong); }
+    .gfig .g-acc { fill: var(--tv-accent); }
+    .gfig .g-plate, .gfig .g-weight { fill: none; stroke: var(--tv-accent); stroke-width: 3; }
+    .gfig .g-cable, .gfig .g-band { fill: none; stroke: var(--tv-accent); stroke-width: 1.2; }
+    .mmap { display: block; width: 100%; max-width: 300px; margin: 0 auto; }
+    .mmap .b { fill: var(--tv-raised); stroke: var(--tv-line-strong); stroke-width: 1; }
+    .mmap .m0 { fill: var(--tv-hover); stroke: var(--tv-line-strong); stroke-width: 1; }
+    .mmap .m1 { fill: var(--tv-accent); opacity: .45; }
+    .mmap .m2 { fill: var(--tv-accent); }
+    .mmap text { font-size: 10px; fill: var(--tv-text-3); }
+    .mkey { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: center; font-size: 12px; color: var(--tv-text-3); margin: 6px 0 10px; }
+    .mkey i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; background: var(--tv-accent); }
+    .mkey i.m0 { background: var(--tv-hover); border: 1px solid var(--tv-line-strong); }
+    .mkey i.m1 { opacity: .45; }
+    .eat { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 0; border-top: 1px solid var(--tv-line); font-size: 14px; }
+    .eat small { display: block; color: var(--tv-text-3); font: 12px var(--tv-mono); }
     @media print { .tv-bar, .tabs, #ask, .tv-footer, .noprint { display: none !important; } .day, .meal { break-inside: avoid; } }
   </style>
   <script src="../assets/tropverse.js" data-site="tropgym"></script>
@@ -264,6 +289,7 @@
             <div class="wbar"><h2 style="margin:0;font-size:19px;flex:1" id="wTitle">Today's workout</h2><input class="tv-input" type="date" id="wDate" aria-label="Workout date"></div>
             <div class="note" id="blockNote" hidden></div>
             <div class="wbar" id="startBar"></div>
+            <div class="wbar"><button class="tv-btn tv-btn--sm" type="button" data-guide="">📖 Exercise guide</button></div>
             <div class="wbar"><input class="tv-input" id="exIn" list="exNames" placeholder="Add an exercise…" style="flex:1;min-width:180px" aria-label="Exercise"><datalist id="exNames"></datalist><button class="tv-btn tv-btn--primary" type="button" id="addEx">Add</button></div>
             <div class="exlist" id="exlist"></div>
             <p class="tv-small" id="noEx" style="margin:0">Start a day from your program, or add an exercise. Tick a set when it's done; the rest timer starts by itself.</p>
@@ -271,6 +297,7 @@
           </div>
         </section>
         <aside class="tv-stack">
+          <section class="tv-card tv-card--pad" id="muscles"></section>
           <section class="tv-card tv-card--pad">
             <div class="tv-card__head" style="margin:0 0 8px"><h2>Progress</h2><select class="tv-select" id="progEx" style="width:auto;max-width:190px" aria-label="Exercise"></select></div>
             <div class="prs" id="prs"></div>
