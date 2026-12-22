@@ -59,7 +59,10 @@
     ["gym10", "Strong start", "Log 10 workouts", "tropgym", 10, () => len(get("tropgym.v1").workouts)],
     ["gym50", "Iron habit", "Log 50 workouts", "tropgym", 50, () => len(get("tropgym.v1").workouts)],
     ["save1", "Goal reached", "Fill a savings goal in TropSave", "tropsave", 1, () => (get("tropsave.v1").goals || []).filter((g) => g && g.target > 0 && (g.log || []).reduce((a, l) => a + (+l.amount || 0), 0) >= g.target).length],
-    ["daily10", "Daily player", "Play TropDaily on 10 days", "tropdaily", 10, () => count(get("tropdaily.v1").days, (d) => count(d, (g) => g && typeof g.s === "number" && !g.late) > 0)]
+    ["daily10", "Daily player", "Play TropDaily on 10 days", "tropdaily", 10, () => count(get("tropdaily.v1").days, (d) => count(d, (g) => g && typeof g.s === "number" && !g.late) > 0)],
+    ["boss1", "Boss slayer", "Beat the boss of the week in TropDaily", "tropdaily", 1, () => count(get("tropdaily.v1").boss, (b) => b && b.w === 1)],
+    ["boss5", "Giant killer", "Beat 5 weekly bosses", "tropdaily", 5, () => count(get("tropdaily.v1").boss, (b) => b && b.w === 1)],
+    ["bossp", "Untouchable", "Beat a weekly boss without losing a heart", "tropdaily", 1, () => count(get("tropdaily.v1").boss, (b) => b && b.p === 1)]
   ].filter((b) => TV.find(b[3]));
   const at = (b, x) => { try { return +b[5](x) || 0; } catch (e) { return 0; } };
 
