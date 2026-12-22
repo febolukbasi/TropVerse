@@ -127,7 +127,7 @@ dict(title="References and pointers", body=[
  "A reference (int& r = x) is another name for an existing variable. Pass large objects by const reference to avoid copies, and by reference when the function must change them.",
  "A pointer (int* p = &x) stores an address. *p reads or writes the value it points to. Pointers can be null (nullptr) and reassigned; references can't.",
  "Prefer smart pointers like std::unique_ptr over raw new/delete so memory is freed automatically."],
- code='void triple(int& n) { n *= 3; }\n\nint x = 2;\ntriple(x);          // x is 6\nint* p = &x;\n*p = 10;            // x is 10\nauto box = make_unique<int>(42);\ncout << *box;',
+ code='void triple(int& n) { n *= 3; }\n\nint main() {\n    int x = 2;\n    triple(x);          // x is 6\n    int* p = &x;\n    *p = 10;            // x is 10\n    auto box = make_unique<int>(42);\n    cout << *box;\n}',
  points=["Pass by value copies", "int& to modify the caller's variable", "const T& for big read-only arguments", "unique_ptr frees memory for you"]),
 dict(title="Functions, lambdas and the STL", body=[
  "Functions must be declared before use. Overloading lets several functions share a name with different parameters.",
