@@ -189,6 +189,7 @@
     return added;
   }
   function createDeck(name, icon, lang, lib) {
+    if (lang && !lang.includes("-")) lang = (LANGS.find(([v]) => v.startsWith(lang + "-")) || [lang])[0]; // "ja" → "ja-JP"
     const d = { id: uid(), name, icon: icon || [...name][0] || "★", lang: lang || "", dir: "fb", newPerDay: 15, lib: lib || "", cards: [] };
     state.decks.push(d);
     return d;
@@ -555,7 +556,9 @@
       if (mode === "choice" && S.choice) extra = `<p class="verdict ${S.choice.ok ? "ok" : "bad"}">${S.choice.ok ? "✓ Correct" : "✗ Not this time"}</p>`;
       const auto = (mode === "type" && S.typed) || (mode === "choice" && S.choice);
       const ok = auto && (S.typed || S.choice).ok;
-      A.innerHTML = extra + (auto ? (ok ? gradeButtons([2, 3, 4]) : gradeButtons([1]) + `<button class="tv-btn tv-btn--ghost tv-btn--sm override" type="button" data-grade="3">I was right, count it</button>`) : gradeButtons());
+      A.innerHTML = extra + (auto ? (ok ? gradeButtons([2, 3, 4]) : gradeButtons([1]) + `<button class="tv-btn tv-btn--ghost tv-btn--sm override" type="button" data-grade="3">I was right, count it</button>`) : gradeButtons()) +
+        `<button class="tv-btn tv-btn--ghost tv-btn--sm" type="button" id="trickBtn">✦ Hard one? Ask Claude for a memory trick</button>`;
+      $("trickBtn").onclick = () => { const c = S.cur.c; TV.askClaude(`I keep forgetting this flashcard${S.cur.d.lang ? ` (language code ${S.cur.d.lang})` : ""}: front "${c.f}"${c.r ? `, reading "${c.r}"` : ""}, meaning "${c.b}". Give me one vivid memory trick and two very short example sentences with their meaning. Under 80 words.`); };
       return;
     }
     if (mode === "flip") A.innerHTML = `<button class="tv-btn tv-btn--primary tv-btn--lg show-btn" type="button" id="showBtn">Show answer <kbd>Space</kbd></button>`;

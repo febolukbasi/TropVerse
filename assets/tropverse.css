@@ -1628,3 +1628,8 @@ button.tv-do__row:hover, button.tv-do__row:focus-visible { background: var(--tv-
 .tv-lv-dialog .tv-kpi { padding: 10px 12px; }
 .tv-lv-dialog .tv-kpi b { font-size: 19px; }
 .tv-lv__btns { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* iPhone zooms the page into any field under 16px when you tap it */
+@media (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea { font-size: max(16px, 1em) !important; }
+}

@@ -1095,6 +1095,15 @@
 
   if (siteId && siteId !== "trophub" && opt("log") !== "off" && !framed) log(siteId, "Visited", "");
 
+  /* ---- Ask Claude: your own chat (copy, open, paste), so no key and your own usage ---- */
+  function askClaude(prompt) {
+    var byHand = function () { window.prompt("Copy this, then paste it in Claude (pick Haiku):", prompt); };
+    var done = function () { toast("Copied. In Claude, pick Haiku, then paste and send.", 6000); };
+    if (navigator.clipboard) navigator.clipboard.writeText(prompt).then(done, byHand);
+    else byHand();
+    window.open("https://claude.ai/new", "_blank", "noopener");
+  }
+
   /* ---- Public API ----------------------------------------------------- */
   window.TropVerse = {
     sites: SITES,
@@ -1143,6 +1152,7 @@
     setTheme: setTheme,
     toggleTheme: toggleTheme,
     toast: toast,
+    askClaude: askClaude,
     esc: esc,
     // Small storage helpers for the TropVerse tools: TropVerse.load("tropsubs.v1", {...})
     getFavs: getFavs,

@@ -44,10 +44,10 @@
       palette: E.PALETTES.some((p) => p.id === prefs.palette) ? prefs.palette : 'any',
       locks: {}
     },
-    results: [], genNote: '', wxNote: '', generatedOnce: false, lastCat: null
+    results: [], genNote: '', wxNote: '', wxAuto: prefs.wxAuto === true, wxAt: 0, generatedOnce: false, lastCat: null
   };
   function savePrefs() {
-    try { localStorage.setItem(PREFS_KEY, JSON.stringify({ occasion: state.gen.occasion, weather: state.gen.weather, palette: state.gen.palette, sort: state.sort })); } catch (e) { /* ignore */ }
+    try { localStorage.setItem(PREFS_KEY, JSON.stringify({ occasion: state.gen.occasion, weather: state.gen.weather, palette: state.gen.palette, sort: state.sort, wxAuto: state.wxAuto })); } catch (e) { /* ignore */ }
   }
   const byId = (id) => state.items.find((i) => i.id === id);
 
@@ -168,6 +168,7 @@
         <div class="row">
           ${hasDemo ? `<button class="btn ghost" data-action="remove-demo">Remove demo pieces</button>` : ''}
           <button class="btn ghost" data-action="go-create">${I.spark} Create outfits</button>
+          <button class="btn ghost" data-action="ask-missing">✦ What's missing? Ask Claude</button>
           <button class="btn primary" data-action="upload">${I.plus} Add photos</button>
         </div>
       </div>
@@ -232,6 +233,8 @@
       </div>`;
     renderPanel();
     if (!state.generatedOnce) generate(); else renderResults();
+    // once you've used local weather, keep it up to date by itself
+    if (state.wxAuto && Date.now() - state.wxAt > 30 * 60000) autoWeather();
   }
 
   function renderPanel() {
@@ -683,6 +686,7 @@
   /* ---------- local weather (Open-Meteo, no key needed) ---------- */
   function autoWeather() {
     if (!navigator.geolocation) { toast('Location isn’t available in this browser. Pick the weather manually.'); return; }
+    state.wxAt = Date.now();
     state.wxNote = 'Finding your weather…'; renderPanel();
     navigator.geolocation.getCurrentPosition(async (pos) => {
       const lat = pos.coords.latitude.toFixed(2), lon = pos.coords.longitude.toFixed(2);
@@ -693,6 +697,7 @@
         const t = j.current && (j.current.apparent_temperature != null ? j.current.apparent_temperature : j.current.temperature_2m);
         if (typeof t !== 'number') throw new Error('no temp');
         state.gen.weather = t >= 23 ? 'hot' : t >= 13 ? 'mild' : 'cold';
+        state.wxAuto = true;
         state.wxNote = `Feels like ${Math.round(t)}°C / ${Math.round(t * 9 / 5 + 32)}°F near you.`;
         savePrefs();
         if (state.view === 'create') generate();
@@ -701,8 +706,14 @@
         toast('Couldn’t fetch the weather. Pick it manually.');
         renderPanel();
       }
-    }, () => { state.wxNote = ''; renderPanel(); toast('Location permission was denied. Pick the weather manually.'); },
+    }, () => { state.wxNote = ''; state.wxAuto = false; savePrefs(); renderPanel(); toast('Location permission was denied. Pick the weather manually.'); },
     { timeout: 12000, maximumAge: 30 * 60000 });
+  }
+
+  // the closet as a short text list (no photos), for your own Claude chat
+  function askMissing() {
+    const lines = state.items.slice(0, 80).map((it) => `- ${label(it)} (${E.CATS[it.category].label}, ${C.colorName(it.color)}, ${E.FORMALITY[it.formality]})`);
+    window.TropVerse.askClaude(`This is my closet:\n${lines.join('\n')}\n\nName the 3 pieces I'm missing that would make the most new outfits with what I have. One line each: the piece, its colour, and what it goes with. Keep it short.`);
   }
 
   /* ---------- menu ---------- */
@@ -730,8 +741,9 @@
       case 'go-create': go('create'); break;
       case 'filter': state.filter = t.dataset.value; render(); break;
       case 'edit': { const it = byId(t.dataset.id); if (it) openItem(it); break; }
-      case 'set-gen': state.gen[t.dataset.group] = t.dataset.value; if (t.dataset.group === 'weather') state.wxNote = ''; savePrefs(); generate(); break;
+      case 'set-gen': state.gen[t.dataset.group] = t.dataset.value; if (t.dataset.group === 'weather') state.wxAuto = false; if (t.dataset.group === 'weather') state.wxNote = ''; savePrefs(); generate(); break;
       case 'auto-weather': autoWeather(); break;
+      case 'ask-missing': askMissing(); break;
       case 'generate': generate(); break;
       case 'unlock': delete state.gen.locks[t.dataset.slot]; renderPanel(); renderResults(); break;
       case 'lock': toggleLock(idx, t.dataset.slot); break;

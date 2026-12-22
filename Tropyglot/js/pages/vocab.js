@@ -47,7 +47,8 @@ export async function vocab(view) {
 
   view.innerHTML = `<div class="page-head row-between">
       <div><h1>${t('navWords')}</h1><p class="muted">${t('vocabSub')}</p></div>
-      <div class="btn-row"><button class="btn btn-ghost btn-sm" id="addWord">${icon('plus', 16)} ${t('addWord')}</button>
+      <div class="btn-row wrap"><button class="btn btn-ghost btn-sm" id="addWord">${icon('plus', 16)} ${t('addWord')}</button>
+      <button class="btn btn-ghost btn-sm" id="toCards" ${d.vocab.length ? '' : 'disabled'}>Send to TropCards</button>
       <button class="btn btn-ghost btn-sm" id="exportCsv" ${d.vocab.length ? '' : 'disabled'}>${icon('download', 16)} ${t('exportAnki')}</button></div>
     </div>
     <div class="stats-row three">
@@ -94,6 +95,16 @@ export async function vocab(view) {
   };
   const s = $('#vocabSearch'); if (s) s.addEventListener('input', () => { filters.q = s.value; drawList(); });
   $('#startReview').onclick = () => go('review' + (filters.lang !== 'all' ? '?lang=' + filters.lang : ''));
+  // one TropCards deck per language; sending again only adds the new words
+  $('#toCards').onclick = () => {
+    const TV = window.TropVerse;
+    const words = d.vocab.filter((v) => (filters.lang === 'all' || v.lang === filters.lang) && v.tr);
+    if (!TV || !words.length) { toast('No words with a translation yet'); return; }
+    const by = {};
+    words.forEach((v) => (by[v.lang] = by[v.lang] || []).push({ f: v.word, r: '', b: v.tr }));
+    const groups = Object.entries(by);
+    groups.forEach(([lang, cards], i) => TV.send('tropcards', { kind: 'cards', data: { title: 'Tropyglot · ' + langName(lang), icon: '🌴', lang, cards } }, { stay: i < groups.length - 1 }));
+  };
   $('#exportCsv').onclick = () => {
     const rows = d.vocab.map((v) => [v.word, v.tr || '', v.ctx || '', v.lang].map((x) => `"${String(x).replace(/"/g, '""')}"`).join(','));
     downloadFile('tropyglot-words.csv', 'word,translation,example,language\n' + rows.join('\n'), 'text/csv');
