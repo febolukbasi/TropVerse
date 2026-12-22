@@ -53,14 +53,14 @@
   const TAGS = {
     tropyglot: "language youtube words vocabulary spanish french courses mandarin chinese tones pinyin japanese hiragana katakana kana korean hangul alphabet", tropcode: "programming python javascript java games learn",
     tropcards: "flashcards study memorise memorize spaced repetition anki quiz mandarin chinese japanese kana hiragana korean greek cyrillic russian vocabulary exam",
-    trally: "list prices shopping wishlist pdf export spend", tropsplit: "bills group friends trip debt owe currency",  tropsave: "savings goal budget piggy money plan",
+    tropmoney: "list prices shopping wishlist pdf export spend bills group friends trip debt owe currency savings goal budget piggy money plan budget expenses spending money income monthly categories tally split save margin calculator", 
     traveltropia: "trip holiday itinerary budget visa map", troppack: "packing list luggage suitcase holiday checklist",
     tropzone: "time zones clock meeting world utc", troppalette: "colours colors palette contrast wcag design",
     tralue: "css px rem em vw units design", tropfiles: "image photo resize crop compress jpg webp favicon instagram convert audio video mp3 mp4 wav png gif pdf merge combine split pages rotate files",
     tropqr: "qr code wifi link vcard",
     troptext: "words count case clean compare diff replace base64",
     tropfit: "clothes outfits wardrobe closet fashion", 
-    tropchef: "recipe cooking kitchen grams cups oven shopping",  tropnotes: "notes markdown notebook write ideas checklist",  tropbudget: "budget expenses spending money income monthly categories", 
+    tropchef: "recipe cooking kitchen grams cups oven shopping",  tropnotes: "notes markdown notebook write ideas checklist",  
     troptype: "typing speed test wpm keyboard practice",
     tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
     tropmeta: "geoguessr geography countries maps flags chess schaak tactics openings endgame puzzles guide strategy meta tips",  
@@ -253,7 +253,7 @@
     const now = new Date(), todayKey = dk(now), wd = (now.getDay() + 6) % 7, ym = todayKey.slice(0, 7);
     const eod = new Date(now); eod.setHours(23, 59, 59, 999);
     const tiles = [];
-    const tile = (id, big, small, extra) => { const s = TV.find(id), name = { tropdaily: "Daily", tropsudoku: "Sudoku" }[id] || (s && s.name); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${TV.glyph(s)}</span>${esc(name)}</span><b>${big}</b><small>${small}</small></a>`); };
+    const tile = (id, big, small, extra) => { const s = TV.find(id), name = { tropdaily: "Daily", tropsudoku: "Sudoku", tropbudget: "Budget", tropsave: "Savings goal" }[id] || (s && s.name); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${TV.glyph(s)}</span>${esc(name)}</span><b>${big}</b><small>${small}</small></a>`); };
     const esc2 = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     // flashcards due
     const cards = J("tropcards.v1");

@@ -40,6 +40,18 @@
    ]
   },
   {
+   "name": "TropMoney",
+   "short_name": "TropMoney",
+   "description": "Price lists, cost splitting, savings, budget and margins",
+   "url": "TropMoney/",
+   "icons": [
+    {
+     "src": "assets/icons/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
    "name": "TropNotes",
    "short_name": "TropNotes",
    "description": "Quick notes with Markdown",
@@ -56,18 +68,6 @@
    "short_name": "TropShop",
    "description": "Grocery lists sorted by aisle",
    "url": "TropShop/",
-   "icons": [
-    {
-     "src": "assets/icons/icon-192.png",
-     "sizes": "192x192"
-    }
-   ]
-  },
-  {
-   "name": "TropBudget",
-   "short_name": "TropBudget",
-   "description": "Monthly budget and spending",
-   "url": "TropBudget/",
    "icons": [
     {
      "src": "assets/icons/icon-192.png",

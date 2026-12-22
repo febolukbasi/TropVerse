@@ -19,8 +19,8 @@
   /* key -> the tool that owns it. Left out on purpose: TropPass, TropQR, TropDev and TropText (they can hold
      passwords or private text), drawings and closet photos (too big), TravelTropia (it saves its trips to the same account by itself). */
   const KEYS = {
-    "tropgym.v1": "tropgym", "tropbudget.v1": "tropbudget", "tropnotes.v1": "tropnotes", "tropshop.v1": "tropshop", "tropcards.v1": "tropcards",
-    "tropchef.v1": "tropchef", "tropsave.v1": "tropsave", "tropsplit.v1": "tropsplit", "troppack.v1": "troppack", "trally.v1": "trally",
+    "tropgym.v1": "tropgym", "tropbudget.v1": "tropmoney", "tropnotes.v1": "tropnotes", "tropshop.v1": "tropshop", "tropcards.v1": "tropcards",
+    "tropchef.v1": "tropchef", "tropsave.v1": "tropmoney", "tropsplit.v1": "tropmoney", "troppack.v1": "troppack", "trally.v1": "tropmoney",
     "tropzone.v1": "tropzone", "tropunits.v1": "tropunits", "troptype.v1": "troptype", "troptrivia.v1": "tropgames", "tropsudoku.v1": "tropgames", "tropdaily.v1": "tropgames",
     "troppick.v1": "troppick", "tropmusic.v1": "tropmusic", "tropgeo.v1": "tropmeta", "tropchess.v1": "tropmeta", "tropbench.v1": "tropbench", "tropgames.v1": "tropgames",
     "tropcss.v1": "tropcss", "px-em-rem-settings": "tralue", "tropcode:local": "tropcode",

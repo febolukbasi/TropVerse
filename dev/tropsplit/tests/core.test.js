@@ -1,6 +1,6 @@
 // Run with: node tests/core.test.js
 const assert = require("assert");
-const C = require("../../../TropSplit/core.js");
+const C = require("../../../TropMoney/split/core.js");
 let n = 0;
 const t = (name, fn) => { fn(); n++; console.log("ok -", name); };
 

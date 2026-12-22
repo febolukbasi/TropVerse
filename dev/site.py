@@ -182,7 +182,7 @@ for s in SITES:
         open(path, "w", encoding="utf-8").write(page); changed += 1
 
 # ---------- manifest ----------
-top = ["tropcards", "tropgym", "tropmusic", "tropshop", "tropbudget", "tropnotes"]
+top = ["tropcards", "tropgym", "tropmusic", "tropshop", "tropmoney", "tropnotes"]
 manifest = {
     "name": "TropVerse", "short_name": "TropVerse", "id": "./", "start_url": "./", "scope": "./",
     "display": "standalone", "background_color": "#0e1215", "theme_color": "#0e1215",
@@ -199,7 +199,7 @@ json.dump(manifest, open("manifest.webmanifest", "w"), indent=1)
 
 # ---------- service worker ----------
 precache, h = [], hashlib.sha256()
-EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"], "tropmeta": ["TropGeo", "TropChess"], "tropgames": ["TropSudoku", "TropTrivia", "TropDaily"]}  # tools shown inside another tool, or old addresses that forward
+EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"], "tropmeta": ["TropGeo", "TropChess"], "tropgames": ["TropSudoku", "TropTrivia", "TropDaily"], "tropmoney": ["TropTally", "Trally", "TropSplit", "TropSave", "TropBudget"]}  # tools shown inside another tool, or old addresses that forward
 for s in SITES:
     if s["id"] == "trophub":
         precache.append("index.html"); precache.append("share.html"); precache.append("add.html"); continue

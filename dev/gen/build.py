@@ -6,7 +6,6 @@ ROOT = str(pathlib.Path(__file__).resolve().parents[2])
 SITES = {
   # name: (id, icon, color, cat, desc)
   "TropNotes":   ("tropnotes", "Nt", "#ffd479", "Organise", "Quick notes with Markdown"),
-  "TropBudget":  ("tropbudget", "Bg", "#6fdc9c", "Money", "Monthly budget and spending"),
   "TropType":    ("troptype", "Kb", "#64d2ff", "Skills", "Typing speed test and practice"),
   "TropUnits":   ("tropunits", "Un", "#b0c7d6", "Everyday", "Convert any unit"),
   "TropPass":    ("troppass", "Pw", "#e8e070", "Everyday", "Strong passwords and passphrases"),

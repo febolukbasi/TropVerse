@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Margin Calculator · TropMoney</title>
+  <meta name="description" content="Work out the margin for each period from quantities, units, multipliers and a base rate.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="icon" href="../../assets/favicons/tropmoney.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <link rel="stylesheet" href="../../assets/tropverse.css">
+  <link rel="stylesheet" href="../nav.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../../assets/tropverse.js" data-site="tropmoney"></script>
+  <script src="../nav.js" defer></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 6.5A7.5 7.5 0 1 0 18.5 17.5"/><path d="M3.5 10h9"/><path d="M3.5 14h8"/></svg></span><span class="tv-eyebrow">TropMoney · Margin</span></div>
+      <h1 class="tv-h1">Margin <span class="tv-accent">Calculator</span></h1>
+      <p class="tv-lead">Fill in the boxes and the margins update as you type. Everything stays in this browser.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <section class="tv-card tv-card--pad m-base">
+      <label class="tv-field"><span class="tv-label">Base rate (€ per unit)</span><input class="tv-input num" id="base" type="text" inputmode="decimal" autocomplete="off"></label>
+      <p class="tv-small">What one unit is worth in euros.</p>
+    </section>
+
+    <section class="tv-card tv-card--pad">
+      <ul class="m-help tv-small">
+        <li><b>Units</b>: how many units one item of this category has.</li>
+        <li><b>Multiplier %</b>: 100 counts it once, 150 counts it one and a half times.</li>
+        <li><b>Quantity</b>: how many of that category in that period.</li>
+        <li><b>Extra</b> is added and <b>Deduction %</b> is then taken off, per period.</li>
+      </ul>
+      <div class="m-scroll"><table class="m-table" id="grid"></table></div>
+      <div class="tv-row m-actions">
+        <button class="tv-btn" type="button" id="addCat">+ Category</button>
+        <button class="tv-btn" type="button" id="addPer">+ Period</button>
+        <button class="tv-btn tv-btn--ghost" type="button" id="reset">Reset</button>
+      </div>
+    </section>
+
+    <section class="tv-card tv-card--pad m-total" aria-live="polite"><span>Total margin</span><b id="total"></b></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

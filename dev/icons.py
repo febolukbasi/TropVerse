@@ -15,11 +15,9 @@ GLYPHS = {
     # flashcards: two stacked cards
     "tropcards": '<path d="M8.5 3.5h9A2.5 2.5 0 0 1 20 6v11.5"/><rect x="4" y="6.5" width="12.5" height="14" rx="2.5"/>',
     # price lists: a price tag
-    "trally": f'<path d="M3 12.6V4.5A1.5 1.5 0 0 1 4.5 3h8.1a1.5 1.5 0 0 1 1.06.44l7 7a1.5 1.5 0 0 1 0 2.12l-8.1 8.1a1.5 1.5 0 0 1-2.12 0l-7-7A1.5 1.5 0 0 1 3 12.6z"/><circle cx="8" cy="8" r="1.6" {F}/>',
+    "tropmoney": '<path d="M18.5 6.5A7.5 7.5 0 1 0 18.5 17.5"/><path d="M3.5 10h9"/><path d="M3.5 14h8"/>',
     # split costs: one path splitting in two
-    "tropsplit": '<path d="M12 21v-7"/><path d="M12 14L6 6"/><path d="M12 14l6-8"/><path d="M4 9V5h4"/><path d="M20 9V5h-4"/>',
     # savings: a stack of coins
-    "tropsave": '<ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6"/><path d="M5 10v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4"/><path d="M5 14v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4"/>',
     # travel: a plane
     "traveltropia": '<path d="M21 3L3 10.5l7.2 2.8L13 20.5z"/><path d="M21 3L10.2 13.3"/>',
     # packing: a suitcase
@@ -50,7 +48,6 @@ GLYPHS = {
     # groceries: a shopping cart
     "tropshop": f'<path d="M2.5 3.5h2.6l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.3a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6"/><circle cx="9.5" cy="20" r="1.5" {F}/><circle cx="17" cy="20" r="1.5" {F}/>',
     # budget: a pie chart
-    "tropbudget": '<path d="M21 12.5A9 9 0 1 1 11.5 3v9.5z"/><path d="M15 2.8A9 9 0 0 1 21.2 9H15z"/>',
     # gym: a dumbbell
     "tropgym": '<path d="M6.5 7v10"/><path d="M17.5 7v10"/><path d="M3.5 9.5v5"/><path d="M20.5 9.5v5"/><path d="M6.5 12h11"/>',
     # units: two arrows back and forth

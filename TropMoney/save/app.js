@@ -176,7 +176,7 @@
       if (state.goals.length && !confirm("Replace your current goals with the ones in this file?")) return;
       state = { goals: data.goals.filter((g) => g && g.name && g.target > 0).map((g) => ({ ...g, id: g.id || uid(), log: Array.isArray(g.log) ? g.log : [] })), currency: CURRENCIES.includes(data.currency) ? data.currency : "EUR" };
       setFmt(); save(); render();
-    } catch (err) { TV.toast("That file isn't a TropSave backup."); }
+    } catch (err) { TV.toast("That file isn't a Save backup."); }
   });
 
   setFmt();
@@ -184,7 +184,7 @@
   // sent from the hub box, the Ctrl K panel or the Claude chat
   TV.receive("tropsave", (m) => {
     const x = m.data; if (m.kind !== "save" || !x || !(x.amount > 0)) return false;
-    if (!state.goals.length) return { ok: false, info: "Make a savings goal in TropSave first." };
+    if (!state.goals.length) return { ok: false, info: "Make a savings goal in TropMoney first." };
     if (x.currency && x.currency !== state.currency) return { ok: false, info: `Your goals are in ${state.currency} and this is in ${x.currency}.` };
     const q = String(x.goal || "").toLowerCase(), hit = q ? state.goals.filter((g) => { const n = g.name.toLowerCase(); return n.includes(q) || q.includes(n) || q.split(/\s+/).some((w) => w.length > 3 && n.includes(w)); }) : state.goals;
     if (hit.length !== 1) return { ok: false, info: `Which goal? You have ${state.goals.map((g) => "“" + g.name + "”").slice(0, 5).join(", ")}.` };

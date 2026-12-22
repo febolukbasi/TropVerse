@@ -1231,7 +1231,7 @@
 .tv-bar .tv-bar__dot { position: absolute; right: -1px; top: -1px; width: 11px; height: 11px; border-radius: 50%; background: var(--tv-warn); border: 2px solid var(--tv-bg); }
 @media (max-width: 720px) {
   .tv-has-bar[data-tv-site]:not([data-tv-site="trophub"]) .tv-bar__word { display: none; }
-  .tv-has-bar:is([data-tv-site="tropfit"], [data-tv-site="tropsplit"], [data-tv-site="trally"]) .topbar,
+  .tv-has-bar:is([data-tv-site="tropfit"], [data-tv-site="tropmoney"]) .topbar,
   .tv-has-bar[data-tv-site="tropcode"] .top,
   .tv-has-bar:is([data-tv-site="troppalette"], [data-tv-site="traveltropia"]) .site-header { position: relative; top: 0; } /* on phones only the TropVerse bar stays */
 }

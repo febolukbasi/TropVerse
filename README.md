@@ -9,7 +9,7 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
 | Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic |
 | Organise | TropNotes, TropShop |
-| Money | TropTally, TropSplit, TropSave, TropBudget |
+| Money | TropMoney (Tally, Split, Save, Budget and the Margin Calculator) |
 | Health | TropGym (programs, food plans and a workout log) |
 | Travel | TravelTropia, TropPack, TropZone |
 | Design | TropPalette, TropValue, TropQR, TropCSS, TropDraw |
@@ -30,7 +30,7 @@ front) and make your own collections with ＋.
 3. In the repo: **Settings → Pages → Build and deployment → Deploy from a
    branch → `main` / `(root)`**. After a minute the site is live at
    **https://febolukbasi.github.io/TropVerse/**, with every tool in its own
-   folder, e.g. `https://febolukbasi.github.io/TropVerse/TropTally/`.
+   folder, e.g. `https://febolukbasi.github.io/TropVerse/TropMoney/`.
 
 Your saved data (TropTally lists, TropSplit groups, TropFit closet, …) carries
 over: browsers keep data per site (`febolukbasi.github.io`), not per address.
@@ -78,7 +78,7 @@ Edit a token in `assets/tropverse.css` (`--tv-bg`, `--tv-r` for corners,
 
 ### Add a new tool
 
-1. Copy a small tool folder, like `TropSave/`, and rename it.
+1. Copy a small tool folder, like `TropQR/`, and rename it.
 2. Change `data-site` in its `index.html`.
 3. Add one line to `SITES` in `assets/tropverse.js`:
    ```js
@@ -103,6 +103,10 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## What changed in this version
+
+**TropMoney.** TropTally, TropSplit, TropSave and TropBudget are now sections of one tool, in
+`TropMoney/tally/`, `split/`, `save/` and `budget/`, next to a new Margin Calculator in `margin/`.
+Old addresses forward and saved data keeps its keys. The Margin Calculator stays in this browser only.
 
 **TropGames.** One place for games. Party Night mixes rounds with one scoreboard for 2 to 12
 players on one phone: Mr. White, Quick Trivia (questions from `TropGames/trivia/bank.js`), Draw and Guess,

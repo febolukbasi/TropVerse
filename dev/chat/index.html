@@ -118,7 +118,7 @@ form svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;str
 const SITE = "https://febolukbasi.github.io/TropVerse/";
 // the lightest model on purpose: this page should use as little of the plan as possible
 const MODEL = {model: "claude-haiku-5-5", modelTier: "quick", effort: "low", cache: false};
-const NAMES = {tropgym:"TropGym",tropbudget:"TropBudget",tropsave:"TropSave",tropsplit:"TropSplit",trally:"TropTally",tropnotes:"TropNotes",tropshop:"TropShop",tropcards:"TropCards",tropchef:"TropChef",troppack:"TropPack",tropqr:"TropQR",tropyglot:"Tropyglot",tropcode:"TropCode",traveltropia:"TravelTropia",tropzone:"TropZone",troppalette:"TropPalette",tralue:"TropValue",tropfiles:"TropFiles",troptext:"TropText",tropfit:"TropFit",troptype:"TropType",tropgeo:"TropGeo",tropchess:"TropChess",tropunits:"TropUnits",troppass:"TropPass",troppick:"TropPick",tropdev:"TropDev",tropmusic:"TropMusic",tropbench:"TropBench",tropdraw:"TropDraw",tropcss:"TropCSS",tropgames:"TropGames"};
+const NAMES = {tropgym:"TropGym",tropbudget:"TropMoney",tropsave:"TropMoney",tropsplit:"TropMoney",trally:"TropMoney",tropnotes:"TropNotes",tropshop:"TropShop",tropcards:"TropCards",tropchef:"TropChef",troppack:"TropPack",tropqr:"TropQR",tropyglot:"Tropyglot",tropcode:"TropCode",traveltropia:"TravelTropia",tropzone:"TropZone",troppalette:"TropPalette",tralue:"TropValue",tropfiles:"TropFiles",troptext:"TropText",tropfit:"TropFit",troptype:"TropType",tropgeo:"TropGeo",tropchess:"TropChess",tropunits:"TropUnits",troppass:"TropPass",troppick:"TropPick",tropdev:"TropDev",tropmusic:"TropMusic",tropbench:"TropBench",tropdraw:"TropDraw",tropcss:"TropCSS",tropgames:"TropGames"};
 const WHERE = {food:"tropgym",water:"tropgym",weight:"tropgym",workout:"tropgym",spend:"tropbudget",save:"tropsave",split:"tropsplit",wish:"trally",note:"tropnotes",shop:"tropshop",cards:"tropcards",recipe:"tropchef",pack:"troppack",qr:"tropqr"};
 const MEALS = ["breakfast","lunch","snack","dinner"];
 const $ = id => document.getElementById(id), p2 = n => String(n).padStart(2,"0");
@@ -218,7 +218,7 @@ function cardFor(m) {
       sums.push(() => {const T = q => Math.round(x.items.reduce((a,i) => a+i[q],0)); st.textContent = `${T("kcal")} kcal`; sp.textContent = `${T("p")} g protein, ${T("c")} g carbs, ${T("f")} g fat`});
     } else {
       const [a,b] = words(x);
-      if (x.a === "open") {const l = el("a","",a); l.href = SITE + ({tralue:"TropValue",trally:"TropTally"}[x.site] || NAMES[x.site]) + "/"; l.target = "_blank"; l.rel = "noopener"; l.style.cssText = "flex:1;font-weight:600;color:var(--orange);padding:10px 0"; top.append(l)}
+      if (x.a === "open") {const l = el("a","",a); l.href = SITE + ({tralue:"TropValue",trally:"TropMoney/tally",tropsplit:"TropMoney/split",tropsave:"TropMoney/save",tropbudget:"TropMoney/budget"}[x.site] || NAMES[x.site]) + "/"; l.target = "_blank"; l.rel = "noopener"; l.style.cssText = "flex:1;font-weight:600;color:var(--orange);padding:10px 0"; top.append(l)}
       else top.append(el("b","",a+" in "+NAMES[WHERE[x.a]]));
       del.setAttribute("aria-label","Remove this"); del.onclick = () => drop(x); top.append(del);
       box.append(top); if (b) box.append(el("div","sub",b));

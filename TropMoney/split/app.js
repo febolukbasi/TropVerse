@@ -8,8 +8,8 @@
 
   /* ---------- Settings ---------- */
   const STORAGE_KEY = "tropsplit.v1";
-  const TRALLY_URL = new URL("../TropTally/", location.href).href;
-  const TRAVELTROPIA_URL = new URL("../TravelTropia/", location.href).href;
+  const TRALLY_URL = new URL("../tally/", location.href).href;
+  const TRAVELTROPIA_URL = new URL("../../TravelTropia/", location.href).href;
   const RATES_API = "https://open.er-api.com/v6/latest/";
   const CURRENCIES = ["EUR", "USD", "GBP", "CHF", "SEK", "NOK", "DKK", "PLN", "CZK", "HUF", "RON", "BGN", "TRY", "ISK",
     "JPY", "CNY", "HKD", "SGD", "KRW", "THB", "VND", "IDR", "MYR", "PHP", "INR", "AED", "ILS", "EGP", "MAD", "ZAR",
@@ -106,8 +106,8 @@
     $("groupView").hidden = !g;
     $("groupSwitch").hidden = !g;
     document.querySelectorAll("[data-needs-group]").forEach((b) => { b.disabled = !g; });
-    if (!g) { document.title = "TropSplit — split group costs"; return; }
-    document.title = `${g.name} · TropSplit`;
+    if (!g) { document.title = "Split · TropMoney"; return; }
+    document.title = `${g.name} · Split · TropMoney`;
 
     // group switcher
     const groups = Object.values(state.groups).sort((a, b) => b.created - a.created);
@@ -668,10 +668,10 @@
     const sameOrigin = (() => { try { return new URL(TRALLY_URL).origin === location.origin; } catch (e) { return false; } })();
     if (sameOrigin) {
       const choice = await modal({
-        title: "Send to TropTally",
-        body: `<p>Adds “${esc(g.name)} (TropSplit)” as a list in TropTally, with each expense in ${esc(g.currency)} and the settle-up summary in its notes. Sending again updates that list.</p>
-               <p class="small">If TropTally is already open in another tab, reload it after sending.</p>`,
-        buttons: [{ label: "Cancel", value: null }, { label: "Download file instead", value: "file" }, { label: "Send and open TropTally", value: "send", primary: true }],
+        title: "Send to Tally",
+        body: `<p>Adds “${esc(g.name)} (TropSplit)” as a list in Tally, with each expense in ${esc(g.currency)} and the settle-up summary in its notes. Sending again updates that list.</p>
+               <p class="small">If Tally is already open in another tab, reload it after sending.</p>`,
+        buttons: [{ label: "Cancel", value: null }, { label: "Download file instead", value: "file" }, { label: "Send and open Tally", value: "send", primary: true }],
       });
       if (!choice) return;
       if (choice === "send") {
@@ -682,16 +682,16 @@
           cur.activeId = backup.activeId;
           localStorage.setItem("trally.v1", JSON.stringify(cur));
           window.open(TRALLY_URL, "_blank", "noopener");
-          toast("Sent to TropTally.");
+          toast("Sent to Tally.");
           return;
-        } catch (e) { toast("Couldn't write to TropTally here — downloading a file instead."); }
+        } catch (e) { toast("Couldn't write to Tally here — downloading a file instead."); }
       }
     }
     const ok = await download(`${slug(g.name)}-trally.json`, JSON.stringify(backup, null, 2), "application/json");
     if (ok && !sameOrigin) {
       modal({
-        title: "TropTally file downloaded",
-        body: `<p>Open <a href="${TRALLY_URL}" target="_blank" rel="noopener">TropTally</a>, choose <b>Import</b>, pick the downloaded file and choose <b>Add lists</b>.</p>`,
+        title: "Tally file downloaded",
+        body: `<p>Open <a href="${TRALLY_URL}" target="_blank" rel="noopener">Tally</a>, choose <b>Import</b>, pick the downloaded file and choose <b>Add lists</b>.</p>`,
         buttons: [{ label: "Done", value: "ok", primary: true }],
       });
     }
@@ -766,8 +766,8 @@
     if (!f) return;
     let d;
     try { d = JSON.parse(await f.text()); } catch (err) { return toast("That file isn't valid JSON."); }
-    if (d && d.lists && !d.groups) return toast("That's a TropTally file — open it in TropTally instead.");
-    if (!d || !d.groups || typeof d.groups !== "object") return toast("That isn't a TropSplit backup.");
+    if (d && d.lists && !d.groups) return toast("That's a Tally file. Open it in Tally instead.");
+    if (!d || !d.groups || typeof d.groups !== "object") return toast("That isn't a Split backup.");
     const groups = Object.values(d.groups).filter((g) => g && typeof g === "object").map(normalizeGroup);
     if (!groups.length) return toast("That backup has no groups.");
     const choice = await modal({
@@ -810,7 +810,7 @@
         title: "Import from TravelTropia",
         body: sameSite
           ? `<p>No TravelTropia trips found in this browser. Plan a trip in <a href="${TRAVELTROPIA_URL}" target="_blank" rel="noopener">TravelTropia</a> first (on this device and browser), then come back.</p>`
-          : `<p>TropSplit reads your trips straight from TravelTropia when both run on the same site. Open TropSplit from the same TropVerse site as TravelTropia to import trips.</p>`,
+          : `<p>Split reads your trips straight from TravelTropia when both run on the same site. Open TropMoney from the same TropVerse site as TravelTropia to import trips.</p>`,
         buttons: [{ label: "OK", value: "ok", primary: true }],
       });
     }
@@ -976,7 +976,7 @@
     const me = g.members.find((y) => isMe(y.name)) || g.members[0], payer = (x.paidBy && !isMe(x.paidBy) && has(g, x.paidBy)) || me;
     if (x.paidBy && !isMe(x.paidBy) && payer === me && low(me.name) !== low(x.paidBy)) return { ok: false, info: `${x.paidBy} isn't in “${g.name}”.` };
     const c = x.currency || g.currency, rate = c === g.currency ? 1 : Number(state.rates[`${c}>${g.currency}`]) || 0;
-    if (!rate) return { ok: false, info: `“${g.name}” is in ${g.currency}. Add this one in TropSplit with the ${c} rate.` };
+    if (!rate) return { ok: false, info: `“${g.name}” is in ${g.currency}. Add this one in Split with the ${c} rate.` };
     const ids = others.length ? [...new Set([me.id, ...others.map((n) => has(g, n).id)])] : g.members.map((y) => y.id);
     g.expenses.push({ id: uid(), created: Date.now(), kind: "expense", title: String(x.title || "Expense").slice(0, 80), amount: C.fromMinor(C.toMinor(x.amount, c), c), currency: c, rate, paidBy: payer.id, date: x.date || todayISO(), category: "other", split: { mode: "equal", members: ids } });
     state.activeId = g.id; save(); render();

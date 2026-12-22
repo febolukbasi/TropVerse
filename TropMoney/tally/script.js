@@ -242,7 +242,7 @@
     const single = lists.length < 2;
     $("deleteListBtn").disabled = single;
     $("deleteListBtn").style.opacity = single ? .3 : "";
-    document.title = `${list().name} — TropTally`;
+    document.title = `${list().name} · Tally · TropMoney`;
   }
 
   function renderSettings() {
@@ -351,7 +351,7 @@
       empty.innerHTML = `<div class="empty-icon">⌕</div><p><strong>No matches.</strong></p><p>No items match your search or filters.</p>`;
     } else if (!all.length) {
       empty.innerHTML = `<div class="empty-icon">▦</div><p><strong>Your list is empty.</strong></p>
-        <p>Add an item on the left, or <button class="linklike" data-empty="import">import a TropTally PDF or CSV</button>.</p>`;
+        <p>Add an item on the left, or <button class="linklike" data-empty="import">import a Tally PDF or CSV</button>.</p>`;
     }
 
     if (flashId) {
@@ -875,7 +875,7 @@
       } else if (name.endsWith(".csv") || file.type.includes("csv") || name.endsWith(".txt")) {
         parsed = parseCSV(await file.text(), file.name);
       } else {
-        return toast("Choose a PDF, CSV or TropTally backup (.json).");
+        return toast("Choose a PDF, CSV or Tally backup (.json).");
       }
       if (!parsed || !parsed.items.length) {
         return toast(parsed && parsed.reason ? parsed.reason : "No items found in that file.");
@@ -937,7 +937,7 @@
   async function importBackup(file) {
     let data;
     try { data = JSON.parse(await file.text()); } catch (e) { return toast("That file isn't valid JSON."); }
-    if (!data || !data.lists || typeof data.lists !== "object") return toast("That file isn't a TropTally backup.");
+    if (!data || !data.lists || typeof data.lists !== "object") return toast("That file isn't a Tally backup.");
     const lists = {};
     Object.values(data.lists).forEach((l) => {
       const id = l.id || uid();
@@ -1027,7 +1027,7 @@
     pdfjsReady = (async () => {
       // Loading the worker as a normal script lets PDF.js run without a separate worker,
       // which also works when you open index.html straight from your computer.
-      try { await loadScript("../assets/vendor/pdfjs/pdf.worker.min.js"); await loadScript("../assets/vendor/pdfjs/pdf.min.js"); }
+      try { await loadScript("../../assets/vendor/pdfjs/pdf.worker.min.js"); await loadScript("../../assets/vendor/pdfjs/pdf.min.js"); }
       catch (e) { await loadScript(CDN + "pdf.worker.min.js"); await loadScript(CDN + "pdf.min.js"); }
       const lib = window.pdfjsLib;
       if (!lib) throw new Error("pdfjs missing");
@@ -1035,7 +1035,7 @@
     })().catch((e) => {
       pdfjsReady = null;
       const err = new Error("pdfjs");
-      err.userMessage = "Couldn't load the PDF reader. Keep the “assets” folder of the TropVerse next to TropTally, or go online.";
+      err.userMessage = "Couldn't load the PDF reader. Keep the “assets” folder of the TropVerse next to TropMoney, or go online.";
       throw err;
     });
     return pdfjsReady;

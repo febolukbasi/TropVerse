@@ -1,92 +1,15 @@
-Monthly budget and spending | Know where | your money goes. | Log what comes in and goes out, give each category a monthly limit and see how much you can still spend per day. Rent and salary can repeat every month by themselves. | A simple monthly budget: income, expenses, category limits, repeating items, a spending chart and CSV export.
-===STYLE===
-    .monthbar { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; }
-    .monthbar h2 { margin: 0; font-size: 22px; font-weight: 800; min-width: 190px; text-align: center; }
-    .seg2 { display: grid; grid-template-columns: 1fr 1fr; }
-    .amount-in { font-size: 22px; height: 54px; font-weight: 700; }
-    .chart { display: grid; grid-template-columns: 180px 1fr; gap: 18px; align-items: center; }
-    @media (max-width: 560px) { .chart { grid-template-columns: 1fr; justify-items: center; } }
-    .legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; width: 100%; }
-    .legend li { display: flex; align-items: center; gap: 8px; font-size: 14px; }
-    .legend i { width: 10px; height: 10px; border-radius: 3px; flex: none; }
-    .legend b { margin-left: auto; font-variant-numeric: tabular-nums; }
-    .cats { display: grid; gap: 12px; }
-    .cat { display: grid; gap: 6px; }
-    .cat__row { display: flex; align-items: center; gap: 8px; font-size: 14px; }
-    .cat__row b { margin-left: auto; font-variant-numeric: tabular-nums; font-weight: 600; }
-    .cat .tv-progress { height: 8px; }
-    .cat.over .tv-progress > i { background: var(--tv-danger); }
-    .cat.warn .tv-progress > i { background: var(--tv-warn); }
-    .tx { list-style: none; margin: 0; padding: 0; }
-    .tx li { display: flex; align-items: center; gap: 12px; padding: 10px 2px; border-bottom: 1px solid var(--tv-line); }
-    .tx .em { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; background: var(--tv-raised); flex: none; }
-    .tx .main { flex: 1; min-width: 0; }
-    .tx .main b { display: block; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-    .tx .amt { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
-    .tx .amt.in { color: var(--tv-ok); }
-    .day-h { padding: 14px 2px 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tv-text-3); border-bottom: 0 !important; }
-    .limits { display: grid; gap: 8px; }
-    .limits label { display: grid; grid-template-columns: 1fr 120px; align-items: center; gap: 8px; font-size: 14px; }
-    .limits .tv-input { height: 36px; }
-    .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); margin-top: 16px; }
-===BODY===
-    <div class="monthbar">
-      <button class="tv-btn tv-btn--icon" type="button" id="prevM" aria-label="Previous month">‹</button>
-      <h2 id="monthName"></h2>
-      <button class="tv-btn tv-btn--icon" type="button" id="nextM" aria-label="Next month">›</button>
-      <button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="thisM">This month</button>
-    </div>
-    <div class="tv-kpis" id="kpis"></div>
-    <div class="tv-split" style="margin-top: 16px">
-      <aside class="tv-stack">
-        <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
-          <div class="tv-segmented seg2" id="kind"><button type="button" data-kind="out" aria-pressed="true">Expense</button><button type="button" data-kind="in" aria-pressed="false">Income</button></div>
-          <label class="tv-field"><span class="tv-label">Amount</span><input class="tv-input amount-in" name="amt" type="number" inputmode="decimal" min="0.01" step="0.01" required placeholder="0.00"></label>
-          <label class="tv-field"><span class="tv-label">Category</span><select class="tv-select" name="cat" id="catSel"></select></label>
-          <label class="tv-field"><span class="tv-label">Note <span class="tv-small">optional</span></span><input class="tv-input" name="note" maxlength="60" placeholder="e.g. Albert Heijn"></label>
-          <label class="tv-field"><span class="tv-label">Date</span><input class="tv-input" name="date" type="date" required></label>
-          <label class="tv-check"><input type="checkbox" name="rep"> Repeats every month</label>
-          <button class="tv-btn tv-btn--primary" type="submit">Add</button>
-        </form>
-        <section class="tv-card tv-card--pad tv-stack" style="gap: 12px">
-          <div class="tv-card__head" style="margin:0"><h2>Monthly limits</h2></div>
-          <p class="tv-small" style="margin:0">Leave empty for no limit.</p>
-          <div class="limits" id="limits"></div>
-        </section>
-        <section class="tv-card tv-card--pad tv-stack" style="gap: 12px">
-          <div class="tv-card__head" style="margin:0"><h2>Repeating every month</h2></div>
-          <ul class="tx" id="recurList"></ul>
-          <p class="tv-small" id="recurEmpty" style="margin:0">Tick “Repeats every month” when adding rent, salary or subscriptions.</p>
-        </section>
-        <section class="tv-card tv-card--pad tv-stack" style="gap: 12px">
-          <div class="tv-card__head" style="margin:0"><h2>Settings &amp; files</h2></div>
-          <label class="tv-field"><span class="tv-label">Currency</span><select class="tv-select" id="currency"></select></label>
-          <div class="tv-row">
-            <button class="tv-btn tv-btn--sm" type="button" id="csvBtn">Export month (CSV)</button>
-            <button class="tv-btn tv-btn--sm" type="button" id="backupBtn">Backup</button>
-            <label class="tv-btn tv-btn--sm">Import<input type="file" accept=".json,application/json" id="importFile" hidden></label>
-          </div>
-        </section>
-      </aside>
-      <section class="tv-stack">
-        <div class="two" style="margin-top:0">
-          <div class="tv-card tv-card--pad"><div class="tv-card__head"><h2>Where it went</h2></div><div class="chart"><svg id="donut" viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Spending by category"></svg><ul class="legend" id="legend"></ul></div></div>
-          <div class="tv-card tv-card--pad"><div class="tv-card__head"><h2>Categories</h2></div><div class="cats" id="cats"></div></div>
-        </div>
-        <div class="tv-card tv-card--pad">
-          <div class="tv-card__head"><h2>This month</h2><input class="tv-input" type="search" id="search" placeholder="Search…" aria-label="Search this month" style="max-width:200px;height:36px"></div>
-          <ul class="tx" id="list"></ul>
-          <div class="tv-empty" id="empty"><strong>Nothing logged this month</strong><span>Add your first expense or income on the left.</span></div>
-        </div>
-        <div class="tv-card tv-card--pad">
-          <div class="tv-card__head"><h2 id="yearTitle">The year</h2><span class="tv-small">click a month to open it</span></div>
-          <svg id="yearChart" viewBox="0 0 600 190" style="width:100%;height:190px;display:block" role="img" aria-label="Income and spending per month"></svg>
-          <div class="tv-kpis" id="yearKpis" style="margin-top:10px"></div>
-          <div class="cats" id="yearCats" style="margin-top:10px"></div>
-        </div>
-      </section>
-    </div>
-===SCRIPT===
+/* TropBudget — Monthly budget and spending. Data stays in this browser (localStorage "tropbudget.v1"). */
+(() => {
+  "use strict";
+  const TV = window.TropVerse;
+  const $ = (id) => document.getElementById(id);
+  const esc = TV.esc;
+  const KEY = "tropbudget.v1";
+  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  const parseDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
+
   const OUT = [["groceries", "🛒", "Groceries"], ["housing", "🏠", "Rent & housing"], ["bills", "⚡", "Bills & utilities"], ["transport", "🚆", "Transport"], ["food", "🍔", "Eating out"], ["fun", "🎉", "Going out & fun"], ["shopping", "🛍️", "Shopping"], ["subs", "📺", "Subscriptions"], ["health", "💊", "Health & care"], ["study", "📚", "Study"], ["gifts", "🎁", "Gifts"], ["other", "📦", "Other"]];
   const IN = [["salary", "💼", "Salary"], ["side", "💡", "Side income"], ["giftin", "🎁", "Gift"], ["refund", "↩️", "Refund"], ["otherin", "➕", "Other income"]];
   const CAT = Object.fromEntries([...OUT, ...IN].map(([id, e, n]) => [id, { e, n }]));
@@ -97,6 +20,9 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
   state.tx = state.tx.filter((t) => t && t.id && t.amount > 0 && CAT[t.cat] && /^\d{4}-\d{2}-\d{2}$/.test(t.date));
   state.recur = Array.isArray(state.recur) ? state.recur.filter((r) => r && r.id && CAT[r.cat]) : [];
   state.limits = state.limits || {};
+  // trips come from TravelTropia's trip mode: {id, name, start, end, plan: {category: amount}, limit}. A payment belongs to one through t.trip.
+  const cleanTrips = (a) => (Array.isArray(a) ? a.filter((t) => t && t.id && t.plan && typeof t.plan === "object") : []);
+  state.trips = cleanTrips(state.trips);
   if (!CURRENCIES.includes(state.currency)) state.currency = "EUR";
   const save = () => TV.save(KEY, state);
   let fmt;
@@ -129,16 +55,61 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
 
   function fillCats() {
     const list = kind === "out" ? OUT : IN;
-    $("catSel").innerHTML = list.map(([id, e, n]) => `<option value="${id}">${e} ${n}</option>`).join("");
+    const was = $("catSel").value, trip = kind === "out" && $("tripSel").value;
+    $("catSel").innerHTML = list.map(([id, e, n]) => `<option value="${id}">${trip && id === "housing" ? "🛏️ Places to stay" : `${e} ${n}`}</option>`).join("");
+    if (list.some(([id]) => id === was)) $("catSel").value = was;
   }
+
+  /* ---- trips ---- */
+  const TRIP_CATS = [["transport", "✈️", "Flights & transport", ["transport"]], ["housing", "🛏️", "Places to stay", ["housing"]], ["food", "🍽️", "Food & drink", ["food", "groceries"]], ["fun", "🎟️", "Activities", ["fun"]]];
+  const tripOn = (date) => { const t = state.trips.find((x) => x.start && x.end && date >= x.start && date <= x.end); return t ? t.id : ""; };
+  const tripMax = (t) => t.limit || Object.values(t.plan).reduce((a, v) => a + (+v || 0), 0);
+  let tripTouched = false;
+  function fillTrips() {
+    const cur = $("tripSel").value, today = dayKey(), open = state.trips.filter((t) => !t.end || t.end >= today || t.id === cur || daysBetween(t.end, today) <= 60);
+    $("tripField").hidden = !open.length || kind !== "out";
+    $("tripSel").innerHTML = `<option value="">Not for a trip</option>` + open.map((t) => `<option value="${esc(t.id)}">${esc(t.name)}</option>`).join("");
+    const pick = tripTouched ? cur : tripOn($("form").elements.date.value);
+    $("tripSel").value = open.some((t) => t.id === pick) ? pick : "";
+    fillCats();
+  }
+  const daysBetween = (a, b) => Math.round((parseDay(b) - parseDay(a)) / 864e5);
+  $("tripSel").addEventListener("change", () => { tripTouched = true; fillCats(); });
+  $("form").elements.date.addEventListener("change", () => { if (!tripTouched) fillTrips(); });
+  function renderTrips() {
+    const today = dayKey(), list = state.trips.slice().sort((a, b) => (a.end && a.end < today) - (b.end && b.end < today) || (a.start || "9").localeCompare(b.start || "9"));
+    $("trips").hidden = !list.length;
+    $("tripList").innerHTML = list.map((t) => {
+      const by = {}; let spent = 0;
+      state.tx.forEach((x) => { if (x.trip !== t.id) return; const v = x.kind === "in" ? -x.amount : x.amount; spent += v; by[x.cat] = (by[x.cat] || 0) + v; });
+      const max = tripMax(t), left = max - spent, on = t.start && t.end && today >= t.start && today <= t.end, days = on ? daysBetween(today, t.end) + 1 : 0;
+      const fmtDay = (d) => parseDay(d).toLocaleDateString(undefined, { day: "numeric", month: "short" });
+      const when = !t.start ? "No dates yet" : `${fmtDay(t.start)}${t.end ? ` – ${fmtDay(t.end)}` : ""}${t.end && t.end < today ? " · finished" : on ? " · now" : ` · in ${daysBetween(today, t.start)} day${daysBetween(today, t.start) === 1 ? "" : "s"}`}`;
+      const used = TRIP_CATS.flatMap((c) => c[3]), rest = Object.keys(by).filter((c) => !used.includes(c)).reduce((a, c) => a + by[c], 0);
+      const bar = (v, m) => `<div class="tv-progress" style="--p:${m ? Math.max(0, Math.min(100, (v / m) * 100)) : 0}%"><i></i></div>`;
+      const cls = (v, m) => (m && v > m ? "over" : m && v > m * 0.85 ? "warn" : "");
+      return `<article class="trip" data-trip="${esc(t.id)}"><div class="trip__head"><div><h3>${esc(t.name)}</h3><span class="tv-small">${when}</span></div><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-tripdel aria-label="Remove ${esc(t.name)}" title="Remove this trip">✕</button></div>
+        <div class="cat ${cls(spent, max)}">${bar(spent, max)}<div class="trip__sum"><b>${money(spent)} of ${money(max)}</b><span>${left < 0 ? `${money(-left)} over` : days ? `${money(left / days)} a day for ${days} more day${days === 1 ? "" : "s"}` : `${money(left)} left`}</span></div></div>
+        <div class="trip__cats">${TRIP_CATS.map(([id, e, n, cs]) => { const v = cs.reduce((a, c) => a + (by[c] || 0), 0), m = +t.plan[id] || 0; return v || m ? `<div class="cat ${cls(v, m)}"><div class="cat__row">${e} ${n}<b>${money(v)}${m ? ` / ${money(m)}` : ""}</b></div>${bar(v, m)}</div>` : ""; }).join("")}${rest ? `<div class="cat"><div class="cat__row">📦 Other<b>${money(rest)}</b></div></div>` : ""}</div></article>`;
+    }).join("");
+  }
+  $("tripList").addEventListener("click", (e) => {
+    if (!e.target.closest("[data-tripdel]")) return;
+    const t = state.trips.find((x) => x.id === e.target.closest("[data-trip]").dataset.trip);
+    if (!confirm(`Remove the budget for “${t.name}”? What you spent stays in your months.`)) return;
+    state.trips = state.trips.filter((x) => x !== t);
+    state.tx.forEach((x) => { if (x.trip === t.id) delete x.trip; });
+    save(); fillTrips(); render();
+  });
   $("kind").addEventListener("click", (e) => {
     const b = e.target.closest("[data-kind]");
     if (!b) return;
     kind = b.dataset.kind;
     $("kind").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
-    fillCats();
+    fillTrips();
   });
 
+  const tripName = (id) => (state.trips.find((x) => x.id === id) || {}).name || "";
   function renderYear() {
     const y = ym.slice(0, 4), months = Array.from({ length: 12 }, (_, i) => `${y}-${pad2(i + 1)}`);
     const sums = months.map((m) => { const t = state.tx.filter((x) => ymOf(x.date) === m); return { m, inc: t.filter((x) => x.kind === "in").reduce((a, x) => a + x.amount, 0), out: t.filter((x) => x.kind !== "in").reduce((a, x) => a + x.amount, 0) }; });
@@ -163,6 +134,7 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
   $("yearChart").addEventListener("click", (e) => { const g = e.target.closest("[data-ym]"); if (g) { ym = g.dataset.ym; render(); } });
   function render() {
     setTimeout(renderYear);
+    renderTrips();
     const [y, m] = ym.split("-").map(Number);
     $("monthName").textContent = new Date(y, m - 1, 1).toLocaleDateString(undefined, { month: "long", year: "numeric" });
     const txs = state.tx.filter((t) => ymOf(t.date) === ym);
@@ -208,7 +180,7 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
     $("list").innerHTML = list.map((t) => {
       let h = "";
       if (t.date !== lastDay) { lastDay = t.date; h = `<li class="day-h">${parseDay(t.date).toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" })}</li>`; }
-      return h + `<li data-id="${t.id}"><span class="em">${CAT[t.cat].e}</span><div class="main"><b>${esc(t.note || CAT[t.cat].n)}</b><span class="tv-small">${CAT[t.cat].n}${t.recurId ? " · ↻ monthly" : ""}</span></div><span class="amt ${t.kind === "in" ? "in" : ""}">${t.kind === "in" ? "+" : "−"}${money(t.amount)}</span><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-del aria-label="Delete">✕</button></li>`;
+      return h + `<li data-id="${t.id}"><span class="em">${CAT[t.cat].e}</span><div class="main"><b>${esc(t.note || CAT[t.cat].n)}</b><span class="tv-small">${CAT[t.cat].n}${t.recurId ? " · ↻ monthly" : ""}${t.trip && tripName(t.trip) ? ` · ✈️ ${esc(tripName(t.trip))}` : ""}</span></div><span class="amt ${t.kind === "in" ? "in" : ""}">${t.kind === "in" ? "+" : "−"}${money(t.amount)}</span><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-del aria-label="Delete">✕</button></li>`;
     }).join("");
     $("empty").hidden = list.length > 0;
 
@@ -224,6 +196,7 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
     const amount = Math.round(parseFloat(f.amt.value) * 100) / 100;
     if (!(amount > 0) || !f.date.value) return;
     const t = { id: uid(), amount, cat: f.cat.value, note: f.note.value.trim().slice(0, 60), date: f.date.value, kind };
+    if (kind === "out" && f.trip.value) t.trip = f.trip.value;
     if (f.rep.checked) {
       const r = { id: uid(), amount, cat: t.cat, note: t.note, day: +f.date.value.slice(8), start: ymOf(f.date.value), kind, skip: [] };
       state.recur.push(r);
@@ -275,20 +248,32 @@ Monthly budget and spending | Know where | your money goes. | Log what comes in 
   $("importFile").addEventListener("change", async (e) => {
     const f = e.target.files[0]; e.target.value = "";
     if (!f) return;
-    try { const j = JSON.parse(await f.text()); if (!Array.isArray(j.tx)) throw 0; state = { recur: [], limits: {}, currency: "EUR", ...j }; setFmt(); materialize(); save(); render(); TV.toast("Imported"); }
-    catch (err) { TV.toast("That file isn't a TropBudget backup"); }
+    try { const j = JSON.parse(await f.text()); if (!Array.isArray(j.tx)) throw 0; state = { recur: [], limits: {}, currency: "EUR", ...j }; state.trips = cleanTrips(state.trips); fillTrips(); setFmt(); materialize(); save(); render(); TV.toast("Imported"); }
+    catch (err) { TV.toast("That file isn't a Budget backup"); }
   });
   $("form").elements.date.value = dayKey();
-  fillCats();
+  fillTrips();
   materialize();
   // sent from the hub box, the Ctrl K panel or the Claude chat
   TV.receive("tropbudget", (m) => {
+    if (m.kind === "budgettrip" && m.data && m.data.trip) {
+      const y = m.data, fresh = !state.tx.length && !state.recur.length && !state.trips.length && !Object.keys(state.limits).length;
+      if (fresh && CURRENCIES.includes(y.currency)) { state.currency = y.currency; $("currency").value = y.currency; setFmt(); }
+      if (y.currency !== state.currency) return { ok: false, info: `Your budget is in ${state.currency} and this trip is in ${y.currency}.` };
+      const old = state.trips.find((t) => t.id === y.trip), trip = { id: y.trip, name: y.name, start: y.start, end: y.end, plan: y.plan, limit: y.limit };
+      if (old) Object.assign(old, trip); else state.trips.push(trip);
+      save(); fillTrips();
+      return `${old ? "Updated" : "New trip budget"}: ${money(tripMax(trip))}`;
+    }
     const x = m.data || {}, amount = Math.round(x.amount * 100) / 100;
     if (m.kind !== "spend" || !(amount > 0)) return false;
     if (x.currency && x.currency !== state.currency) return { ok: false, info: `Your budget is in ${state.currency} and this is in ${x.currency}. Convert it first.` };
     const t = { id: uid(), amount, cat: CAT[x.cat] ? x.cat : x.kind === "in" ? "otherin" : "other", note: String(x.note || "").slice(0, 60), date: x.date, kind: x.kind === "in" ? "in" : "out" };
+    if (t.kind === "out" && tripOn(t.date)) t.trip = tripOn(t.date);
     state.tx.push(t); ym = ymOf(t.date); save();
     TV.log("tropbudget", t.kind === "in" ? "Logged income" : "Logged an expense", `${money(amount)} ${CAT[t.cat].n}`);
     return `${money(amount)}${t.note ? " " + t.note : ""} · ${CAT[t.cat].n}${t.date === dayKey() ? "" : " · " + t.date}`;
   });
   render();
+  if (location.hash === "#trips" && state.trips.length) $("trips").scrollIntoView();
+})();

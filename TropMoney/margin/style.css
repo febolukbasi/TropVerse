@@ -1,0 +1,24 @@
+.m-base { margin-bottom: 16px; }
+.m-base .tv-field { max-width: 320px; }
+.m-base p { margin: 6px 0 0; }
+.num { font-variant-numeric: tabular-nums; }
+.m-help { margin: 0 0 14px; padding-left: 18px; line-height: 1.7; }
+.m-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--tv-line); border-radius: 12px; }
+.m-table { border-collapse: separate; border-spacing: 0; width: 100%; }
+.m-table th, .m-table td { padding: 8px 6px; border-bottom: 1px solid var(--tv-line); vertical-align: bottom; min-width: 136px; text-align: left; }
+.m-table tr:last-child > * { border-bottom: 0; }
+.m-table tr > :first-child { position: sticky; left: 0; z-index: 1; background: var(--tv-surface); border-right: 1px solid var(--tv-line); width: 156px; min-width: 156px; max-width: 156px; }
+.m-table input { width: 100%; min-width: 0; height: 40px; padding: 0 8px; }
+.m-head { display: flex; align-items: center; gap: 4px; }
+.m-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 6px; }
+.m-pair label { display: grid; gap: 2px; font-size: 11px; font-weight: 600; color: var(--tv-text-3); white-space: nowrap; }
+.m-x { flex: none; width: 32px; height: 40px; border: 0; border-radius: 8px; background: none; color: var(--tv-text-3); font-size: 18px; cursor: pointer; }
+.m-x:hover { color: var(--tv-danger); background: var(--tv-hover); }
+.m-x:disabled { visibility: hidden; }
+.m-table th[scope="row"] { font-weight: 700; font-size: 14px; }
+.m-table .out td, .m-table .out th { font-weight: 800; font-size: 15px; font-variant-numeric: tabular-nums; vertical-align: middle; white-space: nowrap; }
+.m-table .out td { color: var(--tv-accent-text, inherit); }
+.m-actions { margin-top: 14px; flex-wrap: wrap; }
+.m-total { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; border-color: var(--tv-accent); }
+.m-total span { font-size: 18px; font-weight: 700; }
+.m-total b { font-size: clamp(28px, 8vw, 40px); font-weight: 800; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }

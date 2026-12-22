@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropMoney</title>
+  <!-- tv:head -->
+  <link rel="icon" href="../assets/favicons/tropmoney.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta property="og:title" content="TropMoney · Price lists, cost splitting, savings, budget and margins">
+  <meta property="og:description" content="Price lists, splitting costs with friends, savings goals, a monthly budget and a margin calculator in one place.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://febolukbasi.github.io/TropVerse/assets/og/tropmoney.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://febolukbasi.github.io/TropVerse/TropMoney/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
+  <!-- /tv:head -->
+  <meta name="description" content="Price lists, splitting costs with friends, savings goals, a monthly budget and a margin calculator in one place.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <style>
+    .c-cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+    .c-cards .tv-card { color: inherit; text-decoration: none; }
+    .c-cards h2 { margin: 0 0 4px; font-size: 20px; font-weight: 800; }
+    .c-cards p { margin: 0; color: var(--tv-text-2); line-height: 1.55; }
+    .c-cards .n { display: block; margin-top: 10px; color: var(--tv-text-3); }
+    .c-cards .n:empty { display: none; }
+  </style>
+  <script src="../assets/tropverse.js" data-site="tropmoney"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18.5 6.5A7.5 7.5 0 1 0 18.5 17.5"/><path d="M3.5 10h9"/><path d="M3.5 14h8"/></svg></span><span class="tv-eyebrow">TropMoney · Money</span></div>
+      <h1 class="tv-h1">All your money tools, <span class="tv-accent">in one place.</span></h1>
+      <p class="tv-lead">Pick what you want to do.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="c-cards">
+      <a class="tv-card tv-card--pad tv-card--link" href="tally/"><h2>Tally</h2><p>Make a list of things with their prices, see the total and save it as a PDF.</p><span class="tv-small n" id="nTally"></span></a>
+      <a class="tv-card tv-card--pad tv-card--link" href="split/"><h2>Split</h2><p>Share costs with friends and see who owes whom.</p><span class="tv-small n" id="nSplit"></span></a>
+      <a class="tv-card tv-card--pad tv-card--link" href="save/"><h2>Save</h2><p>Set a savings goal and see how much to put aside each week.</p><span class="tv-small n" id="nSave"></span></a>
+      <a class="tv-card tv-card--pad tv-card--link" href="budget/"><h2>Budget</h2><p>Write down what comes in and goes out each month, with limits.</p><span class="tv-small n" id="nBudget"></span></a>
+      <a class="tv-card tv-card--pad tv-card--link" href="margin/"><h2>Margin Calculator</h2><p>Work out your margin for each period from quantities and a base rate.</p></a>
+    </div>
+  </main>
+
+  <script>
+  (() => {
+    const J = (k) => { try { return JSON.parse(localStorage.getItem(k)) || {}; } catch (e) { return {}; } };
+    const say = (id, n, one, many) => { document.getElementById(id).textContent = n ? `${n} ${n === 1 ? one : many || one + "s"}` : ""; };
+    const show = () => {
+      say("nTally", Object.keys(J("trally.v1").lists || {}).length, "list");
+      say("nSplit", Object.keys(J("tropsplit.v1").groups || {}).length, "group");
+      say("nSave", (J("tropsave.v1").goals || []).length, "goal");
+      say("nBudget", (J("tropbudget.v1").tx || []).length, "entry", "entries");
+    };
+    show(); window.addEventListener("pageshow", show);
+  })();
+  </script>
+</body>
+</html>
