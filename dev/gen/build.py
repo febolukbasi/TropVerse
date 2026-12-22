@@ -8,8 +8,6 @@ SITES = {
   "TropNotes":   ("tropnotes", "Nt", "#ffd479", "Organise", "Quick notes with Markdown"),
   "TropBudget":  ("tropbudget", "Bg", "#6fdc9c", "Money", "Monthly budget and spending"),
   "TropType":    ("troptype", "Kb", "#64d2ff", "Skills", "Typing speed test and practice"),
-  "TropGeo":     ("tropgeo", "Geo", "#5fd3a5", "Skills", "Get better at GeoGuessr"),
-  "TropChess":   ("tropchess", "Cs", "#d9c7a0", "Skills", "Get better at chess"),
   "TropUnits":   ("tropunits", "Un", "#b0c7d6", "Everyday", "Convert any unit"),
   "TropPass":    ("troppass", "Pw", "#e8e070", "Everyday", "Strong passwords and passphrases"),
   "TropPick":    ("troppick", "Rd", "#ffc35c", "Everyday", "Coin, dice, wheel and team maker"),

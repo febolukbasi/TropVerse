@@ -58,8 +58,7 @@
     { id: "tropchef", name: "TropChef", path: "TropChef", icon: "Ch", color: "#efbf6c", cat: "Everyday", desc: "Scale recipes, convert units, shop" },
 
     { id: "troptype", name: "TropType", path: "TropType", icon: "Kb", color: "#64d2ff", cat: "Skills", desc: "Typing speed test and practice" },
-    { id: "tropgeo", name: "TropGeo", path: "TropGeo", icon: "Geo", color: "#5fd3a5", cat: "Skills", desc: "Get better at GeoGuessr" },
-    { id: "tropchess", name: "TropChess", path: "TropChess", icon: "Cs", color: "#d9c7a0", cat: "Skills", desc: "Get better at chess" },
+    { id: "tropmeta", name: "TropMeta", path: "TropMeta", icon: "Mt", color: "#5fd3a5", cat: "Skills", desc: "Get better at chess, GeoGuessr, Wordle and more" },
     { id: "tropnotes", name: "TropNotes", path: "TropNotes", icon: "Nt", color: "#ffd479", cat: "Organise", desc: "Quick notes with Markdown" },
     { id: "tropshop", name: "TropShop", path: "TropShop", icon: "Sh", color: "#9be36b", cat: "Organise", desc: "Grocery lists sorted by aisle" },
     { id: "tropbudget", name: "TropBudget", path: "TropBudget", icon: "Bg", color: "#6fdc9c", cat: "Money", desc: "Monthly budget and spending" },
@@ -100,10 +99,13 @@
   try {
     if (script && script.src) base = new URL("../", script.src).href;
   } catch (e) {}
+  // Tools that became a page of another tool. Favourites, collections, activity and links with the old id keep working.
+  var MOVED = { tropgeo: ["tropmeta", "geo.html"], tropchess: ["tropmeta", "chess.html"] };
   function siteUrl(s) {
     return base + (s.path ? s.path + "/" : "");
   }
   function find(id) {
+    if (MOVED.hasOwnProperty(id)) id = MOVED[id][0];
     for (var i = 0; i < SITES.length; i++) if (SITES[i].id === id) return SITES[i];
     return null;
   }
@@ -119,9 +121,13 @@
   /* Favourites and your own collections (shared by the home page and the switcher) */
   var KEY_FAVS = "tropverse.favs";
   var KEY_COLS = "tropverse.collections";
+  // ids of tools that exist, each once, with old ids turned into the new ones
+  function known(ids) {
+    return ids.map(function (id) { var s = typeof id === "string" && find(id); return s ? s.id : ""; }).filter(function (id, i, a) { return id && a.indexOf(id) === i; });
+  }
   function getFavs() {
     var f = read(KEY_FAVS, []);
-    return Array.isArray(f) ? f.filter(function (id) { return typeof id === "string" && find(id); }) : [];
+    return Array.isArray(f) ? known(f) : [];
   }
   function setFavs(list) { write(KEY_FAVS, list); }
   function toggleFav(id) {
@@ -136,7 +142,7 @@
     var c = read(KEY_COLS, []);
     if (!Array.isArray(c)) return [];
     return c.filter(function (x) { return x && x.id && x.name && Array.isArray(x.sites); }).map(function (x) {
-      return { id: String(x.id), name: String(x.name).slice(0, 40), emoji: String(x.emoji || "📁").slice(0, 4), sites: x.sites.filter(function (id) { return typeof id === "string" && find(id); }) };
+      return { id: String(x.id), name: String(x.name).slice(0, 40), emoji: String(x.emoji || "📁").slice(0, 4), sites: known(x.sites) };
     });
   }
   function saveCollections(list) { write(KEY_COLS, list); }
@@ -254,10 +260,12 @@
   /* ---- Activity ------------------------------------------------------- */
   function getActivity() {
     var items = read(KEY_ACTIVITY, []);
-    return Array.isArray(items) ? items : [];
+    if (!Array.isArray(items)) return [];
+    items.forEach(function (a) { if (a && MOVED.hasOwnProperty(a.site)) a.site = MOVED[a.site][0]; });
+    return items;
   }
   function log(site, action, detail) {
-    site = { troppix: "tropfiles", filetrop: "tropfiles", troppdf: "tropfiles" }[site] || site;
+    site = { troppix: "tropfiles", filetrop: "tropfiles", troppdf: "tropfiles", tropgeo: "tropmeta", tropchess: "tropmeta" }[site] || site;
     if (!site) return;
     if (action && action !== "Visited") { if (action.indexOf("Sent to ")) give(site, XP_LOG, action, { id: site + "|" + action, max: 5 }); }
     else give(site, XP_VISIT, "", { id: "visit", max: 5, once: "v:" + site }); // the first five tools you open each day
@@ -935,7 +943,7 @@
     },
     url: function (id) {
       var s = find(id);
-      return s ? siteUrl(s) : null;
+      return s ? siteUrl(s) + (MOVED.hasOwnProperty(id) ? MOVED[id][1] : "") : null;
     },
     log: log,
     award: award,

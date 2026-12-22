@@ -1,234 +1,15 @@
-Get better at GeoGuessr | From “somewhere in Europe” | to the right country. | A practical GeoGuessr course: a routine for every round, how to read scripts and special letters, driving sides, road lines, plates, phone codes, the sun and landscapes, plus drills and flashcards. Tick off each lesson as you learn it. | GeoGuessr improvement guide: a step-by-step routine, scripts and letters, driving side, road lines, licence plates, phone codes and domains, the sun, landscapes, drills and flashcards.
-===STYLE===
-    .layout { display: grid; gap: 18px; grid-template-columns: 250px minmax(0, 1fr); align-items: start; }
-    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } .toc { position: static !important; } }
-    .layout > * { min-width: 0; }
-    .toc { position: sticky; top: 76px; display: grid; gap: 4px; }
-    .toc a { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 10px; color: var(--tv-text-2); text-decoration: none; font-size: 14px; font-weight: 600; }
-    .toc a:hover { background: var(--tv-hover); color: var(--tv-text); }
-    .toc a.done::after { content: "✓"; margin-left: auto; color: var(--tv-ok); }
-    .toc .tv-progress { margin: 6px 10px 10px; }
-    .lesson { scroll-margin-top: 80px; }
-    .lesson h2 { margin: 0 0 4px; font-size: 22px; font-weight: 800; letter-spacing: -0.01em; }
-    .lesson .why { color: var(--tv-text-2); margin: 0 0 14px; }
-    .lesson p, .lesson li { line-height: 1.65; }
-    .lesson ol, .lesson ul { padding-left: 22px; margin: 8px 0; }
-    .lesson b { color: var(--tv-text); }
-    .learned { margin-top: 14px; }
-    .steps { counter-reset: s; list-style: none; padding: 0 !important; display: grid; gap: 10px; }
-    .steps li { counter-increment: s; display: grid; grid-template-columns: 34px 1fr; gap: 12px; padding: 12px 14px; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line); }
-    .steps li::before { content: counter(s); width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; background: var(--tv-accent); color: var(--tv-bg); font-weight: 800; }
-    .grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); margin: 10px 0; }
-    .clue { padding: 12px 14px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-raised); }
-    .clue .sample { font: 700 24px/1.3 var(--tv-font); margin-bottom: 4px; }
-    .clue span { display: block; color: var(--tv-text-2); font-size: 14px; }
-    .tbl td, .tbl th { font-size: 14px; }
-    #drillPick { flex-wrap: wrap; height: auto; max-width: 100%; }
-    #drillPick button { flex: 1 1 auto; }
-    .land td:first-child { white-space: normal !important; font-family: inherit !important; font-weight: 600 !important; color: inherit !important; }
-    .tbl td:first-child { font-family: var(--tv-mono); font-weight: 700; color: var(--tv-accent); white-space: nowrap; }
-    .note { padding: 12px 14px; border-radius: 12px; background: var(--tv-accent-soft); font-size: 14.5px; margin: 12px 0 0; }
-    .quiz { display: grid; place-items: center; gap: 14px; padding: 20px 8px; text-align: center; }
-    .quiz .q { font: 700 34px/1.25 var(--tv-font); min-height: 46px; }
-    .quiz .opts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; width: min(100%, 560px); }
-    .quiz .opts button { padding: 12px; border-radius: 12px; border: 1px solid var(--tv-line-strong); background: var(--tv-surface); color: var(--tv-text); font: inherit; font-weight: 600; cursor: pointer; }
-    .quiz .opts button.right { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
-    .quiz .opts button.wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
-    .quiz .score { font: 700 15px var(--tv-mono); color: var(--tv-text-2); }
-    .lr { display: flex; gap: 10px; }
-    .lr button { min-width: 140px; }
-    .stack > * + * { margin-top: 16px; }
-    .metalist { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); max-height: 640px; overflow: auto; padding-right: 4px; }
-    .metac { border: 1px solid var(--tv-line); border-radius: 14px; padding: 10px 12px; background: var(--tv-raised); }
-    .metac b { display: block; margin-bottom: 4px; } .metac ul { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.5; }
-    .metac .tag { font-size: 11px; color: var(--tv-muted); float: right; }
-    .alike { border-left: 3px solid var(--tv-accent); padding: 4px 0 4px 12px; margin: 10px 0; } .alike p { margin: 4px 0; }
-    .cov { margin: 6px 0 10px; line-height: 1.7; } .cov b { display: inline-block; min-width: 120px; }
-===BODY===
-    <div class="layout">
-      <nav class="tv-card tv-card--pad toc" id="toc" aria-label="Lessons"></nav>
-      <div class="stack" id="lessons">
+/* TropMeta: the GeoGuessr guide. This was the tool TropGeo first, so its data is still in localStorage "tropgeo.v1". */
+(() => {
+  "use strict";
+  const TV = window.TropVerse;
+  const $ = (id) => document.getElementById(id);
+  const esc = TV.esc;
+  const KEY = "tropgeo.v1";
+  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  const pad2 = (n) => String(n).padStart(2, "0");
+  const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  const parseDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
 
-        <section class="tv-card tv-card--pad lesson" id="routine" data-title="1. A routine for every round">
-          <h2>1. A routine for every round</h2>
-          <p class="why">Good players don't guess, they check the same things in the same order every round. Use this until it's automatic.</p>
-          <ol class="steps">
-            <li><div><b>Look around before you move.</b> Turn 360° first. Most rounds can be narrowed down from the start without walking.</div></li>
-            <li><div><b>Which side do cars drive on?</b> Parked cars, road signs facing you, and the side of the road the camera car is on. That rules out about a third of the world at once (lesson 3).</div></li>
-            <li><div><b>Read every bit of text.</b> Signs, shops, posters, number plates. The script and special letters often give the country straight away (lesson 2).</div></li>
-            <li><div><b>Check the road.</b> Line colours (yellow centre lines point to the Americas), road edges, signs and poles (lesson 4).</div></li>
-            <li><div><b>Look at the sky and the land.</b> Where's the sun? Red soil, palm trees, snow, mountains? (lesson 7)</div></li>
-            <li><div><b>Hunt for numbers.</b> Phone numbers and website endings on shops and vans are gold (lesson 6).</div></li>
-            <li><div><b>Narrow down, then go to the map.</b> Decide on a country first, then a region. Big cities, coasts, rivers and mountains help you place the pin.</div></li>
-            <li><div><b>Mind the clock.</b> When you're unsure, place your pin in the middle of the likely area. A safe guess beats a wild one.</div></li>
-          </ol>
-          <label class="tv-check learned"><input type="checkbox" data-learn="routine"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="scripts" data-title="2. Scripts and special letters">
-          <h2>2. Scripts and special letters</h2>
-          <p class="why">The fastest clue there is. You don't need to read the language, just recognise it.</p>
-          <h3>Non-Latin scripts</h3>
-          <div class="grid" id="scriptGrid"></div>
-          <h3>Cyrillic: which country?</h3>
-          <div class="grid" id="cyrGrid"></div>
-          <h3>Latin letters that give it away</h3>
-          <div class="grid" id="latGrid"></div>
-          <h3>The word for “street”</h3>
-          <div class="grid" id="streetGrid"></div>
-          <p class="note">Practise these with the <a href="#drills">letter drill</a> below, or add the deck to TropCards.</p>
-          <label class="tv-check learned"><input type="checkbox" data-learn="scripts"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="driving" data-title="3. Driving side">
-          <h2>3. Which side of the road?</h2>
-          <p class="why">Most of the world drives on the right. Learn the left-driving countries and you can rule out huge areas in one second.</p>
-          <div class="grid" id="leftGrid"></div>
-          <p><b>How to tell:</b> look at which side parked cars face, which side road signs are on, and where the road's centre line is compared to the camera car. In left-driving countries the steering wheel of cars is on the right.</p>
-          <label class="tv-check learned"><input type="checkbox" data-learn="driving"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="roads" data-title="4. Roads, lines and signs">
-          <h2>4. Roads, lines and signs</h2>
-          <p class="why">Road markings and signs follow national rules, so they're very reliable.</p>
-          <ul>
-            <li><b>Yellow centre lines</b> are normal in the USA, Canada, Mexico and most of South America. In Europe they're rare: Norway and Finland are the well-known exceptions, so a yellow centre line in a Nordic-looking place points to one of those two.</li>
-            <li><b>White centre lines</b> are the standard in almost all of Europe, Russia, Africa, Asia and Oceania.</li>
-            <li><b>Yellow edge lines</b> on the side of the road are common in South Africa and nearby countries.</li>
-            <li><b>Warning signs:</b> in Europe (and much of Africa) they're red-bordered triangles. Yellow diamonds are used in the Americas, Australia, New Zealand and much of East and Southeast Asia (Japan, Malaysia, Thailand, Indonesia…).</li>
-            <li><b>Stop signs</b> say STOP in most countries, but watch for local versions: PARE (Brazil and much of South America), ALTO (Mexico and Central America), ARRÊT (Quebec), СТОП (Bulgaria), 止まれ (Japan) and 정지 (South Korea).</li>
-            <li><b>Bollards and poles</b> (the little posts on the roadside) have a different design in almost every European country. They're worth learning once you know the basics; the community sites <i>Plonk It</i> and <i>GeoHints</i> have pictures of each one.</li>
-          </ul>
-          <label class="tv-check learned"><input type="checkbox" data-learn="roads"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="plates" data-title="5. Licence plates">
-          <h2>5. Licence plates</h2>
-          <p class="why">Even a blurred plate shows its colour and shape – and colour is often enough.</p>
-          <h3>Yellow plates</h3>
-          <ul>
-            <li><b>Yellow front and back:</b> the Netherlands, Luxembourg, Israel and <b>Colombia</b> (Colombia's are short, American-size rectangles; the Dutch and Luxembourg ones are long EU plates).</li>
-            <li><b>White front, yellow back:</b> United Kingdom, Cyprus, Hong Kong, Kenya and Botswana. Look at the back of a car before you decide.</li>
-            <li><b>Yellow means commercial</b> in India (white = private) and for taxis in many countries, so one yellow car isn't proof.</li>
-          </ul>
-          <h3>Black plates</h3>
-          <ul><li><b>Black with white letters:</b> Malaysia, Indonesia (many newer ones are white), Macau, and many cars in Singapore. Vietnam's private plates are white.</li></ul>
-          <h3>Plate details in Europe</h3>
-          <ul>
-            <li><b>Blue strip on the left:</b> an EU country (Turkey and Ukraine have a similar strip with “TR” or their flag).</li>
-            <li><b>Blue strips on both ends:</b> Italy and France (France's right strip shows a region logo and department number).</li>
-            <li><b>Yellow strip on the right:</b> Portugal (on most plates before 2020).</li>
-            <li><b>Red letters on white:</b> Belgium. <b>White with a thin red border:</b> Denmark.</li>
-            <li><b>Red-white-red bands top and bottom:</b> Austria. <b>A small coat of arms on the right:</b> Switzerland (a canton badge) and Russia (flag in the corner, region number on the right).</li>
-          </ul>
-          <h3>Rest of the world</h3>
-          <ul>
-            <li><b>Mercosur plates</b> (white with a blue band on top): Brazil, Argentina, Uruguay and Paraguay. Older Brazilian plates are grey; older Argentine ones black.</li>
-            <li><b>Peru:</b> white with a blue band saying “PERÚ”. <b>Chile:</b> plain white with black letters.</li>
-            <li><b>USA, Canada, Mexico, Australia:</b> colours change by state or province – the short plate shape says “North America or Oceania”, not the exact place. <b>South Africa</b> also varies by province, but its plates are long like European ones.</li>
-            <li><b>Japan:</b> small white plates; yellow plates are tiny “kei” cars, green are commercial.</li>
-          </ul>
-          <label class="tv-check learned"><input type="checkbox" data-learn="plates"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="numbers" data-title="6. Phone codes and domains">
-          <h2>6. Phone codes and website endings</h2>
-          <p class="why">Shop signs, vans and billboards often show a phone number or website. These give you the exact country.</p>
-          <div class="tv-table-wrap"><table class="tv-table tbl"><thead><tr><th>Code</th><th>Country</th><th>Website</th></tr></thead><tbody id="codeTable"></tbody></table></div>
-          <p class="note">Tip: phone numbers on signs are often written without the country code. The length and grouping of local numbers is a clue too, but the website ending is usually easier.</p>
-          <label class="tv-check learned"><input type="checkbox" data-learn="numbers"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="nature" data-title="7. Sun, soil and plants">
-          <h2>7. Sun, soil and plants</h2>
-          <p class="why">When there's no text, the landscape still talks. Learn to read the big picture first, then the plants.</p>
-          <ul>
-            <li><b>The sun:</b> outside the tropics the midday sun is in the <b>south</b> in the northern hemisphere and the <b>north</b> in the southern hemisphere. Near the equator it's high and shadows are short.</li>
-            <li><b>Soil colour:</b> deep <b>red soil</b> – Brazil, much of Africa (Kenya, Uganda, Madagascar), parts of Australia and Southeast Asia. <b>Black volcanic soil</b> – Iceland, Guatemala, Indonesia's volcano islands.</li>
-          </ul>
-          <h3>Landscapes</h3>
-          <div class="tv-table-wrap"><table class="tv-table tbl land"><thead><tr><th>You see…</th><th>Think…</th></tr></thead><tbody>
-            <tr><td>Birch and pine forests, lakes, red wooden houses</td><td>Sweden, Finland, Norway, the Baltics, Russia</td></tr>
-            <tr><td>Dry hills, olive trees, tall thin cypresses</td><td>Mediterranean: Spain, Portugal, Italy, Greece, Croatia, Albania, Turkey</td></tr>
-            <tr><td>Tall eucalyptus with peeling bark</td><td>Australia – but also planted all over Brazil, Uruguay, Portugal, Spain and South Africa</td></tr>
-            <tr><td>Rice paddies and very green hills</td><td>Southeast Asia (Thailand, Indonesia, Philippines, Vietnam), Bangladesh, Sri Lanka</td></tr>
-            <tr><td>Endless rows of oil palms</td><td>Malaysia and Indonesia (also Colombia, Ecuador, Thailand)</td></tr>
-            <tr><td>Neat tea bushes on steep slopes</td><td>Sri Lanka, India (Kerala, Darjeeling), Kenya, Rwanda</td></tr>
-            <tr><td>Baobab trees</td><td>Senegal, Madagascar, southern Africa (Botswana, South Africa's far north)</td></tr>
-            <tr><td>Tall cactus and agave</td><td>Mexico and the US southwest; prickly pear also in Chile, the Mediterranean and South Africa</td></tr>
-            <tr><td>Treeless, grassy steppe with gers or herds</td><td>Mongolia, Kyrgyzstan, Patagonia (Argentina, Chile)</td></tr>
-            <tr><td>Moss, lava fields, no trees at all</td><td>Iceland (also Faroe Islands and Greenland)</td></tr>
-            <tr><td>High, dry plateau over 3,500 m, little grass</td><td>Bolivia and southern Peru (the Altiplano)</td></tr>
-            <tr><td>Flat farmland to the horizon</td><td>US Midwest, Canadian prairies, Argentina's Pampas, Ukraine, Russia</td></tr>
-          </tbody></table></div>
-          <p class="note">Plants are best combined with one more clue: a palm tree alone can be anywhere from Spain to Florida.</p>
-          <label class="tv-check learned"><input type="checkbox" data-learn="nature"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="meta" data-title="7b. Country-by-country meta">
-          <h2>7b. Country-by-country meta</h2>
-          <p class="why">The small, learnable clues for each country: road lines, plates, language quirks and the overall “look”. Type to filter.</p>
-          <div class="tv-row" style="flex-wrap:wrap;gap:8px;margin-bottom:10px"><input class="tv-input" id="metaQ" placeholder="Search a country or a clue (e.g. yellow, Cyrillic, left)" style="flex:1;min-width:220px" aria-label="Filter countries"><select class="tv-select" id="metaR" aria-label="Region"><option value="">All regions</option><option>Europe</option><option>Americas</option><option>Asia</option><option>Africa</option><option>Oceania</option></select></div>
-          <div id="metaList" class="metalist"></div>
-          <label class="tv-check learned"><input type="checkbox" data-learn="meta"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="alike" data-title="7c. Look-alike countries">
-          <h2>7c. Look-alike countries</h2>
-          <p class="why">Most lost points come from mixing up neighbours that look the same. These are the classic pairs and how to tell them apart.</p>
-          <div id="alikeList"></div>
-          <label class="tv-check learned"><input type="checkbox" data-learn="alike"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="coverage" data-title="7d. Where is there coverage?">
-          <h2>7d. Where is there Street View at all?</h2>
-          <p class="why">GeoGuessr's official maps only use places Google has driven. If a country isn't on this list, don't guess it – however much the landscape fits. (Huge countries like China, Egypt, Saudi Arabia and most of Central Africa have no car coverage.)</p>
-          <div id="covList"></div>
-          <p class="note">Based on the official-coverage list on geohints.com. Google keeps adding countries – in mid-2025 it confirmed coverage in Kuwait and Georgia – so new countries can appear. Parts of Germany and Austria still show old, blurry coverage from 2008–2010, though Google has re-driven parts of Germany since 2023.</p>
-          <label class="tv-check learned"><input type="checkbox" data-learn="coverage"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="map" data-title="8. Placing the pin">
-          <h2>8. Placing the pin</h2>
-          <p class="why">Points depend on distance, so a good pin matters as much as the right country.</p>
-          <ul>
-            <li><b>Unsure between two regions?</b> Pin between them, towards the more likely one.</li>
-            <li><b>Big countries</b> (USA, Russia, Brazil, Canada, Australia): think about climate and landscape to pick a region before guessing the middle.</li>
-            <li><b>Where do people live?</b> Coverage follows roads and towns. In Australia, Canada and Russia most people live in a narrow band, so pin there.</li>
-            <li><b>Read signs pointing to towns</b> with distances, then find those towns on the map.</li>
-            <li><b>Use the coastline:</b> if you see the sea, you can pin right on the coast of your chosen region.</li>
-          </ul>
-          <label class="tv-check learned"><input type="checkbox" data-learn="map"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="plan" data-title="9. A practice plan">
-          <h2>9. A practice plan that works</h2>
-          <p class="why">Fifteen focused minutes a day beats a three-hour binge once a week.</p>
-          <ol>
-            <li><b>Daily warm-up (5 min):</b> the drills below, or your GeoGuessr decks in TropCards.</li>
-            <li><b>One region per week.</b> For example: Week 1 Scandinavia, Week 2 Eastern Europe, Week 3 South America. Learn its scripts, plates, lines and landscapes, then play maps of just that region.</li>
-            <li><b>Review your mistakes.</b> After a game, look at the rounds you got wrong: what clue did you miss? Write it in a TropCards card.</li>
-            <li><b>Play country streaks</b> to sharpen country guessing without worrying about the exact pin.</li>
-            <li><b>Then add a time limit</b> once you're accurate, to train fast recognition.</li>
-          </ol>
-          <label class="tv-check learned"><input type="checkbox" data-learn="plan"> I've learned this</label>
-        </section>
-
-        <section class="tv-card tv-card--pad lesson" id="drills" data-title="10. Drills">
-          <h2>10. Drills</h2>
-          <p class="why">Quick-fire practice. Your best streak is saved.</p>
-          <div class="tv-segmented" id="drillPick" style="margin-bottom:6px"><button type="button" data-d="letters">Letters → country</button><button type="button" data-d="side">Left or right?</button><button type="button" data-d="codes">Phone code → country</button><button type="button" data-d="streets">Street word → country</button><button type="button" data-d="plates">Plate → country</button><button type="button" data-d="meta">Clue → country</button><button type="button" data-d="alike">Look-alikes</button><button type="button" data-d="cov">Coverage or not?</button><button type="button" data-d="mixed">🎲 Mixed</button></div>
-          <div class="quiz" id="quiz"></div>
-          <div class="tv-row" style="justify-content:center;flex-wrap:wrap">
-            <button class="tv-btn tv-btn--sm" type="button" data-deck="letters">Add “letters & scripts” deck to TropCards</button>
-            <button class="tv-btn tv-btn--sm" type="button" data-deck="codes">Add “phone codes & domains” deck</button>
-            <button class="tv-btn tv-btn--sm" type="button" data-deck="side">Add “drive on the left” deck</button>
-          </div>
-          <label class="tv-check learned"><input type="checkbox" data-learn="drills"> I've done the drills</label>
-        </section>
-      </div>
-    </div>
-===SCRIPT===
   const SCRIPTS = [["Ελληνικά · οδός", "Greek: Greece, Cyprus"], ["רחוב", "Hebrew: Israel"], ["شارع", "Arabic: Middle East, North Africa"], ["ถนน", "Thai: Thailand (loops on the letters)"], ["ផ្លូវ", "Khmer: Cambodia"], ["ຖະໜົນ", "Lao: Laos (rounder than Thai)"], ["길 · 도로", "Hangul: South Korea (circles and lines)"], ["ひらがな · 道路", "Japanese: kana mixed with kanji"], ["道路 · 街", "Traditional Chinese characters, no kana: Taiwan, Hong Kong, Macau"], ["मार्ग", "Devanagari (line on top): India, Nepal"], ["সড়ক", "Bengali: Bangladesh, eastern India"], ["මාර්ගය", "Sinhala (very round): Sri Lanka"], ["சாலை", "Tamil: southern India, Sri Lanka"], ["ქუჩა", "Georgian: Georgia"], ["Улица", "Cyrillic: see below"]];
   const CYR = [["і ї є ґ", "Ukrainian (no ы, э)"], ["ы э ъ", "Russian"], ["ъ used a lot, no ы or э", "Bulgarian"], ["ј љ њ ћ ђ", "Serbian"], ["ѓ ќ ѕ ј", "North Macedonian"], ["ә ғ қ ң ө ұ", "Kazakh"], ["ң ө ү (no ә)", "Kyrgyz"], ["ө ү with long words", "Mongolian"]];
   const LAT = [["ł ą ę ś ź ż", "Polish"], ["ř ů ě", "Czech"], ["ľ ĺ ŕ ô", "Slovak"], ["ő ű", "Hungarian"], ["ș ț ă", "Romanian"], ["ğ ş ı İ", "Turkish"], ["ð þ", "Icelandic (ð also Faroese)"], ["æ ø å", "Danish or Norwegian"], ["å ä ö (no æ ø)", "Swedish or Finnish"], ["õ ä ö ü", "Estonian"], ["ā ē ī ķ ļ ņ ģ", "Latvian"], ["ė į ų ū", "Lithuanian"], ["ß · straße", "German"], ["ñ", "Spanish"], ["ã õ ç", "Portuguese (Portugal, Brazil)"], ["ë ç", "Albanian"], ["ħ ċ ġ ż", "Maltese"], ["đ ư ơ ạ ế", "Vietnamese (stacked accents)"], ["č ć đ š ž", "Croatian, Bosnian, Serbian (Latin)"], ["č š ž (no ć, đ)", "Slovenian"], ["ij · straat", "Dutch"], ["ŵ ŷ · ll · dd", "Welsh"]];
@@ -367,7 +148,7 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
     const k = e.target.dataset.learn;
     if (!k) return;
     state.learned[k] = e.target.checked; save(); renderToc();
-    if (e.target.checked) TV.log("tropgeo", "Learned", document.getElementById(k).dataset.title.replace(/^\d+\.\s*/, ""));
+    if (e.target.checked) TV.log("tropmeta", "Learned", document.getElementById(k).dataset.title.replace(/^\d+\.\s*/, ""));
   });
 
   /* drills */
@@ -443,3 +224,4 @@ Get better at GeoGuessr | From “somewhere in Europe” | to the right country.
   });
   window.TropGeo = { CODES, LEFT };
   renderToc(); renderQ();
+})();

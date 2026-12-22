@@ -22,7 +22,7 @@
     "tropgym.v1": "tropgym", "tropbudget.v1": "tropbudget", "tropnotes.v1": "tropnotes", "tropshop.v1": "tropshop", "tropcards.v1": "tropcards",
     "tropchef.v1": "tropchef", "tropsave.v1": "tropsave", "tropsplit.v1": "tropsplit", "troppack.v1": "troppack", "trally.v1": "trally",
     "tropzone.v1": "tropzone", "tropunits.v1": "tropunits", "troptype.v1": "troptype", "troptrivia.v1": "troptrivia", "tropsudoku.v1": "tropsudoku", "tropdaily.v1": "tropdaily",
-    "troppick.v1": "troppick", "tropmusic.v1": "tropmusic", "tropgeo.v1": "tropgeo", "tropchess.v1": "tropchess", "tropbench.v1": "tropbench",
+    "troppick.v1": "troppick", "tropmusic.v1": "tropmusic", "tropmeta.v1": "tropmeta", "tropgeo.v1": "tropmeta", "tropchess.v1": "tropmeta", "tropbench.v1": "tropbench",
     "tropcss.v1": "tropcss", "px-em-rem-settings": "tralue", "tropcode:local": "tropcode",
     "tropmandarin.v1": "tropyglot", "tropjapanese.v1": "tropyglot", "tropkorean.v1": "tropyglot", "tropkana.v1": "tropyglot", "troptones.v1": "tropyglot", "tg.data.guest": "tropyglot",
     "tropverse.profile": "", "tropverse.favs": "", "tropverse.xp": "", "tropverse.battles": "", "tropverse.collections": "", "tropverse.chatseen": ""
