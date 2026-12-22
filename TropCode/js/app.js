@@ -320,13 +320,15 @@ function parseHash() {
   const h = (location.hash || "#home").slice(1);
   const p = h.match(/^(js)-path(?:\/([a-z0-9]+))?$/);
   if (p) return { lang: p[1], game: "path", sub: p[2] || "" };
+  const d = h.match(/^(js)-practice\/([a-z0-9]+)$/);
+  if (d) return { lang: d[1], game: "practice", sub: d[2] };
   const m = h.match(/^(py|js|java|cs|cpp|html|css)(?:-(oracle|bugs|blanks|order|match|lightning|lab|learn))?$/);
   if (m) return { lang: m[1], game: m[2] || "" };
   return { page: h };
 }
 function route() {
   const r = parseHash();
-  keyHandler = null; stopLightning(); stopMatch();
+  keyHandler = null; drill = null; stopLightning(); stopMatch();
   if (window.TropLogo) TropLogo.unmount();
   if (window.TropPath && window.TropPath.stop) window.TropPath.stop();
   $$("#nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + (r.page || "")));
@@ -342,6 +344,7 @@ function route() {
     else if (g === "lab") viewLab(r.lang);
     else if (g === "learn") viewLearn(r.lang);
     else if (g === "path") viewPathPage(r.lang, r.sub);
+    else if (g === "practice") viewPractice(r.lang, r.sub, 0);
   } else {
     ctx = { daily: false };
     ({ daily: viewDaily, friends: viewFriends, badges: viewBadges, profile: viewProfile, help: viewHelp }[r.page] || viewHome)();
@@ -440,6 +443,7 @@ function diffSeg() { return `<div class="seg" role="group" aria-label="Difficult
 function bindSeg(after) { $$(".seg [data-lv]").forEach(b => b.onclick = () => { S.pref = +b.dataset.lv; save(); for (const k in cur) delete cur[k]; after ? after() : route(); }); }
 
 /* ---------- puzzle games ---------- */
+let drill = null; // practising one lesson: { next(), last }
 const pool = (lang, kind) => items(lang, kind).filter(x => !S.pref || x.lvl === S.pref);
 function nextItem(lang, kind, after) {
   const p = pool(lang, kind); if (!p.length) return null;
@@ -464,20 +468,39 @@ function viewPuzzle(lang, kind) {
   $$("[data-jump]").forEach(b => b.onclick = () => { cur[key] = items(lang, kind).find(x => x.id === b.dataset.jump); viewPuzzle(lang, kind); });
   ({ oracle: playOracle, bugs: playBug, blanks: playBlank, order: playOrder })[kind](lang, item, $("#gcard"));
 }
+/* The eight exercises that belong to one path lesson, one after another. */
+function viewPractice(lang, lesson, at) {
+  const set = (window.TropPractice && TropPractice.lessons[lesson]) || [];
+  if (!set.length) { location.hash = "#" + lang + "-path"; return; }
+  if (at == null || at < 0) at = 0;
+  const found = set.map(e => ({ kind: e.kind, item: items(lang, e.kind).find(x => x.id === e.id) }));
+  const { kind, item } = found[at], last = at === found.length - 1, back = `#${lang}-path/${lesson}`;
+  keyHandler = null;
+  drill = { last, back, next: () => last ? (location.hash = back) : viewPractice(lang, lesson, at + 1) };
+  app.innerHTML = `<section class="band"><div class="wrap game">
+    <div class="gtop"><a href="${back}" class="btn sm ghost">← Lesson</a><span class="status">${found.filter(f => S.s[f.item.id]).length}/${found.length} solved</span></div>
+    <div class="gtop"><h1>${GAMES[kind].name} <span style="color:var(--mute);font-weight:600;font-size:.6em">${esc(item.topic)}</span></h1><span class="combo" id="combo">${combo >= 2 ? "Combo ×" + combo : ""}</span></div>
+    <div class="card" id="gcard"></div>
+    <div class="dots" style="margin-top:14px">${found.map((f, i) => `<button class="dot ${S.s[f.item.id] === 1 ? "s" : S.s[f.item.id] ? "h" : ""} ${i === at ? "cur" : ""}" data-at="${i}" aria-label="Exercise ${i + 1}">${i + 1}</button>`).join("")}</div>
+  </div></section>`;
+  $$("[data-at]").forEach(b => b.onclick = () => viewPractice(lang, lesson, +b.dataset.at));
+  ({ oracle: playOracle, bugs: playBug, blanks: playBlank, order: playOrder })[kind](lang, item, $("#gcard"));
+  window.scrollTo(0, 0);
+}
 function head(lang, kind, item) {
   return `<div class="qhead"><span class="pill l${item.lvl}">${LVL[item.lvl]}</span>${item.topic ? `<span>${esc(item.topic)}</span>` : ""}<span>· #${items(lang, kind).indexOf(item) + 1} of ${items(lang, kind).length}</span>${item.ctx ? `<span class="ctx">${esc(item.ctx)}</span>` : ""}${S.s[item.id] ? '<span class="pass">✓ solved</span>' : ""}</div>`;
 }
 const revealBlock = html => `<div class="reveal"><button class="btn sm ghost" data-reveal>Reveal answer</button><div class="ans hidden">${html}</div></div>`;
-const nextBtns = () => ctx.daily ? '<a class="btn pri" href="#daily">Back to Daily Trio</a>' : '<button class="btn pri" data-next>Next puzzle →</button>';
+const nextBtns = () => drill ? `<button class="btn pri" data-next>${drill.last ? "Back to the lesson" : "Next →"}</button>` : ctx.daily ? '<a class="btn pri" href="#daily">Back to Daily Trio</a>' : '<button class="btn pri" data-next>Next puzzle →</button>';
 function wireCommon(card, lang, kind, item, st) {
   card.querySelector("[data-reveal]").onclick = e => {
     card.querySelector(".ans").classList.remove("hidden"); e.target.remove();
     if (!st.done && !S.r[item.id]) { S.r[item.id] = 1; S.reveals++; checkAch(); save(); }
     st.revealed = true;
   };
-  card.addEventListener("click", e => { if (e.target.closest("[data-next]")) { cur[lang + kind] = nextItem(lang, kind, item); viewPuzzle(lang, kind); } });
+  card.addEventListener("click", e => { if (e.target.closest("[data-next]")) { if (drill) return drill.next(); cur[lang + kind] = nextItem(lang, kind, item); viewPuzzle(lang, kind); } });
   const sk = card.querySelector("[data-skip]");
-  if (sk) sk.onclick = () => { combo = 0; const p = pool(lang, kind); cur[lang + kind] = p[(p.indexOf(item) + 1) % p.length]; viewPuzzle(lang, kind); };
+  if (sk) sk.onclick = () => { combo = 0; if (drill) return drill.next(); const p = pool(lang, kind); cur[lang + kind] = p[(p.indexOf(item) + 1) % p.length]; viewPuzzle(lang, kind); };
 }
 const qualityOf = st => st.revealed || S.r[st.id] ? .25 : (st.hint || st.misses) ? .5 : 1;
 function finish(card, kind, item, st, ok, msg, el) {
@@ -582,7 +605,7 @@ function playOrder(lang, item, card) {
   card.innerHTML = head(lang, "order", item) + `<div class="q">${esc(item.title)}</div><div class="goal"><b>Goal:</b> ${esc(item.goal)}</div>
     <div class="order"><div class="olist" id="oAns"><span class="lab">Your program (click a line to send it back)</span></div><div class="olist" id="oPool"><span class="lab">Shuffled lines (click to add)</span></div></div>
     <div class="actions"><button class="btn sm pri" data-check>Check</button><button class="btn sm" data-hint>Hint: place one line</button><button class="btn sm ghost" data-reset>Reset</button><button class="btn sm ghost" data-skip>Skip</button><span class="sp"></span><span class="after"></span></div>
-    <div class="fb hidden"></div>` + revealBlock(`<b>Correct order:</b><pre>${esc(lines.join("\n"))}</pre>`);
+    <div class="fb hidden"></div>` + revealBlock(`<b>Correct order:</b><pre>${esc(lines.join("\n"))}</pre>${item.why ? `<p style="margin:8px 0 0">${esc(item.why)}</p>` : ""}`);
   const draw = () => {
     $("#oAns", card).innerHTML = '<span class="lab">Your program (click a line to send it back)</span>' + answer.map((v, i) => `<button class="oline" data-a="${i}">${hlCode(lines[v], lang) || " "}</button>`).join("");
     $("#oPool", card).innerHTML = '<span class="lab">Shuffled lines (click to add)</span>' + poolIdx.map((v, i) => `<button class="oline" data-p="${i}">${hlCode(lines[v], lang) || " "}</button>`).join("");
@@ -594,12 +617,12 @@ function playOrder(lang, item, card) {
     if (st.done) return;
     if (poolIdx.length) { toast("Not finished", "Place every line first."); return; }
     const bad = answer.findIndex((v, i) => lines[v] !== lines[i]);
-    if (bad < 0) { $$("[data-a]", card).forEach(b => { b.classList.add("good"); b.disabled = true; }); finish(card, "order", item, st, true, "Every line is in the right place.", card.querySelector("[data-check]")); }
+    if (bad < 0) { $$("[data-a]", card).forEach(b => { b.classList.add("good"); b.disabled = true; }); finish(card, "order", item, st, true, item.why ? esc(item.why) : "Every line is in the right place.", card.querySelector("[data-check]")); }
     else {
       st.misses = (st.misses || 0) + 1; miss();
       const el = $$("[data-a]", card)[bad]; el.classList.add("bad", "shake");
       const fb = card.querySelector(".fb"); fb.className = "fb bad"; fb.innerHTML = `<b>Line ${bad + 1} is out of place.</b>Everything above it is correct. Think about what each line needs to exist before it runs.`;
-      if (st.misses >= 4) { answer = lines.map((_, i) => i); poolIdx = []; draw(); finish(card, "order", item, st, false, "Here's the correct order."); }
+      if (st.misses >= 4) { answer = lines.map((_, i) => i); poolIdx = []; draw(); finish(card, "order", item, st, false, "Here's the correct order. " + esc(item.why || "")); }
     }
   };
   card.querySelector("[data-check]").onclick = check;

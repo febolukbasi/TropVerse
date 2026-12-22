@@ -314,6 +314,13 @@ function viewPath(lang, app) {
   </div></section>`;
 }
 
+/* link to the lesson's eight exercises */
+function practice(lang, lesson) {
+  const set = window.TropPractice && window.TropPractice.lessons[lesson];
+  if (!set) return "";
+  const solved = set.filter(e => S().s[e.id]).length;
+  return `<p style="margin-top:14px"><a class="btn" href="#${lang}-practice/${lesson}">Practise in the games · ${solved}/${set.length}</a></p>`;
+}
 function viewLesson(lang, app, u, i) {
   const l = u.lessons[i], id = lessonId(lang, u, i);
   const next = i + 1 < u.lessons.length ? { page: `u${u.n}l${i + 2}`, label: "Next lesson" } : u.project ? { page: "p" + u.n, label: "Build the project: " + u.project.title } : { page: "", label: "Back to the path" };
@@ -332,6 +339,7 @@ function viewLesson(lang, app, u, i) {
       <div class="preview tp-view hidden" id="tpView"></div><div class="console hidden" id="tpOut"></div>
       <div id="tpRes" aria-live="polite"></div>
       <div class="reveal"><button class="btn sm ghost" id="tpSol">Show one solution</button><pre class="code hidden" id="tpSolText">${A.hlCode(l.sol, lang)}</pre></div>
+      ${practice(lang, `u${u.n}l${i + 1}`)}
       <div class="actions"><a class="btn" id="tpNext" href="${href(lang, next.page)}">${esc(next.label)} →</a></div>
     </div></div></section>`;
   const box = app.querySelector("#tpTask"), q = s => app.querySelector(s);
