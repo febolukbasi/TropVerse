@@ -1,5 +1,7 @@
 [hidden] { display: none !important; }
 /* ---- home ---- */
+#daily { margin-bottom: 18px; }
+#daily .g-h { margin-top: 0; }
 .g-hero { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; margin-bottom: 16px; background: linear-gradient(135deg, var(--tv-accent-soft), var(--tv-surface) 70%); }
 .g-hero h2 { margin: 0; font-size: 24px; }
 .g-hero p { margin: 4px 0 0; color: var(--tv-text-2); }

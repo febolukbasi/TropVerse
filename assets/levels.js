@@ -46,9 +46,9 @@
     ["battle10", "Undefeated spirit", "Win 10 friend battles", "tropbench", 10, battlesWon],
     ["bench8", "Full check-up", "Try every TropBench test", "tropbench", 8, () => count(get("tropbench.v1").scores, (a) => len(a) > 0)],
     ["bench200", "Lightning", "Average under 220 ms in Reaction time", "tropbench", 1, () => (Array.isArray(obj(get("tropbench.v1").scores).react) && get("tropbench.v1").scores.react.some((s) => s && s.v > 0 && s.v < 220) ? 1 : 0)],
-    ["trivia100", "Know-it-all", "100 right answers in TropTrivia", "troptrivia", 100, () => sum(get("troptrivia.v1").stats, (s) => s && s[0])],
-    ["trivia10", "Perfect ten", "10 out of 10 in a Classic quiz", "troptrivia", 10, () => +obj(get("troptrivia.v1").best).classic || 0],
-    ["sudoku10", "Number cruncher", "Solve 10 sudokus", "tropsudoku", 10, () => sum(get("tropsudoku.v1").bests, (b) => b && b.n)],
+    ["trivia100", "Know-it-all", "100 right answers in Trivia", "tropgames", 100, () => sum(get("troptrivia.v1").stats, (s) => s && s[0])],
+    ["trivia10", "Perfect ten", "10 out of 10 in a Classic quiz", "tropgames", 10, () => +obj(get("troptrivia.v1").best).classic || 0],
+    ["sudoku10", "Number cruncher", "Solve 10 sudokus", "tropgames", 10, () => sum(get("tropsudoku.v1").bests, (b) => b && b.n)],
     ["type60", "Fast fingers", "Type 60 words a minute", "troptype", 60, () => most((get("troptype.v1").hist || []).map((h) => obj(h).wpm || 0))],
     ["geo5", "Map reader", "Learn 5 GeoGuessr lessons in TropMeta", "tropmeta", 5, () => count(get("tropgeo.v1").learned, Boolean)],
     ["chess5", "Tactician", "Learn 5 chess lessons in TropMeta", "tropmeta", 5, () => count(get("tropchess.v1").learned, Boolean)],
@@ -59,10 +59,10 @@
     ["gym10", "Strong start", "Log 10 workouts", "tropgym", 10, () => len(get("tropgym.v1").workouts)],
     ["gym50", "Iron habit", "Log 50 workouts", "tropgym", 50, () => len(get("tropgym.v1").workouts)],
     ["save1", "Goal reached", "Fill a savings goal in TropSave", "tropsave", 1, () => (get("tropsave.v1").goals || []).filter((g) => g && g.target > 0 && (g.log || []).reduce((a, l) => a + (+l.amount || 0), 0) >= g.target).length],
-    ["daily10", "Daily player", "Play TropDaily on 10 days", "tropdaily", 10, () => count(get("tropdaily.v1").days, (d) => count(d, (g) => g && typeof g.s === "number" && !g.late) > 0)],
-    ["boss1", "Boss slayer", "Beat the boss of the week in TropDaily", "tropdaily", 1, () => count(get("tropdaily.v1").boss, (b) => b && b.w === 1)],
-    ["boss5", "Giant killer", "Beat 5 weekly bosses", "tropdaily", 5, () => count(get("tropdaily.v1").boss, (b) => b && b.w === 1)],
-    ["bossp", "Untouchable", "Beat a weekly boss without losing a heart", "tropdaily", 1, () => count(get("tropdaily.v1").boss, (b) => b && b.p === 1)]
+    ["daily10", "Daily player", "Play the daily challenges on 10 days", "tropgames", 10, () => count(get("tropdaily.v1").days, (d) => count(d, (g) => g && typeof g.s === "number" && !g.late) > 0)],
+    ["boss1", "Boss slayer", "Beat the boss of the week", "tropgames", 1, () => count(get("tropdaily.v1").boss, (b) => b && b.w === 1)],
+    ["boss5", "Giant killer", "Beat 5 weekly bosses", "tropgames", 5, () => count(get("tropdaily.v1").boss, (b) => b && b.w === 1)],
+    ["bossp", "Untouchable", "Beat a weekly boss without losing a heart", "tropgames", 1, () => count(get("tropdaily.v1").boss, (b) => b && b.p === 1)]
   ].filter((b) => TV.find(b[3]));
   const at = (b, x) => { try { return +b[5](x) || 0; } catch (e) { return 0; } };
 

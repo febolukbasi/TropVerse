@@ -62,11 +62,11 @@
     tropfit: "clothes outfits wardrobe closet fashion", 
     tropchef: "recipe cooking kitchen grams cups oven shopping",  tropnotes: "notes markdown notebook write ideas checklist",  tropbudget: "budget expenses spending money income monthly categories", 
     troptype: "typing speed test wpm keyboard practice",
-    tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropdaily: "daily challenge games wordle connections globle geography map word puzzle streak timeline ladder queens countdown", tropsudoku: "sudoku puzzle numbers logic game", troptrivia: "trivia quiz general knowledge questions pub quiz daily", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
+    tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
     tropmeta: "geoguessr geography countries maps flags chess schaak tactics openings endgame puzzles guide strategy meta tips",  
     tropgym: "gym workout program schema plan split diet food meal plan calories macros protein bulk cut lose weight muscle log lifting fitness strength sets reps personal record",  tropshop: "shopping grocery boodschappen list supermarket aisle",  tropdev: "json regex base64 uuid hash timestamp jwt developer code",
     tropunits: "convert units metric imperial length weight temperature", troppass: "password generator passphrase strong security pin",
-    tropgames: "games party mr white undercover imposter drawing guessing reaction duel hot potato categories two player friends type race map quiz flags capitals four in a row battleship dots and boxes",
+    tropgames: "sudoku trivia quiz daily challenge boss of the week wordle connections streak puzzle games party mr white undercover imposter drawing guessing reaction duel hot potato categories two player friends type race map quiz flags capitals four in a row battleship dots and boxes",
     troppick: "random wheel spin coin flip dice teams picker shuffle",
   };
   /* ---- favourites and collections ---- */
@@ -253,7 +253,7 @@
     const now = new Date(), todayKey = dk(now), wd = (now.getDay() + 6) % 7, ym = todayKey.slice(0, 7);
     const eod = new Date(now); eod.setHours(23, 59, 59, 999);
     const tiles = [];
-    const tile = (id, big, small, extra) => { const s = TV.find(id); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${TV.glyph(s)}</span>${esc(s.name)}</span><b>${big}</b><small>${small}</small></a>`); };
+    const tile = (id, big, small, extra) => { const s = TV.find(id), name = { tropdaily: "Daily", tropsudoku: "Sudoku" }[id] || (s && s.name); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${TV.glyph(s)}</span>${esc(name)}</span><b>${big}</b><small>${small}</small></a>`); };
     const esc2 = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     // flashcards due
     const cards = J("tropcards.v1");

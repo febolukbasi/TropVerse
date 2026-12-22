@@ -199,7 +199,7 @@ json.dump(manifest, open("manifest.webmanifest", "w"), indent=1)
 
 # ---------- service worker ----------
 precache, h = [], hashlib.sha256()
-EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"], "tropmeta": ["TropGeo", "TropChess"]}  # tools shown inside another tool, or old addresses that forward
+EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"], "tropmeta": ["TropGeo", "TropChess"], "tropgames": ["TropSudoku", "TropTrivia", "TropDaily"]}  # tools shown inside another tool, or old addresses that forward
 for s in SITES:
     if s["id"] == "trophub":
         precache.append("index.html"); precache.append("share.html"); precache.append("add.html"); continue

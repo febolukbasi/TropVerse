@@ -101,7 +101,7 @@
     name: "Quick Trivia", min: 2, blurb: "Take turns, steal the ones they miss", icon: '<path d="M7.8 8.2a4.2 4.2 0 1 1 6.3 3.6c-1.3.8-2.1 1.7-2.1 3.2v.4"/><circle cx="12" cy="19.6" r="1.6" fill="currentColor" stroke="none"/>',
     how: "Everyone gets their own questions, with 20 seconds for each. Right is 2 points. Wrong, and the next player can steal it for 1.",
     async play(host, ctx) {
-      try { await TG.need("../TropTrivia/bank.js"); } catch (e) { host.innerHTML = box(`<h2>The questions couldn't load</h2><p>Check your connection and try again.</p><button class="tv-btn" type="button" data-r>Try again</button>`); on(host, "[data-r]", () => P.quiz.play(host, ctx)); return; }
+      try { await TG.need("trivia/bank.js"); } catch (e) { host.innerHTML = box(`<h2>The questions couldn't load</h2><p>Check your connection and try again.</p><button class="tv-btn" type="button" data-r>Try again</button>`); on(host, "[data-r]", () => P.quiz.play(host, ctx)); return; }
       if (!host.isConnected) return;
       const BANK = window.TROP_TRIVIA.trim().split("\n").map((l) => l.split("|")), pts = {}, all = ctx.players, per = ctx.short ? 1 : 3; all.forEach((n) => (pts[n] = 0));
       const qs = fresh("trivia", BANK.length, all.length * per); let i = 0;

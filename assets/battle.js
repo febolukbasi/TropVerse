@@ -1,7 +1,7 @@
 /* TropVerse friend battles. Everything a battle needs is in the link itself (after the #, so it never reaches a server):
-   which test, your score, your name and, for TropTrivia, which questions. No account needed.
+   which test, your score, your name and, for trivia, which questions. No account needed.
      you play -> "Challenge a friend" -> link -> the friend plays the same -> "Send the result" -> a link back
-   Used by TropBench and TropTrivia:
+   Used by TropBench, and by TropGames and its trivia:
      const B = TropBattle.setup({ game, describe, valid, box, play, again })
      B.offer(battle)          the "Challenge a friend" button (html)
      B.finish(score)          html for the result when a challenge was being played, or "" */

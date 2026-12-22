@@ -60,7 +60,7 @@
   const ROUNDS = 10, LIMIT = 15, X = /^([a-z]+):([a-z0-9]{4,8})$/;
   const okX = (x) => typeof x === "string" && X.test(x) && Object.hasOwn(AREAS, x.split(":")[0]);
   let TD = null;
-  const load = async () => { await TG.need("../TropDaily/geo.js"); await TG.need("../TropDaily/kit.js"); await TG.need("flags.js"); TD = window.TD; };
+  const load = async () => { await TG.need("daily/geo.js"); await TG.need("daily/kit.js"); await TG.need("flags.js"); TD = window.TD; };
   const questions = (kind, area, seed) => {
     const r = rng(kind + area + seed), regions = AREAS[area][1];
     const pool = TD.C.filter((c) => !regions || regions.includes(c.r)), askable = kind === "map" ? pool.filter((c) => c.s > (area === "oc" ? 400 : 5000)) : pool;

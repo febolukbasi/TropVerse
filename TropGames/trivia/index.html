@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trivia · TropGames · General knowledge quiz</title>
+  <!-- tv:head -->
+  <link rel="icon" href="../../assets/favicons/tropgames.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:title" content="TropGames · Trivia: General knowledge quiz">
+  <meta property="og:description" content="General knowledge trivia quiz: 200 offline questions in 10 categories, online question bank, timed, survival and daily modes, and stats per category.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://febolukbasi.github.io/TropVerse/assets/og/tropgames.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://febolukbasi.github.io/TropVerse/TropGames/trivia/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
+  <!-- /tv:head -->
+  <meta name="description" content="General knowledge trivia quiz: 200 offline questions in 10 categories, online question bank, timed, survival and daily modes, and stats per category.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .modes { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+    .mode { text-align: left; padding: 14px; border-radius: 16px; border: 1px solid var(--tv-line); background: var(--tv-surface); color: var(--tv-text); font: inherit; cursor: pointer; display: flex; flex-direction: column; gap: 4px; }
+    .mode:hover { border-color: var(--tv-accent); }
+    .mode b { font-size: 16px; }
+    .mode span { font-size: 13px; color: var(--tv-text-2); }
+    .mode .ic { font-size: 24px; }
+    .cats { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0; }
+    .qbox { max-width: 720px; margin: 0 auto; }
+    .qhead { display: flex; justify-content: space-between; align-items: center; gap: 10px; font: 600 14px var(--tv-mono); color: var(--tv-text-2); flex-wrap: wrap; }
+    .q { font-size: clamp(20px, 3.4vw, 26px); font-weight: 700; line-height: 1.3; margin: 16px 0 18px; }
+    .opts { display: grid; gap: 8px; }
+    .opt { text-align: left; padding: 14px 16px; border-radius: 14px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); font: 500 16px var(--tv-font); cursor: pointer; display: flex; gap: 12px; align-items: center; }
+    .opt:hover:not(:disabled) { border-color: var(--tv-accent); }
+    .opt kbd { font: 600 12px var(--tv-mono); color: var(--tv-text-3); border: 1px solid var(--tv-line-2); border-radius: 6px; padding: 1px 6px; }
+    .opt.right { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
+    .opt.wrong { background: var(--tv-danger-soft); border-color: var(--tv-danger); }
+    .opt:disabled { cursor: default; }
+    .clock { height: 6px; border-radius: 3px; background: var(--tv-raised); overflow: hidden; margin-top: 10px; }
+    .clock i { display: block; height: 100%; background: var(--tv-accent); transition: width .1s linear; }
+    .clock.low i { background: var(--tv-danger); }
+    .fb { min-height: 26px; margin-top: 12px; font-weight: 600; }
+    .end { text-align: center; }
+    .end h2 { font-size: 44px; margin: 4px 0; }
+    .review { text-align: left; display: grid; gap: 6px; margin-top: 16px; }
+    .review div { padding: 8px 12px; border-radius: 10px; background: var(--tv-raised); font-size: 14px; }
+    .catstats { display: grid; gap: 8px; }
+    .catstats .row { display: grid; grid-template-columns: minmax(0, 140px) minmax(0, 1fr) 60px; gap: 10px; align-items: center; font-size: 14px; }
+  </style>
+  <script src="../../assets/tropverse.js" data-site="tropgames"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <a class="tv-btn tv-btn--sm" href="../" style="margin-bottom:10px">← All games</a>
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.8 8.2a4.2 4.2 0 1 1 6.3 3.6c-1.3.8-2.1 1.7-2.1 3.2v.4"/><circle cx="12" cy="19.6" r="1.6" fill="currentColor" stroke="none"/></svg></span><span class="tv-eyebrow">TropGames · Trivia</span></div>
+      <h1 class="tv-h1">How much <span class="tv-accent">do you know?</span></h1>
+      <p class="tv-lead">A general knowledge quiz with 400+ built-in questions in 10 categories, plus thousands more online. Play 10 questions, beat the clock, or survive as long as you can; there's a new daily challenge every day.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div id="battle" hidden></div>
+    <div id="menu">
+      <div class="modes" id="modes"></div>
+      <div class="cats" id="cats"></div>
+      <label class="tv-check"><input type="checkbox" id="online"> Use thousands of extra questions from the free Open Trivia Database (needs internet, English only)</label>
+      <section class="tv-card tv-card--pad" style="margin-top:16px"><div class="tv-card__head" style="margin:0 0 10px"><h2>Your stats</h2><span class="tv-small" id="tot"></span></div><div class="catstats" id="catstats"></div></section>
+    </div>
+    <section class="tv-card tv-card--pad" id="play" hidden><div class="qbox" id="qbox"></div></section>
+  <script src="../../assets/battle.js"></script>
+  <script src="bank.js"></script>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

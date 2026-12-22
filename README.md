@@ -15,7 +15,7 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Design | TropPalette, TropValue, TropQR, TropCSS, TropDraw |
 | Files & text | TropFiles (images, file conversion and PDFs), TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
-| Play | **TropGames**, TropDaily, TropBench, TropSudoku, TropTrivia |
+| Play | **TropGames** (with daily challenges, Sudoku and Trivia), TropBench |
 
 On the home page you filter the grid by category, star ☆ favourites (they move to the
 front) and make your own collections with ＋.
@@ -105,13 +105,15 @@ Then open http://localhost:8000.
 ## What changed in this version
 
 **TropGames.** One place for games. Party Night mixes rounds with one scoreboard for 2 to 12
-players on one phone: Mr. White, Quick Trivia (questions from `TropTrivia/bank.js`), Draw and Guess,
+players on one phone: Mr. White, Quick Trivia (questions from `TropGames/trivia/bank.js`), Draw and Guess,
 Reaction Duel, Hot Potato, Categories and Imposter Draw. Each also plays on its own. Words are in
 `TropGames/words.js`; each game is one entry in `TropGames/party.js`.
 Type Race and the Map Quiz (countries, flags, capitals) are in `TropGames/explore.js` and have friend
 battles; the map and country list are TropDaily's.
 Four in a Row, Battleship and Dots and Boxes for two on one phone are in `TropGames/duo.js`.
-2048, Snake, Minesweeper and Pairs are in `TropGames/solo.js`; Sudoku, Trivia and Bench are linked.
+2048, Snake, Minesweeper and Pairs are in `TropGames/solo.js`. Sudoku, Trivia and the daily challenges
+now live in `TropGames/sudoku/`, `trivia/` and `daily/`; their old addresses forward and saved data
+keeps its keys.
 
 **December 2026, part 21: unlockable themes.** Levelling up unlocks colours, logo animations and frames
 for your profile picture: 27 in all, from level 2 to 45. Pick them with the Themes button on the level card
@@ -123,7 +125,7 @@ account. To add one: a line in `SKINS` in `assets/tropverse.js` (plus its drawin
 everyone: Warmer, Roadside, Outline, Pinpoint, Versus, Fiver, Quartets, Ladder, Rare Catch, Timeline,
 Ballpark, Lanterns, Make It and Eyeball. Three finished games a day keep the streak; the daily sudoku,
 trivia, chess puzzle (`TropChess/#daily`) and a drawing prompt count too. Past days stay playable.
-Everything is made from the date, on the device. The questions are in `TropDaily/data.js`, one per
+Everything is made from the date, on the device. The questions are in `TropGames/daily/data.js`, one per
 line, so adding more is easy (a changed list also changes which ones today gets). Countries, map
 shapes and word lists are built by `dev/tropdaily/build.cjs`.
 

@@ -199,7 +199,7 @@ window.TD_GAMES = (() => {
   });
 
   G.push({
-    id: "four", name: "Quartets", group: "Words", blurb: "Sort 16 words into four groups", more: ["troptrivia", "More questions in TropTrivia"],
+    id: "four", name: "Quartets", group: "Words", blurb: "Sort 16 words into four groups", more: ["troptrivia", "More questions in Trivia"],
     icon: '<rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/>',
     how: "Every group of four has something in common. Some words seem to fit in two places. Four mistakes and it's over.",
     make(day) { const g = deal(D.groups, 1, day, "four")[0]; return { g, w: shuffle(g.flatMap((x, i) => x.w.map((w) => [w, i])), rng("four" + day)) }; },
@@ -275,7 +275,7 @@ window.TD_GAMES = (() => {
   })();
   const SECS = 45, rarePts = (n, i) => Math.round(10 + (90 * i) / (n - 1)), depth = (s) => (s >= 85 ? "a real rarity" : s >= 60 ? "a good catch" : s >= 35 ? "fairly common" : "most people say that");
   G.push({
-    id: "rare", name: "Rare Catch", group: "Knowledge", blurb: "Give an answer nobody thinks of", more: ["troptrivia", "More questions in TropTrivia"],
+    id: "rare", name: "Rare Catch", group: "Knowledge", blurb: "Give an answer nobody thinks of", more: ["troptrivia", "More questions in Trivia"],
     icon: '<path d="M3 12c3-5 9-6 14-1l4-3v8l-4-3c-5 5-11 4-14-1z"/><circle cx="7.5" cy="11.3" r="1.1" fill="currentColor" stroke="none"/>',
     how: `Five questions with lots of right answers, ${SECS} seconds each. The less obvious yours is, the more it's worth. How rare an answer is, is our own estimate.`,
     make: (day) => ({ q: deal(asked, 5, day, "rare") }),
@@ -297,7 +297,7 @@ window.TD_GAMES = (() => {
   });
 
   G.push({
-    id: "time", name: "Timeline", group: "Knowledge", blurb: "Put history in order", more: ["troptrivia", "More questions in TropTrivia"],
+    id: "time", name: "Timeline", group: "Knowledge", blurb: "Put history in order", more: ["troptrivia", "More questions in Trivia"],
     icon: '<path d="M3 12h18"/><circle cx="7" cy="12" r="2.2" fill="currentColor"/><circle cx="16" cy="12" r="2.2" fill="currentColor"/><path d="M7 9V5"/><path d="M16 15v4"/>',
     how: "Place each event before, between or after the ones that are already there.",
     make: (day) => ({ e: deal(D.events, 8, day, "time") }),
@@ -341,7 +341,7 @@ window.TD_GAMES = (() => {
     const found = [], put = []; const go = (r, cols, regs) => { if (found.length >= max) return; if (r === N) return found.push(put.slice()); for (let c = 0; c < N; c++) { const i = r * N + c; if (cols & (1 << c) || regs & (1 << reg[i]) || (r && Math.abs(put[r - 1] - c) < 2)) continue; put[r] = c; go(r + 1, cols | (1 << c), regs | (1 << reg[i])); } }; go(0, 0, 0); return found;
   }
   G.push({
-    id: "lamp", name: "Lanterns", group: "Logic and senses", blurb: "One in every row, column and colour", more: ["tropsudoku", "More logic in TropSudoku"],
+    id: "lamp", name: "Lanterns", group: "Logic and senses", blurb: "One in every row, column and colour", more: ["tropsudoku", "More logic in Sudoku"],
     icon: '<path d="M9 3h6"/><path d="M12 3v3"/><path d="M8 6h8l1.5 5L16 18H8l-1.5-7z"/><path d="M9 21h6"/><path d="M12 10v4"/>',
     how: "Place seven lanterns: one in every row, every column and every colour. They may not touch, not even at the corners. Tap once for a dot, twice for a lantern. There's always exactly one solution.",
     make(day) {

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudoku · TropGames · Sudoku with hints</title>
+  <!-- tv:head -->
+  <link rel="icon" href="../../assets/favicons/tropgames.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta property="og:title" content="TropGames · Sudoku: Sudoku with hints">
+  <meta property="og:description" content="Free sudoku: unlimited puzzles with a unique solution, four difficulties, notes, undo, hints, error check, timer and best times.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://febolukbasi.github.io/TropVerse/assets/og/tropgames.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://febolukbasi.github.io/TropVerse/TropGames/sudoku/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
+  <!-- /tv:head -->
+  <meta name="description" content="Free sudoku: unlimited puzzles with a unique solution, four difficulties, notes, undo, hints, error check, timer and best times.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .layout { display: grid; gap: 18px; grid-template-columns: minmax(0, 520px) minmax(0, 1fr); align-items: start; }
+    @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+    .top { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; }
+    .timer { font: 700 18px var(--tv-mono); margin-left: auto; }
+    .grid { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); grid-template-rows: repeat(9, minmax(0, 1fr)); aspect-ratio: 1; width: 100%; border: 3px solid var(--tv-text); border-radius: 10px; overflow: hidden; background: var(--tv-surface); user-select: none; -webkit-user-select: none; touch-action: manipulation; }
+    .c { position: relative; display: grid; place-items: center; border-right: 1px solid var(--tv-line-2); border-bottom: 1px solid var(--tv-line-2); font: 600 clamp(18px, 4.6vw, 28px) var(--tv-font); color: var(--tv-accent); cursor: pointer; min-width: 0; }
+    .c:nth-child(9n+3), .c:nth-child(9n+6) { border-right: 2px solid var(--tv-text); }
+    .c:nth-child(9n) { border-right: 0; }
+    .c:nth-child(n+19):nth-child(-n+27), .c:nth-child(n+46):nth-child(-n+54) { border-bottom: 2px solid var(--tv-text); }
+    .c:nth-child(n+73) { border-bottom: 0; }
+    .c.given { color: var(--tv-text); font-weight: 700; }
+    .c.peer { background: color-mix(in srgb, var(--tv-accent) 7%, transparent); }
+    .c.same { background: color-mix(in srgb, var(--tv-accent) 22%, transparent); }
+    .c.sel { background: color-mix(in srgb, var(--tv-accent) 36%, transparent); }
+    .c.err { color: var(--tv-danger); }
+    .c.err.given { background: var(--tv-danger-soft); }
+    .c.hint { animation: flash 1s; }
+    @keyframes flash { 0%, 60% { background: var(--tv-ok-soft); } }
+    .notes { position: absolute; inset: 2px; display: grid; grid-template-columns: repeat(3, 1fr); font: 600 clamp(8px, 1.6vw, 11px) var(--tv-mono); color: var(--tv-text-2); }
+    .notes span { display: grid; place-items: center; }
+    .notes span.m { color: var(--tv-accent); font-weight: 800; }
+    .pad { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+    .pad button { height: 54px; min-width: 0; padding: 0; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); font: 700 22px var(--tv-font); cursor: pointer; position: relative; }
+    .pad button small { position: absolute; bottom: 2px; right: 5px; font: 500 10px var(--tv-mono); color: var(--tv-text-3); }
+    .pad button:disabled { opacity: .3; cursor: default; }
+    .acts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-top: 8px; }
+    .acts button[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
+    .win { position: absolute; inset: 0; display: grid; place-items: center; background: color-mix(in srgb, var(--tv-bg) 82%, transparent); text-align: center; border-radius: 10px; }
+    .win h2 { font-size: 36px; margin: 0; }
+    .rel { position: relative; }
+    .bests { display: grid; gap: 6px; }
+    .bests div { display: flex; justify-content: space-between; padding: 8px 12px; border-radius: 10px; background: var(--tv-raised); font-size: 14px; }
+    .bests b { font-family: var(--tv-mono); }
+  </style>
+  <script src="../../assets/tropverse.js" data-site="tropgames"></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <a class="tv-btn tv-btn--sm" href="../" style="margin-bottom:10px">← All games</a>
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M9.2 3.5v17"/><path d="M14.8 3.5v17"/><path d="M3.5 9.2h17"/><path d="M3.5 14.8h17"/></svg></span><span class="tv-eyebrow">TropGames · Sudoku</span></div>
+      <h1 class="tv-h1">Sudoku, <span class="tv-accent">endless and fair.</span></h1>
+      <p class="tv-lead">A new puzzle every time, each with exactly one solution, in four difficulties. Pencil notes, undo, smart highlighting, hints when you're stuck, and your game is saved if you close the page.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="layout">
+      <div>
+        <div class="top">
+          <div class="tv-segmented" id="diff"><button type="button" data-d="easy">Easy</button><button type="button" data-d="medium">Medium</button><button type="button" data-d="hard">Hard</button><button type="button" data-d="expert">Expert</button></div>
+          <span class="timer" id="timer">0:00</span>
+        </div>
+        <div class="rel"><div class="grid" id="grid" role="grid" aria-label="Sudoku board"></div><div id="winBox"></div></div>
+        <div class="pad" id="pad"></div>
+        <div class="acts">
+          <button class="tv-btn" type="button" id="undo">↶ Undo</button>
+          <button class="tv-btn" type="button" id="erase">⌫ Erase</button>
+          <button class="tv-btn" type="button" id="notesBtn" aria-pressed="false">✎ Notes <span class="tv-kbd">N</span></button>
+          <button class="tv-btn" type="button" id="hint">💡 Hint</button>
+        </div>
+      </div>
+      <aside class="tv-stack">
+        <section class="tv-card tv-card--pad tv-stack" style="gap:10px">
+          <button class="tv-btn tv-btn--primary" type="button" id="newGame">New game</button>
+          <button class="tv-btn" type="button" id="dailyBtn">📅 Today's puzzle</button>
+          <button class="tv-btn" type="button" id="check">Check for mistakes</button>
+          <button class="tv-btn" type="button" id="autoNotes">Fill in all notes</button>
+          <label class="tv-check"><input type="checkbox" id="live"> Show mistakes right away</label>
+          <label class="tv-check"><input type="checkbox" id="hl" checked> Highlight same numbers</label>
+          <div class="tv-small" id="info"></div>
+        </section>
+        <section class="tv-card tv-card--pad"><h2 style="margin:0 0 10px;font-size:17px">Best times</h2><div class="bests" id="bests"></div></section>
+        <section class="tv-card tv-card--pad tv-small" style="line-height:1.55">
+          <b>Keys:</b> arrows to move, 1–9 to fill, <span class="tv-kbd">N</span> notes, <span class="tv-kbd">Backspace</span> erase, <span class="tv-kbd">Ctrl Z</span> undo, <span class="tv-kbd">H</span> hint.<br>
+          <b>Tip:</b> start with rows, columns or boxes that are almost full. Then look for “hidden singles”: a number that fits in only one cell of a row, column or box.
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
