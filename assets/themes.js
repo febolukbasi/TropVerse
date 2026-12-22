@@ -97,8 +97,8 @@
     marks();
   });
   box.addEventListener("change", (e) => { if (e.target.matches("[data-own]")) { TV.setSkin({ own: e.target.checked }); marks(); } });
-  box.addEventListener("close", () => { stop(); box.innerHTML = ""; }); // nothing keeps moving behind the page
+  box.addEventListener("close", () => { if (box.open) return; stop(); box.innerHTML = ""; }); // nothing keeps moving behind the page
   ["keydown", "keyup", "keypress"].forEach((t) => box.addEventListener(t, (e) => e.stopPropagation())); // a tool's shortcuts stay quiet
 
-  window.TropThemes = { open() { if (box.open) return; if (!window.TropLevels) { TV.toast("One moment, still loading. Try again."); return; } draw(); box.showModal(); box.scrollTop = 0; $(".t-x").focus({ preventScroll: true }); } };
+  window.TropThemes = { open() { if (box.open) return; if (!window.TropLevels) { TV.toast("One moment, still loading. Try again."); return; } stop(); draw(); box.showModal(); box.scrollTop = 0; $(".t-x").focus({ preventScroll: true }); } };
 })();
