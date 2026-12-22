@@ -11,13 +11,12 @@
     { site: "troptrivia", group: "Puzzles and brain", n: 1, blurb: "Quizzes, survival and battles with a friend", note: () => { const b = (J("troptrivia.v1").best || {}).classic; return b ? `best ${b}/10` : ""; } },
     { site: "tropbench", group: "Puzzles and brain", n: 1, blurb: "Reaction time, aim, memory and focus", note: () => { const n = Object.values(J("tropbench.v1").scores || {}).filter((a) => a && a.length).length; return n ? `${n} of 8 tried` : ""; } },
     { site: "tropdaily", group: "Also in TropVerse", n: 1, blurb: "Fourteen little challenges, new every day" },
-    { site: "tropchess", group: "Also in TropVerse", n: 1, blurb: "Puzzles, lessons and tactics" },
-    { site: "tropgeo", group: "Also in TropVerse", n: 1, blurb: "Tips and drills for GeoGuessr" },
+    { site: "tropmeta", group: "Also in TropVerse", n: 1, blurb: "Get better at chess and GeoGuessr" },
     { site: "troptype", group: "Also in TropVerse", n: 1, blurb: "Practise your typing before a race" }
   ].filter((a) => TV.find(a.site));
   const GROUPS = ["Party, on one phone", "For two", "Race and explore", "Puzzles and brain", "Also in TropVerse"];
   let who = "all", leave = [], onKey = null, cur = null;
-  const fits = (g) => who === "all" || (who === "1" ? g.n === 1 || g.solo : who === "2" ? g.n === 2 || g.duo : g.n >= 3);
+  const fits = (g) => who === "all" || (who === "1" ? g.n === 1 || g.solo : who === "2" ? g.n === 2 || g.duo : g.n >= 2.5);
 
   function home() {
     const cards = (k) => [...games.filter((g) => g.group === k && !g.hide && fits(g)).map((g) => { const s = g.score ? g.score() : ""; return `<a class="g-card" href="#${g.id}"><span class="ic">${svg(g.icon)}</span><span><b>${g.name}</b><span class="t">${g.blurb}</span></span><span class="sc">${s}</span></a>`; }),

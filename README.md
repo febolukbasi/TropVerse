@@ -15,7 +15,7 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Design | TropPalette, TropValue, TropQR, TropCSS, TropDraw |
 | Files & text | TropFiles (images, file conversion and PDFs), TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
-| Play | TropDaily, TropBench, TropSudoku, TropTrivia |
+| Play | **TropGames**, TropDaily, TropBench, TropSudoku, TropTrivia |
 
 On the home page you filter the grid by category, star ☆ favourites (they move to the
 front) and make your own collections with ＋.
@@ -103,6 +103,11 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## What changed in this version
+
+**TropGames.** One place for games. Party Night mixes rounds with one scoreboard for 2 to 12
+players on one phone: Mr. White, Quick Trivia (questions from `TropTrivia/bank.js`), Draw and Guess,
+Reaction Duel, Hot Potato, Categories and Imposter Draw. Each also plays on its own. Words are in
+`TropGames/words.js`; each game is one entry in `TropGames/party.js`.
 
 **December 2026, part 21: unlockable themes.** Levelling up unlocks colours, logo animations and frames
 for your profile picture: 27 in all, from level 2 to 45. Pick them with the Themes button on the level card

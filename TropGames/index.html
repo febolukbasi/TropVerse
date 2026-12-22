@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TropGames · Every game in one place</title>
+  <!-- tv:head -->
+  <link rel="icon" href="../assets/favicons/tropgames.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta property="og:title" content="TropGames · Party games, two-player classics and solo games">
+  <meta property="og:description" content="Party games on one phone, Mr. White, drawing and guessing, reaction duels, games for two and solo games.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://febolukbasi.github.io/TropVerse/assets/og/tropgames.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://febolukbasi.github.io/TropVerse/TropGames/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
+  <!-- /tv:head -->
+  <meta name="description" content="Party games on one phone, Mr. White, drawing and guessing, reaction duels, games for two and solo games.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../assets/tropverse.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="../assets/tropverse.js" data-site="tropgames"></script>
+</head>
+<body>
+  <header class="tv-tool-head" id="head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.500 7h9a5 5 0 0 1 4.900 6l-.800 4a2.200 2.200 0 0 1-3.900.900L14.800 15.500H9.200l-1.900 2.400a2.200 2.200 0 0 1-3.900-.900l-.800-4a5 5 0 0 1 4.900-6z"/><path d="M8.500 9.800v3.400"/><path d="M6.800 11.500h3.400"/><circle cx="15.500" cy="10.500" r="1" fill="currentColor" stroke="none"/><circle cx="17.500" cy="12.700" r="1" fill="currentColor" stroke="none"/></svg></span><span class="tv-eyebrow">TropGames · Play</span></div>
+      <h1 class="tv-h1">Pick a game, <span class="tv-accent">pass the phone.</span></h1>
+      <p class="tv-lead">Party games for a group, classics for two and games for on your own. Everything works on one phone.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div id="battle" hidden></div>
+    <div id="home">
+      <section class="g-hero tv-card tv-card--pad" id="hero">
+        <div><h2>Party Night</h2><p>A mix of quick rounds for 2 to 12 players, with one scoreboard.</p></div>
+        <div class="tv-row"><a class="tv-btn tv-btn--primary tv-btn--lg" href="#party">Start a party</a><span id="partyMore"></span></div>
+      </section>
+      <div id="who"></div>
+      <div id="list"></div>
+      <label class="tv-check g-mute"><input type="checkbox" id="mute"> Game sounds</label>
+    </div>
+    <div id="game" hidden></div>
+  </main>
+
+  <script src="../assets/battle.js"></script>
+  <script src="words.js"></script>
+  <script src="kit.js"></script>
+  <script src="party.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
