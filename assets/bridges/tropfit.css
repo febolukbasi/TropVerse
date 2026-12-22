@@ -17,3 +17,7 @@
   --serif: var(--tv-font);
   --sans: var(--tv-font);
 }
+
+/* Same left and right edges as every other TropVerse page */
+:root:not(#tv-bridge) .topbar { padding-inline: max(var(--tv-pad), (100% - var(--tv-edge)) / 2); }
+:root:not(#tv-bridge) main { max-width: var(--tv-max); padding-inline: var(--tv-pad); }

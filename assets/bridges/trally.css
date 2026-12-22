@@ -25,3 +25,10 @@
 :root:not(#tv-bridge) .site-footer .sf-right {
   display: none;
 }
+
+/* Same left and right edges as every other TropVerse page */
+@media screen {
+  :root:not(#tv-bridge) .topbar { padding-inline: max(var(--tv-pad), (100% - var(--tv-edge)) / 2); }
+  :root:not(#tv-bridge) .layout,
+  :root:not(#tv-bridge) .site-footer { max-width: var(--tv-max); padding-inline: var(--tv-pad); }
+}

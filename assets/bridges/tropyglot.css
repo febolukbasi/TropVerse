@@ -28,3 +28,8 @@
 :root:not(#tv-bridge) .set-row:has(#themeSeg) {
   display: none;
 }
+
+/* Same left and right edges as every other TropVerse page */
+:root:not(#tv-bridge) .topbar-inner,
+:root:not(#tv-bridge) .view:not(.view-study),
+:root:not(#tv-bridge) .footer-inner { max-width: var(--tv-max); padding-inline: var(--tv-pad); }

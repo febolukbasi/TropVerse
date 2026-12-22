@@ -53,3 +53,6 @@
 :root[data-theme="dark"]:not(#tv-bridge) .splash::before {
   opacity: 0.1;
 }
+
+/* Same left and right edges as every other TropVerse page */
+:root:not(#tv-bridge) .wrap:not(.narrow) { width: min(var(--tv-edge), 100% - 2 * var(--tv-pad)); margin-inline: auto; padding-inline: 0; }

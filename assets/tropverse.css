@@ -161,6 +161,11 @@
 }
 
 /* ---- Layout ------------------------------------------------------------- */
+/* one column for every page: --tv-edge wide, --tv-pad from the sides on small screens.
+   The scrollbar's room is always kept, so headers don't move between short and long pages. */
+:root { --tv-pad: 24px; --tv-edge: 1132px; }
+@media (max-width: 720px) { :root { --tv-pad: 16px; } }
+html { scrollbar-gutter: stable; }
 .tv-container {
   width: 100%;
   max-width: var(--tv-max);
