@@ -374,11 +374,11 @@ let keyHandler = null, pendingChallenge = null;
 const cur = {};
 function parseHash() {
   const h = (location.hash || "#home").slice(1);
-  const p = h.match(/^(py|js|html|css)-path(?:\/([a-z0-9]+))?$/);
+  const p = h.match(/^(py|js|html|css|java)-path(?:\/([a-z0-9]+))?$/);
   if (p) return { lang: p[1], game: "path", sub: p[2] || "" };
   const pl = h.match(/^pagelab(?:\/([a-z]+))?$/);
   if (pl) return { page: "pagelab", sub: pl[1] || "" };
-  const d = h.match(/^(py|js|html|css)-practice\/([a-z0-9]+)$/);
+  const d = h.match(/^(py|js|html|css|java)-practice\/([a-z0-9]+)$/);
   if (d) return { lang: d[1], game: "practice", sub: d[2] };
   const mp = h.match(/^(py|java|cs|cpp|html|css)-(map|final)(?:\/([123]))?$/);
   if (mp) return { lang: mp[1], game: mp[2], sub: mp[3] || "" };
@@ -1192,9 +1192,11 @@ function viewLearn(lang) {
 /* ---------- learning path (loaded only when opened) ---------- */
 const unitFiles = lang => [1, 2, 3, 4, 5].map(n => lang + "-u" + n);
 /* the CSS path builds on the site made in the HTML path, so it loads both */
-const PATHS = { js: unitFiles("js"), html: unitFiles("html"), css: unitFiles("css"), py: unitFiles("py") };
-const NEEDS = { js: ["js"], html: ["html"], css: ["html", "css"], py: ["py"] };
-const PATH_INFO = { py: "50 lessons that build up from your first line to real programs.", js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page.", css: "50 lessons and 5 projects that design the website you built in HTML." };
+const PATHS = { js: unitFiles("js"), html: unitFiles("html"), css: unitFiles("css"), py: unitFiles("py"), java: unitFiles("java") };
+const NEEDS = { js: ["js"], html: ["html"], css: ["html", "css"], py: ["py"], java: ["java"] };
+/* languages that can't run in a browser also load the code reader and their recorded output */
+const EXTRA = { java: ["static-check", "static", "java-out"] };
+const PATH_INFO = { java: "50 lessons from your first line to saving files, each with a real program to study.", py: "50 lessons that build up from your first line to real programs.", js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page.", css: "50 lessons and 5 projects that design the website you built in HTML." };
 const pathLoads = {}, scripts = {};
 const addAsset = (tag, props) => new Promise((res, rej) => { const e = Object.assign(document.createElement(tag), props); e.onload = res; e.onerror = () => { e.remove(); rej(new Error("load")); }; document.head.appendChild(e); });
 function loadPath(lang) {
@@ -1202,7 +1204,7 @@ function loadPath(lang) {
   return pathLoads[lang] || (pathLoads[lang] = Promise.all([
     addAsset("link", { rel: "stylesheet", href: "css/path.css" }),
     window.acorn ? null : script("acorn.min"), lang === "py" ? script("py-engine") : null, window.TropPath && window.TropPath.view ? null : script("engine"),
-  ]).then(() => Promise.all(NEEDS[lang].flatMap(l => PATHS[l]).concat("guided", "finals").map(script))).catch(e => { delete pathLoads[lang]; throw e; }));
+  ]).then(() => Promise.all(NEEDS[lang].flatMap(l => PATHS[l]).concat("guided", "finals", EXTRA[lang] || []).map(script))).catch(e => { delete pathLoads[lang]; throw e; }));
 }
 const pathApi = { runPy: (...a) => runPy(...a), LANGS, explain, explainBtn, explainNote, mapHtml: c => mapHtml(c), esc, hlCode, editorKeys, addXP, beep, confetti, checkAch, save, modal: (h, b) => modal(h, b), closeModal: () => closeModal(), state: () => S };
 function viewPathPage(lang, page, lab) {
