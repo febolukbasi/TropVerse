@@ -327,5 +327,44 @@
   document.addEventListener("tropverse:installable", showInstall);
   showInstall();
   $("install").addEventListener("click", async () => { const ok = await TV.install(); showInstall(); if (ok) TV.toast("Installed. Find TropVerse with your other apps."); });
+  /* ---- sync account (assets/cloud.js) ---- */
+  let newAcc = false;
+  const syMsg = (t, ok) => { $("syMsg").hidden = !t; $("syMsg").textContent = t || ""; $("syMsg").classList.toggle("is-ok", !!ok); };
+  function showSync() {
+    const C = window.TropCloud; if (!C) return;
+    const u = C.user(), st = C.status();
+    $("syncForm").hidden = !!u; $("syncOn").hidden = !u;
+    $("syncWhen").textContent = !u ? "" : st.busy ? "Syncing…" : st.error ? "" : st.at ? "Synced " + ago(st.at) : "";
+    $("syWho").textContent = u ? u.email : "";
+    const err = st.error || (st.big.length ? `Too big to sync: ${st.big.map((k) => (TV.sites.find((s) => k.startsWith(s.id)) || { name: k }).name).join(", ")}.` : "");
+    $("syErr").hidden = !u || !err; $("syErr").textContent = err;
+    if (!u && st.error) syMsg(st.error);
+  }
+  document.addEventListener("tropverse:sync", showSync);
+  document.addEventListener("tropverse:synced", () => { renderPinned(); renderToday(); showUsed(); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) { renderToday(); showSync(); } });
+  $("syMode").addEventListener("click", () => {
+    newAcc = !newAcc; syMsg("");
+    $("syGo").textContent = newAcc ? "Create account" : "Sign in";
+    $("syMode").textContent = newAcc ? "I have an account already" : "New here? Create an account";
+    $("syPass").autocomplete = newAcc ? "new-password" : "current-password"; $("syForgot").hidden = newAcc;
+    $("syEmail").focus();
+  });
+  $("syncForm").addEventListener("submit", async (e) => {
+    e.preventDefault(); const go = $("syGo"), was = go.textContent;
+    go.disabled = true; go.textContent = "One moment…"; syMsg("");
+    try {
+      const ok = await window.TropCloud[newAcc ? "signUp" : "signIn"]($("syEmail").value, $("syPass").value);
+      $("syPass").value = ""; TV.toast(ok ? "Signed in and synced" : "Signed in");
+    } catch (err) { syMsg(err.message); }
+    go.disabled = false; go.textContent = was; showSync();
+  });
+  $("syForgot").addEventListener("click", async () => {
+    const m = $("syEmail").value.trim(); if (!m) { syMsg("Type your email first, then press Forgot password."); $("syEmail").focus(); return; }
+    try { await window.TropCloud.reset(m); syMsg("If there's an account for that email, a link to pick a new password is on its way. Check your spam folder too.", true); } catch (err) { syMsg(err.message); }
+  });
+  $("syNow").addEventListener("click", () => window.TropCloud.sync());
+  $("syOut").addEventListener("click", async () => { if (!confirm("Sign out? Your data stays on this device and in your account, but stops syncing here.")) return; await window.TropCloud.signOut(); showSync(); TV.toast("Signed out"); });
+  showSync();
   if (location.hash === "#backup") setTimeout(() => $("backup").scrollIntoView({ behavior: "smooth" }), 200);
 })();

@@ -186,7 +186,7 @@ top = ["tropcards", "tropgym", "tropmusic", "tropshop", "tropbudget", "tropnotes
 manifest = {
     "name": "TropVerse", "short_name": "TropVerse", "id": "./", "start_url": "./", "scope": "./",
     "display": "standalone", "background_color": "#0e1215", "theme_color": "#0e1215",
-    "description": "Free tools for learning, money, health and everyday life. Private: your data stays on your device.",
+    "description": "Free tools for learning, money, health and everyday life. Saved on your device, and synced only if you sign in.",
     "icons": [{"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
               {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
               {"src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
@@ -215,7 +215,7 @@ for s in SITES:
               if os.path.getsize(p) > 3_000_000:  # big media loads on demand
                   continue
               precache.append(p)
-for p in ["assets/tropverse.css", "assets/tropverse.js", "assets/hub.js", "assets/connect.js", "assets/hub.css", "manifest.webmanifest"] + [f"assets/icons/{x}" for x in os.listdir("assets/icons")] + [f"assets/favicons/{x}" for x in os.listdir("assets/favicons")]:
+for p in ["assets/tropverse.css", "assets/tropverse.js", "assets/hub.js", "assets/connect.js", "assets/cloud.js", "assets/hub.css", "manifest.webmanifest"] + [f"assets/icons/{x}" for x in os.listdir("assets/icons")] + [f"assets/favicons/{x}" for x in os.listdir("assets/favicons")]:
     if os.path.exists(p) and p not in precache:
         precache.append(p)
 for d in ["assets/bridges"]:

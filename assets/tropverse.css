@@ -1382,3 +1382,7 @@ button.tv-do__row:hover, button.tv-do__row:focus-visible { background: var(--tv-
 @keyframes tv-do-spin { to { transform: rotate(1turn); } }
 @media (prefers-reduced-motion: reduce) { .tv-do__spin { animation: none; } }
 @media (max-width: 560px) { .tv-do__row .tv-kbd { display: none; } }
+
+/* ---- "newer data / newer version" bar ---- */
+.tv-update { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); z-index: 940; display: flex; align-items: center; gap: 12px; width: max-content; max-width: calc(100vw - 24px); padding: 8px 8px 8px 16px; border-radius: 14px; background: var(--tv-raised); border: 1px solid var(--tv-line-bold); color: var(--tv-text); font-size: 14.5px; box-shadow: var(--tv-shadow-lg); }
+.tv-update .tv-btn { flex: none; }

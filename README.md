@@ -103,6 +103,12 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 13: sync.** Sign in on the hub with an email and password and the
+tools' data is the same on every device (`assets/cloud.js`, Firebase project `tropverse`,
+rules in `dev/cloud/firestore.rules`). Changes on two devices are merged item by item.
+TropPass, TropQR, TropDev, TropText, drawings, closet photos and TravelTropia are not synced.
+An app that stayed open now checks for a newer version when you come back to it.
+
 **December 2026, part 12: type anything.** The hub's box (and Ctrl K on every tool)
 reads things like "2 eggs and toast", "€12 lunch", "buy milk", "bench press 3x8 80kg" and
 adds them to the right tool, on the device, with undo (`assets/connect.js`). A separate

@@ -247,3 +247,11 @@ mark.hub-hit {
 
 .hub-do { max-width: 640px; margin: 8px 0 0; }
 .hub-ask { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+.hub-sync form, .hub-sync > div:not(.tv-card__head) { display: grid; gap: 12px; margin-bottom: 14px; }
+.hub-sync [hidden] { display: none !important; }
+.hub-sync p { margin: 0; }
+.hub-sync__row { display: grid; gap: 10px; grid-template-columns: 1fr 1fr auto; align-items: end; max-width: 720px; }
+.hub-sync__msg { color: var(--tv-danger); font-size: 14.5px; }
+.hub-sync__msg.is-ok { color: var(--tv-ok); }
+@media (max-width: 640px) { .hub-sync__row { grid-template-columns: 1fr; } .hub-sync .tv-input { font-size: 16px; } }

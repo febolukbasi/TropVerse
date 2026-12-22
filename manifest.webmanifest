@@ -7,7 +7,7 @@
  "display": "standalone",
  "background_color": "#0e1215",
  "theme_color": "#0e1215",
- "description": "Free tools for learning, money, health and everyday life. Private: your data stays on your device.",
+ "description": "Free tools for learning, money, health and everyday life. Saved on your device, and synced only if you sign in.",
  "icons": [
   {
    "src": "assets/icons/icon-192.png",

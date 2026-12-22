@@ -460,6 +460,7 @@
     return bar;
   }
 
+  function signedIn() { try { return !!localStorage.getItem("tropverse.auth"); } catch (e) { return false; } }
   function buildFooter() {
     var hub = SITES[0];
     var foot = document.createElement("div");
@@ -468,7 +469,7 @@
     foot.setAttribute("data-tropverse", "footer");
     foot.innerHTML =
       '<div class="tv-foot__inner">' +
-      "<span>© " + new Date().getFullYear() + " TropVerse · Made by Trop · Your data stays in this browser.</span>" +
+      "<span>© " + new Date().getFullYear() + " TropVerse · Made by Trop · " + (signedIn() ? "Your data syncs with your account." : "Your data stays in this browser.") + "</span>" +
       '<span class="tv-foot__links"><a href="' + siteUrl(hub) + '">Home</a><a href="' + siteUrl(hub) + '#backup">Back up your data</a>' +
       '<a href="' + siteUrl(hub) + '#sites">All sites</a></span></div>';
     return foot;
@@ -533,6 +534,11 @@
   /* A tool that is open in another tab holds its data in memory. When something else changes that data, reload it,
      and don't let the old copy save over the new one on the way out. */
   var CHANGED = "tropverse.changed", bornAt = Date.now(), frozen = false;
+  // from here on this page saves nothing more: it is about to reload with newer data
+  function freeze() {
+    if (frozen) return; frozen = true;
+    try { var set = Storage.prototype.setItem; Storage.prototype.setItem = function (k, v) { if (this !== localStorage) set.call(this, k, v); }; } catch (e) {}
+  }
   function markChanged(id) {
     var c = {}; try { c = JSON.parse(localStorage.getItem(CHANGED) || "{}") || {}; } catch (e) {}
     c[id] = Date.now();
@@ -541,7 +547,7 @@
   function reloadIfChanged() {
     if (framed || frozen || !siteId || siteId === "trophub") return;
     var c = {}; try { c = JSON.parse(localStorage.getItem(CHANGED) || "{}") || {}; } catch (e) {}
-    if (c[siteId] > bornAt) { frozen = true; location.reload(); }
+    if (c[siteId] > bornAt) { freeze(); location.reload(); }
   }
   window.addEventListener("storage", function (e) { if (e.key === CHANGED) reloadIfChanged(); });
   window.addEventListener("pageshow", function (e) { if (e.persisted) reloadIfChanged(); });
@@ -638,7 +644,7 @@
   window.addEventListener("offline", offlineBadge);
 
   /* ---- backup and restore of everything TropVerse keeps in this browser ---- */
-  var SKIP_KEYS = /^(firebase|__|_grecaptcha|debug$)|token|auth/i;
+  var SKIP_KEYS = /^(firebase|__|_grecaptcha|debug$|tropverse\.(sync|changed)$)|token|auth/i;
   function exportAll() {
     var data = {};
     for (var i = 0; i < localStorage.length; i++) {
@@ -668,8 +674,45 @@
     return bytes;
   }
 
+  /* ---- a small bar at the bottom: "newer data", "newer version" ---- */
+  var bars = {};
+  function updateBar(text, label, run) {
+    var id = text === null ? label : label === "Update" ? "data" : "app", b = bars[id];
+    if (text === null) { if (b) { b.remove(); delete bars[id]; } return; }
+    if (b) return;
+    b = bars[id] = document.createElement("div");
+    b.className = "tv-update"; b.setAttribute("role", "status");
+    b.innerHTML = "<span>" + esc(text) + '</span><button type="button" class="tv-btn tv-btn--sm tv-btn--primary">' + esc(label) + "</button>";
+    b.querySelector("button").addEventListener("click", function () { b.remove(); delete bars[id]; run(); });
+    document.body.appendChild(b);
+  }
+  /* ---- an app that stayed open (iPhone home screen): look for a newer version when you come back ---- */
+  function watchVersion() {
+    if (framed || !("serviceWorker" in navigator)) return;
+    var away = 0, asked = false;
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) { away = Date.now(); return; }
+      if (!away || Date.now() - away < 60000) return;
+      navigator.serviceWorker.getRegistration().then(function (r) { if (r) { asked = true; return r.update(); } }).catch(function () {});
+    });
+    navigator.serviceWorker.addEventListener("controllerchange", function () {
+      if (!asked) return; asked = false;
+      var q = document.getElementById("q"), box = document.getElementById("do");
+      if (siteId === "trophub" && q && !q.value && (!box || box.hidden) && !/^(input|textarea|select)$/i.test((document.activeElement || {}).tagName || "")) { location.reload(); return; }
+      updateBar("A newer version of TropVerse is ready.", "Refresh", function () { location.reload(); });
+    });
+  }
+  /* ---- sync between devices (assets/cloud.js), only once you've signed in ---- */
+  function loadCloud() {
+    if (framed || !siteId || !base) return;
+    if (!signedIn() && !document.getElementById("syncCard")) return;
+    var sc = document.createElement("script"); sc.src = base + "assets/cloud.js"; document.head.appendChild(sc);
+  }
+
   function mount() {
     registerSW();
+    watchVersion();
+    loadCloud();
     offlineBadge();
     if (framed) { root.classList.add("tv-framed"); return; }
 
@@ -708,6 +751,9 @@
     send: send,
     receive: receive,
     markChanged: markChanged,
+    freeze: freeze,
+    isFrozen: function () { return frozen; },
+    updateBar: updateBar,
     base: base,
     sendMenu: sendMenu,
     searchStuff: searchStuff,

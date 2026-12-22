@@ -26,7 +26,7 @@
       <button class="tv-btn" type="button" id="again" hidden>Add it again anyway</button>
       <a class="tv-btn tv-btn--primary" href="./">TropVerse home</a>
     </div>
-    <p class="tv-small">This is saved in this browser only. If you use TropVerse as an app on an iPhone, the app keeps its own data: press Copy in the chat and “Paste its answer” on the app's home page instead.</p>
+    <p class="tv-small" id="where">This is saved in this browser. To see it in the TropVerse app on your phone too, sign in under “Same data on every device” on the home page, here and in the app.</p>
   </main>
   <script src="assets/connect.js"></script>
   <script>
@@ -51,6 +51,7 @@
         if (C.seen(j.id)) { $("head").textContent = "Already added"; row("You added this answer before", j.actions.map(function (x) { return C.describe(x)[1]; }).join(" · ")); $("again").hidden = false; $("again").onclick = function () { go(j); }; return; }
         go(j);
       }
+      try { if (localStorage.getItem("tropverse.auth")) $("where").textContent = "You're signed in, so this shows up on your other devices too."; } catch (e) {}
       window.addEventListener("hashchange", start);
       start();
     })();

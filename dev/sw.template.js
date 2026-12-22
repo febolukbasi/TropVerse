@@ -39,7 +39,7 @@ self.addEventListener("fetch", (event) => {
         try {
           const ctl = new AbortController();
           const t = setTimeout(() => ctl.abort(), 4000);
-          const res = await fetch(req, { signal: ctl.signal });
+          const res = await fetch(req, { signal: ctl.signal, cache: "no-cache" });
           clearTimeout(t);
           if (res.ok) { const c = await caches.open(CACHE); c.put(req, res.clone()); }
           return res;
@@ -58,7 +58,7 @@ self.addEventListener("fetch", (event) => {
       try {
         const ctl = new AbortController();
         const t = setTimeout(() => ctl.abort(), 5000);
-        const res = await fetch(req, { signal: ctl.signal });
+        const res = await fetch(req, { signal: ctl.signal, cache: "no-cache" });
         clearTimeout(t);
         if (res.ok && res.type === "basic") cache.put(req, res.clone());
         return res;
