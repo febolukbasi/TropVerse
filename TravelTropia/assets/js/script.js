@@ -1275,8 +1275,7 @@ function settingsModal(){
     <div class="field"><label>Theme</label><select class="inp" data-s="theme"><option value="auto" ${DB.settings.theme==="auto"?"selected":""}>🖥️ Match my device</option><option value="light" ${DB.settings.theme==="light"?"selected":""}>☀️ Light</option><option value="dark" ${DB.settings.theme==="dark"?"selected":""}>🌙 Dark</option></select></div></div>
     <label class="row"><input type="checkbox" data-s="autoWish" ${DB.settings.autoWish?"checked":""}> Add countries of saved trips to my wishlist automatically</label>
     ${isCloud()?`<div class="field"><label>Your handle <span class="muted">(friends find you with this)</span></label><div class="row"><span class="muted" style="font-weight:800">@</span><input class="inp" id="handle-in" style="flex:1" value="${esc(DB.profile.handle||"")}"><button class="btn" data-a="handle-save">Save</button></div></div>`:""}
-    <div class="card pad" style="background:var(--soft);box-shadow:none"><div class="spread"><div><h3>TropVerse account</h3><div class="muted">${isCloud()?`Signed in as <b>${esc(ACCOUNT.email)}</b>. Your trips are on every device you sign in on.`:"Not signed in, so your trips are only in this browser. Sign in to have them on all your devices and plan with friends."}</div></div><div class="row"><button class="btn sm ${isCloud()?"":"pri"}" data-a="logout">${isCloud()?"Sign out":"Sign in"}</button>${isCloud()?`<button class="btn sm ghost danger" data-a="cloud-del">Delete account</button>`:""}</div></div>
-     ${isCloud()?`<div class="row" style="margin-top:10px"><button class="btn sm" data-a="old-move">Bring trips over from an old TravelTropia account</button></div>`:""}</div>
+    <div class="card pad" style="background:var(--soft);box-shadow:none"><div class="spread"><div><h3>TropVerse account</h3><div class="muted">${isCloud()?`Signed in as <b>${esc(ACCOUNT.email)}</b>. Your trips are on every device you sign in on.`:"Not signed in, so your trips are only in this browser. Sign in to have them on all your devices and plan with friends."}</div></div><div class="row"><button class="btn sm ${isCloud()?"":"pri"}" data-a="logout">${isCloud()?"Sign out":"Sign in"}</button>${isCloud()?`<button class="btn sm ghost danger" data-a="cloud-del">Delete account</button>`:""}</div></div></div>
     <div class="card pad" style="background:var(--soft);box-shadow:none"><h3>Backup</h3><p class="muted" style="margin:4px 0 10px">${isCloud()?"Your data is in your account.":`Your data is stored in this browser${storageOK?"":" (storage unavailable – data lasts until you close the page)"}.`} Export a backup to keep a copy of your own.</p>
     <div class="row"><button class="btn sm" data-a="export-backup">${ic("download","sm")} Export backup</button><button class="btn sm" data-a="copy-backup">${ic("copy","sm")} Copy backup</button><label class="btn sm">${ic("upload","sm")} Import backup<input type="file" accept=".json,application/json" data-import hidden></label><button class="btn sm ghost danger" data-a="reset">${ic("trash","sm")} Reset everything</button></div></div>
     <div class="row" style="justify-content:space-between"><span class="muted">Shortcuts: <span class="kbd">/</span> search · <span class="kbd">N</span> new trip · <span class="kbd">Esc</span> close<br>Flag icons: Twemoji (CC-BY 4.0) · Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates by Exchange Rate API</a> · Map © OpenStreetMap contributors · Cities: <a href="https://www.geonames.org" target="_blank" rel="noopener">GeoNames</a> (CC-BY 4.0)</span><button class="btn pri" data-a="close-settings">Done</button></div>
@@ -1314,7 +1313,6 @@ document.addEventListener("click",async e=>{
   case "logout": logout(); return;
   case "close": closeModal(); return;
   case "confirm-yes": closeModal(); if(confirmFn)confirmFn(); return;
-  case "old-move": oldMoveModal(); return;
   }
   if(!ACCOUNT)return;
   switch(a){
@@ -1567,10 +1565,6 @@ document.addEventListener("change",async e=>{
 });
 document.addEventListener("submit",async e=>{
   const f=e.target;e.preventDefault();const t=getTrip(S.tripId);const fd=new FormData(f);
-  if(f.dataset.form==="oldmove"){
-    const btn=f.querySelector("button.pri");btn.disabled=true;authErr("");
-    try{const d=await oldFetch({email:String(fd.get("e")).trim(),password:String(fd.get("p"))});closeModal();importData([d]);}
-    catch(err){authErr(oldMsg(err));btn.disabled=false;}return;}
   if(!ACCOUNT)return;
   if(f.dataset.form==="addfriend"){const h=norm(String(fd.get("h"))).replace(/^@/,"").replace(/[^a-z0-9_]/g,"");if(!h)return;if(!isCloud()){toast("Sign in to add friends");return;}
     try{const u=await CL.api.findHandle(h);if(!u){toast("No traveller with @"+h);return;}if(u.uid===CL.uid){toast("That's you! 😄");return;}CL.profiles[u.uid]=u;if(CL.friendships.some(x=>x.members.includes(u.uid))){toast("You're already connected with @"+h);return;}await CL.api.requestFriend(CL.uid,u.uid);toast("Friend request sent to "+esc(u.name||"@"+h));f.reset();}catch(err){netErr(err);}return;}
@@ -1749,7 +1743,6 @@ function applyAdjust(){
 // give every field its label as an accessible name (screen readers)
 const nameFields=()=>document.querySelectorAll(".field>label").forEach(l=>{const i=l.parentElement.querySelector("input,select,textarea");if(i&&!i.getAttribute("aria-label"))i.setAttribute("aria-label",l.textContent.trim());});
 new MutationObserver(()=>{clearTimeout(nameFields.t);nameFields.t=setTimeout(nameFields,120);}).observe(document.body,{childList:true,subtree:true});
-function authErr(m){const e=$("#autherr");if(e)e.textContent=m;}
 function maybeWelcome(){
   if(DB.seen)return;DB.seen=true;save();
   modal(`<div style="text-align:center">${LOGO(72)}<h2 style="margin-top:10px">Welcome to TravelTropia${ACCOUNT&&ACCOUNT.id!=="guest"?", "+esc(DB.profile.name):""}!</h2><p class="sub">Plan smarter trips, travel with friends, meet people on the road – and watch your world map fill up.</p>
@@ -2123,42 +2116,15 @@ const friendsIncoming=()=>CL.friendships.filter(f=>f.status==="pending"&&f.reque
 const friendsOutgoing=()=>CL.friendships.filter(f=>f.status==="pending"&&f.requester===CL.uid);
 function softRender(){const a=document.activeElement;const typing=a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&a.closest("#main");if(typing||$("#scrim")){CL.pendingRender=true;return;}render();}
 document.addEventListener("focusout",()=>{setTimeout(()=>{if(CL.pendingRender&&!$("#scrim")){const a=document.activeElement;if(!(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))){CL.pendingRender=false;render();}}},150);});
-/* ----- the old, separate TravelTropia accounts (Firebase project traveltropia-turk1905): read once, to move trips over ----- */
-const OLD={key:"AIzaSyDLlfTMlrEpytCv0bFkgPsM9WRvQvXjZ9k",project:"traveltropia-turk1905"};
-const fsVal=v=>{if(!v)return null;const k=Object.keys(v)[0],x=v[k];return k==="mapValue"?fsMap(x.fields):k==="arrayValue"?(x.values||[]).map(fsVal):k==="integerValue"||k==="doubleValue"?Number(x):k==="nullValue"?null:x;};
-const fsMap=f=>Object.fromEntries(Object.entries(f||{}).map(([k,v])=>[k,fsVal(v)]));
-function oldSession(){ // still signed in to the old account in this browser?
-  return new Promise(res=>{try{const r=indexedDB.open("firebaseLocalStorageDb");r.onupgradeneeded=()=>r.transaction.abort();r.onerror=()=>res(null);
-    r.onsuccess=()=>{const d=r.result;try{const q=d.transaction("firebaseLocalStorage").objectStore("firebaseLocalStorage").get("firebase:authUser:"+OLD.key+":[DEFAULT]");q.onsuccess=()=>{d.close();const u=q.result&&q.result.value;res(u&&u.stsTokenManager&&u.stsTokenManager.refreshToken?{email:u.email||"",refresh:u.stsTokenManager.refreshToken}:null);};q.onerror=()=>{d.close();res(null);};}catch(e){d.close();res(null);}};}catch(e){res(null);}});
-}
-async function oldFetch(who){
-  const call=async(url,opt)=>{const r=await fetch(url,opt),j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(((Array.isArray(j)?j[0]:j).error||{}).message||"HTTP "+r.status);e.status=r.status;throw e;}return j;};
-  const json=b=>({method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});
-  let id,ouid;
-  if(who.refresh){const j=await call("https://securetoken.googleapis.com/v1/token?key="+OLD.key,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"grant_type=refresh_token&refresh_token="+enc(who.refresh)});id=j.id_token;ouid=j.user_id;}
-  else{const j=await call("https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key="+OLD.key,json({email:who.email,password:who.password,returnSecureToken:true}));id=j.idToken;ouid=j.localId;}
-  const root="https://firestore.googleapis.com/v1/projects/"+OLD.project+"/databases/(default)/documents",H={Authorization:"Bearer "+id};
-  let data={};try{data=fsMap((await call(root+"/users/"+ouid,{headers:H})).fields);}catch(e){if(e.status!==404)throw e;}
-  const q=json({structuredQuery:{from:[{collectionId:"trips"}],where:{fieldFilter:{field:{fieldPath:"members"},op:"ARRAY_CONTAINS",value:{stringValue:ouid}}}}});q.headers.Authorization=H.Authorization;
-  data.trips=(await call(root+":runQuery",q)).filter(r=>r.document).map(r=>Object.assign(fsMap(r.document.fields),{id:r.document.name.split("/").pop()}));
-  data.oldUid=ouid;return data;
-}
-const oldMsg=e=>/INVALID_LOGIN|INVALID_PASSWORD|EMAIL_NOT_FOUND/.test(e.message)?"That e-mail and password don't match the old account.":/TOO_MANY/.test(e.message)?"Too many tries. Wait a few minutes.":!e.status?"No connection. Check your internet.":"That didn't work ("+e.message.slice(0,60)+").";
-function oldMoveModal(){
-  modal(`<div class="mh"><h2>Bring your old trips over</h2>${X}</div><form data-form="oldmove" class="grid" style="gap:12px"><p class="sub">Did you have a TravelTropia account before? Sign in with it once and your trips, visited countries and profile are copied to your TropVerse account. The old account isn't changed.</p>
-   <div class="field"><label>Old e-mail</label><input class="inp" type="email" name="e" autocomplete="off" required></div>
-   <div class="field"><label>Old password</label><div class="pw"><input class="inp" type="password" name="p" autocomplete="off" required><button type="button" class="btn icon ghost" data-a="pw-toggle" title="Show password">👁️</button></div></div>
-   <div class="auth-err" id="autherr" role="alert"></div><div class="row" style="justify-content:flex-end"><button type="button" class="btn" data-a="close">Cancel</button><button class="btn pri">Copy my trips</button></div></form>`);
-}
+/* ----- trips made in this browser before signing in: offer to copy them to the account ----- */
 let FOUND={};
 async function offerImport(){
   if(DB.imported)return;const uidNow=CL.uid,found=[];
   const local=(k,l)=>{try{const d=JSON.parse(LS.get(k));if(d)found.push({k,l,d});}catch(e){}};
-  const ses=await oldSession();if(ses){try{found.push({k:"old",l:"Your old TravelTropia account"+(ses.email?" ("+ses.email+")":""),d:await oldFetch(ses)});}catch(e){console.warn("old account:",e.message);}}
   local("traveltropia.v1","Trips made without an account");accounts().forEach(a=>local(keyFor(a.id),"Local account “"+a.name+"”"));
   if(CL.uid!==uidNow)return;
   const usable=found.filter(u=>(u.d.trips||[]).length||(u.d.visited||[]).length);
-  if(!usable.length){if(!ses){DB.imported=true;save();}return;}
+  if(!usable.length){DB.imported=true;save();return;}
   FOUND=Object.fromEntries(usable.map(u=>[u.k,u.d]));
   setTimeout(()=>{if($("#scrim")){DB.imported=false;return;}modal(`<div class="mh"><h2>Bring your trips along?</h2>${X}</div><p class="sub">We found TravelTropia data from before. Copy it to your TropVerse account so it's on all your devices.</p>
    ${usable.map(u=>`<label class="pack"><input type="checkbox" data-imp="${esc(u.k)}" checked><span><b>${esc(u.l)}</b> <span class="muted">· ${plural((u.d.trips||[]).length,"trip")} · ${plural((u.d.visited||[]).length,"country","countries")} visited</span></span></label>`).join("")}
@@ -2169,7 +2135,7 @@ function importData(list){
   let n=0;list.forEach(d=>{
     if(CL.fresh&&d.profile&&(d.profile.name||"Traveler")!=="Traveler"){const h=DB.profile.handle;DB.profile=Object.assign({},DB.profile,d.profile,{handle:h});DB.settings=Object.assign({},DB.settings,d.settings||{});CL.fresh=false;}
     (d.trips||[]).forEach(o=>{if(!o||!o.id)return;const nid=(o.id+"-"+CL.uid.slice(0,8)).slice(0,60);if(DB.trips.some(x=>x.id===o.id||x.id===nid))return;const t=JSON.parse(JSON.stringify(o));t.id=nid;t.owner=CL.uid;t.members=[CL.uid];t.public=false;
-      (t.group||[]).forEach(p=>{if(p.uid&&p.uid===d.oldUid){p.uid=CL.uid;p.me=true;}else delete p.uid;});if(d.oldUid)(t.group||[]).forEach(p=>{if(p.uid!==CL.uid)delete p.me;});else (t.group||[]).forEach(p=>{if(p.me)p.uid=CL.uid;});
+      (t.group||[]).forEach(p=>{delete p.uid;if(p.me)p.uid=CL.uid;});
       migrateTrip(t);DB.trips.push(t);n++;});
     (d.visited||[]).forEach(cc=>{if(!DB.visited.includes(cc))DB.visited.push(cc);});(d.wishlist||[]).forEach(cc=>{if(!DB.wishlist.includes(cc)&&!DB.visited.includes(cc))DB.wishlist.push(cc);});
     (d.friends||[]).forEach(f=>{if(!DB.friends.some(x=>x.id===f.id))DB.friends.push(f);});DB.trivia=Object.assign({},d.trivia||{},DB.trivia);});

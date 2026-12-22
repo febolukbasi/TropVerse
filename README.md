@@ -134,8 +134,8 @@ it uses the TropVerse account.
 
 **December 2026, part 14: one login.** TravelTropia's own login (e-mail, Google and local
 accounts) is gone. It opens straight away, and trips, friends, chat and meet-ups use the
-TropVerse account in the same Firebase project. Trips from an old TravelTropia account can be
-copied over once (Settings).
+TropVerse account in the same Firebase project.
+The old Firebase project (`traveltropia-turk1905`) is no longer used by anything.
 
 **December 2026, part 13: sync.** Sign in on the hub with an email and password and the
 tools' data is the same on every device (`assets/cloud.js`, Firebase project `tropverse`,
