@@ -242,6 +242,10 @@
     save(); render();
   });
   $("resetBtn").addEventListener("click", () => { const l = current(); l.items.forEach((i) => { i.done = false; }); l.celebrated = false; save(); render(); });
+  $("forgotBtn").addEventListener("click", () => {
+    const l = current(); if (!l) return TV.toast("Make a list first");
+    TV.askClaude(`I'm packing for "${l.name}". My list: ${l.items.map((i) => i.name).join(", ")}.\nWhat am I likely forgetting? Name at most 8 things, one per line, with a few words why. Only things not on my list.`);
+  });
   $("printBtn").addEventListener("click", () => window.print());
   $("sendBtn").addEventListener("click", (e) => TV.sendMenu(e.currentTarget, (to) => {
     const l = current(); if (!l) return null;

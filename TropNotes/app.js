@@ -240,6 +240,11 @@
       return { kind: "text", title: titleOf(n.text), text: n.text.replace(/^#\s.*\n+/, ""), items: items.length ? items : undefined };
     }, ["text", "items"]);
   });
+  $("tidyBtn").addEventListener("click", () => {
+    const n = state.notes.find((x) => x.id === state.current);
+    if (!n || !n.text.trim()) return TV.toast("Write something first");
+    TV.askClaude(`Tidy this note: fix spelling, add clear headings and lists, keep every fact and keep its language. Reply with only the note in Markdown.\n\n${n.text}`);
+  });
   TV.receive("tropnotes", (m) => {
     const body = m.kind === "items" || (m.items && !m.text) ? (m.items || []).map((x) => `- [ ] ${x}`).join("\n") : m.url && !m.text ? m.url : m.text || "";
     const from = TV.find(m.from);

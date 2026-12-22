@@ -146,6 +146,11 @@
     try { if (on && "wakeLock" in navigator) wake = await navigator.wakeLock.request("screen"); else if (wake) { await wake.release(); wake = null; } } catch (e) {}
     if (on) window.scrollTo({ top: 0 });
   }
+  $("dinners").addEventListener("click", () => {
+    const items = L().items.map((i) => i.name);
+    if (!items.length) return TV.toast("Add a few things first");
+    TV.askClaude(`This is my shopping list: ${items.join(", ")}.\nSuggest 3 easy dinners that use it. For each: the name, the extra things I'd still need to buy (one item per line), and the time to cook. Keep it short.`);
+  });
   $("modeBtn").addEventListener("click", () => shopMode(!document.body.classList.contains("shopmode")));
   document.addEventListener("visibilitychange", async () => { if (!document.hidden && document.body.classList.contains("shopmode") && "wakeLock" in navigator) { try { wake = await navigator.wakeLock.request("screen"); } catch (e) {} } });
   const b64 = (str) => btoa(unescape(encodeURIComponent(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");

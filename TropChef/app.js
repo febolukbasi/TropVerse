@@ -153,6 +153,10 @@
     if (!scaled.length) return;
     try { await navigator.clipboard.writeText(($("rName").value ? $("rName").value + ` (${$("to").value} servings)\n` : "") + scaledText()); TV.toast("Copied"); } catch (e) { TV.toast("Couldn't copy here"); }
   });
+  $("methodBtn").addEventListener("click", () => {
+    if (!scaled.length) return TV.toast("Paste ingredients first");
+    TV.askClaude(`Write short numbered cooking steps, with times and temperatures in °C, for ${$("rName").value.trim() || "a dish"} for ${$("to").value} people, using these ingredients:\n${scaledText()}\nNo introduction.`);
+  });
   $("toShop").addEventListener("click", () => {
     const items = scaled.map((s) => (s.plain ? s.text : `${s.q} ${s.text}`.trim()));
     if (!items.length) return TV.toast("Nothing to add yet");

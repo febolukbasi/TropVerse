@@ -2046,4 +2046,11 @@
     return false;
   });
   if (window.top === window.self) tab(state.tab);
+
+  // your recent workouts and weight as text, for your own Claude chat
+  $("coachBtn").addEventListener("click", () => {
+    if (!state.workouts.length) return TV.toast("Log a workout first");
+    const p = P(), recent = state.workouts.slice().sort((a, b) => String(a.date).localeCompare(String(b.date))).slice(-8);
+    TV.askClaude(`You are my strength coach. My goal: ${p.goal || "general fitness"}, level: ${p.level}, unit: ${state.unit}.\nLast workouts (JSON): ${JSON.stringify(recent).slice(0, 5000)}\nBody weight lately: ${JSON.stringify(state.weights.slice(-6))}\nIn under 150 words: what is going well, what to change next week, and which lift to push.`);
+  });
 })();
