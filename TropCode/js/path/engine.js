@@ -341,7 +341,8 @@ function viewLesson(lang, app, u, i) {
       <p>${rich(l.task)}</p>
       ${l.html ? `<div class="previewlab">The page you're working with</div><pre class="code">${A.hlCode(l.html, "html")}</pre>` : ""}
       ${editorHtml("Your code")}
-      <div class="actions"><button class="btn pri" id="tpCheck">Check</button><button class="btn" id="tpRun">▶ Run</button><span class="sp"></span><button class="btn sm ghost" id="tpHint">Hint</button><button class="btn sm ghost" id="tpReset">Reset</button></div>
+      <div class="actions"><button class="btn pri" id="tpCheck">Check</button><button class="btn" id="tpRun">▶ Run</button>${A.explainBtn}<span class="sp"></span><button class="btn sm ghost" id="tpHint">Hint</button><button class="btn sm ghost" id="tpReset">Reset</button></div>
+      ${A.explainNote}
       <p class="note hidden" id="tpHintText">${rich(l.hint)}</p>
       <div class="preview tp-view hidden" id="tpView"></div><div class="console hidden" id="tpOut"></div>
       <div id="tpRes" aria-live="polite"></div>
@@ -368,6 +369,7 @@ function viewLesson(lang, app, u, i) {
     run();
   };
   const ed = bindEditor(box, drafts()[id] ?? l.start, v => setDraft(id, v), check);
+  q("[data-explain]").onclick = () => A.explain(lang, l.t + ". " + l.task, ed.value, [q("#tpRes"), q("#tpOut .err") && q("#tpOut")]);
   q("#tpEx").onclick = () => live(l, l.ex, q("#tpExView"), q("#tpExOut"));
   q("#tpCheck").onclick = check; q("#tpRun").onclick = run;
   q("#tpHint").onclick = () => q("#tpHintText").classList.toggle("hidden");
@@ -418,6 +420,7 @@ function tabbedEditor(box, files, first, onChange, run) {
   show(first);
   return { show, refresh: () => show(cur) };
 }
+const filesText = files => FILES.map(([f, n]) => files[f] && files[f].trim() ? `--- ${n} ---\n${files[f]}` : "").filter(Boolean).join("\n");
 const tabsHtml = label => `<div class="seg tp-tabs" role="tablist" aria-label="File">${FILES.map(([f, n]) => `<button type="button" role="tab" data-file="${f}">${n}</button>`).join("")}</div>${editorHtml(label)}`;
 
 function viewProject(lang, app, u, at, back) {
@@ -438,7 +441,8 @@ function viewProject(lang, app, u, at, back) {
     <div class="tp-split">
       <div class="card" id="tpTask"><h3>Step ${k + 1} of ${n}: ${esc(step.title)}</h3>${step.task.map(t => `<p>${rich(t)}</p>`).join("")}
         ${tabsHtml("Your project code")}
-        <div class="actions"><button class="btn pri" id="tpCheck">Check step ${k + 1}</button><button class="btn" id="tpRun">▶ Run</button><span class="sp"></span><button class="btn sm ghost" id="tpHint">Hint</button></div>
+        <div class="actions"><button class="btn pri" id="tpCheck">Check step ${k + 1}</button><button class="btn" id="tpRun">▶ Run</button>${A.explainBtn}<span class="sp"></span><button class="btn sm ghost" id="tpHint">Hint</button></div>
+        ${A.explainNote}
         <p class="note hidden" id="tpHintText">${rich(step.hint)}</p>
         <div id="tpRes" aria-live="polite"></div>
         <div class="reveal"><button class="btn sm ghost" id="tpSol">Stuck? Show the solution</button>
@@ -482,6 +486,7 @@ function viewProject(lang, app, u, at, back) {
   const ed = tabbedEditor(q("#tpTask"), files, step.tab || "js", changed, check);
   app.querySelectorAll("[data-step]").forEach(b => b.onclick = () => viewProject(lang, app, u, +b.dataset.step, back));
   q("#tpCheck").onclick = check;
+  q("[data-explain]").onclick = () => A.explain(lang, `${p.title}, step ${k + 1}: ${step.title}. ${step.task.join(" ")}`, filesText(files), [q("#tpRes"), q("#tpOut .err") && q("#tpOut")]);
   q("#tpRun").onclick = () => { run(); if (innerWidth < 900) q("#tpView").scrollIntoView({ block: "center", behavior: "smooth" }); };
   q("#tpHint").onclick = () => q("#tpHintText").classList.toggle("hidden");
   q("#tpSol").onclick = e => { q("#tpSolBox").classList.remove("hidden"); e.target.remove(); };
@@ -529,7 +534,8 @@ function viewFree(lang, app) {
     <div class="gtop"><a href="#pagelab" class="btn sm ghost">← Page Lab</a></div>
     <div class="tp-split">
       <div class="card" id="tpTask"><h3>Blank page</h3>${tabsHtml("Your code")}
-        <div class="actions"><button class="btn pri" id="tpRun">▶ Run</button><button class="btn" id="tpCheck">Check my page</button><span class="sp"></span><button class="btn sm ghost" id="tpDl">⬇ Download</button></div>
+        <div class="actions"><button class="btn pri" id="tpRun">▶ Run</button><button class="btn" id="tpCheck">Check my page</button>${A.explainBtn}<span class="sp"></span><button class="btn sm ghost" id="tpDl">⬇ Download</button></div>
+        ${A.explainNote}
         <div id="tpRes" aria-live="polite"></div>
         <p class="status">Saved as you type. Ctrl/⌘ + Enter runs. <button class="linklike" id="tpFresh">Start over</button></p></div>
       <div class="card tp-side"><div class="previewlab">Live preview</div><div class="preview tp-view" id="tpView"></div><div class="previewlab">Console</div><div class="console hidden" id="tpOut" aria-live="polite"></div></div>
@@ -550,6 +556,7 @@ function viewFree(lang, app) {
     A.beep(pass ? "good" : "bad"); if (pass) { pages.healthy = 1; A.checkAch(); A.save(); }
   };
   q("#tpDl").onclick = () => download("My page", files);
+  q("[data-explain]").onclick = () => A.explain(lang, "My own web page, no set task.", filesText(files), [q("#tpRes"), q("#tpOut .err") && q("#tpOut")]);
   q("#tpFresh").onclick = () => A.modal('<h2>Start over?</h2><p>This replaces your blank-page code with the example.</p><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn danger" id="tpYes">Start over</button></div>', m => {
     m.querySelector("#tpYes").onclick = () => { delete pages[id]; try { localStorage.removeItem("tropcode:store:" + id); } catch (e) {} A.save(); A.closeModal(); viewFree(lang, app); };
   });
