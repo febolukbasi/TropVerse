@@ -104,10 +104,10 @@ function hlHTML(code) {
 }
 
 /* ---------- state ---------- */
-const fresh = () => ({ v: 2, handle: "", color: 0, xp: 0, s: {}, r: {}, reveals: 0, bestCombo: 0, runs: 0, lbest: {}, lplays: {}, mbest: {}, mplays: 0, read: {}, daily: {}, streak: 0, lastDaily: "", ach: {}, friends: [], out: [], ans: {}, week: { k: "", xp: 0 }, pref: 0, lang: "py", sound: 1, created: Date.now(), updated: 0 });
+const fresh = () => ({ v: 2, handle: "", color: 0, xp: 0, s: {}, r: {}, reveals: 0, bestCombo: 0, runs: 0, lbest: {}, lplays: {}, mbest: {}, mplays: 0, read: {}, daily: {}, streak: 0, lastDaily: "", ach: {}, friends: [], out: [], ans: {}, week: { k: "", xp: 0 }, pref: 0, lang: "py", sound: 1, created: Date.now(), updated: 0, path: {}, proj: {} });
 function sanitize(raw) {
   const r = Object.assign(fresh(), raw && typeof raw === "object" ? raw : {});
-  for (const k of ["s", "r", "daily", "ach", "ans", "read", "mbest"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
+  for (const k of ["s", "r", "daily", "ach", "ans", "read", "mbest", "path", "proj"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
   if (typeof r.lbest === "number") r.lbest = { py: r.lbest };
   if (typeof r.lplays === "number") r.lplays = { py: r.lplays };
   for (const k of ["lbest", "lplays"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
@@ -252,6 +252,8 @@ const ACH = [
   ["storm", "Storm Chaser", "Play Lightning in 5 languages", () => Object.keys(S.lplays).length >= 5],
   ["read5", "Bookworm", "Read 5 lessons", () => Object.keys(S.read).length >= 5],
   ["read25", "Scholar", "Read 25 lessons", () => Object.keys(S.read).length >= 25],
+  ["build1", "Builder", "Finish your first project", () => Object.values(S.proj).some(p => p && p.done)],
+  ["jsgrad", "JavaScript Graduate", "Build all 5 JavaScript projects", () => [1, 2, 3, 4, 5].every(n => S.proj["js-p" + n] && S.proj["js-p" + n].done)],
   ["daily1", "Sunrise", "Complete a Daily Trio", () => Object.values(S.daily).some(d => d && d.o && d.b && d.f)],
   ["streak3", "Three-Day Run", "Reach a 3-day streak", () => S.streak >= 3],
   ["streak7", "Week Strong", "Reach a 7-day streak", () => S.streak >= 7],
@@ -316,6 +318,8 @@ let keyHandler = null, pendingChallenge = null;
 const cur = {};
 function parseHash() {
   const h = (location.hash || "#home").slice(1);
+  const p = h.match(/^(js)-path(?:\/([a-z0-9]+))?$/);
+  if (p) return { lang: p[1], game: "path", sub: p[2] || "" };
   const m = h.match(/^(py|js|java|cs|cpp|html|css)(?:-(oracle|bugs|blanks|order|match|lightning|lab|learn))?$/);
   if (m) return { lang: m[1], game: m[2] || "" };
   return { page: h };
@@ -324,6 +328,7 @@ function route() {
   const r = parseHash();
   keyHandler = null; stopLightning(); stopMatch();
   if (window.TropLogo) TropLogo.unmount();
+  if (window.TropPath && window.TropPath.stop) window.TropPath.stop();
   $$("#nav a").forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + (r.page || "")));
   if (r.lang) {
     if (S.lang !== r.lang) { S.lang = r.lang; save(); }
@@ -336,6 +341,7 @@ function route() {
     else if (g === "lightning") { const c = pendingChallenge; pendingChallenge = null; viewLightning(r.lang, c); }
     else if (g === "lab") viewLab(r.lang);
     else if (g === "learn") viewLearn(r.lang);
+    else if (g === "path") viewPathPage(r.lang, r.sub);
   } else {
     ctx = { daily: false };
     ({ daily: viewDaily, friends: viewFriends, badges: viewBadges, profile: viewProfile, help: viewHelp }[r.page] || viewHome)();
@@ -413,7 +419,7 @@ function gamesFor(lang) {
 function viewLang(lang) {
   const L = LANGS[lang];
   const tile = g => {
-    const href = `#${lang}-${g === "labs" ? "lab" : g}`;
+    const href = `#${lang}-${g === "labs" ? "lab" : g === "learn" && PATHS[lang] ? "path" : g}`;
     let meta = "";
     if (SOLVABLE.includes(g)) { const t = items(lang, g).length, s = solvedIn(lang, g); meta = `<div class="meta"><span>${s}/${t} solved</span><span>${t ? Math.round(s / t * 100) : 0}%</span></div><div class="pbar"><i style="width:${t ? s / t * 100 : 0}%"></i></div>`; }
     else if (g === "lightning") meta = `<div class="meta"><span>Best ${num(S.lbest[lang])}</span><span>${num(S.lplays[lang])} rounds</span></div>`;
@@ -424,6 +430,7 @@ function viewLang(lang) {
   app.innerHTML = `<section class="band"><div class="wrap">
     ${langBar(lang)}
     <div class="sechead" style="margin-top:18px"><div style="display:flex;gap:14px;align-items:center">${mono(lang, 56)}<div><h2>${esc(L.name)}</h2><p>${esc(L.blurb)} ${solvedLang(lang)}/${totalIn(lang)} exercises solved.</p></div></div>${diffSeg()}</div>
+    ${PATHS[lang] ? `<a class="tile" href="#${lang}-path" style="border-color:var(--accent);margin-bottom:14px"><h3>${esc(L.name)} learning path →</h3><p>${PATH_INFO[lang]}</p><div class="meta"><span>${Object.keys(S.path).filter(k => k.startsWith(lang + "-")).length} lessons done</span><span>${Object.entries(S.proj).filter(([k, v]) => k.startsWith(lang + "-") && v.done).length} projects built</span></div></a>` : ""}
     <div class="grid">${gamesFor(lang).map(tile).join("")}</div>
     ${lang === "java" || lang === "cpp" ? `<p class="status" style="margin-top:14px">Short ${esc(L.name)} snippets are shown as if they run inside <code>main()</code>${lang === "cpp" ? " with the standard headers and <code>using namespace std;</code>" : ""}.</p>` : ""}
   </div></section>`;
@@ -981,7 +988,8 @@ function viewLearn(lang) {
         <h3 style="font-size:26px;margin-bottom:12px">${esc(l.title)}</h3>
         ${l.body.map(p => `<p>${inlineCode(p)}</p>`).join("")}
         <pre class="code">${hlCode(l.code, lang)}</pre>
-        <b>Key points</b><ul>${l.points.map(p => `<li>${inlineCode(p)}</li>`).join("")}</ul>
+        ${lang === "js" ? '<button class="btn sm" id="lrun">▶ Run this example</button><div class="console hidden" id="lout" style="margin:10px 0"></div>' : ""}
+        <p><b>Key points</b></p><ul>${l.points.map(p => `<li>${inlineCode(p)}</li>`).join("")}</ul>
         <div class="actions">${S.read[l.id] ? "" : '<button class="btn pri" id="mread">Mark as read · +10 XP</button>'}${idx < ls.length - 1 ? '<button class="btn" id="lnext">Next lesson →</button>' : `<a class="btn" href="#${lang}-oracle">Practise with Output Oracle →</a>`}${LANGS[lang].run ? `<a class="btn ghost" href="#${lang}-lab">Try it in the Playground</a>` : ""}</div>
       </div>
     </div></div></section>`;
@@ -989,8 +997,32 @@ function viewLearn(lang) {
   $("[data-gl]").onclick = () => {
     $("#lesson").innerHTML = `<h3 style="font-size:24px;margin-bottom:12px">${esc(LANGS[lang].name)} glossary</h3><div class="terms">${items(lang, "terms").map(t => `<div><b>${esc(t[0])}</b><span>${esc(t[1])}</span></div>`).join("")}</div><div class="actions"><a class="btn pri" href="#${lang}-match">Test yourself: Term Match</a></div>`;
   };
+  const lr = $("#lrun"); if (lr) lr.onclick = async () => {
+    const o = $("#lout"), r = await runJS(l.code, []);
+    o.classList.remove("hidden"); o.textContent = r.logs.map(x => x.text).join("\n") || r.error || "(nothing was printed)";
+  };
   const mr = $("#mread"); if (mr) mr.onclick = () => { S.read[l.id] = 1; addXP(10, mr); checkAch(); save(); viewLearn(lang); };
   const nx = $("#lnext"); if (nx) nx.onclick = () => { if (!S.read[l.id]) { S.read[l.id] = 1; addXP(10, nx); checkAch(); save(); } lessonCur[lang] = ls[idx + 1]; viewLearn(lang); };
+}
+
+/* ---------- learning path (loaded only when opened) ---------- */
+const PATHS = { js: ["js-u1", "js-u2", "js-u3", "js-u4", "js-u5"] };
+const PATH_INFO = { js: "50 lessons and 5 real projects, from your first variable to live weather and a game." };
+const pathLoads = {};
+const addAsset = (tag, props) => new Promise((res, rej) => { const e = Object.assign(document.createElement(tag), props); e.onload = res; e.onerror = () => { e.remove(); rej(new Error("load")); }; document.head.appendChild(e); });
+function loadPath(lang) {
+  const script = f => addAsset("script", { src: "js/path/" + f + ".js", async: false });
+  return pathLoads[lang] || (pathLoads[lang] = Promise.all([
+    addAsset("link", { rel: "stylesheet", href: "css/path.css" }),
+    window.acorn ? null : script("acorn.min"), window.TropPath && window.TropPath.view ? null : script("engine"),
+  ]).then(() => Promise.all(PATHS[lang].map(script))).catch(e => { delete pathLoads[lang]; if (window.TropPath) delete window.TropPath.paths[lang]; throw e; }));
+}
+const pathApi = { LANGS, esc, hlCode, editorKeys, addXP, beep, confetti, checkAch, save, modal: (h, b) => modal(h, b), closeModal: () => closeModal(), state: () => S };
+function viewPathPage(lang, page) {
+  const here = location.hash;
+  if (!(window.TropPath && window.TropPath.paths && window.TropPath.paths[lang] && window.TropPath.paths[lang].length === PATHS[lang].length)) app.innerHTML = '<div class="wrap band"><p class="status"><span class="spin"></span> Loading the path…</p></div>';
+  loadPath(lang).then(() => { if (location.hash === here) { window.TropPath.view(pathApi, lang, page, app); window.scrollTo(0, 0); } })
+    .catch(() => { if (location.hash === here) app.innerHTML = '<div class="wrap band"><p class="note">The learning path couldn\'t load. Check your connection and <button class="btn sm" onclick="location.reload()">try again</button></p></div>'; });
 }
 
 /* ---------- daily ---------- */
@@ -1152,6 +1184,7 @@ function viewHelp() {
     <h2 style="font-size:30px">How TropCode works</h2>
     <p>Pick a language on the home page, choose a difficulty (Beginner, Intermediate, Expert or Mixed) and play. Every exercise has a <b>Reveal answer</b> button with an explanation, so you can always learn from it.</p>
     <h3>The games</h3>
+    <p><b>JavaScript learning path:</b> 50 lessons in 5 units. Each lesson has an example you can run and a task that is checked by running your code. After every 10 lessons you build a project step by step (a quiz, a to-do app, a weather page and a game), and you can download it as a web page. Your code runs in a sealed frame that can't touch your TropVerse data.</p>
     <p><b>Learn:</b> short lessons with examples and key points, plus a glossary. Marking a lesson as read gives 10 XP.</p>
     <p><b>Output Oracle:</b> read the code and pick what it prints (or, for HTML and CSS, what the browser shows). Press <span class="kbd">1</span>–<span class="kbd">4</span> to answer.</p>
     <p><b>Bug Hunt:</b> one line is broken. Click it. You get two tries; the fix and an explanation appear afterwards.</p>

@@ -118,42 +118,24 @@ TERMS = [
 ]
 
 LESSONS = [
-dict(title="Variables and types", body=[
- "Declare variables with const (can't be reassigned) or let (can change). Avoid the older var: it ignores block scope and causes confusing bugs.",
- "JavaScript has a handful of primitive types: number, string, boolean, null, undefined, bigint and symbol. Everything else (arrays, functions, dates) is an object.",
- "Use typeof to inspect a value, but remember the oddities: typeof null is \"object\" and typeof [] is also \"object\". Array.isArray tells you if something is an array."],
- code='const name = "Ada";     // string\nlet score = 0;          // number\nscore += 10;\nconst ready = true;     // boolean\nlet nothing = null;\nconsole.log(typeof score, Array.isArray([1, 2]));',
- points=["Default to const; use let when the value changes", "One number type for integers and decimals", "null = intentionally empty; undefined = not set", "Strings can use '', \"\" or `template ${literals}`"]),
-dict(title="Functions and arrow functions", body=[
- "Functions can be declared with function name() {}, stored in variables, or written as arrows: const add = (a, b) => a + b.",
- "Arrow functions with no braces return their expression automatically. With braces you need return. Arrows also keep the this of the surrounding code, which is great for callbacks.",
- "Default parameters and rest parameters make functions flexible: function greet(name = \"friend\", ...extras) {}."],
- code='function area(w, h = 1) {\n  return w * h;\n}\nconst double = n => n * 2;\nconst sum = (...nums) => nums.reduce((a, b) => a + b, 0);\nconsole.log(area(3), double(4), sum(1, 2, 3));',
- points=["Function declarations are hoisted", "Arrow functions don't have their own this", "Missing arguments are undefined", "Functions are values you can pass around"]),
-dict(title="Arrays and their methods", body=[
- "Arrays are ordered lists: [1, 2, 3]. Read with a[0], add with push, remove with pop or splice.",
- "The power tools are map (transform every item), filter (keep some items), reduce (combine into one value), find and some/every. They return new values instead of changing the original, except sort and reverse, which work in place.",
- "Remember that sort compares strings by default. Pass a compare function to sort numbers."],
- code='const prices = [4, 12, 7];\nconst withTax = prices.map(p => p * 1.2);\nconst cheap = prices.filter(p => p < 10);\nconst total = prices.reduce((sum, p) => sum + p, 0);\nprices.sort((a, b) => a - b);\nconsole.log(cheap, total, prices);',
- points=["map, filter, reduce don't change the original", "sort and reverse change the array in place", "includes checks if a value is present", "Spread [...a] makes a shallow copy"]),
-dict(title="Objects and destructuring", body=[
- "Objects group named values: { name: \"Ada\", age: 36 }. Read with dot or bracket notation: user.name or user[\"name\"].",
- "Destructuring pulls values into variables in one step, and spread copies or merges objects. Both work with arrays too.",
- "Objects are shared by reference. Two variables can point at the same object, so a change through one is visible through the other."],
- code='const user = { name: "Ada", age: 36 };\nconst { name, age } = user;\nconst older = { ...user, age: age + 1 };\nfor (const [key, value] of Object.entries(older)) {\n  console.log(key, value);\n}',
- points=["Use Object.keys/values/entries to loop", "Spread copies one level deep", "Optional chaining: user?.address?.city", "JSON.stringify turns objects into text"]),
-dict(title="Equality and coercion", body=[
- "JavaScript converts types automatically in some operations. + with a string concatenates; -, * and / convert to numbers.",
- "== compares after converting types, which leads to surprises like 0 == \"\" being true. === compares without conversion. Use === almost always.",
- "In conditions, values are truthy or falsy. The falsy ones are false, 0, \"\", null, undefined and NaN. Everything else, including [] and {}, is truthy."],
- code='console.log("5" + 1);   // "51"\nconsole.log("5" - 1);   // 4\nconsole.log(0 == "");   // true\nconsole.log(0 === "");  // false\nconst nickname = "" || "anonymous";\nconst count = 0 ?? 10;  // 0',
- points=["Prefer === and !==", "|| falls back on any falsy value", "?? falls back only on null/undefined", "Convert explicitly with Number() and String()"]),
-dict(title="Async code: promises and await", body=[
- "JavaScript runs one thing at a time. Slow work like network requests happens in the background and reports back later.",
- "A Promise represents that future value. Attach handlers with .then(), or mark a function async and use await to pause until the value is ready. Wrap awaits in try/catch to handle errors.",
- "The event loop runs all synchronous code first, then promise callbacks (microtasks), then timers (macrotasks)."],
- code='const wait = ms => new Promise(r => setTimeout(r, ms));\n\nasync function main() {\n  try {\n    await wait(100);\n    console.log("done waiting");\n  } catch (err) {\n    console.error(err);\n  }\n}\nmain();',
- points=["async functions always return a promise", "await only works inside async functions (or modules)", "Promise.all waits for several at once", "Errors in awaits are caught with try/catch"]),
+dict(title='Variables and types', body=['A variable is a name for a value.', '`const` keeps the same value. `let` can change.', 'Text is a `string`. `5` is a `number`. `true` is a `boolean`.', '`typeof` tells you the type.'],
+ code='const name = "Ada";\nlet score = 0;\nscore += 10;\nconsole.log(name, score);\nconsole.log(typeof name, typeof score);',
+ points=['Use const unless the value changes', "Text needs quotes, numbers don't"]),
+dict(title='Functions and arrow functions', body=['A function is a set of steps with a name.', 'You give it inputs. `return` gives back a result.', 'An arrow function is a shorter way to write it.'],
+ code='function area(w, h) {\n  return w * h;\n}\nconst double = n => n * 2;\nconsole.log(area(3, 4), double(5));',
+ points=['return hands a value back', 'Call a function with brackets: area(3, 4)']),
+dict(title='Arrays and their methods', body=['An array is a list.', 'Positions start at 0.', '`push` adds to the end. `map` changes every item. `filter` keeps some.'],
+ code='const nums = [4, 12, 7];\nnums.push(1);\nconsole.log(nums[0], nums.length);\nconsole.log(nums.map(n => n * 2));\nconsole.log(nums.filter(n => n > 5));',
+ points=['The first item is list[0]', 'map and filter make new arrays']),
+dict(title='Objects and destructuring', body=['An object holds named values.', 'Read one with a dot: `user.name`.', 'Destructuring copies values into variables in one step.'],
+ code='const user = { name: "Ada", age: 36 };\nconsole.log(user.name);\nconst { age } = user;\nconsole.log(age + 1);',
+ points=['Keys are names, values are anything', 'const { age } = user takes out age']),
+dict(title='Equality and coercion', body=['`===` asks: same type and same value?', '`==` converts types first. That causes surprises.', 'So use `===`.'],
+ code='console.log(5 === 5);\nconsole.log("5" === 5);\nconsole.log("5" == 5);\nconsole.log("5" + 1, "5" - 1);',
+ points=['Prefer === and !==', '+ with text joins, - does maths']),
+dict(title='Async code: promises and await', body=['Some work takes time, like loading from the web.', 'A promise is a value that arrives later.', 'Inside an `async` function, `await` waits for it.'],
+ code='const wait = ms => new Promise(done => setTimeout(done, ms));\n\nasync function main() {\n  console.log("start");\n  await wait(100);\n  console.log("end");\n}\nmain();',
+ points=['await works inside async functions', 'Use try and catch for errors']),
 ]
 
 # Tests: [call expression, expected value as JSON]
