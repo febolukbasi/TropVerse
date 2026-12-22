@@ -530,7 +530,7 @@ function viewProject(lang, app, u, at, back) {
       </div>
       <div class="card tp-side"><div class="previewlab">${lang === "py" ? "Output" : "Live preview"}</div><div class="preview tp-view${p.tall ? " tall" : ""}" id="tpView"></div><div class="console hidden" id="tpOut" aria-live="polite"></div>
         ${p.live ? `<p class="status">${esc(p.live)}</p>` : ""}
-        ${st.done ? '<button class="btn" id="tpDl">⬇ Download ${lang === "py" ? "the Python file" : "as a web page"}</button>' : ""}</div>
+        ${st.done ? `<button class="btn" id="tpDl">⬇ Download ${lang === "py" ? "the Python file" : "as a web page"}</button>` : ""}</div>
     </div></div></section>`;
   const q = s => app.querySelector(s);
   const run = () => live(pageItem(p, files), files.js, q("#tpView"), q("#tpOut"), storeKey);
