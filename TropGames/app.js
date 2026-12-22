@@ -31,7 +31,7 @@
 
   function clear() { leave.splice(0).forEach((f) => { try { f(); } catch (e) {} }); onKey = null; }
   function show(battle) {
-    clear();
+    clear(); if (TG.B && (!battle || battle.again)) TG.B.drop();
     const id = location.hash.slice(1); cur = games.find((g) => g.id === id) || null;
     document.documentElement.classList.toggle("g-playing", !!cur); $("home").hidden = !!cur; $("game").hidden = !cur;
     if (!cur) { $("game").innerHTML = ""; document.title = "TropGames · Every game in one place"; home(); return; }

@@ -122,3 +122,29 @@ html.g-playing main { padding-top: 14px; }
 .ricon svg { width: 40px; height: 40px; }
 .crown svg { width: 64px; height: 64px; color: #f2b824; }
 @media (prefers-reduced-motion: reduce) { .bomb { animation: none; } }
+
+/* type race */
+.lanes { display: grid; gap: 8px; margin-bottom: 12px; }
+.lane { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 8px; align-items: center; font-size: 13px; font-weight: 600; }
+.lane span { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.road { position: relative; height: 22px; border-radius: 11px; background: var(--tv-raised); }
+.road i { position: absolute; top: 3px; left: 0; width: 16px; height: 16px; border-radius: 50%; margin-left: 3px; transition: left .12s linear; background: var(--tv-accent); }
+.road i.gh { background: var(--tv-text-3); }
+.rtext { font: 500 17px/1.6 var(--tv-mono); margin: 0 0 10px; color: var(--tv-text-2); }
+.rtext .ok { color: var(--tv-text); }
+.rtext .bad { background: var(--tv-danger-soft); color: var(--tv-danger); }
+.rtext .cur { border-bottom: 3px solid var(--tv-accent); }
+.rin { width: 100%; height: 104px; font-size: 17px; line-height: 1.4; margin-bottom: 12px; resize: none; }
+
+/* map quiz (the map itself is TropDaily's) */
+.map { position: relative; border-radius: 16px; overflow: hidden; border: 1px solid var(--tv-line); margin-bottom: 12px; background: var(--tv-raised); }
+.map canvas { display: block; width: 100%; cursor: crosshair; }
+.map .z { position: absolute; right: 8px; bottom: 8px; display: grid; gap: 6px; }
+.map .z button { width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--tv-line-strong); background: var(--tv-surface); color: var(--tv-text); font: 600 20px var(--tv-font); cursor: pointer; padding: 0; }
+.qhead { display: flex; justify-content: space-between; font: 600 14px var(--tv-mono); color: var(--tv-text-2); margin-bottom: 8px; }
+.qq { font-size: 21px; margin: 0 0 10px; line-height: 1.3; }
+.qq img { width: 36px; vertical-align: -3px; border-radius: 3px; margin-right: 4px; }
+#qm, #qa { margin-top: 12px; }
+.opts.flags img { display: block; width: 100%; max-width: 150px; margin: 0 auto; border-radius: 4px; box-shadow: 0 0 0 1px var(--tv-line-strong); }
+.opt small { display: block; font: 500 13px var(--tv-font); color: var(--tv-text-2); margin-top: 2px; }
+.opt.sel { border-color: var(--tv-accent); background: var(--tv-accent-soft); }
