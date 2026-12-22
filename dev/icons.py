@@ -72,6 +72,8 @@ GLYPHS = {
     "tropcss": '<rect x="7.5" y="7.5" width="13" height="13" rx="3.5" stroke-dasharray="2.2 2.4"/><rect x="3.5" y="3.5" width="13" height="13" rx="3.5"/>',
     # sudoku: a 3 x 3 grid
     "tropsudoku": '<rect x="3.5" y="3.5" width="17" height="17" rx="2"/><path d="M9.2 3.5v17"/><path d="M14.8 3.5v17"/><path d="M3.5 9.2h17"/><path d="M3.5 14.8h17"/>',
+    # daily challenges: a calendar with a tick
+    "tropdaily": '<rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 2.8v4"/><path d="M16 2.8v4"/><path d="M8.3 13.2l2.6 2.6 4.8-5"/>',
     # trivia: a light bulb
     "troptrivia": f'<path d="M7.8 8.2a4.2 4.2 0 1 1 6.3 3.6c-1.3.8-2.1 1.7-2.1 3.2v.4"/><circle cx="12" cy="19.6" r="1.6" {F}/>',
 }

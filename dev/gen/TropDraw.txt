@@ -288,7 +288,7 @@ Draw, sketch and make pixel art | Draw, sketch, | doodle. | A simple drawing boa
     $("name").value = name;
     const blob = await new Promise((r) => cv.toBlob(r, "image/png"));
     currentId = currentId || uid();
-    try { await DB.put({ id: currentId, name, t: Date.now(), blob, thumb: thumb() }); dirty = false; ui(); gallery(); autosave(); TV.toast("Saved to your gallery"); TV.log("tropdraw", "Saved a drawing", name); }
+    try { await DB.put({ id: currentId, name, t: Date.now(), blob, thumb: thumb() }); dirty = false; ui(); gallery(); autosave(); TV.toast("Saved to your gallery"); TV.log("tropdraw", "Saved a drawing", name); promptDone(); }
     catch { TV.toast("Couldn't save (storage full or blocked). Download it as PNG instead."); }
   }
   function loadImage(src, then) { const img = new Image(); img.onload = () => { blank(); const s = Math.min(W / img.width, H / img.height); ctx.drawImage(img, (W - img.width * s) / 2, (H - img.height * s) / 2, img.width * s, img.height * s); undoStack = [snap()]; redoStack = []; ui(); then && then(); }; img.src = src; }
@@ -306,6 +306,13 @@ Draw, sketch and make pixel art | Draw, sketch, | doodle. | A simple drawing boa
   window.addEventListener("pagehide", () => { clearTimeout(asT); writeWip(); });
   document.addEventListener("visibilitychange", () => { if (document.hidden) { clearTimeout(asT); writeWip(); } });
   window.TropDraw = { flood, state: () => state, ctx, undo, redo, stacks: () => [undoStack.length, redoStack.length], saveArt, DB };
+  /* today's drawing prompt from TropDaily: shown above the canvas, ticked off there when you save */
+  const prompt0 = /^#prompt=(.+)/.exec(location.hash);
+  if (prompt0) { let t = ""; try { t = decodeURIComponent(prompt0[1]).slice(0, 120); } catch {} if (t) { const b = document.createElement("p"); b.className = "tv-alert"; b.style.margin = "0 0 12px"; b.innerHTML = `<span>Today's drawing: <b>${esc(t)}</b>. Save it to your gallery and it counts in <a href="${TV.url("tropdaily")}">TropDaily</a>.</span>`; $("tools").parentNode.insertBefore(b, $("tools")); } }
+  function promptDone() {
+    if (!prompt0) return; const d = dayKey(), s = TV.load("tropdaily.v1", null) || {}; s.days = s.days || {}; s.days[d] = s.days[d] || {};
+    if (!s.days[d].draw) { s.days[d].draw = { s: 100 }; TV.save("tropdaily.v1", s); }
+  }
   // start: restore the work in progress if there is one
   blank(); undoStack = [snap()];
   let wip = null; try { wip = JSON.parse(localStorage.getItem(KEY + ".wip") || "null"); } catch {}

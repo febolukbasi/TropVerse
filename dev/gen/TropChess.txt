@@ -318,8 +318,9 @@ Get better at chess | Stop blundering, | start winning. | A complete chess impro
     $("pMsg").innerHTML = `<span class="tv-small">Watch your opponent's move…</span>`;
     drawPuz(); puzStats(); later(() => { oppMove(); $("pMsg").innerHTML = RP.done[cur[0]] === 1 ? `<span class="tv-small">You solved this one before.</span>` : ""; }, 650);
   }
+  let isDaily = false;
   function finish(ok) {
-    pDone = true; const first = RP.done[cur[0]] === undefined;
+    pDone = true; if (isDaily && cur === daily()) { RP.daily = { ...(RP.daily || {}), [today]: ok ? 1 : 0 }; } const first = RP.done[cur[0]] === undefined;
     if (first) { const exp = 1 / (1 + Math.pow(10, (cur[3] - RP.rating) / 400)); RP.rating = Math.max(400, RP.rating + 32 * ((ok ? 1 : 0) - exp)); RP.done[cur[0]] = ok ? 1 : 0; }
     save(); puzStats();
     const th = cur[4].map((t) => THEME[t]).filter(Boolean).slice(0, 3).join(" · ");
@@ -345,7 +346,11 @@ Get better at chess | Stop blundering, | start winning. | A complete chess impro
   $("pShow").addEventListener("click", () => { if (pDone || pBusy) return; pMiss++; const m = sol()[ply]; pFen = fenMove(pFen, m); pLast = [m.slice(0, 2), m.slice(2, 4)]; ply++; drawPuz({ [pLast[0]]: "good", [pLast[1]]: "good" }); if (ply >= sol().length) finish(false); else { pBusy = true; $("pMsg").innerHTML = "That was the move. Your turn again after the reply…"; later(oppMove, 700); } });
   $("pNext").addEventListener("click", () => loadPuz());
   $("pLevel").value = RP.level; $("pLevel").addEventListener("change", (e) => { RP.level = e.target.value; save(); loadPuz(); });
-  loadPuz(PUZ[RP.i] && pool().includes(PUZ[RP.i]) && !RP.done[PUZ[RP.i][0]] ? PUZ[RP.i] : null);
+  /* the puzzle of the day, linked from TropDaily: a medium one, the same for everyone */
+  const now = new Date(), today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  const daily = () => { const l = PUZ.filter((p) => p[3] >= 900 && p[3] < 1600); return l[(Math.round(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 864e5) * 7919) % l.length]; };
+  if (location.hash === "#daily") { isDaily = true; loadPuz(daily()); setTimeout(() => $("pBoard").scrollIntoView({ block: "center" }), 60); }
+  else loadPuz(PUZ[RP.i] && pool().includes(PUZ[RP.i]) && !RP.done[PUZ[RP.i][0]] ? PUZ[RP.i] : null);
 
   /* drills */
   let run = null;

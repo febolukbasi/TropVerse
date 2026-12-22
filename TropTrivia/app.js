@@ -569,5 +569,6 @@ art|Who wrote "The Adventures of Tom Sawyer"?|Mark Twain|Jack London|Herman Melv
   });
   window.TropTrivia = { BANK, CATS, start, answer, game: () => G };
   menu();
+  if (location.hash === "#daily" && state.dailyDone !== dayKey(new Date())) start("daily"); // from TropDaily
   B.incoming();
 })();

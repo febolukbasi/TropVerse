@@ -62,7 +62,7 @@
     tropfit: "clothes outfits wardrobe closet fashion", 
     tropchef: "recipe cooking kitchen grams cups oven shopping",  tropnotes: "notes markdown notebook write ideas checklist",  tropbudget: "budget expenses spending money income monthly categories", 
     troptype: "typing speed test wpm keyboard practice",  tropgeo: "geoguessr geography countries maps flags languages travel guide",
-    tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropsudoku: "sudoku puzzle numbers logic game", troptrivia: "trivia quiz general knowledge questions pub quiz daily", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
+    tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropdaily: "daily challenge games wordle connections globle geography map word puzzle streak timeline ladder queens countdown", tropsudoku: "sudoku puzzle numbers logic game", troptrivia: "trivia quiz general knowledge questions pub quiz daily", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
     tropchess: "chess schaak tactics openings endgame puzzles guide",  
     tropgym: "gym workout program schema plan split diet food meal plan calories macros protein bulk cut lose weight muscle log lifting fitness strength sets reps personal record",  tropshop: "shopping grocery boodschappen list supermarket aisle",  tropdev: "json regex base64 uuid hash timestamp jwt developer code",
     tropunits: "convert units metric imperial length weight temperature", troppass: "password generator passphrase strong security pin",
@@ -294,6 +294,12 @@
     if (sv && sv.goals && sv.goals.length) {
       const g = sv.goals.map((x) => ({ x, s: (x.log || []).reduce((a, l) => a + l.amount, 0) })).filter((o) => o.s < o.x.target)[0];
       if (g) tile("tropsave", `${Math.round((g.s / g.x.target) * 100)}%`, `${esc2(g.x.emoji || "")} ${esc2(g.x.name)}`);
+    }
+    // daily challenges: three finished games a day keep the streak
+    const dy = (J("tropdaily.v1") || {}).days || {}, dn = (k) => Object.values(dy[k] || {}).filter((e) => e && typeof e.s === "number" && !e.late).length;
+    if (Object.keys(dy).length) {
+      const n = dn(todayKey), d = new Date(now); let run = 0; if (n < 3) d.setDate(d.getDate() - 1); while (dn(dk(d)) >= 3) { run++; d.setDate(d.getDate() - 1); }
+      tile("tropdaily", n >= 3 ? `${n} games done ✓` : n ? `${n} of 3 games` : "New games today", run ? `${run} day${run === 1 ? "" : "s"} in a row${n < 3 ? ", keep it going" : ""}` : "three a day make a streak");
     }
     // daily sudoku
     const sd = J("tropsudoku.v1");

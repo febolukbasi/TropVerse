@@ -1,6 +1,6 @@
 # TropVerse
 
-Thirty-five free tools in one website and one GitHub repo. Every tool shares one look
+Thirty-four free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
@@ -15,7 +15,7 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Design | TropPalette, TropValue, TropQR, TropCSS, TropDraw |
 | Files & text | TropFiles (images, file conversion and PDFs), TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
-| Play | TropBench, TropSudoku, TropTrivia |
+| Play | TropDaily, TropBench, TropSudoku, TropTrivia |
 
 On the home page you filter the grid by category, star ☆ favourites (they move to the
 front) and make your own collections with ＋.
@@ -102,6 +102,14 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## What changed in this version
+
+**December 2026, part 20: TropDaily.** Fourteen short games that are new every day and the same for
+everyone: Warmer, Roadside, Outline, Pinpoint, Versus, Fiver, Quartets, Ladder, Rare Catch, Timeline,
+Ballpark, Lanterns, Make It and Eyeball. Three finished games a day keep the streak; the daily sudoku,
+trivia, chess puzzle (`TropChess/#daily`) and a drawing prompt count too. Past days stay playable.
+Everything is made from the date, on the device. The questions are in `TropDaily/data.js`, one per
+line, so adding more is easy (a changed list also changes which ones today gets). Countries, map
+shapes and word lists are built by `dev/tropdaily/build.cjs`.
 
 **December 2026, part 19: beats and pixel art.** TropMusic has a Beats tab (`TropMusic/beats.js`):
 drums, bass and melody on a 16-step grid, ten styles, a song made of parts A to D, recording by

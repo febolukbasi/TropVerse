@@ -138,4 +138,5 @@
   });
   window.TropSudoku = { seeded, newGame, generate, solve, state: () => state, input, select: (i) => { sel = i; render(); } };
   if (!state.game || !Array.isArray(state.game.puz)) newGame(state.diff); else { render(); startTimer(); }
+  if (location.hash === "#daily" && !(state.dailyLog || {})[dailyKey()]) $("dailyBtn").click(); // from TropDaily
 })();
