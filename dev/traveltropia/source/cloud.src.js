@@ -1,54 +1,48 @@
-/* TravelTropia cloud layer – Firebase Auth + Cloud Firestore.
+/* TravelTropia cloud layer – Cloud Firestore, signed in with the TropVerse account (../assets/cloud.js, window.TropCloud).
+   Build: see dev/README.md.
    Bundled to assets/js/cloud.js. Exposes window.TTCloud. */
-import { initializeApp } from "firebase/app";
-import {
-  getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword,
-  signInWithPopup, GoogleAuthProvider, signOut, sendPasswordResetEmail, updateProfile,
-  setPersistence, browserLocalPersistence, browserSessionPersistence, deleteUser
-} from "firebase/auth";
+import { initializeApp, _registerComponent } from "@firebase/app";
+import { Component } from "@firebase/component";
 import {
   initializeFirestore, doc, getDoc, setDoc, deleteDoc, updateDoc, collection, query, where,
   orderBy, limit, onSnapshot, addDoc, arrayUnion, arrayRemove, runTransaction, getDocs, documentId
 } from "firebase/firestore";
 
-let app, auth, db;
+let app, db;
 const strip = o => JSON.parse(JSON.stringify(o)); // drops undefined, functions
+
+/* Firestore asks "who is signed in?" through this small object. The answer comes from the TropVerse account. */
+const listeners = new Set();
+const session = {
+  uid: () => (window.TropCloud ? window.TropCloud.uid() : null),
+  getUid: () => session.uid(),
+  getToken: async force => { if (!session.uid()) return null; const t = await window.TropCloud.token(force); return t ? { accessToken: t } : null; },
+  addAuthTokenListener(l) { listeners.add(l); Promise.resolve().then(async () => { const t = await session.getToken(false).catch(() => null); l(t ? t.accessToken : null); }); },
+  removeAuthTokenListener(l) { listeners.delete(l); }
+};
+_registerComponent(new Component("auth-internal", () => session, "PRIVATE"));
 
 const TTCloud = {
   ready: false,
   init(cfg) {
-    app = initializeApp(cfg);
-    auth = getAuth(app);
-    db = initializeFirestore(app, { ignoreUndefinedProperties: true });
+    app = initializeApp({ apiKey: cfg.apiKey, projectId: cfg.projectId, appId: cfg.appId });
+    db = initializeFirestore(app, { ignoreUndefinedProperties: true, ...(cfg.host ? { host: cfg.host, ssl: false } : {}) });
     this.ready = true;
   },
-  /* ----- auth ----- */
-  onAuth(cb) { return onAuthStateChanged(auth, u => cb(u ? { uid: u.uid, email: u.email, name: u.displayName, photo: u.photoURL, provider: (u.providerData[0] || {}).providerId } : null)); },
-  async signUp(email, pw, name, remember) {
-    await setPersistence(auth, remember ? browserLocalPersistence : browserSessionPersistence);
-    const c = await createUserWithEmailAndPassword(auth, email, pw);
-    if (name) await updateProfile(c.user, { displayName: name });
-    return c.user.uid;
+  /* ----- account ----- */
+  onAuth(cb) {
+    const now = () => { const u = window.TropCloud && window.TropCloud.user(); return u ? { uid: window.TropCloud.uid(), email: u.email, name: "", photo: "", provider: "password" } : null; };
+    let last = session.uid(); cb(now());
+    document.addEventListener("tropverse:sync", async () => { const uid = session.uid(); if (uid === last) return; last = uid; const t = await session.getToken(false).catch(() => null); listeners.forEach(l => l(t ? t.accessToken : null)); cb(now()); });
   },
-  async signIn(email, pw, remember) {
-    await setPersistence(auth, remember ? browserLocalPersistence : browserSessionPersistence);
-    return (await signInWithEmailAndPassword(auth, email, pw)).user.uid;
-  },
-  async google() { await setPersistence(auth, browserLocalPersistence); return (await signInWithPopup(auth, new GoogleAuthProvider())).user.uid; },
-  signOut() { return signOut(auth); },
-  resetPassword(email) { return sendPasswordResetEmail(auth, email); },
-
-  async deleteAccount(uid, handle, ownedTripIds) {
-    const user = auth.currentUser; if (!user || user.uid !== uid) throw new Error("not-signed-in");
-    // Firebase only allows deleting a login shortly after signing in – check first so we never delete data but keep the login.
-    if (Date.now() - new Date(user.metadata.lastSignInTime).getTime() > 4 * 60 * 1000) { const e = new Error("recent"); e.code = "auth/requires-recent-login"; throw e; }
+  /* removes what TravelTropia keeps online; the account itself is removed by TropCloud.deleteAccount */
+  async deleteData(uid, handle, ownedTripIds) {
     const jobs = [deleteDoc(doc(db, "users", uid)), deleteDoc(doc(db, "profiles", uid))];
     if (handle) jobs.push(deleteDoc(doc(db, "handles", handle)));
     (ownedTripIds || []).forEach(id => jobs.push(deleteDoc(doc(db, "trips", id))));
     const fs = await getDocs(query(collection(db, "friendships"), where("members", "array-contains", uid)));
     fs.forEach(d => jobs.push(deleteDoc(d.ref)));
     await Promise.all(jobs);
-    await deleteUser(user);
   },
   /* ----- private user data ----- */
   async loadUser(uid) { const s = await getDoc(doc(db, "users", uid)); return s.exists() ? s.data() : null; },

@@ -1,9 +1,76 @@
 rules_version = '2';
-// TropVerse sync (Firebase project "tropverse"): every account can only reach its own data.
+// TropVerse (Firebase project "tropverse"): one account for every tool.
 service cloud.firestore {
   match /databases/{database}/documents {
+    function me() { return request.auth.uid; }
+    function signedIn() { return request.auth != null; }
+
+    // your own data, only for you
     match /users/{uid}/{document=**} {
-      allow read, write: if request.auth != null && request.auth.uid == uid;
+      allow read, write: if signedIn() && me() == uid;
+    }
+
+    // TravelTropia: public profile and @handle, so friends can find each other
+    match /profiles/{uid} {
+      allow read: if signedIn();
+      allow write: if signedIn() && me() == uid;
+    }
+    match /handles/{handle} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.uid == me() && request.resource.data.keys().hasOnly(['uid']);
+      allow update: if signedIn() && resource.data.uid == me() && request.resource.data.uid == me();
+      allow delete: if signedIn() && resource.data.uid == me();
+    }
+
+    // TravelTropia: trips, for the people on them (or anyone with the link when the owner made it public)
+    match /trips/{trip} {
+      function now() { return resource.data; }
+      function next() { return request.resource.data; }
+      allow read: if now().get('public', false) == true || (signedIn() && me() in now().members);
+      allow create: if signedIn() && next().owner == me() && me() in next().members && next().members.size() <= 50;
+      allow update: if signedIn() && me() in now().members && next().owner == now().owner && next().members.size() <= 50
+        && (now().owner == me()
+          || (next().members == now().members && next().get('public', false) == now().get('public', false))
+          || (now().members.hasAll(next().members) && now().members.removeAll(next().members) == [me()] && next().diff(now()).affectedKeys().hasOnly(['members'])));
+      allow delete: if signedIn() && now().owner == me();
+
+      match /messages/{message} {
+        function onTrip() { return me() in get(/databases/$(database)/documents/trips/$(trip)).data.members; }
+        allow read: if signedIn() && onTrip();
+        allow create: if signedIn() && onTrip() && request.resource.data.uid == me()
+          && request.resource.data.text is string && request.resource.data.text.size() <= 1000;
+      }
+    }
+
+    // TravelTropia: friend requests
+    match /friendships/{id} {
+      allow read: if signedIn() && me() in resource.data.members;
+      allow create: if signedIn() && me() in request.resource.data.members && request.resource.data.members.size() == 2
+        && id == request.resource.data.members[0] + '_' + request.resource.data.members[1]
+        && request.resource.data.requester == me() && request.resource.data.status == 'pending';
+      allow update: if signedIn() && me() in resource.data.members && resource.data.requester != me()
+        && request.resource.data.status == 'accepted' && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'at']);
+      allow delete: if signedIn() && me() in resource.data.members;
+    }
+
+    // TravelTropia: meet-ups. The host edits, others can only add or remove themselves
+    match /meetups/{id} {
+      function was() { return resource.data.get('attendees', []); }
+      function will() { return request.resource.data.get('attendees', []); }
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.hostId == me();
+      allow update: if signedIn() && request.resource.data.hostId == resource.data.hostId
+        && (resource.data.hostId == me()
+          || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['attendees'])
+            && ((will().size() == was().size() + 1 && will().hasAll(was()) && will().removeAll(was())[0].id == me())
+              || (will().size() == was().size() - 1 && was().hasAll(will()) && was().removeAll(will())[0].id == me()))));
+      allow delete: if signedIn() && resource.data.hostId == me();
+    }
+
+    // TravelTropia: today's trivia scores
+    match /trivia/{day}/scores/{uid} {
+      allow read: if signedIn();
+      allow write: if signedIn() && me() == uid;
     }
   }
 }

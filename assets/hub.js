@@ -356,6 +356,8 @@
     try {
       const ok = await window.TropCloud[newAcc ? "signUp" : "signIn"]($("syEmail").value, $("syPass").value);
       $("syPass").value = ""; TV.toast(ok ? "Signed in and synced" : "Signed in");
+      let next = ""; try { next = sessionStorage.getItem("tropverse.next") || ""; sessionStorage.removeItem("tropverse.next"); } catch (e2) {}
+      if (next.startsWith(TV.base)) { location.href = next; return; } // back to the tool that asked
     } catch (err) { syMsg(err.message); }
     go.disabled = false; go.textContent = was; showSync();
   });
@@ -366,5 +368,6 @@
   $("syNow").addEventListener("click", () => window.TropCloud.sync());
   $("syOut").addEventListener("click", async () => { if (!confirm("Sign out? Your data stays on this device and in your account, but stops syncing here.")) return; await window.TropCloud.signOut(); showSync(); TV.toast("Signed out"); });
   showSync();
+  if (location.hash === "#syncCard") setTimeout(() => { $("syncCard").scrollIntoView({ behavior: "smooth", block: "center" }); if (!$("syncForm").hidden) $("syEmail").focus({ preventScroll: true }); }, 250);
   if (location.hash === "#backup") setTimeout(() => $("backup").scrollIntoView({ behavior: "smooth" }), 200);
 })();

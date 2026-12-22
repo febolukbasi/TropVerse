@@ -103,10 +103,15 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 14: one login.** TravelTropia's own login (e-mail, Google and local
+accounts) is gone. It opens straight away, and trips, friends, chat and meet-ups use the
+TropVerse account in the same Firebase project. Trips from an old TravelTropia account can be
+copied over once (Settings).
+
 **December 2026, part 13: sync.** Sign in on the hub with an email and password and the
 tools' data is the same on every device (`assets/cloud.js`, Firebase project `tropverse`,
 rules in `dev/cloud/firestore.rules`). Changes on two devices are merged item by item.
-TropPass, TropQR, TropDev, TropText, drawings, closet photos and TravelTropia are not synced.
+TropPass, TropQR, TropDev, TropText, drawings and closet photos are not synced.
 An app that stayed open now checks for a newer version when you come back to it.
 
 **December 2026, part 12: type anything.** The hub's box (and Ctrl K on every tool)

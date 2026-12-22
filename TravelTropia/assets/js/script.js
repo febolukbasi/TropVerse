@@ -96,9 +96,7 @@ const CONT_TOTAL={};ALL_CC.forEach(cc=>{const k=continentOf(cc);CONT_TOTAL[k]=(C
 const CONT_EMOJI={"Europe":"🏰","Asia":"🏯","Africa":"🦁","North America":"🗽","South America":"🦙","Oceania":"🐨","Antarctica":"🐧"};
 
 /* ---------- Storage ---------- */
-/* Google sign-in: paste an OAuth Client ID here (see README.txt) and host the folder on a website. */
-const GOOGLE_CLIENT_ID="";
-const ACC_KEY="traveltropia.accounts",SES_KEY="traveltropia.session";
+const ACC_KEY="traveltropia.accounts";
 let KEY="traveltropia.v1",ACCOUNT=null;
 const mkStore=st=>({get(k){try{return st().getItem(k);}catch(e){return null;}},set(k,v){try{st().setItem(k,v);return true;}catch(e){return false;}},del(k){try{st().removeItem(k);}catch(e){}}});
 const LS=mkStore(()=>localStorage),SS=mkStore(()=>sessionStorage);
@@ -111,22 +109,19 @@ function normalize(){const d=DEFAULT_DB();DB=Object.assign(d,DB);const hadV=DB.s
 let saveT,storageOK=true;
 function save(){clearTimeout(saveT);saveT=setTimeout(()=>{saveT=null;storageOK=LS.set(KEY,JSON.stringify(DB));if(isCloud())cloudFlush();},isCloud()?600:150);}
 function accounts(){try{return JSON.parse(LS.get(ACC_KEY))||[];}catch(e){return [];}}
-function saveAccounts(a){LS.set(ACC_KEY,JSON.stringify(a));}
 const keyFor=id=>id==="guest"?"traveltropia.v1":"traveltropia.acct."+id;
 const GUEST={id:"guest",name:"Guest",provider:"guest"};
-function openAccount(acc,remember){
-  ACCOUNT=acc;KEY=keyFor(acc.id);
+function openGuest(){
+  ACCOUNT=GUEST;KEY=keyFor("guest");
   try{DB=JSON.parse(LS.get(KEY))||DEFAULT_DB();}catch(e){DB=DEFAULT_DB();}
-  if(!DB.seen&&acc.name&&acc.id!=="guest"){DB.profile=Object.assign(DEFAULT_DB().profile,DB.profile||{});DB.profile.name=acc.name;}
-  if(acc.photo&&DB.profile&&!DB.profile.photo)DB.profile.photo=acc.photo;
-  normalize();const ses=JSON.stringify({id:acc.id});SS.set(SES_KEY,ses);if(remember)LS.set(SES_KEY,ses);else LS.del(SES_KEY);
+  normalize();MEET.mode="local";MEET.myId="me";MEET.list=[];MEET.loading=false;MEET.err="";
   S.plan=newPlan();S.view="home";save();
 }
-function logout(){if(isCloud()){clearTimeout(saveT);saveT=null;cloudFlush();closeModal();CL.api.signOut();return;}clearTimeout(saveT);LS.set(KEY,JSON.stringify(DB));LS.del(SES_KEY);SS.del(SES_KEY);ACCOUNT=null;S.auth="login";closeModal();render();}
-async function hashPw(pw,salt,method){
-  if((method||"p2")==="p2"&&window.crypto&&crypto.subtle){try{const te=new TextEncoder();const k=await crypto.subtle.importKey("raw",te.encode(pw),"PBKDF2",false,["deriveBits"]);const bits=await crypto.subtle.deriveBits({name:"PBKDF2",salt:te.encode(salt),iterations:150000,hash:"SHA-256"},k,256);return "p2:"+[...new Uint8Array(bits)].map(b=>b.toString(16).padStart(2,"0")).join("");}catch(e){}}
-  let h=2166136261>>>0;const x=salt+"|"+pw;for(let r=0;r<5000;r++)for(let i=0;i<x.length;i++){h^=x.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return "f1:"+h.toString(16);
-}
+/* One account for the whole TropVerse: signing in happens on its home page (../assets/cloud.js) and comes back here. */
+const signedIn=()=>{try{return !!JSON.parse(LS.get("tropverse.auth")).uid;}catch(e){return false;}};
+const verse=()=>(window.TropVerse&&window.TropVerse.base)||"../";
+function goSignIn(){SS.set("tropverse.next",location.href.split("#")[0]);location.href=verse()+"#syncCard";}
+async function logout(){if(!isCloud()){goSignIn();return;}clearTimeout(saveT);saveT=null;cloudFlush();closeModal();toast("Signing out…");await new Promise(r=>setTimeout(r,700));await window.TropCloud.signOut();}
 
 /* ---------- Utils ---------- */
 const $=s=>document.querySelector(s);
@@ -602,14 +597,14 @@ function shell(){
     <button class="side-card" data-a="go" data-v="passport"><div class="row" style="gap:10px;flex-wrap:nowrap">${avatar(meP(),40)}<div style="text-align:left"><b style="font-size:15px">${esc(DB.profile.name)}</b><div>${xp.em} Lv ${xp.level} · ${xp.title}</div></div></div><div style="margin-top:8px"><b>${sovCount()} / ${WORLD_TOTAL}</b> countries · ${Math.round(sovCount()/WORLD_TOTAL*100)}% 🌍</div></button>
     <button class="nav nav-x" data-a="theme">${ic(curTheme()==="dark"?"sun":"moon")}<span>${curTheme()==="dark"?"Light mode":"Dark mode"}</span></button>
     <button class="nav nav-x" data-a="settings">${ic("settings")}<span>Settings</span></button>
-    <button class="nav nav-x" data-a="logout" title="Log out">${ic("undo")}<span>Log out${ACCOUNT&&ACCOUNT.id!=="guest"?"":" (guest)"}</span></button>
+    <button class="nav nav-x" data-a="logout" title="${isCloud()?"Sign out of TropVerse":"Sign in to TropVerse"}">${ic(isCloud()?"undo":"userplus")}<span>${isCloud()?"Sign out":"Sign in"}</span></button>
   </aside><main class="main" id="main"></main>`;
 }
 let lastView="";
 function render(){
   const hv=(location.hash||"").match(/^#view-([\w-]+)/);if(hv){vPublic(null,hv[1]);return;}
   if(!ACCOUNT&&CLOUD_ON&&!CL.authKnown){$("#app").innerHTML=`<div class="boot">${LOGO(48)}<div>Loading TravelTropia…</div></div>`;return;}
-  if(!ACCOUNT){lastView="";vSplash();return;}
+  if(!ACCOUNT){lastView="";openGuest();}
   const same=lastView===S.view+"|"+S.tab;lastView=S.view+"|"+S.tab;const y=window.scrollY;
   applyTheme();
   $("#app").innerHTML=shell();
@@ -1004,7 +999,7 @@ function vMeet(m){
     .filter(x=>!S.meetNear||x.match).sort((a,b)=>(b.match?1:0)-(a.match?1:0)||(a.date+a.time).localeCompare(b.date+b.time));
   const cities=[...new Set(places.map(p=>p.city))];
   m.innerHTML=`<div class="topbar"><div><h1>Meet-ups</h1><div class="sub">Meet fellow travellers in the same place at the same time – for a coffee, a hike or a food crawl.</div></div><button class="btn pri" data-a="meet-new" ${MEET.mode==="shared"&&!MEET.canWrite?"disabled":""}>${ic("plus","sm")} Host a meet-up</button></div>
-  <div class="card pad notice" style="margin-bottom:16px">${MEET.mode==="cloud"?`<b>Live board.</b> Every TravelTropia member sees these meet-ups.`:MEET.mode==="shared"?`🌐 <b>Shared board.</b> Everyone you share this TravelTropia page with sees these meet-ups live${MEET.canWrite?" and can join":" (you can view only)"}.`:`💻 <b>This device only.</b> In this offline copy, meet-ups are saved in your browser. Open the shared TravelTropia link to post on the live board everyone sees.`} ${MEET.err?`<span class="t-a">${esc(MEET.err)}</span>`:""}</div>
+  <div class="card pad notice" style="margin-bottom:16px">${MEET.mode==="cloud"?`<b>Live board.</b> Every TravelTropia member sees these meet-ups.`:MEET.mode==="shared"?`🌐 <b>Shared board.</b> Everyone you share this TravelTropia page with sees these meet-ups live${MEET.canWrite?" and can join":" (you can view only)"}.`:`💻 <b>This device only.</b> You're not signed in, so meet-ups are saved in your browser. Sign in to TropVerse to post on the live board everyone sees.`} ${MEET.err?`<span class="t-a">${esc(MEET.err)}</span>`:""}</div>
   <div class="spread" style="margin-bottom:14px"><div class="row"><div class="search" style="width:240px">${ic("search")}<input class="inp" id="msq" placeholder="Search a city…" value="${esc(S.meetQ)}"></div>
     <div class="row" style="gap:6px"><button class="chip ${!S.meetType?"on":""}" data-a="meet-type" data-v="">All</button>${Object.entries(MEET_TYPES).map(([k,v])=>`<button class="chip ${S.meetType===k?"on":""}" data-a="meet-type" data-v="${k}">${v[0]} ${v[1]}</button>`).join("")}</div></div>
     <label class="row"><input type="checkbox" data-meetnear ${S.meetNear?"checked":""}> Only where my trips are</label></div>
@@ -1277,8 +1272,9 @@ function settingsModal(){
     <div class="field"><label>Theme</label><select class="inp" data-s="theme"><option value="auto" ${DB.settings.theme==="auto"?"selected":""}>🖥️ Match my device</option><option value="light" ${DB.settings.theme==="light"?"selected":""}>☀️ Light</option><option value="dark" ${DB.settings.theme==="dark"?"selected":""}>🌙 Dark</option></select></div></div>
     <label class="row"><input type="checkbox" data-s="autoWish" ${DB.settings.autoWish?"checked":""}> Add countries of saved trips to my wishlist automatically</label>
     ${isCloud()?`<div class="field"><label>Your handle <span class="muted">(friends find you with this)</span></label><div class="row"><span class="muted" style="font-weight:800">@</span><input class="inp" id="handle-in" style="flex:1" value="${esc(DB.profile.handle||"")}"><button class="btn" data-a="handle-save">Save</button></div></div>`:""}
-    <div class="card pad" style="background:var(--soft);box-shadow:none"><div class="spread"><div><h3>Account</h3><div class="muted">${ACCOUNT.id==="guest"?"You're using TravelTropia as a guest – data stays in this browser.":isCloud()?`Signed in as <b>${esc(ACCOUNT.email||ACCOUNT.name)}</b>${ACCOUNT.provider==="google"?" with Google":""} · synced online`:`Signed in as <b>${esc(ACCOUNT.name)}</b> (${esc(ACCOUNT.username||"")}) · saved in this browser`}</div></div><div class="row">${ACCOUNT.provider==="local"?`<button class="btn sm" data-a="chpw">Change password</button>`:""}${isCloud()&&ACCOUNT.provider==="email"?`<button class="btn sm" data-a="forgot">Reset password</button>`:""}<button class="btn sm" data-a="logout">${ACCOUNT.id==="guest"?"Create account / log in":"Log out"}</button>${ACCOUNT.id!=="guest"?`<button class="btn sm ghost danger" data-a="${isCloud()?"cloud-del":"acct-del"}">Delete account</button>`:""}</div></div></div>
-    <div class="card pad" style="background:var(--soft);box-shadow:none"><h3>Backup</h3><p class="muted" style="margin:4px 0 10px">Your data is stored in this browser${storageOK?"":" (storage unavailable – data lasts until you close the page)"}. Export a backup to move it to another computer.</p>
+    <div class="card pad" style="background:var(--soft);box-shadow:none"><div class="spread"><div><h3>TropVerse account</h3><div class="muted">${isCloud()?`Signed in as <b>${esc(ACCOUNT.email)}</b>. Your trips are on every device you sign in on.`:"Not signed in, so your trips are only in this browser. Sign in to have them on all your devices and plan with friends."}</div></div><div class="row"><button class="btn sm ${isCloud()?"":"pri"}" data-a="logout">${isCloud()?"Sign out":"Sign in"}</button>${isCloud()?`<button class="btn sm ghost danger" data-a="cloud-del">Delete account</button>`:""}</div></div>
+     ${isCloud()?`<div class="row" style="margin-top:10px"><button class="btn sm" data-a="old-move">Bring trips over from an old TravelTropia account</button></div>`:""}</div>
+    <div class="card pad" style="background:var(--soft);box-shadow:none"><h3>Backup</h3><p class="muted" style="margin:4px 0 10px">${isCloud()?"Your data is in your account.":`Your data is stored in this browser${storageOK?"":" (storage unavailable – data lasts until you close the page)"}.`} Export a backup to keep a copy of your own.</p>
     <div class="row"><button class="btn sm" data-a="export-backup">${ic("download","sm")} Export backup</button><button class="btn sm" data-a="copy-backup">${ic("copy","sm")} Copy backup</button><label class="btn sm">${ic("upload","sm")} Import backup<input type="file" accept=".json,application/json" data-import hidden></label><button class="btn sm ghost danger" data-a="reset">${ic("trash","sm")} Reset everything</button></div></div>
     <div class="row" style="justify-content:space-between"><span class="muted">Shortcuts: <span class="kbd">/</span> search · <span class="kbd">N</span> new trip · <span class="kbd">Esc</span> close<br>Flag icons: Twemoji (CC-BY 4.0) · Weather: <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> · <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates by Exchange Rate API</a> · Map © OpenStreetMap contributors · Cities: <a href="https://www.geonames.org" target="_blank" rel="noopener">GeoNames</a> (CC-BY 4.0)</span><button class="btn pri" data-a="close-settings">Done</button></div>
   </div>`);
@@ -1310,19 +1306,12 @@ document.addEventListener("click",async e=>{
   const el=e.target.closest("[data-a]");if(!el){const dd=$("#cdd");if(dd&&!e.target.closest(".search"))dd.classList.add("hide");return;}
   const a=el.dataset.a,P=S.plan,t=getTrip(S.tripId);const rer=()=>{save();render();};
   switch(a){
-  case "auth-tab": S.auth=el.dataset.v; render(); return;
-  case "acct-pick": {const u=$("#lg-u");if(u){u.value=el.dataset.u;const p=$(".auth input[name=p]");if(p)p.focus();}return;}
   case "pw-toggle": {const i=el.parentNode.querySelector("input");i.type=i.type==="password"?"text":"password";return;}
-  case "forgot": if(CLOUD_ON&&CL.api){modal(`<div class="mh"><h2>Reset your password</h2>${X}</div><form data-form="reset" class="grid" style="gap:12px"><p class="sub">We'll e-mail you a link to choose a new password.</p><div class="field"><label>E-mail</label><input class="inp" type="email" name="e" required value="${esc(($(".auth input[name=u]")||{}).value||"")}"></div><div class="auth-err" id="autherr"></div><div class="row" style="justify-content:flex-end"><button type="button" class="btn" data-a="close">Cancel</button><button class="btn pri">Send reset link</button></div></form>`);return;}
-    modal(`<div class="mh"><h2>Forgot your password?</h2>${X}</div><p class="sub">Accounts live only in this browser, so there's no e-mail reset. If you can't remember it you can continue as a guest – or ask whoever set up this device. Tip: export a backup in Settings from time to time.</p><div class="row" style="justify-content:flex-end"><button class="btn pri" data-a="close">OK</button></div>`); return;
-  case "guest": openAccount(GUEST,true); enterApp(); return;
-  case "google": if(CLOUD_ON&&CL.api){CL.api.google().catch(err=>{authErr(authMsg(err));if(!$("#autherr"))toast(authMsg(err));});}else googleSignIn(); return;
   case "pub-exit": e.preventDefault(); location.hash="#home"; fromHash(); return;
   case "logout": logout(); return;
-  case "chpw": pwModal(); return;
   case "close": closeModal(); return;
   case "confirm-yes": closeModal(); if(confirmFn)confirmFn(); return;
-  case "acct-del": ask("Delete this account?","All trips, friends and progress of this account will be erased from this device. This can't be undone.","Delete account",()=>{const id=ACCOUNT.id;LS.del(keyFor(id));saveAccounts(accounts().filter(a=>a.id!==id));ACCOUNT=null;LS.del(SES_KEY);SS.del(SES_KEY);render();},true); return;
+  case "old-move": oldMoveModal(); return;
   }
   if(!ACCOUNT)return;
   switch(a){
@@ -1354,7 +1343,7 @@ document.addEventListener("click",async e=>{
   case "cmp-geo": {const q=el.dataset.q;const dd=$("#cmpdd");if(dd)dd.classList.add("hide");S.cmp=S.cmp||[];if(S.cmp.length>=4){toast("You can compare up to 4 places");break;}toast("Looking up "+esc(q)+"…");const g=await geocode(q,"");if(!g||!CTRY[g.cc]){toast(`Couldn't find “${esc(q)}”`);break;}S.cmp.push(placeId(g));render();break;}
   case "cmp-pick": {S.cmp=S.cmp||[];if(S.cmp.length>=4){toast("You can compare up to 4 places");break;}if(!S.cmp.includes(el.dataset.id))S.cmp.push(el.dataset.id);render();setTimeout(()=>{const q=$("#cmpq");if(q)q.focus();},10);break;}
   case "share-open": shareModal(); break;
-  case "cloud-del": ask("Delete your account?","This permanently deletes your profile, your trips (shared trips you own too), friends and progress from our database. This can't be undone.","Delete everything",async()=>{try{const owned=DB.trips.filter(t=>t.owner===CL.uid).map(t=>t.id);stopWatchers();await CL.api.deleteAccount(CL.uid,DB.profile.handle,owned);LS.del(KEY);toast("Your account has been deleted");}catch(err){if((err.code||"")==="auth/requires-recent-login")toast("For safety, please log out, log in again, and then delete your account.");else netErr(err);}},true); break;
+  case "cloud-del": ask("Delete your TropVerse account?","This removes everything your account has online: trips (also shared trips you own), friends, and the synced data of all your other TropVerse tools. What the tools saved on this device stays. This can't be undone.","Delete everything",async()=>{try{const owned=DB.trips.filter(t=>t.owner===CL.uid).map(t=>t.id);const T=window.TropCloud;await T.canDelete();stopWatchers();const key=KEY;await CL.api.deleteData(CL.uid,DB.profile.handle,owned);await T.deleteAccount();LS.del(key);toast("Your account has been deleted");}catch(err){if((err.code||"")==="auth/requires-recent-login")toast("For safety, sign out, sign in again, and then delete your account.");else netErr(err);}},true); break;
   case "copy-link": copyText(el.dataset.v,"Link copied 🔗"); break;
   case "mem-rm": {const u=el.dataset.uid;t.members=(t.members||[]).filter(x=>x!==u);t.group=t.group.filter(p=>p.uid!==u);syncGroup(t);save();shareModal();render();shareModal();break;}
   case "trip-leave": closeModal(); DB.trips=DB.trips.filter(x=>x!==t); save(); go("trips"); toast("You left the trip"); break;
@@ -1570,27 +1559,12 @@ document.addEventListener("change",async e=>{
 });
 document.addEventListener("submit",async e=>{
   const f=e.target;e.preventDefault();const t=getTrip(S.tripId);const fd=new FormData(f);
-  if(CLOUD_ON&&CL.api&&["login","signup","reset"].includes(f.dataset.form)){
-    const btn=f.querySelector("button.pri");if(btn)btn.disabled=true;
-    try{if(f.dataset.form==="login")await CL.api.signIn(String(fd.get("u")).trim(),String(fd.get("p")),!!fd.get("rem"));
-      else if(f.dataset.form==="signup"){const p=String(fd.get("p"));if(p!==String(fd.get("p2"))){authErr("The passwords don't match.");if(btn)btn.disabled=false;return;}await CL.api.signUp(String(fd.get("u")).trim(),p,String(fd.get("n")).trim(),!!fd.get("rem"));}
-      else{await CL.api.resetPassword(String(fd.get("e")).trim());closeModal();toast("📧 Reset link sent – check your inbox");}}
-    catch(err){authErr(authMsg(err));if(btn)btn.disabled=false;}return;}
-  if(f.dataset.form==="login"){const u=String(fd.get("u")).trim().toLowerCase();const a=accounts().find(x=>x.provider==="local"&&(x.username||"").toLowerCase()===u);
-    if(!a){authErr("No account with that name on this device – create one?");return;}
-    const h=await hashPw(String(fd.get("p")),a.salt,a.hash.slice(0,2));if(h!==a.hash){authErr("Wrong password – try again.");return;}
-    openAccount(a,!!fd.get("rem"));enterApp();return;}
-  if(f.dataset.form==="signup"){const n=String(fd.get("n")).trim(),u=String(fd.get("u")).trim(),p=String(fd.get("p")),p2=String(fd.get("p2"));
-    if(u.length<3){authErr("Username must be at least 3 characters.");return;}if(p.length<6){authErr("Password must be at least 6 characters.");return;}if(p!==p2){authErr("The passwords don't match.");return;}
-    const accs=accounts();if(accs.some(x=>(x.username||"").toLowerCase()===u.toLowerCase())){authErr("That username is taken on this device.");return;}
-    const salt=uid()+uid();const a={id:"u"+uid(),provider:"local",name:n,username:u,salt,hash:await hashPw(p,salt),created:Date.now()};accs.push(a);saveAccounts(accs);
-    if(fd.get("bring")){const g=LS.get("traveltropia.v1");if(g){try{const d=JSON.parse(g);d.seen=false;d.profile=Object.assign(d.profile||{},{name:n});LS.set(keyFor(a.id),JSON.stringify(d));}catch(err){}}}
-    openAccount(a,!!fd.get("rem"));enterApp();toast("🎉 Account created – welcome aboard!");return;}
-  if(f.dataset.form==="chpw"){const a=accounts().find(x=>x.id===ACCOUNT.id);if(!a)return;const h=await hashPw(String(fd.get("o")),a.salt,a.hash.slice(0,2));if(h!==a.hash){authErr("Current password is wrong.");return;}
-    const p=String(fd.get("p"));if(p.length<6||p!==fd.get("p2")){authErr("New passwords must match and be 6+ characters.");return;}
-    const accs=accounts();const b=accs.find(x=>x.id===a.id);b.salt=uid()+uid();b.hash=await hashPw(p,b.salt);saveAccounts(accs);closeModal();toast("🔒 Password changed");return;}
+  if(f.dataset.form==="oldmove"){
+    const btn=f.querySelector("button.pri");btn.disabled=true;authErr("");
+    try{const d=await oldFetch({email:String(fd.get("e")).trim(),password:String(fd.get("p"))});closeModal();importData([d]);}
+    catch(err){authErr(oldMsg(err));btn.disabled=false;}return;}
   if(!ACCOUNT)return;
-  if(f.dataset.form==="addfriend"){const h=norm(String(fd.get("h"))).replace(/^@/,"").replace(/[^a-z0-9_]/g,"");if(!h)return;if(!isCloud()){toast("Sign in online to add friends");return;}
+  if(f.dataset.form==="addfriend"){const h=norm(String(fd.get("h"))).replace(/^@/,"").replace(/[^a-z0-9_]/g,"");if(!h)return;if(!isCloud()){toast("Sign in to add friends");return;}
     try{const u=await CL.api.findHandle(h);if(!u){toast("No traveller with @"+h);return;}if(u.uid===CL.uid){toast("That's you! 😄");return;}CL.profiles[u.uid]=u;if(CL.friendships.some(x=>x.members.includes(u.uid))){toast("You're already connected with @"+h);return;}await CL.api.requestFriend(CL.uid,u.uid);toast("Friend request sent to "+esc(u.name||"@"+h));f.reset();}catch(err){netErr(err);}return;}
   if(f.dataset.form==="chat"&&t){const m=String(fd.get("m")).trim();if(!m)return;f.reset();CL.api.sendMessage(t.id,{uid:CL.uid,name:DB.profile.name,text:m.slice(0,1000),at:Date.now()}).catch(netErr);return;}
   if(f.dataset.form==="pack"&&t){t.packing.push({id:uid(),text:fd.get("t"),done:false});save();render();const n=document.querySelector("[data-form=pack] input");if(n)n.focus();}
@@ -1763,59 +1737,8 @@ function applyAdjust(){
   closeModal();save();render();toast(`✓ Itinerary updated${added?` – ${plural(added,"new day")}${t.bare?"":" with activities"}`:""}${removed?`${added?",":" –"} ${plural(removed,"day")} removed`:""}`);
 }
 
-/* ---------- Splash / accounts ---------- */
-const GOOGLE_G=`<svg width="18" height="18" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.3 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>`;
-function vSplash(){
-  document.documentElement.dataset.theme=sysDark()?"dark":"light";
-  const hm=(location.hash||"").slice(1);if(!S.auth&&(hm==="signup"||hm==="login"))S.auth=hm;
-  const C=CLOUD_ON&&!!CL.api;const accs=C?[]:accounts().filter(a=>a.provider!=="guest");const mode=S.auth||(accs.length||C?"login":"signup");const hasGuest=!!LS.get("traveltropia.v1");
-  const float=["✈️","🏝️","🗺️","🏔️","🧳","🌋","🐧","🗼","🏯","🌴","⛵","🎒"];
-  $("#app").innerHTML=`<div class="splash">
-   <div class="sp-float">${float.map((e,i)=>`<span style="left:${(i*83)%100}%;top:${(i*47)%90}%;animation-delay:${i*.7}s">${e}</span>`).join("")}</div>
-   <div class="sp-left">${LOGO(84)}<h1>Travel<span>Tropia</span></h1><p>Your world, beautifully planned.</p>
-    <ul><li>✨ Smart itineraries for every kind of trip</li><li>🛂 Visa & safety checks for all your passports</li><li>👯 Travel with friends & split costs</li><li>🧠 Daily geo-trivia, levels & achievements</li><li>☕ Meet fellow travellers on the road</li></ul></div>
-   <div class="sp-right"><div class="card auth">
-    <div class="seg" style="width:100%;display:flex"><button style="flex:1" class="${mode==="login"?"on":""}" data-a="auth-tab" data-v="login">Log in</button><button style="flex:1" class="${mode==="signup"?"on":""}" data-a="auth-tab" data-v="signup">Create account</button></div>
-    ${mode==="login"?`
-     ${accs.length?`<div class="lbl" style="margin-top:16px">Accounts on this device</div><div class="row" style="gap:6px;margin-top:6px">${accs.map(a=>`<button class="chip" data-a="acct-pick" data-u="${esc(a.username||a.email||"")}">${a.photo?`<span class="av" style="width:22px;height:22px"><img src="${esc(a.photo)}" alt=""></span>`:"👤"} ${esc(a.name)}${a.provider==="google"?" "+GOOGLE_G:""}</button>`).join("")}</div>`:""}
-     <form data-form="login" class="grid" style="gap:12px;margin-top:16px">
-      <div class="field"><label>${C?"E-mail":"Username or e-mail"}</label><input class="inp" name="u" id="lg-u" ${C?'type="email"':""} autocomplete="${C?"email":"username"}" required></div>
-      <div class="field"><label>Password</label><div class="pw"><input class="inp" type="password" name="p" autocomplete="current-password" required><button type="button" class="btn icon ghost" data-a="pw-toggle" title="Show password">👁️</button></div></div>
-      <div class="spread"><label class="row"><input type="checkbox" name="rem" checked> Remember me</label><button type="button" class="btn sm ghost" data-a="forgot">Forgot password?</button></div>
-      <div class="auth-err" id="autherr"></div><button class="btn pri" style="width:100%">Log in</button></form>`
-    :`<form data-form="signup" class="grid" style="gap:12px;margin-top:16px">
-      <div class="field"><label>Your name</label><input class="inp" name="n" autocomplete="name" required></div>
-      <div class="field"><label>${C?"E-mail":"Username or e-mail"}</label><input class="inp" name="u" ${C?'type="email"':""} autocomplete="${C?"email":"username"}" required minlength="3"></div>
-      <div class="grid g2" style="gap:10px"><div class="field"><label>Password</label><div class="pw"><input class="inp" type="password" name="p" autocomplete="new-password" required minlength="6"><button type="button" class="btn icon ghost" data-a="pw-toggle">👁️</button></div></div><div class="field"><label>Repeat password</label><input class="inp" type="password" name="p2" autocomplete="new-password" required></div></div>
-      <label class="row"><input type="checkbox" name="rem" checked> Remember me on this device</label>
-      ${hasGuest&&!C?`<label class="row"><input type="checkbox" name="bring" checked> Bring my guest trips & passport along</label>`:""}
-      <div class="auth-err" id="autherr"></div><button class="btn pri" style="width:100%">Create account</button></form>`}
-    <div class="or"><span>or</span></div>
-    <button class="btn gbtn" data-a="google">${GOOGLE_G} Continue with Google</button><div id="gsi" style="margin-top:8px"></div>
-    <button class="btn ghost" style="width:100%;margin-top:6px" data-a="guest">${C?"Try it without an account":"Continue as guest"} →</button>
-    <p class="muted" style="font-size:12px;margin-top:12px">${C?`Your trips sync securely across your devices. By creating an account you agree to the <a href="privacy.html">privacy policy</a>.`:`Accounts are stored privately in this browser on this device – nothing is uploaded. Passwords are stored as a salted hash.`}${CL.err?`<br><span class="t-a">${esc(CL.err)}</span>`:""}</p>
-   </div></div></div>`;
-  const f=$(".auth input[name=u]");if(f&&mode==="login")setTimeout(()=>f.focus(),50);
-}
+/* ---------- Welcome ---------- */
 function authErr(m){const e=$("#autherr");if(e)e.textContent=m;}
-function enterApp(){S.view="home";try{history.replaceState(null,"","#home");}catch(e){}render();maybeWelcome();}
-let gsiLoaded=false;
-function googleSignIn(){
-  const help=()=>modal(`<div class="mh"><h2>${GOOGLE_G} Sign in with Google</h2>${X}</div>
-    <p class="sub">Google only allows sign-in from a real website address – not from a file opened on your computer or from this preview – and each website needs its own free Google key.</p>
-    <ol class="sub" style="padding-left:20px;line-height:1.7"><li>Put the TravelTropia folder online (e.g. GitHub Pages, Netlify or your own hosting).</li><li>In <a href="https://console.cloud.google.com/apis/credentials" target="_blank" rel="noopener">Google Cloud Console ↗</a> create an <b>OAuth client ID</b> (type: Web application) and add your website address under <i>Authorised JavaScript origins</i>.</li><li>Paste the client ID into <code>GOOGLE_CLIENT_ID</code> at the top of the app code in <code>script.js</code>.</li></ol>
-    <p class="sub">Until then, create a TravelTropia account with a password or continue as a guest – you can always switch later.</p><div class="row" style="justify-content:flex-end"><button class="btn pri" data-a="close">Got it</button></div>`);
-  if(!GOOGLE_CLIENT_ID||!/^https?:$/.test(location.protocol)){help();return;}
-  const start=()=>{try{google.accounts.id.initialize({client_id:GOOGLE_CLIENT_ID,callback:onGoogle});google.accounts.id.renderButton($("#gsi"),{theme:"outline",size:"large",width:300});google.accounts.id.prompt();}catch(e){help();}};
-  if(gsiLoaded)return start();
-  const sc=document.createElement("script");sc.src="https://accounts.google.com/gsi/client";sc.async=true;sc.onload=()=>{gsiLoaded=true;start();};sc.onerror=help;document.head.appendChild(sc);
-}
-function onGoogle(resp){
-  try{const b=resp.credential.split(".")[1].replace(/-/g,"+").replace(/_/g,"/");const p=JSON.parse(decodeURIComponent(atob(b).split("").map(c=>"%"+("00"+c.charCodeAt(0).toString(16)).slice(-2)).join("")));
-    const accs=accounts();let a=accs.find(x=>x.provider==="google"&&x.sub===p.sub);
-    if(!a){a={id:"g"+uid(),provider:"google",sub:p.sub,name:p.name||p.email,email:p.email,photo:p.picture||"",created:Date.now()};accs.push(a);saveAccounts(accs);}
-    openAccount(a,true);enterApp();}catch(e){toast("Google sign-in failed – please try again");}
-}
 function maybeWelcome(){
   if(DB.seen)return;DB.seen=true;save();
   modal(`<div style="text-align:center">${LOGO(72)}<h2 style="margin-top:10px">Welcome to TravelTropia${ACCOUNT&&ACCOUNT.id!=="guest"?", "+esc(DB.profile.name):""}!</h2><p class="sub">Plan smarter trips, travel with friends, meet people on the road – and watch your world map fill up.</p>
@@ -1823,10 +1746,6 @@ function maybeWelcome(){
   <div class="field"><label>Home country</label><select class="inp" data-s="home">${ALL_CC.filter(c=>CTRY[c].sov).map(c=>`<option value="${c}" ${DB.profile.home===c?"selected":""}>${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select></div><div class="field"><label>Main passport</label><select class="inp" data-s="passport">${ALL_CC.filter(c=>CTRY[c].sov).map(c=>`<option value="${c}" ${DB.profile.passports[0]===c?"selected":""}>${CTRY[c].flag} ${esc(CTRY[c].name)}</option>`).join("")}</select><span class="muted">Got more passports? Add them in Settings.</span></div></div>
   <div class="row" style="justify-content:center"><button class="btn pri" data-a="close-settings">${ic("compass","sm")} Let's go</button></div></div>`);
 }
-function pwModal(){
-  modal(`<div class="mh"><h2>Change password</h2>${X}</div><form data-form="chpw" class="grid" style="gap:12px"><div class="field"><label>Current password</label><input class="inp" type="password" name="o" required></div><div class="grid g2"><div class="field"><label>New password</label><input class="inp" type="password" name="p" minlength="6" required></div><div class="field"><label>Repeat new password</label><input class="inp" type="password" name="p2" required></div></div><div class="auth-err" id="autherr"></div><div class="row" style="justify-content:flex-end"><button type="button" class="btn" data-a="close">Cancel</button><button class="btn pri">Save password</button></div></form>`);
-}
-
 
 /* ---------- Live data: currency, geocoding, weather ---------- */
 const NET={rates:null,geo:{},wx:{},clim:{},tz:{},pending:{}};
@@ -2132,6 +2051,7 @@ function loadCloud(){
 }
 async function startCloud(){
   try{CL.api=await loadCloud();CL.api.init(CFG);}catch(e){console.error(e);CL.authKnown=true;CL.err="Couldn't connect to the online service – running in offline mode.";render();return;}
+  if(signedIn()&&!window.TropCloud)await new Promise(r=>{const t=setTimeout(r,8000);document.addEventListener("tropverse:sync",()=>{clearTimeout(t);r();},{once:true});});
   CL.api.onAuth(onCloudAuth);
   if(/^#view-/.test(location.hash))render();
 }
@@ -2139,16 +2059,16 @@ function stopWatchers(){CL.unsubs.forEach(u=>{try{u();}catch(e){}});CL.unsubs=[]
 const userDoc=()=>{const o={};["profile","settings","visited","wishlist","trivia","joined","friends","seen","lastTrip","imported"].forEach(k=>{if(DB[k]!==undefined)o[k]=DB[k];});return o;};
 async function onCloudAuth(u){
   stopWatchers();
-  if(!u){if(ACCOUNT&&ACCOUNT.cloud){ACCOUNT=null;DB=DEFAULT_DB();}CL.authKnown=true;CL.uid=null;if(!ACCOUNT)render();return;}
-  CL.uid=u.uid;ACCOUNT={id:u.uid,cloud:true,name:u.name||(u.email||"").split("@")[0],email:u.email,provider:u.provider==="google.com"?"google":"email",photo:u.photo||""};
+  if(!u){CL.authKnown=true;CL.uid=null;if(!ACCOUNT||ACCOUNT.cloud){ACCOUNT=null;render();}return;}
+  CL.uid=u.uid;ACCOUNT={id:u.uid,cloud:true,name:u.name||(u.email||"").split("@")[0],email:u.email,provider:"email",photo:""};
   KEY="traveltropia.cloud."+u.uid;CL.tripHash={};CL.tripOwner={};CL.firstTrips=false;
   let data=null;try{data=await CL.api.loadUser(u.uid);}catch(e){console.warn(e);try{data=JSON.parse(LS.get(KEY));}catch(err){}}
   DB=Object.assign(DEFAULT_DB(),data||{});DB.trips=[];DB.meetups=[];
-  if(!data){DB.profile.name=ACCOUNT.name;if(u.photo)DB.profile.photo=u.photo;}
+  CL.fresh=!data;if(!data)DB.profile.name=ACCOUNT.name;
   normalize();CL.userHash=JSON.stringify(userDoc());
   if(!DB.profile.handle)await ensureHandle();
   CL.authKnown=true;S.plan=newPlan();
-  CL.unsubs.push(CL.api.watchTrips(u.uid,onTrips,e=>{console.warn(e);toast("Couldn't sync trips – check your connection");}));
+  CL.unsubs.push(CL.api.watchTrips(u.uid,onTrips,e=>{console.warn(e);if(e.code==="permission-denied"&&!CL.firstTrips){stopWatchers();clearTimeout(saveT);saveT=null;CL.uid=null;closeModal();openGuest();render();toast("Online trips aren't switched on yet (Firebase rules). Your trips are saved on this device for now.");return;}toast("Couldn't sync trips – check your connection");}));
   CL.unsubs.push(CL.api.watchFriendships(u.uid,onFriends,e=>console.warn(e)));
   MEET.mode="cloud";MEET.myId=u.uid;MEET.loading=true;
   CL.unsubs.push(CL.api.watchMeetups(list=>{MEET.list=list;MEET.loading=false;if(S.view==="meet")softRender();},e=>{MEET.loading=false;MEET.err="Meet-ups unavailable ("+(e.code||"error")+")";}));
@@ -2192,28 +2112,63 @@ const friendsIncoming=()=>CL.friendships.filter(f=>f.status==="pending"&&f.reque
 const friendsOutgoing=()=>CL.friendships.filter(f=>f.status==="pending"&&f.requester===CL.uid);
 function softRender(){const a=document.activeElement;const typing=a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&a.closest("#main");if(typing||$("#scrim")){CL.pendingRender=true;return;}render();}
 document.addEventListener("focusout",()=>{setTimeout(()=>{if(CL.pendingRender&&!$("#scrim")){const a=document.activeElement;if(!(a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName))){CL.pendingRender=false;render();}}},150);});
-function offerImport(){
-  if(DB.imported)return;const sources=[];
-  const g=LS.get("traveltropia.v1");if(g)sources.push(["traveltropia.v1","Guest data"]);
-  accounts().forEach(a=>{if(LS.get(keyFor(a.id)))sources.push([keyFor(a.id),"Local account “"+a.name+"”"]);});
-  const usable=sources.map(([k,l])=>{try{const d=JSON.parse(LS.get(k));return d&&((d.trips||[]).length||(d.visited||[]).length)?{k,l,n:(d.trips||[]).length,v:(d.visited||[]).length}:null;}catch(e){return null;}}).filter(Boolean);
-  if(!usable.length){DB.imported=true;save();return;}
-  setTimeout(()=>{if($("#scrim"))return;modal(`<div class="mh"><h2>Bring your trips online?</h2>${X}</div><p class="sub">We found TravelTropia data saved in this browser. Import it into your account so it's available on all your devices.</p>
-   ${usable.map(u=>`<label class="pack"><input type="checkbox" data-imp="${esc(u.k)}" checked><span><b>${esc(u.l)}</b> <span class="muted">· ${plural(u.n,"trip")} · ${plural(u.v,"place")} visited</span></span></label>`).join("")}
-   <div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" data-a="imp-skip">Not now</button><button class="btn pri" data-a="imp-go">Import</button></div>`);},600);
+/* ----- the old, separate TravelTropia accounts (Firebase project traveltropia-turk1905): read once, to move trips over ----- */
+const OLD={key:"AIzaSyDLlfTMlrEpytCv0bFkgPsM9WRvQvXjZ9k",project:"traveltropia-turk1905"};
+const fsVal=v=>{if(!v)return null;const k=Object.keys(v)[0],x=v[k];return k==="mapValue"?fsMap(x.fields):k==="arrayValue"?(x.values||[]).map(fsVal):k==="integerValue"||k==="doubleValue"?Number(x):k==="nullValue"?null:x;};
+const fsMap=f=>Object.fromEntries(Object.entries(f||{}).map(([k,v])=>[k,fsVal(v)]));
+function oldSession(){ // still signed in to the old account in this browser?
+  return new Promise(res=>{try{const r=indexedDB.open("firebaseLocalStorageDb");r.onupgradeneeded=()=>r.transaction.abort();r.onerror=()=>res(null);
+    r.onsuccess=()=>{const d=r.result;try{const q=d.transaction("firebaseLocalStorage").objectStore("firebaseLocalStorage").get("firebase:authUser:"+OLD.key+":[DEFAULT]");q.onsuccess=()=>{d.close();const u=q.result&&q.result.value;res(u&&u.stsTokenManager&&u.stsTokenManager.refreshToken?{email:u.email||"",refresh:u.stsTokenManager.refreshToken}:null);};q.onerror=()=>{d.close();res(null);};}catch(e){d.close();res(null);}};}catch(e){res(null);}});
 }
-function doImport(keys){
-  let n=0;keys.forEach(k=>{try{const d=JSON.parse(LS.get(k));(d.trips||[]).forEach(t=>{if(DB.trips.some(x=>x.id===t.id))return;t.owner=CL.uid;t.members=[CL.uid];migrateTrip(t);DB.trips.push(t);n++;});
+async function oldFetch(who){
+  const call=async(url,opt)=>{const r=await fetch(url,opt),j=await r.json().catch(()=>({}));if(!r.ok){const e=new Error(((Array.isArray(j)?j[0]:j).error||{}).message||"HTTP "+r.status);e.status=r.status;throw e;}return j;};
+  const json=b=>({method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(b)});
+  let id,ouid;
+  if(who.refresh){const j=await call("https://securetoken.googleapis.com/v1/token?key="+OLD.key,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:"grant_type=refresh_token&refresh_token="+enc(who.refresh)});id=j.id_token;ouid=j.user_id;}
+  else{const j=await call("https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key="+OLD.key,json({email:who.email,password:who.password,returnSecureToken:true}));id=j.idToken;ouid=j.localId;}
+  const root="https://firestore.googleapis.com/v1/projects/"+OLD.project+"/databases/(default)/documents",H={Authorization:"Bearer "+id};
+  let data={};try{data=fsMap((await call(root+"/users/"+ouid,{headers:H})).fields);}catch(e){if(e.status!==404)throw e;}
+  const q=json({structuredQuery:{from:[{collectionId:"trips"}],where:{fieldFilter:{field:{fieldPath:"members"},op:"ARRAY_CONTAINS",value:{stringValue:ouid}}}}});q.headers.Authorization=H.Authorization;
+  data.trips=(await call(root+":runQuery",q)).filter(r=>r.document).map(r=>Object.assign(fsMap(r.document.fields),{id:r.document.name.split("/").pop()}));
+  data.oldUid=ouid;return data;
+}
+const oldMsg=e=>/INVALID_LOGIN|INVALID_PASSWORD|EMAIL_NOT_FOUND/.test(e.message)?"That e-mail and password don't match the old account.":/TOO_MANY/.test(e.message)?"Too many tries. Wait a few minutes.":!e.status?"No connection. Check your internet.":"That didn't work ("+e.message.slice(0,60)+").";
+function oldMoveModal(){
+  modal(`<div class="mh"><h2>Bring your old trips over</h2>${X}</div><form data-form="oldmove" class="grid" style="gap:12px"><p class="sub">Did you have a TravelTropia account before? Sign in with it once and your trips, visited countries and profile are copied to your TropVerse account. The old account isn't changed.</p>
+   <div class="field"><label>Old e-mail</label><input class="inp" type="email" name="e" autocomplete="off" required></div>
+   <div class="field"><label>Old password</label><div class="pw"><input class="inp" type="password" name="p" autocomplete="off" required><button type="button" class="btn icon ghost" data-a="pw-toggle" title="Show password">👁️</button></div></div>
+   <div class="auth-err" id="autherr" role="alert"></div><div class="row" style="justify-content:flex-end"><button type="button" class="btn" data-a="close">Cancel</button><button class="btn pri">Copy my trips</button></div></form>`);
+}
+let FOUND={};
+async function offerImport(){
+  if(DB.imported)return;const uidNow=CL.uid,found=[];
+  const local=(k,l)=>{try{const d=JSON.parse(LS.get(k));if(d)found.push({k,l,d});}catch(e){}};
+  const ses=await oldSession();if(ses){try{found.push({k:"old",l:"Your old TravelTropia account"+(ses.email?" ("+ses.email+")":""),d:await oldFetch(ses)});}catch(e){console.warn("old account:",e.message);}}
+  local("traveltropia.v1","Trips made without an account");accounts().forEach(a=>local(keyFor(a.id),"Local account “"+a.name+"”"));
+  if(CL.uid!==uidNow)return;
+  const usable=found.filter(u=>(u.d.trips||[]).length||(u.d.visited||[]).length);
+  if(!usable.length){if(!ses){DB.imported=true;save();}return;}
+  FOUND=Object.fromEntries(usable.map(u=>[u.k,u.d]));
+  setTimeout(()=>{if($("#scrim")){DB.imported=false;return;}modal(`<div class="mh"><h2>Bring your trips along?</h2>${X}</div><p class="sub">We found TravelTropia data from before. Copy it to your TropVerse account so it's on all your devices.</p>
+   ${usable.map(u=>`<label class="pack"><input type="checkbox" data-imp="${esc(u.k)}" checked><span><b>${esc(u.l)}</b> <span class="muted">· ${plural((u.d.trips||[]).length,"trip")} · ${plural((u.d.visited||[]).length,"country","countries")} visited</span></span></label>`).join("")}
+   <div class="row" style="justify-content:flex-end;margin-top:14px"><button class="btn" data-a="imp-skip">No thanks</button><button class="btn pri" data-a="imp-go">Copy</button></div>`);},600);
+}
+function doImport(keys){importData(keys.map(k=>FOUND[k]).filter(Boolean));}
+function importData(list){
+  let n=0;list.forEach(d=>{
+    if(CL.fresh&&d.profile&&(d.profile.name||"Traveler")!=="Traveler"){const h=DB.profile.handle;DB.profile=Object.assign({},DB.profile,d.profile,{handle:h});DB.settings=Object.assign({},DB.settings,d.settings||{});CL.fresh=false;}
+    (d.trips||[]).forEach(o=>{if(!o||!o.id)return;const nid=(o.id+"-"+CL.uid.slice(0,8)).slice(0,60);if(DB.trips.some(x=>x.id===o.id||x.id===nid))return;const t=JSON.parse(JSON.stringify(o));t.id=nid;t.owner=CL.uid;t.members=[CL.uid];t.public=false;
+      (t.group||[]).forEach(p=>{if(p.uid&&p.uid===d.oldUid){p.uid=CL.uid;p.me=true;}else delete p.uid;});if(d.oldUid)(t.group||[]).forEach(p=>{if(p.uid!==CL.uid)delete p.me;});else (t.group||[]).forEach(p=>{if(p.me)p.uid=CL.uid;});
+      migrateTrip(t);DB.trips.push(t);n++;});
     (d.visited||[]).forEach(cc=>{if(!DB.visited.includes(cc))DB.visited.push(cc);});(d.wishlist||[]).forEach(cc=>{if(!DB.wishlist.includes(cc)&&!DB.visited.includes(cc))DB.wishlist.push(cc);});
-    (d.friends||[]).forEach(f=>{if(!DB.friends.some(x=>x.id===f.id))DB.friends.push(f);});Object.assign(DB.trivia,d.trivia||{});}catch(e){}});
-  DB.imported=true;save();render();toast(`✓ Imported ${plural(n,"trip")}`);
+    (d.friends||[]).forEach(f=>{if(!DB.friends.some(x=>x.id===f.id))DB.friends.push(f);});DB.trivia=Object.assign({},d.trivia||{},DB.trivia);});
+  DB.imported=true;normalize();save();render();toast(`✓ Copied ${plural(n,"trip")}`);
 }
-function authMsg(e){const c=(e&&e.code)||"";return ({"auth/email-already-in-use":"There's already an account with that e-mail – try logging in.","auth/invalid-credential":"E-mail or password is incorrect.","auth/wrong-password":"E-mail or password is incorrect.","auth/user-not-found":"No account with that e-mail.","auth/weak-password":"Password must be at least 6 characters.","auth/invalid-email":"That e-mail address doesn't look right.","auth/popup-closed-by-user":"The Google window was closed – try again.","auth/popup-blocked":"Your browser blocked the pop-up – allow pop-ups and try again.","auth/operation-not-allowed":"This sign-in method isn't switched on yet in Firebase (see README).","auth/unauthorized-domain":"This website address isn't authorised in Firebase yet (see README).","auth/too-many-requests":"Too many attempts – wait a moment and try again.","auth/network-request-failed":"No connection – check your internet."})[c]||("Something went wrong ("+(c||e.message||"error")+").");}
 
 /* ---------- Social UI ---------- */
 function personAv(uid,size){const p=CL.profiles[uid]||{};return avatar({uid,name:p.name},size);}
 function friendsSection(){
-  if(!isCloud())return `<div class="card pad section"><div class="eyebrow">Friends</div><h3>Travel with friends online</h3><p class="sub">${CLOUD_ON?"Sign in with an account to add friends, share trips and chat.":"Real friends, shared trips and chat work once the site is connected to its online database (see README)."}</p></div>`;
+  if(!isCloud())return `<div class="card pad section"><div class="eyebrow">Friends</div><h3>Travel with friends online</h3><p class="sub">${"Sign in to TropVerse to add friends, share trips and chat."}</p></div>`;
   const fr=friendsAccepted(),inc=friendsIncoming(),out=friendsOutgoing();
   return `<div class="card pad section"><div class="spread"><div><div class="eyebrow">Friends</div><h3>Your travel crew</h3><div class="muted">Your handle is <b>@${esc(DB.profile.handle||"…")}</b> – share it so friends can add you.</div></div>
     <form class="row" data-form="addfriend"><div class="search" style="width:230px">${ic("search")}<input class="inp" name="h" placeholder="@handle" required></div><button class="btn pri">${ic("userplus","sm")} Add friend</button></form></div>
@@ -2234,7 +2189,7 @@ function friendModal2(uid){
 function shareModal(){
   const t=getTrip(S.tripId);if(!t)return;
   if(!isCloud()){modal(`<div class="mh"><h2>Share this trip</h2>${X}</div><p class="sub">Send the itinerary as a picture, PDF or text.</p><div class="row"><button class="btn" data-a="export">${ic("image","sm")} Image / PDF</button><button class="btn" data-a="share">${ic("copy","sm")} Copy as text</button></div>
-   <p class="muted" style="margin-top:14px">${CLOUD_ON?"Log in with an account to plan together with friends in real time.":"Once this site is connected to its online database, you can invite friends to edit together and share a public link."}</p>`);return;}
+   <p class="muted" style="margin-top:14px">Sign in to TropVerse to plan together with friends in real time.</p>`);return;}
   const owner=t.owner===CL.uid;const mem=(t.members||[]);const fr=friendsAccepted().filter(f=>!mem.includes(f.uid));
   const link=location.origin+location.pathname+"#view-"+t.id;
   modal(`<div class="mh"><h2>Share & travel together</h2>${X}</div>
@@ -2248,7 +2203,7 @@ function shareModal(){
   <div class="row" style="justify-content:space-between;margin-top:18px">${owner?"<span></span>":`<button class="btn ghost danger" data-a="trip-leave">Leave this trip</button>`}<div class="row"><button class="btn" data-a="export">${ic("image","sm")} Image / PDF</button><button class="btn pri" data-a="close">Done</button></div></div>`,"wide");
 }
 function chatHTML(t){
-  if(!isCloud())return `<div class="card pad empty"><div class="big">💬</div><p>Trip chat works when you're signed in online${CLOUD_ON?"":" (the site needs its online database – see README)"}.</p></div>`;
+  if(!isCloud())return `<div class="card pad empty"><div class="big">💬</div><p>Trip chat works when you're signed in to TropVerse.</p></div>`;
   if(CL.msgTrip!==t.id){if(CL.msgUnsub)CL.msgUnsub();CL.msgs=[];CL.msgTrip=t.id;CL.msgUnsub=CL.api.watchMessages(t.id,l=>{CL.msgs=l;const box=$("#chatlist");if(box){box.innerHTML=chatList();box.scrollTop=box.scrollHeight;}},e=>console.warn(e));}
   return `<div class="card chat" style="max-width:820px"><div class="chathead"><b>Trip chat</b><span class="muted">${(t.members||[]).length>1?plural(t.members.length,"person","people"):"Invite friends via Share to chat together"}</span></div><div class="chatlist" id="chatlist">${chatList()}</div>
    <form class="chatform" data-form="chat"><input class="inp" name="m" placeholder="Write a message…" autocomplete="off" required maxlength="1000"><button class="btn pri">${ic("arrow","sm")}</button></form></div>`;
@@ -2277,11 +2232,11 @@ async function vPublic(m,id){
 /* ---------- Boot ---------- */
 S.plan=newPlan();
 (function boot(){
-  let ses=null;try{ses=JSON.parse(SS.get(SES_KEY)||LS.get(SES_KEY));}catch(e){}
-  if(ses&&ses.id){const acc=ses.id==="guest"?GUEST:accounts().find(a=>a.id===ses.id);if(acc)openAccount(acc,!!LS.get(SES_KEY));}
-  if(CLOUD_ON)startCloud();
+  const cloud=CLOUD_ON&&(signedIn()||/^#view-/.test(location.hash));
+  if(cloud)startCloud();else{CL.authKnown=true;openGuest();}
+  window.addEventListener("storage",e=>{if(e.key==="tropverse.auth"&&signedIn()!==isCloud())location.reload();});
   loadRates();
-  fromHash();if(!CLOUD_ON)initShared();
+  fromHash();if(!cloud)initShared();
   (window.requestIdleCallback||(f=>setTimeout(f,400)))(()=>{try{worldPaths();}catch(e){}});
   if(ACCOUNT)maybeWelcome();
 })();

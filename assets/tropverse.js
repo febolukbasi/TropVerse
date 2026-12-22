@@ -369,7 +369,7 @@
       '<div class="tv-do" hidden></div>' +
       '<nav class="tv-switcher__grid">' + items + '<p class="tv-switcher__none" hidden>No site matches.</p></nav>' +
       '<div class="tv-switcher__stuff" hidden></div>' +
-      '<div class="tv-switcher__foot"><span><span class="tv-kbd">Ctrl</span> <span class="tv-kbd">K</span> opens this anywhere</span><a href="' + siteUrl(hub) + '">TropVerse home →</a></div>' +
+      '<div class="tv-switcher__foot"><span><span class="tv-kbd">Ctrl</span> <span class="tv-kbd">K</span> opens this anywhere</span><span><a href="' + siteUrl(hub) + '#syncCard">' + (signedIn() ? "Account" : "Sign in") + '</a> · <a href="' + siteUrl(hub) + '">TropVerse home →</a></span></div>' +
       "</div></div>";
 
     var sw = bar.querySelector(".tv-switcher");

@@ -17,7 +17,7 @@
   const AUTH = "tropverse.auth", META = "tropverse.sync", MAX = 900000;
 
   /* key -> the tool that owns it. Left out on purpose: TropPass, TropQR, TropDev and TropText (they can hold
-     passwords or private text), drawings and closet photos (too big), TravelTropia (it has its own account). */
+     passwords or private text), drawings and closet photos (too big), TravelTropia (it saves its trips to the same account by itself). */
   const KEYS = {
     "tropgym.v1": "tropgym", "tropbudget.v1": "tropbudget", "tropnotes.v1": "tropnotes", "tropshop.v1": "tropshop", "tropcards.v1": "tropcards",
     "tropchef.v1": "tropchef", "tropsave.v1": "tropsave", "tropsplit.v1": "tropsplit", "troppack.v1": "troppack", "trally.v1": "trally",
@@ -134,9 +134,9 @@
     forget(); saveAuth({ uid: j.localId, email: j.email, rt: j.refreshToken, id: j.idToken, exp: Date.now() + (+j.expiresIn - 120) * 1000 });
     watch(); tell(); return sync();
   }
-  async function token() {
+  async function token(force) {
     const now = readJ(AUTH, null); if (!now || !now.rt) { auth = null; throw Object.assign(new Error("signed out"), { gone: true }); }
-    auth = now; if (auth.id && auth.exp > Date.now()) return auth.id;
+    auth = now; if (!force && auth.id && auth.exp > Date.now()) return auth.id;
     const r = await fetch(`https://securetoken.googleapis.com/v1/token?key=${API_KEY}`, { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: "grant_type=refresh_token&refresh_token=" + encodeURIComponent(auth.rt) });
     const j = await r.json().catch(() => ({}));
     if (!r.ok) { const m = (j.error && j.error.message) || ""; if (/TOKEN_EXPIRED|USER_|INVALID_REFRESH|INVALID_GRANT/.test(m)) { saveAuth(null); status.error = "You've been signed out. Sign in again to keep syncing."; throw Object.assign(new Error(m), { gone: true }); } throw Object.assign(new Error(m || "token"), { status: r.status }); }
@@ -259,11 +259,28 @@
 
   window.TropCloud = {
     user: () => (auth ? { email: auth.email } : null),
+    uid: () => (auth ? auth.uid : null),
+    token,
     status: () => ({ ...status, at: status.at || readJ(META, {}).at || 0, waiting }),
     signIn: (e, p) => enter("signInWithPassword", e, p),
     signUp: (e, p) => enter("signUp", e, p),
     reset: (email) => account("sendOobCode", { requestType: "PASSWORD_RESET", email: String(email).trim() }),
     signOut: async () => { await sync(); clearTimeout(timer); saveAuth(null); forget(); status.at = 0; status.error = ""; tell(); },
+    /* everything this account has in users/<you>/data, then the account. Data on this device stays. */
+    canDelete: async () => {
+      const id = await token();
+      const at = JSON.parse(atob(id.split(".")[1].replace(/-/g, "+").replace(/_/g, "/"))).auth_time * 1000;
+      if (Date.now() - at > 4 * 60000) throw Object.assign(new Error("For safety, sign out, sign in again and then delete your account."), { code: "auth/requires-recent-login" });
+    },
+    deleteAccount: async () => {
+      const id = await token(), uid = auth.uid, headers = { Authorization: "Bearer " + id };
+      await window.TropCloud.canDelete();
+      const rows = await post(`${FS}/users/${uid}:runQuery`, { structuredQuery: { from: [{ collectionId: "data" }], select: { fields: [{ fieldPath: "u" }] } } }, { headers });
+      const writes = rows.filter((r) => r.document).map((r) => ({ delete: r.document.name }));
+      if (writes.length) await post(`${FS}:commit`, { writes }, { headers });
+      await account("delete", { idToken: id });
+      clearTimeout(timer); saveAuth(null); forget(); status.at = 0; status.error = ""; tell();
+    },
     sync, merge
   };
   if (auth) { watch(); sync(); }
