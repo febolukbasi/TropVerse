@@ -6,7 +6,20 @@
 "use strict";
 const P = window.TropPath = window.TropPath || {};
 const paths = P.paths = P.paths || {};
-P.unit = (lang, u) => { (paths[lang] = paths[lang] || []).push(u); };
+P.unit = (lang, u) => {
+  if (lang === "html" || lang === "css") u.lessons.forEach(l => { l.file = l.file || lang; });
+  const list = (paths[lang] = paths[lang] || []).filter(x => x.n !== u.n); list.push(u); paths[lang] = list;
+};
+/* Short builders for checks. Each returns [label, code]; the code is a string because it runs inside the sandbox. */
+const J = JSON.stringify, rx = r => r ? `/${r.source}/${r.flags}` : "null";
+P.ck = {
+  run: (label, code, opts) => [label, `async t => { ${code} }`, opts],
+  has: (label, sel, min = 1, msg) => [label, `t => t.count(${J(sel)}, ${min}, ${J(msg || "")})`],
+  text: (label, sel, re, msg) => [label, `t => t.match(${J(sel)}, ${rx(re)}, ${J(msg || "")})`],
+  attr: (label, sel, a, re, msg) => [label, `t => t.attr(${J(sel)}, ${J(a)}, ${rx(re)}, ${J(msg || "")})`],
+  css: (label, sel, prop, want, opts) => [label, `t => t.style(${J(sel)}, ${J(prop)}, ${J(want)})`, opts],
+  num: (label, sel, prop, min, max, opts) => [label, `t => t.num(${J(sel)}, ${J(prop)}, ${min}, ${max == null ? "null" : max})`, opts],
+};
 
 /* ---------- loop guard ---------- */
 function guard(code) {
@@ -137,6 +150,36 @@ function sandboxRuntime(cfg) {
     press: (key, s) => { const el = s ? find(s) : document.body; el.dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true, cancelable: true })); },
     sleep: ms => new Promise(r => later(r, ms)),
   };
+  const all = (s, msg) => { const l = Array.from(document.querySelectorAll(s)); return l.length ? l : miss(msg || "I couldn't find " + s + " on the page."); };
+  const words = el => el.textContent.replace(/\s+/g, " ").trim();
+  const COLOR = /color$/i;
+  Object.assign(T, {
+    count: (s, min = 1, msg) => { const n = document.querySelectorAll(s).length; return n >= min ? true : miss(msg || (min === 1 ? "I couldn't find " + s + " on the page." : "I need at least " + min + " of " + s + ", but found " + n + ".")); },
+    match: (s, re, msg) => all(s, msg).some(el => re ? re.test(words(el)) : words(el)) ? true : miss(msg || (re ? "No " + s + " has the text I expected." : s + " needs some text in it.")),
+    attr: (s, a, re, msg) => all(s, msg).some(el => el.hasAttribute(a) && (re ? re.test(el.getAttribute(a).trim()) : el.getAttribute(a).trim())) ? true : miss(msg || "Give " + s + " a suitable " + a + " attribute."),
+    css: (s, prop) => getComputedStyle(find(s)).getPropertyValue(prop.replace(/[A-Z]/g, c => "-" + c.toLowerCase())).trim(),
+    px: (s, prop) => parseFloat(T.css(s, prop)) || 0,
+    rgb: c => { const i = document.createElement("i"); i.style.color = c; document.body.appendChild(i); const v = getComputedStyle(i).color; i.remove(); return v; },
+    style: (s, prop, want) => {
+      const colour = COLOR.test(prop);
+      return all(s).every(el => { const got = getComputedStyle(el).getPropertyValue(prop).trim(); return colour ? got === T.rgb(want) : [].concat(want).some(w => got === w); }) ? true
+        : miss(prop + " of " + s + " should be " + [].concat(want)[0] + ", but it is " + (T.css(s, prop) || "not set") + ".");
+    },
+    num: (s, prop, min, max) => all(s).every(el => { const v = parseFloat(getComputedStyle(el).getPropertyValue(prop)); return v >= min - .5 && (max == null || v <= max + .5); }) ? true
+      : miss(prop + " of " + s + " should be " + (max == null ? "at least " + min : min === max ? "exactly " + min : "between " + min + " and " + max) + ", but it is " + T.css(s, prop) + "."),
+    box: s => find(s).getBoundingClientRect(),
+    /* every style rule, with the @media text it sits inside */
+    rules: () => { const out = []; const walk = (list, media) => { for (const r of list) { if (r.selectorText) out.push({ sel: r.selectorText, style: r.style, media }); if (r.cssRules && !r.selectorText) walk(r.cssRules, r.media ? r.media.mediaText : media); } }; for (const sh of document.styleSheets) walk(sh.cssRules, ""); return out; },
+    rule: (re, prop, msg) => T.rules().some(r => re.test(r.sel) && (!prop || r.style.getPropertyValue(prop))) ? true : miss(msg || "I couldn't find a CSS rule for that with " + prop + "."),
+    /* the learner's HTML read as a whole file, for doctype, head and title */
+    doc: () => new DOMParser().parseFromString(cfg.src || "", "text/html"),
+  });
+  // in-page links scroll instead of loading the site inside the preview
+  addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a || e.defaultPrevented) return;
+    e.preventDefault(); const to = a.getAttribute("href").slice(1), el = to && document.getElementById(to);
+    el ? el.scrollIntoView({ behavior: "smooth" }) : scrollTo(0, 0);
+  });
   window.__check = async fn => {
     await T.sleep(20);
     try { await fn(T); send({ result: { ok: true } }); }
@@ -157,7 +200,7 @@ function buildDoc(o) {
   try { js = guard(o.js || ""); } catch (e) { syntax = bad(e); }
   // scripts typed into the HTML get the same loop guard
   const html = (o.html || "").replace(/(<script\b[^>]*>)([\s\S]*?)(<\/script>)/gi, (m, a, code, z) => { try { return a + guard(code) + z; } catch (e) { syntax = syntax || bad(e); return ""; } }) + (o.helper || "");
-  const cfg = { id, check: !!o.check, mock: o.mock || null, store: o.store || {}, offset: 0, lines: (o.js || "").split("\n").length };
+  const cfg = { id, check: !!o.check, mock: o.mock || null, store: o.store || {}, src: o.check ? o.src || "" : "", offset: 0, lines: (o.js || "").split("\n").length };
   const head = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>${o.theme || ""}${o.css || ""}</style></head><body>${html}\n`;
   const rt = c => `<script>(${sandboxRuntime.toString()})(${JSON.stringify(c).replace(/</g, "\\u003c")})<\/script>`;
   // the runtime goes first so it catches errors from the very first line
@@ -179,10 +222,12 @@ const newFrame = () => { const f = document.createElement("iframe"); f.setAttrib
 /* Run one check in its own hidden frame. */
 function runCheck(item, code, check) {
   const [label, fn, opts = {}] = check;
-  const doc = buildDoc(Object.assign(parts(item, code), { check: fn.toString(), mock: opts.mock, store: opts.store }));
+  const files = parts(item, code);
+  const doc = buildDoc(Object.assign(files, { check: fn.toString(), mock: opts.mock, store: opts.store, src: files.html }));
   if (doc.syntax) return Promise.resolve({ label, ok: false, msg: doc.syntax });
   return new Promise(resolve => {
     const f = newFrame(); f.className = "tp-hidden"; f.setAttribute("aria-hidden", "true"); f.tabIndex = -1;
+    if (opts.width) f.style.width = opts.width + "px";
     let off, done = false;
     const end = r => { if (done) return; done = true; clearTimeout(to); off(); f.remove(); resolve(Object.assign({ label }, r)); };
     const to = setTimeout(() => end({ ok: false, msg: "This took too long. Is something waiting for ever, or looping?" }), 6000);
@@ -226,9 +271,10 @@ const DRAFTS = "tropcode:drafts";
 const drafts = () => { try { return JSON.parse(localStorage.getItem(DRAFTS)) || {}; } catch (e) { return {}; } };
 const setDraft = (id, v) => { const d = drafts(); d[id] = v; try { localStorage.setItem(DRAFTS, JSON.stringify(d)); } catch (e) {} };
 
-function themeCss() {
+function themeCss(soft) {
   const s = getComputedStyle(document.body), v = (n, d) => (s.getPropertyValue(n) || "").trim() || d;
   const dark = document.documentElement.dataset.theme !== "light";
+  if (soft) return `:root{color-scheme:${dark ? "dark" : "light"}}body{background:${v("--card", "#151b20")};color:${v("--ink", "#d9e2de")};font-family:system-ui,sans-serif}a{color:${v("--accent", "#5bb5a2")}}\n`;
   return `:root{color-scheme:${dark ? "dark" : "light"};--bg:${v("--card", "#151b20")};--panel:${v("--card2", "#1b2329")};--ink:${v("--ink", "#d9e2de")};--line:${v("--line", "#26313a")};--accent:${v("--accent", "#5bb5a2")};--accent-ink:${v("--accent-ink", "#0c1f1b")};--bad:#d47a6a}
 *{box-sizing:border-box}body{margin:0;padding:14px;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;overflow-wrap:anywhere}
 button,input,select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:8px 12px;min-height:40px;max-width:100%}
@@ -242,7 +288,7 @@ function live(item, code, frameBox, consoleBox, storeKey) {
   consoleBox.textContent = ""; consoleBox.classList.add("hidden");
   let store = {};
   if (storeKey) { try { store = JSON.parse(localStorage.getItem(storeKey)) || {}; } catch (e) {} }
-  const doc = buildDoc(Object.assign(parts(item, code), { theme: themeCss(), store }));
+  const doc = buildDoc(Object.assign(parts(item, code), { theme: themeCss(item.soft || item.file === "html" || item.file === "css"), store }));
   const write = (text, err) => {
     consoleBox.classList.remove("hidden");
     if (consoleBox.childElementCount >= 200) return;
@@ -262,8 +308,10 @@ function live(item, code, frameBox, consoleBox, storeKey) {
 }
 
 /* Code editor with a row of symbols that are awkward to type on a phone. */
-function editorHtml(label) {
-  return `<div class="tp-keys" aria-label="Insert a symbol">${["{", "}", "(", ")", "[", "]", "=", "=>", "\"", "`", "${}", ";", "<", ">", "+", "!", "&&", "||", "  "].map(k => `<button type="button" data-k="${esc(k)}">${k === "  " ? "Tab" : esc(k)}</button>`).join("")}</div>
+const KEYS = { js: ["{", "}", "(", ")", "[", "]", "=", "=>", "\"", "`", "${}", ";", "<", ">", "+", "!", "&&", "||", "  "],
+  html: ["<", ">", "/", "=", "\"", "</", "!", "-", "#", "{", "}", ":", ";", "  "], css: ["{", "}", ":", ";", ".", "#", "-", "(", ")", "%", ",", "@", "\"", "  "] };
+function editorHtml(label, lang) {
+  return `<div class="tp-keys" aria-label="Insert a symbol">${(KEYS[lang] || KEYS.js).map(k => `<button type="button" data-k="${esc(k)}">${k === "  " ? "Tab" : esc(k)}</button>`).join("")}</div>
   <textarea class="editor tp-ed" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="${esc(label)}"></textarea>`;
 }
 function bindEditor(box, value, onInput, run) {
@@ -304,10 +352,10 @@ const unitDone = (lang, u) => u.lessons.filter((l, i) => lessonDone(lessonId(lan
 function viewPath(lang, app) {
   const us = units(lang), c = P.counts(lang);
   const done = us.reduce((a, u) => a + unitDone(lang, u), 0), pdone = us.filter(u => u.project && projState(projId(lang, u)).done).length;
-  const bank = window.TropPractice;
+  const bank = window.TropPractice, key = k => lang === "js" ? k : lang + "-" + k;
   const chapters = us.map(u => {
     const nodes = u.lessons.map((l, i) => ({ label: l.t, n: i + 1, href: href(lang, `u${u.n}l${i + 1}`), done: lessonDone(lessonId(lang, u, i)) }));
-    const sets = bank ? u.lessons.map((l, i) => [`u${u.n}l${i + 1}`, bank.lessons[`u${u.n}l${i + 1}`] || []]) : [];
+    const sets = bank ? u.lessons.map((l, i) => [`u${u.n}l${i + 1}`, bank.lessons[key(`u${u.n}l${i + 1}`)] || []]) : [];
     const all = sets.flatMap(x => x[1]), got = all.filter(e => S().s[e.id]).length, open = sets.find(x => x[1].some(e => !S().s[e.id])) || sets[0];
     if (all.length) nodes.push({ type: "game", label: "Chapter games", meta: `${got}/${all.length}`, href: `#${lang}-practice/${open[0]}`, done: got === all.length });
     if (u.project) { const st = projState(projId(lang, u)); nodes.push({ type: "project", label: "Project: " + u.project.title, meta: st.done ? "built" : st.step ? `step ${st.step + 1} of ${u.project.steps.length}` : "", href: href(lang, "p" + u.n), done: !!st.done }); }
@@ -317,13 +365,13 @@ function viewPath(lang, app) {
     <div class="gtop"><a href="#${lang}" class="btn sm ghost">← ${esc(A.LANGS[lang].name)}</a></div>
     <div class="sechead"><div><h2>${esc(A.LANGS[lang].name)} path</h2><p>${c.lessons} lessons and ${c.projects} real projects. ${done}/${c.lessons} lessons and ${pdone}/${c.projects} projects done.</p></div></div>
     ${A.mapHtml(chapters)}
-    <p class="status">Prefer a quick overview? <a href="#${lang}-learn">Short lessons and glossary</a>.</p>
+    <p class="status">Prefer a quick overview? <a href="#${lang}-learn">Short lessons and glossary</a>.${P.finals[lang] ? ` The earlier small builds are on the <a href="#${lang}-map">chapter map</a>.` : ""}</p>
   </div></section>`;
 }
 
 /* link to the lesson's eight exercises */
 function practice(lang, lesson) {
-  const set = window.TropPractice && window.TropPractice.lessons[lesson];
+  const set = window.TropPractice && window.TropPractice.lessons[lang === "js" ? lesson : lang + "-" + lesson];
   if (!set) return "";
   const solved = set.filter(e => S().s[e.id]).length;
   return `<p style="margin-top:14px"><a class="btn" href="#${lang}-practice/${lesson}">Practise in the games · ${solved}/${set.length}</a></p>`;
@@ -340,7 +388,7 @@ function viewLesson(lang, app, u, i) {
     <div class="card" id="tpTask"><div class="qhead"><span class="pill l1">Your turn</span>${lessonDone(id) ? '<span class="pass">✓ done</span>' : "<span>+20 XP</span>"}</div>
       <p>${rich(l.task)}</p>
       ${l.html ? `<div class="previewlab">The page you're working with</div><pre class="code">${A.hlCode(l.html, "html")}</pre>` : ""}
-      ${editorHtml("Your code")}
+      ${editorHtml("Your code", lang)}
       <div class="actions"><button class="btn pri" id="tpCheck">Check</button><button class="btn" id="tpRun">▶ Run</button>${A.explainBtn}<span class="sp"></span><button class="btn sm ghost" id="tpHint">Hint</button><button class="btn sm ghost" id="tpReset">Reset</button></div>
       ${A.explainNote}
       <p class="note hidden" id="tpHintText">${rich(l.hint)}</p>
@@ -392,19 +440,32 @@ function projectStart(lang, u) {
   }
   return p.start;
 }
+/* The finished files of an earlier project: the learner's own if they built it, otherwise the model answer. */
+function carried(id) {
+  const [lang, n] = id.split("-p"), u = units(lang).find(x => x.n === +n), p = u.project;
+  const base = p.carry ? carried(p.carry) : { html: markupOf(p), css: prettyCss(p.css), js: "" };
+  const model = Object.assign({}, base, ...p.steps.map(s => s.files || {}));
+  if (!projState(id).done) return model;
+  const mine = filesOf(lang, u);
+  return { html: mine.html, css: mine.css, js: mine.js };
+}
 /* The learner's three files, falling back to the starting ones. */
 function filesOf(lang, u) {
   const p = u.project, st = projState(pid(lang, u));
+  const base = p.carry ? carried(p.carry) : null, more = p.more || {};
+  const add = f => base[f].replace(/\s*$/, "\n") + (p.carry && more[f] ? more[f] : "");
+  if (base) return { html: st.html ?? add("html"), css: st.css ?? add("css"), js: st.code ?? (base.js || p.start || "") };
   return { html: st.html ?? markupOf(p), css: st.css ?? prettyCss(p.css), js: st.code ?? projectStart(lang, u) };
 }
-const pageItem = (p, files) => ({ html: files.html, css: files.css, helper: helperOf(p) });
+const pageItem = (p, files) => ({ html: files.html, css: files.css, helper: helperOf(p), soft: p.plain });
 
-function pageFile(title, files, helper) {
-  return `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${esc(title)}</title>\n<style>\n${themeCss()}${files.css}</style>\n</head>\n<body>\n${files.html}${helper || ""}\n<script>\n${escScript(files.js)}\n</scr` + `ipt>\n</body>\n</html>\n`;
+function pageFile(title, files, helper, plain) {
+  if (plain) { const h = new DOMParser().parseFromString(files.html, "text/html").querySelector("h1"); title = h && h.textContent.trim() || title; }
+  return `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${esc(title)}</title>\n<style>\n${plain ? "" : themeCss()}${files.css}</style>\n</head>\n<body>\n${files.html}${helper || ""}\n<script>\n${escScript(files.js)}\n</scr` + `ipt>\n</body>\n</html>\n`;
 }
-function download(title, files, helper) {
+function download(title, files, helper, plain) {
   const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([pageFile(title, files, helper)], { type: "text/html" }));
+  a.href = URL.createObjectURL(new Blob([pageFile(title, files, helper, plain)], { type: "text/html" }));
   a.download = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".html";
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
@@ -421,7 +482,7 @@ function tabbedEditor(box, files, first, onChange, run) {
   return { show, refresh: () => show(cur) };
 }
 const filesText = files => FILES.map(([f, n]) => files[f] && files[f].trim() ? `--- ${n} ---\n${files[f]}` : "").filter(Boolean).join("\n");
-const tabsHtml = label => `<div class="seg tp-tabs" role="tablist" aria-label="File">${FILES.map(([f, n]) => `<button type="button" role="tab" data-file="${f}">${n}</button>`).join("")}</div>${editorHtml(label)}`;
+const tabsHtml = (label, lang) => `<div class="seg tp-tabs" role="tablist" aria-label="File">${FILES.map(([f, n]) => `<button type="button" role="tab" data-file="${f}">${n}</button>`).join("")}</div>${editorHtml(label, lang)}`;
 
 function viewProject(lang, app, u, at, back) {
   const p = u.project, id = pid(lang, u), st = projState(id), n = p.steps.length;
@@ -440,7 +501,7 @@ function viewProject(lang, app, u, at, back) {
     <div class="tp-steps">${p.steps.map((s, j) => `<button data-step="${j}" class="${j === k ? "on" : ""} ${st.done || j < reached ? "ok" : ""}" ${j > reached ? "disabled" : ""} aria-label="Step ${j + 1}">${st.done || j < reached ? "✓" : j + 1}</button>`).join("")}</div>
     <div class="tp-split">
       <div class="card" id="tpTask"><h3>Step ${k + 1} of ${n}: ${esc(step.title)}</h3>${step.task.map(t => `<p>${rich(t)}</p>`).join("")}
-        ${tabsHtml("Your project code")}
+        ${tabsHtml("Your project code", lang)}
         <div class="actions"><button class="btn pri" id="tpCheck">Check step ${k + 1}</button><button class="btn" id="tpRun">▶ Run</button>${A.explainBtn}<span class="sp"></span><button class="btn sm ghost" id="tpHint">Hint</button></div>
         ${A.explainNote}
         <p class="note hidden" id="tpHintText">${rich(step.hint)}</p>
@@ -479,22 +540,23 @@ function viewProject(lang, app, u, at, back) {
     } else { A.beep("bad"); extra = '<div class="fb bad"><b>Not yet. Read the note next to ✗ and try again.</b></div>'; }
     q("#tpRes").innerHTML = resultsHtml(shown) + extra;
     const go = q("#tpGo"); if (go) go.onclick = () => { viewProject(lang, app, u, k + 1, back); window.scrollTo(0, 0); };
-    const dl = q("#tpDl2"); if (dl) dl.onclick = () => download(p.title, files, helperOf(p));
+    const dl = q("#tpDl2"); if (dl) dl.onclick = () => download(p.plain ? "My website" : p.title, files, helperOf(p), p.plain);
     run();
   };
   const changed = f => { saveFile(f); clearTimeout(deb); deb = setTimeout(() => { try { guard(files.js); } catch (e) { return; } if (q("#tpView").isConnected) run(); }, 1200); };
-  const ed = tabbedEditor(q("#tpTask"), files, step.tab || "js", changed, check);
+  const ed = tabbedEditor(q("#tpTask"), files, step.tab || (lang === "html" || lang === "css" ? lang : "js"), changed, check);
   app.querySelectorAll("[data-step]").forEach(b => b.onclick = () => viewProject(lang, app, u, +b.dataset.step, back));
   q("#tpCheck").onclick = check;
   q("[data-explain]").onclick = () => A.explain(lang, `${p.title}, step ${k + 1}: ${step.title}. ${step.task.join(" ")}`, filesText(files), [q("#tpRes"), q("#tpOut .err") && q("#tpOut")]);
   q("#tpRun").onclick = () => { run(); if (innerWidth < 900) q("#tpView").scrollIntoView({ block: "center", behavior: "smooth" }); };
   q("#tpHint").onclick = () => q("#tpHintText").classList.toggle("hidden");
   q("#tpSol").onclick = e => { q("#tpSolBox").classList.remove("hidden"); e.target.remove(); };
-  q("#tpUse").onclick = () => { for (const [f] of FILES) if (solFiles[f] != null) { files[f] = solFiles[f]; saveFile(f); } ed.refresh(); run(); };
+  const use = () => { for (const [f] of FILES) if (solFiles[f] != null) { files[f] = solFiles[f]; saveFile(f); } ed.refresh(); run(); };
+  q("#tpUse").onclick = () => !p.plain ? use() : A.modal('<h2>Replace your own page?</h2><p>The example answer is about someone else. It replaces what you wrote in this project.</p><div class="actions"><button class="btn" data-close>Keep mine</button><span class="sp"></span><button class="btn danger" id="tpYes">Use the example</button></div>', m => { m.querySelector("#tpYes").onclick = () => { A.closeModal(); use(); }; });
   q("#tpFresh").onclick = () => A.modal('<h2>Start this project over?</h2><p>Your code for this project is replaced with the starting code. Your XP stays.</p><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn danger" id="tpYes">Start over</button></div>', m => {
     m.querySelector("#tpYes").onclick = () => { const cur = Object.assign({}, projState(id)); delete cur.html; delete cur.css; delete cur.code; S().proj[id] = cur; try { localStorage.removeItem(storeKey); } catch (e) {} A.save(); A.closeModal(); viewProject(lang, app, u, 0, back); };
   });
-  const dl = q("#tpDl"); if (dl) dl.onclick = () => download(p.title, files, helperOf(p));
+  const dl = q("#tpDl"); if (dl) dl.onclick = () => download(p.plain ? "My website" : p.title, files, helperOf(p), p.plain);
   run();
 }
 
@@ -588,5 +650,6 @@ P.final = (api, lang, sub, app) => {
   viewProject(l, app, { id: `${l}-final${n}`, lessons: [], project: g }, null, { href: `#${l}-map`, label: "Map", tag: "Final build" });
 };
 P.units = units;
+P.carried = carried;
 P.projectStart = projectStart;
 })();

@@ -1,0 +1,78 @@
+/* HTML path, unit 3: structure and meaning. */
+(function () {
+const C = TropPath.ck;
+const L = (t, body, ex, task, start, sol, hint, checks) => ({ t, body, ex, task, start, sol, hint, checks });
+const dot = c => `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='60'%3E%3Crect width='80' height='60' fill='%23${c}'/%3E%3C/svg%3E`;
+const headerBit = '<header>\n  <h1>Ana Silva</h1>\n  <nav>\n    <a href="#likes">Likes</a>\n    <a href="#story">My story</a>\n    <a href="#work">Work</a>\n  </nav>\n</header>\n';
+const likes = `<section id="likes">\n  <h2>Things I like</h2>\n  <ul>\n    <li>Maps</li>\n    <li>Music</li>\n    <li>Mountains</li>\n  </ul>\n</section>\n`;
+const story = `<section id="story">\n  <h2>My story</h2>\n  <p>I am learning to build websites, and I keep adding to this one.</p>\n  <figure>\n    <img src="${dot("2a9d8f")}" alt="A teal card">\n    <figcaption>My favourite colour</figcaption>\n  </figure>\n  <blockquote>\n    <p>Small steps still move you forward.</p>\n  </blockquote>\n</section>\n`;
+const work = '<section id="work">\n  <h2>Work</h2>\n  <article>\n    <h3>A packing list</h3>\n    <p>My first HTML list.</p>\n  </article>\n  <article>\n    <h3>This website</h3>\n    <p>Built one lesson at a time.</p>\n  </article>\n</section>\n';
+const foot = '<footer>\n  <p>&copy; Ana Silva. <a href="mailto:ana@example.com">Email me</a></p>\n</footer>\n';
+TropPath.unit("html", { n: 3, title: "Structure and meaning", blurb: "Boxes, names and the landmarks that organise a page.",
+lessons: [
+L("div and span", ["`<div>` is a plain box for grouping blocks. `<span>` wraps a few words inside a line. Neither means anything on its own.",
+  "Use them when no better tag exists, usually to style something or find it with code."],
+  '<div>\n  <h2>Weather</h2>\n  <p>Today: <span title="Celsius">21°</span> and sunny.</p>\n</div>',
+  "Group an `h2` and a paragraph in a `div`, and wrap one word of the paragraph in a `span`.", "", "<div>\n  <h2>Menu</h2>\n  <p>Soup is <span>fresh</span> today.</p>\n</div>", "`<div>` around both; `<span>` around one word.",
+  [C.has("A div holding a heading", "div > h2"), C.has("…and a paragraph", "div > p"), C.text("A span inside the paragraph", "div p span", null, "Wrap a word in <span>.")]),
+L("Classes and ids", ["`class` puts elements into a group; many elements can share one, and one element can have several: `class=\"card big\"`.",
+  "`id` names a single element. Both are hooks for CSS and JavaScript later."],
+  '<div class="card">\n  <h2 id="paris">Paris</h2>\n</div>\n<div class="card featured">\n  <h2 id="rome">Rome</h2>\n</div>',
+  "Make three `div`s with the class `card`. Give one of them a second class, `featured`.", "", '<div class="card">One</div>\n<div class="card featured">Two</div>\n<div class="card">Three</div>', "Separate two class names with a space.",
+  [C.has("Three cards", "div.card", 3), C.run("Exactly one is featured", "t.is(t.$$('div.card.featured').length, 1, 'The number of cards that are also featured');"), C.run("Each card has content", "t.ok(t.$$('.card').every(c => c.textContent.trim()), 'Put some text in each card.');")]),
+L("Header and footer", ["`<header>` holds the opening of a page or section: a title, a logo, some links.",
+  "`<footer>` holds the closing details: who made it, contact, the year. These names help screen readers jump around."],
+  "<header>\n  <h1>Trail Club</h1>\n  <p>Walks every Sunday</p>\n</header>\n<footer>\n  <p>&copy; Trail Club</p>\n</footer>",
+  "Give the page a `header` with an `h1`, and a `footer` with a paragraph.", "<h1>Book Corner</h1>\n<p>Open every day.</p>\n<p>Made by Sam</p>\n", "<header>\n  <h1>Book Corner</h1>\n</header>\n<p>Open every day.</p>\n<footer>\n  <p>Made by Sam</p>\n</footer>", "Wrap the title in `<header>` and the last line in `<footer>`.",
+  [C.has("The main heading is in a header", "header h1"), C.text("A footer with a paragraph", "footer p", null, "Put a <p> inside a <footer>.")]),
+L("The main content", ["`<main>` holds what this page is really about: not the menus, not the footer.",
+  "A page has one `main`. It lets keyboard and screen reader users skip straight to the content."],
+  "<header><h1>News</h1></header>\n<main>\n  <p>The park reopens on Friday.</p>\n</main>\n<footer><p>The Daily</p></footer>",
+  "Put the story (the two middle paragraphs) inside `main`.", "<header><h1>Gazette</h1></header>\n<p>A heron was seen at the lake.</p>\n<p>It stayed all morning.</p>\n<footer><p>Gazette</p></footer>\n", "<header><h1>Gazette</h1></header>\n<main>\n  <p>A heron was seen at the lake.</p>\n  <p>It stayed all morning.</p>\n</main>\n<footer><p>Gazette</p></footer>", "`<main>` starts after the header and ends before the footer.",
+  [C.run("One main, holding the story", "t.is(t.$$('main').length, 1, 'The number of main elements'); t.count('main > p', 2);"), C.run("Header and footer stay outside", "t.ok(!t.$('main header, main footer') && t.$('header') && t.$('footer'), 'Keep the header and footer outside main.');")]),
+L("Navigation", ["`<nav>` marks a block of main links, such as the menu.",
+  "Menus are usually a list of links inside `nav`, so a screen reader can say how many there are."],
+  '<nav>\n  <ul>\n    <li><a href="/">Home</a></li>\n    <li><a href="/walks">Walks</a></li>\n    <li><a href="/join">Join</a></li>\n  </ul>\n</nav>',
+  "Build a `nav` with a list of three links.", "", '<nav>\n  <ul>\n    <li><a href="/">Home</a></li>\n    <li><a href="/menu">Menu</a></li>\n    <li><a href="/visit">Visit</a></li>\n  </ul>\n</nav>', "`nav` > `ul` > `li` > `a`.",
+  [C.has("A list inside nav", "nav ul, nav ol"), C.run("Three links, each in a list item", "const a = t.$$('nav li > a[href]').filter(x => x.textContent.trim()); t.ok(a.length >= 3, 'Make three <li><a href=\"…\">text</a></li> items.');")]),
+L("Sections", ["`<section>` groups one topic of a page, and normally starts with its own heading.",
+  "If you only want a box for styling, that's a `div`. A section is for a part you could list in a table of contents."],
+  '<main>\n  <section>\n    <h2>Walks</h2>\n    <p>Easy and hard routes.</p>\n  </section>\n  <section>\n    <h2>Join</h2>\n    <p>It is free.</p>\n  </section>\n</main>',
+  "Inside `main`, make two sections, each with an `h2` and a paragraph.", "<main>\n</main>\n", "<main>\n  <section>\n    <h2>Food</h2>\n    <p>Local bakes.</p>\n  </section>\n  <section>\n    <h2>Music</h2>\n    <p>Live on Fridays.</p>\n  </section>\n</main>", "Each `section` holds one `h2` and one `p`.",
+  [C.run("Two sections inside main", "t.count('main > section', 2);"), C.run("Each has a heading and text", "t.ok(t.$$('section').every(s => s.querySelector('h2') && s.querySelector('h2').textContent.trim() && s.querySelector('p')), 'Every section needs an h2 and a p.');")]),
+L("Articles", ["`<article>` is a piece that makes sense on its own, such as a blog post, a product card or a comment.",
+  "Ask: could I move this to another page and still understand it? If so, it's an article."],
+  '<article>\n  <h2>Our new bench</h2>\n  <p>Posted on <time datetime="2026-04-02">2 April</time></p>\n  <p>It has a view of the lake.</p>\n</article>',
+  "Write two `article`s, each with a heading and a `time` with `datetime`.", "", '<article>\n  <h2>First loaf</h2>\n  <p><time datetime="2026-01-10">10 January</time></p>\n</article>\n<article>\n  <h2>Second loaf</h2>\n  <p><time datetime="2026-02-03">3 February</time></p>\n</article>', "Copy the shape of the example twice.",
+  [C.has("Two articles", "article", 2), C.run("Each has a heading and a dated time", "t.ok(t.$$('article').every(a => a.querySelector('h2, h3') && a.querySelector('time[datetime]') && /^\\d{4}-\\d{2}-\\d{2}/.test(a.querySelector('time').getAttribute('datetime'))), 'Give each article a heading and <time datetime=\"YYYY-MM-DD\">.');")]),
+L("Asides", ["`<aside>` is related but not essential: a tip box, a sidebar, an author note.",
+  "The main story should still make sense if the aside disappears."],
+  "<main>\n  <p>Sourdough needs time.</p>\n  <aside>\n    <h2>Tip</h2>\n    <p>Warm water speeds it up.</p>\n  </aside>\n</main>",
+  "Add an `aside` inside `main` with a heading and a tip.", "<main>\n  <h1>Watering plants</h1>\n  <p>Water when the soil feels dry.</p>\n</main>\n", "<main>\n  <h1>Watering plants</h1>\n  <p>Water when the soil feels dry.</p>\n  <aside>\n    <h2>Tip</h2>\n    <p>Morning is best.</p>\n  </aside>\n</main>", "`<aside>` goes before `</main>`.",
+  [C.text("An aside with a heading", "main aside h2, main aside h3", null, "Add an <aside> with an <h2> inside main."), C.text("…and a tip", "main aside p", null, "Add a <p> inside the aside.")]),
+L("Heading order", ["Headings form the outline of your page: one `h1`, then `h2` for each part, then `h3` for parts inside those.",
+  "Don't skip a level on the way down. Screen reader users often move from heading to heading."],
+  "<h1>Recipes</h1>\n<h2>Soups</h2>\n<h3>Tomato</h3>\n<h3>Leek</h3>\n<h2>Cakes</h2>",
+  "This outline is wrong. Fix the levels: one page title, two sections, and one item inside the first section.", "<h2>My hobbies</h2>\n<h1>Cycling</h1>\n<h4>Road bikes</h4>\n<h1>Chess</h1>\n", "<h1>My hobbies</h1>\n<h2>Cycling</h2>\n<h3>Road bikes</h3>\n<h2>Chess</h2>", "`h1`, `h2`, `h3`, `h2`.",
+  [C.run("The outline reads 1, 2, 3, 2", "const h = t.$$('h1,h2,h3,h4,h5,h6'); t.is(h.map(x => +x.tagName[1]), [1, 2, 3, 2], 'The heading levels in order'); t.is(h.map(x => x.textContent.trim()), ['My hobbies', 'Cycling', 'Road bikes', 'Chess'], 'The headings');")]),
+L("Show and hide with details", ["`<details>` makes a part that opens and closes, with no code. `<summary>` is the line that is always visible.",
+  "Add the `open` attribute to have it start open."],
+  "<details>\n  <summary>Is it free?</summary>\n  <p>Yes, always.</p>\n</details>\n<details open>\n  <summary>When?</summary>\n  <p>Sundays.</p>\n</details>",
+  "Make two questions with answers. The first starts open, the second closed.", "", "<details open>\n  <summary>Can I bring a dog?</summary>\n  <p>Yes, on a lead.</p>\n</details>\n<details>\n  <summary>Is there parking?</summary>\n  <p>Behind the hall.</p>\n</details>", "Put `open` on the first `<details>` only.",
+  [C.run("Two questions, each with an answer", "const d = t.$$('details'); t.ok(d.length >= 2 && d.every(x => x.querySelector(':scope > summary') && x.querySelector(':scope > summary').textContent.trim() && x.querySelector('p')), 'Make two <details>, each with a <summary> and a <p>.');"), C.run("Only the first starts open", "const d = t.$$('details'); t.is([d[0].open, d[1].open], [true, false], '[first open, second open]');")]),
+],
+project: { title: "Give it a structure", plain: true, carry: "html-p2", tall: true, blurb: "Header, menu, sections and footer: your page becomes a website.",
+  intro: "Reorganise your page with landmarks. It will look much the same, but it's now built like a real site, ready for CSS.",
+  steps: [
+  { title: "Header and menu", tab: "html", task: ["Put your `h1` in a `header`, and add a `nav` inside the header with your jump links (at least two)."], hint: "`<header><h1>…</h1><nav>…links…</nav></header>`",
+    files: { html: headerBit + `<section id="likes">\n  <h2>Things I like</h2>\n  <ul>\n    <li>Maps</li>\n    <li>Music</li>\n    <li>Mountains</li>\n  </ul>\n</section>\n` + story + work },
+    checks: [C.has("Your name is in a header", "header h1"), C.run("A menu with two or more links", "t.count('header nav a[href]', 2, 'Put a nav with at least two links inside the header.');")] },
+  { title: "Main and sections", tab: "html", task: ["Wrap the page content in `main`. Inside it, make at least three `section`s, each with an `h2` and an `id`. One could be `work`, for things you've made."], hint: "`<main><section id=\"work\"><h2>Work</h2>…</section></main>`",
+    files: { html: headerBit + "<main>\n" + likes + story + work + "</main>\n" },
+    checks: [C.run("Three sections in main, each with an id and a heading", "t.is(t.$$('main').length, 1, 'The number of main elements'); const s = t.$$('main section[id]').filter(x => x.querySelector('h2')); t.ok(s.length >= 3, 'Make three <section id=\"…\"> with an h2 inside <main>.');"), C.run("Every menu link finds its section", "t.ok(t.$$('nav a[href^=\"#\"]').length >= 2 && t.$$('nav a[href^=\"#\"]').every(a => document.getElementById(a.getAttribute('href').slice(1))), 'Each #link in the menu needs an element with that id.');")] },
+  { title: "A footer", tab: "html", task: ["Add a `footer` after `main` with your name or the year, and your email link."], hint: "`<footer><p>&copy; Ana <a href=\"mailto:…\">Email me</a></p></footer>`",
+    files: { html: headerBit + "<main>\n" + likes + story + work + "</main>\n" + foot },
+    checks: [C.run("A footer after main with an email link", "const f = t.$('footer'), m = t.$('main'); t.ok(f && m && (m.compareDocumentPosition(f) & 4) && !m.contains(f), 'Put a <footer> after </main>.'); t.ok(f.querySelector('a[href^=\"mailto:\"]'), 'Put your mailto: link in the footer.');")] },
+  ] },
+});
+})();

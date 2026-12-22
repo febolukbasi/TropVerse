@@ -374,11 +374,11 @@ let keyHandler = null, pendingChallenge = null;
 const cur = {};
 function parseHash() {
   const h = (location.hash || "#home").slice(1);
-  const p = h.match(/^(js)-path(?:\/([a-z0-9]+))?$/);
+  const p = h.match(/^(js|html|css)-path(?:\/([a-z0-9]+))?$/);
   if (p) return { lang: p[1], game: "path", sub: p[2] || "" };
   const pl = h.match(/^pagelab(?:\/([a-z]+))?$/);
   if (pl) return { page: "pagelab", sub: pl[1] || "" };
-  const d = h.match(/^(js)-practice\/([a-z0-9]+)$/);
+  const d = h.match(/^(js|html|css)-practice\/([a-z0-9]+)$/);
   if (d) return { lang: d[1], game: "practice", sub: d[2] };
   const mp = h.match(/^(py|java|cs|cpp|html|css)-(map|final)(?:\/([123]))?$/);
   if (mp) return { lang: mp[1], game: mp[2], sub: mp[3] || "" };
@@ -602,7 +602,7 @@ function viewPuzzle(lang, kind) {
 }
 /* The eight exercises that belong to one path lesson, one after another. */
 function viewPractice(lang, lesson, at) {
-  const set = (window.TropPractice && TropPractice.lessons[lesson]) || [];
+  const set = (window.TropPractice && TropPractice.lessons[lang === "js" ? lesson : lang + "-" + lesson]) || [];
   if (!set.length) { location.hash = "#" + lang + "-path"; return; }
   if (at == null || at < 0) at = 0;
   const found = set.map(e => ({ kind: e.kind, item: items(lang, e.kind).find(x => x.id === e.id) }));
@@ -1190,21 +1190,24 @@ function viewLearn(lang) {
 }
 
 /* ---------- learning path (loaded only when opened) ---------- */
-const PATHS = { js: ["js-u1", "js-u2", "js-u3", "js-u4", "js-u5"] };
-const PATH_INFO = { js: "50 lessons and 5 real projects, from your first variable to live weather and a game." };
-const pathLoads = {};
+const unitFiles = lang => [1, 2, 3, 4, 5].map(n => lang + "-u" + n);
+/* the CSS path builds on the site made in the HTML path, so it loads both */
+const PATHS = { js: unitFiles("js"), html: unitFiles("html") };
+const NEEDS = { js: ["js"], html: ["html"] };
+const PATH_INFO = { js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page." };
+const pathLoads = {}, scripts = {};
 const addAsset = (tag, props) => new Promise((res, rej) => { const e = Object.assign(document.createElement(tag), props); e.onload = res; e.onerror = () => { e.remove(); rej(new Error("load")); }; document.head.appendChild(e); });
 function loadPath(lang) {
-  const script = f => addAsset("script", { src: "js/path/" + f + ".js", async: false });
+  const script = f => scripts[f] || (scripts[f] = addAsset("script", { src: "js/path/" + f + ".js", async: false }).catch(e => { delete scripts[f]; throw e; }));
   return pathLoads[lang] || (pathLoads[lang] = Promise.all([
     addAsset("link", { rel: "stylesheet", href: "css/path.css" }),
     window.acorn ? null : script("acorn.min"), window.TropPath && window.TropPath.view ? null : script("engine"),
-  ]).then(() => Promise.all(PATHS[lang].concat("guided", "finals").map(script))).catch(e => { delete pathLoads[lang]; if (window.TropPath) delete window.TropPath.paths[lang]; throw e; }));
+  ]).then(() => Promise.all(NEEDS[lang].flatMap(l => PATHS[l]).concat("guided", "finals").map(script))).catch(e => { delete pathLoads[lang]; throw e; }));
 }
 const pathApi = { LANGS, explain, explainBtn, explainNote, mapHtml: c => mapHtml(c), esc, hlCode, editorKeys, addXP, beep, confetti, checkAch, save, modal: (h, b) => modal(h, b), closeModal: () => closeModal(), state: () => S };
 function viewPathPage(lang, page, lab) {
   const here = location.hash;
-  if (!(window.TropPath && window.TropPath.paths && window.TropPath.paths[lang] && window.TropPath.paths[lang].length === PATHS[lang].length)) app.innerHTML = '<div class="wrap band"><p class="status"><span class="spin"></span> Loading the path…</p></div>';
+  if (!(window.TropPath && window.TropPath.paths && NEEDS[lang].every(l => (window.TropPath.paths[l] || []).length === PATHS[l].length))) app.innerHTML = '<div class="wrap band"><p class="status"><span class="spin"></span> Loading the path…</p></div>';
   loadPath(lang).then(() => { if (location.hash === here) { window.TropPath[lab === "final" ? "final" : lab ? "lab" : "view"](pathApi, lang, page, app); window.scrollTo(0, 0); } })
     .catch(() => { if (location.hash === here) app.innerHTML = '<div class="wrap band"><p class="note">The learning path couldn\'t load. Check your connection and <button class="btn sm" onclick="location.reload()">try again</button></p></div>'; });
 }
