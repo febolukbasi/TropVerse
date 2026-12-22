@@ -62,7 +62,9 @@ const words = (code, keepFinal) => lex(code).map(t => t.v).filter(v => keepFinal
 function has(code, pattern) { return !!match(pattern, words(code, /\bfinal\b/.test(pattern))); }
 
 /* The mistakes that would stop a compiler, found without one. Returns a message or "". */
-function problems(code) {
+/* A language other than Java adds P.staticLangs.<id> = { name, wrong, prepare, more } in its own file. */
+function problems(code, lang) {
+  const own = (P.staticLangs || {})[lang];
   const t = lex(code), stack = [];
   for (let i = 0; i < t.length; i++) {
     const { v, line, kind } = t[i];
@@ -77,9 +79,9 @@ function problems(code) {
     }
   }
   if (stack.length) { const top = stack[stack.length - 1]; return `The ${top.v} on line ${top.line} is never closed.`; }
-  const wrong = table({ system: "System", string: "String", Int: "int", Double: "", Boolean: "", Println: "println", printLn: "println", Print: "print", Public: "public", Static: "static", Void: "void", If: "if", For: "for", While: "while", Return: "return", Class: "", boolen: "boolean", Sytem: "System", pritnln: "println", printl: "println" });
-  for (const x of t) if (x.kind === "id" && x.v in wrong && wrong[x.v]) return `Line ${x.line}: Java is case-sensitive. Did you mean ${wrong[x.v]} instead of ${x.v}?`;
-  return semicolons(t);
+  const wrong = own ? table(own.wrong) : table({ system: "System", string: "String", Int: "int", Double: "", Boolean: "", Println: "println", printLn: "println", Print: "print", Public: "public", Static: "static", Void: "void", If: "if", For: "for", While: "while", Return: "return", Class: "", boolen: "boolean", Sytem: "System", pritnln: "println", printl: "println" });
+  for (const x of t) if (x.kind === "id" && x.v in wrong && wrong[x.v]) return `Line ${x.line}: ${own ? own.name : "Java"} is case-sensitive. Did you mean ${wrong[x.v]} instead of ${x.v}?`;
+  return semicolons(t) || (own && own.more ? own.more(t) : "");
 }
 /* A line that ends a statement inside a block needs a ; */
 function semicolons(t) {
@@ -126,8 +128,10 @@ function ruleOk(rule, code) {
   }
   return !rule.no.some(r => has(code, r));
 }
-function run(code, checks) {
-  const bad = problems(code);
+function run(code, checks, lang) {
+  const own = (P.staticLangs || {})[lang];
+  if (own && own.prepare) code = own.prepare(code);
+  const bad = problems(code, lang);
   const out = [{ label: "Brackets, quotes and semicolons look right", ok: !bad, msg: bad }];
   for (const [label, ...rules] of checks) {
     const ok = rules.some(r => ruleOk(r, code));

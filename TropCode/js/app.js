@@ -374,11 +374,11 @@ let keyHandler = null, pendingChallenge = null;
 const cur = {};
 function parseHash() {
   const h = (location.hash || "#home").slice(1);
-  const p = h.match(/^(py|js|html|css|java)-path(?:\/([a-z0-9]+))?$/);
+  const p = h.match(/^(py|js|html|css|java|cpp)-path(?:\/([a-z0-9]+))?$/);
   if (p) return { lang: p[1], game: "path", sub: p[2] || "" };
   const pl = h.match(/^pagelab(?:\/([a-z]+))?$/);
   if (pl) return { page: "pagelab", sub: pl[1] || "" };
-  const d = h.match(/^(py|js|html|css|java)-practice\/([a-z0-9]+)$/);
+  const d = h.match(/^(py|js|html|css|java|cpp)-practice\/([a-z0-9]+)$/);
   if (d) return { lang: d[1], game: "practice", sub: d[2] };
   const mp = h.match(/^(py|java|cs|cpp|html|css)-(map|final)(?:\/([123]))?$/);
   if (mp) return { lang: mp[1], game: mp[2], sub: mp[3] || "" };
@@ -1192,11 +1192,11 @@ function viewLearn(lang) {
 /* ---------- learning path (loaded only when opened) ---------- */
 const unitFiles = lang => [1, 2, 3, 4, 5].map(n => lang + "-u" + n);
 /* the CSS path builds on the site made in the HTML path, so it loads both */
-const PATHS = { js: unitFiles("js"), html: unitFiles("html"), css: unitFiles("css"), py: unitFiles("py"), java: unitFiles("java") };
-const NEEDS = { js: ["js"], html: ["html"], css: ["html", "css"], py: ["py"], java: ["java"] };
+const PATHS = { js: unitFiles("js"), html: unitFiles("html"), css: unitFiles("css"), py: unitFiles("py"), java: unitFiles("java"), cpp: unitFiles("cpp") };
+const NEEDS = { js: ["js"], html: ["html"], css: ["html", "css"], py: ["py"], java: ["java"], cpp: ["cpp"] };
 /* languages that can't run in a browser also load the code reader and their recorded output */
-const EXTRA = { java: ["static-check", "static", "java-p", "java-out"] };
-const PATH_INFO = { java: "50 lessons and 5 projects you download and run, from your first line to an expense tracker that saves to a file.", py: "50 lessons and 5 projects, from your first line to an expense tracker and your own adventure game.", js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page.", css: "50 lessons and 5 projects that design the website you built in HTML." };
+const EXTRA = { java: ["static-check", "static", "java-p", "java-out"], cpp: ["static-check", "static", "cpp-check", "cpp-out"] };
+const PATH_INFO = { cpp: "50 lessons from your first line to files and testing.", java: "50 lessons and 5 projects you download and run, from your first line to an expense tracker that saves to a file.", py: "50 lessons and 5 projects, from your first line to an expense tracker and your own adventure game.", js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page.", css: "50 lessons and 5 projects that design the website you built in HTML." };
 const pathLoads = {}, scripts = {};
 const addAsset = (tag, props) => new Promise((res, rej) => { const e = Object.assign(document.createElement(tag), props); e.onload = res; e.onerror = () => { e.remove(); rej(new Error("load")); }; document.head.appendChild(e); });
 function loadPath(lang) {

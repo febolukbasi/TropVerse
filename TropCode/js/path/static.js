@@ -11,6 +11,11 @@ const LANGS = {
     steps: ["Install a free JDK (version 17 or newer) from `adoptium.net`.", "Put the downloaded `.java` files together in one new folder.", "Open a terminal in that folder and type `javac *.java`, then `java Main`."],
     keys: ["{", "}", "(", ")", ";", "\"", ".", "=", "+", "<", ">", "[", "]", "!", "&&", "||", "-", "*", "/", "%", "'", ",", ":", "->", "  "],
   },
+  cpp: {
+    ext: ".cpp",
+    steps: ["Install a free C++ compiler. Windows: get MSYS2 from `msys2.org` and install its `g++` package. Mac: type `xcode-select --install` in Terminal. Linux: install `g++`.", "Put the downloaded files together in one new folder.", "Open a terminal in that folder and type `g++ -std=c++17 *.cpp -o app`, then `./app` (on Windows `.\\app`)."],
+    keys: ["{", "}", "(", ")", ";", "<<", ">>", "\"", "::", ".", "=", "+", "<", ">", "[", "]", "&", "*", "!", "&&", "||", "-", "/", "%", "'", ",", ":", "->", "#", "  "],
+  },
 };
 let A = null;
 const DRAFTS = "tropcode:drafts";
@@ -75,7 +80,7 @@ function lessonPage(lang, app, u, i) {
   const q = s => app.querySelector(s);
   const check = () => {
     S().runs++;
-    const res = P.staticCheck.run(ed.value, l.checks), pass = res.every(r => r.ok);
+    const res = P.staticCheck.run(ed.value, l.checks, lang), pass = res.every(r => r.ok);
     let msg = "Not yet. Read the note next to ✗ and try again.";
     if (pass) {
       msg = "Your code has what the task asks for.";
@@ -147,8 +152,8 @@ function projectPage(lang, app, u, at) {
   function check() {
     S().runs++;
     // each file is checked for slips on its own, then the step's rules read all of them together
-    const slip = Object.keys(files).map(f => { const m = P.staticCheck.problems(files[f]); return m && `${f}: ${m}`; }).filter(Boolean)[0];
-    const res = P.staticCheck.run(Object.values(files).join("\n"), step.checks);
+    const slip = Object.keys(files).map(f => { const m = P.staticCheck.problems(files[f], lang); return m && `${f}: ${m}`; }).filter(Boolean)[0];
+    const res = P.staticCheck.run(Object.values(files).join("\n"), step.checks, lang);
     if (slip) res[0] = Object.assign(res[0], { ok: false, msg: slip });
     const pass = res.every(r => r.ok);
     let extra = "";
