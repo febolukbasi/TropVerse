@@ -631,6 +631,7 @@ function vHome(m){
     <p>Pick a country or a few cities. TravelTropia drafts the days, the route and the budget – you change whatever you like.</p>
     <div class="row"><button class="btn pri" data-a="go" data-v="plan">Plan a trip ${ic("arrow","sm")}</button><button class="btn" data-a="new-custom">${ic("edit","sm")} Start from scratch</button><button class="btn ghost" data-a="surprise" title="Random destination">${ic("dice","sm")} Spin the globe</button></div></div>
   </div>
+  ${DB.trips.filter(t=>tripStatus(t)==="ongoing").slice(0,1).map(t=>`<div class="section">${todayHTML(t,true)}</div>`).join("")}
   <div class="grid g4 section">
     <button class="card stat" data-a="clist" data-k="visited"><div class="bub bg-g">${ic("check")}</div><div><div class="n">${sovCount()}</div><div class="l">Countries visited${terrCount()?` +${terrCount()} terr.`:""} ›</div></div></button>
     <button class="card stat" data-a="clist" data-k="wishlist"><div class="bub bg-b">${ic("star")}</div><div><div class="n">${DB.wishlist.length}</div><div class="l">Want to visit ›</div></div></button>
@@ -833,12 +834,78 @@ function vTrips(m){
   ${list.length?`<div class="grid auto">${list.map(tripCard).join("")}</div>`:`<div class="card empty"><div class="big">${DB.trips.length?"🔍":"🧳"}</div><p>${DB.trips.length?"No trips match this filter.":"No saved trips yet."}</p>${DB.trips.length?"":`<div class="row" style="justify-content:center"><button class="btn pri" data-a="go" data-v="plan">Plan a trip</button><button class="btn" data-a="samples">Load example trips</button></div>`}</div>`}`;
 }
 
+/* ---------- Today: what matters while the trip is running ---------- */
+const mapUrl=q=>"https://www.google.com/maps/search/?api=1&query="+enc(q);
+function todayHTML(t,home){
+  if(tripStatus(t)!=="ongoing")return "";
+  const i=diffDays(t.start,today()),d=t.days[i];if(!d)return "";
+  const next=t.days[i+1],where=d.city?cityQ(d.city).trim()+(d.cc?", "+cname(d.cc):""):"",sos=(SAFETY[d.cc]||[])[3];
+  const items=d.items.map(it=>`<div class="today-row ${it.done?"done":""}"><span class="t">${esc(it.time)}</span><span class="ti">${esc(it.title)}</span>${where&&it.cat!=="travel"&&it.cat!=="dare"?`<a class="btn sm" target="_blank" rel="noopener" href="${mapUrl(it.title+", "+where)}">Map</a>`:""}</div>`).join("");
+  return `<section class="card pad today no-print" aria-label="Today on your trip">
+    <div class="spread"><h3>Today · day ${i+1} of ${t.days.length}</h3><span class="pill a">🧳 On the road</span></div>
+    <div class="sub">${d.cc?flag(d.cc)+" ":""}<b>${esc(where||d.title||t.title)}</b>${home?` · ${esc(t.title)}`:""}</div>
+    ${items||`<div class="muted">Free day – nothing planned yet.</div>`}
+    ${next?`<div class="muted">Tomorrow: ${esc(next.title||next.city||"Day "+(i+2))}</div>`:`<div class="muted">Last day of the trip.</div>`}
+    <div class="row">${home?`<button class="btn sm pri" data-a="open-trip" data-id="${t.id}">Open itinerary</button>`:""}${where?`<a class="btn sm" target="_blank" rel="noopener" href="${mapUrl(where)}">${ic("map","sm")} Map</a>`:""}${sos&&/^[\d\s]+/.test(sos)?`<a class="btn sm" href="tel:${sos.match(/^[\d\s]+/)[0].replace(/\s/g,"")}">🚑 Emergency ${esc(sos)}</a>`:sos?`<span class="pill">🚑 Emergency ${esc(sos)}</span>`:""}<button class="btn sm" data-a="cl-open" data-id="${t.id}" data-today="1">✦ Ask Claude</button></div>
+  </section>`;
+}
+
+/* ---------- Ask Claude: the user's own Claude chat, the same way as the TropVerse search box (copy, open, paste).
+   No key and no request from this page. Names, notes, expenses and chat messages are never included. ---------- */
+const CL_QS=[["check","Check my plan","Check this plan for problems: timing, travel between places, closures and anything I've missed. Suggest fixes."],
+  ["visa","Entry rules","What are the current entry and visa rules for each country, for these passports? Link the official government source for each."],
+  ["cost","Real prices","What do flights, places to stay and local transport cost on these dates right now? Link where you found each price."],
+  ["do","Things to do","Suggest things worth doing at each stop that fit this trip, and say which need booking ahead."],
+  ["today","Today","What should I know about today where I am: getting around, opening times, closures and safety?"]];
+const CL_PARTS=[["dates","Dates and stops"],["people","How many travellers and their ages"],["passports","Passport countries"],["budget","Level, luggage, where from and estimate"],["plan","Day-by-day activities"]];
+let CLQ=null;
+const clPlan=k=>k==="check"||k==="do"||k==="today"; /* entry-rule and price questions don't need the activities */
+function claudePrompt(t,q,inc){
+  const L=[];const stops=tripStops(t);let n=0;
+  const places=stops.map(s=>{const a=n;n+=s.nights;return cityQ(s.name).trim()+", "+cname(s.cc)+(inc.dates?(t.start?` (${fmtD(addDays(t.start,a))} to ${fmtD(addDays(t.start,n-1))})`:` (${plural(s.nights,"day")})`):"");});
+  L.push("Countries: "+((t.countries||[]).map(cname).join(", ")||"not chosen yet"));
+  if(inc.dates){L.push("Dates: "+(t.start?fmtD(t.start)+" to "+fmtD(tripEnd(t)):"flexible")+", "+plural(t.days.length,"day"));if(places.length)L.push("Stops in order: "+places.join("; "));}
+  else if(places.length)L.push("Stops in order: "+places.join("; "));
+  if(inc.people)L.push("Travellers: "+t.group.length+" (ages "+t.group.map(p=>+p.age||30).join(", ")+")");
+  if(inc.passports)L.push("Passports: "+[...new Set(t.group.flatMap(ppOf))].map(cname).join(", "));
+  if(inc.budget){const b=computeBudget(t);L.push("Level: "+(t.tier||"comfort")+", "+(t.luggage==="checked"?"checked bag":"carry-on only"));L.push("Flying from: "+(t.from||homeCity()).name);if(b.total>0)L.push("The app's rough estimate for everyone (not a quote): "+money(b.total));if(t.myBudget)L.push("My own budget: "+fmtCur(+t.myBudget));}
+  if(inc.today&&tripStatus(t)==="ongoing"){const i=diffDays(t.start,today()),d=t.days[i];if(d)L.push("Today is day "+(i+1)+(d.city?" in "+cityQ(d.city).trim():"")+".");}
+  if(inc.plan){const now=inc.today&&tripStatus(t)==="ongoing"?diffDays(t.start,today()):-1;L.push("Plan:\n"+t.days.map((d,i)=>now>=0&&i!==now&&i!==now+1?"":`Day ${i+1}${d.city?" ("+cityQ(d.city).trim()+")":""}: ${d.items.map(x=>x.title).join("; ")||"free"}`).filter(Boolean).join("\n").slice(0,3000));}
+  return `You're helping me with a trip. Today's date is ${fmtD(today())}.\n\nMy question: ${q.trim()}\n\nMy trip:\n${L.join("\n")}\n\nFor prices, visa and entry rules, opening times and safety, search for current official sources, link them, and say when you couldn't confirm something. Keep your answer brief: short bullet points, under 200 words.`;
+}
+function claudeModal(t,isToday){
+  const q=CL_QS[isToday?4:0];CLQ={id:t.id,key:q[0],q:q[2],inc:{dates:true,people:true,passports:true,budget:true,plan:clPlan(q[0]),today:!!isToday}};
+  const qs=CL_QS.filter(x=>x[0]!=="today"||tripStatus(t)==="ongoing");
+  const m=modal(`<div class="mh"><h2>✦ Ask Claude about this trip</h2>${X}</div>
+    <div class="tm-chips">${qs.map(([k,l])=>`<button type="button" class="chip sm ${k===CLQ.key?"on":""}" data-clq="${k}">${l}</button>`).join("")}</div>
+    <div class="field" style="margin-top:10px"><label for="cl-q">Your question</label><textarea class="inp" id="cl-q" rows="3" maxlength="1000">${esc(CLQ.q)}</textarea></div>
+    <div class="lbl">SEND WITH IT</div><div class="cl-parts">${CL_PARTS.map(([k,l])=>`<label class="row"><input type="checkbox" data-clinc="${k}" ${CLQ.inc[k]?"checked":""}> ${l}</label>`).join("")}</div>
+    <div class="muted">Countries and stops are always included. Names, notes, expenses and chats never are.</div>
+    <details class="cl-see"><summary>See exactly what will be sent</summary><pre id="cl-preview"></pre></details>
+    <div class="muted">This copies the text and opens your own Claude chat in a new tab. Nothing is sent until you paste it and send it there. Claude can be wrong: check prices and entry rules on official sites.</div>
+    <button class="btn pri" data-a="cl-send" style="width:100%;margin-top:12px">Copy & open Claude</button>
+    <div class="muted" style="margin-top:8px">It uses your own Claude usage. To use the least, pick <b>Haiku</b> in Claude's model menu before you send.</div>`,"cl");
+  const show=()=>{m.querySelector("#cl-preview").textContent=claudePrompt(t,CLQ.q,CLQ.inc);m.querySelector('[data-a="cl-send"]').disabled=!CLQ.q.trim();};
+  m.addEventListener("click",e=>{const c=e.target.closest("[data-clq]");if(!c)return;const x=CL_QS.find(y=>y[0]===c.dataset.clq);CLQ.key=x[0];CLQ.q=x[2];m.querySelector("#cl-q").value=x[2];CLQ.inc.today=x[0]==="today";CLQ.inc.plan=m.querySelector('[data-clinc="plan"]').checked=clPlan(x[0]);m.querySelectorAll("[data-clq]").forEach(b=>b.classList.toggle("on",b===c));show();});
+  m.addEventListener("input",e=>{if(e.target.id==="cl-q"){CLQ.q=e.target.value;show();}});
+  m.addEventListener("change",e=>{const k=e.target.dataset.clinc;if(k){CLQ.inc[k]=e.target.checked;show();}});
+  show();
+}
+function claudeSend(){
+  const t=CLQ&&getTrip(CLQ.id);if(!t||!CLQ.q.trim())return;const text=claudePrompt(t,CLQ.q,CLQ.inc);
+  const byHand=()=>modal(`<div class="mh"><h2>Copy your question</h2>${X}</div><textarea class="inp" style="min-height:260px" readonly>${esc(text)}</textarea><p class="muted">Select all, copy, then paste it into Claude.</p><a class="btn pri" href="https://claude.ai/new" target="_blank" rel="noopener">Open Claude</a>`);
+  if(!navigator.clipboard){byHand();return;}
+  navigator.clipboard.writeText(text).then(()=>toast("Copied. Paste it in the Claude chat."),byHand);
+  window.open("https://claude.ai/new","_blank","noopener");closeModal();
+}
+
 /* ---------- Trip view ---------- */
 function vTrip(m){
   const t=getTrip(S.tripId);if(!t){go("trips");return;}
   m.innerHTML=`<div class="topbar no-print"><button class="btn ghost" data-a="go" data-v="trips">${ic("left","sm")} My trips</button>
    <div class="row">
     ${S.tab==="mode"||S.edit?"":`<button class="btn pri" data-a="tab" data-k="mode">${ic("sparkles","sm")} Trip mode</button>`}
+    ${S.edit?"":`<button class="btn" data-a="cl-open" data-id="${t.id}">✦ Ask Claude</button>`}
     ${S.edit?`<button class="btn pri" data-a="edit-off">${ic("check","sm")} Done editing</button>`:`<button class="btn" data-a="edit-on">${ic("edit","sm")} Edit</button>`}
     ${t.status==="completed"?`<button class="btn" data-a="uncomplete">${ic("undo","sm")} Not completed</button>`:`<button class="btn earth" data-a="complete">${ic("flag","sm")} Mark completed</button>`}
     <button class="btn" data-a="tab" data-k="docs">${ic("shield","sm")} Visa & safety</button>
@@ -860,7 +927,7 @@ function tripBody(t,preview){
     <div class="meta"><span>${t.countries.map(flag).join(" ")||"🌍"} ${t.countries.map(cname).join(", ")||"Add a country"}</span><span>${ic("calendar","sm")} ${t.start?fmtD(t.start,{day:"numeric",month:"short"})+" – "+fmtD(tripEnd(t)):"Flexible dates"}</span><span>${ic("clock","sm")} ${dn(t.days.length)}</span><span class="avs">${t.group.map(p=>avatar(p,22)).join("")} ${n}</span>${st?`<span>${st.emoji} ${st.name}</span>`:`<span>✍️ Custom</span>`}<button class="mbtn" data-a="pp" data-v="${DB.settings.pp?0:1}" title="Toggle total / per person">${ic("wallet","sm")} ≈ ${priceLabel(b.total,n,true)}${n>1?" ⇄":""}</button></div></div></div>`;
   let body="";
   if(tab==="itin"){
-    body=ed?editDays(t):`${t.bare?basicsBox(t,preview):""}<div class="spread" style="margin:-6px 0 14px"><div class="row" style="gap:6px">${segmentsOf(t).filter(g=>g.name).map(g=>`<span class="pill b">${flag(g.cc)} ${esc(cityQ(g.name))} · ${plural(g.days.length,"day")}</span>`).join("")}</div><button class="btn sm pri" data-a="adj-open" data-pv="${preview?1:0}">${ic("edit","sm")} Change days & stops</button></div>
+    body=ed?editDays(t):`${preview?"":todayHTML(t)}${t.bare?basicsBox(t,preview):""}<div class="spread" style="margin:-6px 0 14px"><div class="row" style="gap:6px">${segmentsOf(t).filter(g=>g.name).map(g=>`<span class="pill b">${flag(g.cc)} ${esc(cityQ(g.name))} · ${plural(g.days.length,"day")}</span>`).join("")}</div><button class="btn sm pri" data-a="adj-open" data-pv="${preview?1:0}">${ic("edit","sm")} Change days & stops</button></div>
     ${!preview&&tripStatus(t)!=="completed"?`<div class="muted" style="margin:-6px 0 14px">Tip: tick off activities as you do them on the road ✓</div>`:""}
     ${t.days.length?t.days.map((d,i)=>{const date=t.start?addDays(t.start,i):null;return `<div class="day"><div class="num"><b>${i+1}</b><small>${date?fmtD(date,{weekday:"short"})+"<br>"+fmtD(date,{day:"numeric",month:"short"}):"Day"}</small></div>
       <div class="card"><div class="dh"><h3>${esc(d.title||"Day "+(i+1))}</h3><span class="row" style="gap:6px">${wxChip(dayWx(t,i),true)}${d.city?`<span class="pill b">${flag(d.cc)} ${esc(d.city)}</span>`:""}</span></div>
@@ -1439,6 +1506,8 @@ document.addEventListener("click",async e=>{
   case "tm-go": tmRun(t); break;
   case "tm-undo": {const M=S.mode;if(M&&M.undo){M.undo();M.undo=null;M.res=null;render();toast("Undone");}break;}
   case "share": copyText(tripText(t),"Itinerary copied as text 📋"); break;
+  case "cl-open": {const tr=getTrip(el.dataset.id);if(tr)claudeModal(tr,!!el.dataset.today);break;}
+  case "cl-send": claudeSend(); break;
   case "print": try{closeModal();window.print();}catch(err){toast("Printing isn't available here");} break;
   case "export": closeModal(); exportModal(); break;
   case "exp-fmt": EXP.fmt=el.dataset.v; el.parentNode.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b===el)); break;
