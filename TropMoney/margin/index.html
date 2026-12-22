@@ -55,7 +55,11 @@
       </div>
     </section>
 
-    <section class="tv-card tv-card--pad m-total" aria-live="polite"><span>Total margin</span><b id="total"></b></section>
+    <section class="tv-card tv-card--pad m-total">
+      <div class="m-line"><span>Sum of the periods</span><b class="num" id="sum"></b></div>
+      <label class="m-line"><span>Deduction from total (€)</span><input class="tv-input num" id="totalOff" type="text" inputmode="decimal" autocomplete="off"></label>
+      <div class="m-grand" aria-live="polite"><span>Total margin</span><b class="num" id="total"></b></div>
+    </section>
   </main>
 
   <script src="app.js"></script>

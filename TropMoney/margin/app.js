@@ -8,7 +8,7 @@
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
   const cat = (name) => ({ id: uid(), name, units: "1", mult: "100" });
   const period = (name) => ({ id: uid(), name, extra: "", ded: "", off: "" });
-  const fresh = () => ({ base: "", cats: ["A", "B", "C", "D"].map((l) => cat("Type " + l)), periods: [1, 2, 3, 4, 5].map((n) => period("Period " + n)), qty: {} });
+  const fresh = () => ({ base: "", totalOff: "", cats: ["A", "B", "C", "D"].map((l) => cat("Type " + l)), periods: [1, 2, 3, 4, 5].map((n) => period("Period " + n)), qty: {} });
 
   let state = load();
   function load() {
@@ -18,7 +18,7 @@
         // entries from before units and multiplier started at 1 and 100
         s.cats.forEach((c) => { c.units = c.units || "1"; c.mult = c.mult || "100"; });
         s.periods.forEach((p) => { p.off = p.off || ""; });
-        return { ...s, qty: s.qty || {} };
+        return { ...s, qty: s.qty || {}, totalOff: s.totalOff || "" };
       }
     } catch (e) {}
     return fresh();
@@ -48,8 +48,8 @@
     return { name: p.name, before, off: before - margin, margin };
   }
   function summary() {
-    const rows = state.periods.map(figures), total = rows.reduce((a, r) => a + r.margin, 0);
-    return { rows, total, average: total / rows.length };
+    const rows = state.periods.map(figures), sum = rows.reduce((a, r) => a + r.margin, 0), off = num(state.totalOff);
+    return { rows, sum, off, total: sum - off, average: sum / rows.length };
   }
   const money = (v) => euros.format(Math.abs(v) < 0.005 ? 0 : v);
   const show = (el, v) => { el.textContent = money(v); el.classList.toggle("neg", v <= -0.005); };
@@ -60,6 +60,7 @@
     $("over").innerHTML = `<thead><tr><th scope="col">Period</th><th scope="col">Before deductions</th><th scope="col">Deducted</th><th scope="col">Margin</th></tr></thead><tbody>${
       s.rows.map((r) => `<tr><th scope="row">${esc(r.name)}</th><td>${money(r.before)}</td><td>${money(r.off)}</td><td${r.margin <= -0.005 ? ' class="neg"' : ""}>${money(r.margin)}</td></tr>`).join("")}</tbody>`;
     show($("average"), s.average);
+    show($("sum"), s.sum);
     show($("total"), s.total);
   }
 
@@ -67,7 +68,7 @@
   function asText() {
     const s = summary();
     return ["Margin overview", ...s.rows.map((r) => `${r.name}: before deductions ${money(r.before)}, deducted ${money(r.off)}, margin ${money(r.margin)}`),
-      "", ...state.cats.map((c) => `${c.name}: ${money(catTotal(c))}`), "", `Average per period: ${money(s.average)}`, `Total margin: ${money(s.total)}`].join("\n");
+      "", ...state.cats.map((c) => `${c.name}: ${money(catTotal(c))}`), "", `Average per period: ${money(s.average)}`, `Sum of the periods: ${money(s.sum)}`, `Deduction from total: ${money(s.off)}`, `Total margin: ${money(s.total)}`].join("\n");
   }
   function asCsv() {
     const s = summary();
@@ -76,7 +77,7 @@
     const fix = (v) => (Math.abs(v) < 0.005 ? 0 : v).toFixed(2);
     return [[cell("Period"), cell("Before deductions (€)"), cell("Deducted (€)"), cell("Margin (€)")],
       ...s.rows.map((r) => [cell(r.name), fix(r.before), fix(r.off), fix(r.margin)]),
-      [cell("Average per period"), "", "", fix(s.average)], [cell("Total margin"), "", "", fix(s.total)], [],
+      [cell("Average per period"), "", "", fix(s.average)], [cell("Sum of the periods"), "", "", fix(s.sum)], [cell("Deduction from total"), "", "", fix(s.off)], [cell("Total margin"), "", "", fix(s.total)], [],
       [cell("Category"), cell("Total (€)")], ...state.cats.map((c) => [cell(c.name), fix(catTotal(c))])].map((r) => r.join(",")).join("\r\n");
   }
   $("copy").addEventListener("click", async () => {
@@ -101,6 +102,7 @@
       row("Deduction (€)", (p) => `<td>${box("off:" + p.id, p.off, `Deduction in euros, ${p.name}`)}</td>`) +
       row("Margin", (p) => `<td id="m-${p.id}"></td>`, "out") + `</tbody>`;
     $("base").value = state.base;
+    $("totalOff").value = state.totalOff;
     results();
   }
 
@@ -113,13 +115,13 @@
     else state.periods.find((p) => p.id === id)[kind] = v;
   }
   document.querySelector("main").addEventListener("input", (e) => {
-    const el = e.target, key = el.dataset.num || el.dataset.name || (el.id === "base" ? "base" : "");
+    const el = e.target, key = el.dataset.num || el.dataset.name || (el.id === "base" || el.id === "totalOff" ? el.id : "");
     if (!key) return;
     if (!el.dataset.name) {
       const v = tidy(el.value, e.inputType !== "insertText");
       if (v !== el.value) el.value = v;
     }
-    if (key === "base") state.base = el.value; else put(key, el.value);
+    if (key === "base" || key === "totalOff") state[key] = el.value; else put(key, el.value);
     save(); results();
   });
 

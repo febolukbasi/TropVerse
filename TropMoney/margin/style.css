@@ -19,9 +19,13 @@
 .m-table .out td, .m-table .out th { font-weight: 800; font-size: 15px; font-variant-numeric: tabular-nums; vertical-align: middle; white-space: nowrap; }
 .m-table .out td { color: var(--tv-accent-text, inherit); }
 .m-actions { margin-top: 14px; flex-wrap: wrap; }
-.m-total { margin-top: 16px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; border-color: var(--tv-accent); }
-.m-total span { font-size: 18px; font-weight: 700; }
-.m-total b { font-size: clamp(28px, 8vw, 40px); font-weight: 800; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.m-total { margin-top: 16px; display: grid; gap: 12px; border-color: var(--tv-accent); }
+.m-line, .m-grand { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.m-line > span { font-weight: 600; color: var(--tv-text-2); }
+.m-line .tv-input { width: 140px; text-align: right; }
+.m-grand { align-items: baseline; padding-top: 12px; border-top: 1px solid var(--tv-line); }
+.m-grand span { font-size: 18px; font-weight: 700; }
+.m-grand b { font-size: clamp(28px, 8vw, 40px); font-weight: 800; overflow-wrap: anywhere; }
 .m-dup { margin-top: 4px; min-height: 32px; padding: 0 8px; border: 0; border-radius: 8px; background: none; color: var(--tv-text-3); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; }
 .m-dup:hover { background: var(--tv-hover); color: var(--tv-text); }
 .m-sum { margin-top: 6px; font-size: 12px; font-weight: 600; color: var(--tv-text-3); overflow-wrap: anywhere; }
