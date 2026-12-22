@@ -175,5 +175,55 @@ for e in expenses:
     print("#" * row)`,
   hint: "Either repeat text with `\"#\" * row`, or use an inner loop with `end=\"\"`.",
   checks: [["The staircase is right", R`need(out == ["#" * i for i in range(1, 6)], "Print 5 lines: #, ##, ###, ####, #####.")`]] },
-]});
+],
+project: { title: "Shopping list app", intro: "A list you control by typing commands: add, remove, show and quit.", inputs: ["add milk", "add bread", "show", "remove milk", "show", "quit"],
+ start: R`# Shopping list
+items = []
+`,
+ steps: [
+ { title: "Add things", task: ["Make a `while True:` loop that reads a command with `input`. `add milk` puts `milk` in `items`. `quit` ends the loop."], hint: "`if command == \"quit\": break`, `elif command.startswith(\"add \"):` and `items.append(command[4:])`.",
+   sol: R`items = []
+while True:
+    command = input("> ")
+    if command == "quit":
+        break
+    elif command.startswith("add "):
+        items.append(command[4:])
+`, checks: [["quit stops the program", R`run("quit")`], ["milk and bread are added", R`need("bread" in get("items"), "items should contain bread.")`]] },
+ { title: "Show the list", task: ["When the command is `show`, print each item numbered, like `1. milk`. If the list is empty, print `The list is empty`."], hint: "`for n, item in enumerate(items, start=1):`",
+   sol: R`items = []
+while True:
+    command = input("> ")
+    if command == "quit":
+        break
+    elif command.startswith("add "):
+        items.append(command[4:])
+    elif command == "show":
+        if not items:
+            print("The list is empty")
+        for n, item in enumerate(items, start=1):
+            print(f"{n}. {item}")
+`, checks: [["show numbers the items", R`o = run("add tea", "add jam", "show", "quit"); need("1. tea" in o and "2. jam" in o, "show should print 1. tea and 2. jam.")`], ["An empty list says so", R`need("The list is empty" in run("show", "quit"), "Print: The list is empty")`]] },
+ { title: "Remove things", task: ["`remove milk` takes `milk` out. If it isn't there, print `Not on the list` instead of crashing."], hint: "Check `if name in items:` before `items.remove(name)`.",
+   sol: R`items = []
+while True:
+    command = input("> ")
+    if command == "quit":
+        break
+    elif command.startswith("add "):
+        items.append(command[4:])
+    elif command.startswith("remove "):
+        name = command[7:]
+        if name in items:
+            items.remove(name)
+        else:
+            print("Not on the list")
+    elif command == "show":
+        if not items:
+            print("The list is empty")
+        for n, item in enumerate(items, start=1):
+            print(f"{n}. {item}")
+`, checks: [["remove takes it out", R`same(get("items"), ["bread"], "items after the sample commands")`], ["Removing something missing is fine", R`need("Not on the list" in run("remove fish", "quit"), "Print: Not on the list")`]] },
+ ] }
+});
 })();

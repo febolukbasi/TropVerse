@@ -4,7 +4,8 @@
 "use strict";
 const P = window.TropPath = window.TropPath || {};
 const HARNESS = String.raw`
-import json, traceback, contextlib
+import json, traceback, contextlib, os, tempfile
+os.chdir(tempfile.mkdtemp())  # a fresh folder, so files from an earlier run can't count
 
 class _Miss(Exception):
     pass

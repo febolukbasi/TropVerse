@@ -225,5 +225,119 @@ if __name__ == "__main__":
     main()`,
   hint: "`best` can use `max(..., key=lambda p: p[1])` on the parsed lines.",
   checks: [["parse", R`call("parse", ("Zed:5",), ("Zed", 5))`], ["best", R`call("best", (["A:1", "B:100", "C:9"],), "B")`], ["Prints Ben", R`printed("Ben"); fn("main")`]] },
-]});
+],
+project: { title: "Expense tracker", intro: "Track what you spend, total it by category, and save it to a file so it isn't lost. Download it and run it on your computer to keep your data.", inputs: ["add", "lunch", "7.5", "food", "report", "quit"],
+ start: R`import json
+
+`,
+ steps: [
+ { title: "Add expenses safely", task: ["Write `add(expenses, what, amount, category)` that appends a dictionary with those three keys (`what`, `amount`, `category`).", "`amount` arrives as text, so turn it into a float. Raise `ValueError` if it isn't a number above 0."], hint: "`amount = float(amount)` already raises ValueError for text; then check `if amount <= 0:`.",
+   sol: R`import json
+
+def add(expenses, what, amount, category):
+    amount = float(amount)
+    if amount <= 0:
+        raise ValueError("The amount must be above 0")
+    expenses.append({"what": what, "amount": amount, "category": category})
+`, checks: [["Adds a dictionary", R`l = []; fn("add")(l, "bus", "2.5", "travel"); same(l, [{"what": "bus", "amount": 2.5, "category": "travel"}], "the list")`], ["Rejects bad amounts", R`for bad in ("abc", "0", "-3"):
+    l = []
+    try:
+        fn("add")(l, "x", bad, "y")
+    except ValueError:
+        need(l == [], "Don't add a bad expense.")
+        continue
+    need(False, "add(..., %r, ...) should raise ValueError." % bad)`]] },
+ { title: "Summaries", task: ["Write `by_category(expenses)` returning a dictionary of total per category."], hint: "`totals[name] = totals.get(name, 0) + e[\"amount\"]`",
+   sol: R`import json
+
+def add(expenses, what, amount, category):
+    amount = float(amount)
+    if amount <= 0:
+        raise ValueError("The amount must be above 0")
+    expenses.append({"what": what, "amount": amount, "category": category})
+
+def by_category(expenses):
+    totals = {}
+    for e in expenses:
+        totals[e["category"]] = totals.get(e["category"], 0) + e["amount"]
+    return totals
+`, checks: [["Totals each category", R`call("by_category", ([{"category": "food", "amount": 3}, {"category": "bus", "amount": 2}, {"category": "food", "amount": 4}],), {"food": 7, "bus": 2})`], ["Nothing gives {}", R`call("by_category", ([],), {})`]] },
+ { title: "Save and load", task: ["Write `save(expenses, path)` and `load(path)` with JSON. `load` returns `[]` when the file doesn't exist."], hint: "`json.dump` and `json.load`, with `except FileNotFoundError:`.",
+   sol: R`import json
+
+def add(expenses, what, amount, category):
+    amount = float(amount)
+    if amount <= 0:
+        raise ValueError("The amount must be above 0")
+    expenses.append({"what": what, "amount": amount, "category": category})
+
+def by_category(expenses):
+    totals = {}
+    for e in expenses:
+        totals[e["category"]] = totals.get(e["category"], 0) + e["amount"]
+    return totals
+
+def save(expenses, path):
+    with open(path, "w") as f:
+        json.dump(expenses, f)
+
+def load(path):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return []
+`, checks: [["Saved data comes back", R`d = [{"what": "a", "amount": 1.0, "category": "b"}]; fn("save")(d, "_e.json"); same(fn("load")("_e.json"), d, "load()")`], ["A missing file gives []", R`call("load", ("_no.json",), [])`]] },
+ { title: "The menu", task: ["Write `main()`: load `expenses.json`, then keep asking `add, report or quit`.", "`add` asks what, amount and category (and saves). A bad amount prints `That amount doesn't work`. `report` prints each category like `food: 7.00`. Call `main()` under `if __name__ == \"__main__\":`."], hint: "A `while True:` loop with `if` / `elif`, and `try` around `add(...)`.",
+   sol: R`import json
+
+def add(expenses, what, amount, category):
+    amount = float(amount)
+    if amount <= 0:
+        raise ValueError("The amount must be above 0")
+    expenses.append({"what": what, "amount": amount, "category": category})
+
+def by_category(expenses):
+    totals = {}
+    for e in expenses:
+        totals[e["category"]] = totals.get(e["category"], 0) + e["amount"]
+    return totals
+
+def save(expenses, path):
+    with open(path, "w") as f:
+        json.dump(expenses, f)
+
+def load(path):
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return []
+
+def main():
+    expenses = load("expenses.json")
+    while True:
+        command = input("add, report or quit: ")
+        if command == "quit":
+            break
+        elif command == "add":
+            what = input("What: ")
+            amount = input("Amount: ")
+            category = input("Category: ")
+            try:
+                add(expenses, what, amount, category)
+                save(expenses, "expenses.json")
+            except ValueError:
+                print("That amount doesn't work")
+        elif command == "report":
+            for name, total in by_category(expenses).items():
+                print(f"{name}: {total:.2f}")
+
+if __name__ == "__main__":
+    main()
+`, checks: [["Adding and reporting works", R`import os
+if os.path.exists("expenses.json"): os.remove("expenses.json")
+o = run("add", "lunch", "7", "food", "add", "tea", "3", "food", "report", "quit"); need("food: 10.00" in o, "report should print food: 10.00")`], ["A bad amount doesn't crash", R`need("That amount doesn't work" in run("add", "x", "lots", "food", "quit"), "Print: That amount doesn't work")`], ["Expenses are still there next time", R`run("add", "bus", "2", "travel", "quit"); need("travel: 2.00" in run("report", "quit"), "Save after adding and load at the start.")`]] },
+ ] }
+});
 })();

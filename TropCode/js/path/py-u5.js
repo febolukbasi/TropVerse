@@ -282,5 +282,97 @@ def spend_by_category(text):
     return totals`,
   hint: "`io.StringIO(text)` lets the csv module read a string like a file.",
   checks: [["Totals per category", R`call("spend_by_category", ("category,amount\nfood,10\nbus,2.5\nfood,4\n",), {"food": 14.0, "bus": 2.5})`], ["Only a header", R`call("spend_by_category", ("category,amount\n",), {})`]] },
-]});
+],
+project: { title: "Text adventure", intro: "Your own adventure game with rooms, items and a way to win, built with classes.", inputs: ["north", "take key", "south", "east"],
+ start: R`# Text adventure
+`,
+ steps: [
+ { title: "Rooms", task: ["Make a class `Room` with `__init__(self, name, item=None)` that stores `name` and `item`, plus an empty dictionary `exits`.", "Add a method `connect(direction, room)` that stores the room in `exits`."], hint: "`self.exits[direction] = room`",
+   sol: R`class Room:
+    def __init__(self, name, item=None):
+        self.name = name
+        self.item = item
+        self.exits = {}
+
+    def connect(self, direction, room):
+        self.exits[direction] = room
+`, checks: [["Rooms connect", R`R_ = fn("Room"); a, b = R_("A"), R_("B", "map"); a.connect("north", b); need(a.exits == {"north": b} and b.item == "map" and a.item is None and b.exits == {}, "connect should store the room under the direction, and each room needs its own exits.")`]] },
+ { title: "The player", task: ["Make a class `Player` with `__init__(self, room)`, storing `room` and an empty list `bag`.", "`move(direction)` changes room and returns True, or returns False if there is no exit that way. `take()` moves the room's item into the bag."], hint: "In `take`: if `self.room.item:` append it, then set it to `None`.",
+   sol: R`class Room:
+    def __init__(self, name, item=None):
+        self.name = name
+        self.item = item
+        self.exits = {}
+
+    def connect(self, direction, room):
+        self.exits[direction] = room
+
+class Player:
+    def __init__(self, room):
+        self.room = room
+        self.bag = []
+
+    def move(self, direction):
+        if direction not in self.room.exits:
+            return False
+        self.room = self.room.exits[direction]
+        return True
+
+    def take(self):
+        if self.room.item:
+            self.bag.append(self.room.item)
+            self.room.item = None
+`, checks: [["Moving works", R`R_ = fn("Room"); a, b = R_("A"), R_("B"); a.connect("north", b); p = fn("Player")(a)
+same(p.move("west"), False, "move('west')"); same(p.move("north"), True, "move('north')"); need(p.room is b, "The player should be in room B.")`], ["Taking moves the item", R`R_ = fn("Room"); r = R_("A", "lamp"); p = fn("Player")(r); p.take(); p.take(); same(p.bag, ["lamp"], "bag"); need(r.item is None, "The room should be empty afterwards.")`]] },
+ { title: "The game", task: ["Build three rooms: a `Hall`, a `Library` to the north (with a `key`) and a `Treasury` to the east of the hall. Connect both ways.", "Read commands with `input`: a direction moves, `take key` takes, `quit` stops. Entering the Treasury with the key prints `You win!` and ends. Without it, print `It's locked` and stay."], hint: "Before moving, check whether `player.room.exits.get(command)` is the treasury and `\"key\" not in player.bag`.",
+   sol: R`class Room:
+    def __init__(self, name, item=None):
+        self.name = name
+        self.item = item
+        self.exits = {}
+
+    def connect(self, direction, room):
+        self.exits[direction] = room
+
+class Player:
+    def __init__(self, room):
+        self.room = room
+        self.bag = []
+
+    def move(self, direction):
+        if direction not in self.room.exits:
+            return False
+        self.room = self.room.exits[direction]
+        return True
+
+    def take(self):
+        if self.room.item:
+            self.bag.append(self.room.item)
+            self.room.item = None
+
+hall = Room("Hall")
+library = Room("Library", "key")
+treasury = Room("Treasury")
+hall.connect("north", library)
+library.connect("south", hall)
+hall.connect("east", treasury)
+player = Player(hall)
+
+while True:
+    print(f"You are in the {player.room.name}.")
+    command = input("> ")
+    if command == "quit":
+        break
+    elif command == "take key":
+        player.take()
+    elif player.room.exits.get(command) is treasury and "key" not in player.bag:
+        print("It's locked")
+    elif not player.move(command):
+        print("You can't go that way")
+    elif player.room is treasury:
+        print("You win!")
+        break
+`, checks: [["The right route wins", R`has("You win!")`], ["The door is locked without the key", R`o = run("east", "quit"); need("locked" in o and "You win!" not in o, "Without the key, print It's locked.")`], ["Wrong directions don't crash", R`run("west", "up", "quit")`]] },
+ ] }
+});
 })();

@@ -178,5 +178,78 @@ print(sorted(players, key=lambda p: p[1], reverse=True))`,
     return [name for name, score in ranked[:n]]`,
   hint: "Sort by `p[1]` with `reverse=True`, slice `[:n]`, then collect the names.",
   checks: [["Top two", R`call("top_names", ([["Ana", 70], ["Ben", 95], ["Cy", 80]], 2), ["Ben", "Cy"])`], ["Top one", R`call("top_names", ([["Zed", 1], ["Amy", 3]], 1), ["Amy"])`]] },
-]});
+],
+project: { title: "Quiz game", intro: "A quiz with your own questions, a score and a result message, built from functions and dictionaries.", inputs: ["Paris", "8", "jupiter"],
+ start: R`# Quiz game
+questions = [
+    {"q": "What is the capital of France?", "a": "Paris"},
+    {"q": "How many legs does a spider have?", "a": "8"},
+    {"q": "Which is the biggest planet?", "a": "Jupiter"},
+]
+`,
+ steps: [
+ { title: "Check an answer", task: ["Write `is_right(question, answer)`. `question` is one of the dictionaries. Ignore capitals and extra spaces."], hint: "Compare `answer.strip().lower()` with `question[\"a\"].lower()`.",
+   sol: R`questions = [
+    {"q": "What is the capital of France?", "a": "Paris"},
+    {"q": "How many legs does a spider have?", "a": "8"},
+    {"q": "Which is the biggest planet?", "a": "Jupiter"},
+]
+
+def is_right(question, answer):
+    return answer.strip().lower() == question["a"].lower()
+`, checks: [["Ignores capitals and spaces", R`f = fn("is_right"); need(f({"a": "Paris"}, "  paris ") is True, "'  paris ' should count."); need(f({"a": "Paris"}, "Rome") is False, "Rome is wrong.")`]] },
+ { title: "Ask them all", task: ["Write `play(questions)` that asks every question with `input`, prints `Right!` or `Wrong`, and returns the number right.", "Then call it: `score = play(questions)`."], hint: "Start `score = 0`, loop, add 1 when `is_right(...)`, `return score` after the loop.",
+   sol: R`questions = [
+    {"q": "What is the capital of France?", "a": "Paris"},
+    {"q": "How many legs does a spider have?", "a": "8"},
+    {"q": "Which is the biggest planet?", "a": "Jupiter"},
+]
+
+def is_right(question, answer):
+    return answer.strip().lower() == question["a"].lower()
+
+def play(questions):
+    score = 0
+    for question in questions:
+        if is_right(question, input(question["q"] + " ")):
+            print("Right!")
+            score += 1
+        else:
+            print("Wrong")
+    return score
+
+score = play(questions)
+`, checks: [["All three right scores 3", R`same(get("score"), 3, "score")`], ["Wrong answers don't count", R`o = run("Rome", "8", "Mars"); need(o.count("Wrong") == 2 and o.count("Right!") == 1, "One right and two wrong here.")`]] },
+ { title: "Give a result", task: ["After the game print `You got 3 of 3`, then `Perfect!` for full marks, `Good job` for at least half, otherwise `Keep practising`.", "Now add a question of your own to the list if you like."], hint: "Use `len(questions)` so it still works with more questions.",
+   sol: R`questions = [
+    {"q": "What is the capital of France?", "a": "Paris"},
+    {"q": "How many legs does a spider have?", "a": "8"},
+    {"q": "Which is the biggest planet?", "a": "Jupiter"},
+]
+
+def is_right(question, answer):
+    return answer.strip().lower() == question["a"].lower()
+
+def play(questions):
+    score = 0
+    for question in questions:
+        if is_right(question, input(question["q"] + " ")):
+            print("Right!")
+            score += 1
+        else:
+            print("Wrong")
+    return score
+
+score = play(questions)
+total = len(questions)
+print(f"You got {score} of {total}")
+if score == total:
+    print("Perfect!")
+elif score >= total / 2:
+    print("Good job")
+else:
+    print("Keep practising")
+`, checks: [["Shows the score and a message", R`has("You got"); need(any(m in out for m in ("Perfect!", "Good job", "Keep practising")), "Print one of the three messages.")`], ["The message fits the score", R`n = len(get("questions")); need("Keep practising" in run(*(["zzz"] * n)), "No right answers should say Keep practising."); need("Perfect!" in run(*[q["a"] for q in get("questions")]), "All right should say Perfect!")`]] },
+ ] }
+});
 })();

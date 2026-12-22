@@ -1196,7 +1196,7 @@ const PATHS = { js: unitFiles("js"), html: unitFiles("html"), css: unitFiles("cs
 const NEEDS = { js: ["js"], html: ["html"], css: ["html", "css"], py: ["py"], java: ["java"] };
 /* languages that can't run in a browser also load the code reader and their recorded output */
 const EXTRA = { java: ["static-check", "static", "java-out"] };
-const PATH_INFO = { java: "50 lessons from your first line to saving files, each with a real program to study.", py: "50 lessons that build up from your first line to real programs.", js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page.", css: "50 lessons and 5 projects that design the website you built in HTML." };
+const PATH_INFO = { java: "50 lessons from your first line to saving files, each with a real program to study.", py: "50 lessons and 5 projects, from your first line to an expense tracker and your own adventure game.", js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page.", css: "50 lessons and 5 projects that design the website you built in HTML." };
 const pathLoads = {}, scripts = {};
 const addAsset = (tag, props) => new Promise((res, rej) => { const e = Object.assign(document.createElement(tag), props); e.onload = res; e.onerror = () => { e.remove(); rej(new Error("load")); }; document.head.appendChild(e); });
 function loadPath(lang) {

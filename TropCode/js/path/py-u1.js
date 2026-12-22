@@ -181,5 +181,35 @@ if total > 10:
     print("Total: " + str(total))`,
   hint: "Run it and fix one error at a time: a spelling, a missing `:`, and text + number.",
   checks: [["It runs and prints Total: 12", R`printed("Total: 12")`], ["total is 12", R`same(get("total"), 12, "total")`]] },
-]});
+],
+project: { title: "Bill splitter", intro: "A program you can really use at a restaurant: ask for the bill, add a tip and split it fairly.", inputs: ["80", "10", "4"],
+ start: R`# Bill splitter
+`,
+ steps: [
+ { title: "Ask the questions", task: ["Ask for three things with `input`, in this order: the bill (a decimal, in `bill`), the tip percent (a decimal, in `tip`) and the number of people (a whole number, in `people`)."], hint: "`bill = float(input(\"Bill: \"))`, and `int(...)` for people.",
+   sol: R`bill = float(input("Bill: "))
+tip = float(input("Tip %: "))
+people = int(input("People: "))
+`, checks: [["Reads bill, tip and people as numbers", R`same(get("bill"), 80.0, "bill"); same(get("tip"), 10.0, "tip"); same(get("people"), 4, "people")`]] },
+ { title: "Work it out", task: ["Make `total` (bill plus tip) and `each` (the total divided by people, rounded to 2 decimals).", "Then print `Each pays 22.00` using your numbers, always with two decimals."], hint: "`total = bill * (1 + tip / 100)` and `print(f\"Each pays {each:.2f}\")`.",
+   sol: R`bill = float(input("Bill: "))
+tip = float(input("Tip %: "))
+people = int(input("People: "))
+total = bill * (1 + tip / 100)
+each = round(total / people, 2)
+print(f"Each pays {each:.2f}")
+`, checks: [["80, 10% and 4 people: 22.00 each", R`has("Each pays 22.00")`], ["Other numbers work too", R`need("Each pays 38.33" in run(100, 15, 3), "100 with 15% between 3 should be 38.33 each.")`]] },
+ { title: "Handle silly input", task: ["If people is less than 1, print `There must be at least one person` and don't divide."], hint: "Put the calculation in the `else:` of `if people < 1:`.",
+   sol: R`bill = float(input("Bill: "))
+tip = float(input("Tip %: "))
+people = int(input("People: "))
+if people < 1:
+    print("There must be at least one person")
+else:
+    total = bill * (1 + tip / 100)
+    each = round(total / people, 2)
+    print(f"Each pays {each:.2f}")
+`, checks: [["0 people doesn't crash", R`need("at least one person" in run(50, 10, 0), "Print: There must be at least one person")`], ["Normal bills still work", R`need("Each pays 25.00" in run(50, 0, 2), "50 with no tip between 2 is 25.00 each.")`]] },
+ ] }
+});
 })();
