@@ -88,6 +88,33 @@
   $("wheelText").addEventListener("input", () => { state.wheel = $("wheelText").value; save(); drawWheel(); });
   $("removeWin").checked = !!state.removeWin;
   $("removeWin").addEventListener("change", (e) => { state.removeWin = e.target.checked; save(); });
+  // wheels you keep: "where to eat", "who cooks"…
+  function renderSaved(pick) {
+    const list = state.wheels || [];
+    $("wheelSaved").innerHTML = `<option value="">Saved wheels (${list.length})</option>` + list.map((w, i) => `<option value="${i}">${esc(w.name)}</option>`).join("");
+    $("wheelSaved").value = pick == null ? "" : pick;
+    $("wheelDel").hidden = pick == null;
+  }
+  $("wheelSave").addEventListener("click", () => {
+    if (items().length < 2) return TV.toast("Add at least two options");
+    const at = $("wheelSaved").value, name = (prompt("Name this wheel", at === "" ? "" : state.wheels[at].name) || "").trim().slice(0, 40);
+    if (!name) return;
+    state.wheels = state.wheels || [];
+    let i = state.wheels.findIndex((w) => w.name.toLowerCase() === name.toLowerCase());
+    if (i < 0) i = state.wheels.push({ name }) - 1;
+    state.wheels[i] = { name, text: $("wheelText").value };
+    save(); renderSaved(i); TV.toast(`Saved “${name}”`);
+  });
+  $("wheelSaved").addEventListener("change", () => {
+    const w = (state.wheels || [])[$("wheelSaved").value];
+    if (w) { state.removed = []; state.wheel = $("wheelText").value = w.text; save(); drawWheel(); }
+    renderSaved(w ? $("wheelSaved").value : null);
+  });
+  $("wheelDel").addEventListener("click", () => {
+    const w = state.wheels[$("wheelSaved").value];
+    if (w && confirm(`Delete “${w.name}”?`)) { state.wheels.splice($("wheelSaved").value, 1); save(); renderSaved(); }
+  });
+  renderSaved();
   $("wheelShuffle").addEventListener("click", () => { $("wheelText").value = shuffle(items()).join("\n"); state.wheel = $("wheelText").value; save(); drawWheel(); });
   $("wheelReset").addEventListener("click", () => { if (!state.removed.length) return TV.toast("Nothing was removed"); $("wheelText").value = [...items(), ...state.removed].join("\n"); state.removed = []; state.wheel = $("wheelText").value; save(); drawWheel(); });
 

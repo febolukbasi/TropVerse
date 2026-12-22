@@ -17,10 +17,18 @@
     state.tab = t; save();
     $("tabs").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.tab === t));
     document.querySelectorAll("[data-p]").forEach((p) => { p.hidden = p.dataset.p !== t; });
+    $("explain").parentElement.hidden = !["json", "regex", "cron"].includes(t);
     if (t === "uuid" && !$("uOut").textContent) genUuids();
     if (t === "hash") doHash();
   }
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) tab(b.dataset.tab); });
+  // only JSON, regex and cron: the other tabs can hold passwords or tokens
+  const ASK = { json: "Explain this JSON. If it is broken, show what is wrong and the fixed version.", regex: "Explain this regular expression piece by piece, and whether it matches what the test text suggests I want.", cron: "Explain this cron schedule in plain words and point out any surprise." };
+  $("explain").addEventListener("click", () => {
+    const box = document.querySelector(`[data-p="${state.tab}"]`), vals = [...box.querySelectorAll("textarea, input:not([type=checkbox])")].map((el) => el.value).filter(Boolean);
+    if (!vals.length) return TV.toast("Type something first");
+    TV.askClaude(`${ASK[state.tab]} Keep it short.\n\n${vals.join("\n\n").slice(0, 6000)}`);
+  });
   const copy = (txt) => navigator.clipboard.writeText(txt).then(() => TV.toast("Copied"), () => TV.toast("Couldn't copy"));
   const msg = (id, txt, ok) => { $(id).textContent = txt; $(id).className = "msg " + (ok === true ? "ok" : ok === false ? "bad" : ""); };
 

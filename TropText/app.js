@@ -200,4 +200,10 @@
     if (!t) return false;
     const el = document.getElementById("text"); el.value = t; el.dispatchEvent(new Event("input", { bubbles: true }));
   });
+
+  $("proof").addEventListener("click", () => {
+    const t = $("text").value.trim();
+    if (!t) return TV.toast("Paste or type some text first");
+    TV.askClaude(`Proofread this. Keep my language and tone. Give the corrected text first, then the changes as a short list.\n\n${t}`);
+  });
 })();
