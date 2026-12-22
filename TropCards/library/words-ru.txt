@@ -1,0 +1,147 @@
+## words-ru-numbers
+ноль | nol' | zero
+один | odin | one
+два | dva | two
+три | tri | three
+четыре | chetyre | four
+пять | pyat' | five
+шесть | shest' | six
+семь | sem' | seven
+восемь | vosem' | eight
+девять | devyat' | nine
+десять | desyat' | ten
+одиннадцать | odinnadtsat' | eleven
+двенадцать | dvenadtsat' | twelve
+двадцать | dvadtsat' | twenty
+тридцать | tridtsat' | thirty
+пятьдесят | pyat'desyat | fifty
+сто | sto | one hundred
+тысяча | tysyacha | one thousand
+первый | pervyy | first
+второй | vtoroy | second (2nd)
+## words-ru-people
+я | ya | I
+ты | ty | you (informal)
+он | on | he
+она | ona | she
+мы | my | we
+они | oni | they
+человек | chelovek | the person
+мужчина | muzhchina | the man
+женщина | zhenshchina | the woman
+ребёнок | rebyonok | the child
+друг | drug | the friend
+семья | sem'ya | the family
+мать | mat' | the mother
+отец | otets | the father
+брат | brat | the brother
+сестра | sestra | the sister
+сын | syn | the son
+дочь | doch' | the daughter
+муж | muzh | the husband
+жена | zhena | the wife
+## words-ru-food
+вода | voda | water
+хлеб | khleb | bread
+кофе | kofe | coffee
+чай | chay | tea
+молоко | moloko | milk
+пиво | pivo | beer
+вино | vino | wine
+мясо | myaso | meat
+рыба | ryba | fish
+курица | kuritsa | chicken (food)
+яйцо | yaytso | egg
+сыр | syr | cheese
+рис | ris | rice
+фрукты | frukty | fruit
+яблоко | yabloko | apple
+овощи | ovoshchi | vegetables
+соль | sol' | salt
+сахар | sakhar | sugar
+завтрак | zavtrak | breakfast
+ужин | uzhin | dinner
+## words-ru-places
+дом | dom | house
+гостиница | gostinitsa | hotel
+комната | komnata | room
+улица | ulitsa | street
+город | gorod | city
+страна | strana | country
+вокзал | vokzal | station
+аэропорт | aeroport | airport
+поезд | poyezd | train
+автобус | avtobus | bus
+машина | mashina | car
+магазин | magazin | shop
+рынок | rynok | market
+ресторан | restoran | restaurant
+банк | bank | bank
+больница | bol'nitsa | hospital
+туалет | tualet | toilet
+билет | bilet | ticket
+налево | nalevo | left
+направо | napravo | right
+## words-ru-time
+сегодня | segodnya | today
+завтра | zavtra | tomorrow
+вчера | vchera | yesterday
+сейчас | seychas | now
+день | den' | day
+неделя | nedelya | week
+месяц | mesyats | month
+год | god | year
+утро | utro | morning
+вечер | vecher | evening
+ночь | noch' | night
+час | chas | hour
+понедельник | ponedel'nik | Monday
+вторник | vtornik | Tuesday
+среда | sreda | Wednesday
+четверг | chetverg | Thursday
+пятница | pyatnitsa | Friday
+суббота | subbota | Saturday
+воскресенье | voskresen'ye | Sunday
+минута | minuta | minute
+## words-ru-verbs
+быть | byt' | to be
+иметь | imet' | to have
+идти | idti | to go
+приходить | prikhodit' | to come
+есть | yest' | to eat
+пить | pit' | to drink
+видеть | videt' | to see
+говорить | govorit' | to speak
+делать | delat' | to do
+хотеть | khotet' | to want
+мочь | moch' | to be able to
+знать | znat' | to know (a fact)
+покупать | pokupat' | to buy
+спать | spat' | to sleep
+читать | chitat' | to read
+писать | pisat' | to write
+понимать | ponimat' | to understand
+работать | rabotat' | to work
+давать | davat' | to give
+брать | brat' | to take
+## words-ru-adjectives
+хороший | khoroshiy | good
+плохой | plokhoy | bad
+большой | bol'shoy | big
+маленький | malen'kiy | small
+новый | novyy | new
+старый | staryy | old (thing)
+горячий | goryachiy | hot
+холодный | kholodnyy | cold
+дорогой | dorogoy | expensive
+дешёвый | deshyovyy | cheap
+красивый | krasivyy | beautiful
+быстрый | bystryy | fast
+медленный | medlennyy | slow
+лёгкий | lyogkiy | easy
+трудный | trudnyy | difficult
+открытый | otkrytyy | open
+закрытый | zakrytyy | closed
+счастливый | schastlivyy | happy
+усталый | ustalyy | tired
+голодный | golodnyy | hungry

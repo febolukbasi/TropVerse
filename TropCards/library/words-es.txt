@@ -1,0 +1,147 @@
+## words-es-numbers
+cero |  | zero
+uno |  | one
+dos |  | two
+tres |  | three
+cuatro |  | four
+cinco |  | five
+seis |  | six
+siete |  | seven
+ocho |  | eight
+nueve |  | nine
+diez |  | ten
+once |  | eleven
+doce |  | twelve
+veinte |  | twenty
+treinta |  | thirty
+cincuenta |  | fifty
+cien |  | one hundred
+mil |  | one thousand
+primero |  | first
+segundo |  | second (2nd)
+## words-es-people
+yo |  | I
+tú |  | you (informal)
+él |  | he
+ella |  | she
+nosotros |  | we
+ellos |  | they
+la persona |  | the person
+el hombre |  | the man
+la mujer |  | the woman
+el niño |  | the child
+el amigo |  | the friend
+la familia |  | the family
+la madre |  | the mother
+el padre |  | the father
+el hermano |  | the brother
+la hermana |  | the sister
+el hijo |  | the son
+la hija |  | the daughter
+el marido |  | the husband
+la esposa |  | the wife
+## words-es-food
+el agua (f) |  | water
+el pan |  | bread
+el café |  | coffee
+el té |  | tea
+la leche |  | milk
+la cerveza |  | beer
+el vino |  | wine
+la carne |  | meat
+el pescado |  | fish
+el pollo |  | chicken (food)
+el huevo |  | egg
+el queso |  | cheese
+el arroz |  | rice
+la fruta |  | fruit
+la manzana |  | apple
+las verduras |  | vegetables
+la sal |  | salt
+el azúcar |  | sugar
+el desayuno |  | breakfast
+la cena |  | dinner
+## words-es-places
+la casa |  | house
+el hotel |  | hotel
+la habitación |  | room
+la calle |  | street
+la ciudad |  | city
+el país |  | country
+la estación |  | station
+el aeropuerto |  | airport
+el tren |  | train
+el autobús |  | bus
+el coche |  | car
+la tienda |  | shop
+el mercado |  | market
+el restaurante |  | restaurant
+el banco |  | bank
+el hospital |  | hospital
+el baño |  | toilet
+el billete |  | ticket
+a la izquierda |  | left
+a la derecha |  | right
+## words-es-time
+hoy |  | today
+mañana |  | tomorrow
+ayer |  | yesterday
+ahora |  | now
+el día |  | day
+la semana |  | week
+el mes |  | month
+el año |  | year
+la mañana |  | morning
+la tarde |  | evening
+la noche |  | night
+la hora |  | hour
+lunes |  | Monday
+martes |  | Tuesday
+miércoles |  | Wednesday
+jueves |  | Thursday
+viernes |  | Friday
+sábado |  | Saturday
+domingo |  | Sunday
+el minuto |  | minute
+## words-es-verbs
+ser |  | to be
+tener |  | to have
+ir |  | to go
+venir |  | to come
+comer |  | to eat
+beber |  | to drink
+ver |  | to see
+hablar |  | to speak
+hacer |  | to do
+querer |  | to want
+poder |  | to be able to
+saber |  | to know (a fact)
+comprar |  | to buy
+dormir |  | to sleep
+leer |  | to read
+escribir |  | to write
+entender |  | to understand
+trabajar |  | to work
+dar |  | to give
+tomar |  | to take
+## words-es-adjectives
+bueno |  | good
+malo |  | bad
+grande |  | big
+pequeño |  | small
+nuevo |  | new
+viejo |  | old (thing)
+caliente |  | hot
+frío |  | cold
+caro |  | expensive
+barato |  | cheap
+bonito |  | beautiful
+rápido |  | fast
+lento |  | slow
+fácil |  | easy
+difícil |  | difficult
+abierto |  | open
+cerrado |  | closed
+feliz |  | happy
+cansado |  | tired
+hambriento |  | hungry

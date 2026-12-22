@@ -1,0 +1,147 @@
+## words-tr-numbers
+sıfır |  | zero
+bir |  | one
+iki |  | two
+üç |  | three
+dört |  | four
+beş |  | five
+altı |  | six
+yedi |  | seven
+sekiz |  | eight
+dokuz |  | nine
+on |  | ten
+on bir |  | eleven
+on iki |  | twelve
+yirmi |  | twenty
+otuz |  | thirty
+elli |  | fifty
+yüz |  | one hundred
+bin |  | one thousand
+birinci |  | first
+ikinci |  | second (2nd)
+## words-tr-people
+ben |  | I
+sen |  | you (informal)
+o (he) |  | he
+o (she) |  | she
+biz |  | we
+onlar |  | they
+kişi |  | the person
+adam |  | the man
+kadın |  | the woman
+çocuk |  | the child
+arkadaş |  | the friend
+aile |  | the family
+anne |  | the mother
+baba |  | the father
+erkek kardeş |  | the brother
+kız kardeş |  | the sister
+oğul |  | the son
+kız evlat |  | the daughter
+koca |  | the husband
+karı |  | the wife
+## words-tr-food
+su |  | water
+ekmek |  | bread
+kahve |  | coffee
+çay |  | tea
+süt |  | milk
+bira |  | beer
+şarap |  | wine
+et |  | meat
+balık |  | fish
+tavuk |  | chicken (food)
+yumurta |  | egg
+peynir |  | cheese
+pirinç |  | rice
+meyve |  | fruit
+elma |  | apple
+sebze |  | vegetables
+tuz |  | salt
+şeker |  | sugar
+kahvaltı |  | breakfast
+akşam yemeği |  | dinner
+## words-tr-places
+ev |  | house
+otel |  | hotel
+oda |  | room
+sokak |  | street
+şehir |  | city
+ülke |  | country
+istasyon |  | station
+havalimanı |  | airport
+tren |  | train
+otobüs |  | bus
+araba |  | car
+dükkân |  | shop
+pazar |  | market
+restoran |  | restaurant
+banka |  | bank
+hastane |  | hospital
+tuvalet |  | toilet
+bilet |  | ticket
+sol |  | left
+sağ |  | right
+## words-tr-time
+bugün |  | today
+yarın |  | tomorrow
+dün |  | yesterday
+şimdi |  | now
+gün |  | day
+hafta |  | week
+ay |  | month
+yıl |  | year
+sabah |  | morning
+akşam |  | evening
+gece |  | night
+saat |  | hour
+pazartesi |  | Monday
+salı |  | Tuesday
+çarşamba |  | Wednesday
+perşembe |  | Thursday
+cuma |  | Friday
+cumartesi |  | Saturday
+pazar |  | Sunday
+dakika |  | minute
+## words-tr-verbs
+olmak |  | to be
+sahip olmak |  | to have
+gitmek |  | to go
+gelmek |  | to come
+yemek |  | to eat
+içmek |  | to drink
+görmek |  | to see
+konuşmak |  | to speak
+yapmak |  | to do
+istemek |  | to want
+-ebilmek |  | to be able to
+bilmek |  | to know (a fact)
+satın almak |  | to buy
+uyumak |  | to sleep
+okumak |  | to read
+yazmak |  | to write
+anlamak |  | to understand
+çalışmak |  | to work
+vermek |  | to give
+almak |  | to take
+## words-tr-adjectives
+iyi |  | good
+kötü |  | bad
+büyük |  | big
+küçük |  | small
+yeni |  | new
+eski |  | old (thing)
+sıcak |  | hot
+soğuk |  | cold
+pahalı |  | expensive
+ucuz |  | cheap
+güzel |  | beautiful
+hızlı |  | fast
+yavaş |  | slow
+kolay |  | easy
+zor |  | difficult
+açık |  | open
+kapalı |  | closed
+mutlu |  | happy
+yorgun |  | tired
+aç |  | hungry

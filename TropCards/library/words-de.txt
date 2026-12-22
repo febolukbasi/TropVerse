@@ -1,0 +1,147 @@
+## words-de-numbers
+null |  | zero
+eins |  | one
+zwei |  | two
+drei |  | three
+vier |  | four
+fünf |  | five
+sechs |  | six
+sieben |  | seven
+acht |  | eight
+neun |  | nine
+zehn |  | ten
+elf |  | eleven
+zwölf |  | twelve
+zwanzig |  | twenty
+dreißig |  | thirty
+fünfzig |  | fifty
+hundert |  | one hundred
+tausend |  | one thousand
+erste |  | first
+zweite |  | second (2nd)
+## words-de-people
+ich |  | I
+du |  | you (informal)
+er |  | he
+sie (she) |  | she
+wir |  | we
+sie (they) |  | they
+der Mensch |  | the person
+der Mann |  | the man
+die Frau |  | the woman
+das Kind |  | the child
+der Freund |  | the friend
+die Familie |  | the family
+die Mutter |  | the mother
+der Vater |  | the father
+der Bruder |  | the brother
+die Schwester |  | the sister
+der Sohn |  | the son
+die Tochter |  | the daughter
+der Ehemann |  | the husband
+die Ehefrau |  | the wife
+## words-de-food
+das Wasser |  | water
+das Brot |  | bread
+der Kaffee |  | coffee
+der Tee |  | tea
+die Milch |  | milk
+das Bier |  | beer
+der Wein |  | wine
+das Fleisch |  | meat
+der Fisch |  | fish
+das Hähnchen |  | chicken (food)
+das Ei |  | egg
+der Käse |  | cheese
+der Reis |  | rice
+das Obst |  | fruit
+der Apfel |  | apple
+das Gemüse |  | vegetables
+das Salz |  | salt
+der Zucker |  | sugar
+das Frühstück |  | breakfast
+das Abendessen |  | dinner
+## words-de-places
+das Haus |  | house
+das Hotel |  | hotel
+das Zimmer |  | room
+die Straße |  | street
+die Stadt |  | city
+das Land |  | country
+der Bahnhof |  | station
+der Flughafen |  | airport
+der Zug |  | train
+der Bus |  | bus
+das Auto |  | car
+der Laden |  | shop
+der Markt |  | market
+das Restaurant |  | restaurant
+die Bank |  | bank
+das Krankenhaus |  | hospital
+die Toilette |  | toilet
+die Fahrkarte |  | ticket
+links |  | left
+rechts |  | right
+## words-de-time
+heute |  | today
+morgen |  | tomorrow
+gestern |  | yesterday
+jetzt |  | now
+der Tag |  | day
+die Woche |  | week
+der Monat |  | month
+das Jahr |  | year
+der Morgen |  | morning
+der Abend |  | evening
+die Nacht |  | night
+die Stunde |  | hour
+Montag |  | Monday
+Dienstag |  | Tuesday
+Mittwoch |  | Wednesday
+Donnerstag |  | Thursday
+Freitag |  | Friday
+Samstag |  | Saturday
+Sonntag |  | Sunday
+die Minute |  | minute
+## words-de-verbs
+sein |  | to be
+haben |  | to have
+gehen |  | to go
+kommen |  | to come
+essen |  | to eat
+trinken |  | to drink
+sehen |  | to see
+sprechen |  | to speak
+machen |  | to do
+wollen |  | to want
+können |  | to be able to
+wissen |  | to know (a fact)
+kaufen |  | to buy
+schlafen |  | to sleep
+lesen |  | to read
+schreiben |  | to write
+verstehen |  | to understand
+arbeiten |  | to work
+geben |  | to give
+nehmen |  | to take
+## words-de-adjectives
+gut |  | good
+schlecht |  | bad
+groß |  | big
+klein |  | small
+neu |  | new
+alt |  | old (thing)
+heiß |  | hot
+kalt |  | cold
+teuer |  | expensive
+billig |  | cheap
+schön |  | beautiful
+schnell |  | fast
+langsam |  | slow
+einfach |  | easy
+schwierig |  | difficult
+offen |  | open
+geschlossen |  | closed
+glücklich |  | happy
+müde |  | tired
+hungrig |  | hungry

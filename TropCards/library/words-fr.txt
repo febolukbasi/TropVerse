@@ -1,0 +1,147 @@
+## words-fr-numbers
+zéro |  | zero
+un |  | one
+deux |  | two
+trois |  | three
+quatre |  | four
+cinq |  | five
+six |  | six
+sept |  | seven
+huit |  | eight
+neuf |  | nine
+dix |  | ten
+onze |  | eleven
+douze |  | twelve
+vingt |  | twenty
+trente |  | thirty
+cinquante |  | fifty
+cent |  | one hundred
+mille |  | one thousand
+premier |  | first
+deuxième |  | second (2nd)
+## words-fr-people
+je |  | I
+tu |  | you (informal)
+il |  | he
+elle |  | she
+nous |  | we
+ils |  | they
+la personne |  | the person
+l'homme (m) |  | the man
+la femme |  | the woman
+l'enfant (m) |  | the child
+l'ami (m) |  | the friend
+la famille |  | the family
+la mère |  | the mother
+le père |  | the father
+le frère |  | the brother
+la sœur |  | the sister
+le fils |  | the son
+la fille |  | the daughter
+le mari |  | the husband
+l'épouse (f) |  | the wife
+## words-fr-food
+l'eau (f) |  | water
+le pain |  | bread
+le café |  | coffee
+le thé |  | tea
+le lait |  | milk
+la bière |  | beer
+le vin |  | wine
+la viande |  | meat
+le poisson |  | fish
+le poulet |  | chicken (food)
+l'œuf (m) |  | egg
+le fromage |  | cheese
+le riz |  | rice
+les fruits (m) |  | fruit
+la pomme |  | apple
+les légumes (m) |  | vegetables
+le sel |  | salt
+le sucre |  | sugar
+le petit-déjeuner |  | breakfast
+le dîner |  | dinner
+## words-fr-places
+la maison |  | house
+l'hôtel (m) |  | hotel
+la chambre |  | room
+la rue |  | street
+la ville |  | city
+le pays |  | country
+la gare |  | station
+l'aéroport (m) |  | airport
+le train |  | train
+le bus |  | bus
+la voiture |  | car
+le magasin |  | shop
+le marché |  | market
+le restaurant |  | restaurant
+la banque |  | bank
+l'hôpital (m) |  | hospital
+les toilettes (f) |  | toilet
+le billet |  | ticket
+à gauche |  | left
+à droite |  | right
+## words-fr-time
+aujourd'hui |  | today
+demain |  | tomorrow
+hier |  | yesterday
+maintenant |  | now
+le jour |  | day
+la semaine |  | week
+le mois |  | month
+l'an (m) |  | year
+le matin |  | morning
+le soir |  | evening
+la nuit |  | night
+l'heure (f) |  | hour
+lundi |  | Monday
+mardi |  | Tuesday
+mercredi |  | Wednesday
+jeudi |  | Thursday
+vendredi |  | Friday
+samedi |  | Saturday
+dimanche |  | Sunday
+la minute |  | minute
+## words-fr-verbs
+être |  | to be
+avoir |  | to have
+aller |  | to go
+venir |  | to come
+manger |  | to eat
+boire |  | to drink
+voir |  | to see
+parler |  | to speak
+faire |  | to do
+vouloir |  | to want
+pouvoir |  | to be able to
+savoir |  | to know (a fact)
+acheter |  | to buy
+dormir |  | to sleep
+lire |  | to read
+écrire |  | to write
+comprendre |  | to understand
+travailler |  | to work
+donner |  | to give
+prendre |  | to take
+## words-fr-adjectives
+bon |  | good
+mauvais |  | bad
+grand |  | big
+petit |  | small
+nouveau |  | new
+vieux |  | old (thing)
+chaud |  | hot
+froid |  | cold
+cher |  | expensive
+bon marché |  | cheap
+beau |  | beautiful
+rapide |  | fast
+lent |  | slow
+facile |  | easy
+difficile |  | difficult
+ouvert |  | open
+fermé |  | closed
+heureux |  | happy
+fatigué |  | tired
+affamé |  | hungry

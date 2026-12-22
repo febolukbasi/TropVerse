@@ -16,7 +16,7 @@
   /* ---- levels: 100 XP to level 2, then 100 more for each next one ---- */
   const startOf = (lv) => 50 * lv * (lv - 1);
   const levelOf = (xp) => Math.floor((1 + Math.sqrt(1 + xp / 12.5)) / 2);
-  const TITLES = [[1, "Sprout"], [3, "Explorer"], [5, "Adventurer"], [8, "Pathfinder"], [12, "Navigator"], [16, "Captain"], [22, "Champion"], [30, "Legend"], [45, "Cosmic legend"]];
+  const TITLES = [[1, "Amateur"], [3, "Intermediate"], [5, "Advanced"], [8, "Expert"], [12, "Professional"], [16, "World-class"], [22, "Intergalactic"], [30, "Extraterrestrial"], [45, "Cosmic legend"]];
   const titleOf = (lv) => TITLES.filter((t) => lv >= t[0]).pop()[1];
 
   /* ---- everything at a glance ---- */

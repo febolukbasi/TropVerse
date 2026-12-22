@@ -7,7 +7,6 @@
   const esc = TV.esc;
   const KEY = "tropcards.v1";
   const MIN = 60000, DAY = 86400000;
-  const LIB = window.TROPCARDS_LIBRARY || [];
   const LANGS = [["", "Don't read aloud"], ["zh-CN", "Mandarin Chinese"], ["zh-TW", "Chinese (Taiwan)"], ["zh-HK", "Cantonese"], ["ja-JP", "Japanese"], ["ko-KR", "Korean"],
     ["ru-RU", "Russian"], ["uk-UA", "Ukrainian"], ["el-GR", "Greek"], ["ar-SA", "Arabic"], ["hi-IN", "Hindi"], ["th-TH", "Thai"], ["vi-VN", "Vietnamese"],
     ["en-US", "English"], ["nl-NL", "Dutch"], ["de-DE", "German"], ["fr-FR", "French"], ["es-ES", "Spanish"], ["it-IT", "Italian"], ["pt-PT", "Portuguese"],
@@ -195,6 +194,8 @@
     return d;
   }
 
+  const library = window.TropLibrary({ state: () => state, save, createDeck, addCards, parse, go });
+
   /* ================= views ================= */
   let route = { view: "home" };
   function go(hash) { if (location.hash !== hash) location.hash = hash; else render(); }
@@ -206,6 +207,7 @@
   }
   function render() {
     readRoute();
+    library.close();
     if (route.view !== "study") stopStudy();
     $("viewHome").hidden = route.view !== "home";
     $("viewDeck").hidden = route.view !== "deck";
@@ -294,26 +296,8 @@
         </div></article>`;
     }).join("");
     $("noDecks").hidden = state.decks.length > 0;
-    const groups = {};
-    LIB.forEach((l) => { (groups[l.cat] = groups[l.cat] || []).push(l); });
-    $("library").innerHTML = Object.entries(groups).map(([cat, list]) => `<div class="lib-group"><h3>${esc(cat)}</h3><div class="lib-grid">${list.map((l) => {
-      const have = state.decks.find((d) => d.lib === l.key);
-      const n = l.text.trim().split("\n").length;
-      return `<div class="lib-card"><span class="deck-icon">${esc(l.icon)}</span><div class="lib-text"><b>${esc(l.name)}</b><span class="tv-small">${esc(l.desc)} · ${n} cards</span></div>
-        ${have ? `<button class="tv-btn tv-btn--sm" data-go="#/deck/${have.id}">Open</button>` : `<button class="tv-btn tv-btn--sm tv-btn--primary" data-lib="${l.key}">Add</button>`}</div>`;
-    }).join("")}</div></div>`).join("");
+    library.render();
   }
-  $("library").addEventListener("click", (e) => {
-    const b = e.target.closest("[data-lib]");
-    if (!b) return;
-    const l = LIB.find((x) => x.key === b.dataset.lib);
-    const d = createDeck(l.name, l.icon, l.lang, l.key);
-    addCards(d, parse(l.text, "|", "frb", false).cards);
-    save();
-    TV.toast(`Added “${l.name}” · ${d.cards.length} cards`);
-    TV.log("tropcards", "Added a deck", l.name);
-    renderHome();
-  });
   $("studyAll").addEventListener("click", () => go("#/study/all"));
   $("newDeckBtn").addEventListener("click", () => {
     const name = (prompt("Name of the new deck:", "My deck") || "").trim();

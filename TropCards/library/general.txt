@@ -1,0 +1,453 @@
+## capitals-europe
+Russia |  | Moscow
+Germany |  | Berlin
+United Kingdom |  | London
+France |  | Paris
+Italy |  | Rome
+Spain |  | Madrid
+Ukraine |  | Kyiv
+Poland |  | Warsaw
+Romania |  | Bucharest
+Netherlands |  | Amsterdam
+Belgium |  | Brussels
+Czechia |  | Prague
+Portugal |  | Lisbon
+Sweden |  | Stockholm
+Greece |  | Athens
+Hungary |  | Budapest
+Austria |  | Vienna
+Switzerland |  | Bern
+Belarus |  | Minsk
+Serbia |  | Belgrade
+Bulgaria |  | Sofia
+Denmark |  | Copenhagen
+Finland |  | Helsinki
+Norway |  | Oslo
+Ireland |  | Dublin
+Slovakia |  | Bratislava
+Croatia |  | Zagreb
+Bosnia and Herzegovina |  | Sarajevo
+Lithuania |  | Vilnius
+Moldova |  | Chișinău
+Albania |  | Tirana
+Slovenia |  | Ljubljana
+Latvia |  | Riga
+North Macedonia |  | Skopje
+Kosovo |  | Pristina
+Cyprus |  | Nicosia
+Estonia |  | Tallinn
+Luxembourg |  | Luxembourg
+Montenegro |  | Podgorica
+Malta |  | Valletta
+Iceland |  | Reykjavík
+Andorra |  | Andorra la Vella
+Liechtenstein |  | Vaduz
+Monaco |  | Monaco
+San Marino |  | San Marino
+Vatican City |  | Vatican City
+## flags-europe
+🇷🇺 |  | Russia
+🇩🇪 |  | Germany
+🇬🇧 |  | United Kingdom
+🇫🇷 |  | France
+🇮🇹 |  | Italy
+🇪🇸 |  | Spain
+🇺🇦 |  | Ukraine
+🇵🇱 |  | Poland
+🇷🇴 |  | Romania
+🇳🇱 |  | Netherlands
+🇧🇪 |  | Belgium
+🇨🇿 |  | Czechia
+🇵🇹 |  | Portugal
+🇸🇪 |  | Sweden
+🇬🇷 |  | Greece
+🇭🇺 |  | Hungary
+🇦🇹 |  | Austria
+🇨🇭 |  | Switzerland
+🇧🇾 |  | Belarus
+🇷🇸 |  | Serbia
+🇧🇬 |  | Bulgaria
+🇩🇰 |  | Denmark
+🇫🇮 |  | Finland
+🇳🇴 |  | Norway
+🇮🇪 |  | Ireland
+🇸🇰 |  | Slovakia
+🇭🇷 |  | Croatia
+🇧🇦 |  | Bosnia and Herzegovina
+🇱🇹 |  | Lithuania
+🇲🇩 |  | Moldova
+🇦🇱 |  | Albania
+🇸🇮 |  | Slovenia
+🇱🇻 |  | Latvia
+🇲🇰 |  | North Macedonia
+🇽🇰 |  | Kosovo
+🇨🇾 |  | Cyprus
+🇪🇪 |  | Estonia
+🇱🇺 |  | Luxembourg
+🇲🇪 |  | Montenegro
+🇲🇹 |  | Malta
+🇮🇸 |  | Iceland
+🇦🇩 |  | Andorra
+🇱🇮 |  | Liechtenstein
+🇲🇨 |  | Monaco
+🇸🇲 |  | San Marino
+🇻🇦 |  | Vatican City
+## capitals-asia
+India |  | New Delhi
+China |  | Beijing
+Indonesia |  | Jakarta
+Pakistan |  | Islamabad
+Bangladesh |  | Dhaka
+Japan |  | Tokyo
+Philippines |  | Manila
+Vietnam |  | Hanoi
+Iran |  | Tehran
+Turkey |  | Ankara
+Thailand |  | Bangkok
+Myanmar |  | Naypyidaw
+South Korea |  | Seoul
+Iraq |  | Baghdad
+Afghanistan |  | Kabul
+Yemen |  | Sana'a
+Uzbekistan |  | Tashkent
+Saudi Arabia |  | Riyadh
+Malaysia |  | Kuala Lumpur
+Nepal |  | Kathmandu
+North Korea |  | Pyongyang
+Syria |  | Damascus
+Taiwan |  | Taipei
+Sri Lanka |  | Sri Jayawardenepura Kotte
+Kazakhstan |  | Astana
+Cambodia |  | Phnom Penh
+Jordan |  | Amman
+United Arab Emirates |  | Abu Dhabi
+Tajikistan |  | Dushanbe
+Azerbaijan |  | Baku
+Israel |  | Jerusalem
+Laos |  | Vientiane
+Turkmenistan |  | Ashgabat
+Kyrgyzstan |  | Bishkek
+Singapore |  | Singapore
+Lebanon |  | Beirut
+Oman |  | Muscat
+Palestine |  | Ramallah
+Kuwait |  | Kuwait City
+Georgia |  | Tbilisi
+Mongolia |  | Ulaanbaatar
+Armenia |  | Yerevan
+Qatar |  | Doha
+Bahrain |  | Manama
+Timor-Leste |  | Dili
+Bhutan |  | Thimphu
+Maldives |  | Malé
+Brunei |  | Bandar Seri Begawan
+## flags-asia
+🇮🇳 |  | India
+🇨🇳 |  | China
+🇮🇩 |  | Indonesia
+🇵🇰 |  | Pakistan
+🇧🇩 |  | Bangladesh
+🇯🇵 |  | Japan
+🇵🇭 |  | Philippines
+🇻🇳 |  | Vietnam
+🇮🇷 |  | Iran
+🇹🇷 |  | Turkey
+🇹🇭 |  | Thailand
+🇲🇲 |  | Myanmar
+🇰🇷 |  | South Korea
+🇮🇶 |  | Iraq
+🇦🇫 |  | Afghanistan
+🇾🇪 |  | Yemen
+🇺🇿 |  | Uzbekistan
+🇸🇦 |  | Saudi Arabia
+🇲🇾 |  | Malaysia
+🇳🇵 |  | Nepal
+🇰🇵 |  | North Korea
+🇸🇾 |  | Syria
+🇹🇼 |  | Taiwan
+🇱🇰 |  | Sri Lanka
+🇰🇿 |  | Kazakhstan
+🇰🇭 |  | Cambodia
+🇯🇴 |  | Jordan
+🇦🇪 |  | United Arab Emirates
+🇹🇯 |  | Tajikistan
+🇦🇿 |  | Azerbaijan
+🇮🇱 |  | Israel
+🇱🇦 |  | Laos
+🇹🇲 |  | Turkmenistan
+🇰🇬 |  | Kyrgyzstan
+🇸🇬 |  | Singapore
+🇱🇧 |  | Lebanon
+🇴🇲 |  | Oman
+🇵🇸 |  | Palestine
+🇰🇼 |  | Kuwait
+🇬🇪 |  | Georgia
+🇲🇳 |  | Mongolia
+🇦🇲 |  | Armenia
+🇶🇦 |  | Qatar
+🇧🇭 |  | Bahrain
+🇹🇱 |  | Timor-Leste
+🇧🇹 |  | Bhutan
+🇲🇻 |  | Maldives
+🇧🇳 |  | Brunei
+## capitals-africa
+Nigeria |  | Abuja
+Ethiopia |  | Addis Ababa
+Egypt |  | Cairo
+DR Congo |  | Kinshasa
+Tanzania |  | Dodoma
+South Africa |  | Pretoria
+Kenya |  | Nairobi
+Sudan |  | Khartoum
+Uganda |  | Kampala
+Algeria |  | Algiers
+Angola |  | Luanda
+Morocco |  | Rabat
+Mozambique |  | Maputo
+Ghana |  | Accra
+Madagascar |  | Antananarivo
+Ivory Coast |  | Yamoussoukro
+Cameroon |  | Yaoundé
+Niger |  | Niamey
+Mali |  | Bamako
+Burkina Faso |  | Ouagadougou
+Malawi |  | Lilongwe
+Zambia |  | Lusaka
+Chad |  | N'Djamena
+Somalia |  | Mogadishu
+Senegal |  | Dakar
+Zimbabwe |  | Harare
+Guinea |  | Conakry
+Benin |  | Porto-Novo
+Rwanda |  | Kigali
+Burundi |  | Gitega
+Tunisia |  | Tunis
+South Sudan |  | Juba
+Sierra Leone |  | Freetown
+Togo |  | Lomé
+Libya |  | Tripoli
+Republic of the Congo |  | Brazzaville
+Liberia |  | Monrovia
+Central African Republic |  | Bangui
+Mauritania |  | Nouakchott
+Eritrea |  | Asmara
+Namibia |  | Windhoek
+Gambia |  | Banjul
+Gabon |  | Libreville
+Botswana |  | Gaborone
+Lesotho |  | Maseru
+Guinea-Bissau |  | Bissau
+Equatorial Guinea |  | Ciudad de la Paz
+Eswatini |  | Mbabane
+Mauritius |  | Port Louis
+Djibouti |  | Djibouti
+Comoros |  | Moroni
+Cape Verde |  | Praia
+São Tomé and Príncipe |  | São Tomé
+Seychelles |  | Victoria
+## flags-africa
+🇳🇬 |  | Nigeria
+🇪🇹 |  | Ethiopia
+🇪🇬 |  | Egypt
+🇨🇩 |  | DR Congo
+🇹🇿 |  | Tanzania
+🇿🇦 |  | South Africa
+🇰🇪 |  | Kenya
+🇸🇩 |  | Sudan
+🇺🇬 |  | Uganda
+🇩🇿 |  | Algeria
+🇦🇴 |  | Angola
+🇲🇦 |  | Morocco
+🇲🇿 |  | Mozambique
+🇬🇭 |  | Ghana
+🇲🇬 |  | Madagascar
+🇨🇮 |  | Ivory Coast
+🇨🇲 |  | Cameroon
+🇳🇪 |  | Niger
+🇲🇱 |  | Mali
+🇧🇫 |  | Burkina Faso
+🇲🇼 |  | Malawi
+🇿🇲 |  | Zambia
+🇹🇩 |  | Chad
+🇸🇴 |  | Somalia
+🇸🇳 |  | Senegal
+🇿🇼 |  | Zimbabwe
+🇬🇳 |  | Guinea
+🇧🇯 |  | Benin
+🇷🇼 |  | Rwanda
+🇧🇮 |  | Burundi
+🇹🇳 |  | Tunisia
+🇸🇸 |  | South Sudan
+🇸🇱 |  | Sierra Leone
+🇹🇬 |  | Togo
+🇱🇾 |  | Libya
+🇨🇬 |  | Republic of the Congo
+🇱🇷 |  | Liberia
+🇨🇫 |  | Central African Republic
+🇲🇷 |  | Mauritania
+🇪🇷 |  | Eritrea
+🇳🇦 |  | Namibia
+🇬🇲 |  | Gambia
+🇬🇦 |  | Gabon
+🇧🇼 |  | Botswana
+🇱🇸 |  | Lesotho
+🇬🇼 |  | Guinea-Bissau
+🇬🇶 |  | Equatorial Guinea
+🇸🇿 |  | Eswatini
+🇲🇺 |  | Mauritius
+🇩🇯 |  | Djibouti
+🇰🇲 |  | Comoros
+🇨🇻 |  | Cape Verde
+🇸🇹 |  | São Tomé and Príncipe
+🇸🇨 |  | Seychelles
+## capitals-north-america
+United States |  | Washington, D.C.
+Mexico |  | Mexico City
+Canada |  | Ottawa
+Guatemala |  | Guatemala City
+Haiti |  | Port-au-Prince
+Dominican Republic |  | Santo Domingo
+Honduras |  | Tegucigalpa
+Cuba |  | Havana
+Nicaragua |  | Managua
+El Salvador |  | San Salvador
+Costa Rica |  | San José
+Panama |  | Panama City
+Jamaica |  | Kingston
+Trinidad and Tobago |  | Port of Spain
+Belize |  | Belmopan
+Bahamas |  | Nassau
+Barbados |  | Bridgetown
+Saint Lucia |  | Castries
+Grenada |  | St. George's
+Saint Vincent and the Grenadines |  | Kingstown
+Antigua and Barbuda |  | Saint John's
+Dominica |  | Roseau
+Saint Kitts and Nevis |  | Basseterre
+## flags-north-america
+🇺🇸 |  | United States
+🇲🇽 |  | Mexico
+🇨🇦 |  | Canada
+🇬🇹 |  | Guatemala
+🇭🇹 |  | Haiti
+🇩🇴 |  | Dominican Republic
+🇭🇳 |  | Honduras
+🇨🇺 |  | Cuba
+🇳🇮 |  | Nicaragua
+🇸🇻 |  | El Salvador
+🇨🇷 |  | Costa Rica
+🇵🇦 |  | Panama
+🇯🇲 |  | Jamaica
+🇹🇹 |  | Trinidad and Tobago
+🇧🇿 |  | Belize
+🇧🇸 |  | Bahamas
+🇧🇧 |  | Barbados
+🇱🇨 |  | Saint Lucia
+🇬🇩 |  | Grenada
+🇻🇨 |  | Saint Vincent and the Grenadines
+🇦🇬 |  | Antigua and Barbuda
+🇩🇲 |  | Dominica
+🇰🇳 |  | Saint Kitts and Nevis
+## capitals-south-america
+Brazil |  | Brasília
+Colombia |  | Bogotá
+Argentina |  | Buenos Aires
+Peru |  | Lima
+Venezuela |  | Caracas
+Chile |  | Santiago
+Ecuador |  | Quito
+Bolivia |  | Sucre
+Paraguay |  | Asunción
+Uruguay |  | Montevideo
+Guyana |  | Georgetown
+Suriname |  | Paramaribo
+## flags-south-america
+🇧🇷 |  | Brazil
+🇨🇴 |  | Colombia
+🇦🇷 |  | Argentina
+🇵🇪 |  | Peru
+🇻🇪 |  | Venezuela
+🇨🇱 |  | Chile
+🇪🇨 |  | Ecuador
+🇧🇴 |  | Bolivia
+🇵🇾 |  | Paraguay
+🇺🇾 |  | Uruguay
+🇬🇾 |  | Guyana
+🇸🇷 |  | Suriname
+## capitals-oceania
+Australia |  | Canberra
+Papua New Guinea |  | Port Moresby
+New Zealand |  | Wellington
+Fiji |  | Suva
+Solomon Islands |  | Honiara
+Vanuatu |  | Port Vila
+Samoa |  | Apia
+Kiribati |  | South Tarawa
+Micronesia |  | Palikir
+Tonga |  | Nuku'alofa
+Marshall Islands |  | Majuro
+Palau |  | Ngerulmud
+Nauru |  | Yaren
+Tuvalu |  | Funafuti
+## flags-oceania
+🇦🇺 |  | Australia
+🇵🇬 |  | Papua New Guinea
+🇳🇿 |  | New Zealand
+🇫🇯 |  | Fiji
+🇸🇧 |  | Solomon Islands
+🇻🇺 |  | Vanuatu
+🇼🇸 |  | Samoa
+🇰🇮 |  | Kiribati
+🇫🇲 |  | Micronesia
+🇹🇴 |  | Tonga
+🇲🇭 |  | Marshall Islands
+🇵🇼 |  | Palau
+🇳🇷 |  | Nauru
+🇹🇻 |  | Tuvalu
+## planets
+1st planet from the Sun |  | Mercury
+2nd planet from the Sun |  | Venus
+3rd planet from the Sun |  | Earth
+4th planet from the Sun |  | Mars
+5th planet from the Sun |  | Jupiter
+6th planet from the Sun |  | Saturn
+7th planet from the Sun |  | Uranus
+8th planet from the Sun |  | Neptune
+Largest planet |  | Jupiter
+Smallest planet |  | Mercury
+Hottest planet |  | Venus
+The planet with the most famous rings |  | Saturn
+## elements-2
+Sc |  | Scandium
+Ti |  | Titanium
+V |  | Vanadium
+Cr |  | Chromium
+Mn |  | Manganese
+Fe |  | Iron
+Co |  | Cobalt
+Ni |  | Nickel
+Cu |  | Copper
+Zn |  | Zinc
+Ga |  | Gallium
+Ge |  | Germanium
+As |  | Arsenic
+Se |  | Selenium
+Br |  | Bromine
+Kr |  | Krypton
+## roman
+I |  | 1
+V |  | 5
+X |  | 10
+L |  | 50
+C |  | 100
+D |  | 500
+M |  | 1000
+IV |  | 4
+IX |  | 9
+XL |  | 40
+XC |  | 90
+CD |  | 400
+CM |  | 900
+XIV |  | 14
+XLII |  | 42
+MMXXVI |  | 2026

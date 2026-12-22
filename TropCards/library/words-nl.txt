@@ -1,0 +1,147 @@
+## words-nl-numbers
+nul |  | zero
+een |  | one
+twee |  | two
+drie |  | three
+vier |  | four
+vijf |  | five
+zes |  | six
+zeven |  | seven
+acht |  | eight
+negen |  | nine
+tien |  | ten
+elf |  | eleven
+twaalf |  | twelve
+twintig |  | twenty
+dertig |  | thirty
+vijftig |  | fifty
+honderd |  | one hundred
+duizend |  | one thousand
+eerste |  | first
+tweede |  | second (2nd)
+## words-nl-people
+ik |  | I
+jij |  | you (informal)
+hij |  | he
+zij (she) |  | she
+wij |  | we
+zij (they) |  | they
+de persoon |  | the person
+de man |  | the man
+de vrouw |  | the woman
+het kind |  | the child
+de vriend |  | the friend
+de familie |  | the family
+de moeder |  | the mother
+de vader |  | the father
+de broer |  | the brother
+de zus |  | the sister
+de zoon |  | the son
+de dochter |  | the daughter
+de echtgenoot |  | the husband
+de echtgenote |  | the wife
+## words-nl-food
+het water |  | water
+het brood |  | bread
+de koffie |  | coffee
+de thee |  | tea
+de melk |  | milk
+het bier |  | beer
+de wijn |  | wine
+het vlees |  | meat
+de vis |  | fish
+de kip |  | chicken (food)
+het ei |  | egg
+de kaas |  | cheese
+de rijst |  | rice
+het fruit |  | fruit
+de appel |  | apple
+de groente |  | vegetables
+het zout |  | salt
+de suiker |  | sugar
+het ontbijt |  | breakfast
+het avondeten |  | dinner
+## words-nl-places
+het huis |  | house
+het hotel |  | hotel
+de kamer |  | room
+de straat |  | street
+de stad |  | city
+het land |  | country
+het station |  | station
+de luchthaven |  | airport
+de trein |  | train
+de bus |  | bus
+de auto |  | car
+de winkel |  | shop
+de markt |  | market
+het restaurant |  | restaurant
+de bank |  | bank
+het ziekenhuis |  | hospital
+het toilet |  | toilet
+het kaartje |  | ticket
+links |  | left
+rechts |  | right
+## words-nl-time
+vandaag |  | today
+morgen |  | tomorrow
+gisteren |  | yesterday
+nu |  | now
+de dag |  | day
+de week |  | week
+de maand |  | month
+het jaar |  | year
+de ochtend |  | morning
+de avond |  | evening
+de nacht |  | night
+het uur |  | hour
+maandag |  | Monday
+dinsdag |  | Tuesday
+woensdag |  | Wednesday
+donderdag |  | Thursday
+vrijdag |  | Friday
+zaterdag |  | Saturday
+zondag |  | Sunday
+de minuut |  | minute
+## words-nl-verbs
+zijn |  | to be
+hebben |  | to have
+gaan |  | to go
+komen |  | to come
+eten |  | to eat
+drinken |  | to drink
+zien |  | to see
+spreken |  | to speak
+doen |  | to do
+willen |  | to want
+kunnen |  | to be able to
+weten |  | to know (a fact)
+kopen |  | to buy
+slapen |  | to sleep
+lezen |  | to read
+schrijven |  | to write
+begrijpen |  | to understand
+werken |  | to work
+geven |  | to give
+nemen |  | to take
+## words-nl-adjectives
+goed |  | good
+slecht |  | bad
+groot |  | big
+klein |  | small
+nieuw |  | new
+oud |  | old (thing)
+heet |  | hot
+koud |  | cold
+duur |  | expensive
+goedkoop |  | cheap
+mooi |  | beautiful
+snel |  | fast
+langzaam |  | slow
+makkelijk |  | easy
+moeilijk |  | difficult
+open |  | open
+gesloten |  | closed
+blij |  | happy
+moe |  | tired
+hongerig |  | hungry

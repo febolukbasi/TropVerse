@@ -1,0 +1,147 @@
+## words-it-numbers
+zero |  | zero
+uno |  | one
+due |  | two
+tre |  | three
+quattro |  | four
+cinque |  | five
+sei |  | six
+sette |  | seven
+otto |  | eight
+nove |  | nine
+dieci |  | ten
+undici |  | eleven
+dodici |  | twelve
+venti |  | twenty
+trenta |  | thirty
+cinquanta |  | fifty
+cento |  | one hundred
+mille |  | one thousand
+primo |  | first
+secondo |  | second (2nd)
+## words-it-people
+io |  | I
+tu |  | you (informal)
+lui |  | he
+lei |  | she
+noi |  | we
+loro |  | they
+la persona |  | the person
+l'uomo (m) |  | the man
+la donna |  | the woman
+il bambino |  | the child
+l'amico (m) |  | the friend
+la famiglia |  | the family
+la madre |  | the mother
+il padre |  | the father
+il fratello |  | the brother
+la sorella |  | the sister
+il figlio |  | the son
+la figlia |  | the daughter
+il marito |  | the husband
+la moglie |  | the wife
+## words-it-food
+l'acqua (f) |  | water
+il pane |  | bread
+il caffè |  | coffee
+il tè |  | tea
+il latte |  | milk
+la birra |  | beer
+il vino |  | wine
+la carne |  | meat
+il pesce |  | fish
+il pollo |  | chicken (food)
+l'uovo (m) |  | egg
+il formaggio |  | cheese
+il riso |  | rice
+la frutta |  | fruit
+la mela |  | apple
+le verdure |  | vegetables
+il sale |  | salt
+lo zucchero |  | sugar
+la colazione |  | breakfast
+la cena |  | dinner
+## words-it-places
+la casa |  | house
+l'albergo (m) |  | hotel
+la camera |  | room
+la strada |  | street
+la città |  | city
+il paese |  | country
+la stazione |  | station
+l'aeroporto (m) |  | airport
+il treno |  | train
+l'autobus (m) |  | bus
+la macchina |  | car
+il negozio |  | shop
+il mercato |  | market
+il ristorante |  | restaurant
+la banca |  | bank
+l'ospedale (m) |  | hospital
+il bagno |  | toilet
+il biglietto |  | ticket
+a sinistra |  | left
+a destra |  | right
+## words-it-time
+oggi |  | today
+domani |  | tomorrow
+ieri |  | yesterday
+adesso |  | now
+il giorno |  | day
+la settimana |  | week
+il mese |  | month
+l'anno (m) |  | year
+la mattina |  | morning
+la sera |  | evening
+la notte |  | night
+l'ora (f) |  | hour
+lunedì |  | Monday
+martedì |  | Tuesday
+mercoledì |  | Wednesday
+giovedì |  | Thursday
+venerdì |  | Friday
+sabato |  | Saturday
+domenica |  | Sunday
+il minuto |  | minute
+## words-it-verbs
+essere |  | to be
+avere |  | to have
+andare |  | to go
+venire |  | to come
+mangiare |  | to eat
+bere |  | to drink
+vedere |  | to see
+parlare |  | to speak
+fare |  | to do
+volere |  | to want
+potere |  | to be able to
+sapere |  | to know (a fact)
+comprare |  | to buy
+dormire |  | to sleep
+leggere |  | to read
+scrivere |  | to write
+capire |  | to understand
+lavorare |  | to work
+dare |  | to give
+prendere |  | to take
+## words-it-adjectives
+buono |  | good
+cattivo |  | bad
+grande |  | big
+piccolo |  | small
+nuovo |  | new
+vecchio |  | old (thing)
+caldo |  | hot
+freddo |  | cold
+caro |  | expensive
+economico |  | cheap
+bello |  | beautiful
+veloce |  | fast
+lento |  | slow
+facile |  | easy
+difficile |  | difficult
+aperto |  | open
+chiuso |  | closed
+felice |  | happy
+stanco |  | tired
+affamato |  | hungry
