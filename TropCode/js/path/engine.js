@@ -171,6 +171,15 @@ function sandboxRuntime(cfg) {
     /* every style rule, with the @media text it sits inside */
     rules: () => { const out = []; const walk = (list, media) => { for (const r of list) { if (r.selectorText) out.push({ sel: r.selectorText, style: r.style, media }); if (r.cssRules && !r.selectorText) walk(r.cssRules, r.media ? r.media.mediaText : media); } }; for (const sh of document.styleSheets) walk(sh.cssRules, ""); return out; },
     rule: (re, prop, msg) => T.rules().some(r => re.test(r.sel) && (!prop || r.style.getPropertyValue(prop))) ? true : miss(msg || "I couldn't find a CSS rule for that with " + prop + "."),
+    /* contrast between an element's text and the background behind it (4.5 or more is easy to read) */
+    contrast: s => {
+      const rgba = c => { const m = (c.match(/[\d.]+/g) || [0, 0, 0, 0]).map(Number); if (/^color\(srgb/.test(c)) for (let i = 0; i < 3; i++) m[i] *= 255; return [m[0], m[1], m[2], m.length > 3 ? m[3] : 1]; };
+      const lum = ([r, g, b]) => [r, g, b].map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }).reduce((a, v, i) => a + v * [.2126, .7152, .0722][i], 0);
+      let el = find(s), bg = [255, 255, 255];
+      const fg = rgba(getComputedStyle(el).color);
+      for (; el; el = el.parentElement) { const c = rgba(getComputedStyle(el).backgroundColor); if (c[3] > .5) { bg = c; break; } }
+      const x = lum(fg), y = lum(bg); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05);
+    },
     /* the learner's HTML read as a whole file, for doctype, head and title */
     doc: () => new DOMParser().parseFromString(cfg.src || "", "text/html"),
   });
@@ -227,7 +236,7 @@ function runCheck(item, code, check) {
   if (doc.syntax) return Promise.resolve({ label, ok: false, msg: doc.syntax });
   return new Promise(resolve => {
     const f = newFrame(); f.className = "tp-hidden"; f.setAttribute("aria-hidden", "true"); f.tabIndex = -1;
-    if (opts.width) f.style.width = opts.width + "px";
+    f.style.width = (opts.width || 360) + "px"; // same size everywhere, so checks don't depend on the screen
     let off, done = false;
     const end = r => { if (done) return; done = true; clearTimeout(to); off(); f.remove(); resolve(Object.assign({ label }, r)); };
     const to = setTimeout(() => end({ ok: false, msg: "This took too long. Is something waiting for ever, or looping?" }), 6000);
