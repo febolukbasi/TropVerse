@@ -111,6 +111,7 @@ Reaction Duel, Hot Potato, Categories and Imposter Draw. Each also plays on its 
 Type Race and the Map Quiz (countries, flags, capitals) are in `TropGames/explore.js` and have friend
 battles; the map and country list are TropDaily's.
 Four in a Row, Battleship and Dots and Boxes for two on one phone are in `TropGames/duo.js`.
+2048, Snake, Minesweeper and Pairs are in `TropGames/solo.js`; Sudoku, Trivia and Bench are linked.
 
 **December 2026, part 21: unlockable themes.** Levelling up unlocks colours, logo animations and frames
 for your profile picture: 27 in all, from level 2 to 45. Pick them with the Themes button on the level card
