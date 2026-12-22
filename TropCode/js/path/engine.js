@@ -7,6 +7,7 @@
 const P = window.TropPath = window.TropPath || {};
 const paths = P.paths = P.paths || {};
 P.unit = (lang, u) => {
+  if (lang === "py") { u.lessons.forEach(l => { l.lang = lang; l.start = l.start || ""; }); if (u.project) u.project.lang = lang; }
   if (lang === "html" || lang === "css") u.lessons.forEach(l => { l.file = l.file || lang; });
   const list = (paths[lang] = paths[lang] || []).filter(x => x.n !== u.n); list.push(u); paths[lang] = list;
 };
@@ -251,6 +252,7 @@ function parts(item, code) {
   return p;
 }
 async function runChecks(item, code, checks) {
+  if (item.lang === "py") return P.py.runChecks(item, code, checks);
   const out = [];
   for (const c of checks) {
     const r = await runCheck(item, code, c);
@@ -294,6 +296,7 @@ button{cursor:pointer}input[type=checkbox]{min-height:0}h1,h2,h3{line-height:1.2
 /* A visible preview + console for `code`. */
 function live(item, code, frameBox, consoleBox, storeKey) {
   if (stopLive) stopLive();
+  if (item.lang === "py") return P.py.live(item, code, frameBox, consoleBox);
   consoleBox.textContent = ""; consoleBox.classList.add("hidden");
   let store = {};
   if (storeKey) { try { store = JSON.parse(localStorage.getItem(storeKey)) || {}; } catch (e) {} }
@@ -317,10 +320,11 @@ function live(item, code, frameBox, consoleBox, storeKey) {
 }
 
 /* Code editor with a row of symbols that are awkward to type on a phone. */
-const KEYS = { js: ["{", "}", "(", ")", "[", "]", "=", "=>", "\"", "`", "${}", ";", "<", ">", "+", "!", "&&", "||", "  "],
+const KEYS = { py: [":", "(", ")", "[", "]", "{", "}", "=", "\"", "'", "_", "#", ",", ".", "+", "-", "*", "/", "<", ">", "!", "    "],
+  js: ["{", "}", "(", ")", "[", "]", "=", "=>", "\"", "`", "${}", ";", "<", ">", "+", "!", "&&", "||", "  "],
   html: ["<", ">", "/", "=", "\"", "</", "!", "-", "#", "{", "}", ":", ";", "  "], css: ["{", "}", ":", ";", ".", "#", "-", "(", ")", "%", ",", "@", "\"", "  "] };
 function editorHtml(label, lang) {
-  return `<div class="tp-keys" aria-label="Insert a symbol">${(KEYS[lang] || KEYS.js).map(k => `<button type="button" data-k="${esc(k)}">${k === "  " ? "Tab" : esc(k)}</button>`).join("")}</div>
+  return `<div class="tp-keys" aria-label="Insert a symbol">${(KEYS[lang] || KEYS.js).map(k => `<button type="button" data-k="${esc(k)}">${!k.trim() ? "Tab" : esc(k)}</button>`).join("")}</div>
   <textarea class="editor tp-ed" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-label="${esc(label)}"></textarea>`;
 }
 function bindEditor(box, value, onInput, run) {
@@ -336,7 +340,7 @@ function bindEditor(box, value, onInput, run) {
       onInput(ed.value);
     };
   });
-  A.editorKeys(ed, run, "  ");
+  A.editorKeys(ed, run, box.querySelector('[data-k="    "]') ? "    " : "  ");
   return ed;
 }
 const resultsHtml = res => `<ul class="checks">${res.map(r => `<li><span class="${r.ok ? "pass" : "fail"}">${r.ok ? "✓" : "✗"}</span><div>${esc(r.label)}${r.ok ? "" : `<small>${esc(r.msg)}</small>`}</div></li>`).join("")}</ul>`;
@@ -427,7 +431,7 @@ function viewLesson(lang, app, u, i) {
   };
   const ed = bindEditor(box, drafts()[id] ?? l.start, v => setDraft(id, v), check);
   q("[data-explain]").onclick = () => A.explain(lang, l.t + ". " + l.task, ed.value, [q("#tpRes"), q("#tpOut .err") && q("#tpOut")]);
-  q("#tpEx").onclick = () => live(l, l.ex, q("#tpExView"), q("#tpExOut"));
+  q("#tpEx").onclick = () => live(lang === "py" ? Object.assign({}, l, { inputs: l.exInputs }) : l, l.ex, q("#tpExView"), q("#tpExOut"));
   q("#tpCheck").onclick = check; q("#tpRun").onclick = run;
   q("#tpHint").onclick = () => q("#tpHintText").classList.toggle("hidden");
   q("#tpReset").onclick = () => { ed.value = l.start; setDraft(id, l.start); };
@@ -466,16 +470,16 @@ function filesOf(lang, u) {
   if (base) return { html: st.html ?? add("html"), css: st.css ?? add("css"), js: st.code ?? (base.js || p.start || "") };
   return { html: st.html ?? markupOf(p), css: st.css ?? prettyCss(p.css), js: st.code ?? projectStart(lang, u) };
 }
-const pageItem = (p, files) => ({ html: files.html, css: files.css, helper: helperOf(p), soft: p.plain });
+const pageItem = (p, files) => p.lang === "py" ? { lang: "py", inputs: p.inputs } : ({ html: files.html, css: files.css, helper: helperOf(p), soft: p.plain });
 
 function pageFile(title, files, helper, plain) {
   if (plain) { const h = new DOMParser().parseFromString(files.html, "text/html").querySelector("h1"); title = h && h.textContent.trim() || title; }
   return `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${esc(title)}</title>\n<style>\n${plain ? "" : themeCss()}${files.css}</style>\n</head>\n<body>\n${files.html}${helper || ""}\n<script>\n${escScript(files.js)}\n</scr` + `ipt>\n</body>\n</html>\n`;
 }
-function download(title, files, helper, plain) {
+function download(title, files, helper, plain, py) {
   const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([pageFile(title, files, helper, plain)], { type: "text/html" }));
-  a.download = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".html";
+  a.href = URL.createObjectURL(new Blob([py ? files.js : pageFile(title, files, helper, plain)], { type: py ? "text/x-python" : "text/html" }));
+  a.download = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + (py ? ".py" : ".html");
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
 
@@ -510,18 +514,18 @@ function viewProject(lang, app, u, at, back) {
     <div class="tp-steps">${p.steps.map((s, j) => `<button data-step="${j}" class="${j === k ? "on" : ""} ${st.done || j < reached ? "ok" : ""}" ${j > reached ? "disabled" : ""} aria-label="Step ${j + 1}">${st.done || j < reached ? "✓" : j + 1}</button>`).join("")}</div>
     <div class="tp-split">
       <div class="card" id="tpTask"><h3>Step ${k + 1} of ${n}: ${esc(step.title)}</h3>${step.task.map(t => `<p>${rich(t)}</p>`).join("")}
-        ${tabsHtml("Your project code", lang)}
+        ${lang === "py" ? editorHtml("Your project code", "py") : tabsHtml("Your project code", lang)}
         <div class="actions"><button class="btn pri" id="tpCheck">Check step ${k + 1}</button><button class="btn" id="tpRun">▶ Run</button>${A.explainBtn}<span class="sp"></span><button class="btn sm ghost" id="tpHint">Hint</button></div>
         ${A.explainNote}
         <p class="note hidden" id="tpHintText">${rich(step.hint)}</p>
         <div id="tpRes" aria-live="polite"></div>
         <div class="reveal"><button class="btn sm ghost" id="tpSol">Stuck? Show the solution</button>
-          <div class="hidden" id="tpSolBox">${FILES.filter(([f]) => solFiles[f] != null).map(([f, name]) => `<div class="previewlab">${name}</div><pre class="code">${A.hlCode(solFiles[f], f)}</pre>`).join("")}<button class="btn sm" id="tpUse">Put this in my editor</button></div></div>
+          <div class="hidden" id="tpSolBox">${FILES.filter(([f]) => solFiles[f] != null).map(([f, name]) => `<div class="previewlab">${lang === "py" ? "Python" : name}</div><pre class="code">${A.hlCode(solFiles[f], lang === "py" ? "py" : f)}</pre>`).join("")}<button class="btn sm" id="tpUse">Put this in my editor</button></div></div>
         <p class="status">Your code is saved as you type and carries over to the next step. <button class="linklike" id="tpFresh">Start the project over</button></p>
       </div>
-      <div class="card tp-side"><div class="previewlab">Live preview</div><div class="preview tp-view${p.tall ? " tall" : ""}" id="tpView"></div><div class="console hidden" id="tpOut" aria-live="polite"></div>
+      <div class="card tp-side"><div class="previewlab">${lang === "py" ? "Output" : "Live preview"}</div><div class="preview tp-view${p.tall ? " tall" : ""}" id="tpView"></div><div class="console hidden" id="tpOut" aria-live="polite"></div>
         ${p.live ? `<p class="status">${esc(p.live)}</p>` : ""}
-        ${st.done ? '<button class="btn" id="tpDl">⬇ Download as a web page</button>' : ""}</div>
+        ${st.done ? '<button class="btn" id="tpDl">⬇ Download ${lang === "py" ? "the Python file" : "as a web page"}</button>' : ""}</div>
     </div></div></section>`;
   const q = s => app.querySelector(s);
   const run = () => live(pageItem(p, files), files.js, q("#tpView"), q("#tpOut"), storeKey);
@@ -544,20 +548,22 @@ function viewProject(lang, app, u, at, back) {
       if (fresh) { reward(last ? 100 : 30, btn); if (last) A.confetti(180); }
       A.checkAch(); A.save();
       const on = !u.lessons.length ? back.href : href(lang, nextUp(lang) ? nextUp(lang).page : "");
-      extra = last ? `<div class="fb good"><b>You built it: ${esc(p.title)}!</b></div><div class="actions"><button class="btn pri" id="tpDl2">⬇ Download as a web page</button><a class="btn" href="${on}">Keep going →</a></div>`
+      extra = last ? `<div class="fb good"><b>You built it: ${esc(p.title)}!</b></div><div class="actions"><button class="btn pri" id="tpDl2">⬇ Download ${lang === "py" ? "the Python file" : "as a web page"}</button><a class="btn" href="${on}">Keep going →</a></div>`
         : `<div class="fb good"><b>Step ${k + 1} works!${fresh ? " +30 XP" : ""}</b></div><div class="actions"><button class="btn pri" id="tpGo">Step ${k + 2} →</button></div>`;
     } else { A.beep("bad"); extra = '<div class="fb bad"><b>Not yet. Read the note next to ✗ and try again.</b></div>'; }
     q("#tpRes").innerHTML = resultsHtml(shown) + extra;
     const go = q("#tpGo"); if (go) go.onclick = () => { viewProject(lang, app, u, k + 1, back); window.scrollTo(0, 0); };
-    const dl = q("#tpDl2"); if (dl) dl.onclick = () => download(p.plain ? "My website" : p.title, files, helperOf(p), p.plain);
+    const dl = q("#tpDl2"); if (dl) dl.onclick = () => download(p.plain ? "My website" : p.title, files, helperOf(p), p.plain, lang === "py");
     run();
   };
-  const changed = f => { saveFile(f); clearTimeout(deb); deb = setTimeout(() => { try { guard(files.js); } catch (e) { return; } if (q("#tpView").isConnected) run(); }, 1200); };
-  const ed = tabbedEditor(q("#tpTask"), files, step.tab || (lang === "html" || lang === "css" ? lang : "js"), changed, check);
+  const changed = f => { saveFile(f); clearTimeout(deb); deb = setTimeout(() => { if (lang === "py") return; try { guard(files.js); } catch (e) { return; } if (q("#tpView").isConnected) run(); }, 1200); };
+  let ed;
+  if (lang === "py") { const box = bindEditor(q("#tpTask"), files.js, v => { files.js = v; changed("js"); }, check); ed = { refresh: () => { box.value = files.js; } }; }
+  else ed = tabbedEditor(q("#tpTask"), files, step.tab || (lang === "html" || lang === "css" ? lang : "js"), changed, check);
   app.querySelectorAll("[data-step]").forEach(b => b.onclick = () => viewProject(lang, app, u, +b.dataset.step, back));
   q("#tpCheck").onclick = check;
-  q("[data-explain]").onclick = () => A.explain(lang, `${p.title}, step ${k + 1}: ${step.title}. ${step.task.join(" ")}`, filesText(files), [q("#tpRes"), q("#tpOut .err") && q("#tpOut")]);
-  q("#tpRun").onclick = () => { run(); if (innerWidth < 900) q("#tpView").scrollIntoView({ block: "center", behavior: "smooth" }); };
+  q("[data-explain]").onclick = () => A.explain(lang, `${p.title}, step ${k + 1}: ${step.title}. ${step.task.join(" ")}`, lang === "py" ? files.js : filesText(files), [q("#tpRes"), q("#tpOut .err") && q("#tpOut")]);
+  q("#tpRun").onclick = () => { run(); if (innerWidth < 900) q(lang === "py" ? "#tpOut" : "#tpView").scrollIntoView({ block: "center", behavior: "smooth" }); };
   q("#tpHint").onclick = () => q("#tpHintText").classList.toggle("hidden");
   q("#tpSol").onclick = e => { q("#tpSolBox").classList.remove("hidden"); e.target.remove(); };
   const use = () => { for (const [f] of FILES) if (solFiles[f] != null) { files[f] = solFiles[f]; saveFile(f); } ed.refresh(); run(); };
@@ -565,8 +571,8 @@ function viewProject(lang, app, u, at, back) {
   q("#tpFresh").onclick = () => A.modal('<h2>Start this project over?</h2><p>Your code for this project is replaced with the starting code. Your XP stays.</p><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn danger" id="tpYes">Start over</button></div>', m => {
     m.querySelector("#tpYes").onclick = () => { const cur = Object.assign({}, projState(id)); delete cur.html; delete cur.css; delete cur.code; S().proj[id] = cur; try { localStorage.removeItem(storeKey); } catch (e) {} A.save(); A.closeModal(); viewProject(lang, app, u, 0, back); };
   });
-  const dl = q("#tpDl"); if (dl) dl.onclick = () => download(p.plain ? "My website" : p.title, files, helperOf(p), p.plain);
-  run();
+  const dl = q("#tpDl"); if (dl) dl.onclick = () => download(p.plain ? "My website" : p.title, files, helperOf(p), p.plain, lang === "py");
+  if (lang !== "py") run();
 }
 
 /* ---------- Page Lab ---------- */
@@ -642,7 +648,7 @@ P.lab = (api, lang, sub, app) => {
 };
 
 P.view = (api, lang, page, app) => {
-  A = api; P.stop();
+  A = P.api = api; P.stop();
   const m = String(page || "").match(/^(?:u(\d+)l(\d+)|p(\d+))$/);
   if (m) {
     const u = units(lang).find(x => x.n === +(m[1] || m[3]));

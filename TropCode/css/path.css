@@ -67,3 +67,5 @@ iframe.tp-hidden { position: fixed; left: -2000px; top: 0; width: 360px; height:
 @keyframes tp-pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--accent) 25%, transparent); } }
 @media (max-width: 600px) { .tp-map { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 .tp-chapter { overflow: hidden; }
+.tp-inputs { display: block; margin: 10px 0; font-size: .85em; color: var(--mute); }
+.tp-inputs .editor { display: block; width: 100%; margin-top: 4px; min-height: 0; }
