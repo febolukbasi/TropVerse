@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guide · TropCreator</title>
+  <link rel="icon" href="../../assets/favicons/tropcreator.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta name="description" content="A practical guide for YouTubers, Twitch streamers and short-video creators: hooks, titles, streaming, growth, money, copyright, safety and burnout, with sources.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .find { display: flex; gap: 8px; margin-bottom: 12px; }
+    .find .tv-input { flex: 1; min-width: 0; }
+    .toc { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+    .toc a { text-decoration: none; }
+    .sec { margin-bottom: 14px; scroll-margin-top: 80px; }
+    .sec > summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 12px; padding: 16px clamp(16px, 3vw, 26px); }
+    .sec > summary::-webkit-details-marker { display: none; }
+    .sec > summary h2 { margin: 0; font-size: 19px; flex: 1; }
+    .sec > summary span { font-size: 22px; }
+    .sec > summary::after { content: "+"; font-size: 24px; color: var(--tv-accent); }
+    .sec[open] > summary::after { content: "−"; }
+    .body { padding: 0 clamp(16px, 3vw, 26px) 20px; line-height: 1.65; overflow-wrap: anywhere; }
+    .body h3 { font-size: 16px; margin: 18px 0 6px; color: var(--tv-accent); }
+    .body ul, .body ol { padding-left: 20px; margin: 6px 0; }
+    .body li { margin: 4px 0; }
+    .body a { color: var(--tv-accent); }
+    .tip { border-left: 3px solid var(--tv-accent); background: var(--tv-accent-soft); padding: 10px 14px; border-radius: 0 12px 12px 0; margin: 12px 0; }
+    .src { font-size: 13px; color: var(--tv-text-3); margin-top: 14px; }
+    .check label { display: flex; gap: 10px; align-items: flex-start; padding: 7px 0; }
+    .check input { width: 20px; height: 20px; flex: none; accent-color: var(--tv-accent); }
+    .check input:checked + span { color: var(--tv-text-3); text-decoration: line-through; }
+  </style>
+  <script src="../../assets/tropverse.js" data-site="tropcreator"></script>
+  <link rel="stylesheet" href="../nav.css">
+  <script src="../nav.js" defer></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21.500h4"/><path d="M12 2.500a7 7 0 0 0-4 12.700c.700.500 1 1.200 1 2h6c0-.800.300-1.500 1-2a7 7 0 0 0-4-12.700z"/><path d="M10.500 7l4 2.800-4 2.800z" fill="currentColor" stroke="none"/></svg></span><span class="tv-eyebrow">TropCreator · Guide</span></div>
+      <h1 class="tv-h1">Make better things, <span class="tv-accent">for longer.</span></h1>
+      <p class="tv-lead">A practical guide for YouTube, Twitch and short video. Platform rules were checked on 22 December 2026 and can change, so open the linked page before you rely on a number.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="find"><input class="tv-input" type="search" id="find" placeholder="Search: hook, music…" aria-label="Search the guide"><button class="tv-btn" type="button" id="all">Open all</button></div>
+    <div class="toc tv-chips" id="toc"></div>
+    <div id="guide">
+<details class="sec tv-card" id="start" open><summary><span>🧭</span><h2>Start here</h2></summary><div class="body">
+<p>Pick <b>one main platform</b> and <b>one format you can repeat</b>. Use the others to point people to it.</p>
+<h3>A format you can repeat</h3>
+<ul>
+<li>Finish this sentence: "Every video, I ___ to find out ___."</li>
+<li>Check you can think of 20 episodes. If you can't, it's a video, not a format. <a href="../">Shuffle ideas</a> if you're stuck.</li>
+<li>Check you can make one in the time you really have each week.</li>
+</ul>
+<h3>Your first 10 uploads</h3>
+<ol>
+<li>Make them small enough to finish.</li>
+<li>Change one thing each time (the hook, the length, the thumbnail) so you learn what did it.</li>
+<li>After each one, write down one thing to keep and one to fix.</li>
+</ol>
+<div class="tip">Low views at the start are normal. Judge yourself on what you can control: what you published and what you improved.</div>
+</div></details>
+
+<details class="sec tv-card" id="titles"><summary><span>🖼️</span><h2>Titles and thumbnails</h2></summary><div class="body">
+<p>Decide the title and thumbnail <b>before you film</b>. If you can't make the promise clear, the idea needs work.</p>
+<ul>
+<li><b>Thumbnail:</b> one subject, one feeling, at most a few big words. Look at it at postage-stamp size.</li>
+<li><b>Title:</b> say what happens and leave one question open. Put the important words first, because long titles get cut off on phones.</li>
+<li><b>Don't repeat yourself:</b> the picture and the title should each add something.</li>
+<li><b>Keep the promise.</b> Many clicks but people leaving early can mean the packaging promises more than the video gives.</li>
+</ul>
+<h3>Test instead of guessing</h3>
+<p>YouTube can A/B test up to 3 titles and/or thumbnails on long videos from YouTube Studio on a computer (advanced features must be on). It picks the winner by share of watch time, not just clicks, and a test can take up to two weeks. Changing the title or thumbnail mid-test restarts it.</p>
+<p class="src">Sources: <a href="https://support.google.com/youtube/answer/16391400" target="_blank" rel="noopener">YouTube Help: A/B testing</a> · <a href="https://blog.youtube/creator-and-artist-stories/master-these-4-metrics/" target="_blank" rel="noopener">YouTube Blog: 4 metrics</a></p>
+</div></details>
+
+<details class="sec tv-card" id="hooks"><summary><span>🎣</span><h2>Hooks, structure and editing</h2></summary><div class="body">
+<h3>The first seconds</h3>
+<ul>
+<li>Show the thing the title promised. Skip the long intro and the "hey guys, welcome back".</li>
+<li>Say the stakes: what you're trying, and what happens if it fails.</li>
+<li>Try: <i>a result first</i> ("This is what I ended up with"), <i>a problem</i> ("This should not work"), or <i>a bet</i> ("If I lose, I have to…").</li>
+</ul>
+<h3>A shape that works for most videos</h3>
+<ol><li>Hook</li><li>What the goal and rules are</li><li>Attempts that get harder, each ending on a new problem</li><li>The payoff</li><li>A short ending that points to one next video</li></ol>
+<h3>Editing</h3>
+<ul>
+<li>Cut anything that doesn't move the story or make someone laugh.</li>
+<li>Good sound matters more than a fancy picture. Get the mic close.</li>
+<li>Add captions: many people watch with the sound low or off.</li>
+</ul>
+<div class="tip">In YouTube Studio, open the audience retention graph. A sharp drop shows where people left, and a bump shows what they rewatched.</div>
+</div></details>
+
+<details class="sec tv-card" id="youtube"><summary><span>▶️</span><h2>Growing on YouTube</h2></summary><div class="body">
+<h3>Numbers to look at</h3>
+<ul>
+<li><b>Click-through rate:</b> how often a shown thumbnail gets clicked. It often falls as a video reaches more people.</li>
+<li><b>Retention:</b> how much of the video people watch.</li>
+<li><b>Traffic sources:</b> Search, Suggested, Browse and outside links behave differently, so read them separately.</li>
+<li><b>Videos that bring new viewers</b> (Audience tab): make follow-ups to those.</li>
+</ul>
+<h3>Myths, as answered by YouTube</h3>
+<ul>
+<li>You don't have to upload daily or weekly: YouTube says view growth isn't correlated with the time between uploads.</li>
+<li>Publish time isn't known to change a video's long-term performance. It does matter for lives and premieres.</li>
+<li>Tags aren't important. They mostly help with common misspellings.</li>
+<li>Breaks are fine, though your audience may take a while to warm up again.</li>
+</ul>
+<p class="src">Sources: <a href="https://support.google.com/youtube/answer/141805" target="_blank" rel="noopener">YouTube Help: performance FAQ</a> · <a href="https://blog.youtube/creator-and-artist-stories/master-these-4-metrics/" target="_blank" rel="noopener">YouTube Blog</a></p>
+</div></details>
+
+<details class="sec tv-card" id="shorts"><summary><span>📱</span><h2>Shorts, TikTok and Reels</h2></summary><div class="body">
+<ul>
+<li>Film vertical (9:16). Keep text away from the edges, where buttons sit.</li>
+<li>Open on movement, a face or the result. Instagram advises hooking people in the first 3 seconds.</li>
+<li>One idea per video. End when it's done, or loop back to the start.</li>
+<li>A Short can be up to 3 minutes. Over 1 minute with an active copyright claim, it gets blocked, so check your music.</li>
+<li>Instagram only recommends Reels of 3 minutes or less, from public accounts, and favours original posts over reposts. Check Settings → Account Status.</li>
+<li>Remove other apps' watermarks before you repost your own clip: export a clean copy from your editor.</li>
+</ul>
+<p class="src">Sources: <a href="https://support.google.com/youtube/answer/15424877" target="_blank" rel="noopener">YouTube Help: 3-minute Shorts</a> · <a href="https://creators.instagram.com/blog/instagram-recommendations-eligibility-tips-creators" target="_blank" rel="noopener">Instagram for Creators</a></p>
+</div></details>
+
+<details class="sec tv-card" id="stream"><summary><span>🔴</span><h2>Streaming: setup and settings</h2></summary><div class="body">
+<h3>What you need, in order of importance</h3>
+<ol>
+<li>Stable internet, by cable if you can. Your upload speed needs clear headroom above your stream's bitrate.</li>
+<li>A decent mic with a noise filter. Viewers forgive a weak camera, not bad sound.</li>
+<li>Light in front of your face, not behind you.</li>
+<li>Free software such as OBS Studio. Make scenes for Starting, Main, Break and Ending.</li>
+<li>A camera. Your phone or a webcam is enough to start.</li>
+</ol>
+<h3>Settings</h3>
+<ul>
+<li><b>YouTube Live, H.264:</b> recommended 17 Mbps for 1080p60, 14 for 1080p30, 8 for 720p60 (minimums 6, 5 and 3). Keyframe every 2 seconds. Stereo audio at 128 kbps.</li>
+<li><b>Twitch:</b> Twitch announced up to 7.5 Mbps for 1080p (and 9 Mbps for 1440p) for Partners and Affiliates from June 2026. Check Twitch's current limit for your account, and lower the bitrate if frames drop.</li>
+<li>Do a private test recording and listen back before going live.</li>
+</ul>
+<p class="src">Sources: <a href="https://support.google.com/youtube/answer/2853702" target="_blank" rel="noopener">YouTube Help: encoder settings</a> · <a href="https://blog.twitch.tv/en/2026/05/30/everything-we-announced-at-twitchcon-rotterdam-2026/" target="_blank" rel="noopener">Twitch: TwitchCon Rotterdam 2026</a></p>
+</div></details>
+
+<details class="sec tv-card" id="live"><summary><span>💬</span><h2>Running a good stream</h2></summary><div class="body">
+<h3>Plan the show</h3>
+<ul>
+<li>Plan 2 or 3 segments, each with a goal chat can follow.</li>
+<li>Stream at times you can keep, and post the schedule.</li>
+<li>Raid a similar-sized creator when you finish, and be a real member of other communities (without advertising in their chat).</li>
+</ul>
+<h3>When chat is quiet</h3>
+<ul>
+<li>Keep talking: say what you're doing, why, and what you expect to happen.</li>
+<li>Ask easy questions ("left or right?"), not "how is everyone?".</li>
+<li>Hide your viewer count if watching it throws you off.</li>
+<li>Greet people when they type. Don't call out people who only watch.</li>
+</ul>
+<h3>Moderation</h3>
+<ul><li>Write 3 to 5 clear rules.</li><li>Turn on AutoMod and pick moderators you trust before you need them.</li></ul>
+</div></details>
+
+<details class="sec tv-card" id="funnel"><summary><span>♻️</span><h2>One recording, many posts</h2></summary><div class="body">
+<p>A live stream is gone when it ends, unless you turn it into things people can find later.</p>
+<ol>
+<li><b>During:</b> drop a stream marker at good moments.</li>
+<li><b>Next day:</b> cut 1 to 3 edited videos, one per segment, each with its own title and thumbnail.</li>
+<li>Cut a few vertical clips that make sense without context.</li>
+<li>Spread them over the week instead of posting everything at once.</li>
+</ol>
+</div></details>
+
+<details class="sec tv-card" id="ludwig"><summary><span>🎓</span><h2>Ludwig's Streamer University lessons</h2></summary><div class="body">
+<p>Ludwig taught at Kai Cenat's Streamer University in 2026. These are his points as reported by people who covered the classes, in our words. They're press accounts, not an official transcript.</p>
+<h3>The content funnel</h3>
+<p>Treat a stream as raw material. His example: a six-hour Twitch stream earned about $5,500, and it became roughly $25,000 once it was also turned into long and short videos for YouTube, Instagram and TikTok. <a href="https://i-d.co/article/streamer-university-2026/" target="_blank" rel="noopener">[i-D]</a></p>
+<h3>Plan before you go live</h3>
+<p>Four hours of planning plus four hours of doing beats eight hours live with no plan. He put his own sweet spot at 100 to 150 hours streamed a month, with time set aside daily for segment ideas. <a href="https://gamingcareers.com/newsletters/how-much-do-streamers-actually-make/" target="_blank" rel="noopener">[Gaming Careers]</a></p>
+<h3>Be the same person everywhere</h3>
+<p>If your clips show a different energy from your live stream, people who arrive from the clips leave. <a href="https://gamingcareers.com/newsletters/how-much-do-streamers-actually-make/" target="_blank" rel="noopener">[Gaming Careers]</a></p>
+<h3>Run it like a business</h3>
+<p>A channel has revenue, payroll and costs. He covered how to judge sponsorship deals, how to make streams into videos that keep their value, and when to answer criticism instead of chasing drama. <a href="https://spilled.gg/ludwig-professor-award-streamer-university/" target="_blank" rel="noopener">[Spilled]</a></p>
+<h3>Homework you can do now</h3>
+<p>Write down three goals, and three people in your field you most want to learn from. <a href="https://spilled.gg/ludwig-professor-award-streamer-university/" target="_blank" rel="noopener">[Spilled]</a></p>
+<h3>A reality check</h3>
+<p>From his own research on the 2025 attendees: the median one gained only 4 average viewers in a year, most of the event's boost faded quickly, and 10% never went live again. One big moment doesn't replace a habit. <a href="https://gamingcareers.com/newsletters/how-much-do-streamers-actually-make/" target="_blank" rel="noopener">[Gaming Careers]</a></p>
+<p>He also showed his real numbers: about $1.1 million in one June, $800,000 of it from sponsorships. A top-1,000 streamer averaging 1,200 viewers made $10,250 that month, and one averaging 150 viewers after six years made $3,700. These are top streamers, not typical beginners.</p>
+</div></details>
+
+<details class="sec tv-card" id="money"><summary><span>💰</span><h2>Getting paid: each platform's rules</h2></summary><div class="body">
+<h3>YouTube Partner Program</h3>
+<ul>
+<li><b>Fan funding and Shopping:</b> 500 subscribers, 3 public uploads in 90 days, and 3,000 watch hours in 12 months or 3 million Shorts views in 90 days.</li>
+<li><b>Ad and Premium revenue, until 31 January 2027:</b> 1,000 subscribers and 4,000 watch hours in 12 months or 10 million Shorts views in 90 days.</li>
+<li><b>New applicants from 1 February 2027:</b> 1,000 subscribers and <b>8,000</b> watch hours in 365 days or <b>20 million</b> Shorts views in 90 days. Existing members aren't affected by the higher entry bar, but must accept the new terms in Studio by 31 January 2027.</li>
+<li>Also from February 2027, monthly Shorts earnings need 10 million Shorts views in the last 90 days.</li>
+</ul>
+<div class="tip">If you're close to 1,000 subscribers and 4,000 hours now, the old bar ends on 31 January 2027.</div>
+<p class="src">Sources: <a href="https://support.google.com/youtube/answer/72851" target="_blank" rel="noopener">eligibility</a> · <a href="https://support.google.com/youtube/answer/13429240" target="_blank" rel="noopener">500-subscriber tier</a> · <a href="https://support.google.com/youtube/answer/12843009" target="_blank" rel="noopener">2027 changes</a></p>
+<h3>Twitch</h3>
+<ul>
+<li>Since May 2026, eligible streamers get subs, Bits, emotes and Channel Points without being an Affiliate.</li>
+<li>To be <b>paid out</b> you still need Affiliate or Partner. Affiliate: 25 followers, 4 hours streamed, on 4 different days, with at least 3 average viewers on 4 days.</li>
+</ul>
+<p class="src">Source: <a href="https://blog.twitch.tv/en/2026/05/13/monetization-for-all/" target="_blank" rel="noopener">Twitch: Monetization for All</a></p>
+<h3>TikTok Creator Rewards</h3>
+<ul>
+<li>18 or older, 10,000 followers and 100,000 views in the last 30 days, with a personal account in good standing, in a country where the programme runs.</li>
+<li>Videos over a minute long are what it's built for. A video starts earning after 1,000 qualified For You views.</li>
+</ul>
+<p class="src">Sources: <a href="https://newsroom.tiktok.com/en-us/introducing-the-new-creator-rewards-program" target="_blank" rel="noopener">TikTok Newsroom</a> · <a href="https://support.tiktok.com/en/business-and-creator/creator-rewards-program/how-rewards-work" target="_blank" rel="noopener">How rewards work</a></p>
+<p>Track what comes in and goes out in <a href="../../TropMoney/">TropMoney</a>. Ask a local adviser how creator income is taxed where you live, and keep every invoice.</p>
+</div></details>
+
+<details class="sec tv-card" id="sponsors"><summary><span>🤝</span><h2>Sponsors and disclosure</h2></summary><div class="body">
+<h3>Before you say yes</h3>
+<ul>
+<li>Would you use it yourself? Would your audience trust you less for this?</li>
+<li>Get in writing: what you deliver, the date, the fee, when you're paid, how many edits, how long they can reuse your video, and whether you can't work with rivals.</li>
+<li>Be careful with offers that ask you to pay first, install their file or log in through their link. Account theft often looks like a sponsor email.</li>
+</ul>
+<h3>Say it's an ad</h3>
+<p>US rules (FTC) say: disclose money, free products or any personal or family tie, in plain words like "ad" or "sponsored", where it's hard to miss. In videos say it in the video itself, and on streams repeat it. Also turn on the platform's paid-promotion label, and check your own country's rules.</p>
+<p class="src">Source: <a href="https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers" target="_blank" rel="noopener">FTC: Disclosures 101</a></p>
+</div></details>
+
+<details class="sec tv-card" id="copyright"><summary><span>©️</span><h2>Music and copyright</h2></summary><div class="body">
+<ul>
+<li>Use music you made (try <a href="../../TropMusic/">TropMusic</a>'s beat maker) or music with a licence that covers your use. Keep proof of the licence.</li>
+<li>Giving credit, writing "no infringement intended" or being non-profit does <b>not</b> make copying allowed.</li>
+<li>Fair use is decided case by case. Adding real commentary or new meaning helps, but adding something isn't automatically enough. Rules outside the US differ.</li>
+<li>Game, film and music clips each have their own rules. Check the publisher's video policy.</li>
+</ul>
+<p class="src">Source: <a href="https://support.google.com/youtube/answer/9783148" target="_blank" rel="noopener">YouTube Help: fair use</a></p>
+</div></details>
+
+<details class="sec tv-card" id="safety"><summary><span>🛡️</span><h2>Safety and privacy</h2></summary><div class="body">
+<ul>
+<li>Turn on two-step verification everywhere, with a different password for each account (<a href="../../TropPass/">TropPass</a> makes them).</li>
+<li>Check footage for your address, street signs, post, school or work badges, car plates and other people's screens.</li>
+<li>Post travel photos after you've left, not while you're there.</li>
+<li>Use a separate email for business and a name you're happy to be searched by.</li>
+<li>Film people only with their OK, and be extra careful with children.</li>
+<li>On Twitch, learn <a href="https://safety.twitch.tv/s/article/Protect-your-channel-with-Shield-Mode?language=en_US" target="_blank" rel="noopener">Shield Mode</a> before a hate raid happens. Block, report, don't reply.</li>
+<li>If someone threatens you or finds your home, save evidence and contact the police.</li>
+</ul>
+</div></details>
+
+<details class="sec tv-card" id="burnout"><summary><span>🌿</span><h2>Burnout</h2></summary><div class="body">
+<p>Warning signs: constant tiredness, resenting your audience, effort feeling bigger than the reward, and never feeling you've done enough.</p>
+<ul>
+<li>Choose a schedule you could keep in your worst week.</li>
+<li>Batch: write on one day, film on another, edit on another.</li>
+<li>Keep a few finished videos in reserve.</li>
+<li>Put breaks and days off in your calendar, and limit time in comments.</li>
+<li>Sleep, eat, move, and keep friends who don't care about your numbers.</li>
+</ul>
+<p>If you feel hopeless or unsafe, talk to someone you trust or a doctor, or call your local emergency number. A website can't help with that, but people can.</p>
+<p class="src">Source: <a href="https://support.google.com/youtube/answer/13616108" target="_blank" rel="noopener">YouTube Help: creator burnout</a></p>
+</div></details>
+
+<details class="sec tv-card" id="checklists"><summary><span>✅</span><h2>Checklists</h2></summary><div class="body">
+<h3>Before publishing</h3>
+<div class="check" data-list="publish">
+<label><input type="checkbox"><span>Title and thumbnail make one clear promise</span></label>
+<label><input type="checkbox"><span>The first seconds deliver on it</span></label>
+<label><input type="checkbox"><span>Sound is clear on phone speakers</span></label>
+<label><input type="checkbox"><span>Captions checked</span></label>
+<label><input type="checkbox"><span>Music and clips are allowed</span></label>
+<label><input type="checkbox"><span>No private details on screen</span></label>
+<label><input type="checkbox"><span>Ad or gift disclosed</span></label>
+<label><input type="checkbox"><span>End screen points to one next video</span></label>
+</div>
+<h3>Before going live</h3>
+<div class="check" data-list="live">
+<label><input type="checkbox"><span>Mic and game levels tested with a recording</span></label>
+<label><input type="checkbox"><span>Title, category and tags set</span></label>
+<label><input type="checkbox"><span>Notifications and private windows hidden</span></label>
+<label><input type="checkbox"><span>Moderator or AutoMod on</span></label>
+<label><input type="checkbox"><span>Segment plan open where you can see it</span></label>
+<label><input type="checkbox"><span>Water nearby</span></label>
+</div>
+<p><button class="tv-btn tv-btn--sm" type="button" id="reset">Untick all</button></p>
+</div></details>
+    </div>
+    <p class="tv-empty" id="none" hidden><strong>Nothing matches</strong><span>Try a shorter word.</span></p>
+  </main>
+  <script src="guide.js"></script>
+</body>
+</html>

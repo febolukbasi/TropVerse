@@ -1,0 +1,6 @@
+.c-nav { margin-bottom: 16px; }
+.c-nav .tv-segmented { display: inline-flex; max-width: 100%; overflow-x: auto; }
+.c-nav .tv-segmented > a { display: inline-flex; align-items: center; white-space: nowrap; text-decoration: none; min-height: 36px; padding: 0 12px; }
+.c-nav--app { width: 100%; max-width: var(--tv-max); margin: 0 auto; padding: 0 var(--tv-pad) 10px; }
+.tv-tool-head, .c-nav { line-height: 1.55; }
+@media print { .c-nav, .tv-tool-head { display: none !important; } }
