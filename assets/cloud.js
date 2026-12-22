@@ -14,7 +14,7 @@
   const API_KEY = "AIzaSyCU91FdEKFWo2mMqOsTJR8l7lZ2NcHG5IU", PROJECT = "tropverse";
   const ID = "https://identitytoolkit.googleapis.com/v1/accounts:";
   const ROOT = `projects/${PROJECT}/databases/(default)/documents`, FS = "https://firestore.googleapis.com/v1/" + ROOT;
-  const AUTH = "tropverse.auth", META = "tropverse.sync", MAX = 900000;
+  const AUTH = "tropverse.auth", META = "tropverse.sync", PROFILE = "tropverse.profile", MAX = 900000;
 
   /* key -> the tool that owns it. Left out on purpose: TropPass, TropQR, TropDev and TropText (they can hold
      passwords or private text), drawings and closet photos (too big), TravelTropia (it saves its trips to the same account by itself). */
@@ -25,7 +25,7 @@
     "troppick.v1": "troppick", "tropmusic.v1": "tropmusic", "tropgeo.v1": "tropgeo", "tropchess.v1": "tropchess", "tropbench.v1": "tropbench",
     "tropcss.v1": "tropcss", "px-em-rem-settings": "tralue", "tropcode:local": "tropcode",
     "tropmandarin.v1": "tropyglot", "tropjapanese.v1": "tropyglot", "tropkorean.v1": "tropyglot", "tropkana.v1": "tropyglot", "troptones.v1": "tropyglot", "tg.data.guest": "tropyglot",
-    "tropverse.favs": "", "tropverse.collections": "", "tropverse.chatseen": ""
+    "tropverse.profile": "", "tropverse.favs": "", "tropverse.collections": "", "tropverse.chatseen": ""
   };
   const HERE = TV.site ? TV.site.id : "";
   const BY = { "tropgym.v1/workouts": "date", "tropgym.v1/weights": "date" }; // one per day, whatever the id
@@ -118,7 +118,9 @@
   };
   let auth = readJ(AUTH, null);
   if (!auth || !auth.uid || !auth.rt) auth = null;
-  const saveAuth = (a) => { auth = a; if (a) put(AUTH, JSON.stringify(a)); else rawDel.call(localStorage, AUTH); };
+  // signing out also takes your name and picture off this device, so they never end up in someone else's account
+  const saveAuth = (a) => { auth = a; if (a) put(AUTH, JSON.stringify(a)); else { rawDel.call(localStorage, AUTH); rawDel.call(localStorage, PROFILE); } };
+  const session = (j) => ({ uid: j.localId || auth.uid, email: j.email || auth.email, rt: j.refreshToken, id: j.idToken, exp: Date.now() + (+j.expiresIn - 120) * 1000 });
   async function post(url, body, opt) {
     const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json", ...((opt && opt.headers) || {}) }, body: JSON.stringify(body), keepalive: !!(opt && opt.keep) });
     const j = await r.json().catch(() => ({}));
@@ -129,9 +131,10 @@
     try { return await post(`${ID}${what}?key=${API_KEY}`, body); }
     catch (e) { const c = String(e.message).split(/[ :]/)[0], n = new Error(WORDS[c] || (e.status ? "That didn't work. Try again later." : "No connection. Try again when you're online.")); n.code = c; throw n; }
   }
-  async function enter(what, email, password) {
+  async function enter(what, email, password, name) {
     const j = await account(what, { email: String(email).trim(), password, returnSecureToken: true });
-    forget(); saveAuth({ uid: j.localId, email: j.email, rt: j.refreshToken, id: j.idToken, exp: Date.now() + (+j.expiresIn - 120) * 1000 });
+    forget(); rawDel.call(localStorage, PROFILE); saveAuth(session(j));
+    if (name) put(PROFILE, JSON.stringify({ name }));
     watch(); tell(); return sync();
   }
   async function token(force) {
@@ -258,13 +261,54 @@
     setInterval(() => { if (!document.hidden && navigator.onLine) sync(); }, 120000);
   }
 
+  /* everything online that belongs to this account, TravelTropia's trips, friends and meet-ups included */
+  async function wipe(uid, headers) {
+    const find = async (where, q) => (await post(`${FS}${where}:runQuery`, { structuredQuery: q }, { headers })).map((r) => r.document).filter(Boolean);
+    const test = (f, op, v) => ({ fieldFilter: { field: { fieldPath: f }, op, value: { stringValue: v } } }), gone = (d) => ({ delete: d.name });
+    const commit = async (writes) => { for (let i = 0; i < writes.length; i += 200) await post(`${FS}:commit`, { writes: writes.slice(i, i + 200) }, { headers }); };
+    const leave = (d, field, value) => ({ transform: { document: d.name, fieldTransforms: [{ fieldPath: field, removeAllFromArray: { values: [value] } }] } });
+    const [data, handles, trips, friends, meets] = await Promise.all([
+      find(`/users/${uid}`, { from: [{ collectionId: "data" }], select: { fields: [{ fieldPath: "u" }] } }),
+      find("", { from: [{ collectionId: "handles" }], where: test("uid", "EQUAL", uid) }),
+      find("", { from: [{ collectionId: "trips" }], where: test("members", "ARRAY_CONTAINS", uid) }),
+      find("", { from: [{ collectionId: "friendships" }], where: test("members", "ARRAY_CONTAINS", uid) }),
+      find("", { from: [{ collectionId: "meetups" }] })
+    ]);
+    for (const t of trips) { // chat messages first: they can't be reached any more once the trip is gone
+      const own = t.fields.owner.stringValue === uid;
+      try { await commit((await find("/trips/" + t.name.split("/").pop(), { from: [{ collectionId: "messages" }], ...(own ? {} : { where: test("uid", "EQUAL", uid) }) })).map(gone)); }
+      catch (e) { if (e.status !== 403) throw e; } // older database rules don't allow this yet
+    }
+    const writes = [...data, ...handles, ...friends].map(gone);
+    trips.forEach((t) => writes.push(t.fields.owner.stringValue === uid ? gone(t) : leave(t, "members", { stringValue: uid })));
+    meets.forEach((m) => {
+      if ((m.fields.hostId || {}).stringValue === uid) { writes.push(gone(m)); return; }
+      const me = (((m.fields.attendees || {}).arrayValue || {}).values || []).find((a) => a.mapValue && ((a.mapValue.fields || {}).id || {}).stringValue === uid);
+      if (me) writes.push(leave(m, "attendees", me));
+    });
+    const mine = await fetch(`${FS}/users/${uid}`, { headers }).then((r) => (r.ok ? r.json() : {}));
+    const days = (((mine.fields || {}).trivia || {}).mapValue || {}).fields;
+    Object.keys(days || {}).filter((d) => /^\d{4}-\d\d-\d\d$/.test(d)).forEach((d) => writes.push({ delete: `${ROOT}/trivia/${d}/scores/${uid}` }));
+    writes.push({ delete: `${ROOT}/profiles/${uid}` }, { delete: `${ROOT}/users/${uid}` });
+    await commit(writes);
+  }
+
   window.TropCloud = {
     user: () => (auth ? { email: auth.email } : null),
     uid: () => (auth ? auth.uid : null),
     token,
     status: () => ({ ...status, at: status.at || readJ(META, {}).at || 0, waiting }),
     signIn: (e, p) => enter("signInWithPassword", e, p),
-    signUp: (e, p) => enter("signUp", e, p),
+    signUp: (e, p, name) => enter("signUp", e, p, name),
+    /* type your password again before something important; also makes the sign-in recent, which Firebase asks for */
+    confirm: async (password) => {
+      let j; try { j = await account("signInWithPassword", { email: auth.email, password, returnSecureToken: true }); }
+      catch (e) { if (/^INVALID_(LOGIN|PASSWORD)/.test(e.code)) e.message = "That's not your current password."; throw e; }
+      saveAuth(session(j));
+    },
+    setPassword: async (password) => { saveAuth(session(await account("update", { idToken: await token(), password, returnSecureToken: true }))); },
+    /* the address only changes after you press the link in the mail that goes to the new one */
+    changeEmail: async (newEmail) => account("sendOobCode", { requestType: "VERIFY_AND_CHANGE_EMAIL", idToken: await token(), newEmail: String(newEmail).trim() }),
     reset: (email) => account("sendOobCode", { requestType: "PASSWORD_RESET", email: String(email).trim() }),
     signOut: async () => { await sync(); clearTimeout(timer); saveAuth(null); forget(); status.at = 0; status.error = ""; tell(); },
     /* everything this account has in users/<you>/data, then the account. Data on this device stays. */
@@ -276,10 +320,10 @@
     deleteAccount: async () => {
       const id = await token(), uid = auth.uid, headers = { Authorization: "Bearer " + id };
       await window.TropCloud.canDelete();
-      const rows = await post(`${FS}/users/${uid}:runQuery`, { structuredQuery: { from: [{ collectionId: "data" }], select: { fields: [{ fieldPath: "u" }] } } }, { headers });
-      const writes = rows.filter((r) => r.document).map((r) => ({ delete: r.document.name }));
-      if (writes.length) await post(`${FS}:commit`, { writes }, { headers });
+      clearTimeout(timer);
+      await wipe(uid, headers);
       await account("delete", { idToken: id });
+      rawDel.call(localStorage, "traveltropia.cloud." + uid);
       clearTimeout(timer); saveAuth(null); forget(); status.at = 0; status.error = ""; tell();
     },
     sync, merge

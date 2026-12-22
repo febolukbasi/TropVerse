@@ -1011,23 +1011,69 @@
    Shared chrome, injected by tropverse.js on every site
    (more specific selectors, so a site's own CSS can't restyle them)
    ========================================================================== */
+/* The top bar: see-through, sticks to the top. It is 64px tall; 10px of that slides away when you scroll,
+   so what sticks underneath it (a tool's own bar, a side list) sits at --tv-bar-h. */
+:root {
+  --tv-bar-h: 0px;
+}
+:root.tv-has-bar {
+  --tv-bar-h: 54px;
+  scroll-padding-top: 70px;
+}
+:root.tv-has-bar body {
+  height: auto;
+  min-height: 100%;
+}
 .tv-bar {
-  position: relative;
-  z-index: 1000;
-  background: radial-gradient(700px 120px at 0% 0%, var(--tv-glow), transparent 70%), var(--tv-bar);
-  border-bottom: 1px solid var(--tv-line);
+  position: sticky;
+  top: -10px;
+  z-index: 70;
+  flex: none;
+  width: 100%;
+  background: color-mix(in srgb, var(--tv-bg) 0%, transparent);
+  border-bottom: 1px solid transparent;
   font-family: var(--tv-font);
   font-size: 14px;
   line-height: 1.4;
   color: var(--tv-text);
+  transition: background-color 0.25s var(--tv-ease), border-color 0.25s var(--tv-ease);
+}
+.tv-bar.is-scrolled {
+  background: color-mix(in srgb, var(--tv-bg) 62%, transparent);
+  border-bottom-color: color-mix(in srgb, var(--tv-line) 55%, transparent);
+}
+/* the blur sits on its own layer, so the Tools list inside the bar isn't trapped by it */
+.tv-bar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.tv-bar.is-scrolled::before {
+  -webkit-backdrop-filter: saturate(1.5) blur(16px);
+  backdrop-filter: saturate(1.5) blur(16px);
+}
+/* the coloured top of a page runs on behind the bar */
+.tv-bar + .hub-hero {
+  margin-top: -65px;
+  padding-top: calc(65px + clamp(28px, 6vw, 60px));
+}
+.tv-bar + .tv-tool-head {
+  margin-top: -65px;
+  padding-top: calc(65px + var(--tv-s5));
 }
 .tv-bar .tv-bar__inner {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  height: 50px;
-  padding: 0 max(4vw, 16px);
+  gap: 10px;
+  height: 64px;
+  padding: 0 max(2.4vw, 14px);
+  transition: transform 0.25s var(--tv-ease);
+}
+.tv-bar.is-scrolled .tv-bar__inner {
+  transform: translateY(5px);
 }
 .tv-bar a,
 .tv-bar button {
@@ -1041,50 +1087,134 @@
   text-transform: none;
   letter-spacing: normal;
 }
-.tv-bar .tv-bar__brand {
-  display: inline-flex;
+.tv-bar .tv-bar__side {
+  display: flex;
   align-items: center;
-  gap: 9px;
-  font-weight: 800;
-  font-size: 15px;
-  letter-spacing: -0.01em;
-  white-space: nowrap;
+  gap: 6px;
   min-width: 0;
+}
+.tv-bar .tv-bar__side--end {
+  justify-content: flex-end;
+}
+.tv-bar .tv-bar__site {
+  min-width: 0;
+  color: var(--tv-accent);
+  font-size: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tv-bar .tv-bar__site:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .tv-bar .tv-bar__home {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
+  gap: 8px;
+  padding: 2px 6px;
+  border-radius: 14px;
 }
-.tv-bar .tv-bar__site:hover,
-.tv-bar .tv-bar__home:hover span:last-child {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+.tv-bar .tv-bar__word {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
 }
-.tv-bar .tv-bar__mark {
-  width: 24px;
-  height: 24px;
+
+/* the logo */
+.tv-logo {
+  --p: var(--tv-site);
+  --r1: #3ff0cb;
+  --r2: #5d86ff;
+  --moon: #ffffff;
+  width: 50px;
+  height: 50px;
+  overflow: visible;
+  transition: transform 0.35s var(--tv-ease);
+}
+[data-tv-site="trophub"] .tv-logo { --p: #ff8a5c; }
+:root[data-theme="light"] .tv-logo { --r1: #12a58a; --r2: #3f63d8; --moon: #14201c; }
+.tv-bar.is-scrolled .tv-logo { transform: scale(0.84); }
+.tv-bar .tv-bar__home:hover .tv-logo { transform: scale(1.1); }
+.tv-bar.is-scrolled .tv-bar__home:hover .tv-logo { transform: scale(0.94); }
+.tv-logo__p1 { stop-color: color-mix(in oklab, var(--p) 62%, #fff3b0); }
+.tv-logo__p2 { stop-color: var(--p); }
+.tv-logo__p3 { stop-color: color-mix(in oklab, var(--p) 58%, #a3206f); }
+.tv-logo__r1 { stop-color: var(--r1); }
+.tv-logo__r2 { stop-color: var(--r2); }
+.tv-logo__moon { fill: var(--moon); }
+.tv-logo__tilt { transform: rotate(var(--tv-tilt, -22deg)); transition: transform 0.3s ease-out; }
+/* x and y each swing on their own, a quarter turn apart: together that's an ellipse */
+.tv-logo { --t: 9s; }
+.tv-logo__x { transform: translateX(13px); animation: tv-orbit-x calc(var(--t) / 2) cubic-bezier(0.37, 0, 0.63, 1) infinite alternate; }
+.tv-logo__y { transform: translateY(4.7px); animation: tv-orbit-y calc(var(--t) / 2) cubic-bezier(0.37, 0, 0.63, 1) calc(var(--t) / -4) infinite alternate; }
+.tv-logo__back { opacity: 0; animation: tv-orbit-back var(--t) step-end infinite; }
+.tv-logo__front { animation: tv-orbit-front var(--t) step-end infinite; }
+@keyframes tv-orbit-x { from { transform: translateX(19px); } to { transform: translateX(-19px); } }
+@keyframes tv-orbit-y { from { transform: translateY(-6.4px); } to { transform: translateY(6.4px); } }
+@keyframes tv-orbit-front { 0% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes tv-orbit-back { 0% { opacity: 0; } 50% { opacity: 1; } }
+
+/* you */
+.tv-avatar {
   display: grid;
   place-items: center;
   flex: none;
-  border-radius: 6px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: linear-gradient(145deg, color-mix(in oklab, var(--c) 80%, #fff), var(--c));
+  color: #10131a;
+  font-family: var(--tv-font);
+  font-size: 15px;
+  line-height: 1;
+}
+.tv-avatar b { font-weight: 800; }
+.tv-avatar i { font-style: normal; font-size: 1.2em; }
+.tv-avatar img { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; border-radius: 0; }
+.tv-bar .tv-bar__me {
+  position: relative;
+  flex: none;
+  height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
   background: var(--tv-accent);
   color: var(--tv-accent-ink);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
 }
-.tv-bar .tv-bar__sep {
-  color: var(--tv-text-3);
-  font-weight: 400;
+.tv-bar .tv-bar__me:hover { background: var(--tv-accent-hover); }
+.tv-bar .tv-bar__me.is-in { padding: 0; width: 38px; height: 38px; display: grid; place-items: center; background: transparent; box-shadow: 0 0 0 1.5px var(--tv-line-bold); }
+.tv-bar .tv-bar__me.is-in:hover { box-shadow: 0 0 0 2px var(--tv-accent); }
+.tv-bar .tv-bar__dot { position: absolute; right: -1px; top: -1px; width: 11px; height: 11px; border-radius: 50%; background: var(--tv-warn); border: 2px solid var(--tv-bg); }
+@media (max-width: 720px) {
+  .tv-has-bar[data-tv-site]:not([data-tv-site="trophub"]) .tv-bar__word { display: none; }
+  .tv-has-bar:is([data-tv-site="tropfit"], [data-tv-site="tropsplit"], [data-tv-site="trally"]) .topbar,
+  .tv-has-bar[data-tv-site="tropcode"] .top,
+  .tv-has-bar:is([data-tv-site="troppalette"], [data-tv-site="traveltropia"]) .site-header { position: relative; top: 0; } /* on phones only the TropVerse bar stays */
 }
-.tv-bar .tv-bar__site {
-  color: var(--tv-accent);
-  font-weight: 800;
-  overflow: hidden;
-  text-overflow: ellipsis;
+@media (max-width: 520px) {
+  .tv-bar .tv-bar__inner { padding: 0 10px; gap: 6px; }
+  .tv-bar .tv-bar__side { gap: 2px; }
+  .tv-bar .tv-bar__side--end { gap: 6px; }
+  .tv-bar .tv-bar__site { font-size: 14px; }
+  .tv-logo { width: 42px; height: 42px; }
+  .tv-bar .tv-bar__home { gap: 5px; padding: 2px 0; }
+  .tv-bar .tv-bar__word { font-size: 17px; }
 }
-.tv-bar .tv-bar__actions {
-  display: flex;
-  align-items: center;
-  gap: 2px;
+@media (max-width: 420px) {
+  .tv-bar .tv-bar__side--end { gap: 2px; }
+  .tv-bar .tv-bar__me:not(.is-in) { padding: 0 10px; font-size: 13.5px; }
+  .tv-bar .tv-bar__btn--icon { width: 28px; min-width: 28px; }
+}
+@media (max-width: 350px) {
+  .tv-bar .tv-bar__word { display: none; }
 }
 .tv-bar .tv-bar__btn {
   display: inline-flex;
@@ -1124,8 +1254,8 @@
 /* Site switcher popover */
 .tv-switcher {
   position: absolute;
-  top: 54px;
-  right: 12px;
+  top: 62px;
+  left: 12px;
   width: min(560px, calc(100vw - 24px));
   padding: 8px;
   border: 1px solid var(--tv-line-strong);
@@ -1364,8 +1494,6 @@ html.tv-framed body { padding-top: 0; }
 .tv-glyph { width: 58%; height: 58%; display: block; flex: none; }
 .tv-tile .tv-glyph { width: 56%; height: 56%; }
 .tv-switcher__dot .tv-glyph, .tv-switcher__icon .tv-glyph { width: 62%; height: 62%; }
-.tv-bar .tv-bar__mark { background: linear-gradient(135deg, #1b1446, #08191f); color: #ff8a5c; }
-.tv-bar .tv-bar__mark .tv-glyph { width: 86%; height: 86%; }
 
 /* ---- type anything: suggestions and results (assets/connect.js) ---- */
 .tv-do { display: grid; gap: 2px; padding: 6px; margin: 0 0 8px; border: 1px solid var(--tv-line-strong); border-radius: 14px; background: var(--tv-raised); text-align: left; }

@@ -8,7 +8,12 @@
 
   /* ---- greeting ---- */
   const h = new Date().getHours();
-  $("greet").textContent = h < 6 ? "Up late?" : h < 12 ? "Good morning." : h < 18 ? "Good afternoon." : "Good evening.";
+  function greet() {
+    const n = TV.signedIn() ? TV.profile().name : "", hi = h < 6 ? "Up late" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+    $("greet").textContent = hi + (n ? ", " + n : "") + (h < 6 ? "?" : ".");
+  }
+  greet();
+  ["tropverse:profile", "tropverse:sync", "tropverse:synced"].forEach((t) => document.addEventListener(t, greet));
 
   /* ---- stats ---- */
   const act = TV.getActivity();
@@ -36,7 +41,7 @@
     }).join("");
   }
 
-  /* ---- sites by category, with search ---- */
+  /* ---- all tools in one grid, with a filter bar and search ---- */
   function mark(text, q) {
     const safe = esc(text);
     if (!q) return safe;
@@ -69,44 +74,49 @@
           <a class="hub-card" href="${TV.url(s.id)}" style="--c:${s.color}">
             <div class="hub-card__top"><span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span><span class="hub-card__name">${mark(s.name, q)}</span>${s.isNew ? '<span class="hub-new">New</span>' : ""}</div>
             <p class="hub-card__desc">${mark(s.desc, q)}</p>
-            <span class="hub-card__go">Open ${esc(s.name)} →</span>
+            <span class="hub-card__go">${esc(s.cat)}<span aria-hidden="true">→</span></span>
           </a>
           <div class="hub-card__tools">
             <button type="button" class="hub-icon hub-star" data-fav="${s.id}" aria-pressed="${TV.getFavs().includes(s.id)}" aria-label="${TV.getFavs().includes(s.id) ? "Remove " + esc(s.name) + " from favourites" : "Add " + esc(s.name) + " to favourites"}" title="Favourite">${TV.getFavs().includes(s.id) ? "★" : "☆"}</button>
             <button type="button" class="hub-icon" data-col="${s.id}" aria-label="Add ${esc(s.name)} to a collection" title="Add to a collection" aria-haspopup="true">＋</button>
           </div>
         </div>`;
-  const grid = (list, q) => `<div class="hub-grid">${list.map((s) => card(s, q)).join("")}</div>`;
-
-  function renderPinned() {
+  /* what the filter bar is set to: "all", "favs", "cat:Money" or "col:<id>" */
+  let pick = "all"; try { pick = sessionStorage.getItem("tropverse.pick") || "all"; } catch (e) {}
+  function choose(id) { pick = id; try { sessionStorage.setItem("tropverse.pick", id); } catch (e) {} }
+  const inOrder = TV.categories.flatMap((c) => sites.filter((s) => s.cat === c));
+  function listFor(id) {
     const favs = TV.getFavs().map(TV.find).filter(Boolean);
-    const cols = TV.getCollections();
-    let html = "";
-    html += favs.length
-      ? `<section class="hub-cat hub-pin"><h2 class="hub-h2"><span class="hub-h2__star">★</span> Favourites <small>${favs.length}</small></h2>${grid(favs, "")}</section>`
-      : `<p class="hub-tip">Tip: press ☆ on any tool to keep it at the top, or ＋ to put it in a collection of your own.</p>`;
-    cols.forEach((c) => {
-      const list = c.sites.map(TV.find).filter(Boolean);
-      html += `<section class="hub-cat hub-pin" data-colid="${c.id}"><h2 class="hub-h2"><span>${esc(c.emoji)}</span> ${esc(c.name)} <small>${list.length}</small>
-        <span class="hub-col-act"><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" data-rename="${c.id}">Rename</button><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" data-delcol="${c.id}">Delete</button></span></h2>
-        ${list.length ? grid(list, "") : `<p class="hub-tip">Empty for now. Press ＋ on a tool below to add it here.</p>`}</section>`;
-    });
-    html += `<div class="hub-newcol"><button type="button" class="tv-btn tv-btn--sm" id="newCol">＋ New collection</button></div>`;
-    $("pinned").innerHTML = html;
+    if (id === "favs") return favs;
+    if (id.startsWith("cat:")) return sites.filter((s) => s.cat === id.slice(4));
+    if (id.startsWith("col:")) { const c = TV.getCollections().find((x) => x.id === id.slice(4)); return c ? c.sites.map(TV.find).filter(Boolean) : []; }
+    return [...favs, ...inOrder.filter((s) => !favs.includes(s))]; // favourites come first
   }
-
   function render(q) {
     q = (q || "").trim().toLowerCase();
-    $("pinned").hidden = !!q;
-    if (!q) renderPinned();
-    let shown = 0;
-    $("cats").innerHTML = TV.categories.map((cat) => {
-      const list = sites.filter((s) => s.cat === cat && (!q || `${s.name} ${s.desc} ${s.cat} ${TAGS[s.id] || ""}`.toLowerCase().includes(q)));
-      shown += list.length;
-      if (!list.length) return "";
-      return `<section class="hub-cat"><h2 class="hub-h2">${esc(cat)} <small>${list.length}</small></h2>${grid(list, q)}</section>`;
-    }).join("");
-    $("none").hidden = shown > 0;
+    const cols = TV.getCollections(), favs = TV.getFavs();
+    const chips = [["all", "All"], ...(favs.length ? [["favs", "★ Favourites"]] : []), ...cols.map((c) => ["col:" + c.id, `${c.emoji} ${c.name}`]), ...TV.categories.map((c) => ["cat:" + c, c])];
+    if (!chips.some(([id]) => id === pick)) choose("all");
+    const row = $("chips"), x = row.scrollLeft, had = document.activeElement && document.activeElement.closest("#chips [data-pick]"), hadId = had && had.dataset.pick;
+    row.innerHTML = chips.map(([id, name]) => `<button type="button" class="hub-chip" data-pick="${esc(id)}" aria-pressed="${!q && id === pick}">${esc(name)}</button>`).join("") + '<button type="button" class="hub-chip hub-chip--new" id="newCol" title="Make a collection of your own">＋ Collection</button>';
+    row.scrollLeft = x;
+    if (hadId) { const again = [...row.children].find((b) => b.dataset.pick === hadId); if (again) again.focus({ preventScroll: true }); }
+    const list = q ? inOrder.filter((s) => `${s.name} ${s.desc} ${s.cat} ${TAGS[s.id] || ""}`.toLowerCase().includes(q)) : listFor(pick);
+    $("grid").innerHTML = list.map((s) => card(s, q)).join("");
+    const col = !q && pick.startsWith("col:") && cols.find((c) => c.id === pick.slice(4));
+    $("colBar").hidden = !col;
+    $("colBar").innerHTML = col ? `<p>${list.length ? "Your own collection." : "Empty for now. Choose All and press ＋ on a tool to add it here."}</p><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" data-rename="${col.id}">Rename</button><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" data-delcol="${col.id}">Delete</button>` : "";
+    $("none").hidden = !q || list.length > 0;
+  }
+  const again = () => render($("q").value);
+  /* clicking a filter: clear the search, show the tools, and keep the top of the grid in view */
+  function filterTo(id) {
+    $("q").value = ""; $("q").dispatchEvent(new Event("input"));
+    choose(id); render("");
+    const on = document.querySelector('#chips [aria-pressed="true"]'), row = $("chips"), calm = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+    if (on) row.scrollTo({ left: on.offsetLeft - (row.clientWidth - on.offsetWidth) / 2, behavior: calm });
+    const top = $("sites").getBoundingClientRect().top;
+    if (top < 54) window.scrollTo({ top: window.scrollY + top - 54, behavior: calm });
   }
 
   function newCollection(firstSite) {
@@ -150,14 +160,14 @@
     if (e.target.checked) { if (!c.sites.includes(menuSite)) c.sites.push(menuSite); }
     else c.sites = c.sites.filter((id) => id !== menuSite);
     TV.saveCollections(cols);
-    renderPinned();
+    again();
   });
   menu.addEventListener("click", (e) => {
     if (!e.target.closest("[data-menunew]")) return;
     const site = menuSite;
     closeMenu();
     const c = newCollection(site);
-    if (c) { renderPinned(); TV.toast(`Added to ${c.name}`); }
+    if (c) { again(); TV.toast(`Added to ${c.name}`); }
   });
   document.addEventListener("click", (e) => {
     if (!menu.hidden && !menu.contains(e.target) && !e.target.closest("[data-col]")) closeMenu();
@@ -174,20 +184,22 @@
     }
     const col = e.target.closest("[data-col]");
     if (col) { if (!menu.hidden && menuSite === col.dataset.col) closeMenu(); else openMenu(col); return; }
-    if (e.target.closest("#newCol")) { if (newCollection()) renderPinned(); return; }
+    const chip = e.target.closest("[data-pick]");
+    if (chip) { filterTo(chip.dataset.pick); return; }
+    if (e.target.closest("#newCol")) { const c = newCollection(); if (c) filterTo("col:" + c.id); return; }
     const rn = e.target.closest("[data-rename]");
     if (rn) {
       const cols = TV.getCollections();
       const c = cols.find((x) => x.id === rn.dataset.rename);
       const name = (prompt("New name:", c.name) || "").trim();
-      if (name) { c.name = name.slice(0, 40); TV.saveCollections(cols); renderPinned(); }
+      if (name) { c.name = name.slice(0, 40); TV.saveCollections(cols); again(); }
       return;
     }
     const dc = e.target.closest("[data-delcol]");
     if (dc) {
       const cols = TV.getCollections();
       const c = cols.find((x) => x.id === dc.dataset.delcol);
-      if (confirm(`Delete the collection “${c.name}”? The tools themselves stay.`)) { TV.saveCollections(cols.filter((x) => x !== c)); renderPinned(); }
+      if (confirm(`Delete the collection “${c.name}”? The tools themselves stay.`)) { TV.saveCollections(cols.filter((x) => x !== c)); again(); }
     }
   });
 
@@ -203,7 +215,7 @@
   });
   q.addEventListener("keydown", (e) => {
     if (e.key === "Enter" && quick.run()) return;
-    if (e.key === "Enter") { const first = document.querySelector("#cats .hub-card"); if (first) location.href = first.href; }
+    if (e.key === "Enter") { const first = document.querySelector("#grid .hub-card"); if (first) location.href = first.href; }
     if (e.key === "Escape") { q.value = ""; render(""); }
   });
   document.addEventListener("keydown", (e) => {
@@ -327,47 +339,10 @@
   document.addEventListener("tropverse:installable", showInstall);
   showInstall();
   $("install").addEventListener("click", async () => { const ok = await TV.install(); showInstall(); if (ok) TV.toast("Installed. Find TropVerse with your other apps."); });
-  /* ---- sync account (assets/cloud.js) ---- */
-  let newAcc = false;
-  const syMsg = (t, ok) => { $("syMsg").hidden = !t; $("syMsg").textContent = t || ""; $("syMsg").classList.toggle("is-ok", !!ok); };
-  function showSync() {
-    const C = window.TropCloud; if (!C) return;
-    const u = C.user(), st = C.status();
-    $("syncForm").hidden = !!u; $("syncOn").hidden = !u;
-    $("syncWhen").textContent = !u ? "" : st.busy ? "Syncing…" : st.error ? "" : st.at ? "Synced " + ago(st.at) : "";
-    $("syWho").textContent = u ? u.email : "";
-    const err = st.error || (st.big.length ? `Too big to sync: ${st.big.map((k) => (TV.sites.find((s) => k.startsWith(s.id)) || { name: k }).name).join(", ")}.` : "");
-    $("syErr").hidden = !u || !err; $("syErr").textContent = err;
-    if (!u && st.error) syMsg(st.error);
-  }
-  document.addEventListener("tropverse:sync", showSync);
-  document.addEventListener("tropverse:synced", () => { renderPinned(); renderToday(); showUsed(); });
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) { renderToday(); showSync(); } });
-  $("syMode").addEventListener("click", () => {
-    newAcc = !newAcc; syMsg("");
-    $("syGo").textContent = newAcc ? "Create account" : "Sign in";
-    $("syMode").textContent = newAcc ? "I have an account already" : "New here? Create an account";
-    $("syPass").autocomplete = newAcc ? "new-password" : "current-password"; $("syForgot").hidden = newAcc;
-    $("syEmail").focus();
-  });
-  $("syncForm").addEventListener("submit", async (e) => {
-    e.preventDefault(); const go = $("syGo"), was = go.textContent;
-    go.disabled = true; go.textContent = "One moment…"; syMsg("");
-    try {
-      const ok = await window.TropCloud[newAcc ? "signUp" : "signIn"]($("syEmail").value, $("syPass").value);
-      $("syPass").value = ""; TV.toast(ok ? "Signed in and synced" : "Signed in");
-      let next = ""; try { next = sessionStorage.getItem("tropverse.next") || ""; sessionStorage.removeItem("tropverse.next"); } catch (e2) {}
-      if (next.startsWith(TV.base)) { location.href = next; return; } // back to the tool that asked
-    } catch (err) { syMsg(err.message); }
-    go.disabled = false; go.textContent = was; showSync();
-  });
-  $("syForgot").addEventListener("click", async () => {
-    const m = $("syEmail").value.trim(); if (!m) { syMsg("Type your email first, then press Forgot password."); $("syEmail").focus(); return; }
-    try { await window.TropCloud.reset(m); syMsg("If there's an account for that email, a link to pick a new password is on its way. Check your spam folder too.", true); } catch (err) { syMsg(err.message); }
-  });
-  $("syNow").addEventListener("click", () => window.TropCloud.sync());
-  $("syOut").addEventListener("click", async () => { if (!confirm("Sign out? Your data stays on this device and in your account, but stops syncing here.")) return; await window.TropCloud.signOut(); showSync(); TV.toast("Signed out"); });
-  showSync();
-  if (location.hash === "#syncCard") setTimeout(() => { $("syncCard").scrollIntoView({ behavior: "smooth", block: "center" }); if (!$("syncForm").hidden) $("syEmail").focus({ preventScroll: true }); }, 250);
+  /* ---- account: the button in the top bar opens it (assets/account.js) ---- */
+  document.addEventListener("tropverse:synced", () => { again(); renderToday(); showUsed(); });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) renderToday(); });
+  const toAccount = () => { if (location.hash !== "#syncCard" && location.hash !== "#account") return; history.replaceState(null, "", location.pathname + location.search); TV.openAccount(); }; // links from TravelTropia and Tropyglot
+  window.addEventListener("hashchange", toAccount); toAccount();
   if (location.hash === "#backup") setTimeout(() => $("backup").scrollIntoView({ behavior: "smooth" }), 200);
 })();

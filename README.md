@@ -17,8 +17,8 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
 | Play | TropBench, TropSudoku, TropTrivia |
 
-On the home page you can star ☆ favourites (they move to the top and to the front
-of the site menu) and make your own collections with ＋.
+On the home page you filter the grid by category, star ☆ favourites (they move to the
+front) and make your own collections with ＋.
 
 **Bold** = new.
 
@@ -102,6 +102,15 @@ python3 -m http.server 8000
 Then open http://localhost:8000.
 
 ## What changed in this version
+
+**December 2026, part 16: account window, new top bar, one grid.** The top bar is see-through
+and sticky, with a moving logo in the middle (the planet takes the colour of the tool you're in).
+**Sign in** sits in the bar on every page and turns into your picture. It opens the account window
+(`assets/account.js`): name, photo or emoji, colour, sync, password, email, sign out, delete. The
+profile is `tropverse.profile`; read it with `TropVerse.profile()`. Deleting an account also removes
+TravelTropia's trips, chats, friends and meet-ups. The home page shows all tools in one grid with a
+filter bar for categories, favourites and your collections. Pages stack their own sticky parts
+under the bar with `--tv-bar-h`.
 
 **December 2026, part 15: full check.** Every tool was clicked through at random on phone and
 desktop sizes, its sums and content checked, and the finds fixed: TropCSS's Random gradient,

@@ -53,8 +53,9 @@
     </section>
 
     <section id="sites">
-      <div id="pinned"></div>
-      <div id="cats"></div>
+      <div class="hub-filter" id="filter"><div class="hub-filter__row" id="chips" role="group" aria-label="Show tools from"></div></div>
+      <div class="hub-bar" id="colBar" hidden></div>
+      <div class="hub-grid" id="grid"></div>
       <p class="tv-empty" id="none" hidden><strong>No tool matches that</strong><span>Try another word, like “money” or “image”.</span></p>
     </section>
 
@@ -63,28 +64,9 @@
       <ul class="tv-list" id="feed"></ul>
       <p class="tv-small" id="feedEmpty">Nothing here yet. What you do in the tools shows up here. This list stays in this browser.</p>
     </section>
-    <section class="hub-sync tv-card tv-card--pad" id="syncCard">
-      <div class="tv-card__head"><h2>Same data on every device</h2><span class="tv-small" id="syncWhen" role="status"></span></div>
-      <form id="syncForm" hidden>
-        <p class="tv-small">Sign in on your phone and laptop with the same account, and your food log, budget, notes, lists and progress stay the same on both.</p>
-        <div class="hub-sync__row">
-          <label class="tv-field"><span class="tv-label">Email</span><input class="tv-input" type="email" id="syEmail" name="email" autocomplete="username" autocapitalize="none" spellcheck="false" required></label>
-          <label class="tv-field"><span class="tv-label">Password</span><input class="tv-input" type="password" id="syPass" name="password" autocomplete="current-password" minlength="6" required></label>
-          <button class="tv-btn tv-btn--primary" id="syGo">Sign in</button>
-        </div>
-        <p class="hub-sync__msg" id="syMsg" role="alert" hidden></p>
-        <div class="tv-row"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="syMode">New here? Create an account</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="syForgot">Forgot password</button></div>
-      </form>
-      <div id="syncOn" hidden>
-        <p class="tv-small">Signed in as <b id="syWho"></b>. Changes sync by themselves.</p>
-        <p class="hub-sync__msg" id="syErr" role="alert" hidden></p>
-        <div class="tv-row"><button class="tv-btn" type="button" id="syNow">Sync now</button><button class="tv-btn tv-btn--ghost" type="button" id="syOut">Sign out</button></div>
-      </div>
-      <p class="tv-small">Kept on each device only: TropPass, TropQR, TropDev, TropText, drawings and closet photos. TravelTropia uses this account too, for trips and friends.</p>
-    </section>
     <section class="hub-backup tv-card tv-card--pad" id="backup">
       <div class="tv-card__head"><h2>Your data</h2><span class="tv-small" id="used"></span></div>
-      <p class="tv-small" style="margin:0 0 12px">Everything you make in TropVerse is saved in this browser. It only goes online if you sign in above. Download a backup now and then to keep a copy of your own.</p>
+      <p class="tv-small" style="margin:0 0 12px">Everything you make in TropVerse is saved in this browser. It only goes online if you sign in (top right). Download a backup now and then to keep a copy of your own.</p>
       <div class="tv-row">
         <button class="tv-btn tv-btn--primary" type="button" id="bkDown">⬇ Download backup</button>
         <label class="tv-btn" style="cursor:pointer">⬆ Restore backup<input type="file" id="bkUp" accept=".json,application/json" hidden></label>

@@ -109,7 +109,7 @@ mark { background: var(--warm-soft); color: inherit; border-radius: 4px; padding
 .card + .card, section.card { margin-top: 1.25rem; }
 
 /* ---------- top bar ---------- */
-.topbar { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--border); }
+.topbar { position: sticky; top: var(--tv-bar-h, 0px); z-index: 40; background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--border); }
 .topbar-inner { max-width: 1400px; margin: 0 auto; height: var(--topbar-h); padding: 0 1.25rem; display: flex; align-items: center; gap: 1.5rem; }
 .brand { display: flex; align-items: center; gap: .55rem; font-weight: 700; font-size: 1.15rem; color: var(--text); letter-spacing: -.02em; }
 .brand:hover { text-decoration: none; }
@@ -340,7 +340,7 @@ a.stat-card:hover { border-color: var(--accent); text-decoration: none; transfor
 .toast.show { opacity: 1; transform: none; }
 .toast-error { background: var(--danger); color: #fff; }
 .toast-emoji { font-size: 1.15rem; }
-.xp-float { position: fixed; top: calc(var(--topbar-h) + 10px); right: 1.25rem; z-index: 90; font-weight: 800; color: var(--accent-text); background: var(--accent-soft); padding: .3rem .7rem; border-radius: 999px; animation: xpfloat 1.3s ease forwards; pointer-events: none; }
+.xp-float { position: fixed; top: calc(var(--tv-bar-h, 0px) + var(--topbar-h) + 10px); right: 1.25rem; z-index: 90; font-weight: 800; color: var(--accent-text); background: var(--accent-soft); padding: .3rem .7rem; border-radius: 999px; animation: xpfloat 1.3s ease forwards; pointer-events: none; }
 @keyframes xpfloat { 0% { opacity: 0; transform: translateY(8px); } 15% { opacity: 1; transform: none; } 75% { opacity: 1; } 100% { opacity: 0; transform: translateY(-14px); } }
 
 /* ---------- study ---------- */
@@ -349,7 +349,7 @@ a.stat-card:hover { border-color: var(--accent); text-decoration: none; transfor
 .study-meta { display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; color: var(--muted); font-size: .88rem; }
 .study-head-actions { display: flex; gap: .4rem; flex: none; }
 .study-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
-.study-left { position: sticky; top: calc(var(--topbar-h) + 1rem); display: flex; flex-direction: column; gap: .8rem; }
+.study-left { position: sticky; top: calc(var(--tv-bar-h, 0px) + var(--topbar-h) + 1rem); display: flex; flex-direction: column; gap: .8rem; }
 .player-wrap { position: relative; aspect-ratio: 16 / 9; background: #000; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
 .player-wrap iframe, .player-wrap > div { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .tts-wrap { background: linear-gradient(135deg, var(--accent-soft), var(--warm-soft)); aspect-ratio: 16 / 7; }
@@ -373,7 +373,7 @@ a.stat-card:hover { border-color: var(--accent); text-decoration: none; transfor
 .toggle { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid var(--border); background: var(--surface); border-radius: 10px; padding: .42rem .7rem; font-size: .85rem; font-weight: 500; cursor: pointer; color: var(--text-2); }
 .toggle.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent-text); }
 .kbd-tip { display: flex; align-items: center; gap: .4rem; margin: 0; }
-.study-right { padding: 0; overflow: hidden; display: flex; flex-direction: column; max-height: calc(100vh - var(--topbar-h) - 7.5rem); min-height: 420px; }
+.study-right { padding: 0; overflow: hidden; display: flex; flex-direction: column; max-height: calc(100vh - var(--tv-bar-h, 0px) - var(--topbar-h) - 7.5rem); min-height: 420px; }
 .tabs { display: flex; border-bottom: 1px solid var(--border); padding: 0 .5rem; overflow-x: auto; flex: none; scrollbar-width: none; }
 .tab { display: inline-flex; align-items: center; gap: .4rem; border: none; background: none; padding: .9rem .85rem; font-weight: 600; font-size: .9rem; color: var(--muted); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; }
 .tab:hover { color: var(--text); }
@@ -579,7 +579,8 @@ a.stat-card:hover { border-color: var(--accent); text-decoration: none; transfor
   .tts-wrap { aspect-ratio: 16 / 5; }
   .tts-play { width: 56px; height: 56px; }
   .tts-panel p { display: none; }
-  .study-left { position: sticky; top: var(--topbar-h); z-index: 20; background: var(--bg); padding-top: .5rem; margin-top: -.5rem; gap: .5rem; }
+  .topbar { position: relative; top: 0; } /* on phones only the TropVerse bar stays */
+  .study-left { position: sticky; top: var(--tv-bar-h, 0px); z-index: 20; background: var(--bg); padding-top: .5rem; margin-top: -.5rem; gap: .5rem; }
   .study-left .kbd-tip, .study-left .seg { display: none; }
   .live-cap { padding: .5rem .8rem; min-height: 0; }
   .lc-orig { font-size: 1rem; }

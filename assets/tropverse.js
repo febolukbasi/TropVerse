@@ -306,7 +306,15 @@
     var g = GLYPHS[s.id];
     return g ? '<svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + g + "</svg>" : esc(s.icon);
   }
-  var ICON_MARK = '<svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><path d="M2.3 15.9A10.5 3.6 -22 0 1 21.7 8.1" stroke="#3ff0cb" stroke-width="2" opacity=".55" transform="rotate(0)"/><circle cx="12" cy="12" r="5.2" fill="#ff8a5c"/><path d="M21.7 8.1A10.5 3.6 -22 0 1 2.3 15.9" stroke="#3ff0cb" stroke-width="2"/></svg>';
+  /* The logo: a planet in the colour of the tool you're in, with a moon that passes in front of it and behind it.
+     The moving parts are in tropverse.css (.tv-logo). */
+  var MOON = '<g class="tv-logo__x"><g class="tv-logo__y"><circle r="2.1" class="tv-logo__moon"/></g></g>';
+  var ICON_MARK = '<svg class="tv-logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><defs>' +
+    '<linearGradient id="tvLogoP" x1=".2" y1=".05" x2=".8" y2=".95"><stop offset="0" class="tv-logo__p1"/><stop offset=".5" class="tv-logo__p2"/><stop offset="1" class="tv-logo__p3"/></linearGradient>' +
+    '<linearGradient id="tvLogoR" x1="0" y1="0" x2="1" y2="0"><stop offset="0" class="tv-logo__r1"/><stop offset="1" class="tv-logo__r2"/></linearGradient></defs>' +
+    '<g transform="translate(24 24)"><g class="tv-logo__tilt"><path d="M-19 0A19 6.4 0 0 1 19 0" stroke="url(#tvLogoR)" stroke-width="2.3" stroke-linecap="round" opacity=".5"/><g class="tv-logo__back">' + MOON + "</g></g>" +
+    '<circle r="11.4" fill="url(#tvLogoP)"/><ellipse cx="-3.9" cy="-5.4" rx="4.6" ry="2.7" fill="#fff" opacity=".28" transform="rotate(-32 -3.9 -5.4)"/>' +
+    '<g class="tv-logo__tilt"><path d="M19 0A19 6.4 0 0 1-19 0" stroke="url(#tvLogoR)" stroke-width="2.3" stroke-linecap="round"/><g class="tv-logo__front">' + MOON + "</g></g></g></svg>";
   var ICON_GRID =
     '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="2" y="2" width="5" height="5" rx="1.4"/><rect x="9" y="2" width="5" height="5" rx="1.4"/><rect x="2" y="9" width="5" height="5" rx="1.4"/><rect x="9" y="9" width="5" height="5" rx="1.4"/></svg>';
   var ICON_SUN =
@@ -350,26 +358,23 @@
 
     bar.innerHTML =
       '<div class="tv-bar__inner">' +
-      '<div class="tv-bar__brand">' +
-      '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' +
-      '<span class="tv-bar__mark" aria-hidden="true">' + ICON_MARK + "</span>" +
-      "<span>TropVerse</span></a>" +
-      (mine && mine.id !== "trophub"
-        ? '<span class="tv-bar__sep" aria-hidden="true">/</span><a class="tv-bar__site" href="' + siteUrl(mine) + '">' + esc(mine.name) + "</a>"
-        : "") +
+      '<div class="tv-bar__side">' +
+      '<button class="tv-bar__btn" type="button" data-tv="switch" aria-haspopup="true" aria-expanded="false" aria-controls="tv-switcher" aria-label="All tools" title="All tools (Ctrl K)">' +
+      ICON_GRID + '<span class="tv-bar__label">Tools</span></button>' +
+      (mine && mine.id !== "trophub" ? '<a class="tv-bar__site" href="' + siteUrl(mine) + '">' + esc(mine.name) + "</a>" : "") +
       "</div>" +
-      '<div class="tv-bar__actions">' +
-      '<button class="tv-bar__btn" type="button" data-tv="switch" aria-haspopup="true" aria-expanded="false" aria-controls="tv-switcher" title="All sites (Ctrl K)">' +
-      ICON_GRID + '<span class="tv-bar__label">Sites</span></button>' +
+      '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' + ICON_MARK + '<span class="tv-bar__word">TropVerse</span></a>' +
+      '<div class="tv-bar__side tv-bar__side--end">' +
       '<button class="tv-bar__btn tv-bar__btn--icon" type="button" data-tv="theme" aria-label="Switch light or dark theme" title="Light or dark">' +
       ICON_SUN + ICON_MOON + "</button>" +
+      '<button class="tv-bar__me" type="button" data-tv="account" aria-haspopup="dialog"></button>' +
       "</div>" +
       '<div class="tv-switcher" id="tv-switcher" role="dialog" aria-label="All TropVerse sites" hidden>' +
       '<input class="tv-switcher__search" type="search" placeholder="Search, or type anything: 2 eggs, €12 lunch…" aria-label="Search sites or add something" autocomplete="off">' +
       '<div class="tv-do" hidden></div>' +
       '<nav class="tv-switcher__grid">' + items + '<p class="tv-switcher__none" hidden>No site matches.</p></nav>' +
       '<div class="tv-switcher__stuff" hidden></div>' +
-      '<div class="tv-switcher__foot"><span><span class="tv-kbd">Ctrl</span> <span class="tv-kbd">K</span> opens this anywhere</span><span><a href="' + siteUrl(hub) + '#syncCard">' + (signedIn() ? "Account" : "Sign in") + '</a> · <a href="' + siteUrl(hub) + '">TropVerse home →</a></span></div>' +
+      '<div class="tv-switcher__foot"><span><span class="tv-kbd">Ctrl</span> <span class="tv-kbd">K</span> opens this anywhere</span><span><a href="' + siteUrl(hub) + '">TropVerse home →</a></span></div>' +
       "</div></div>";
 
     var sw = bar.querySelector(".tv-switcher");
@@ -457,7 +462,67 @@
       }
     });
     bar.querySelector('[data-tv="theme"]').addEventListener("click", toggleTheme);
+    bar.querySelector('[data-tv="account"]').addEventListener("click", function () { openAccount(); });
+    showMe(bar);
+    ["tropverse:sync", "tropverse:synced", "tropverse:profile"].forEach(function (t) { document.addEventListener(t, function () { showMe(bar); }); });
+    window.addEventListener("storage", function (e) { if (e.key === KEY_PROFILE || e.key === "tropverse.auth") showMe(bar); });
+    window.addEventListener("pageshow", function (e) { if (e.persisted) showMe(bar); });
+    followScroll(bar);
     return bar;
+  }
+
+  /* the bar gets a little lower and less see-through once you scroll, and the logo's ring tilts along */
+  function followScroll(bar) {
+    var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, due = false;
+    function step() {
+      due = false;
+      var y = Math.max(0, window.scrollY);
+      bar.classList.toggle("is-scrolled", y > 8);
+      if (!calm) bar.style.setProperty("--tv-tilt", (-22 + 16 * Math.sin(y / 320)).toFixed(1) + "deg");
+    }
+    window.addEventListener("scroll", function () { if (!due) { due = true; requestAnimationFrame(step); } }, { passive: true });
+    step();
+  }
+
+  /* ---- you: name, picture and colour (synced by assets/cloud.js, changed in assets/account.js) ---- */
+  var KEY_PROFILE = "tropverse.profile";
+  function getProfile() {
+    var p = read(KEY_PROFILE, null) || {}, a = read("tropverse.auth", null) || {};
+    var str = function (x, n) { return typeof x === "string" ? x.trim().slice(0, n) : ""; };
+    return {
+      name: str(p.name, 40), email: str(a.email, 200),
+      color: /^#[0-9a-f]{6}$/i.test(p.color) ? p.color : "#ff8a5c",
+      look: p.look === "photo" || p.look === "emoji" ? p.look : "letter",
+      emoji: str(p.emoji, 16),
+      photo: typeof p.photo === "string" && p.photo.length < 200000 && /^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(p.photo) ? p.photo : ""
+    };
+  }
+  function avatar() {
+    var p = getProfile(), letter = Array.from(p.name || p.email || "?")[0].toUpperCase();
+    var inside = p.look === "photo" && p.photo ? '<img src="' + p.photo + '" alt="">' : p.look === "emoji" && p.emoji ? "<i>" + esc(p.emoji) + "</i>" : "<b>" + esc(letter) + "</b>";
+    return '<span class="tv-avatar" style="--c:' + p.color + '" aria-hidden="true">' + inside + "</span>";
+  }
+  function showMe(bar) {
+    var b = bar.querySelector('[data-tv="account"]'), on = signedIn(), p = getProfile();
+    var err = on && window.TropCloud && window.TropCloud.status().error;
+    var html = on ? avatar() + (err ? '<span class="tv-bar__dot"></span>' : "") : "Sign in";
+    if (b._html !== html) { b._html = html; b.innerHTML = html; }
+    b.classList.toggle("is-in", on);
+    if (on) b.setAttribute("aria-label", "Your account" + (p.name ? ", " + p.name : "") + (err ? ". " + err : "")); else b.removeAttribute("aria-label");
+    b.title = on ? err || "Your account" : "Sign in or create an account";
+  }
+  function loadScript(file, ready) {
+    return new Promise(function (ok, no) {
+      if (ready()) { ok(); return; }
+      var sc = document.createElement("script"); sc.src = base + "assets/" + file;
+      sc.onload = function () { ready() ? ok() : no(); }; sc.onerror = function () { sc.remove(); no(); };
+      document.head.appendChild(sc);
+    });
+  }
+  function openAccount(view) {
+    return loadScript("cloud.js", function () { return !!window.TropCloud; })
+      .then(function () { return loadScript("account.js", function () { return !!window.TropAccount; }); })
+      .then(function () { window.TropAccount.open(view); }, function () { toast("Couldn't open your account. Check your connection and try again."); });
   }
 
   function signedIn() { try { return !!localStorage.getItem("tropverse.auth"); } catch (e) { return false; } }
@@ -644,7 +709,7 @@
   window.addEventListener("offline", offlineBadge);
 
   /* ---- backup and restore of everything TropVerse keeps in this browser ---- */
-  var SKIP_KEYS = /^(firebase|__|_grecaptcha|debug$|tropverse\.(sync|changed)$)|token|auth/i;
+  var SKIP_KEYS = /^(firebase|__|_grecaptcha|debug$|tropverse\.(sync|changed|profile)$)|token|auth/i;
   function exportAll() {
     var data = {};
     for (var i = 0; i < localStorage.length; i++) {
@@ -725,8 +790,8 @@
   /* ---- sync between devices (assets/cloud.js), only once you've signed in ---- */
   function loadCloud() {
     if (framed || !siteId || !base) return;
-    if (!signedIn() && !document.getElementById("syncCard")) return;
-    var sc = document.createElement("script"); sc.src = base + "assets/cloud.js"; document.head.appendChild(sc);
+    if (!signedIn()) return;
+    loadScript("cloud.js", function () { return !!window.TropCloud; }).catch(function () {});
   }
 
   function mount() {
@@ -735,12 +800,14 @@
     watchCharts();
     loadCloud();
     offlineBadge();
+    if (!framed) lateToast();
     if (framed) { root.classList.add("tv-framed"); return; }
 
     // A page without data-site gets no shared chrome.
     var isHub = !siteId;
     if (!isHub && opt("bar") !== "off" && !document.querySelector('[data-tropverse="bar"]')) {
       document.body.insertBefore(buildBar(), document.body.firstChild);
+      root.classList.add("tv-has-bar");
     }
     if (!isHub && opt("footer") !== "off" && !document.querySelector('[data-tropverse="footer"]')) {
       document.body.appendChild(buildFooter());
@@ -756,6 +823,9 @@
       document.body.insertBefore(skip, document.body.firstChild);
     }
   }
+
+  // a message that has to survive a reload ("Signed in")
+  function lateToast() { try { var m = sessionStorage.getItem("tropverse.toast"); if (m) { sessionStorage.removeItem("tropverse.toast"); toast(m); } } catch (e) {} }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount);
   else mount();
@@ -774,6 +844,10 @@
     markChanged: markChanged,
     freeze: freeze,
     isFrozen: function () { return frozen; },
+    signedIn: signedIn,
+    profile: getProfile,
+    avatar: avatar,
+    openAccount: openAccount,
     updateBar: updateBar,
     base: base,
     sendMenu: sendMenu,

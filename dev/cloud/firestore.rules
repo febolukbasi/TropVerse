@@ -40,6 +40,7 @@ service cloud.firestore {
         allow read: if signedIn() && onTrip();
         allow create: if signedIn() && onTrip() && request.resource.data.uid == me()
           && request.resource.data.text is string && request.resource.data.text.size() <= 1000;
+        allow delete: if signedIn() && (resource.data.uid == me() || get(/databases/$(database)/documents/trips/$(trip)).data.owner == me());
       }
     }
 

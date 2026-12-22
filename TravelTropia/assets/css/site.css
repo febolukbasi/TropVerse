@@ -24,7 +24,7 @@ h2{font-size:clamp(28px,3.4vw,40px)}
 .button.big{padding:14px 22px;font-size:16px}
 
 /* header & footer */
-.site-header{position:sticky;top:0;z-index:20;background:rgba(246,244,238,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.site-header{position:sticky;top:var(--tv-bar-h, 0px);z-index:20;background:rgba(246,244,238,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .site-header .wrap{display:flex;align-items:center;gap:28px;height:64px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--serif);font-weight:600;font-size:21px;letter-spacing:-.02em}
 .site-nav{display:flex;gap:22px;flex:1}

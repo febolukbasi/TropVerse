@@ -47,7 +47,7 @@ p { margin: 0; }
 .row.center { justify-content: center; }
 
 /* ---------- top bar ---------- */
-.topbar { position: sticky; top: 0; z-index: 30; display: flex; align-items: center; gap: 20px; padding: 12px clamp(16px, 4vw, 40px);
+.topbar { position: sticky; top: var(--tv-bar-h, 0px); z-index: 30; display: flex; align-items: center; gap: 20px; padding: 12px clamp(16px, 4vw, 40px);
   background: var(--bg); background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-family: var(--serif); font-size: 22px; font-weight: 600; letter-spacing: -.02em; }
 .logo { color: var(--accent); display: grid; }
@@ -149,7 +149,7 @@ input[type="text"]:focus, input[type="search"]:focus, select:focus { border-colo
 
 /* ---------- create ---------- */
 .create { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 28px; align-items: start; }
-.panel { padding: 20px; position: sticky; top: 84px; }
+.panel { padding: 20px; position: sticky; top: calc(84px + var(--tv-bar-h, 0px)); }
 .panel .field:last-of-type { margin-bottom: 20px; }
 .locks { display: flex; flex-wrap: wrap; gap: 6px; }
 .lock-chip { display: inline-flex; align-items: center; gap: 7px; padding: 3px 4px 3px 3px; border-radius: 999px; background: var(--accent-soft); font-size: 13px; max-width: 100%; }

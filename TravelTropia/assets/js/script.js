@@ -2063,7 +2063,7 @@ const userDoc=()=>{const o={};["profile","settings","visited","wishlist","trivia
 async function onCloudAuth(u){
   stopWatchers();
   if(!u){CL.authKnown=true;CL.uid=null;if(!ACCOUNT||ACCOUNT.cloud){ACCOUNT=null;render();}return;}
-  CL.uid=u.uid;ACCOUNT={id:u.uid,cloud:true,name:u.name||(u.email||"").split("@")[0],email:u.email,provider:"email",photo:""};
+  CL.uid=u.uid;ACCOUNT={id:u.uid,cloud:true,name:u.name||(window.TropVerse&&TropVerse.profile?TropVerse.profile().name:"")||(u.email||"").split("@")[0],email:u.email,provider:"email",photo:""};
   KEY="traveltropia.cloud."+u.uid;CL.tripHash={};CL.tripOwner={};CL.firstTrips=false;
   let data=null;try{data=await CL.api.loadUser(u.uid);}catch(e){console.warn(e);try{data=JSON.parse(LS.get(KEY));}catch(err){}}
   DB=Object.assign(DEFAULT_DB(),data||{});DB.trips=[];DB.meetups=[];

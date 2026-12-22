@@ -33,7 +33,7 @@ a{color:var(--primary)}
 
 /* Layout */
 .app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
-.side{position:sticky;top:0;height:100vh;padding:22px 16px;display:flex;flex-direction:column;gap:6px;background:var(--card);border-right:1px solid var(--line)}
+.side{position:sticky;top:var(--tv-bar-h, 0px);height:calc(100vh - var(--tv-bar-h, 0px));padding:22px 16px;display:flex;flex-direction:column;gap:6px;background:var(--card);border-right:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;padding:4px 8px 20px}
 .brand b{font-family:var(--fh);font-size:21px;font-weight:700;letter-spacing:-.02em}
 .brand b span{background:var(--earth-strong);-webkit-background-clip:text;background-clip:text;color:transparent}
