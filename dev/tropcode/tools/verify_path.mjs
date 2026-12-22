@@ -16,14 +16,14 @@ const browser = await pw.chromium.launch();
 const page = await browser.newPage();
 await page.route("http://tp.test/**", r => r.fulfill({ contentType: "text/html", body: "<!DOCTYPE html><body></body>" }));
 await page.goto("http://tp.test/");
-for (const f of ["acorn.min.js", "engine.js", "js-u1.js", "js-u2.js", "js-u3.js", "js-u4.js", "js-u5.js"]) await page.addScriptTag({ content: readFileSync(dir + f, "utf8") });
+for (const f of ["acorn.min.js", "engine.js", "js-u1.js", "js-u2.js", "js-u3.js", "js-u4.js", "js-u5.js", "guided.js"]) await page.addScriptTag({ content: readFileSync(dir + f, "utf8") });
 
 const failures = await page.evaluate(async ({ cases, only }) => {
   const P = window.TropPath, bad = [];
   const passes = async (item, code, checks) => { const r = await P.runChecks(item, code, checks); return { ok: r.length === checks.length && r.every(x => x.ok), why: r.filter(x => !x.ok).map(x => x.label + ": " + x.msg).join(" | ") }; };
   const runExample = item => new Promise(res => {
     const d = P.buildDoc({ html: item.html, css: item.css, js: item.ex }), f = document.createElement("iframe"), errs = [], logs = [];
-    f.setAttribute("sandbox", "allow-scripts allow-forms");
+    f.setAttribute("sandbox", "allow-scripts");
     const on = e => { if (e.source === f.contentWindow && e.data.tp === d.id && e.data.log != null) (e.data.err ? errs : logs).push(e.data.log); };
     addEventListener("message", on);
     f.srcdoc = d.doc; document.body.append(f);
@@ -63,6 +63,19 @@ const failures = await page.evaluate(async ({ cases, only }) => {
       }
     });
   }
+  // the two Page Lab projects: all three files together
+  for (const g of P.guided) if (!only || only === g.key) jobs.push(async () => {
+    const files = { html: g.html, css: g.css, js: g.start };
+    for (const [k, s] of g.steps.entries()) {
+      steps++;
+      const before = Object.assign({}, files);
+      Object.assign(files, s.files, { js: s.sol });
+      const item = f => ({ html: f.html, css: f.css });
+      const sol = await passes(item(files), files.js, g.steps.slice(0, k + 1).flatMap(x => x.checks));
+      if (!sol.ok) bad.push(`${g.key} step ${k + 1} solution fails: ${sol.why}`);
+      if ((await passes(item(before), before.js, s.checks)).ok) bad.push(`${g.key} step ${k + 1} passes before it is done`);
+    }
+  });
   for (const j of jobs) await j();
   if (!only) {
     // safety: the sandbox can't read the site's storage, and endless loops are stopped
@@ -72,6 +85,12 @@ const failures = await page.evaluate(async ({ cases, only }) => {
     if (!r.ok) bad.push("sandbox can reach the site: " + r.msg);
     r = await probe("localStorage.setItem('secret', '2');", "async t => t.is(t.store.secret, '2')");
     if (!r.ok || localStorage.getItem("secret") !== "1") bad.push("sandbox storage leaks into the site");
+    // a form still works with only allow-scripts: by button, by Enter and by requestSubmit
+    r = (await P.runChecks({ html: '<form><input><button>Go</button></form>' }, "let n = 0; document.querySelector('form').addEventListener('submit', e => { e.preventDefault(); n++; });", [["x", "async t => { t.click('button'); document.querySelector('form').requestSubmit(); t.is(t.get('n'), 2); }"]]))[0];
+    if (!r.ok) bad.push("forms: " + r.msg);
+    // loops typed into the HTML are stopped too
+    r = (await P.runChecks({ html: '<script>while(true){}<\/script>' }, "", [["x", "async t => t.ok(!t.errors.length, t.errors[0])"]]))[0];
+    if (r.ok || !/ran too long/.test(r.msg)) bad.push("html loop not stopped");
     for (const loop of ["while (true) {}", "for (;;);", "do ; while (1)", "let i=0; while(true) i++", "function f(){ while(true){ try { f2() } catch(e) {} } } function f2(){} f()", "(async () => { while (true) await 0; })()", "const f = n => n < 2 ? 1 : f(n - 1) + f(n - 2); f(60)"]) {
       const t0 = Date.now();
       r = await probe(loop, "async t => { await t.sleep(10); t.ok(!t.errors.length, t.errors[0]); }");

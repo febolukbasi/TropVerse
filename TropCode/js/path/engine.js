@@ -99,8 +99,13 @@ function sandboxRuntime(cfg) {
     const status = typeof m === "number" ? m : 200;
     return Promise.resolve(new Response(JSON.stringify(typeof m === "number" ? {} : m), { status, headers: { "Content-Type": "application/json" } }));
   };
-  // a form that isn't stopped would reload the preview; this runs after the learner's own listeners
-  addEventListener("submit", e => e.preventDefault());
+  // the sandbox blocks real form sending, so the runtime fires the submit event itself (nothing is ever sent)
+  HTMLFormElement.prototype.requestSubmit = HTMLFormElement.prototype.submit = function () { this.dispatchEvent(new SubmitEvent("submit", { bubbles: true, cancelable: true })); };
+  addEventListener("click", e => {
+    const b = e.target.closest && e.target.closest("button, input[type=submit]");
+    if (!b || !b.form || e.defaultPrevented || (b.type !== "submit")) return;
+    e.preventDefault(); if (b.form.noValidate || b.form.reportValidity()) b.form.requestSubmit();
+  });
 
   const eq = (a, b) => {
     if (Object.is(a, b) || a === b) return true;
@@ -148,10 +153,12 @@ let seq = 0;
 function buildDoc(o) {
   const id = "tp" + (++seq) + "-" + Math.random().toString(36).slice(2, 8);
   let js = "", syntax = null;
-  try { js = guard(o.js || ""); }
-  catch (e) { syntax = "SyntaxError: " + e.message.replace(/\s*\((\d+):(\d+)\)$/, " (line $1)"); }
+  const bad = e => "SyntaxError: " + e.message.replace(/\s*\((\d+):(\d+)\)$/, " (line $1)");
+  try { js = guard(o.js || ""); } catch (e) { syntax = bad(e); }
+  // scripts typed into the HTML get the same loop guard
+  const html = (o.html || "").replace(/(<script\b[^>]*>)([\s\S]*?)(<\/script>)/gi, (m, a, code, z) => { try { return a + guard(code) + z; } catch (e) { syntax = syntax || bad(e); return ""; } }) + (o.helper || "");
   const cfg = { id, check: !!o.check, mock: o.mock || null, store: o.store || {}, offset: 0, lines: (o.js || "").split("\n").length };
-  const head = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>${o.theme || ""}${o.css || ""}</style></head><body>${o.html || ""}\n`;
+  const head = `<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>${o.theme || ""}${o.css || ""}</style></head><body>${html}\n`;
   const rt = c => `<script>(${sandboxRuntime.toString()})(${JSON.stringify(c).replace(/</g, "\\u003c")})<\/script>`;
   // the runtime goes first so it catches errors from the very first line
   const build = () => head.replace("<head>", () => "<head>" + rt(cfg)) + "<script>";
@@ -167,7 +174,7 @@ function mountFrame(doc, frame, onMsg) {
   frame.srcdoc = doc.doc;
   return () => removeEventListener("message", listen);
 }
-const newFrame = () => { const f = document.createElement("iframe"); f.setAttribute("sandbox", "allow-scripts allow-forms"); return f; };
+const newFrame = () => { const f = document.createElement("iframe"); f.setAttribute("sandbox", "allow-scripts"); return f; };
 
 /* Run one check in its own hidden frame. */
 function runCheck(item, code, check) {
@@ -185,7 +192,7 @@ function runCheck(item, code, check) {
 }
 /* `code` replaces one of the page's files: the script by default, or html/css for those paths. */
 function parts(item, code) {
-  const p = { html: item.html || "", css: item.css || "", js: item.js || "" };
+  const p = { html: item.html || "", css: item.css || "", js: item.js || "", helper: item.helper || "" };
   p[item.file || "js"] = code;
   return p;
 }
@@ -368,6 +375,11 @@ function viewLesson(lang, app, u, i) {
   q("#tpSol").onclick = e => { q("#tpSolText").classList.remove("hidden"); e.target.remove(); };
 }
 
+const SCRIPT = /\s*<script>[\s\S]*<\/script>/;
+const markupOf = p => (p.html || "").replace(SCRIPT, "").trim() + "\n";
+const helperOf = p => ((p.html || "").match(SCRIPT) || [""])[0];
+const prettyCss = c => (c || "").replace(/\}\s*(?=\S)/g, "}\n").trim() + (c ? "\n" : "");
+const pid = (lang, u) => u.id || projId(lang, u);
 function projectStart(lang, u) {
   const p = u.project;
   if (p.from) { // carry on from the learner's own earlier project
@@ -378,54 +390,74 @@ function projectStart(lang, u) {
   }
   return p.start;
 }
-function download(lang, u, code) {
-  const p = u.project, f = p.file || "js";
-  const html = f === "html" ? code : p.html, css = f === "css" ? code : p.css || "", js = f === "js" ? code : p.js || "";
-  const theme = themeCss();
-  const page = `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${p.title}</title>\n<style>\n${theme}${css}\n</style>\n</head>\n<body>\n${html}\n<script>\n${escScript(js)}\n</scr` + `ipt>\n</body>\n</html>\n`;
+/* The learner's three files, falling back to the starting ones. */
+function filesOf(lang, u) {
+  const p = u.project, st = projState(pid(lang, u));
+  return { html: st.html ?? markupOf(p), css: st.css ?? prettyCss(p.css), js: st.code ?? projectStart(lang, u) };
+}
+const pageItem = (p, files) => ({ html: files.html, css: files.css, helper: helperOf(p) });
+
+function pageFile(title, files, helper) {
+  return `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>${esc(title)}</title>\n<style>\n${themeCss()}${files.css}</style>\n</head>\n<body>\n${files.html}${helper || ""}\n<script>\n${escScript(files.js)}\n</scr` + `ipt>\n</body>\n</html>\n`;
+}
+function download(title, files, helper) {
   const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([page], { type: "text/html" }));
-  a.download = p.title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".html";
+  a.href = URL.createObjectURL(new Blob([pageFile(title, files, helper)], { type: "text/html" }));
+  a.download = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") + ".html";
   document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
 
-function viewProject(lang, app, u, at) {
-  const p = u.project, id = projId(lang, u), st = projState(id), n = p.steps.length;
+const FILES = [["html", "HTML"], ["css", "CSS"], ["js", "JavaScript"]];
+/* A three-file editor. `files` is updated in place. */
+function tabbedEditor(box, files, first, onChange, run) {
+  let cur = first;
+  const ed = bindEditor(box, files[cur], v => { files[cur] = v; onChange(cur); }, run);
+  const tabs = Array.from(box.querySelectorAll("[data-file]"));
+  const show = f => { cur = f; ed.value = files[f]; ed.setAttribute("aria-label", f + " editor"); tabs.forEach(t => { const on = t.dataset.file === f; t.classList.toggle("on", on); t.setAttribute("aria-selected", on); }); };
+  tabs.forEach(t => t.onclick = () => show(t.dataset.file));
+  show(first);
+  return { show, refresh: () => show(cur) };
+}
+const tabsHtml = label => `<div class="seg tp-tabs" role="tablist" aria-label="File">${FILES.map(([f, n]) => `<button type="button" role="tab" data-file="${f}">${n}</button>`).join("")}</div>${editorHtml(label)}`;
+
+function viewProject(lang, app, u, at, back) {
+  const p = u.project, id = pid(lang, u), st = projState(id), n = p.steps.length;
+  back = back || { href: href(lang), label: "Path", tag: "Project " + u.n };
   const reached = st.done ? n - 1 : Math.min(st.step || 0, n - 1);
   const k = at == null ? reached : at, step = p.steps[k];
   const storeKey = "tropcode:store:" + id;
-  const unfinished = u.lessons.length - unitDone(lang, u);
-  const saveCode = code => { S().proj[id] = Object.assign({}, projState(id), { code }); A.save(); };
+  const unfinished = u.lessons.length ? u.lessons.length - unitDone(lang, u) : 0;
+  const files = filesOf(lang, u);
+  const saveFile = f => { S().proj[id] = Object.assign({}, projState(id), { [f === "js" ? "code" : f]: files[f] }); A.save(); };
+  const solFiles = Object.assign({ js: step.sol }, step.files);
   app.innerHTML = `<section class="band"><div class="wrap tp">
-    <div class="gtop"><a href="${href(lang)}" class="btn sm ghost">← Path</a><span class="status">Project ${u.n}</span></div>
+    <div class="gtop"><a href="${back.href}" class="btn sm ghost">← ${back.label}</a><span class="status">${back.tag}</span></div>
     <div class="sechead"><div><h2>${esc(p.title)}</h2><p>${esc(p.intro)}</p></div></div>
     ${unfinished ? `<p class="note">This project uses the lessons in unit ${u.n}. You have ${unfinished} left, so <a href="${href(lang)}">do those first</a> if a step feels hard.</p>` : ""}
     <div class="tp-steps">${p.steps.map((s, j) => `<button data-step="${j}" class="${j === k ? "on" : ""} ${st.done || j < reached ? "ok" : ""}" ${j > reached ? "disabled" : ""} aria-label="Step ${j + 1}">${st.done || j < reached ? "✓" : j + 1}</button>`).join("")}</div>
     <div class="tp-split">
       <div class="card" id="tpTask"><h3>Step ${k + 1} of ${n}: ${esc(step.title)}</h3>${step.task.map(t => `<p>${rich(t)}</p>`).join("")}
-        ${editorHtml("Your project code")}
+        ${tabsHtml("Your project code")}
         <div class="actions"><button class="btn pri" id="tpCheck">Check step ${k + 1}</button><button class="btn" id="tpRun">▶ Run</button><span class="sp"></span><button class="btn sm ghost" id="tpHint">Hint</button></div>
         <p class="note hidden" id="tpHintText">${rich(step.hint)}</p>
         <div id="tpRes" aria-live="polite"></div>
         <div class="reveal"><button class="btn sm ghost" id="tpSol">Stuck? Show the solution</button>
-          <div class="hidden" id="tpSolBox"><pre class="code">${A.hlCode(step.sol, "js")}</pre><button class="btn sm" id="tpUse">Put this in my editor</button></div></div>
+          <div class="hidden" id="tpSolBox">${FILES.filter(([f]) => solFiles[f] != null).map(([f, name]) => `<div class="previewlab">${name}</div><pre class="code">${A.hlCode(solFiles[f], f)}</pre>`).join("")}<button class="btn sm" id="tpUse">Put this in my editor</button></div></div>
         <p class="status">Your code is saved as you type and carries over to the next step. <button class="linklike" id="tpFresh">Start the project over</button></p>
       </div>
-      <div class="card tp-side"><div class="previewlab">Live preview</div><div class="preview tp-view" id="tpView"></div><div class="console hidden" id="tpOut"></div>
+      <div class="card tp-side"><div class="previewlab">Live preview</div><div class="preview tp-view${p.tall ? " tall" : ""}" id="tpView"></div><div class="console hidden" id="tpOut" aria-live="polite"></div>
         ${p.live ? `<p class="status">${esc(p.live)}</p>` : ""}
-        <div class="previewlab">The page (already written for you)</div><pre class="code">${A.hlCode(p.html.replace(/\s*<script>[\s\S]*<\/script>/, ""), "html")}</pre>
         ${st.done ? '<button class="btn" id="tpDl">⬇ Download as a web page</button>' : ""}</div>
     </div></div></section>`;
   const q = s => app.querySelector(s);
-  const item = p;
-  const run = () => live(item, ed.value, q("#tpView"), q("#tpOut"), storeKey);
+  const run = () => live(pageItem(p, files), files.js, q("#tpView"), q("#tpOut"), storeKey);
   let deb = 0;
   const check = async () => {
-    const btn = q("#tpCheck"); btn.disabled = true; S().runs++; saveCode(ed.value);
+    const btn = q("#tpCheck"); btn.disabled = true; S().runs++; A.save();
     q("#tpRes").innerHTML = '<p class="status"><span class="spin"></span>Checking…</p>';
     // earlier steps are checked too, so a new step can't quietly break an old one
     const checks = p.steps.slice(0, k + 1).flatMap(s => s.checks);
-    const res = await runChecks(item, ed.value, checks);
+    const res = await runChecks(pageItem(p, files), files.js, checks);
     if (!btn.isConnected) return;
     btn.disabled = false;
     const pass = res.length === checks.length && res.every(r => r.ok);
@@ -434,30 +466,102 @@ function viewProject(lang, app, u, at) {
     if (pass) {
       const cur = projState(id), last = k === n - 1;
       const fresh = !cur.done && k >= (cur.step || 0);
-      S().proj[id] = Object.assign({}, cur, { code: ed.value, step: Math.max(cur.step || 0, last ? k : k + 1) }, last ? { done: 1 } : {});
+      S().proj[id] = Object.assign({}, cur, { code: files.js, step: Math.max(cur.step || 0, last ? k : k + 1) }, last ? { done: 1 } : {});
       if (fresh) { reward(last ? 100 : 30, btn); if (last) A.confetti(180); }
       A.checkAch(); A.save();
-      extra = last ? `<div class="fb good"><b>You built it: ${esc(p.title)}!</b></div><div class="actions"><button class="btn pri" id="tpDl2">⬇ Download as a web page</button><a class="btn" href="${href(lang, nextUp(lang) ? nextUp(lang).page : "")}">Keep going →</a></div>`
+      const on = !u.lessons.length ? back.href : href(lang, nextUp(lang) ? nextUp(lang).page : "");
+      extra = last ? `<div class="fb good"><b>You built it: ${esc(p.title)}!</b></div><div class="actions"><button class="btn pri" id="tpDl2">⬇ Download as a web page</button><a class="btn" href="${on}">Keep going →</a></div>`
         : `<div class="fb good"><b>Step ${k + 1} works!${fresh ? " +30 XP" : ""}</b></div><div class="actions"><button class="btn pri" id="tpGo">Step ${k + 2} →</button></div>`;
     } else { A.beep("bad"); extra = '<div class="fb bad"><b>Not yet. Read the note next to ✗ and try again.</b></div>'; }
     q("#tpRes").innerHTML = resultsHtml(shown) + extra;
-    const go = q("#tpGo"); if (go) go.onclick = () => { viewProject(lang, app, u, k + 1); window.scrollTo(0, 0); };
-    const dl = q("#tpDl2"); if (dl) dl.onclick = () => download(lang, u, ed.value);
+    const go = q("#tpGo"); if (go) go.onclick = () => { viewProject(lang, app, u, k + 1, back); window.scrollTo(0, 0); };
+    const dl = q("#tpDl2"); if (dl) dl.onclick = () => download(p.title, files, helperOf(p));
     run();
   };
-  const ed = bindEditor(q("#tpTask"), st.code ?? projectStart(lang, u), v => { saveCode(v); clearTimeout(deb); deb = setTimeout(() => { try { guard(v); } catch (e) { return; } if (ed.isConnected) run(); }, 1200); }, check);
-  app.querySelectorAll("[data-step]").forEach(b => b.onclick = () => viewProject(lang, app, u, +b.dataset.step));
+  const changed = f => { saveFile(f); clearTimeout(deb); deb = setTimeout(() => { try { guard(files.js); } catch (e) { return; } if (q("#tpView").isConnected) run(); }, 1200); };
+  const ed = tabbedEditor(q("#tpTask"), files, step.tab || "js", changed, check);
+  app.querySelectorAll("[data-step]").forEach(b => b.onclick = () => viewProject(lang, app, u, +b.dataset.step, back));
   q("#tpCheck").onclick = check;
   q("#tpRun").onclick = () => { run(); if (innerWidth < 900) q("#tpView").scrollIntoView({ block: "center", behavior: "smooth" }); };
   q("#tpHint").onclick = () => q("#tpHintText").classList.toggle("hidden");
   q("#tpSol").onclick = e => { q("#tpSolBox").classList.remove("hidden"); e.target.remove(); };
-  q("#tpUse").onclick = () => { ed.value = step.sol; ed.oninput(); };
+  q("#tpUse").onclick = () => { for (const [f] of FILES) if (solFiles[f] != null) { files[f] = solFiles[f]; saveFile(f); } ed.refresh(); run(); };
   q("#tpFresh").onclick = () => A.modal('<h2>Start this project over?</h2><p>Your code for this project is replaced with the starting code. Your XP stays.</p><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn danger" id="tpYes">Start over</button></div>', m => {
-    m.querySelector("#tpYes").onclick = () => { S().proj[id] = Object.assign({}, projState(id), { code: projectStart(lang, u) }); try { localStorage.removeItem(storeKey); } catch (e) {} A.save(); A.closeModal(); viewProject(lang, app, u, 0); };
+    m.querySelector("#tpYes").onclick = () => { const cur = Object.assign({}, projState(id)); delete cur.html; delete cur.css; delete cur.code; S().proj[id] = cur; try { localStorage.removeItem(storeKey); } catch (e) {} A.save(); A.closeModal(); viewProject(lang, app, u, 0, back); };
   });
-  const dl = q("#tpDl"); if (dl) dl.onclick = () => download(lang, u, ed.value);
+  const dl = q("#tpDl"); if (dl) dl.onclick = () => download(p.title, files, helperOf(p));
   run();
 }
+
+/* ---------- Page Lab ---------- */
+const BLANK = {
+  html: '<h1>My page</h1>\n<p>Edit the three files and watch me change.</p>\n<button id="hello">Say hello</button>\n<p id="out"></p>\n',
+  css: "h1 { color: var(--accent); }\n",
+  js: 'document.querySelector("#hello").addEventListener("click", () => {\n  document.querySelector("#out").textContent = "Hello!";\n  console.log("clicked");\n});\n',
+};
+const HEALTH = [
+  ["The scripts run without errors", async t => { await t.sleep(100); t.ok(!t.errors.length, t.errors[0]); }],
+  ["The page has a heading", async t => t.ok(t.$("h1, h2"), "Add a heading such as <h1>.")],
+  ["Every button has a name", async t => t.ok(t.$$("button").every(b => b.textContent.trim() || b.getAttribute("aria-label")), "Give each button some text or an aria-label.")],
+  ["Every input has a label", async t => t.ok(t.$$("input:not([type=hidden]):not([type=submit]):not([type=button]), select, textarea").every(i => i.labels.length || i.getAttribute("aria-label")), "Add a <label> or an aria-label to each input.")],
+  ["Every picture has a description", async t => t.ok(t.$$("img").every(i => i.hasAttribute("alt")), "Add alt text to each <img>.")],
+];
+/* the five guided projects: two small ones of their own, and three that are also path projects */
+function guided(lang) {
+  const unit = n => units(lang).find(u => u.n === n);
+  const own = (P.guided || []).map(g => ({ key: g.key, id: `${lang}-${g.key}`, lessons: [], project: g }));
+  return [...own, ...[["todo", 3], ["quiz", 1], ["weather", 4]].map(([key, n]) => ({ key, id: projId(lang, unit(n)), n, lessons: [], project: unit(n).project }))];
+}
+P.guidedList = guided;
+
+function viewLabHome(lang, app) {
+  app.innerHTML = `<section class="band"><div class="wrap tp">
+    <div class="sechead"><div><h2>Page Lab</h2><p>Write HTML, CSS and JavaScript and see your page live, with a console and automatic checks. Your code runs in a sealed frame.</p></div></div>
+    <a class="card tp-proj" href="#pagelab/free"><b>Blank page →</b><span>Build anything you like, then download it.</span></a>
+    <h3>Guided projects</h3>
+    <div class="grid">${guided(lang).map(g => { const st = projState(g.id), n = g.project.steps.length; return `<a class="tile" href="#pagelab/${g.key}"><h3>${esc(g.project.title)}</h3><p>${esc(g.project.blurb)}</p><div class="meta"><span>${st.done ? "Built ✓" : st.step ? `Step ${st.step + 1} of ${n}` : n + " steps"}</span></div><div class="pbar"><i style="width:${(st.done ? n : st.step || 0) / n * 100}%"></i></div></a>`; }).join("")}</div>
+  </div></section>`;
+}
+function viewFree(lang, app) {
+  const pages = S().pages, id = lang + "-free";
+  const files = Object.assign({}, BLANK, pages[id]);
+  app.innerHTML = `<section class="band"><div class="wrap tp">
+    <div class="gtop"><a href="#pagelab" class="btn sm ghost">← Page Lab</a></div>
+    <div class="tp-split">
+      <div class="card" id="tpTask"><h3>Blank page</h3>${tabsHtml("Your code")}
+        <div class="actions"><button class="btn pri" id="tpRun">▶ Run</button><button class="btn" id="tpCheck">Check my page</button><span class="sp"></span><button class="btn sm ghost" id="tpDl">⬇ Download</button></div>
+        <div id="tpRes" aria-live="polite"></div>
+        <p class="status">Saved as you type. Ctrl/⌘ + Enter runs. <button class="linklike" id="tpFresh">Start over</button></p></div>
+      <div class="card tp-side"><div class="previewlab">Live preview</div><div class="preview tp-view" id="tpView"></div><div class="previewlab">Console</div><div class="console hidden" id="tpOut" aria-live="polite"></div></div>
+    </div></div></section>`;
+  const q = s => app.querySelector(s);
+  const item = () => ({ html: files.html, css: files.css });
+  const run = () => live(item(), files.js, q("#tpView"), q("#tpOut"), "tropcode:store:" + id);
+  let deb = 0;
+  const ed = tabbedEditor(q("#tpTask"), files, "html", () => { pages[id] = Object.assign({}, files); A.save(); clearTimeout(deb); deb = setTimeout(() => { try { guard(files.js); } catch (e) { return; } if (q("#tpView").isConnected) run(); }, 900); }, run);
+  q("#tpRun").onclick = () => { S().runs++; A.checkAch(); A.save(); run(); if (innerWidth < 900) q("#tpView").scrollIntoView({ block: "center", behavior: "smooth" }); };
+  q("#tpCheck").onclick = async () => {
+    const btn = q("#tpCheck"); btn.disabled = true; q("#tpRes").innerHTML = '<p class="status"><span class="spin"></span>Checking…</p>';
+    const res = await runChecks(item(), files.js, HEALTH);
+    if (!btn.isConnected) return;
+    btn.disabled = false;
+    const pass = res.length === HEALTH.length && res.every(r => r.ok);
+    q("#tpRes").innerHTML = resultsHtml(res) + `<div class="fb ${pass ? "good" : "bad"}"><b>${pass ? "Your page is in good shape!" : "A few things to fix."}</b></div>`;
+    A.beep(pass ? "good" : "bad"); if (pass) { pages.healthy = 1; A.checkAch(); A.save(); }
+  };
+  q("#tpDl").onclick = () => download("My page", files);
+  q("#tpFresh").onclick = () => A.modal('<h2>Start over?</h2><p>This replaces your blank-page code with the example.</p><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn danger" id="tpYes">Start over</button></div>', m => {
+    m.querySelector("#tpYes").onclick = () => { delete pages[id]; try { localStorage.removeItem("tropcode:store:" + id); } catch (e) {} A.save(); A.closeModal(); viewFree(lang, app); };
+  });
+  run();
+}
+P.lab = (api, lang, sub, app) => {
+  A = api; P.stop();
+  if (sub === "free") return viewFree(lang, app);
+  const g = sub && guided(lang).find(x => x.key === sub);
+  if (g) return viewProject(lang, app, g, null, { href: "#pagelab", label: "Page Lab", tag: "Guided project" });
+  viewLabHome(lang, app);
+};
 
 P.view = (api, lang, page, app) => {
   A = api; P.stop();

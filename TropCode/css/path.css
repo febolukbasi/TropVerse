@@ -41,3 +41,7 @@ iframe.tp-hidden { position: fixed; left: -2000px; top: 0; width: 360px; height:
 @media (pointer: fine) and (min-width: 861px) { .tp-keys { display: none; } }
 @media (max-width: 900px) { .tp-split { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 860px) { .tp-ed { font-size: 16px; } .tp-unit ol { grid-template-columns: minmax(0, 1fr); } }
+.tp-tabs { margin-bottom: 8px; }
+.tp > a.tp-proj { margin-bottom: 18px; }
+.tp .grid h3 { margin-bottom: 0; }
+.tp-view.tall iframe { height: 540px; }

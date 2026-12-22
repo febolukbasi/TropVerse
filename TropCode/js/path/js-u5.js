@@ -105,7 +105,7 @@ lessons: [
     ["Starting again resets the score", async t => { const g = t.fn("createGame")(); g.start(); g.hit(); g.end(); g.start(); t.is([g.mode, g.score], ["playing", 0], "[mode, score]"); }]] },
 ],
 project: {
-  title: "Catch game", blurb: "Build a playable arcade game with lives and a high score.",
+  title: "Catch game", tall: true, blurb: "Build a playable arcade game with lives and a high score.",
   intro: "Things fall from the sky and you catch them. You write the rules, the drawing, the controls and the high score, and you can play it on your phone.",
   html: `<p id="info">Press Start</p>
 <canvas id="game" width="300" height="400"></canvas>

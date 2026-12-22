@@ -104,10 +104,10 @@ function hlHTML(code) {
 }
 
 /* ---------- state ---------- */
-const fresh = () => ({ v: 2, handle: "", color: 0, xp: 0, s: {}, r: {}, reveals: 0, bestCombo: 0, runs: 0, lbest: {}, lplays: {}, mbest: {}, mplays: 0, read: {}, daily: {}, streak: 0, lastDaily: "", ach: {}, friends: [], out: [], ans: {}, week: { k: "", xp: 0 }, pref: 0, lang: "py", sound: 1, created: Date.now(), updated: 0, path: {}, proj: {} });
+const fresh = () => ({ v: 2, handle: "", color: 0, xp: 0, s: {}, r: {}, reveals: 0, bestCombo: 0, runs: 0, lbest: {}, lplays: {}, mbest: {}, mplays: 0, read: {}, daily: {}, streak: 0, lastDaily: "", ach: {}, friends: [], out: [], ans: {}, week: { k: "", xp: 0 }, pref: 0, lang: "py", sound: 1, created: Date.now(), updated: 0, path: {}, proj: {}, pages: {} });
 function sanitize(raw) {
   const r = Object.assign(fresh(), raw && typeof raw === "object" ? raw : {});
-  for (const k of ["s", "r", "daily", "ach", "ans", "read", "mbest", "path", "proj"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
+  for (const k of ["s", "r", "daily", "ach", "ans", "read", "mbest", "path", "proj", "pages"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
   if (typeof r.lbest === "number") r.lbest = { py: r.lbest };
   if (typeof r.lplays === "number") r.lplays = { py: r.lplays };
   for (const k of ["lbest", "lplays"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
@@ -320,6 +320,8 @@ function parseHash() {
   const h = (location.hash || "#home").slice(1);
   const p = h.match(/^(js)-path(?:\/([a-z0-9]+))?$/);
   if (p) return { lang: p[1], game: "path", sub: p[2] || "" };
+  const pl = h.match(/^pagelab(?:\/([a-z]+))?$/);
+  if (pl) return { page: "pagelab", sub: pl[1] || "" };
   const d = h.match(/^(js)-practice\/([a-z0-9]+)$/);
   if (d) return { lang: d[1], game: "practice", sub: d[2] };
   const m = h.match(/^(py|js|java|cs|cpp|html|css)(?:-(oracle|bugs|blanks|order|match|lightning|lab|learn))?$/);
@@ -347,6 +349,7 @@ function route() {
     else if (g === "practice") viewPractice(r.lang, r.sub, 0);
   } else {
     ctx = { daily: false };
+    if (r.page === "pagelab") viewPathPage("js", r.sub, true); else
     ({ daily: viewDaily, friends: viewFriends, badges: viewBadges, profile: viewProfile, help: viewHelp }[r.page] || viewHome)();
   }
   window.scrollTo(0, 0);
@@ -1038,13 +1041,13 @@ function loadPath(lang) {
   return pathLoads[lang] || (pathLoads[lang] = Promise.all([
     addAsset("link", { rel: "stylesheet", href: "css/path.css" }),
     window.acorn ? null : script("acorn.min"), window.TropPath && window.TropPath.view ? null : script("engine"),
-  ]).then(() => Promise.all(PATHS[lang].map(script))).catch(e => { delete pathLoads[lang]; if (window.TropPath) delete window.TropPath.paths[lang]; throw e; }));
+  ]).then(() => Promise.all(PATHS[lang].concat("guided").map(script))).catch(e => { delete pathLoads[lang]; if (window.TropPath) delete window.TropPath.paths[lang]; throw e; }));
 }
 const pathApi = { LANGS, esc, hlCode, editorKeys, addXP, beep, confetti, checkAch, save, modal: (h, b) => modal(h, b), closeModal: () => closeModal(), state: () => S };
-function viewPathPage(lang, page) {
+function viewPathPage(lang, page, lab) {
   const here = location.hash;
   if (!(window.TropPath && window.TropPath.paths && window.TropPath.paths[lang] && window.TropPath.paths[lang].length === PATHS[lang].length)) app.innerHTML = '<div class="wrap band"><p class="status"><span class="spin"></span> Loading the path…</p></div>';
-  loadPath(lang).then(() => { if (location.hash === here) { window.TropPath.view(pathApi, lang, page, app); window.scrollTo(0, 0); } })
+  loadPath(lang).then(() => { if (location.hash === here) { window.TropPath[lab ? "lab" : "view"](pathApi, lang, page, app); window.scrollTo(0, 0); } })
     .catch(() => { if (location.hash === here) app.innerHTML = '<div class="wrap band"><p class="note">The learning path couldn\'t load. Check your connection and <button class="btn sm" onclick="location.reload()">try again</button></p></div>'; });
 }
 
