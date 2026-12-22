@@ -187,7 +187,6 @@ P.view = (api, lang, page, app) => {
   if (u && m[1] && u.lessons[m[2] - 1]) return lessonPage(lang, app, u, m[2] - 1);
   if (u && m[3] && u.project) return projectPage(lang, app, u);
   view(api, lang, page, app);
-  if (!P.counts(lang).projects) { const sub = app.querySelector(".sechead p"); if (sub) sub.textContent = sub.textContent.replace(" and 0 real projects", "").replace(" and 0/0 projects done", " done").replace("lessons done done", "lessons done"); }
   // the earlier three-chapter map and its finals stay reachable
   const note = app.querySelector(".wrap.tp > p.status");
   if (note) note.insertAdjacentHTML("beforeend", ` Your earlier chapter finals are on the <a href="#${lang}-map">chapter map</a>.`);

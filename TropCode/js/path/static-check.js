@@ -4,7 +4,7 @@
    A pattern is ordinary code with wildcards:
      @x   any name (the same @x must be the same name everywhere in one check)
      _    any piece of an expression (balanced brackets, no ; { } )
-     ...  anything at all, including whole statements (balanced brackets) */
+     ...  anything at all, including whole statements; it may stop inside a nested block */
 (function (root) {
 "use strict";
 const P = root.TropPath = root.TropPath || {};
@@ -36,7 +36,7 @@ function match(pattern, code) {
       const loose = want === "...";
       let depth = 0;
       for (let k = j; k <= c.length; k++) {
-        if (depth === 0 && (loose || k > j)) { const r = go(i + 1, k, vars); if (r) return r; }
+        if (loose || (depth === 0 && k > j)) { const r = go(i + 1, k, vars); if (r) return r; }
         if (k === c.length) break;
         const v = c[k];
         if (OPEN[v]) depth++;

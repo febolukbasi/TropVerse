@@ -11,7 +11,7 @@ const dir = "TropCode/js/path/";
 const ctx = vm.createContext({ console });
 ctx.window = ctx.globalThis = ctx;
 ctx.TropPath = { paths: {}, unit(lang, u) { (this.paths[lang] = this.paths[lang] || []).push(u); }, view() {}, stop() {} };
-for (const f of ["static-check.js", ...readdirSync(dir).filter(f => /^java-u\d+\.js$/.test(f)).sort()]) vm.runInContext(readFileSync(dir + f, "utf8"), ctx);
+for (const f of ["static-check.js", ...readdirSync(dir).filter(f => /^java-(u\d+|p)\.js$/.test(f)).sort((a, b) => (a === "java-p.js") - (b === "java-p.js") || a.localeCompare(b))]) vm.runInContext(readFileSync(dir + f, "utf8"), ctx);
 vm.runInContext(readFileSync(dir + "static.js", "utf8"), ctx);
 const P = ctx.TropPath, check = P.staticCheck, bad = [], out = {};
 
