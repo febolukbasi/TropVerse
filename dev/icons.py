@@ -43,9 +43,8 @@ GLYPHS = {
     # typing: a keyboard
     "troptype": f'<rect x="2.5" y="6" width="19" height="12" rx="2"/><path d="M7.5 14.5h9"/><circle cx="6.5" cy="10" r="1" {F}/><circle cx="10" cy="10" r="1" {F}/><circle cx="13.5" cy="10" r="1" {F}/><circle cx="17" cy="10" r="1" {F}/>',
     # GeoGuessr: a map pin
-    "tropgeo": '<path d="M12 21.5s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9.5" r="2.6"/>',
-    # chess: a knight
-    "tropchess": '<path d="M7 20h11"/><path d="M8 20c0-3 1.6-4.6 3.5-6.2-1.5.1-3.3.9-4.4 1.6L5.6 13.6C7 10 9 6.5 11 5l.6-2 2 2.3c2.6 1.1 4.2 4.1 4.2 7.2V20"/><circle cx="12.3" cy="8.4" r=".9" fill="currentColor" stroke="none"/>',
+    # a play drawn on a strategy board: x, o and an arrow
+    "tropmeta": '<path d="M4 4l5 5"/><path d="M9 4L4 9"/><circle cx="17.5" cy="17.5" r="3"/><path d="M6.5 14v2.5a3 3 0 0 0 3 3H11"/><path d="M13.5 6.5H19"/><path d="M16.5 3.5l3 3-3 3"/>',
     # notes: a sticky note
     "tropnotes": '<path d="M5 3.5h14A1.5 1.5 0 0 1 20.5 5v10l-5.5 5.5H5A1.5 1.5 0 0 1 3.5 19V5A1.5 1.5 0 0 1 5 3.5z"/><path d="M20.5 15H16.5a1.5 1.5 0 0 0-1.5 1.5v4"/><path d="M7.5 8.5h9"/><path d="M7.5 12.5h6"/>',
     # groceries: a shopping cart

@@ -1,4 +1,4 @@
-/* TropChess — Get better at chess. Data stays in this browser (localStorage "tropchess.v1"). */
+/* TropMeta: the Chess guide. This was the tool TropChess first, so its data is still in localStorage "tropchess.v1". */
 (() => {
   "use strict";
   const TV = window.TropVerse;
@@ -48,7 +48,7 @@
     const k = e.target.dataset.learn;
     if (!k) return;
     state.learned[k] = e.target.checked; save(); renderToc();
-    if (e.target.checked) TV.log("tropchess", "Learned", document.getElementById(k).dataset.title.replace(/^\d+\.\s*/, ""));
+    if (e.target.checked) TV.log("tropmeta", "Learned", document.getElementById(k).dataset.title.replace(/^\d+\.\s*/, ""));
   });
 
   /* rated puzzles (Lichess, CC0): [id, fen, uci moves (first = opponent), rating, themes] */
@@ -106,7 +106,7 @@
     save(); puzStats();
     const th = cur[4].map((t) => THEME[t]).filter(Boolean).slice(0, 3).join(" · ");
     $("pMsg").innerHTML = (ok ? `<b style="color:var(--tv-ok)">✓ Solved!</b>` : `<b>Puzzle over.</b>`) + (th ? ` <span class="tv-small">Theme: ${esc(th)}</span>` : "") + ` <span class="tv-small">· <a href="https://lichess.org/training/${cur[0]}" target="_blank" rel="noopener">open on Lichess</a></span>`;
-    if (ok) TV.log("tropchess", "Solved a puzzle", `${cur[3]} rated`);
+    if (ok) TV.log("tropmeta", "Solved a puzzle", `${cur[3]} rated`);
   }
   $("pBoard").addEventListener("click", (e) => {
     const sqEl = e.target.closest("[data-sq]"); if (!sqEl || pDone || pBusy) return;
@@ -164,7 +164,7 @@
         clearInterval(start.iv);
         const s = run.score, prev = state.best[state.mode] || 0;
         if (s > prev) { state.best[state.mode] = s; save(); }
-        TV.log("tropchess", state.mode === "find" ? "Square drill" : "Colour drill", `${s} in 30s`);
+        TV.log("tropmeta", state.mode === "find" ? "Square drill" : "Colour drill", `${s} in 30s`);
         $("dTarget").textContent = `${s}`;
         $("dAnswer").innerHTML = `<p style="margin:0">${s} right, ${run.miss} wrong${s > prev ? " · 🏆 new best!" : ""}. ${state.mode === "find" ? "Strong players get 25+." : "Tip: a1 is dark; if file number + rank is even, the square is dark."}</p>`;
         run = null; stats();

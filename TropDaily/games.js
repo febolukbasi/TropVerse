@@ -19,7 +19,7 @@ window.TD_GAMES = (() => {
   const heat = (d) => { const t = Math.max(0, 1 - d / 12000); return `hsl(${Math.round(52 - 50 * t)} ${Math.round(70 + 18 * t)}% ${Math.round(74 - 24 * t)}%)`; };
   const targets = (day) => deal(C.filter((c) => c.s > 2000), 1, day, "warmer")[0].c;
   G.push({
-    id: "warmer", name: "Warmer", group: "World", blurb: "Find the hidden country", more: ["tropgeo", "Learn countries in TropGeo"],
+    id: "warmer", name: "Warmer", group: "World", blurb: "Find the hidden country", more: ["tropgeo", "Learn countries in TropMeta"],
     icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3.8 6 3.8 9s-.8 6-3.8 9c-3-3-3.8-6-3.8-9S9 6 12 3z"/>',
     how: "Guess any country. You see how far away the hidden one is and in which direction, measured from middle to middle. The redder it gets, the closer you are. Six guesses.",
     make: (day) => ({ t: targets(day) }),
@@ -46,7 +46,7 @@ window.TD_GAMES = (() => {
   });
 
   G.push({
-    id: "road", name: "Roadside", group: "World", blurb: "Which country is this road in?", more: ["tropgeo", "More road clues in TropGeo"],
+    id: "road", name: "Roadside", group: "World", blurb: "Which country is this road in?", more: ["tropgeo", "More road clues in TropMeta"],
     icon: '<path d="M8 3L4 21"/><path d="M16 3l4 18"/><path d="M12 4v3"/><path d="M12 10.5v3"/><path d="M12 17v3"/>',
     how: "You're standing by a road somewhere. Name the country from as few clues as you can. A wrong guess gives you the next clue.",
     make(day) {
@@ -81,7 +81,7 @@ window.TD_GAMES = (() => {
   }
   const shaped = C.filter((c) => c.s > 9000 && (GEO.shapes[c.c] || []).length && GEO.shapes[c.c][0].length > 50);
   G.push({
-    id: "outline", name: "Outline", group: "World", blurb: "Name the country by its shape", more: ["tropgeo", "Learn countries in TropGeo"],
+    id: "outline", name: "Outline", group: "World", blurb: "Name the country by its shape", more: ["tropgeo", "Learn countries in TropMeta"],
     icon: '<path d="M6 4l5 1.5L15 3l4 4-1.5 5L20 16l-5 4.5-4-2-5 1.5L4 14l2-4z"/>',
     how: "One country, cut out of the map with north at the top. Four tries, and a hint after each wrong one.",
     make: (day) => ({ t: deal(shaped, 1, day, "outline").map((c) => (c.c === targets(day) ? shaped[(shaped.indexOf(c) + 7) % shaped.length] : c))[0].c }),

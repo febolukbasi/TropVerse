@@ -1,13 +1,13 @@
 # TropVerse
 
-Thirty-four free tools in one website and one GitHub repo. Every tool shares one look
+Thirty-three free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Category | Tools |
 |---|---|
 | Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
-| Skills | TropGeo (GeoGuessr guide), TropChess (chess guide), TropType, TropMusic |
+| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic |
 | Organise | TropNotes, TropShop |
 | Money | TropTally, TropSplit, TropSave, TropBudget |
 | Health | TropGym (programs, food plans and a workout log) |
