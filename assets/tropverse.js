@@ -532,12 +532,12 @@
   function frameArt(id) {
     return FRAMES[id] ? '<svg class="tv-frame" viewBox="0 0 100 100" fill="none" aria-hidden="true"><g transform="translate(50 50)">' + FRAMES[id] + "</g></svg>" : "";
   }
-  var ICON_GRID =
-    '<svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor"><rect x="2" y="2" width="5" height="5" rx="1.4"/><rect x="9" y="2" width="5" height="5" rx="1.4"/><rect x="2" y="9" width="5" height="5" rx="1.4"/><rect x="9" y="9" width="5" height="5" rx="1.4"/></svg>';
   var ICON_SUN =
     '<svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
   var ICON_MOON =
     '<svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>';
+
+  var ICON_SEARCH = '<svg class="tv-find__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>';
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -576,8 +576,12 @@
     bar.innerHTML =
       '<div class="tv-bar__inner">' +
       '<div class="tv-bar__side">' +
-      '<button class="tv-bar__btn" type="button" data-tv="switch" aria-haspopup="true" aria-expanded="false" aria-controls="tv-switcher" aria-label="All tools" title="All tools (Ctrl K)">' +
-      ICON_GRID + '<span class="tv-bar__label">Tools</span></button>' +
+      '<div class="tv-find">' +
+      '<button class="tv-bar__btn tv-find__open" type="button" data-tv="switch" aria-haspopup="true" aria-expanded="false" aria-controls="tv-switcher" aria-label="Search all tools or add something">' +
+      ICON_SEARCH + '<span class="tv-find__label">Search</span></button>' +
+      '<div class="tv-find__box">' + ICON_SEARCH +
+      '<input class="tv-switcher__search" type="search" placeholder="Search or add…" title="Search all tools, or type anything: 2 eggs, €12 lunch… (Ctrl K)" aria-label="Search sites or add something" aria-controls="tv-switcher" autocomplete="off">' +
+      '<button class="tv-find__close" type="button" aria-label="Close search">✕</button></div></div>' +
       (mine && mine.id !== "trophub" ? '<a class="tv-bar__site" href="' + siteUrl(mine) + '">' + esc(mine.name) + "</a>" : "") +
       "</div>" +
       '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' + logoMark(getSkin().logo) + '<span class="tv-bar__word">TropVerse</span></a>' +
@@ -587,7 +591,6 @@
       '<button class="tv-bar__me" type="button" data-tv="account" aria-haspopup="dialog"></button>' +
       "</div>" +
       '<div class="tv-switcher" id="tv-switcher" role="dialog" aria-label="All TropVerse sites" hidden>' +
-      '<input class="tv-switcher__search" type="search" placeholder="Search, or type anything: 2 eggs, €12 lunch…" aria-label="Search sites or add something" autocomplete="off">' +
       '<div class="tv-do" hidden></div>' +
       '<nav class="tv-switcher__grid">' + items + '<p class="tv-switcher__none" hidden>No site matches.</p></nav>' +
       '<div class="tv-switcher__stuff" hidden></div>' +
@@ -617,16 +620,25 @@
       }).join("") : "";
       none.hidden = shown > 0 || found.length > 0 || q.length > 2;
     }
+    var findBox = bar.querySelector(".tv-find");
     function open(v) {
+      var was = !sw.hidden;
       sw.hidden = !v;
+      bar.classList.toggle("is-searching", v);
       btn.setAttribute("aria-expanded", v ? "true" : "false");
       if (v) {
-        search.value = "";
-        filter();
+        if (!was) filter();
         search.focus();
+      } else {
+        search.value = "";
+        search.blur();
       }
     }
-    search.addEventListener("input", filter);
+    function show() { if (sw.hidden) open(true); }
+    search.addEventListener("focus", show);
+    search.addEventListener("click", show);
+    search.addEventListener("input", function () { if (document.activeElement === search) show(); filter(); });
+    bar.querySelector(".tv-find__close").addEventListener("click", function (e) { e.stopPropagation(); open(false); });
     // "2 eggs", "€12 lunch", "buy milk": quick add from any page (assets/connect.js, loaded when first needed)
     var doBox = bar.querySelector(".tv-do"), quick = null;
     function loadQuick() {
@@ -637,7 +649,7 @@
     }
     search.addEventListener("focus", loadQuick);
     function visibleLinks() { return Array.prototype.filter.call(links, function (l) { return !l.hidden; }); }
-    sw.addEventListener("keydown", function (e) {
+    function arrows(e) {
       if (e.key !== "ArrowDown" && e.key !== "ArrowUp") return;
       var vis = visibleLinks(); if (!vis.length) return;
       e.preventDefault();
@@ -647,7 +659,9 @@
       var j = e.key === "ArrowDown" ? i + cols : i - cols;
       if (j < 0) { search.focus(); return; }
       vis[Math.min(vis.length - 1, j)].focus();
-    });
+    }
+    sw.addEventListener("keydown", arrows);
+    search.addEventListener("keydown", arrows);
     search.addEventListener("keydown", function (e) {
       if (e.key === "Enter") {
         if (e.defaultPrevented || (quick && quick.run && quick.run())) return;
@@ -666,10 +680,11 @@
       open(sw.hidden);
     });
     document.addEventListener("click", function (e) {
-      if (!sw.hidden && !sw.contains(e.target)) open(false);
+      if (!sw.hidden && !sw.contains(e.target) && !findBox.contains(e.target)) open(false);
     });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && !sw.hidden) {
+        e.preventDefault();
         open(false);
         btn.focus();
       }

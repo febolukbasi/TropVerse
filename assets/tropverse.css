@@ -1299,17 +1299,26 @@
   background: var(--tv-surface);
   box-shadow: var(--tv-shadow-lg);
 }
+/* the search field in the header (on phones a button that opens it over the bar) */
+.tv-find { flex: 0 1000 300px; min-width: 90px; }
+.tv-bar .tv-find__open { display: none; }
+.tv-find__box { position: relative; display: flex; align-items: center; }
+.tv-find__box > .tv-find__icon { position: absolute; left: 11px; color: var(--tv-text-3); pointer-events: none; }
+.tv-bar .tv-find__close { display: none; }
 .tv-bar .tv-switcher__search {
   display: block;
   width: 100%;
-  height: 42px;
-  margin: 0 0 6px;
-  padding: 0 14px;
+  min-width: 0;
+  height: 36px;
+  min-height: 0;
+  margin: 0;
+  padding: 0 10px 0 34px;
   border: 1px solid var(--tv-line-strong);
-  border-radius: 12px;
+  border-radius: 10px;
   background: var(--tv-raised);
   color: var(--tv-text);
-  font: 500 15px var(--tv-font);
+  font: 500 14px var(--tv-font);
+  text-overflow: ellipsis;
   outline: none;
 }
 .tv-bar .tv-switcher__search:focus {
@@ -1397,10 +1406,22 @@
   .tv-bar .tv-switcher__grid {
     grid-template-columns: 1fr;
   }
-  .tv-bar .tv-bar__label {
-    display: none;
-  }
 }
+
+@media (max-width: 720px) {
+  .tv-find { flex: none; min-width: 0; }
+  .tv-bar .tv-find__open { display: inline-flex; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); }
+  .tv-bar .tv-find__open ~ .tv-find__box { display: none; }
+  .tv-bar__side:has(.tv-bar__site) .tv-find__label { display: none; }
+  .tv-bar.is-searching .tv-bar__inner { position: relative; }
+  .tv-bar.is-searching .tv-find__open ~ .tv-find__box { display: flex; position: absolute; z-index: 2; top: 11px; left: 10px; right: 10px; background: var(--tv-bg); border-radius: 12px; }
+  .tv-bar.is-searching .tv-switcher__search { height: 42px; padding-right: 42px; border-radius: 12px; font-size: 16px; }
+  .tv-bar.is-searching .tv-find__close { display: block; position: absolute; right: 2px; width: 38px; height: 38px; padding: 0; border: 0; background: transparent; color: var(--tv-text-2); font-size: 15px; cursor: pointer; }
+  .tv-bar.is-searching .tv-bar__side:first-child ~ :not(.tv-switcher) { visibility: hidden; }
+  .tv-bar .tv-switcher__search::-webkit-search-cancel-button { display: none; }
+}
+
+@media (min-width: 721px) { .tv-bar .tv-bar__site { flex-shrink: 0; } }
 
 /* Old TropHub footer (still supported) */
 .tv-footer {
