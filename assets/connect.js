@@ -223,6 +223,7 @@
     var m = t.match(MONEY), verb = /^(?:i\s+)?(?:just\s+)?(spent|paid|earned|saved|save|put aside|set aside|split|salary|got paid)\b/i, amount, c = "", rest;
     if (m) { amount = toNum(m[2] || m[3]); c = SIGN[(m[1] || m[4]).toLowerCase()]; rest = t.replace(m[0], " "); }
     else if (verb.test(t) && (m = t.match(new RegExp("(?:^|\\s)(" + NUM + ")(?=\\s|$)")))) { amount = toNum(m[1]); rest = t.replace(m[0], " "); }
+    else if ((m = t.match(new RegExp("\\bpaid\\s+(" + NUM + ")(?=\\s|$)", "i")))) { amount = toNum(m[1]); rest = t.replace(m[0], "paid "); }
     else if ((m = t.match(/^((?:\d{1,3}(?:\.\d{3})+,|\d{1,3}(?:,\d{3})+\.|\d+[.,])\d{2})\s+([a-z].*)$/i)) || (m = t.match(/^([a-z][a-z' ]*)\s+((?:\d{1,3}(?:\.\d{3})+,|\d{1,3}(?:,\d{3})+\.|\d+[.,])\d{2})$/i))) { var first = /^\d/.test(m[1]); amount = toNum(first ? m[1] : m[2]); rest = first ? m[2] : m[1]; }
     else return null;
     if (!(amount > 0) || /\?$|\b(convert|how much|how many|exchange rate)\b|^\s*(?:in|to|=)\s+[a-z]+\s*$/i.test(t) || /^\s*(?:in|to|=)\s+[a-z]+\s*$/i.test(rest)) return null;
