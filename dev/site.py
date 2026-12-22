@@ -218,9 +218,9 @@ for s in SITES:
 for p in ["assets/tropverse.css", "assets/tropverse.js", "assets/hub.js", "assets/connect.js", "assets/cloud.js", "assets/account.js", "assets/levels.js", "assets/themes.js", "assets/battle.js", "assets/hub.css", "manifest.webmanifest"] + [f"assets/icons/{x}" for x in os.listdir("assets/icons")] + [f"assets/favicons/{x}" for x in os.listdir("assets/favicons")]:
     if os.path.exists(p) and p not in precache:
         precache.append(p)
-for d in ["assets/bridges"]:
+for d in ["assets/bridges", "assets/vendor/pdfjs", "assets/vendor/pdf-lib", "assets/vendor/qrcode"]:  # vendor: so QR codes and PDFs work offline
     if os.path.isdir(d):
-        precache += [f"{d}/{x}" for x in os.listdir(d)]
+        precache += [f"{d}/{x}" for x in os.listdir(d) if not x.endswith((".md", ".txt"))]
 precache = sorted(set(precache))
 for p in precache:
     h.update(p.encode()); h.update(open(p, "rb").read())
