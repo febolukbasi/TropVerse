@@ -1300,7 +1300,10 @@
   box-shadow: var(--tv-shadow-lg);
 }
 /* the search field in the header (on phones a button that opens it over the bar) */
-.tv-find { flex: 0 1000 300px; min-width: 90px; }
+.tv-find { flex: 0 1000 300px; min-width: 90px; transition: opacity .2s, visibility .2s; }
+/* hidden keeps its space, so the bar does not jump, and leaves the Tab order */
+.tv-bar.is-findaway:not(.is-searching) .tv-find { opacity: 0; visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { .tv-find { transition: none; } }
 .tv-bar .tv-find__open { display: none; }
 .tv-find__box { position: relative; display: flex; align-items: center; }
 .tv-find__box > .tv-find__icon { position: absolute; left: 11px; color: var(--tv-text-3); pointer-events: none; }

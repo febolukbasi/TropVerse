@@ -28,12 +28,14 @@
     <div class="tv-container">
       <p class="tv-eyebrow" id="hello">Welcome to the TropVerse</p>
       <h1 class="tv-h1"><span id="greet">Good day.</span><br><span class="tv-accent">What are we doing?</span></h1>
-      <div class="hub-search">
+      <h2 class="hub-searchh" id="searchh">What do you want to do?</h2>
+  <div class="hub-search">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input type="search" id="q" placeholder="2 eggs, €12 lunch, a tool…" aria-label="Type something to add, or search the tools" autocomplete="off" enterkeyhint="go">
+        <input type="search" id="q" placeholder="Find a tool or add…" aria-label="Find a tool or add something" aria-describedby="qhelp" autocomplete="off" enterkeyhint="go">
         <span class="tv-kbd">/</span>
       </div>
-      <div class="tv-do hub-do" id="do" hidden></div>
+      <p class="hub-searchhelp" id="qhelp">Type a tool's name to open it, or write what you ate or spent and press Enter to save it in the right tool.</p>
+  <div class="tv-do hub-do" id="do" hidden></div>
       <div class="hub-ask">
         <a class="tv-btn tv-btn--sm" id="askClaude" target="_blank" rel="noopener"><span aria-hidden="true">✦</span> Chat with Claude, photos too</a>
         <button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="pasteAns">Paste its answer</button>

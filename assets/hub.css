@@ -11,6 +11,8 @@
   line-height: 1.02;
   margin-top: 8px;
 }
+.hub-searchh { margin: 28px 0 0; font-size: 1.05rem; font-weight: 700; color: var(--tv-text); }
+.hub-searchhelp { max-width: 640px; margin: 10px 0 0; font-size: .9rem; line-height: 1.45; color: var(--tv-text-2); }
 .hub-search {
   position: relative;
   display: flex;
@@ -18,7 +20,7 @@
   gap: 12px;
   max-width: 640px;
   height: 58px;
-  margin-top: 28px;
+  margin-top: 10px;
   padding: 0 16px 0 18px;
   border: 1px solid var(--tv-line-strong);
   border-radius: 16px;

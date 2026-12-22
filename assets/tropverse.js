@@ -588,7 +588,7 @@
       '<button class="tv-bar__btn tv-find__open" type="button" data-tv="switch" aria-haspopup="true" aria-expanded="false" aria-controls="tv-switcher" aria-label="Search all tools or add something">' +
       ICON_SEARCH + '<span class="tv-find__label">Search</span></button>' +
       '<div class="tv-find__box">' + ICON_SEARCH +
-      '<input class="tv-switcher__search" type="search" placeholder="Search or add…" title="Search all tools, or type anything: 2 eggs, €12 lunch… (Ctrl K)" aria-label="Search sites or add something" aria-controls="tv-switcher" autocomplete="off">' +
+      '<input class="tv-switcher__search" type="search" placeholder="Find a tool or add…" title="Find a tool by name, or add something (Ctrl K)" aria-label="Find a tool or add something" aria-controls="tv-switcher" autocomplete="off">' +
       '<button class="tv-find__close" type="button" aria-label="Close search">✕</button></div></div>' +
       (mine && mine.id !== "trophub" ? '<a class="tv-bar__site" href="' + siteUrl(mine) + '">' + esc(mine.name) + "</a>" : "") +
       "</div>" +
@@ -698,7 +698,9 @@
       }
       if ((e.ctrlKey || e.metaKey) && !e.altKey && !e.shiftKey && (e.key === "k" || e.key === "K")) {
         e.preventDefault();
-        open(sw.hidden);
+        var mid = bar.classList.contains("is-findaway") && document.querySelector(".hub-search input");
+        if (mid) { mid.focus(); mid.select(); mid.scrollIntoView({ block: "center" }); }
+        else open(sw.hidden);
       }
     });
     bar.querySelector('[data-tv="theme"]').addEventListener("click", toggleTheme);
@@ -718,15 +720,20 @@
 
   /* the bar gets a little lower and less see-through once you scroll, and the logo's ring tilts along */
   function followScroll(bar) {
-    var calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, due = false;
+    // on the home page the header search only shows once the big one in the middle has scrolled away
+    var mid = null, calm = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches, due = false;
     function step() {
       due = false;
       var y = Math.max(0, window.scrollY);
       bar.classList.toggle("is-scrolled", y > 8);
+      mid = mid || document.querySelector(".hub-search");
+      if (mid) bar.classList.toggle("is-findaway", mid.getBoundingClientRect().bottom > bar.getBoundingClientRect().bottom);
       if (!calm) bar.style.setProperty("--tv-tilt", (-22 + 16 * Math.sin(y / 320)).toFixed(1) + "deg");
     }
     window.addEventListener("scroll", function () { if (!due) { due = true; requestAnimationFrame(step); } }, { passive: true });
+    window.addEventListener("resize", step);
     step();
+    requestAnimationFrame(step); // the bar is not in the page yet on the first call
   }
 
   /* ---- you: name, picture and colour (synced by assets/cloud.js, changed in assets/account.js) ---- */
