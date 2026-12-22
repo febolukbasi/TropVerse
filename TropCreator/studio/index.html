@@ -35,7 +35,7 @@
     .sect { display: grid; gap: 6px; }
     .sect .head { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
     .sect .head input { width: 76px; }
-    #answer h3 { font-size: 15px; margin: 14px 0 4px; color: var(--tv-accent); }
+    .coach { max-width: 720px; }
   </style>
   <script src="../../assets/tropverse.js" data-site="tropcreator"></script>
   <link rel="stylesheet" href="../nav.css">
@@ -96,15 +96,13 @@
       <div class="tv-card tv-card--pad"><h3 style="margin-top:0">Preview</h3><pre class="out" id="out"></pre></div>
     </section>
 
-    <section data-p="coach" class="two" hidden>
-      <div class="tv-card tv-card--pad tv-stack">
-        <label class="tv-field"><span class="tv-label">What should Claude look at?</span><select class="tv-select" id="ckind"><option value="title">A video title</option><option value="hook">My opening lines</option><option value="script">A script or stream plan</option></select></label>
-        <label class="tv-field"><span class="tv-label">Paste or type it</span><textarea class="tv-textarea" id="ctext" rows="7"></textarea></label>
-        <div class="tv-row"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="useMine">Use what I wrote in Studio</button></div>
-        <div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="ask">✦ Get feedback</button><button class="tv-btn" type="button" id="chat">Ask in the Claude chat</button></div>
-        <p class="small">“Get feedback” sends only this text to Claude through TropCreator's own server, so leave out private details. “Ask in the Claude chat” copies a request for you to paste into your own Claude, which works even without that server.</p>
-      </div>
-      <div class="tv-card tv-card--pad"><h3 style="margin-top:0">Feedback</h3><p class="small" id="cnote" role="status">Nothing yet.</p><div id="answer"></div></div>
+    <section data-p="coach" class="tv-card tv-card--pad tv-stack coach" hidden>
+      <label class="tv-field"><span class="tv-label">What should Claude look at?</span><select class="tv-select" id="ckind"><option value="title">A video title</option><option value="hook">My opening lines</option><option value="script">A script or stream plan</option></select></label>
+      <label class="tv-field"><span class="tv-label">Paste or type it</span><textarea class="tv-textarea" id="ctext" rows="7"></textarea></label>
+      <div class="tv-row"><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="useMine">Use what I wrote in Studio</button></div>
+      <div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="chat">✦ Copy &amp; open Claude</button></div>
+      <p class="small" id="cnote" role="status">This copies your text and opens your own Claude chat, so it uses your Claude usage. To use the least, pick Haiku in Claude's model menu before you send.</p>
+      <textarea class="tv-textarea" id="byhand" rows="6" readonly hidden aria-label="Request for Claude"></textarea>
     </section>
   </main>
   <script src="app.js"></script>

@@ -6,8 +6,6 @@
   const TV = window.TropVerse;
   const $ = (id) => document.getElementById(id);
   const KEY = "tropcreator.v1", DECK = "tropcreator.deck";
-  // The Cloudflare Worker that holds the API key. Set up: dev/tropcreator/README.md
-  const WORKER = "https://tropcreator.troperianofficial.workers.dev/";
   const BUILTIN = window.TROP_IDEAS;
   const N = 5;
 
@@ -161,54 +159,34 @@
     (next[Math.min(row, next.length - 1)] || $("savedh")).focus();
   });
 
-  /* ---- AI ideas ---- */
-  async function fromClaude() {
-    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), 12000);
-    try {
-      const res = await fetch(WORKER, {
-        method: "POST", signal: stop.signal,
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ seen: deck.recent.slice(-20).map((t) => String(t).slice(0, 80)) }),
-      });
-      const data = await res.json().catch(() => null);
-      if (!res.ok) throw Object.assign(new Error("worker"), { code: data && data.error });
-      const ideas = list(data && data.ideas).map(idea).filter(Boolean);
-      if (ideas.length !== N) throw new Error("format");
-      return ideas;
-    } finally { clearTimeout(timer); }
+  /* ---- AI ideas: your own Claude chat (copy, open, paste), so it uses your Claude usage and no key ---- */
+  const request = () => "Give me 5 YouTube video ideas: specific, surprising, safe and legal to film, a mix of mysteries, internet rabbit holes, tech experiments, gaming, travel, challenges, art and comedy. " +
+    "Don't repeat these titles: " + JSON.stringify(deck.recent.slice(-20)) + ". Keep every line short. " +
+    'Reply with only JSON in a code block, like {"ideas":[{"title":"","hook":"one sentence","twist":"one short sentence"}]}';
+  function askClaude() {
+    const text = request();
+    $("byhand").hidden = true;
+    copyText(text).then(
+      () => { $("note").textContent = "Copied. In Claude, pick Haiku in the model menu, paste and send, copy the answer, then press “Paste its answer”."; },
+      () => { $("byhand").value = text; $("byhand").hidden = false; $("note").textContent = "Couldn't copy by itself. Copy the text below, send it to Claude with Haiku picked, then press “Paste its answer”."; });
+    window.open("https://claude.ai/new", "_blank", "noopener");
   }
-  const WHY = { visitor_limit: "You've reached the AI limit for now", daily_limit: "Today's AI ideas are used up", not_setup: "AI ideas aren't set up yet" };
-  let busy = false;
-  async function shuffle() {
-    if (busy) return;
-    if (!deck.ai) { $("note").textContent = ""; show(draw(), true); return; }
-    busy = true;
-    const b = $("shuffle"), ul = $("ideas");
-    b.setAttribute("aria-disabled", "true"); b.textContent = "✦ Thinking…"; ul.classList.add("busy");
-    $("note").textContent = "Asking Claude for five new ideas…";
-    let ideas = null, why = "";
-    try { ideas = await fromClaude(); } catch (e) { why = WHY[e.code] || "AI ideas are unavailable right now"; }
-    busy = false;
-    b.removeAttribute("aria-disabled"); b.textContent = "🔀 Shuffle"; ul.classList.remove("busy");
-    if (!deck.ai) { $("note").textContent = ""; return; } // switched off while waiting
-    $("note").textContent = ideas ? "✦ Five new ideas from Claude." : why + ". Here are five built-in ideas instead.";
-    show(ideas || draw(), true);
+  function mode() {
+    $("shuffle").textContent = deck.ai ? "✦ Ask Claude for 5" : "🔀 Shuffle";
+    $("pasteAns").hidden = !deck.ai;
+    $("byhand").hidden = true;
   }
-  $("shuffle").addEventListener("click", shuffle);
+  $("shuffle").addEventListener("click", () => {
+    if (deck.ai) return askClaude();
+    $("note").textContent = ""; show(draw(), true);
+  });
   $("ai").checked = deck.ai;
+  mode();
   $("ai").addEventListener("change", () => {
-    deck.ai = $("ai").checked; keep();
-    $("note").textContent = deck.ai ? "AI ideas are on. Press Shuffle." : "";
+    deck.ai = $("ai").checked; keep(); mode();
+    $("note").textContent = deck.ai ? "AI ideas use your own Claude chat, on your own usage. Pick Haiku there to use the least." : "";
   });
 
-  /* ---- the same way as the TropVerse search box: ask in the Claude chat, paste the answer back ---- */
-  $("askClaude").addEventListener("click", () => {
-    const prompt = "Give me 5 YouTube video ideas: specific, surprising, safe and legal to film, a mix of mysteries, internet rabbit holes, tech experiments, gaming, travel, challenges, art and comedy. " +
-      "Don't repeat these titles: " + JSON.stringify(deck.recent.slice(-20)) + ". " +
-      'Reply with only JSON in a code block, like {"ideas":[{"title":"","hook":"one sentence","twist":"one short sentence"}]}';
-    copyText(prompt).then(() => TV.toast("Copied. Paste it in the chat, then copy the answer.", 5000), () => TV.toast("Couldn't copy the request"));
-    window.open("https://claude.ai/new", "_blank", "noopener");
-  });
   function readAnswer(text) {
     const a = text.indexOf("{"), z = text.lastIndexOf("}");
     if (a < 0 || z < a || text.length > 20000) return null;
@@ -222,6 +200,7 @@
     try { text = await navigator.clipboard.readText(); } catch (e) { text = prompt("Paste Claude's answer here:") || ""; }
     const ideas = readAnswer(text);
     if (!ideas) { TV.toast("No ideas found. Copy Claude's whole answer first.", 4000); return; }
+    $("byhand").hidden = true;
     $("note").textContent = "✦ Ideas from your Claude chat.";
     show(ideas, true);
   });

@@ -38,10 +38,10 @@
     .idea .tv-row { margin-top: auto; padding-top: 4px; }
     .idea .tv-btn { min-height: 40px; }
     .idea [aria-pressed="true"] { border-color: var(--tv-accent); color: var(--tv-accent); }
+    ul.ideas { margin-bottom: 26px; }
     .ideas.in .idea { animation: deal .38s cubic-bezier(.2,.8,.3,1) both; animation-delay: calc(var(--i) * 55ms); }
     @keyframes deal { from { opacity: 0; transform: translateY(18px) rotate(-2.5deg) scale(.95); } to { opacity: 1; transform: none; } }
-    .ideas.busy { opacity: .45; }
-    .claude { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 26px; }
+    .byhand { width: 100%; margin-bottom: 12px; }
     .saved li { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
     .saved .txt { flex: 1; min-width: 0; overflow-wrap: anywhere; }
     .saved .txt b { display: block; }
@@ -71,15 +71,12 @@
     <div class="top">
       <button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="shuffle">🔀 Shuffle</button>
       <label class="ai"><input type="checkbox" id="ai" role="switch"> AI ideas</label>
+      <button class="tv-btn tv-btn--lg" type="button" id="pasteAns" hidden>Paste its answer</button>
     </div>
     <p class="note" id="note" role="status"></p>
+    <textarea class="tv-textarea byhand" id="byhand" rows="5" readonly hidden aria-label="Request for Claude"></textarea>
     <ul class="ideas" id="ideas" aria-label="Video ideas"></ul>
     <noscript><p>TropCreator needs JavaScript.</p></noscript>
-    <div class="claude">
-      <button class="tv-btn tv-btn--sm" type="button" id="askClaude"><span aria-hidden="true">✦</span> Ask Claude in the chat</button>
-      <button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="pasteAns">Paste its answer</button>
-    </div>
-
     <section class="tv-card tv-card--pad" aria-labelledby="savedh">
       <div class="tv-card__head"><h2 id="savedh" tabindex="-1">Saved ideas</h2><span class="tv-small" id="count"></span></div>
       <ul class="tv-list saved" id="saved"></ul>

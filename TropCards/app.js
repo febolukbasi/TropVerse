@@ -429,6 +429,11 @@
     $("aiPrompt").textContent = `Make 30 flashcards about: ${topic}.\nOne card per line, in exactly this format:\nfront | reading | back\nFront is the word or question, reading is ${reading}, back is the answer or meaning.\nNo numbering, no headings, no extra text.`;
   }
   $("aiTopic").addEventListener("input", renderPrompt);
+  $("aiAsk").addEventListener("click", () => {
+    const bad = () => TV.toast("Couldn't copy here. Select the prompt and copy it.", 5000);
+    if (navigator.clipboard) navigator.clipboard.writeText($("aiPrompt").textContent).then(() => TV.toast("Copied. Pick Haiku, then paste it in the chat.", 5000), bad); else bad();
+    window.open("https://claude.ai/new", "_blank", "noopener");
+  });
   $("aiCopy").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("aiPrompt").textContent); TV.toast("Prompt copied"); } catch (e) { TV.toast("Couldn't copy here"); } });
 
   /* ---------- settings ---------- */

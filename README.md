@@ -22,7 +22,7 @@ front) and make your own collections with ＋.
 
 **Bold** = new.
 
-**TropCreator.** For YouTubers and streamers: video ideas (224 built in, `TropCreator/ideas.js`), a studio for titles, thumbnails, scripts and streams, a content calendar, money tools and a guide with sources. Platform rules in the guide and `money/app.js` were checked on 22 December 2026. The optional AI features need the Worker in `dev/tropcreator/`.
+**TropCreator.** For YouTubers and streamers: video ideas (224 built in, `TropCreator/ideas.js`), a studio for titles, thumbnails, scripts and streams, a content calendar, money tools and a guide with sources. Platform rules in the guide and `money/app.js` were checked on 22 December 2026. Its AI features open your own Claude chat (no key); the Worker in `dev/tropcreator/` is not used.
 
 ## Put it online (one repo)
 

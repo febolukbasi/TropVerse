@@ -1,4 +1,10 @@
-# TropCreator: switching on the AI features
+# TropCreator: the old key-based Worker (not used)
+
+The site no longer calls this Worker. All AI on TropVerse goes through your own Claude chat, so there is
+nothing to set up. The files are kept in case you ever want a one-tap version; the steps below are the old ones,
+and the site code would need changing to use it again.
+
+## Old setup steps
 
 TropCreator works without this. These steps switch on the "AI ideas" switch and "Get feedback" in the Studio.
 The API key goes into Cloudflare as a Secret. It never goes into the website, the repo or a chat.
