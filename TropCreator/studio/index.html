@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio · TropCreator</title>
+  <link rel="icon" href="../../assets/favicons/tropcreator.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta name="description" content="Title and hook workshop, thumbnail preview at phone size, and a script and stream planner.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); align-items: start; }
+    .two > * { min-width: 0; }
+    .small { font-size: 13.5px; color: var(--tv-text-3); line-height: 1.55; }
+    .small a { color: var(--tv-accent); }
+    .tabs { margin-bottom: 16px; max-width: 100%; overflow-x: auto; }
+    .rows { list-style: none; margin: 0; padding: 0; }
+    .rows li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--tv-line); overflow-wrap: anywhere; }
+    .rows li > span, .rows li > div { flex: 1; min-width: 0; }
+    .out { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; line-height: 1.6; margin: 0; }
+    .tv-input[type="date"], .tv-input[type="time"] { min-width: 0; }
+    .yt { max-width: 360px; }
+    .yt img, .yt .ph { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 12px; background: var(--tv-raised); display: block; }
+    .yt .ph { display: grid; place-items: center; color: var(--tv-text-3); }
+    .shot { position: relative; }
+    .shot i { position: absolute; right: 6px; bottom: 6px; background: rgba(0,0,0,.85); color: #fff; font: 700 12px sans-serif; font-style: normal; padding: 2px 5px; border-radius: 4px; }
+    .yt b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin-top: 8px; line-height: 1.35; overflow-wrap: anywhere; }
+    .yt.mini { display: flex; gap: 10px; }
+    .yt.mini .shot { flex: none; width: 160px; }
+    .yt.mini b { margin: 0; font-size: 13px; }
+    .grey img { filter: grayscale(1); }
+    .sect { display: grid; gap: 6px; }
+    .sect .head { display: flex; gap: 8px; align-items: center; justify-content: space-between; }
+    .sect .head input { width: 76px; }
+  </style>
+  <script src="../../assets/tropverse.js" data-site="tropcreator"></script>
+  <link rel="stylesheet" href="../nav.css">
+  <script src="../nav.js" defer></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21.500h4"/><path d="M12 2.500a7 7 0 0 0-4 12.700c.700.500 1 1.200 1 2h6c0-.800.300-1.500 1-2a7 7 0 0 0-4-12.700z"/><path d="M10.500 7l4 2.800-4 2.800z" fill="currentColor" stroke="none"/></svg></span><span class="tv-eyebrow">TropCreator · Studio</span></div>
+      <h1 class="tv-h1">Shape it <span class="tv-accent">before you shoot it.</span></h1>
+      <p class="tv-lead">Test a title, preview a thumbnail at phone size and plan a script or a stream. Everything stays on your device.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="title">Titles &amp; hooks</button><button type="button" data-tab="thumb">Thumbnail</button><button type="button" data-tab="script">Script &amp; stream</button></div>
+
+    <section data-p="title" class="two">
+      <div class="tv-card tv-card--pad tv-stack">
+        <label class="tv-field"><span class="tv-label">Your title</span><input class="tv-input" id="title" maxlength="150" placeholder="I lived on vending machines for a day"></label>
+        <ul class="rows" id="checks" aria-live="polite"></ul>
+        <div class="yt"><div class="shot"><div class="ph">Thumbnail</div><i>12:34</i></div><b id="prevTitle"></b></div>
+        <p class="small">A rough preview. Real cut-off points differ by device.</p>
+      </div>
+      <div class="tv-card tv-card--pad tv-stack">
+        <label class="tv-field"><span class="tv-label">What is the video about?</span><input class="tv-input" id="topic" maxlength="60" placeholder="vending machines"></label>
+        <h3 style="margin:0">Title shapes</h3><ul class="rows" id="titles"></ul>
+        <h3 style="margin:0">Opening lines</h3><ul class="rows" id="hooks"></ul>
+        <p class="small">These are starting points. Only promise what the video really shows.</p>
+      </div>
+    </section>
+
+    <section data-p="thumb" class="two" hidden>
+      <div class="tv-card tv-card--pad tv-stack">
+        <label class="tv-btn tv-btn--primary" style="cursor:pointer">Choose a picture<input type="file" id="file" accept="image/*" class="tv-sr"></label>
+        <p class="small" id="info">The picture stays on your device. It is not uploaded.</p>
+        <label class="tv-check"><input type="checkbox" id="grey"> Show in black and white (does the subject still stand out?)</label>
+        <ul class="rows"><li><span>One subject you can name in a second</span></li><li><span>At most a few big words, away from the bottom right corner</span></li><li><span>A clear face or feeling, if there is a person</span></li><li><span>It adds something the title doesn't say</span></li><li><span>It shows something that really happens in the video</span></li></ul>
+        <p class="small">Draw one in <a href="../../TropDraw/">TropDraw</a>, or crop and resize in <a href="../../TropFiles/">TropFiles</a>.</p>
+      </div>
+      <div class="tv-card tv-card--pad tv-stack" id="previews">
+        <span class="tv-label">Home page</span>
+        <div class="yt"><div class="shot"><div class="ph">Your picture</div><i>12:34</i></div><b class="tt">Your title</b></div>
+        <span class="tv-label">Suggested list</span>
+        <div class="yt mini"><div class="shot"><div class="ph">Picture</div><i>12:34</i></div><b class="tt">Your title</b></div>
+      </div>
+    </section>
+
+    <section data-p="script" class="two" hidden>
+      <div class="tv-card tv-card--pad tv-stack">
+        <label class="tv-field"><span class="tv-label">What are you planning?</span><select class="tv-select" id="kind"><option value="video">YouTube video</option><option value="short">Short, TikTok or Reel</option><option value="stream">Stream run of show</option></select></label>
+        <label class="tv-field"><span class="tv-label">Working title</span><input class="tv-input" id="stitle" maxlength="100"></label>
+        <label class="tv-field" id="startf" hidden><span class="tv-label">Start time</span><input class="tv-input" type="time" id="start" value="18:00"></label>
+        <div id="sects" class="tv-stack"></div>
+        <p class="small" id="total" aria-live="polite"></p>
+        <div class="tv-row"><button class="tv-btn tv-btn--primary" type="button" id="copy">Copy</button><button class="tv-btn" type="button" id="dl">Download</button><button class="tv-btn" type="button" id="notes">Send to TropNotes</button><button class="tv-btn tv-btn--ghost" type="button" id="clear">Clear</button></div>
+      </div>
+      <div class="tv-card tv-card--pad"><h3 style="margin-top:0">Preview</h3><pre class="out" id="out"></pre></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

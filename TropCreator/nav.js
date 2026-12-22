@@ -1,7 +1,7 @@
 /* TropCreator: the strip that switches between the sections. Each section loads only its own code. */
 (() => {
   "use strict";
-  const PAGES = [["", "Ideas"], ["guide", "Guide"]];
+  const PAGES = [["", "Ideas"], ["studio", "Studio"], ["calendar", "Calendar"], ["money", "Money"], ["guide", "Guide"]];
   const last = location.pathname.replace(/index\.html$/, "").split("/").filter(Boolean).pop();
   const here = PAGES.some(([p]) => p && p === last) ? last : "";
   const up = here ? "../" : "./";

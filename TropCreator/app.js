@@ -101,10 +101,11 @@
       const txt = el("div", "txt");
       txt.append(el("b", "", x.title), el("span", "", x.hook + " " + x.twist));
       const row = el("div", "tv-row");
-      const copy = button("Copy", "copy", "tv-btn--ghost"), del = button("Delete", "delete", "tv-btn--danger");
-      copy.dataset.id = del.dataset.id = idOf(x);
+      const plan = button("Plan", "plan"), copy = button("Copy", "copy", "tv-btn--ghost"), del = button("Delete", "delete", "tv-btn--danger");
+      plan.dataset.id = copy.dataset.id = del.dataset.id = idOf(x);
+      plan.setAttribute("aria-label", "Add to the calendar: " + x.title);
       copy.setAttribute("aria-label", "Copy: " + x.title); del.setAttribute("aria-label", "Delete: " + x.title);
-      row.append(copy, del);
+      row.append(plan, copy, del);
       li.append(txt, row);
       return li;
     }));
@@ -135,6 +136,13 @@
     }
     renderSaved(); paintSaveButtons();
   }
+  function addToPlan(x) {
+    const items = list((TV.load("tropcreatorplan.v1", {}) || {}).items);
+    if (items.some((i) => i && i.title === x.title)) return TV.toast("Already in your calendar");
+    items.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), title: x.title, platform: "YouTube", date: "", time: "", status: "Idea", notes: (x.hook + " " + x.twist).slice(0, 500), t: Date.now() });
+    TV.save("tropcreatorplan.v1", { items });
+    TV.toast("Added to the calendar");
+  }
   $("ideas").addEventListener("click", (e) => {
     const b = e.target.closest("[data-act]"); if (!b) return;
     const x = current[b.dataset.i];
@@ -145,6 +153,7 @@
     const saved = getSaved(), x = saved.find((s) => idOf(s) === b.dataset.id);
     if (!x) return renderSaved();
     if (b.dataset.act === "copy") return copy(x);
+    if (b.dataset.act === "plan") return addToPlan(x);
     const row = [...$("saved").children].indexOf(b.closest("li"));
     if (!putSaved(saved.filter((s) => s !== x))) return;
     renderSaved(); paintSaveButtons(); TV.toast("Deleted");

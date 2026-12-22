@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calendar · TropCreator</title>
+  <link rel="icon" href="../../assets/favicons/tropcreator.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="../../manifest.webmanifest">
+  <meta name="description" content="Plan videos, shorts and streams by date, move them from idea to posted and export them to your phone calendar.">
+  <meta name="theme-color" content="#0e1215">
+  <link rel="stylesheet" href="../../assets/tropverse.css">
+  <style>
+    [hidden] { display: none !important; }
+    .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); align-items: start; }
+    .two > * { min-width: 0; }
+    .small { font-size: 13.5px; color: var(--tv-text-3); line-height: 1.55; }
+    .small a { color: var(--tv-accent); }
+    .tabs { margin-bottom: 16px; max-width: 100%; overflow-x: auto; }
+    .rows { list-style: none; margin: 0; padding: 0; }
+    .rows li { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--tv-line); overflow-wrap: anywhere; }
+    .rows li > span, .rows li > div { flex: 1; min-width: 0; }
+    .out { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; line-height: 1.6; margin: 0; }
+    .tv-input[type="date"], .tv-input[type="time"] { min-width: 0; }
+    .month { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+    .month span { text-align: center; font-size: 12px; color: var(--tv-text-3); }
+    .month button { min-height: 44px; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-surface); color: var(--tv-text); font: inherit; cursor: pointer; display: grid; place-items: center; gap: 0; padding: 2px; }
+    .month button.today { border-color: var(--tv-accent); font-weight: 800; }
+    .month button.has::after { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--tv-accent); }
+    .month button[aria-pressed="true"] { background: var(--tv-accent-soft); }
+    .mhead { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+    .rows .tv-select { width: auto; max-width: 110px; height: 36px; }
+    .rows .meta { display: block; font-size: 13px; color: var(--tv-text-3); }
+    .done b { text-decoration: line-through; color: var(--tv-text-3); }
+    .rows li { flex-wrap: wrap; }
+    .rows li > div:first-child { flex-basis: 180px; }
+  </style>
+  <script src="../../assets/tropverse.js" data-site="tropcreator"></script>
+  <link rel="stylesheet" href="../nav.css">
+  <script src="../nav.js" defer></script>
+</head>
+<body>
+  <header class="tv-tool-head">
+    <div class="tv-container">
+      <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21.500h4"/><path d="M12 2.500a7 7 0 0 0-4 12.700c.700.500 1 1.200 1 2h6c0-.800.300-1.500 1-2a7 7 0 0 0-4-12.700z"/><path d="M10.500 7l4 2.800-4 2.800z" fill="currentColor" stroke="none"/></svg></span><span class="tv-eyebrow">TropCreator · Calendar</span></div>
+      <h1 class="tv-h1">Know what <span class="tv-accent">you post next.</span></h1>
+      <p class="tv-lead">Plan videos and streams, move each one from idea to posted, and add the dates to your phone calendar.</p>
+    </div>
+  </header>
+
+  <main class="tv-container tv-tool-main">
+    <div class="two">
+      <div class="tv-stack">
+        <div class="tv-card tv-card--pad">
+          <div class="mhead"><button class="tv-btn tv-btn--sm" type="button" id="prev" aria-label="Previous month">‹</button><b id="mname" aria-live="polite"></b><button class="tv-btn tv-btn--sm" type="button" id="next" aria-label="Next month">›</button></div>
+          <div class="month" id="month"></div>
+        </div>
+        <form class="tv-card tv-card--pad tv-stack" id="form" autocomplete="off">
+          <h3 style="margin:0" id="formh">Add something</h3>
+          <label class="tv-field"><span class="tv-label">Title</span><input class="tv-input" name="what" required maxlength="100"></label>
+          <label class="tv-field"><span class="tv-label">Where</span><select class="tv-select" name="platform"><option>YouTube</option><option>Twitch</option><option>Shorts</option><option>TikTok</option><option>Instagram</option><option>Other</option></select></label>
+          <label class="tv-field"><span class="tv-label">Date (optional)</span><input class="tv-input" type="date" name="date"></label>
+          <label class="tv-field"><span class="tv-label">Time (optional)</span><input class="tv-input" type="time" name="time"></label>
+          <label class="tv-field"><span class="tv-label">Notes</span><textarea class="tv-textarea" name="notes" rows="2" maxlength="500"></textarea></label>
+          <div class="tv-row"><button class="tv-btn tv-btn--primary" type="submit" id="submit">Add</button><button class="tv-btn tv-btn--ghost" type="button" id="cancel" hidden>Cancel</button></div>
+        </form>
+      </div>
+      <div class="tv-card tv-card--pad">
+        <div class="tv-card__head"><h2 id="listh">Coming up</h2><button class="tv-btn tv-btn--sm" type="button" id="allBtn" hidden>Show all</button></div>
+        <p class="small" id="stat"></p>
+        <ul class="rows" id="list"></ul>
+        <p class="small" id="empty">Nothing planned yet. Add something, or press Plan on a <a href="../">saved idea</a>.</p>
+        <div class="tv-row" style="margin-top:14px"><button class="tv-btn tv-btn--sm" type="button" id="ics">Add to phone calendar (.ics)</button><a class="tv-btn tv-btn--sm tv-btn--ghost" href="../../TropZone/">Stream times around the world</a></div>
+      </div>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

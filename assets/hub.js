@@ -67,7 +67,7 @@
     tropgym: "gym workout program schema plan split diet food meal plan calories macros protein bulk cut lose weight muscle log lifting fitness strength sets reps personal record",  tropshop: "shopping grocery boodschappen list supermarket aisle",  tropdev: "json regex base64 uuid hash timestamp jwt developer code",
     tropunits: "convert units metric imperial length weight temperature", troppass: "password generator passphrase strong security pin",
     tropgames: "sudoku trivia quiz daily challenge boss of the week wordle connections streak puzzle games party mr white undercover imposter drawing guessing reaction duel hot potato categories two player friends type race map quiz flags capitals four in a row battleship dots and boxes",
-    tropcreator: "youtube video idea ideas generator content creator vlog channel shuffle inspiration twitch streamer stream tiktok shorts reels social media",
+    tropcreator: "youtube video idea ideas generator content creator vlog channel shuffle inspiration twitch streamer stream tiktok shorts reels social media thumbnail title hook script calendar sponsor monetization monetisation guide",
     troppick: "random wheel spin coin flip dice teams picker shuffle",
   };
   /* ---- favourites and collections ---- */
