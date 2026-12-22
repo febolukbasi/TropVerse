@@ -1095,6 +1095,13 @@
 
   if (siteId && siteId !== "trophub" && opt("log") !== "off" && !framed) log(siteId, "Visited", "");
 
+  /* iPhone and iPad zoom into any field with small text when you tap it. This stops that and
+     leaves the sizes alone; pinching to zoom still works there (iOS ignores the limit for pinches). */
+  if (/iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+    var vp = document.querySelector('meta[name="viewport"]');
+    if (vp && !/maximum-scale/.test(vp.content)) vp.content += ", maximum-scale=1";
+  }
+
   /* ---- Ask Claude: your own chat (copy, open, paste), so no key and your own usage ---- */
   function askClaude(prompt) {
     var byHand = function () { window.prompt("Copy this, then paste it in Claude (pick Haiku):", prompt); };

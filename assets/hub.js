@@ -261,7 +261,7 @@
     if (cards && cards.decks && cards.decks.some((d) => d.cards && d.cards.length)) {
       const due = cards.decks.reduce((a, d) => a + (d.cards || []).filter((c) => c.s === "learn" || (c.s === "review" && c.due <= eod.getTime())).length, 0);
       const fresh = cards.decks.reduce((a, d) => a + Math.min((d.cards || []).filter((c) => c.s === "new").length, d.newPerDay || 15), 0);
-      tile("tropcards", due ? `${due} to review` : fresh ? `${fresh} new cards` : "All done ✓", due ? `plus up to ${fresh} new` : fresh ? "nothing to review today" : "come back tomorrow");
+      tile("tropcards", due ? `${due} to review` : fresh ? `${fresh} new card${fresh === 1 ? "" : "s"}` : "All done ✓", due ? `plus up to ${fresh} new` : fresh ? "nothing to review today" : "come back tomorrow");
     }
     // Mandarin course
     const zh = J("tropmandarin.v1");
