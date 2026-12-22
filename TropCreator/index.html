@@ -9,7 +9,7 @@
   <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="../manifest.webmanifest">
   <meta property="og:title" content="TropCreator · Video ideas for YouTubers and streamers">
-  <meta property="og:description" content="Shuffle five surprising YouTube video ideas, save the ones you like and copy them. Mysteries, rabbit holes, experiments, games, travel, challenges, art and funny stuff.">
+  <meta property="og:description" content="Shuffle six surprising YouTube video ideas, save the ones you like and copy them. Mysteries, rabbit holes, experiments, games, travel, challenges, art and funny stuff.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://febolukbasi.github.io/TropVerse/assets/og/tropcreator.png">
   <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -17,19 +17,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
   <!-- /tv:head -->
-  <meta name="description" content="Shuffle five surprising YouTube video ideas, save the ones you like and copy them. Mysteries, rabbit holes, experiments, games, travel, challenges, art and funny stuff.">
+  <meta name="description" content="Shuffle six surprising YouTube video ideas, save the ones you like and copy them. Mysteries, rabbit holes, experiments, games, travel, challenges, art and funny stuff.">
   <meta name="theme-color" content="#0e1215">
   <link rel="stylesheet" href="../assets/tropverse.css">
   <style>
     [hidden] { display: none !important; }
-    .top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-bottom: 8px; }
+    .top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-bottom: 16px; }
     .top .tv-btn--lg { min-width: 190px; }
-    .ai { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 4px; font-weight: 700; cursor: pointer; }
-    .ai input { appearance: none; -webkit-appearance: none; flex: none; width: 46px; height: 28px; margin: 0; border-radius: 99px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); position: relative; cursor: pointer; }
-    .ai input::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: var(--tv-text-2); transition: transform .2s; }
-    .ai input:checked { background: var(--tv-accent); border-color: var(--tv-accent); }
-    .ai input:checked::after { transform: translateX(18px); background: var(--tv-bg); }
-    .note { min-height: 22px; margin: 0 0 12px; color: var(--tv-text-2); font-size: 14px; }
     .ideas { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); margin: 0; padding: 0; list-style: none; }
     .idea { display: flex; flex-direction: column; gap: 10px; min-width: 0; overflow-wrap: anywhere; }
     .idea h2 { margin: 0; font-size: 19px; line-height: 1.3; }
@@ -41,7 +35,6 @@
     ul.ideas { margin-bottom: 26px; }
     .ideas.in .idea { animation: deal .38s cubic-bezier(.2,.8,.3,1) both; animation-delay: calc(var(--i) * 55ms); }
     @keyframes deal { from { opacity: 0; transform: translateY(18px) rotate(-2.5deg) scale(.95); } to { opacity: 1; transform: none; } }
-    .byhand { width: 100%; margin-bottom: 12px; }
     .saved li { display: flex; align-items: flex-start; gap: 10px; min-width: 0; }
     .saved .txt { flex: 1; min-width: 0; overflow-wrap: anywhere; }
     .saved .txt b { display: block; }
@@ -52,7 +45,7 @@
       .saved li { flex-wrap: wrap; }
       .saved .txt { flex-basis: 100%; }
     }
-    @media (prefers-reduced-motion: reduce) { .ideas.in .idea { animation: none; } .ai input::after { transition: none; } }
+    @media (prefers-reduced-motion: reduce) { .ideas.in .idea { animation: none; } }
   </style>
   <script src="../assets/tropverse.js" data-site="tropcreator"></script>
   <link rel="stylesheet" href="nav.css">
@@ -63,18 +56,14 @@
     <div class="tv-container">
       <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21.500h4"/><path d="M12 2.500a7 7 0 0 0-4 12.700c.700.500 1 1.200 1 2h6c0-.800.300-1.500 1-2a7 7 0 0 0-4-12.700z"/><path d="M10.500 7l4 2.800-4 2.800z" fill="currentColor" stroke="none"/></svg></span><span class="tv-eyebrow">TropCreator · Skills</span></div>
       <h1 class="tv-h1">Stuck for a video? <span class="tv-accent">Shuffle one up.</span></h1>
-      <p class="tv-lead">Five YouTube ideas at a time, each with a hook and a twist. Save the ones you like.</p>
+      <p class="tv-lead">Six YouTube ideas at a time, each with a hook and a twist. Save the ones you like.</p>
     </div>
   </header>
 
   <main class="tv-container tv-tool-main">
     <div class="top">
       <button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="shuffle">🔀 Shuffle</button>
-      <label class="ai"><input type="checkbox" id="ai" role="switch"> AI ideas</label>
-      <button class="tv-btn tv-btn--lg" type="button" id="pasteAns" hidden>Paste its answer</button>
     </div>
-    <p class="note" id="note" role="status"></p>
-    <textarea class="tv-textarea byhand" id="byhand" rows="5" readonly hidden aria-label="Request for Claude"></textarea>
     <ul class="ideas" id="ideas" aria-label="Video ideas"></ul>
     <noscript><p>TropCreator needs JavaScript.</p></noscript>
     <section class="tv-card tv-card--pad" aria-labelledby="savedh">

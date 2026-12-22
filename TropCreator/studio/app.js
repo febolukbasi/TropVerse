@@ -20,10 +20,11 @@
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) tab(b.dataset.tab); });
 
   /* ---- titles and hooks ---- */
-  const TITLES = ["I tried {x} for 7 days", "I tested {x} so you don't have to", "The truth about {x}", "Can you survive a day of only {x}?", "{x}: cheap vs expensive", "I spent 24 hours with {x}", "Why does {x} exist?", "Ranking every {x} I could find", "I built my own {x}", "{x}, but every mistake costs me", "What nobody tells you about {x}", "I let strangers choose my {x}"];
-  const HOOKS = ["This is what happened when I took {x} far too seriously.", "I have one day, and {x} has to work.", "Everyone says {x} is easy. Watch this.", "If this fails, I have to start {x} again from zero.", "I did not expect {x} to end like this.", "There's one rule about {x}, and I'm about to break my own.", "I spent a week on {x} so you only need ten minutes."];
+  // Worded so they read right whether the topic is singular or plural.
+  const TITLES = ["I spent 7 days on {x}", "I tested {x} so you don't have to", "The truth about {x}", "Can you survive a day of only {x}?", "{x}: cheap vs expensive", "I spent 24 hours with {x}", "Why do we even have {x}?", "Ranking {x}, from worst to best", "I built my own {x}", "{x}, but every mistake costs me", "What nobody tells you about {x}", "I let strangers choose my {x}"];
+  const HOOKS = ["This is what happened when I took {x} far too seriously.", "I have one day to make {x} work.", "Everyone makes {x} look easy. Watch this.", "If this goes wrong, my whole plan for {x} is finished.", "I did not expect this from {x}.", "I made one rule about {x}, and I'm about to break it.", "I spent a week on {x} so you only need ten minutes."];
   function shapes() {
-    const x = st.topic.trim() || "this";
+    const x = st.topic.trim() || "vending machines";
     for (const [id, list] of [["titles", TITLES], ["hooks", HOOKS]]) {
       $(id).replaceChildren(...list.map((t) => {
         let text = t.replace("{x}", x); text = text[0].toUpperCase() + text.slice(1);

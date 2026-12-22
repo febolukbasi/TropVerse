@@ -1,13 +1,13 @@
-/* TropCreator: five video ideas at a time.
+/* TropCreator: six video ideas at a time.
    localStorage: "tropcreator.v1" = saved ideas (synced with the account),
-                 "tropcreator.deck" = what has been shown here and the AI switch (stays on this device). */
+                 "tropcreator.deck" = what has been shown here (stays on this device). */
 (() => {
   "use strict";
   const TV = window.TropVerse;
   const $ = (id) => document.getElementById(id);
   const KEY = "tropcreator.v1", DECK = "tropcreator.deck";
   const BUILTIN = window.TROP_IDEAS;
-  const N = 5;
+  const N = 6;
 
   const list = (v) => (Array.isArray(v) ? v : []);
   const str = (v, n) => (typeof v === "string" ? v.replace(/\s+/g, " ").trim().slice(0, n) : "");
@@ -30,27 +30,39 @@
     return ok;
   }
 
-  /* ---- the deck: no built-in idea repeats until all of them have been shown ---- */
-  let deck = TV.load(DECK, {}) || {};
-  deck = { seen: list(deck.seen), recent: list(deck.recent), ai: deck.ai === true };
+  /* ---- the deck: no idea repeats until all of them have been shown, and each shuffle mixes categories ---- */
+  // Only the titles already shown are kept; this also drops the old settings an earlier version stored.
+  let deck = { seen: list((TV.load(DECK, {}) || {}).seen) };
   const keep = () => TV.save(DECK, deck);
   function rand(n) {
     const max = Math.floor(0x100000000 / n) * n, b = new Uint32Array(1);
     do { crypto.getRandomValues(b); } while (b[0] >= max);
     return b[0] % n;
   }
-  function take(pool, n) {
+  // Takes from the categories with the most ideas left (ties at random), so they run out together.
+  function take(pool, n, used) {
     const out = [];
-    while (out.length < n && pool.length) out.push(pool.splice(rand(pool.length), 1)[0]);
+    while (out.length < n && pool.length) {
+      const left = {};
+      pool.forEach((x) => { left[x.cat] = (left[x.cat] || 0) + 1; });
+      let cats = Object.keys(left);
+      if (cats.some((c) => !used.has(c))) cats = cats.filter((c) => !used.has(c));
+      const most = Math.max(...cats.map((c) => left[c]));
+      cats = cats.filter((c) => left[c] === most);
+      const cat = cats[rand(cats.length)], same = pool.filter((x) => x.cat === cat);
+      const x = same[rand(same.length)];
+      pool.splice(pool.indexOf(x), 1);
+      used.add(cat); out.push(x);
+    }
     return out;
   }
   function draw() {
-    const seen = new Set(deck.seen);
-    const picked = take(BUILTIN.filter((x) => !seen.has(x.title)), N);
+    const seen = new Set(deck.seen), used = new Set();
+    const picked = take(BUILTIN.filter((x) => !seen.has(x.title)), N, used);
     if (picked.length < N) { // every idea has been shown: finish the round, then start a new one
       const now = new Set(picked.map((x) => x.title));
       deck.seen = [];
-      picked.push(...take(BUILTIN.filter((x) => !now.has(x.title)), N - picked.length));
+      picked.push(...take(BUILTIN.filter((x) => !now.has(x.title)), N - picked.length, used));
     }
     deck.seen.push(...picked.map((x) => x.title));
     return picked;
@@ -74,7 +86,6 @@
   }
   function show(ideas, animate) {
     current = ideas;
-    deck.recent = deck.recent.concat(ideas.map((x) => x.title)).slice(-20);
     keep();
     const ul = $("ideas");
     ul.classList.remove("in");
@@ -159,51 +170,7 @@
     (next[Math.min(row, next.length - 1)] || $("savedh")).focus();
   });
 
-  /* ---- AI ideas: your own Claude chat (copy, open, paste), so it uses your Claude usage and no key ---- */
-  const request = () => "Give me 5 YouTube video ideas: specific, surprising, safe and legal to film, a mix of mysteries, internet rabbit holes, tech experiments, gaming, travel, challenges, art and comedy. " +
-    "Don't repeat these titles: " + JSON.stringify(deck.recent.slice(-20)) + ". Keep every line short. " +
-    'Reply with only JSON in a code block, like {"ideas":[{"title":"","hook":"one sentence","twist":"one short sentence"}]}';
-  function askClaude() {
-    const text = request();
-    $("byhand").hidden = true;
-    copyText(text).then(
-      () => { $("note").textContent = "Copied. In Claude, pick Haiku in the model menu, paste and send, copy the answer, then press “Paste its answer”."; },
-      () => { $("byhand").value = text; $("byhand").hidden = false; $("note").textContent = "Couldn't copy by itself. Copy the text below, send it to Claude with Haiku picked, then press “Paste its answer”."; });
-    window.open("https://claude.ai/new", "_blank", "noopener");
-  }
-  function mode() {
-    $("shuffle").textContent = deck.ai ? "✦ Ask Claude for 5" : "🔀 Shuffle";
-    $("pasteAns").hidden = !deck.ai;
-    $("byhand").hidden = true;
-  }
-  $("shuffle").addEventListener("click", () => {
-    if (deck.ai) return askClaude();
-    $("note").textContent = ""; show(draw(), true);
-  });
-  $("ai").checked = deck.ai;
-  mode();
-  $("ai").addEventListener("change", () => {
-    deck.ai = $("ai").checked; keep(); mode();
-    $("note").textContent = deck.ai ? "AI ideas use your own Claude chat, on your own usage. Pick Haiku there to use the least." : "";
-  });
-
-  function readAnswer(text) {
-    const a = text.indexOf("{"), z = text.lastIndexOf("}");
-    if (a < 0 || z < a || text.length > 20000) return null;
-    try {
-      const ideas = list(JSON.parse(text.slice(a, z + 1)).ideas).map(idea).filter(Boolean).slice(0, N);
-      return ideas.length ? ideas : null;
-    } catch (e) { return null; }
-  }
-  $("pasteAns").addEventListener("click", async () => {
-    let text = "";
-    try { text = await navigator.clipboard.readText(); } catch (e) { text = prompt("Paste Claude's answer here:") || ""; }
-    const ideas = readAnswer(text);
-    if (!ideas) { TV.toast("No ideas found. Copy Claude's whole answer first.", 4000); return; }
-    $("byhand").hidden = true;
-    $("note").textContent = "✦ Ideas from your Claude chat.";
-    show(ideas, true);
-  });
+  $("shuffle").addEventListener("click", () => show(draw(), true));
 
   /* ---- start ---- */
   const resync = () => { renderSaved(); paintSaveButtons(); };
