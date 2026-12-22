@@ -81,7 +81,7 @@ function problems(code, lang) {
   if (stack.length) { const top = stack[stack.length - 1]; return `The ${top.v} on line ${top.line} is never closed.`; }
   const wrong = own ? table(own.wrong) : table({ system: "System", string: "String", Int: "int", Double: "", Boolean: "", Println: "println", printLn: "println", Print: "print", Public: "public", Static: "static", Void: "void", If: "if", For: "for", While: "while", Return: "return", Class: "", boolen: "boolean", Sytem: "System", pritnln: "println", printl: "println" });
   for (const x of t) if (x.kind === "id" && x.v in wrong && wrong[x.v]) return `Line ${x.line}: ${own ? own.name : "Java"} is case-sensitive. Did you mean ${wrong[x.v]} instead of ${x.v}?`;
-  return semicolons(t) || (own && own.more ? own.more(t) : "");
+  return ((own && own.semicolons) || semicolons)(t) || (own && own.more ? own.more(t) : "");
 }
 /* A line that ends a statement inside a block needs a ; */
 function semicolons(t) {

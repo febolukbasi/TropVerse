@@ -11,6 +11,11 @@ const LANGS = {
     steps: ["Install a free JDK (version 17 or newer) from `adoptium.net`.", "Put the downloaded `.java` files together in one new folder.", "Open a terminal in that folder and type `javac *.java`, then `java Main`."],
     keys: ["{", "}", "(", ")", ";", "\"", ".", "=", "+", "<", ">", "[", "]", "!", "&&", "||", "-", "*", "/", "%", "'", ",", ":", "->", "  "],
   },
+  cs: {
+    ext: ".cs",
+    steps: ["Install the free .NET SDK (version 8 or newer) from `dotnet.microsoft.com/download`.", "Open a terminal and type `dotnet new console -o MyApp`. This makes a folder called `MyApp`.", "Put the downloaded `.cs` files in `MyApp`, replacing its `Program.cs`.", "Type `cd MyApp`, then `dotnet run`."],
+    keys: ["{", "}", "(", ")", ";", "\"", ".", "=", "$", "+", "<", ">", "[", "]", "!", "&&", "||", "-", "*", "/", "%", "'", ",", ":", "?", "  "],
+  },
   cpp: {
     ext: ".cpp",
     steps: ["Install a free C++ compiler. Windows: get MSYS2 from `msys2.org` and install its `g++` package. Mac: type `xcode-select --install` in Terminal. Linux: install `g++`.", "Put the downloaded files together in one new folder.", "Open a terminal in that folder and type `g++ -std=c++17 *.cpp -o app`, then `./app` (on Windows `.\\app`)."],
