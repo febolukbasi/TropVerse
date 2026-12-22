@@ -16,7 +16,7 @@ const browser = await pw.chromium.launch();
 const page = await browser.newPage();
 await page.route("http://tp.test/**", r => r.fulfill({ contentType: "text/html", body: "<!DOCTYPE html><body></body>" }));
 await page.goto("http://tp.test/");
-for (const f of ["acorn.min.js", "engine.js", "js-u1.js", "js-u2.js", "js-u3.js", "js-u4.js", "js-u5.js", "guided.js"]) await page.addScriptTag({ content: readFileSync(dir + f, "utf8") });
+for (const f of ["acorn.min.js", "engine.js", "js-u1.js", "js-u2.js", "js-u3.js", "js-u4.js", "js-u5.js", "guided.js", "finals.js"]) await page.addScriptTag({ content: readFileSync(dir + f, "utf8") });
 
 const failures = await page.evaluate(async ({ cases, only }) => {
   const P = window.TropPath, bad = [];
@@ -74,6 +74,18 @@ const failures = await page.evaluate(async ({ cases, only }) => {
       const sol = await passes(item(files), files.js, g.steps.slice(0, k + 1).flatMap(x => x.checks));
       if (!sol.ok) bad.push(`${g.key} step ${k + 1} solution fails: ${sol.why}`);
       if ((await passes(item(before), before.js, s.checks)).ok) bad.push(`${g.key} step ${k + 1} passes before it is done`);
+    }
+  });
+  for (const lang of ["html", "css"]) for (const [n, g] of P.finals[lang].entries()) if (!only || only === "finals") jobs.push(async () => {
+    const id = `${lang}-final${n + 1}`;
+    let html = g.html, css = g.css; const done = [];
+    for (const [k, s] of g.steps.entries()) {
+      // the code from before this step must not already pass it
+      const before = await P.runChecks({ html, css }, g.start, s.checks);
+      if (before.every(r => r.ok)) bad.push(`${id} step ${k + 1} passes before any work`);
+      html = (s.files || {}).html || html; css = (s.files || {}).css || css; done.push(...s.checks);
+      const after = await P.runChecks({ html, css }, g.start, done);
+      for (const r of after) if (!r.ok) bad.push(`${id} step ${k + 1} solution fails: ${r.label}: ${r.msg}`);
     }
   });
   for (const j of jobs) await j();

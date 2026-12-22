@@ -302,21 +302,21 @@ function nextUp(lang) {
 const unitDone = (lang, u) => u.lessons.filter((l, i) => lessonDone(lessonId(lang, u, i))).length;
 
 function viewPath(lang, app) {
-  const us = units(lang), c = P.counts(lang), next = nextUp(lang);
+  const us = units(lang), c = P.counts(lang);
   const done = us.reduce((a, u) => a + unitDone(lang, u), 0), pdone = us.filter(u => u.project && projState(projId(lang, u)).done).length;
-  const open = next ? +next.page.match(/\d+/)[0] : 1;
+  const bank = window.TropPractice;
+  const chapters = us.map(u => {
+    const nodes = u.lessons.map((l, i) => ({ label: l.t, n: i + 1, href: href(lang, `u${u.n}l${i + 1}`), done: lessonDone(lessonId(lang, u, i)) }));
+    const sets = bank ? u.lessons.map((l, i) => [`u${u.n}l${i + 1}`, bank.lessons[`u${u.n}l${i + 1}`] || []]) : [];
+    const all = sets.flatMap(x => x[1]), got = all.filter(e => S().s[e.id]).length, open = sets.find(x => x[1].some(e => !S().s[e.id])) || sets[0];
+    if (all.length) nodes.push({ type: "game", label: "Chapter games", meta: `${got}/${all.length}`, href: `#${lang}-practice/${open[0]}`, done: got === all.length });
+    if (u.project) { const st = projState(projId(lang, u)); nodes.push({ type: "project", label: "Project: " + u.project.title, meta: st.done ? "built" : st.step ? `step ${st.step + 1} of ${u.project.steps.length}` : "", href: href(lang, "p" + u.n), done: !!st.done }); }
+    return { title: u.title, sub: u.blurb, nodes };
+  });
   app.innerHTML = `<section class="band"><div class="wrap tp">
     <div class="gtop"><a href="#${lang}" class="btn sm ghost">← ${esc(A.LANGS[lang].name)}</a></div>
-    <div class="sechead"><div><h2>${esc(A.LANGS[lang].name)} path</h2><p>${c.lessons} lessons and ${c.projects} real projects. Each project uses the lessons before it, and you keep what you build.</p></div></div>
-    <div class="card tp-top"><div><b>${done}/${c.lessons} lessons · ${pdone}/${c.projects} projects</b><div class="pbar"><i style="width:${(done + pdone) / (c.lessons + c.projects) * 100}%"></i></div></div>
-      ${next ? `<a class="btn pri" href="${href(lang, next.page)}">${done || pdone ? "Continue" : "Start"}: ${esc(next.label)} →</a>` : "<b class=\"pass\">Path complete. Amazing work!</b>"}</div>
-    ${us.map(u => {
-      const d = unitDone(lang, u), st = u.project ? projState(projId(lang, u)) : {};
-      return `<details class="card tp-unit" ${u.n === open ? "open" : ""}><summary><span class="tp-num">${u.n}</span><span><b>${esc(u.title)}</b><small>${esc(u.blurb)}</small></span><span class="tp-count">${d}/${u.lessons.length}${st.done ? " ★" : ""}</span></summary>
-        <ol>${u.lessons.map((l, i) => `<li><a href="${href(lang, `u${u.n}l${i + 1}`)}"><span>${i + 1}. ${esc(l.t)}</span><span class="pass">${lessonDone(lessonId(lang, u, i)) ? "✓" : ""}</span></a></li>`).join("")}</ol>
-        ${u.project ? `<a class="tp-proj" href="${href(lang, "p" + u.n)}"><small>Project ${u.n}${st.done ? " · built ✓" : st.step ? ` · step ${st.step + 1} of ${u.project.steps.length}` : ""}</small><b>${esc(u.project.title)}</b><span>${esc(u.project.blurb)}</span></a>` : ""}
-      </details>`;
-    }).join("")}
+    <div class="sechead"><div><h2>${esc(A.LANGS[lang].name)} path</h2><p>${c.lessons} lessons and ${c.projects} real projects. ${done}/${c.lessons} lessons and ${pdone}/${c.projects} projects done.</p></div></div>
+    ${A.mapHtml(chapters)}
     <p class="status">Prefer a quick overview? <a href="#${lang}-learn">Short lessons and glossary</a>.</p>
   </div></section>`;
 }
@@ -574,6 +574,12 @@ P.view = (api, lang, page, app) => {
   viewPath(lang, app);
 };
 P.stop = () => { if (stopLive) { stopLive(); stopLive = null; } };
+P.final = (api, lang, sub, app) => {
+  A = api; P.stop();
+  const [l, n] = sub.split("/"), g = (P.finals[l] || [])[n - 1];
+  if (!g) { location.hash = "#" + l + "-map"; return; }
+  viewProject(l, app, { id: `${l}-final${n}`, lessons: [], project: g }, null, { href: `#${l}-map`, label: "Map", tag: "Final build" });
+};
 P.units = units;
 P.projectStart = projectStart;
 })();

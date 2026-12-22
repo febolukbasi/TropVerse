@@ -324,6 +324,8 @@ function parseHash() {
   if (pl) return { page: "pagelab", sub: pl[1] || "" };
   const d = h.match(/^(js)-practice\/([a-z0-9]+)$/);
   if (d) return { lang: d[1], game: "practice", sub: d[2] };
+  const mp = h.match(/^(py|java|cs|cpp|html|css)-(map|final)(?:\/([123]))?$/);
+  if (mp) return { lang: mp[1], game: mp[2], sub: mp[3] || "" };
   const m = h.match(/^(py|js|java|cs|cpp|html|css)(?:-(oracle|bugs|blanks|order|match|lightning|lab|learn))?$/);
   if (m) return { lang: m[1], game: m[2] || "" };
   return { page: h };
@@ -347,6 +349,8 @@ function route() {
     else if (g === "learn") viewLearn(r.lang);
     else if (g === "path") viewPathPage(r.lang, r.sub);
     else if (g === "practice") viewPractice(r.lang, r.sub, 0);
+    else if (g === "map") viewMap(r.lang);
+    else if (g === "final") viewFinal(r.lang, +r.sub || 1);
   } else {
     ctx = { daily: false };
     if (r.page === "pagelab") viewPathPage("js", r.sub, true); else
@@ -437,6 +441,7 @@ function viewLang(lang) {
     ${langBar(lang)}
     <div class="sechead" style="margin-top:18px"><div style="display:flex;gap:14px;align-items:center">${mono(lang, 56)}<div><h2>${esc(L.name)}</h2><p>${esc(L.blurb)} ${solvedLang(lang)}/${totalIn(lang)} exercises solved.</p></div></div>${diffSeg()}</div>
     ${PATHS[lang] ? `<a class="tile" href="#${lang}-path" style="border-color:var(--accent);margin-bottom:14px"><h3>${esc(L.name)} learning path →</h3><p>${PATH_INFO[lang]}</p><div class="meta"><span>${Object.keys(S.path).filter(k => k.startsWith(lang + "-")).length} lessons done</span><span>${Object.entries(S.proj).filter(([k, v]) => k.startsWith(lang + "-") && v.done).length} projects built</span></div></a>` : ""}
+    ${PATHS[lang] ? "" : `<a class="tile" href="#${lang}-map" style="border-color:var(--accent);margin-bottom:14px"><h3>${esc(L.name)} learning map →</h3><p>Three chapters that show what to do next: lessons, games and a ${lang === "java" || lang === "cs" || lang === "cpp" ? "final challenge" : "final project"}.</p></a>`}
     <div class="grid">${gamesFor(lang).map(tile).join("")}</div>
     ${lang === "java" || lang === "cpp" ? `<p class="status" style="margin-top:14px">Short ${esc(L.name)} snippets are shown as if they run inside <code>main()</code>${lang === "cpp" ? " with the standard headers and <code>using namespace std;</code>" : ""}.</p>` : ""}
   </div></section>`;
@@ -444,6 +449,74 @@ function viewLang(lang) {
 }
 function diffSeg() { return `<div class="seg" role="group" aria-label="Difficulty">${LVL.map((l, i) => `<button data-lv="${i}" class="${S.pref === i ? "on" : ""}">${l}</button>`).join("")}</div>`; }
 function bindSeg(after) { $$(".seg [data-lv]").forEach(b => b.onclick = () => { S.pref = +b.dataset.lv; save(); for (const k in cur) delete cur[k]; after ? after() : route(); }); }
+
+/* ---------- learning maps ---------- */
+/* chapters: [{ title, sub, nodes: [{ label, href, done, meta, type }] }]. The first unfinished node is "next". */
+function mapHtml(chapters) {
+  let next = null;
+  for (const c of chapters) for (const n of c.nodes) if (!next && !n.done) next = n;
+  const icon = n => n.done ? "✓" : n.type === "game" ? "▶" : n.type === "project" ? "★" : n.n;
+  return (next ? `<div class="card tp-top"><div><span class="status">Next up</span><b>${esc(next.label)}</b></div><a class="btn pri" href="${next.href}">Go →</a></div>` : '<div class="card"><b class="pass">Every stop is done. Amazing work!</b></div>') +
+    chapters.map((c, i) => `<section class="card tp-chapter"><h3><span class="tp-num">${i + 1}</span> ${esc(c.title)} <small>${c.nodes.filter(n => n.done).length}/${c.nodes.length}</small></h3>${c.sub ? `<p class="status">${esc(c.sub)}</p>` : ""}
+      <ol class="tp-map">${c.nodes.map(n => `<li class="${n.type || "lesson"}${n.done ? " done" : ""}${n === next ? " next" : ""}"><a href="${n.href}"${n === next ? ' aria-current="step"' : ""}><span class="tp-node" aria-hidden="true">${icon(n)}</span><span class="tp-label">${esc(n.label)}${n.meta ? `<small>${esc(n.meta)}</small>` : ""}</span>${n.done ? '<span class="sr">done</span>' : ""}</a></li>`).join("")}</ol></section>`).join("");
+}
+/* Lessons, then games, then a final build or challenge, for each difficulty level. */
+function chaptersFor(lang) {
+  const ls = items(lang, "lessons"), per = Math.ceil(ls.length / 3);
+  return [1, 2, 3].map(lv => {
+    const nodes = ls.slice((lv - 1) * per, lv * per).map((l, i) => ({ label: l.title, n: (lv - 1) * per + i + 1, href: `#${lang}-learn`, done: !!S.read[l.id], open: () => { lessonCur[lang] = l; } }));
+    for (const kind of PUZZLES) {
+      const set = items(lang, kind).filter(x => x.lvl === lv), got = set.filter(x => S.s[x.id]).length;
+      if (set.length) nodes.push({ type: "game", label: GAMES[kind].name, meta: `${got}/${set.length}`, href: `#${lang}-${kind}`, done: got === set.length, open: () => { S.pref = lv; delete cur[lang + kind]; } });
+    }
+    const lab = lang === "py" && items("py", "labs").find(x => x.id === "py-l" + (18 + lv));
+    if (lab) nodes.push({ type: "project", label: "Project: " + lab.title, href: "#py-lab", done: !!S.s[lab.id], open: () => { labCur.py = lab; labMode.py = "lab"; S.pref = 0; } });
+    else if (lang === "html" || lang === "css") nodes.push({ type: "project", label: "Final build", href: `#${lang}-final/${lv}`, done: !!(S.proj[`${lang}-final${lv}`] || {}).done });
+    else if (lang !== "py") nodes.push({ type: "project", label: "Final challenge", meta: "5 puzzles, get 4 right", href: `#${lang}-final/${lv}`, done: !!(S.proj[`${lang}-final${lv}`] || {}).done });
+    return { title: LVL[lv], nodes };
+  });
+}
+function viewMap(lang) {
+  const chapters = chaptersFor(lang), all = chapters.flatMap(c => c.nodes);
+  app.innerHTML = `<section class="band"><div class="wrap tp">
+    <div class="gtop"><a href="#${lang}" class="btn sm ghost">← ${esc(LANGS[lang].name)}</a><span class="status">${all.filter(n => n.done).length}/${all.length} stops done</span></div>
+    <div class="sechead"><div><h2>${esc(LANGS[lang].name)} learning map</h2><p>Read the lessons, play the games, then finish each chapter. You can jump ahead whenever you like.</p></div></div>
+    ${mapHtml(chapters)}</div></section>`;
+  // some stops need to pick the right lesson or level before the page opens
+  $$("a[href]", app).forEach(a => a.addEventListener("click", () => {
+    const label = a.querySelector(".tp-label");
+    let next = null; for (const n of all) if (!next && !n.done) next = n;
+    const node = label ? all[$$(".tp-map a", app).indexOf(a)] : a.classList.contains("pri") ? next : null;
+    if (node && node.open) node.open();
+  }));
+}
+/* Java, C# and C++ can't run in a browser, so their chapter ends with a challenge; HTML and CSS end with a build. */
+function viewFinal(lang, lv) {
+  if (lang === "html" || lang === "css") return viewPathPage("js", `${lang}/${lv}`, "final");
+  if (lang === "py") { location.hash = "#py-map"; return; }
+  const pick = (kind, n) => shuffle(items(lang, kind).filter(x => x.lvl === lv)).slice(0, n).map(item => ({ kind, item }));
+  const set = [...pick("oracle", 2), ...pick("bugs", 1), ...pick("blanks", 1), ...pick("order", 1)];
+  let at = 0, right = 0;
+  const back = `#${lang}-map`;
+  const show = () => {
+    const { kind, item } = set[at], last = at === set.length - 1;
+    keyHandler = null;
+    drill = { last, back, label: "See my score", result: ok => { if (ok) right++; }, next: () => { if (last) return end(); at++; show(); } };
+    app.innerHTML = `<section class="band"><div class="wrap game">
+      <div class="gtop"><a href="${back}" class="btn sm ghost">← Map</a><span class="status">${LVL[lv]} final · ${at + 1} of ${set.length}</span></div>
+      <div class="gtop"><h1>${GAMES[kind].name}</h1><span class="combo" id="combo"></span></div><div class="card" id="gcard"></div></div></section>`;
+    ({ oracle: playOracle, bugs: playBug, blanks: playBlank, order: playOrder })[kind](lang, item, $("#gcard"));
+    window.scrollTo(0, 0);
+  };
+  const end = () => {
+    const pass = right >= 4, id = `${lang}-final${lv}`;
+    if (pass && !(S.proj[id] || {}).done) { S.proj[id] = { done: 1 }; addXP(100); confetti(180); checkAch(); save(); }
+    drill = null;
+    app.innerHTML = `<section class="band"><div class="wrap game"><div class="card" style="text-align:center"><h2>${right}/${set.length} right</h2><p>${pass ? "Chapter passed!" : "You need 4 of 5. Have another go."}</p><div class="actions" style="justify-content:center">${pass ? "" : '<button class="btn pri" id="again">Try again</button>'}<a class="btn" href="${back}">Back to the map</a></div></div></div></section>`;
+    const a = $("#again"); if (a) a.onclick = () => viewFinal(lang, lv);
+  };
+  show();
+}
 
 /* ---------- puzzle games ---------- */
 let drill = null; // practising one lesson: { next(), last }
@@ -479,7 +552,7 @@ function viewPractice(lang, lesson, at) {
   const found = set.map(e => ({ kind: e.kind, item: items(lang, e.kind).find(x => x.id === e.id) }));
   const { kind, item } = found[at], last = at === found.length - 1, back = `#${lang}-path/${lesson}`;
   keyHandler = null;
-  drill = { last, back, next: () => last ? (location.hash = back) : viewPractice(lang, lesson, at + 1) };
+  drill = { last, back, label: "Back to the lesson", next: () => last ? (location.hash = back) : viewPractice(lang, lesson, at + 1) };
   app.innerHTML = `<section class="band"><div class="wrap game">
     <div class="gtop"><a href="${back}" class="btn sm ghost">← Lesson</a><span class="status">${found.filter(f => S.s[f.item.id]).length}/${found.length} solved</span></div>
     <div class="gtop"><h1>${GAMES[kind].name} <span style="color:var(--mute);font-weight:600;font-size:.6em">${esc(item.topic)}</span></h1><span class="combo" id="combo">${combo >= 2 ? "Combo ×" + combo : ""}</span></div>
@@ -494,7 +567,7 @@ function head(lang, kind, item) {
   return `<div class="qhead"><span class="pill l${item.lvl}">${LVL[item.lvl]}</span>${item.topic ? `<span>${esc(item.topic)}</span>` : ""}<span>· #${items(lang, kind).indexOf(item) + 1} of ${items(lang, kind).length}</span>${item.ctx ? `<span class="ctx">${esc(item.ctx)}</span>` : ""}${S.s[item.id] ? '<span class="pass">✓ solved</span>' : ""}</div>`;
 }
 const revealBlock = html => `<div class="reveal"><button class="btn sm ghost" data-reveal>Reveal answer</button><div class="ans hidden">${html}</div></div>`;
-const nextBtns = () => drill ? `<button class="btn pri" data-next>${drill.last ? "Back to the lesson" : "Next →"}</button>` : ctx.daily ? '<a class="btn pri" href="#daily">Back to Daily Trio</a>' : '<button class="btn pri" data-next>Next puzzle →</button>';
+const nextBtns = () => drill ? `<button class="btn pri" data-next>${drill.last ? drill.label : "Next →"}</button>` : ctx.daily ? '<a class="btn pri" href="#daily">Back to Daily Trio</a>' : '<button class="btn pri" data-next>Next puzzle →</button>';
 function wireCommon(card, lang, kind, item, st) {
   card.querySelector("[data-reveal]").onclick = e => {
     card.querySelector(".ans").classList.remove("hidden"); e.target.remove();
@@ -508,6 +581,7 @@ function wireCommon(card, lang, kind, item, st) {
 const qualityOf = st => st.revealed || S.r[st.id] ? .25 : (st.hint || st.misses) ? .5 : 1;
 function finish(card, kind, item, st, ok, msg, el) {
   st.done = true;
+  if (drill && drill.result) drill.result(ok);
   const fb = card.querySelector(".fb");
   if (ok) {
     const xp = award(kind, item, qualityOf(st), el);
@@ -1041,13 +1115,13 @@ function loadPath(lang) {
   return pathLoads[lang] || (pathLoads[lang] = Promise.all([
     addAsset("link", { rel: "stylesheet", href: "css/path.css" }),
     window.acorn ? null : script("acorn.min"), window.TropPath && window.TropPath.view ? null : script("engine"),
-  ]).then(() => Promise.all(PATHS[lang].concat("guided").map(script))).catch(e => { delete pathLoads[lang]; if (window.TropPath) delete window.TropPath.paths[lang]; throw e; }));
+  ]).then(() => Promise.all(PATHS[lang].concat("guided", "finals").map(script))).catch(e => { delete pathLoads[lang]; if (window.TropPath) delete window.TropPath.paths[lang]; throw e; }));
 }
-const pathApi = { LANGS, esc, hlCode, editorKeys, addXP, beep, confetti, checkAch, save, modal: (h, b) => modal(h, b), closeModal: () => closeModal(), state: () => S };
+const pathApi = { LANGS, mapHtml: c => mapHtml(c), esc, hlCode, editorKeys, addXP, beep, confetti, checkAch, save, modal: (h, b) => modal(h, b), closeModal: () => closeModal(), state: () => S };
 function viewPathPage(lang, page, lab) {
   const here = location.hash;
   if (!(window.TropPath && window.TropPath.paths && window.TropPath.paths[lang] && window.TropPath.paths[lang].length === PATHS[lang].length)) app.innerHTML = '<div class="wrap band"><p class="status"><span class="spin"></span> Loading the path…</p></div>';
-  loadPath(lang).then(() => { if (location.hash === here) { window.TropPath[lab ? "lab" : "view"](pathApi, lang, page, app); window.scrollTo(0, 0); } })
+  loadPath(lang).then(() => { if (location.hash === here) { window.TropPath[lab === "final" ? "final" : lab ? "lab" : "view"](pathApi, lang, page, app); window.scrollTo(0, 0); } })
     .catch(() => { if (location.hash === here) app.innerHTML = '<div class="wrap band"><p class="note">The learning path couldn\'t load. Check your connection and <button class="btn sm" onclick="location.reload()">try again</button></p></div>'; });
 }
 

@@ -45,3 +45,25 @@ iframe.tp-hidden { position: fixed; left: -2000px; top: 0; width: 360px; height:
 .tp > a.tp-proj { margin-bottom: 18px; }
 .tp .grid h3 { margin-bottom: 0; }
 .tp-view.tall iframe { height: 540px; }
+
+.tp-chapter h3 { display: flex; align-items: center; gap: 10px; }
+.tp-chapter h3 small { margin-left: auto; font-size: 14px; color: var(--mute); }
+.tp-map { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 16px 6px; }
+.tp-map li { position: relative; }
+.tp-map li::after { content: ""; position: absolute; top: 25px; left: calc(50% + 30px); width: calc(100% - 54px); border-top: 3px dotted var(--line); }
+.tp-map li:last-child::after { display: none; }
+.tp-map li.done::after { border-color: var(--accent); }
+.tp-map a { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; text-align: center; }
+.tp-node { width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; background: var(--card2); border: 2px solid var(--line); transition: transform .15s; }
+.tp-map li.game .tp-node { border-radius: 16px; }
+.tp-map li.project .tp-node { border-color: var(--amber); color: var(--amber); font-size: 22px; }
+.tp-map li.done .tp-node { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.tp-map li.next .tp-node { border-color: var(--accent); animation: tp-pulse 1.6s ease-in-out infinite; }
+.tp-map a:hover .tp-node { transform: scale(1.08); }
+.tp-label { font-size: 13px; line-height: 1.3; color: var(--mute); overflow-wrap: anywhere; }
+.tp-label small { display: block; }
+.tp-map li.next .tp-label { color: var(--ink); font-weight: 700; }
+.tp .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@keyframes tp-pulse { 50% { box-shadow: 0 0 0 7px color-mix(in srgb, var(--accent) 25%, transparent); } }
+@media (max-width: 600px) { .tp-map { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.tp-chapter { overflow: hidden; }
