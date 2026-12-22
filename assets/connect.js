@@ -2,13 +2,13 @@
    something in the right tool. Used by the hub, the Ctrl K panel on every tool, and add.html.
 
    An action is a small object: {a: "food" | "eat" | "water" | "weight" | "workout" | "spend" | "save" | "split" |
-   "wish" | "note" | "shop" | "cards" | "recipe" | "pack" | "qr" | "open", …}. Every action goes through clean() first.
+   "wish" | "note" | "shop" | "cards" | "recipe" | "pack" | "packtrip" | "budgettrip" | "zones" | "qr" | "open", …}. Every action goes through clean() first.
    deliver() puts it in the shared inbox and loads the tool in a hidden frame, so the tool itself saves it. */
 (function () {
   "use strict";
   var TV = window.TropVerse, esc = TV.esc;
   var CHAT_URL = "https://claude.ai/artifact/Gr27scLB84z8Kt22rApSuo";
-  var KEYS = { tropgym: "tropgym.v1", tropbudget: "tropbudget.v1", tropnotes: "tropnotes.v1", tropshop: "tropshop.v1", tropcards: "tropcards.v1", tropchef: "tropchef.v1", tropsave: "tropsave.v1", tropsplit: "tropsplit.v1", troppack: "troppack.v1", trally: "trally.v1" };
+  var KEYS = { tropgym: "tropgym.v1", tropbudget: "tropbudget.v1", tropnotes: "tropnotes.v1", tropshop: "tropshop.v1", tropcards: "tropcards.v1", tropchef: "tropchef.v1", tropsave: "tropsave.v1", tropsplit: "tropsplit.v1", troppack: "troppack.v1", tropzone: "tropzone.v1", trally: "trally.v1" };
   var CATS = { groceries: "Groceries", housing: "Rent & housing", bills: "Bills & utilities", transport: "Transport", food: "Eating out", fun: "Going out & fun", shopping: "Shopping", subs: "Subscriptions", health: "Health & care", study: "Study", gifts: "Gifts", other: "Other", salary: "Salary", side: "Side income", giftin: "Gift", refund: "Refund", otherin: "Other income" };
   var INCOME = ["salary", "side", "giftin", "refund", "otherin"];
   var MEALS = ["breakfast", "lunch", "snack", "dinner"];
@@ -26,6 +26,8 @@
     var d = new Date(v + "T12:00:00");
     return isNaN(d) || Math.abs(d - Date.now()) > 400 * 864e5 ? dayKey() : v;
   }
+  function day(v) { return typeof v === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v) ? v : ""; }
+  function words(v) { return list(v, 12).map(function (w) { return str(w, 20); }).filter(function (w) { return /^[a-z]+$/.test(w); }); }
   function past(v) { var d = date(v); return d > dayKey() ? dayKey() : d; }
   function when(d) { return d === dayKey() ? "" : d === dayKey(-1) ? "yesterday" : new Date(d + "T12:00:00").toLocaleDateString(undefined, { day: "numeric", month: "short" }); }
   function cur(v) { v = str(v, 3).toUpperCase(); return /^[A-Z]{3}$/.test(v) ? v : ""; }
@@ -56,9 +58,26 @@
       case "wish": o = str(x.name, 120); return o ? { a: "wish", name: o, price: r2(num(x.price, 1e7)), qty: Math.max(1, Math.round(num(x.qty, 999))), link: /^https?:\/\/\S+$/i.test(str(x.link, 500)) ? str(x.link, 500) : "", notes: str(x.notes, 300) } : null;
       case "note": o = str(x.text, 20000); return o || str(x.title, 1) ? { a: "note", title: str(x.title, 100) || o.split("\n")[0].slice(0, 60), text: o } : null;
       case "shop": items = list(x.items, 100).map(function (i) { return str(i, 80).replace(/\s+/g, " "); }).filter(Boolean); return items.length ? { a: "shop", items: items } : null;
-      case "cards": items = list(x.cards, 300).map(function (c) { return c && { f: str(c.f, 300), r: str(c.r, 200), b: str(c.b, 600) }; }).filter(function (c) { return c && c.f && c.b; }); return items.length ? { a: "cards", title: str(x.title, 60) || "New cards", cards: items } : null;
+      case "cards": items = list(x.cards, 300).map(function (c) { return c && { f: str(c.f, 300), r: str(c.r, 200), b: str(c.b, 600) }; }).filter(function (c) { return c && c.f && c.b; }); if (!items.length) return null;
+        o = { a: "cards", title: str(x.title, 60) || "New cards", cards: items };
+        if (/^[a-z]{2,3}(-[A-Z]{2})?$/.test(x.lang)) o.lang = x.lang;
+        if (/^[\w-]{1,40}$/.test(x.lib)) o.lib = x.lib;
+        if (["fb", "bf", "mix"].indexOf(x.dir) >= 0) o.dir = x.dir;
+        if (str(x.icon, 8)) o.icon = str(x.icon, 8);
+        if (num(x.perDay, 100)) o.perDay = Math.round(num(x.perDay, 100));
+        return o;
       case "recipe": o = str(x.text, 6000); return o ? { a: "recipe", name: str(x.name, 80) || "Recipe", servings: Math.round(num(x.servings, 100)) || 4, text: o } : null;
       case "pack": items = list(x.items, 80).map(function (i) { return str(i, 80); }).filter(Boolean); return items.length ? { a: "pack", items: items } : null;
+      // a whole trip from TravelTropia's trip mode
+      case "packtrip":
+        o = str(x.trip, 40); if (!o) return null;
+        var swap = {}; Object.keys(x.swap || {}).slice(0, 10).forEach(function (k) { swap[k.slice(0, 80)] = str(x.swap[k], 80); });
+        return { a: "packtrip", trip: o, name: str(x.name, 50) || "My trip", nights: Math.max(1, Math.round(num(x.nights, 60))), weather: words(x.weather), acts: words(x.acts), abroad: x.abroad === true, flying: x.flying === true, carry: x.carry === true, laundry: x.laundry === true, swap: swap, extra: list(x.extra, 30).map(function (i) { return str(i, 80); }).filter(Boolean) };
+      case "budgettrip":
+        o = str(x.trip, 40); if (!o || !cur(x.currency)) return null;
+        var plan = {}; Object.keys(x.plan || {}).forEach(function (k) { if (CATS[k] && INCOME.indexOf(k) < 0 && num(x.plan[k], 1e7)) plan[k] = r2(num(x.plan[k], 1e7)); });
+        return Object.keys(plan).length ? { a: "budgettrip", trip: o, name: str(x.name, 60) || "My trip", start: day(x.start), end: day(x.end), currency: cur(x.currency), plan: plan, limit: r2(num(x.limit, 1e7)) } : null;
+      case "zones": items = list(x.zones, 9).map(function (z) { return str(z, 50); }).filter(function (z) { return /^[A-Za-z_]+(\/[A-Za-z_+-]+){1,2}$/.test(z); }); return items.length ? { a: "zones", home: str(x.home, 50), zones: items } : null;
       case "qr": o = str(x.text, 1500); return o ? { a: "qr", text: o } : null;
       case "open": o = TV.find(str(x.site, 20)); return o && o.id !== "trophub" ? { a: "open", site: o.id, why: str(x.why, 120) } : null;
     }
@@ -66,7 +85,7 @@
   }
 
   /* ---- where it goes and how to say it ---- */
-  function target(x) { return { food: "tropgym", eat: "tropgym", water: "tropgym", weight: "tropgym", workout: "tropgym", spend: "tropbudget", save: "tropsave", split: "tropsplit", wish: "trally", note: "tropnotes", shop: "tropshop", cards: "tropcards", recipe: "tropchef", pack: "troppack", qr: "tropqr", open: x.site }[x.a]; }
+  function target(x) { return { food: "tropgym", eat: "tropgym", water: "tropgym", weight: "tropgym", workout: "tropgym", spend: "tropbudget", save: "tropsave", split: "tropsplit", wish: "trally", note: "tropnotes", shop: "tropshop", cards: "tropcards", recipe: "tropchef", pack: "troppack", packtrip: "troppack", budgettrip: "tropbudget", zones: "tropzone", qr: "tropqr", open: x.site }[x.a]; }
   function describe(x) {
     var d = x.date ? when(x.date) : "", tail = d ? " · " + d : "";
     switch (x.a) {
@@ -84,6 +103,9 @@
       case "cards": return ["Make flashcards", x.title + " · " + plural(x.cards.length, "card")];
       case "recipe": return ["Save a recipe", x.name];
       case "pack": return ["Add to packing list", x.items.slice(0, 6).join(", ") + (x.items.length > 6 ? " +" + (x.items.length - 6) : "")];
+      case "packtrip": return ["Make a packing list", x.name + " · " + plural(x.nights, "night")];
+      case "budgettrip": return ["Make a trip budget", x.name + " · " + cash(x.limit || Object.keys(x.plan).reduce(function (a, k) { return a + x.plan[k]; }, 0), x.currency)];
+      case "zones": return ["Add clocks", x.zones.map(function (z) { return z.split("/").pop().replace(/_/g, " "); }).join(", ")];
       case "qr": return ["Make a QR code", x.text.slice(0, 60)];
       case "open": return ["Open " + TV.find(x.site).name, x.why || TV.find(x.site).desc];
     }

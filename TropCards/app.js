@@ -220,8 +220,12 @@
   // notes, lists and text sent from other tools become a new deck
   TV.receive("tropcards", (m) => {
     if (m.kind === "cards" && m.data) { // ready-made cards; the same title adds to that deck
-      const name = String(m.data.title || "New cards").slice(0, 60), have = state.decks.find((x) => x.name.toLowerCase() === name.toLowerCase());
-      const deck = have || createDeck(name, "📥"), n = addCards(deck, m.data.cards); save();
+      const name = String(m.data.title || "New cards").slice(0, 60), x = m.data, have = state.decks.find((d) => (x.lib && d.lib === x.lib) || d.name.toLowerCase() === name.toLowerCase());
+      const deck = have || createDeck(name, x.icon || "📥", x.lang, x.lib), n = addCards(deck, x.cards);
+      if (!have) { if (x.dir) deck.dir = x.dir; if (x.perDay) deck.newPerDay = x.perDay; } // travel phrases bring their own language and pace
+      if (have && x.lib && !have.lib) have.lib = x.lib;
+      save();
+      if (have && !n && x.lib) return `“${deck.name}” is already complete`;
       if (window.top === window.self) setTimeout(() => go("#/deck/" + deck.id), 0);
       return n ? `${n} card${n === 1 ? "" : "s"} in “${name}”` : { ok: false, info: `“${name}” already has ${m.data.cards.length === 1 ? "that card" : "those cards"}.` };
     }

@@ -214,7 +214,9 @@
     const b = e.target.closest(".tv-icon-btn");
     if (!b) return;
     const l = current();
-    l.items = l.items.filter((i) => i.id !== b.closest("[data-id]").dataset.id);
+    const id = b.closest("[data-id]").dataset.id, gone = l.items.find((i) => i.id === id);
+    if (l.trip && gone && gone.auto) l.gone = [...(l.gone || []), gone.name]; // an update of the trip doesn't bring it back
+    l.items = l.items.filter((i) => i.id !== id);
     save(); render();
   });
   $("addForm").addEventListener("submit", (e) => {
@@ -255,10 +257,45 @@
     try { await navigator.clipboard.writeText(text); TV.toast("List copied"); } catch (err) { TV.toast("Couldn't copy here"); }
   });
 
+  /* A trip from TravelTropia's trip mode: the same list as the form makes, plus what this trip needs.
+     Sending the trip again updates its list: ticks, your own items and removed items stay as they are. */
+  const wordsOf = (s) => s.toLowerCase().replace(/\(.*?\)/g, "").split(/[^a-z]+/).filter((w) => w.length > 3).map((w) => w.replace(/(es|s)$/, ""));
+  function fromTrip(x) {
+    const known = (arr, all) => (arr || []).filter((k) => all.some((a) => a[0] === k));
+    const trip = { nights: Math.min(60, x.nights), weather: known(x.weather, WEATHER), acts: known(x.acts, ACTS), abroad: x.abroad, flying: x.flying, carry: x.carry, laundry: x.laundry };
+    const swap = x.swap || {}, items = [];
+    build(trip).forEach((i) => { const to = i.name in swap ? swap[i.name] : i.name; if (to) items.push({ ...i, name: to, auto: true }); });
+    (x.extra || []).forEach((name) => {
+      const w = wordsOf(name); // "Swimwear & flip-flops" is already covered by "Swimwear" and "Sandals / flip-flops"
+      const have = new Set(items.flatMap((i) => wordsOf(i.name)));
+      if (w.length && w.filter((y) => have.has(y)).length / w.length < 0.6) items.push({ id: uid(), cat: "Activity", name, qty: 1, done: false, auto: true });
+    });
+    const old = state.lists.find((l) => l.trip === x.trip);
+    if (!old) {
+      const l = { id: uid(), trip: x.trip, name: x.name, ...trip, items, created: Date.now() };
+      state.lists.unshift(l); state.lists = state.lists.slice(0, 20); state.active = l.id;
+      return { list: l, made: true };
+    }
+    const gone = new Set(old.gone || []), was = new Map(old.items.map((i) => [i.name.toLowerCase(), i]));
+    const next = items.filter((i) => !gone.has(i.name)).map((i) => { const o = was.get(i.name.toLowerCase()); return o ? { ...i, id: o.id, done: o.done } : i; });
+    const names = new Set(next.map((i) => i.name.toLowerCase()));
+    old.items.forEach((i) => { if (!names.has(i.name.toLowerCase()) && (!i.auto || i.done)) next.push(i); });
+    Object.assign(old, trip, { name: x.name, items: next, celebrated: false }); state.active = old.id;
+    return { list: old, made: false };
+  }
+  const wanted = (location.hash.match(/^#trip=([\w-]+)$/) || [])[1], tripList = wanted && state.lists.find((l) => l.trip === wanted);
+  if (tripList && state.active !== tripList.id) { state.active = tripList.id; save(); }
+
   render();
   // sent from the hub box, the Ctrl K panel or the Claude chat
   TV.receive("troppack", (m) => {
-    const x = m.data; if (m.kind !== "pack" || !x || !x.items) return false;
+    const x = m.data;
+    if (m.kind === "packtrip" && x && x.trip) {
+      const { list, made } = fromTrip(x); save(); render();
+      if (made) TV.log("troppack", "Made a packing list", list.name);
+      return `${made ? "New list" : "Updated"} “${list.name}”: ${list.items.length} items`;
+    }
+    if (m.kind !== "pack" || !x || !x.items) return false;
     const l = current() || state.lists[state.lists.length - 1]; if (!l) return { ok: false, info: "Make a packing list in TropPack first." };
     const have = new Set(l.items.map((i) => i.name.toLowerCase())), add = x.items.filter((n) => !have.has(n.toLowerCase()));
     add.forEach((name) => l.items.push({ id: uid(), cat: "Extras", name, qty: 1, done: false }));

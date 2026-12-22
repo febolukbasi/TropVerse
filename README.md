@@ -103,6 +103,13 @@ Then open http://localhost:8000.
 
 ## What changed in this version
 
+**December 2026, part 18: trip mode.** Every trip in TravelTropia has a Trip mode tab. One tap makes
+a packing list in TropPack (weather, activities, plug type, visa papers), a trip budget in
+TropBudget (planned against spent, per category and per day), clocks in TropZone and a deck of
+travel phrases in TropCards (41 languages, paced to the departure date). Updating a trip keeps
+ticks, your own items, spending and learned cards, and there is an undo. The phrases are in
+`TravelTropia/assets/js/phrases.js`, the time zones in `timezones.js`; the tools receive a trip
+through `assets/connect.js` (`packtrip`, `budgettrip`, `zones`, `cards`).
 **December 2026, part 17: levels and friend battles.** Things you do in any tool earn XP
 (`TropVerse.log` gives 10, `TropVerse.award(site, xp, why)` gives extra), with levels, a day
 streak and badges (`assets/levels.js`) on the home page and in the account window. They sync

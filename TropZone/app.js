@@ -191,6 +191,19 @@
   }
   function renderAll() { renderClocks(); renderPlanner(); }
   readShared();
+  // the clocks for a trip (TravelTropia's trip mode): right after home
+  TV.receive("tropzone", (m) => {
+    const x = m.data; if (m.kind !== "zones" || !x || !Array.isArray(x.zones)) return false;
+    const fresh = !TV.load(KEY, null), known = (z) => ALL.includes(z), home = real(x.home || "");
+    if (fresh) state.zones = [known(home) ? home : HOME]; // the example cities make room
+    const want = [...new Set(x.zones.map(real))].filter(known), add = want.filter((z) => !state.zones.includes(z));
+    if (!want.length) return { ok: false, info: "This browser doesn't know that time zone." };
+    if (!add.length) return `${want.map(cityOf).join(", ")}: already on your clocks`;
+    const room = 10 - state.zones.length, put = add.slice(0, Math.max(0, room));
+    if (!put.length) return { ok: false, info: "You already have 10 clocks. Remove one in TropZone first." };
+    state.zones.splice(1, 0, ...put); save();
+    return `Clock${put.length === 1 ? "" : "s"} for ${put.map(cityOf).join(", ")}${put.length < add.length ? ". The rest didn't fit: 10 clocks at most" : ""}`;
+  });
   renderAll();
   // keep the clocks live, on the minute
   setInterval(renderClocks, 15000);

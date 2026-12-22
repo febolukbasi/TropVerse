@@ -640,7 +640,7 @@ function vHome(m){
   <div class="grid g3 section">
     <div class="card pad" style="grid-column:span 2">${upcoming?`<div class="spread"><h3>Next adventure</h3>${STATUS_PILL.upcoming}</div>
       <div class="countdown" style="margin-top:14px"><div class="big">${daysUntil(upcoming.start)}</div><div><b>${daysUntil(upcoming.start)===0?"Today!":"days to go"}</b><div class="sub">${esc(upcoming.title)}</div><div class="muted">${fmtD(upcoming.start)} · ${dn(upcoming.days.length)} <span class="flags">${upcoming.countries.map(flag).join("")}</span></div><div class="row" style="margin-top:6px;gap:4px">${upcoming.group.map(p=>avatar(p,26)).join("")}</div></div></div>
-      <div class="row" style="margin-top:16px"><button class="btn sm pri" data-a="open-trip" data-id="${upcoming.id}">Open itinerary ${ic("arrow","sm")}</button><button class="btn sm" data-a="open-trip" data-id="${upcoming.id}" data-tab="docs">${ic("shield","sm")} Visa & safety</button><button class="btn sm" data-a="open-trip" data-id="${upcoming.id}" data-tab="pack">${ic("lug","sm")} Packing</button></div>`
+      <div class="row" style="margin-top:16px"><button class="btn sm pri" data-a="open-trip" data-id="${upcoming.id}">Open itinerary ${ic("arrow","sm")}</button><button class="btn sm" data-a="open-trip" data-id="${upcoming.id}" data-tab="mode">${ic("sparkles","sm")} Trip mode</button><button class="btn sm" data-a="open-trip" data-id="${upcoming.id}" data-tab="docs">${ic("shield","sm")} Visa & safety</button><button class="btn sm" data-a="open-trip" data-id="${upcoming.id}" data-tab="pack">${ic("lug","sm")} Packing</button></div>`
       :`<h3>Next adventure</h3><div class="empty" style="padding:24px 10px"><div class="big">🗓️</div>No dated trips yet. Give a trip a start date and a countdown appears here.</div>`}</div>
     ${triviaCard()}
   </div>
@@ -838,6 +838,7 @@ function vTrip(m){
   const t=getTrip(S.tripId);if(!t){go("trips");return;}
   m.innerHTML=`<div class="topbar no-print"><button class="btn ghost" data-a="go" data-v="trips">${ic("left","sm")} My trips</button>
    <div class="row">
+    ${S.tab==="mode"||S.edit?"":`<button class="btn pri" data-a="tab" data-k="mode">${ic("sparkles","sm")} Trip mode</button>`}
     ${S.edit?`<button class="btn pri" data-a="edit-off">${ic("check","sm")} Done editing</button>`:`<button class="btn" data-a="edit-on">${ic("edit","sm")} Edit</button>`}
     ${t.status==="completed"?`<button class="btn" data-a="uncomplete">${ic("undo","sm")} Not completed</button>`:`<button class="btn earth" data-a="complete">${ic("flag","sm")} Mark completed</button>`}
     <button class="btn" data-a="tab" data-k="docs">${ic("shield","sm")} Visa & safety</button>
@@ -852,7 +853,7 @@ function vTrip(m){
 function tripBody(t,preview){
   window.TT_TRIP_DATE=t.start||"";if(t.start)ensureTripWeather(t);
   const st=STYLES.find(s=>s.id===t.style);const stops=tripStops(t);const ed=S.edit&&!preview;const b=computeBudget(t);const n=t.group.length;
-  const tabs=[["itin","list","Itinerary"],["map","map","Map & route"],["book","bed","Flights & stays"],["budget","wallet","Budget"],["needs","check","What you need"],["docs","shield","Visa & safety"],["pack","lug","Packing"],["dares","target","Challenges"],["notes","note","Notes"]].concat(isCloud()&&!preview?[["chat","coffee","Chat"]]:[]);
+  const tabs=[["itin","list","Itinerary"]].concat(preview?[]:[["mode","sparkles","Trip mode"]]).concat([["map","map","Map & route"],["book","bed","Flights & stays"],["budget","wallet","Budget"],["needs","check","What you need"],["docs","shield","Visa & safety"],["pack","lug","Packing"],["dares","target","Challenges"],["notes","note","Notes"]]).concat(isCloud()&&!preview?[["chat","coffee","Chat"]]:[]);
   const tab=S.tab;
   const head=`<div class="thead">${scene(t.style||"custom",190)}<div class="over">
     ${ed?`<input class="inp" data-f="title" value="${esc(t.title)}">`:`<h1>${esc(t.title)}</h1>`}
@@ -872,6 +873,8 @@ function tripBody(t,preview){
     <div class="grid two" style="grid-template-columns:minmax(0,2fr) minmax(260px,1fr);align-items:start">${street?`<div class="lmap" id="lmap" style="height:470px"></div>`:tripMap(t)}
       <div class="card pad"><h3 style="margin-bottom:12px">Route</h3><div class="legs">${stops.map((s,i)=>`<div class="leg"><b class="nb">${i+1}</b><span class="fl">${flag(s.cc)}</span><div style="flex:1"><b>${esc(s.name)}</b><div class="muted">${plural(s.nights,"day")}${(()=>{const w=stopWx(t,i);return w?` · ${WX_ICON(w.code)} ${w.max}°/${w.min}°${w.rainDays?` · ${plural(w.rainDays,"rainy day")}`:""}`:"";})()}</div>${PR(s.cc)?`<div class="muted">≈ ${money(dailyPP(s.cc,t.tier||"comfort",t.style))} pp/day · <a href="#" data-a="prices" data-cc="${s.cc}">prices</a></div>`:""}</div><button class="btn icon ghost" data-a="meet-city" data-n="${esc(cityQ(s.name))}" title="Meet-ups here">${ic("coffee","sm")}</button></div>${legs[i]?`<div class="muted" style="padding-left:14px">${legs[i].em} ${legs[i].mode} · ${fmtDist(legs[i].km)} · ~${legs[i].hrs} h</div>`:""}`).join("")}</div>
       ${stops.length>1?`<div class="muted" style="margin-top:12px">Total distance ≈ ${fmtDist(legs.reduce((s,l)=>s+l.km,0))}</div>`:""}${stops.some(s=>s.approx)?`<div class="muted" style="margin-top:6px">≈ = approximate location</div>`:""}</div></div>`;
+  } else if(tab==="mode"&&!preview){
+    body=modeHTML(t);
   } else if(tab==="needs"){
     body=needsHTML(t,preview);
   } else if(tab==="book"){
@@ -898,7 +901,7 @@ function tripBody(t,preview){
   } else if(tab==="pack"){
     const P=t.packing||[];const done=P.filter(p=>p.done).length;
     body=`<div class="card pad" style="max-width:720px"><div class="spread"><h3>Packing list</h3><span class="pill g">${done}/${P.length} packed</span></div>
-    <div class="muted">${t.luggage==="checked"?"🧳 Checked bag – usually max 20–23 kg.":"🎒 Carry-on only – usually max 7–10 kg and liquids ≤100 ml."}</div>
+    <div class="muted">${t.luggage==="checked"?"🧳 Checked bag – usually max 20–23 kg.":"🎒 Carry-on only – usually max 7–10 kg and liquids ≤100 ml."}${preview?"":` Want a full list with amounts? <a href="#" data-a="tab" data-k="mode">Trip mode</a> makes one in TropPack.`}</div>
     <div class="bar" style="margin:12px 0 14px"><i style="width:${P.length?done/P.length*100:0}%;background:var(--earth-strong)"></i></div>
     ${(()=>{const ws=tripStops(t).map((s,i)=>stopWx(t,i)).filter(Boolean);if(!ws.length||preview)return "";const mn=Math.min(...ws.map(w=>w.min)),mx=Math.max(...ws.map(w=>w.max)),rain=ws.reduce((s,w)=>s+w.rainDays,0);const have=new Set(P.map(p=>norm(p.text)));
       const sug=[];if(mn<=8)sug.push("Warm coat, hat & gloves");if(mn<=14&&mn>8)sug.push("Warm layer for the evenings");if(mx>=27)sug.push("Sunscreen & sun hat","Light, breathable clothes");if(rain>=2)sug.push("Umbrella or rain jacket","Waterproof shoes");const s2=sug.filter(x=>!have.has(norm(x)));
@@ -1432,7 +1435,11 @@ document.addEventListener("click",async e=>{
   case "uncomplete": t.status="planning"; rer(); toast("Trip set back to planning (countries stay crossed off)"); break;
   case "edit-on": S.edit=true; S.tab="itin"; render(); break;
   case "edit-off": S.edit=false; rer(); toast("Changes saved ✓"); break;
-  case "tab": S.tab=el.dataset.k; render(); break;
+  case "tab": S.tab=el.dataset.k; if(S.tab==="mode")S.edit=false; render(); break;
+  case "tm-chip": {const p=tmPick(t,tmState(t)),k=el.dataset.k,v=el.dataset.v,l=p[k];p.M[k]=l.includes(v)?l.filter(x=>x!==v):[...l,v];p.M.res=null;render();break;}
+  case "tm-share": tmPick(t,tmState(t)).M.all=el.dataset.v==="1"; render(); break;
+  case "tm-go": tmRun(t); break;
+  case "tm-undo": {const M=S.mode;if(M&&M.undo){M.undo();M.undo=null;M.res=null;render();toast("Undone");}break;}
   case "share": copyText(tripText(t),"Itinerary copied as text 📋"); break;
   case "print": try{closeModal();window.print();}catch(err){toast("Printing isn't available here");} break;
   case "export": closeModal(); exportModal(); break;
@@ -1525,6 +1532,7 @@ document.addEventListener("change",async e=>{
   if(el.dataset.done&&t){const [d,i]=el.dataset.done.split("|");const it=t.days.find(x=>x.id===d).items.find(x=>x.id===i);it.done=el.checked;el.closest(".item").classList.toggle("done",el.checked);if(it.cat==="dare"&&el.checked)toast("🎯 Dare done! +25 XP");save();return;}
   if(el.dataset.need&&t){t.needs=t.needs||{};if(el.checked)t.needs[el.dataset.need]=true;else delete t.needs[el.dataset.need];save();render();return;}
   if(el.hasAttribute("data-expguide")){EXP.guide=el.checked;EXP.canvas=null;exportModal();return;}
+  if(el.dataset.tm&&t){tmPick(t,tmState(t)).M.off[el.dataset.tm]=!el.checked;render();return;}
   if(el.dataset.pack&&t){t.packing.find(x=>x.id===el.dataset.pack).done=el.checked;save();render();return;}
   if(el.dataset.chal&&t){const c=t.challenges.find(x=>x.id===el.dataset.chal);c.done=el.checked;if(el.checked)toast(`${c.em} Challenge complete! +${XP_OF[c.lvl]} XP`);save();render();return;}
   if(el.hasAttribute("data-memadd")&&el.value&&t){const u=el.value;const pr=CL.profiles[u]||{};t.members=[...new Set([...(t.members||[]),u])];if(!t.group.some(p=>p.uid===u))t.group.push({id:uid(),uid:u,name:pr.name||"Friend",age:30,passport:DB.profile.passports[0],passports:[DB.profile.passports[0]]});syncGroup(t);save();render();shareModal();toast(`${esc(pr.name||"Friend")} added – they can now see and edit this trip`);return;}
@@ -2230,6 +2238,121 @@ async function vPublic(m,id){
   if(!t){mm.innerHTML=`<div class="card empty"><div class="big">🔒</div><h3>This trip isn't available</h3><p class="sub">It may be private, or the link is wrong.</p></div>`;return;}
   S.tab=S.tab&&["itin","map","book","docs","pack"].includes(S.tab)?S.tab:"itin";
   mm.innerHTML=`<div class="muted" style="margin-bottom:10px">Shared itinerary · read-only</div>`+tripBody(t,true).replace(/<button class="mbtn"[^>]*>/,'<span class="mbtn">').replace(/(<span class="mbtn">[\s\S]*?)<\/button>/,"$1</span>");
+}
+
+/* ---------- Trip mode: one tap sets up TropPack, TropBudget, TropZone and TropCards for this trip ----------
+   Each tool keeps its own copy and saves it itself (assets/connect.js opens it in a hidden frame). What is already
+   set up is read back from the tools, so this page stores nothing extra in the trip. */
+const TM_W=[["hot","☀️ Hot"],["mild","🌤️ Mild"],["cold","🧣 Cold"],["rain","🌧️ Rain"],["snow","❄️ Snow"]];
+const TM_A=[["city","🏙️ City"],["beach","🏖️ Beach"],["hiking","🥾 Hiking"],["business","💼 Work"],["ski","⛷️ Skiing"],["camping","⛺ Camping"],["festival","🎪 Festival"],["dinner","🍷 Going out"],["sport","🏃 Sport"],["baby","🍼 With a baby"]];
+const TM_ACTS={outdoors:["hiking"],beach:["beach"],ski:["ski"],food:["city","dinner"],roadtrip:["city","hiking"],romantic:["city","dinner"]};
+const TM_WANT={horse:"hiking",hike:"hiking",desert:"hiking",beach:"beach",dive:"beach",ski:"ski",night:"dinner"};
+const LANG_CODE={Spanish:"es",French:"fr",German:"de",Italian:"it",Portuguese:"pt",Dutch:"nl",Turkish:"tr",Japanese:"ja","Mandarin Chinese":"zh",Mandarin:"zh",Cantonese:"yue",Korean:"ko",Greek:"el",Swedish:"sv",Norwegian:"no",Danish:"da",Finnish:"fi",Icelandic:"is",Polish:"pl",Czech:"cs",Hungarian:"hu",Croatian:"hr",Bosnian:"bs",Montenegrin:"bs",Serbian:"sr",Romanian:"ro",Bulgarian:"bg",Russian:"ru",Ukrainian:"uk",Arabic:"ar",Swahili:"sw",Thai:"th",Vietnamese:"vi",Indonesian:"id",Malay:"ms",Hindi:"hi",Filipino:"tl",Sinhala:"si",Nepali:"ne",Mongolian:"mn",Kazakh:"kk"};
+const CITY_LANG={Geneva:"fr",Lausanne:"fr",Montreux:"fr",Lugano:"it",Locarno:"it",Montreal:"fr","Quebec City":"fr",Brussels:"fr",Bruxelles:"fr"};
+const toolData=k=>{try{return JSON.parse(LS.get(k))||{};}catch(e){return {};}};
+const langsOf=cc=>String((CTRY[cc]||{}).lang||"").split(/,\s*/).map(n=>cc==="BR"&&n==="Portuguese"?"pt-BR":cc==="TW"&&/^Mandarin/.test(n)?"zh-TW":LANG_CODE[n]||(/^English/.test(n)?"en":"")).concat(["UZ","TJ","TM","AM"].includes(cc)?["ru"]:[]).filter(Boolean);
+function tmLangs(t){
+  const known=new Set(["en"]);[DB.profile.home,...DB.profile.passports].forEach(cc=>{const l=langsOf(cc)[0];if(l){known.add(l);known.add(l.split("-")[0]);}});
+  const all=[],on=[];const add=(a,l)=>{if(l&&l!=="en"&&!a.includes(l))a.push(l);};
+  (t.countries||[]).forEach(cc=>{const L=langsOf(cc);const st=tripStops(t).filter(s=>s.cc===cc);
+    const own=st.map(s=>CITY_LANG[cityQ(s.name).trim()]||"");own.concat(L).forEach(l=>add(all,l));
+    own.concat(!st.length||own.includes("")?(["KZ","KG"].includes(cc)?L:L.slice(0,1)):[]).forEach(l=>{if(!known.has(l)&&!known.has(l.split("-")[0]))add(on,l);});});
+  return {all,on};
+}
+const phrasesOf=l=>PHRASES[l][3].split("|").map((x,i)=>{const [f,r]=x.split("~");return {f,r:r||"",b:PHRASES_EN.split("|")[i]};}).filter(c=>c.f!=="-");
+/* weather: the real numbers when the trip has dates, otherwise a guess from latitude and month */
+function tmWeather(t){
+  const ws=tripStops(t).map((s,i)=>stopWx(t,i)).filter(Boolean);const out=new Set();
+  if(ws.length){let days=0,rain=0;ws.forEach(w=>{days+=w.days.length;rain+=w.rainDays;out.add(w.max>=25?"hot":w.max>=13?"mild":"cold");if(w.min<=6)out.add("cold");if(w.max<=3||w.days.some(d=>(d.code>=71&&d.code<=77)||d.code===85||d.code===86))out.add("snow");});if(rain/Math.max(1,days)>=.3)out.add("rain");
+    return {real:true,w:[...out],min:Math.min(...ws.map(w=>w.min)),max:Math.max(...ws.map(w=>w.max))};}
+  const mo=t.start?parseD(t.start).getMonth():null;
+  tripStops(t).forEach(s=>{const la=Math.abs(s.lat);const sea=mo==null?0:Math.cos((mo-6.5)/6*Math.PI)*(s.lat<0?-1:1);const day=33-.0068*la*la+la*.2*sea;out.add(day>=25?"hot":day>=13?"mild":"cold");});
+  if(t.style==="beach")out.add("hot");if(t.style==="ski"){out.clear();out.add("cold");out.add("snow");}
+  return {real:false,w:out.size?[...out]:["mild"]};
+}
+function tmActs(t){const a=new Set(TM_ACTS[t.style]||["city"]);allWants(t).forEach(w=>TM_WANT[w]&&a.add(TM_WANT[w]));if(t.group.some(p=>+p.age<3))a.add("baby");return [...a];}
+/* time zones */
+function tzAt(cc,lat,lng){const z=CC_TZ[cc];if(!z||typeof z==="string")return z||"";let best="",bd=1e9;Object.keys(z).forEach(k=>z[k].split(" ").forEach(p=>{const [a,b]=p.split(",").map(Number);const d=lat==null?0:dist({lat,lng},{lat:a,lng:b});if(d<bd){bd=d;best=k;}}));return best;}
+function tzOffset(tz,ts){try{const p={};new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric"}).formatToParts(ts).forEach(x=>{p[x.type]=+x.value;});return Math.round((Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-Math.floor(ts/6e4)*6e4)/6e4);}catch(e){return null;}}
+const tzCity=z=>z.split("/").pop().replace(/_/g," ");
+function tmZones(t){
+  const h=homeCity();const home=tzAt(h.cc,h.lat,h.lng)||Intl.DateTimeFormat().resolvedOptions().timeZone;const at=t.start?parseD(t.start).getTime()+432e5:Date.now();const h0=tzOffset(home,at);const by={};
+  const st=tripStops(t);(st.length?st:(t.countries||[]).map(cc=>({cc,name:cname(cc),lat:(CTRY[cc]||{}).capLat,lng:(CTRY[cc]||{}).capLng}))).forEach(s=>{const z=tzAt(s.cc,s.lat,s.lng);if(z&&z!==home&&tzOffset(z,at)!=null)(by[z]=by[z]||new Set()).add(cityQ(s.name).trim());});
+  return {home,list:Object.keys(by).map(z=>({tz:z,places:[...by[z]],diff:tzOffset(z,at)-h0}))};
+}
+const tzDiff=m=>m===0?"same time as home":`${m>0?"+":"−"}${Math.floor(Math.abs(m)/60)}${Math.abs(m)%60?":"+String(Math.abs(m)%60).padStart(2,"0"):""} h`;
+/* what the four tools already have for this trip */
+function tmState(t){
+  const list=(toolData("troppack.v1").lists||[]).find(l=>l.trip===t.id);
+  const B=toolData("tropbudget.v1"),bud=(B.trips||[]).find(x=>x.id===t.id);
+  const zones=toolData("tropzone.v1").zones||[];const same=(a,b)=>a===b||(tzOffset(a,Date.now())===tzOffset(b,Date.now())&&/Calcutta|Katmandu|Saigon|Kiev|Rangoon|Godthab|Faeroe|Enderbury/.test(a+b));
+  const decks=toolData("tropcards.v1").decks||[];
+  return {list,bud,spent:bud?(B.tx||[]).filter(x=>x.trip===t.id).reduce((s,x)=>s+(x.kind==="in"?-1:1)*x.amount,0):0,cur:B.currency,hasZone:z=>zones.some(a=>same(a,z)),deck:l=>decks.find(d=>d.lib==="phrases-"+l)};
+}
+/* choices on the page; they start from the trip, or from the packing list that was made before */
+function tmPick(t,st){
+  if(!S.mode||S.mode.id!==t.id)S.mode={id:t.id,off:{},w:null,a:null,l:null,all:false,res:null};
+  const M=S.mode,wx=tmWeather(t);
+  return {M,wx,w:M.w||(st.list?st.list.weather:wx.w),a:M.a||(st.list?st.list.acts:tmActs(t)),L:tmLangs(t),get l(){return M.l||this.L.on;}};
+}
+function tmBudget(t,all){
+  const b=computeBudget(t),n=all?1:t.group.length||1;const saved=toolData("tropbudget.v1");
+  const fresh=!(saved.tx||[]).length&&!(saved.recur||[]).length&&!Object.keys(saved.limits||{}).length&&!(saved.trips||[]).length;
+  const code=fresh?curCode():saved.currency||"EUR";const rate=code==="EUR"?1:fxRate(code);if(!rate)return {code,error:true};
+  const r=v=>Math.round(v*rate/n);
+  const plan={transport:r(b.flights+b.bags+b.local+b.transport),housing:r(b.lodging),food:r(b.food),fun:r(b.acts)};
+  return {code,plan,total:Object.values(plan).reduce((a,v)=>a+v,0),limit:t.myBudget?Math.round(t.myBudget/(fxRate(curCode())||1)*rate/n):0};
+}
+const cashIn=(v,code)=>{try{return new Intl.NumberFormat("en-US",{style:"currency",currency:code,maximumFractionDigits:0}).format(v);}catch(e){return v+" "+code;}};
+const TM_CATS=[["transport","✈️ Flights & transport"],["housing","🛏️ Places to stay"],["food","🍽️ Food & drink"],["fun","🎟️ Activities"]];
+function modeHTML(t){
+  if(!(t.countries||[]).length)return `<div class="card empty"><div class="big">🧭</div><p>Add a country or city to this trip first. Then trip mode can set everything up.</p><button class="btn pri" data-a="tab" data-k="itin">Open the itinerary</button></div>`;
+  const st=tmState(t),p=tmPick(t,st),M=p.M,TV=window.TropVerse;const n=t.group.length,Z=tmZones(t),b=tmBudget(t,M.all);
+  const langs=p.l.filter(l=>PHRASES[l]),done={pack:!!st.list,budget:!!st.bud,zones:Z.list.length>0&&Z.list.every(z=>st.hasZone(z.tz)),cards:langs.length>0&&langs.every(l=>st.deck(l))};
+  const can={pack:true,budget:!b.error&&b.total>0,zones:Z.list.length>0,cards:langs.length>0};const any=Object.values(done).some(Boolean);
+  const chips=(list,on,k)=>`<div class="tm-chips">${list.map(([id,l])=>`<button type="button" class="chip sm ${on.includes(id)?"on":""}" aria-pressed="${on.includes(id)}" data-a="tm-chip" data-k="${k}" data-v="${id}">${l}</button>`).join("")}</div>`;
+  const card=(k,site,title,body,status,href)=>{const s=TV.find(site);const on=can[k]&&!M.off[k];return `<section class="card pad tm-card ${on?"":"off"}"><div class="tm-head"><span class="tm-ic" style="background:${s.color}">${TV.glyph(s)}</span><div><h3>${title}</h3><div class="muted">${s.name}</div></div>${can[k]?`<label class="tm-sw"><input type="checkbox" data-tm="${k}" ${on?"checked":""} aria-label="Include ${title.toLowerCase()}"><span></span></label>`:""}</div>
+    ${body}${status?`<div class="tm-foot"><span class="tm-ok">✓ ${status}</span><a class="btn sm" href="${href}">Open ${s.name}</a></div>`:""}</section>`;};
+  const nights=Math.max(1,t.days.length-1);
+  const pack=`<div class="tm-lbl">Weather <span class="muted">${p.wx.real?`${p.wx.min}° to ${p.wx.max}° on your dates`:t.start?"a guess from the season":"a guess: add dates to use real weather"}</span></div>${chips(TM_W,p.w,"w")}<div class="tm-lbl">What you'll do</div>${chips(TM_A,p.a,"a")}
+    <div class="muted">${plural(nights,"night")} · ${t.luggage==="checked"?"checked bag":"hand luggage only"}${nights>=10?" · with a laundry stop":""}</div>`;
+  const bud=b.error?`<div class="muted">There's no exchange rate for ${esc(b.code)} right now. Try again when you're online.</div>`:`${n>1?`<div class="seg sm"><button class="${M.all?"":"on"}" data-a="tm-share" data-v="0">My share</button><button class="${M.all?"on":""}" data-a="tm-share" data-v="1">Everyone</button></div>`:""}
+    <div class="tm-big">${cashIn(b.limit||b.total,b.code)}<span class="muted">${b.limit?`your own budget · estimate ${cashIn(b.total,b.code)}`:"estimated"}</span></div>${TM_CATS.filter(c=>b.plan[c[0]]>0).map(c=>`<div class="tm-row"><span>${c[1]}</span><b>${cashIn(b.plan[c[0]],b.code)}</b></div>`).join("")}`;
+  const now=Date.now();
+  const zon=Z.list.length?Z.list.map(z=>`<div class="tm-row"><span><b>${esc(tzCity(z.tz))}</b><span class="muted">${z.places.some(x=>norm(x)!==norm(tzCity(z.tz)))?` for ${esc(z.places.slice(0,3).join(", "))}${z.places.length>3?` +${z.places.length-3}`:""}`:""}</span></span><b>${tzDiff(z.diff)}<small>${new Intl.DateTimeFormat("en-GB",{timeZone:z.tz,hour:"2-digit",minute:"2-digit"}).format(now)} now</small></b></div>`).join("")+`<div class="muted">Compared with ${esc(tzCity(Z.home))}${t.start?" on your travel date":""}.</div>`:`<div class="muted">${(t.countries||[]).every(cc=>cc==="AQ")?"Expedition ships set their own time, so there's no clock to add.":"This trip is in your own time zone, so there's nothing to set up."}</div>`;
+  const none=(t.countries||[]).filter(cc=>{const L=langsOf(cc);return !L.length;});
+  const cards=`${p.L.all.length?chips(p.L.all.map(l=>[l,PHRASES[l][2]+" "+PHRASES[l][0]]),langs,"l"):""}${langs.length?langs.slice(0,2).map(l=>phrasesOf(l).filter(c=>["Hello","Thank you"].includes(c.b)).map(c=>`<div class="tm-row"><span>${c.b}</span><b lang="${PHRASES[l][1]}">${esc(c.f)}${c.r?`<small>${esc(c.r.replace(/ \(.*$/,""))}</small>`:""}</b></div>`).join("")).join(""):`<div class="muted">${p.L.all.length?"Tap a language if you'd like a deck of travel phrases.":none.length?"":"You can get by in English here."}</div>`}${none.length?`<div class="muted">There's no phrase deck yet for ${esc(none.map(cname).join(", "))}.</div>`:""}
+    ${langs.length?`<div class="muted">${plural(langs.reduce((s,l)=>s+phrasesOf(l).length,0),"phrase")}${tmPerDay(t,1)?`, spread out so you know them before you leave`:""}.</div>`:""}`;
+  const L=st.list,ld=L?L.items.filter(i=>i.done).length:0;const d0=langs.map(st.deck).find(Boolean);
+  const lim=st.bud?st.bud.limit||Object.values(st.bud.plan||{}).reduce((a,v)=>a+v,0):0;
+  const picked=Object.keys(can).filter(k=>can[k]&&!M.off[k]);
+  return `<div class="card pad tm-top"><div><h3>Set up this trip everywhere</h3><div class="muted">Makes your packing list, trip budget, clocks and phrase cards in the other TropVerse tools. ${any?"Update keeps what you already ticked, spent and learned.":"Change anything below first if you like."}</div></div><button class="btn pri tm-go" data-a="tm-go" ${picked.length&&!M.busy?"":"disabled"}>${M.busy?"Setting up…":any?"Update my trip":"Set up my trip"}</button></div>
+  ${M.res?`<div class="card pad tm-res" role="status">${M.res.map(r=>`<div>${r.ok?"✅":"⚠️"} <b>${esc(r.name)}</b> <span class="muted">${esc(r.info)}</span></div>`).join("")}${M.undo?`<button class="btn sm" data-a="tm-undo">${ic("undo","sm")} Undo</button>`:""}</div>`:""}
+  <div class="grid g2 tm-grid">${card("pack","troppack","Packing list",pack,L?`${ld} of ${L.items.length} packed`:"",verse()+"TropPack/#trip="+t.id)}${card("budget","tropbudget","Trip budget",bud,st.bud?`${cashIn(st.spent,st.cur)} of ${cashIn(lim,st.cur)} spent`:"",verse()+"TropBudget/#trips")}${card("zones","tropzone","Time zones",zon,done.zones?"on your clocks":"",verse()+"TropZone/")}${card("cards","tropcards","Local phrases",cards,done.cards?plural(langs.length,"deck")+" ready":"",verse()+"TropCards/"+(d0?"#/deck/"+d0.id:""))}</div>`;
+}
+function tmPerDay(t,n){const d=t.start?daysUntil(t.start):null;return d!=null&&d>3?clamp(Math.ceil(n/(d-2)),4,24):0;}
+function tmActions(t){
+  const st=tmState(t),p=tmPick(t,st),M=p.M;const out=[];const on=k=>!M.off[k];const name=t.title||"My trip";
+  if(on("pack")){
+    const home=DB.profile.home;const hp=(SAFETY[home]||[])[4]||(EU_EFTA.includes(home)?"C/F":"");const plugs=(t.countries||[]).filter(cc=>cc!==home).map(cc=>[cc,(SAFETY[cc]||[])[4]]);
+    const need=plugs.filter(([,x])=>!x||!hp||!plugOk(hp,x));const types=[...new Set(need.map(x=>x[1]).filter(Boolean).flatMap(x=>String(x).split(/[\/,\s]+/)).filter(x=>/^[A-O]$/.test(x)))];
+    const vis=(t.countries||[]).map(cc=>{const v=bestVisa(ppOf(meP()),cc);return [cc,v&&v.best?v.best.r[0]:"unknown"];}).filter(x=>!["free","home"].includes(x[1]));
+    out.push({a:"packtrip",trip:t.id,name,nights:Math.max(1,t.days.length-1),weather:p.w,acts:p.a,abroad:(t.countries||[]).some(cc=>cc!==home),flying:flightPlan(t).some(f=>f.fly),carry:t.luggage!=="checked",laundry:t.days.length>10,
+      swap:{"Travel adapter":need.length?"Travel adapter"+(types.length?` (type ${types.join(" / ")})`:""):"","Visa or entry permit (check if you need one)":vis.length?`Visa or entry papers: ${vis.map(([cc])=>cname(cc)).join(", ")}`.slice(0,78):""},
+      extra:[...new Set(allWants(t).flatMap(w=>WANTS[w].pack||[]))]});
+  }
+  if(on("budget")){const b=tmBudget(t,M.all);if(!b.error&&b.total>0)out.push({a:"budgettrip",trip:t.id,name,start:t.start||"",end:tripEnd(t)||"",currency:b.code,plan:b.plan,limit:b.limit});}
+  if(on("zones")){const Z=tmZones(t);if(Z.list.length)out.push({a:"zones",home:Z.home,zones:Z.list.map(z=>z.tz)});}
+  if(on("cards")){const ls=p.l.filter(l=>PHRASES[l]);const all=ls.reduce((s,l)=>s+phrasesOf(l).length,0);ls.forEach(l=>{const P=PHRASES[l],c=phrasesOf(l),each=tmPerDay(t,all);out.push({a:"cards",title:P[0]+" travel phrases",lib:"phrases-"+l,lang:P[1],icon:P[2],dir:"bf",perDay:each?Math.max(3,Math.ceil(each/ls.length)):10,cards:c});});}
+  return out;
+}
+function tmConnect(){return window.TropConnect?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement("script");s.src=verse()+"assets/connect.js";s.onload=ok;s.onerror=no;document.head.appendChild(s);});}
+async function tmRun(t){
+  const M=S.mode;if(!M||M.busy)return;M.busy=true;M.res=null;M.undo=null;render();
+  try{await tmConnect();const r=await window.TropConnect.deliver(tmActions(t));
+    M.res=r.results.map(x=>({ok:x.ok,name:window.TropVerse.find(x.site).name,info:x.info||"Done"}));M.undo=r.undo;if(r.results.some(x=>x.ok))window.TropVerse.log("traveltropia","Set up a trip",t.title);
+  }catch(e){console.warn(e);M.res=[{ok:false,name:"That didn't work",info:"Check your connection and try again."}];}
+  M.busy=false;if(S.view==="trip"&&S.tab==="mode")render();else toast("🧳 Your trip is set up");
 }
 
 /* ---------- Boot ---------- */

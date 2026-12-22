@@ -20,6 +20,9 @@
   state.tx = state.tx.filter((t) => t && t.id && t.amount > 0 && CAT[t.cat] && /^\d{4}-\d{2}-\d{2}$/.test(t.date));
   state.recur = Array.isArray(state.recur) ? state.recur.filter((r) => r && r.id && CAT[r.cat]) : [];
   state.limits = state.limits || {};
+  // trips come from TravelTropia's trip mode: {id, name, start, end, plan: {category: amount}, limit}. A payment belongs to one through t.trip.
+  const cleanTrips = (a) => (Array.isArray(a) ? a.filter((t) => t && t.id && t.plan && typeof t.plan === "object") : []);
+  state.trips = cleanTrips(state.trips);
   if (!CURRENCIES.includes(state.currency)) state.currency = "EUR";
   const save = () => TV.save(KEY, state);
   let fmt;
@@ -52,16 +55,61 @@
 
   function fillCats() {
     const list = kind === "out" ? OUT : IN;
-    $("catSel").innerHTML = list.map(([id, e, n]) => `<option value="${id}">${e} ${n}</option>`).join("");
+    const was = $("catSel").value, trip = kind === "out" && $("tripSel").value;
+    $("catSel").innerHTML = list.map(([id, e, n]) => `<option value="${id}">${trip && id === "housing" ? "🛏️ Places to stay" : `${e} ${n}`}</option>`).join("");
+    if (list.some(([id]) => id === was)) $("catSel").value = was;
   }
+
+  /* ---- trips ---- */
+  const TRIP_CATS = [["transport", "✈️", "Flights & transport", ["transport"]], ["housing", "🛏️", "Places to stay", ["housing"]], ["food", "🍽️", "Food & drink", ["food", "groceries"]], ["fun", "🎟️", "Activities", ["fun"]]];
+  const tripOn = (date) => { const t = state.trips.find((x) => x.start && x.end && date >= x.start && date <= x.end); return t ? t.id : ""; };
+  const tripMax = (t) => t.limit || Object.values(t.plan).reduce((a, v) => a + (+v || 0), 0);
+  let tripTouched = false;
+  function fillTrips() {
+    const cur = $("tripSel").value, today = dayKey(), open = state.trips.filter((t) => !t.end || t.end >= today || t.id === cur || daysBetween(t.end, today) <= 60);
+    $("tripField").hidden = !open.length || kind !== "out";
+    $("tripSel").innerHTML = `<option value="">Not for a trip</option>` + open.map((t) => `<option value="${esc(t.id)}">${esc(t.name)}</option>`).join("");
+    const pick = tripTouched ? cur : tripOn($("form").elements.date.value);
+    $("tripSel").value = open.some((t) => t.id === pick) ? pick : "";
+    fillCats();
+  }
+  const daysBetween = (a, b) => Math.round((parseDay(b) - parseDay(a)) / 864e5);
+  $("tripSel").addEventListener("change", () => { tripTouched = true; fillCats(); });
+  $("form").elements.date.addEventListener("change", () => { if (!tripTouched) fillTrips(); });
+  function renderTrips() {
+    const today = dayKey(), list = state.trips.slice().sort((a, b) => (a.end && a.end < today) - (b.end && b.end < today) || (a.start || "9").localeCompare(b.start || "9"));
+    $("trips").hidden = !list.length;
+    $("tripList").innerHTML = list.map((t) => {
+      const by = {}; let spent = 0;
+      state.tx.forEach((x) => { if (x.trip !== t.id) return; const v = x.kind === "in" ? -x.amount : x.amount; spent += v; by[x.cat] = (by[x.cat] || 0) + v; });
+      const max = tripMax(t), left = max - spent, on = t.start && t.end && today >= t.start && today <= t.end, days = on ? daysBetween(today, t.end) + 1 : 0;
+      const fmtDay = (d) => parseDay(d).toLocaleDateString(undefined, { day: "numeric", month: "short" });
+      const when = !t.start ? "No dates yet" : `${fmtDay(t.start)}${t.end ? ` – ${fmtDay(t.end)}` : ""}${t.end && t.end < today ? " · finished" : on ? " · now" : ` · in ${daysBetween(today, t.start)} day${daysBetween(today, t.start) === 1 ? "" : "s"}`}`;
+      const used = TRIP_CATS.flatMap((c) => c[3]), rest = Object.keys(by).filter((c) => !used.includes(c)).reduce((a, c) => a + by[c], 0);
+      const bar = (v, m) => `<div class="tv-progress" style="--p:${m ? Math.max(0, Math.min(100, (v / m) * 100)) : 0}%"><i></i></div>`;
+      const cls = (v, m) => (m && v > m ? "over" : m && v > m * 0.85 ? "warn" : "");
+      return `<article class="trip" data-trip="${esc(t.id)}"><div class="trip__head"><div><h3>${esc(t.name)}</h3><span class="tv-small">${when}</span></div><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-tripdel aria-label="Remove ${esc(t.name)}" title="Remove this trip">✕</button></div>
+        <div class="cat ${cls(spent, max)}">${bar(spent, max)}<div class="trip__sum"><b>${money(spent)} of ${money(max)}</b><span>${left < 0 ? `${money(-left)} over` : days ? `${money(left / days)} a day for ${days} more day${days === 1 ? "" : "s"}` : `${money(left)} left`}</span></div></div>
+        <div class="trip__cats">${TRIP_CATS.map(([id, e, n, cs]) => { const v = cs.reduce((a, c) => a + (by[c] || 0), 0), m = +t.plan[id] || 0; return v || m ? `<div class="cat ${cls(v, m)}"><div class="cat__row">${e} ${n}<b>${money(v)}${m ? ` / ${money(m)}` : ""}</b></div>${bar(v, m)}</div>` : ""; }).join("")}${rest ? `<div class="cat"><div class="cat__row">📦 Other<b>${money(rest)}</b></div></div>` : ""}</div></article>`;
+    }).join("");
+  }
+  $("tripList").addEventListener("click", (e) => {
+    if (!e.target.closest("[data-tripdel]")) return;
+    const t = state.trips.find((x) => x.id === e.target.closest("[data-trip]").dataset.trip);
+    if (!confirm(`Remove the budget for “${t.name}”? What you spent stays in your months.`)) return;
+    state.trips = state.trips.filter((x) => x !== t);
+    state.tx.forEach((x) => { if (x.trip === t.id) delete x.trip; });
+    save(); fillTrips(); render();
+  });
   $("kind").addEventListener("click", (e) => {
     const b = e.target.closest("[data-kind]");
     if (!b) return;
     kind = b.dataset.kind;
     $("kind").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
-    fillCats();
+    fillTrips();
   });
 
+  const tripName = (id) => (state.trips.find((x) => x.id === id) || {}).name || "";
   function renderYear() {
     const y = ym.slice(0, 4), months = Array.from({ length: 12 }, (_, i) => `${y}-${pad2(i + 1)}`);
     const sums = months.map((m) => { const t = state.tx.filter((x) => ymOf(x.date) === m); return { m, inc: t.filter((x) => x.kind === "in").reduce((a, x) => a + x.amount, 0), out: t.filter((x) => x.kind !== "in").reduce((a, x) => a + x.amount, 0) }; });
@@ -86,6 +134,7 @@
   $("yearChart").addEventListener("click", (e) => { const g = e.target.closest("[data-ym]"); if (g) { ym = g.dataset.ym; render(); } });
   function render() {
     setTimeout(renderYear);
+    renderTrips();
     const [y, m] = ym.split("-").map(Number);
     $("monthName").textContent = new Date(y, m - 1, 1).toLocaleDateString(undefined, { month: "long", year: "numeric" });
     const txs = state.tx.filter((t) => ymOf(t.date) === ym);
@@ -131,7 +180,7 @@
     $("list").innerHTML = list.map((t) => {
       let h = "";
       if (t.date !== lastDay) { lastDay = t.date; h = `<li class="day-h">${parseDay(t.date).toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" })}</li>`; }
-      return h + `<li data-id="${t.id}"><span class="em">${CAT[t.cat].e}</span><div class="main"><b>${esc(t.note || CAT[t.cat].n)}</b><span class="tv-small">${CAT[t.cat].n}${t.recurId ? " · ↻ monthly" : ""}</span></div><span class="amt ${t.kind === "in" ? "in" : ""}">${t.kind === "in" ? "+" : "−"}${money(t.amount)}</span><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-del aria-label="Delete">✕</button></li>`;
+      return h + `<li data-id="${t.id}"><span class="em">${CAT[t.cat].e}</span><div class="main"><b>${esc(t.note || CAT[t.cat].n)}</b><span class="tv-small">${CAT[t.cat].n}${t.recurId ? " · ↻ monthly" : ""}${t.trip && tripName(t.trip) ? ` · ✈️ ${esc(tripName(t.trip))}` : ""}</span></div><span class="amt ${t.kind === "in" ? "in" : ""}">${t.kind === "in" ? "+" : "−"}${money(t.amount)}</span><button class="tv-icon-btn tv-icon-btn--danger" type="button" data-del aria-label="Delete">✕</button></li>`;
     }).join("");
     $("empty").hidden = list.length > 0;
 
@@ -147,6 +196,7 @@
     const amount = Math.round(parseFloat(f.amt.value) * 100) / 100;
     if (!(amount > 0) || !f.date.value) return;
     const t = { id: uid(), amount, cat: f.cat.value, note: f.note.value.trim().slice(0, 60), date: f.date.value, kind };
+    if (kind === "out" && f.trip.value) t.trip = f.trip.value;
     if (f.rep.checked) {
       const r = { id: uid(), amount, cat: t.cat, note: t.note, day: +f.date.value.slice(8), start: ymOf(f.date.value), kind, skip: [] };
       state.recur.push(r);
@@ -198,21 +248,32 @@
   $("importFile").addEventListener("change", async (e) => {
     const f = e.target.files[0]; e.target.value = "";
     if (!f) return;
-    try { const j = JSON.parse(await f.text()); if (!Array.isArray(j.tx)) throw 0; state = { recur: [], limits: {}, currency: "EUR", ...j }; setFmt(); materialize(); save(); render(); TV.toast("Imported"); }
+    try { const j = JSON.parse(await f.text()); if (!Array.isArray(j.tx)) throw 0; state = { recur: [], limits: {}, currency: "EUR", ...j }; state.trips = cleanTrips(state.trips); fillTrips(); setFmt(); materialize(); save(); render(); TV.toast("Imported"); }
     catch (err) { TV.toast("That file isn't a TropBudget backup"); }
   });
   $("form").elements.date.value = dayKey();
-  fillCats();
+  fillTrips();
   materialize();
   // sent from the hub box, the Ctrl K panel or the Claude chat
   TV.receive("tropbudget", (m) => {
+    if (m.kind === "budgettrip" && m.data && m.data.trip) {
+      const y = m.data, fresh = !state.tx.length && !state.recur.length && !state.trips.length && !Object.keys(state.limits).length;
+      if (fresh && CURRENCIES.includes(y.currency)) { state.currency = y.currency; $("currency").value = y.currency; setFmt(); }
+      if (y.currency !== state.currency) return { ok: false, info: `Your budget is in ${state.currency} and this trip is in ${y.currency}.` };
+      const old = state.trips.find((t) => t.id === y.trip), trip = { id: y.trip, name: y.name, start: y.start, end: y.end, plan: y.plan, limit: y.limit };
+      if (old) Object.assign(old, trip); else state.trips.push(trip);
+      save(); fillTrips();
+      return `${old ? "Updated" : "New trip budget"}: ${money(tripMax(trip))}`;
+    }
     const x = m.data || {}, amount = Math.round(x.amount * 100) / 100;
     if (m.kind !== "spend" || !(amount > 0)) return false;
     if (x.currency && x.currency !== state.currency) return { ok: false, info: `Your budget is in ${state.currency} and this is in ${x.currency}. Convert it first.` };
     const t = { id: uid(), amount, cat: CAT[x.cat] ? x.cat : x.kind === "in" ? "otherin" : "other", note: String(x.note || "").slice(0, 60), date: x.date, kind: x.kind === "in" ? "in" : "out" };
+    if (t.kind === "out" && tripOn(t.date)) t.trip = tripOn(t.date);
     state.tx.push(t); ym = ymOf(t.date); save();
     TV.log("tropbudget", t.kind === "in" ? "Logged income" : "Logged an expense", `${money(amount)} ${CAT[t.cat].n}`);
     return `${money(amount)}${t.note ? " " + t.note : ""} · ${CAT[t.cat].n}${t.date === dayKey() ? "" : " · " + t.date}`;
   });
   render();
+  if (location.hash === "#trips" && state.trips.length) $("trips").scrollIntoView();
 })();

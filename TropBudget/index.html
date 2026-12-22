@@ -46,6 +46,14 @@
     .tx .main b { display: block; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .tx .amt { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
     .tx .amt.in { color: var(--tv-ok); }
+    .trips { display: grid; gap: 22px; }
+    .trip { display: grid; gap: 12px; }
+    .trip + .trip { border-top: 1px solid var(--tv-line); padding-top: 20px; }
+    .trip__head { display: flex; align-items: flex-start; gap: 10px; }
+    .trip__head > div { flex: 1; min-width: 0; }
+    .trip__head h3 { margin: 0; font-size: 17px; overflow-wrap: anywhere; }
+    .trip__sum { font-size: 14px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 14px; }
+    .trip__cats { display: grid; gap: 12px 22px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
     .day-h { padding: 14px 2px 4px; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--tv-text-3); border-bottom: 0 !important; }
     .limits { display: grid; gap: 8px; }
     .limits label { display: grid; grid-template-columns: 1fr 120px; align-items: center; gap: 8px; font-size: 14px; }
@@ -77,6 +85,7 @@
           <div class="tv-segmented seg2" id="kind"><button type="button" data-kind="out" aria-pressed="true">Expense</button><button type="button" data-kind="in" aria-pressed="false">Income</button></div>
           <label class="tv-field"><span class="tv-label">Amount</span><input class="tv-input amount-in" name="amt" type="number" inputmode="decimal" min="0.01" step="0.01" required placeholder="0.00"></label>
           <label class="tv-field"><span class="tv-label">Category</span><select class="tv-select" name="cat" id="catSel"></select></label>
+          <label class="tv-field" id="tripField" hidden><span class="tv-label">Trip <span class="tv-small">counts toward its budget</span></span><select class="tv-select" name="trip" id="tripSel"></select></label>
           <label class="tv-field"><span class="tv-label">Note <span class="tv-small">optional</span></span><input class="tv-input" name="note" maxlength="60" placeholder="e.g. Albert Heijn"></label>
           <label class="tv-field"><span class="tv-label">Date</span><input class="tv-input" name="date" type="date" required></label>
           <label class="tv-check"><input type="checkbox" name="rep"> Repeats every month</label>
@@ -103,6 +112,7 @@
         </section>
       </aside>
       <section class="tv-stack">
+        <div class="tv-card tv-card--pad" id="trips" hidden><div class="tv-card__head"><h2>Trips</h2><a class="tv-btn tv-btn--sm" href="../TravelTropia/app.html#trips">Plan in TravelTropia</a></div><div class="trips" id="tripList"></div></div>
         <div class="two" style="margin-top:0">
           <div class="tv-card tv-card--pad"><div class="tv-card__head"><h2>Where it went</h2></div><div class="chart"><svg id="donut" viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Spending by category"></svg><ul class="legend" id="legend"></ul></div></div>
           <div class="tv-card tv-card--pad"><div class="tv-card__head"><h2>Categories</h2></div><div class="cats" id="cats"></div></div>
