@@ -104,10 +104,10 @@ function hlHTML(code) {
 }
 
 /* ---------- state ---------- */
-const fresh = () => ({ v: 2, handle: "", color: 0, xp: 0, s: {}, r: {}, reveals: 0, bestCombo: 0, runs: 0, lbest: {}, lplays: {}, mbest: {}, mplays: 0, read: {}, daily: {}, streak: 0, lastDaily: "", ach: {}, friends: [], out: [], ans: {}, week: { k: "", xp: 0 }, pref: 0, lang: "py", sound: 1, created: Date.now(), updated: 0, path: {}, proj: {}, pages: {} });
+const fresh = () => ({ v: 2, handle: "", color: 0, xp: 0, s: {}, r: {}, reveals: 0, bestCombo: 0, runs: 0, lbest: {}, lplays: {}, mbest: {}, mplays: 0, read: {}, daily: {}, streak: 0, lastDaily: "", ach: {}, friends: [], out: [], ans: {}, week: { k: "", xp: 0 }, pref: 0, lang: "py", sound: 1, created: Date.now(), updated: 0, path: {}, proj: {}, pages: {}, review: {}, reviewed: 0, learned: 0 });
 function sanitize(raw) {
   const r = Object.assign(fresh(), raw && typeof raw === "object" ? raw : {});
-  for (const k of ["s", "r", "daily", "ach", "ans", "read", "mbest", "path", "proj", "pages"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
+  for (const k of ["s", "r", "daily", "ach", "ans", "read", "mbest", "path", "proj", "pages", "review"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
   if (typeof r.lbest === "number") r.lbest = { py: r.lbest };
   if (typeof r.lplays === "number") r.lplays = { py: r.lplays };
   for (const k of ["lbest", "lplays"]) if (!r[k] || typeof r[k] !== "object" || Array.isArray(r[k])) r[k] = {};
@@ -254,6 +254,12 @@ const ACH = [
   ["read25", "Scholar", "Read 25 lessons", () => Object.keys(S.read).length >= 25],
   ["build1", "Builder", "Finish your first project", () => Object.values(S.proj).some(p => p && p.done)],
   ["jsgrad", "JavaScript Graduate", "Build all 5 JavaScript projects", () => [1, 2, 3, 4, 5].every(n => S.proj["js-p" + n] && S.proj["js-p" + n].done)],
+  ["build2", "Page Maker", "Finish a Page Lab starter project", () => ["js-theme", "js-tip"].some(k => S.proj[k] && S.proj[k].done)],
+  ["healthy", "Clean Bill of Health", "Pass the health check on your own page", () => !!S.pages.healthy],
+  ["chapter1", "Chapter Champion", "Pass a learning-map final", () => Object.keys(S.proj).some(k => /-final\d$/.test(k) && S.proj[k].done)],
+  ["chapter3", "Cartographer", "Pass finals in 3 languages", () => new Set(Object.keys(S.proj).filter(k => /-final\d$/.test(k) && S.proj[k].done).map(k => k.split("-")[0])).size >= 3],
+  ["review1", "Second Chance", "Remember a puzzle you once missed", () => S.reviewed >= 1],
+  ["review10", "Long Memory", "Learn 10 puzzles for good in Smart review", () => S.learned >= 10],
   ["daily1", "Sunrise", "Complete a Daily Trio", () => Object.values(S.daily).some(d => d && d.o && d.b && d.f)],
   ["streak3", "Three-Day Run", "Reach a 3-day streak", () => S.streak >= 3],
   ["streak7", "Week Strong", "Reach a 7-day streak", () => S.streak >= 7],
@@ -293,7 +299,57 @@ function award(kind, item, quality, el) {
   checkAch(); save();
   return xp;
 }
-function miss() { combo = 0; beep("bad"); }
+function miss(lang, kind, item) { combo = 0; beep("bad"); if (item && REVIEW_KINDS.includes(kind)) { S.review[item.id] = { lang, kind, n: 0, due: inDays(REVIEW_DAYS[0]) }; save(); } }
+
+/* ---------- smart review ---------- */
+/* A missed puzzle comes back after 1 day, then 3 days later, then 7. A miss starts it over. */
+const REVIEW_DAYS = [1, 3, 7], REVIEW_KINDS = ["oracle", "bugs", "blanks", "order"];
+const inDays = n => { const d = new Date(); d.setDate(d.getDate() + n); return ymd(d); };
+function reviewList() {
+  return Object.entries(S.review).map(([id, r]) => r && LANGS[r.lang] && REVIEW_KINDS.includes(r.kind) && { id, ...r, item: items(r.lang, r.kind).find(x => x.id === id) }).filter(r => r && r.item);
+}
+const reviewDue = () => reviewList().filter(r => r.due <= today()).sort((a, b) => a.due < b.due ? -1 : a.due > b.due ? 1 : 0);
+/* called for every right answer: only a clean one, on or after the due date, moves a puzzle on */
+function reviewPassed(item, st) {
+  const r = S.review[item.id];
+  if (!r || r.due > today() || st.misses || st.revealed) return "";
+  S.reviewed++;
+  const n = r.n + 1;
+  if (n >= REVIEW_DAYS.length) { delete S.review[item.id]; S.learned++; return "You remembered it three times, so it leaves your review."; }
+  S.review[item.id] = Object.assign({}, r, { n, due: inDays(REVIEW_DAYS[n]) });
+  return `It comes back in ${REVIEW_DAYS[n]} days.`;
+}
+function viewReview() {
+  const due = reviewDue(), all = reviewList(), later = all.filter(r => r.due > today()).sort((a, b) => a.due < b.due ? -1 : 1);
+  const nice = d => new Date(d + "T12:00").toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" });
+  app.innerHTML = `<section class="band"><div class="wrap game">
+    <div class="sechead"><div><h2>Smart review</h2><p>Puzzles you miss come back after 1 day, then 3 days later, then 7. Get one right all three times and it's learned.</p></div></div>
+    <div class="card" style="text-align:center">${due.length ? `<h3>${due.length} ${due.length === 1 ? "puzzle is" : "puzzles are"} due</h3><p class="status">Up to 10 at a time.</p><button class="btn pri" id="rvGo">Start review</button>`
+      : all.length ? `<h3>Nothing due today</h3><p class="status">Next one: ${nice(later[0].due)}.</p>` : '<h3>Nothing to review yet</h3><p class="status">When you miss a puzzle in any game, it shows up here the next day.</p><a class="btn pri" href="#home">Pick a game</a>'}
+      <p class="status">${all.length} waiting · ${S.learned} learned</p></div></div></section>`;
+  const go = $("#rvGo"); if (go) go.onclick = () => runReview(due.slice(0, 10));
+}
+function runReview(set) {
+  let at = 0, right = 0;
+  const show = () => {
+    const { lang, kind, item } = set[at], last = at === set.length - 1;
+    keyHandler = null;
+    drill = { last, back: "#review", label: "Finish review", result: (ok, st) => { if (ok && !st.misses && !st.revealed) right++; }, next: () => { if (last) return end(); at++; show(); } };
+    app.innerHTML = `<section class="band"><div class="wrap game">
+      <div class="gtop"><button class="btn sm ghost" data-leave>← Review</button><span class="status">${esc(LANGS[lang].name)} · ${at + 1} of ${set.length}</span></div>
+      <div class="gtop"><h1>${GAMES[kind].name}</h1><span class="combo" id="combo"></span></div><div class="card" id="gcard"></div></div></section>`;
+    ({ oracle: playOracle, bugs: playBug, blanks: playBlank, order: playOrder })[kind](lang, item, $("#gcard"));
+    $("[data-leave]").onclick = () => { drill = null; keyHandler = null; viewReview(); };
+    window.scrollTo(0, 0);
+  };
+  const end = () => {
+    drill = null; keyHandler = null;
+    app.innerHTML = `<section class="band"><div class="wrap game"><div class="card tp-pop" style="text-align:center"><h2>${right}/${set.length} remembered</h2><p>${right === set.length ? "Perfect recall!" : "The ones you missed come back tomorrow."}</p><div class="actions" style="justify-content:center">${reviewDue().length ? '<button class="btn pri" id="rvMore">Keep reviewing</button>' : ""}<a class="btn" href="#home">Home</a></div></div></div></section>`;
+    if (right === set.length) confetti(120);
+    const m = $("#rvMore"); if (m) m.onclick = () => runReview(reviewDue().slice(0, 10));
+  };
+  show();
+}
 
 /* ---------- daily ---------- */
 const DK = { oracle: "o", bugs: "b", blanks: "f" };
@@ -354,7 +410,7 @@ function route() {
   } else {
     ctx = { daily: false };
     if (r.page === "pagelab") viewPathPage("js", r.sub, true); else
-    ({ daily: viewDaily, friends: viewFriends, badges: viewBadges, profile: viewProfile, help: viewHelp }[r.page] || viewHome)();
+    ({ review: viewReview, daily: viewDaily, friends: viewFriends, badges: viewBadges, profile: viewProfile, help: viewHelp }[r.page] || viewHome)();
   }
   window.scrollTo(0, 0);
 }
@@ -407,7 +463,7 @@ function viewHome() {
     <div>
       <h1>Hey ${esc(S.handle || "coder")}, ready to <em>level up</em>?</h1>
       <p class="lead">Tiny games for Python, JavaScript, Java, C#, C++, HTML and CSS. Predict outputs, hunt bugs, fill gaps, order lines, race the clock and write real code, from first steps to expert tricks.</p>
-      <div class="cta"><a class="btn pri" href="#daily">Daily Trio · ${dn}/3</a><a class="btn" href="#${S.lang}">Continue ${esc(LANGS[S.lang].name)}</a></div>
+      <div class="cta"><a class="btn pri" href="#daily">Daily Trio · ${dn}/3</a>${reviewDue().length ? `<a class="btn" href="#review">Review · ${reviewDue().length} due</a>` : ""}<a class="btn" href="#${S.lang}">Continue ${esc(LANGS[S.lang].name)}</a></div>
       <div class="statrow"><div><b>${lv}</b><span>${esc(titleOf(lv))}</span></div><div><b>${totalSolved()}</b><span>of ${allCount()} solved</span></div><div><b>${Object.keys(S.ach).length}</b><span>of ${ACH.length} badges</span></div><div><b>${streakNow()}</b><span>day streak</span></div></div>
     </div>
     <div class="loop" id="loop" aria-hidden="true"></div>
@@ -573,6 +629,7 @@ function wireCommon(card, lang, kind, item, st) {
     card.querySelector(".ans").classList.remove("hidden"); e.target.remove();
     if (!st.done && !S.r[item.id]) { S.r[item.id] = 1; S.reveals++; checkAch(); save(); }
     st.revealed = true;
+    if (!st.done && S.review[item.id]) miss(lang, kind, item);
   };
   card.addEventListener("click", e => { if (e.target.closest("[data-next]")) { if (drill) return drill.next(); cur[lang + kind] = nextItem(lang, kind, item); viewPuzzle(lang, kind); } });
   const sk = card.querySelector("[data-skip]");
@@ -581,12 +638,13 @@ function wireCommon(card, lang, kind, item, st) {
 const qualityOf = st => st.revealed || S.r[st.id] ? .25 : (st.hint || st.misses) ? .5 : 1;
 function finish(card, kind, item, st, ok, msg, el) {
   st.done = true;
-  if (drill && drill.result) drill.result(ok);
+  if (drill && drill.result) drill.result(ok, st);
   const fb = card.querySelector(".fb");
   if (ok) {
+    const note = reviewPassed(item, st);
     const xp = award(kind, item, qualityOf(st), el);
-    fb.className = "fb good"; fb.innerHTML = `<b>${["Nice!", "Correct!", "Spot on!", "Sharp eyes!", "You got it!"][Math.floor(Math.random() * 5)]} +${xp} XP</b>${msg}`;
-  } else { miss(); fb.className = "fb bad"; fb.innerHTML = `<b>Not quite.</b>${msg}`; }
+    fb.className = "fb good"; fb.innerHTML = `<b>${["Nice!", "Correct!", "Spot on!", "Sharp eyes!", "You got it!"][Math.floor(Math.random() * 5)]} +${xp} XP</b>${msg}${note ? `<p class="status">${note}</p>` : ""}`;
+  } else { miss(item.id.split("-")[0], kind, item); fb.className = "fb bad"; fb.innerHTML = `<b>Not quite.</b>${msg}`; }
   card.querySelector(".after").innerHTML = nextBtns();
   $("#combo").textContent = combo >= 2 ? "Combo ×" + combo : "";
   const n = card.querySelector("[data-next]"); if (n) n.focus({ preventScroll: true });
@@ -631,7 +689,7 @@ function playBug(lang, item, card) {
       const fix = document.createElement("div"); fix.className = "ln fix"; fix.innerHTML = `<span class="no">+</span><span>${hlCode(item.fix, lang)}</span>`; b.after(fix);
       finish(card, "bugs", item, st, true, esc(item.why), b);
     } else {
-      st.misses = (st.misses || 0) + 1; b.classList.add("bad", "shake"); b.disabled = true; miss();
+      st.misses = (st.misses || 0) + 1; b.classList.add("bad", "shake"); b.disabled = true; miss(lang, "bugs", item);
       if (st.misses >= 2) { lines.forEach(x => x.disabled = true); lines[item.bug].classList.add("good"); finish(card, "bugs", item, st, false, `The bug was on line ${item.bug + 1}. ${esc(item.why)}`); }
     }
   });
@@ -660,7 +718,7 @@ function playBlank(lang, item, card) {
     const v = norm(inp.value); if (!v) { inp.focus(); return; }
     if (item.accept.some(x => norm(x) === v)) { inp.classList.remove("bad"); inp.classList.add("good"); inp.readOnly = true; finish(card, "blanks", item, st, true, esc(item.why), inp); }
     else {
-      st.misses = (st.misses || 0) + 1; miss(); inp.classList.remove("bad"); void inp.offsetWidth; inp.classList.add("bad");
+      st.misses = (st.misses || 0) + 1; miss(lang, "blanks", item); inp.classList.remove("bad"); void inp.offsetWidth; inp.classList.add("bad");
       const fb = card.querySelector(".fb");
       if (st.misses >= 3) { inp.value = item.accept[0]; size(); inp.readOnly = true; finish(card, "blanks", item, st, false, `It was <code>${esc(item.accept[0])}</code>. ${esc(item.why)}`); }
       else { fb.className = "fb bad"; fb.innerHTML = `<b>Try again</b>${3 - st.misses} ${3 - st.misses === 1 ? "try" : "tries"} left. Spelling and capitals count.`; }
@@ -696,7 +754,7 @@ function playOrder(lang, item, card) {
     const bad = answer.findIndex((v, i) => lines[v] !== lines[i]);
     if (bad < 0) { $$("[data-a]", card).forEach(b => { b.classList.add("good"); b.disabled = true; }); finish(card, "order", item, st, true, item.why ? esc(item.why) : "Every line is in the right place.", card.querySelector("[data-check]")); }
     else {
-      st.misses = (st.misses || 0) + 1; miss();
+      st.misses = (st.misses || 0) + 1; miss(lang, "order", item);
       const el = $$("[data-a]", card)[bad]; el.classList.add("bad", "shake");
       const fb = card.querySelector(".fb"); fb.className = "fb bad"; fb.innerHTML = `<b>Line ${bad + 1} is out of place.</b>Everything above it is correct. Think about what each line needs to exist before it runs.`;
       if (st.misses >= 4) { answer = lines.map((_, i) => i); poolIdx = []; draw(); finish(card, "order", item, st, false, "Here's the correct order. " + esc(item.why || "")); }
@@ -1300,6 +1358,7 @@ function viewHelp() {
     <p><b>On your own website without setup:</b> progress is saved in the browser. Several people can share a device by adding players (optionally with a PIN), and they share a leaderboard and challenges. Use <b>Copy save code</b> on the Profile page to move progress between devices.</p>
     <p><b>With Firebase configured:</b> players sign in with Google or email and password, and friends, leaderboards and challenges work across devices. The README explains the five-minute setup.</p>
     <h3>Privacy</h3>
+    <p>A puzzle you miss comes back in <a href="#review">Smart review</a> after 1, 3 and 7 days.</p>
     <p>TropCode stores only your player name, colour, progress and friend list. Code you write in the labs runs in your own browser and isn't sent anywhere.</p>
   </div></div></section>`;
 }

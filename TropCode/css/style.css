@@ -294,4 +294,12 @@ footer a { color: var(--mute); }
   .lvchip small { display: none; }
   .q { font-size: 20px; }
 }
+/* polish: pages ease in, answers pop. All of it is switched off below for reduced motion. */
+#app > section, #app > .wrap, .tp-chapter { animation: rise .28s ease-out backwards; }
+.fb.good, .tp-pop { animation: bounce .34s cubic-bezier(.2, 1.4, .4, 1) backwards; }
+.opt.good, .ln.good, .oline.good, input.blank.good, .checks .pass { animation: bounce .34s cubic-bezier(.2, 1.4, .4, 1); }
+.btn:active:not(:disabled), .opt:active:not(:disabled) { transform: scale(.97); }
+.pbar i { transition: width .5s ease-out; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+@keyframes bounce { from { transform: scale(.96); } 60% { transform: scale(1.015); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
