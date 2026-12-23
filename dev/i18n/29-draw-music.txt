@@ -1,0 +1,2247 @@
+Draw, sketch,
+Teken, schets,
+Çiz, karala,
+Zeichnen, skizzieren,
+Dibuja, boceta,
+画画、速写、
+Рисуй, набрасывай,
+
+doodle.
+krabbel.
+eğlen.
+kritzeln.
+garabatea.
+涂鸦。
+черкай.
+
+🖌️ Drawing board
+🖌️ Tekenbord
+🖌️ Çizim tahtası
+🖌️ Zeichenbrett
+🖌️ Pizarra
+🖌️ 画板
+🖌️ Доска
+
+👾 Pixel art
+👾 Pixelart
+👾 Piksel sanatı
+👾 Pixel-Art
+👾 Pixel art
+👾 像素画
+👾 Пиксель-арт
+
+Pixel canvas
+Pixeldoek
+Piksel tuvali
+Pixel-Leinwand
+Lienzo de píxeles
+像素画布
+Пиксельный холст
+
+Redo
+Opnieuw
+Yinele
+Wiederholen
+Rehacer
+重做
+Вернуть
+
+Redo (Ctrl Y)
+Opnieuw (Ctrl Y)
+Yinele (Ctrl Y)
+Wiederholen (Strg Y)
+Rehacer (Ctrl Y)
+重做 (Ctrl Y)
+Вернуть (Ctrl Y)
+
+Zoom out
+Uitzoomen
+Uzaklaştır
+Verkleinern
+Alejar
+缩小
+Отдалить
+
+Zoom in
+Inzoomen
+Yakınlaştır
+Vergrößern
+Acercar
+放大
+Приблизить
+
+Show everything
+Alles tonen
+Tümünü göster
+Alles zeigen
+Ver todo
+显示全部
+Показать всё
+
+Pencil
+Potlood
+Kalem
+Stift
+Lápiz
+铅笔
+Карандаш
+
+Draw both sides at once (M)
+Beide kanten tegelijk (M)
+İki tarafı birlikte çiz (M)
+Beide Seiten zugleich (M)
+Dibujar en espejo (M)
+对称绘制 (M)
+Рисовать зеркально (M)
+
+▦ Grid
+▦ Raster
+▦ Izgara
+▦ Raster
+▦ Cuadrícula
+▦ 网格
+▦ Сетка
+
+Your own colour
+Eigen kleur
+Kendi rengin
+Eigene Farbe
+Tu color
+自定义颜色
+Свой цвет
+
+Custom colour
+Aangepaste kleur
+Özel renk
+Eigene Farbe
+Color personalizado
+自定义颜色
+Свой цвет
+
+Open an example
+Voorbeeld openen
+Örnek aç
+Beispiel öffnen
+Abrir ejemplo
+打开示例
+Открыть пример
+
+Try an example…
+Probeer een voorbeeld…
+Örnek dene…
+Beispiel testen…
+Prueba un ejemplo…
+试试示例…
+Пример…
+
+Beating heart
+Kloppend hart
+Atan kalp
+Pochendes Herz
+Corazón latiendo
+跳动的心
+Бьющееся сердце
+
+Floating ghost
+Zwevend spook
+Süzülen hayalet
+Schwebender Geist
+Fantasma flotante
+飘浮幽灵
+Парящий призрак
+
+📷 Photo to pixels
+📷 Foto naar pixels
+📷 Fotoyu piksele
+📷 Foto zu Pixeln
+📷 Foto a píxeles
+📷 照片转像素
+📷 Фото в пиксели
+
+Animation
+Animatie
+Animasyon
+Animation
+Animación
+动画
+Анимация
+
+Empty frame
+Leeg beeld
+Boş kare
+Leeres Bild
+Fotograma vacío
+空白帧
+Пустой кадр
+
+Frame {n}
+Beeld {n}
+Kare {n}
+Bild {n}
+Fotograma {n}
+第 {n} 帧
+Кадр {n}
+
+Move frame earlier
+Beeld naar voren
+Kareyi öne al
+Bild nach vorn
+Adelantar fotograma
+帧前移
+Кадр раньше
+
+Move frame later
+Beeld naar achteren
+Kareyi geriye al
+Bild nach hinten
+Atrasar fotograma
+帧后移
+Кадр позже
+
+Copy frame
+Beeld kopiëren
+Kareyi kopyala
+Bild kopieren
+Copiar fotograma
+复制帧
+Копировать кадр
+
+per second
+per seconde
+saniyede
+pro Sekunde
+por segundo
+每秒
+в секунду
+
+Show the frame before this one faintly
+Vorige beeld vaag tonen
+Önceki kareyi soluk göster
+Vorheriges Bild blass zeigen
+Ver tenue el fotograma anterior
+淡显上一帧
+Показывать прошлый кадр бледно
+
+Ghost of last frame
+Schim van vorig beeld
+Önceki kare izi
+Geisterbild
+Calco del anterior
+洋葱皮
+Тень прошлого кадра
+
+Untitled pixel art
+Naamloze pixelart
+Adsız piksel sanatı
+Unbenannte Pixel-Art
+Pixel art sin título
+未命名像素画
+Пиксель-арт без названия
+
+Pixel art name
+Naam pixelart
+Piksel sanatı adı
+Name der Pixel-Art
+Nombre del pixel art
+像素画名称
+Название
+
+Save to gallery
+In galerij bewaren
+Galeriye kaydet
+In Galerie speichern
+Guardar en galería
+存入画廊
+В галерею
+
+All frames next to each other, for games
+Alle beelden naast elkaar, voor games
+Tüm kareler yan yana, oyunlar için
+Alle Bilder nebeneinander, für Spiele
+Todos en fila, para juegos
+所有帧并排，用于游戏
+Все кадры в ряд — для игр
+
+⬇ All frames
+⬇ Alle beelden
+⬇ Tüm kareler
+⬇ Alle Bilder
+⬇ Todos los fotogramas
+⬇ 全部帧
+⬇ Все кадры
+
+See-through
+Transparant
+Saydam
+Transparent
+Transparente
+透明
+Прозрачный
+
+To animate: draw a picture, press
+Animeren: teken iets, druk op
+Animasyon: bir şey çiz, şuna bas:
+Animieren: zeichnen, dann drücken
+Para animar: dibuja, pulsa
+做动画：画一幅，按
+Анимация: нарисуй и нажми
+
+, change it a little, repeat, then press
+, pas iets aan, herhaal en druk op
+, biraz değiştir, tekrarla, sonra bas
+, etwas ändern, wiederholen, dann
+, cambia un poco, repite y pulsa
+，稍作修改，重复，然后按
+, чуть измени, повтори и нажми
+
+. On a phone, pinch with two fingers to zoom in. Keys:
+. Op een telefoon: knijp om te zoomen. Toetsen:
+. Telefonda iki parmakla yakınlaştır. Tuşlar:
+. Am Handy mit zwei Fingern zoomen. Tasten:
+. En el móvil, pellizca para ampliar. Teclas:
+。手机上双指缩放。按键：
+. На телефоне — щипком. Клавиши:
+
+pencil,
+potlood,
+kalem,
+Stift,
+lápiz,
+铅笔，
+карандаш,
+
+eraser,
+gum,
+silgi,
+Radierer,
+borrador,
+橡皮，
+ластик,
+
+fill,
+vullen,
+doldur,
+Füllen,
+relleno,
+填充，
+заливка,
+
+mirror,
+spiegel,
+ayna,
+Spiegeln,
+espejo,
+镜像，
+зеркало,
+
+frames,
+beelden,
+kareler,
+Bilder,
+fotogramas,
+帧，
+кадры,
+
+play.
+afspelen.
+oynat.
+Abspielen.
+reproducir.
+播放。
+пуск.
+
+Fill shapes instead of outlining them
+Vormen vullen in plaats van omlijnen
+Şekilleri doldur
+Formen füllen statt umranden
+Rellenar formas
+填充形状
+Заливать фигуры
+
+Filled
+Gevuld
+Dolu
+Gefüllt
+Relleno
+实心
+С заливкой
+
+Show a grid (not saved in the drawing)
+Raster tonen (niet in de tekening)
+Izgara göster (çizime kaydedilmez)
+Raster zeigen (nicht gespeichert)
+Cuadrícula (no se guarda)
+显示网格（不保存到画中）
+Сетка (не сохраняется)
+
+Drawing canvas
+Tekendoek
+Çizim alanı
+Zeichenfläche
+Lienzo
+画布
+Холст
+
+Untitled drawing
+Naamloze tekening
+Adsız çizim
+Unbenannte Zeichnung
+Dibujo sin título
+未命名画作
+Рисунок без названия
+
+Drawing name
+Naam tekening
+Çizim adı
+Name der Zeichnung
+Nombre del dibujo
+画作名称
+Название рисунка
+
+New drawing
+Nieuwe tekening
+Yeni çizim
+Neue Zeichnung
+Dibujo nuevo
+新画作
+Новый рисунок
+
+Open image
+Afbeelding openen
+Görsel aç
+Bild öffnen
+Abrir imagen
+打开图片
+Открыть картинку
+
+Keys:
+Toetsen:
+Tuşlar:
+Tasten:
+Teclas:
+按键：
+Клавиши:
+
+brush,
+penseel,
+fırça,
+Pinsel,
+pincel,
+画笔，
+кисть,
+
+marker,
+stift,
+marker,
+Marker,
+rotulador,
+马克笔，
+маркер,
+
+line,
+lijn,
+çizgi,
+Linie,
+línea,
+直线，
+линия,
+
+arrow,
+pijl,
+ok,
+Pfeil,
+flecha,
+箭头，
+стрелка,
+
+rectangle,
+rechthoek,
+dikdörtgen,
+Rechteck,
+rectángulo,
+矩形，
+прямоугольник,
+
+ellipse,
+ellips,
+elips,
+Ellipse,
+elipse,
+椭圆，
+эллипс,
+
+text,
+tekst,
+metin,
+Text,
+texto,
+文字，
+текст,
+
+colour picker,
+pipet,
+renk seçici,
+Pipette,
+cuentagotas,
+取色器，
+пипетка,
+
+size. Hold
+grootte. Houd
+boyut. Şunu basılı tut:
+Größe. Halte
+tamaño. Mantén
+大小。按住
+размер. Удерживай
+
+for straight lines, squares and circles.
+voor rechte lijnen, vierkanten en cirkels.
+ile düz çizgi, kare ve daire.
+für gerade Linien, Quadrate, Kreise.
+para líneas rectas, cuadrados y círculos.
+可画直线、正方形和圆。
+для прямых, квадратов и кругов.
+
+Learn the fundamentals
+Leer de basis
+Temelleri öğren
+Grundlagen lernen
+Aprende lo básico
+学习基础
+Основы
+
+course.
+cursus.
+kursunu.
+Kurs.
+(curso).
+课程。
+курс.
+
+Gallery
+Galerij
+Galeri
+Galerie
+Galería
+画廊
+Галерея
+
+Brush (B)
+Penseel (B)
+Fırça (B)
+Pinsel (B)
+Pincel (B)
+画笔 (B)
+Кисть (B)
+
+Marker (M)
+Stift (M)
+Marker (M)
+Marker (M)
+Rotulador (M)
+马克笔 (M)
+Маркер (M)
+
+Eraser (E)
+Gum (E)
+Silgi (E)
+Radierer (E)
+Borrador (E)
+橡皮 (E)
+Ластик (E)
+
+Line (L)
+Lijn (L)
+Çizgi (L)
+Linie (L)
+Línea (L)
+直线 (L)
+Линия (L)
+
+Arrow (A)
+Pijl (A)
+Ok (A)
+Pfeil (A)
+Flecha (A)
+箭头 (A)
+Стрелка (A)
+
+Rectangle (R)
+Rechthoek (R)
+Dikdörtgen (R)
+Rechteck (R)
+Rectángulo (R)
+矩形 (R)
+Прямоугольник (R)
+
+Ellipse (O)
+Ellips (O)
+Elips (O)
+Ellipse (O)
+Elipse (O)
+椭圆 (O)
+Эллипс (O)
+
+Circle (O)
+Cirkel (O)
+Daire (O)
+Kreis (O)
+Círculo (O)
+圆 (O)
+Круг (O)
+
+Pencil (B)
+Potlood (B)
+Kalem (B)
+Stift (B)
+Lápiz (B)
+铅笔 (B)
+Карандаш (B)
+
+Move the picture (V)
+Plaatje verschuiven (V)
+Resmi taşı (V)
+Bild verschieben (V)
+Mover la imagen (V)
+移动画面 (V)
+Двигать картинку (V)
+
+Colour picker (I)
+Pipet (I)
+Renk seçici (I)
+Pipette (I)
+Cuentagotas (I)
+取色器 (I)
+Пипетка (I)
+
+{n} / {n1} done
+{n} / {n1} af
+{n} / {n1} tamam
+{n} / {n1} fertig
+{n} / {n1} hechas
+已完成 {n} / {n1}
+Готово {n} / {n1}
+
+1. Confident lines
+1. Zekere lijnen
+1. Kendinden emin çizgiler
+1. Sichere Linien
+1. Líneas seguras
+1. 自信的线条
+1. Уверенные линии
+
+2. Circles & ellipses
+2. Cirkels en ellipsen
+2. Daire ve elipsler
+2. Kreise & Ellipsen
+2. Círculos y elipses
+2. 圆与椭圆
+2. Круги и эллипсы
+
+3. From shapes to forms
+3. Van vorm naar volume
+3. Şekilden hacme
+3. Von Formen zu Körpern
+3. De formas a volúmenes
+3. 从形状到体积
+3. От фигур к объёмам
+
+4. Perspective basics
+4. Perspectief
+4. Perspektif temelleri
+4. Perspektive
+4. Perspectiva básica
+4. 透视基础
+4. Основы перспективы
+
+5. Light & shading
+5. Licht en schaduw
+5. Işık ve gölge
+5. Licht & Schatten
+5. Luz y sombra
+5. 光影
+5. Свет и тень
+
+6. Gesture drawing
+6. Gebaartekenen
+6. Hareket çizimi
+6. Gestenzeichnen
+6. Dibujo gestual
+6. 动态速写
+6. Наброски движений
+
+7. Proportions
+7. Verhoudingen
+7. Oranlar
+7. Proportionen
+7. Proporciones
+7. 比例
+7. Пропорции
+
+8. Seeing: contours & negative space
+8. Kijken: contouren en restvormen
+8. Görmek: kontur ve negatif alan
+8. Sehen: Konturen & Negativraum
+8. Mirar: contornos y espacio negativo
+8. 观察：轮廓与负空间
+8. Видеть: контуры и негативное пространство
+
+Exercise:
+Oefening:
+Alıştırma:
+Übung:
+Ejercicio:
+练习：
+Упражнение:
+
+✏️ Start practice sheet
+✏️ Oefenblad starten
+✏️ Alıştırma sayfasını aç
+✏️ Übungsblatt starten
+✏️ Abrir lámina
+✏️ 开始练习纸
+✏️ Открыть лист
+
+Mark as done
+Markeer als klaar
+Tamamlandı say
+Als erledigt markieren
+Marcar como hecha
+标记完成
+Отметить готовым
+
+Bright
+Fel
+Canlı
+Kräftig
+Vivos
+鲜艳
+Яркая
+
+Retro console
+Retroconsole
+Retro konsol
+Retro-Konsole
+Consola retro
+复古游戏机
+Ретро-консоль
+
+Pocket green
+Zakgroen
+Cep yeşili
+Pocket-Grün
+Verde portátil
+掌机绿
+Карманный зелёный
+
+Soft pastel
+Zachte pastel
+Yumuşak pastel
+Zartes Pastell
+Pastel suave
+柔和粉彩
+Пастель
+
+Nature
+Natuur
+Doğa
+Natur
+Naturaleza
+自然
+Природа
+
+Greys
+Grijzen
+Griler
+Grautöne
+Grises
+灰阶
+Серые
+
+Colour {x}
+Kleur {x}
+Renk {x}
+Farbe {x}
+Color {x}
+颜色 {x}
+Цвет {x}
+
+TropDraw · Draw, sketch and make pixel art
+TropDraw · Tekenen en pixelart
+TropDraw · Çizim ve piksel sanatı
+TropDraw · Zeichnen und Pixel-Art
+TropDraw · Dibujo y pixel art
+TropDraw · 绘画与像素画
+TropDraw · Рисование и пиксель-арт
+
+Saved drawings and pixel art appear here.
+Bewaarde tekeningen en pixelart verschijnen hier.
+Kayıtlı çizimler burada görünür.
+Gespeicherte Bilder erscheinen hier.
+Aquí aparecen tus dibujos guardados.
+保存的画作会显示在这里。
+Здесь появятся сохранённые работы.
+
+Clear the whole drawing? (You can undo this.)
+Hele tekening wissen? (Kun je ongedaan maken.)
+Tüm çizim silinsin mi? (Geri alınabilir.)
+Ganze Zeichnung löschen? (Rückgängig möglich.)
+¿Borrar todo? (Se puede deshacer.)
+清空整张画？（可撤销）
+Очистить весь рисунок? (Можно отменить.)
+
+Unsaved changes
+Niet bewaard
+Kaydedilmemiş değişiklik
+Ungespeicherte Änderungen
+Cambios sin guardar
+有未保存的更改
+Есть несохранённые изменения
+
+Your browser blocks storage here (private mode?). Use Download PNG instead.
+De browser blokkeert opslag (privémodus?). Gebruik PNG downloaden.
+Tarayıcı depolamayı engelliyor (gizli mod?). PNG indir.
+Browser blockiert den Speicher (Privatmodus?). PNG herunterladen.
+El navegador bloquea el guardado (¿modo privado?). Descarga PNG.
+浏览器阻止存储（无痕模式？），请下载 PNG。
+Браузер не даёт сохранять (приватный режим?). Скачай PNG.
+
+Saved to your gallery
+In je galerij bewaard
+Galerine kaydedildi
+In deiner Galerie gespeichert
+Guardado en tu galería
+已存入画廊
+Сохранено в галерею
+
+Couldn't save (storage full or blocked). Download it as PNG instead.
+Niet bewaard (opslag vol of geblokkeerd). Download als PNG.
+Kaydedilemedi (depo dolu/engelli). PNG indir.
+Nicht gespeichert (Speicher voll/blockiert). Als PNG laden.
+No se pudo guardar. Descárgalo como PNG.
+无法保存（存储已满或被阻止），请下载 PNG。
+Не сохранилось (хранилище). Скачай PNG.
+
+Open this drawing? Unsaved changes to the current one will be lost.
+Deze tekening openen? Niet-bewaarde wijzigingen gaan verloren.
+Bu çizim açılsın mı? Kaydedilmemişler kaybolur.
+Öffnen? Ungespeichertes geht verloren.
+¿Abrir? Se perderán los cambios sin guardar.
+打开此画？当前未保存的更改将丢失。
+Открыть? Несохранённые изменения пропадут.
+
+Delete this picture from the gallery?
+Deze afbeelding uit de galerij wissen?
+Galeriden silinsin mi?
+Bild aus der Galerie löschen?
+¿Eliminar de la galería?
+从画廊删除此图？
+Удалить из галереи?
+
+Start a new drawing? Unsaved changes will be lost.
+Nieuwe tekening? Niet-bewaarde wijzigingen gaan verloren.
+Yeni çizim? Kaydedilmemişler kaybolur.
+Neu beginnen? Ungespeichertes geht verloren.
+¿Dibujo nuevo? Se perderá lo no guardado.
+新建画作？未保存的更改将丢失。
+Новый рисунок? Несохранённое пропадёт.
+
+Your music
+Jouw muziek-
+Müzik
+Dein Musik-
+Tu caja de
+你的音乐
+Твой музыкальный
+
+toolkit.
+gereedschap.
+alet çantan.
+Werkzeugkasten.
+música.
+工具箱。
+набор.
+
+🎹 Piano
+🎹 Piano
+🎹 Piyano
+🎹 Klavier
+🎹 Piano
+🎹 钢琴
+🎹 Пианино
+
+🥁 Beats
+🥁 Beats
+🥁 Ritim
+🥁 Beats
+🥁 Ritmos
+🥁 节拍
+🥁 Биты
+
+Metronome
+Metronoom
+Metronom
+Metronom
+Metrónomo
+节拍器
+Метроном
+
+Tuner
+Stemapparaat
+Akort cihazı
+Stimmgerät
+Afinador
+调音器
+Тюнер
+
+Ear training
+Gehoortraining
+Kulak eğitimi
+Gehörbildung
+Entrenar el oído
+听音训练
+Тренировка слуха
+
+🔍 Analyse a song
+🔍 Nummer analyseren
+🔍 Şarkı analizi
+🔍 Song analysieren
+🔍 Analizar canción
+🔍 分析歌曲
+🔍 Анализ песни
+
+Root
+Grondtoon
+Kök ses
+Grundton
+Tónica
+根音
+Тоника
+
+Scale or chord
+Toonladder of akkoord
+Gam veya akor
+Tonleiter oder Akkord
+Escala o acorde
+音阶或和弦
+Гамма или аккорд
+
+▶ Play it
+▶ Afspelen
+▶ Çal
+▶ Abspielen
+▶ Tocar
+▶ 播放
+▶ Сыграть
+
+Octave
+Octaaf
+Oktav
+Oktave
+Octava
+八度
+Октава
+
+Sound
+Klank
+Ses
+Klang
+Sonido
+音色
+Звук
+
+Soft piano
+Zachte piano
+Yumuşak piyano
+Weiches Klavier
+Piano suave
+柔和钢琴
+Мягкое пианино
+
+Organ
+Orgel
+Org
+Orgel
+Órgano
+风琴
+Орган
+
+Retro
+Retro
+Retro
+Retro
+Retro
+复古
+Ретро
+
+Note names
+Nootnamen
+Nota adları
+Notennamen
+Nombres de notas
+音名
+Названия нот
+
+Chord progressions
+Akkoordenschema's
+Akor dizileri
+Akkordfolgen
+Progresiones
+和弦进行
+Последовательности аккордов
+
+Progression
+Schema
+Dizi
+Folge
+Progresión
+进行
+Последовательность
+
+in the key of the root above
+in de toonsoort van de grondtoon
+yukarıdaki kök tonunda
+in der Tonart des Grundtons
+en el tono de la tónica
+以上面的根音为调
+в тональности тоники выше
+
+● Record
+● Opnemen
+● Kaydet
+● Aufnehmen
+● Grabar
+● 录音
+● Запись
+
+■ Stop recording
+■ Opname stoppen
+■ Kaydı durdur
+■ Aufnahme stoppen
+■ Parar
+■ 停止录音
+■ Стоп запись
+
+▶ Play recording
+▶ Opname afspelen
+▶ Kaydı çal
+▶ Aufnahme abspielen
+▶ Reproducir
+▶ 播放录音
+▶ Прослушать
+
+Recording… play something
+Opname… speel iets
+Kaydediliyor… bir şey çal
+Aufnahme… spiel etwas
+Grabando… toca algo
+录音中…弹点什么
+Запись… сыграй что-нибудь
+
+Your beat keeps playing while you play the piano
+Je beat loopt door terwijl je piano speelt
+Piyano çalarken ritim devam eder
+Der Beat läuft beim Klavierspielen weiter
+El ritmo sigue mientras tocas
+弹琴时节拍继续播放
+Бит играет, пока ты играешь на пианино
+
+🥁 Play my beat
+🥁 Mijn beat afspelen
+🥁 Ritmimi çal
+🥁 Meinen Beat abspielen
+🥁 Poner mi ritmo
+🥁 播放我的节拍
+🥁 Мой бит
+
+■ Stop beat
+■ Beat stoppen
+■ Ritmi durdur
+■ Beat stoppen
+■ Parar ritmo
+■ 停止节拍
+■ Стоп бит
+
+Keyboard:
+Toetsenbord:
+Klavye:
+Tastatur:
+Teclado:
+键盘：
+Клавиатура:
+
+are white keys,
+zijn witte toetsen,
+beyaz tuşlar,
+sind weiße Tasten,
+son teclas blancas,
+是白键，
+— белые клавиши,
+
+the black ones;
+de zwarte;
+siyahlar;
+die schwarzen;
+las negras;
+是黑键；
+чёрные;
+
+octave down/up.
+octaaf omlaag/omhoog.
+oktav aşağı/yukarı.
+Oktave tiefer/höher.
+octava abajo/arriba.
+降/升八度。
+октава вниз/вверх.
+
+Start from a style
+Begin met een stijl
+Bir tarzla başla
+Mit Stil starten
+Empieza con un estilo
+从风格开始
+Начни со стиля
+
+🎲 Surprise me
+🎲 Verras me
+🎲 Şaşırt beni
+🎲 Überrasch mich
+🎲 Sorpréndeme
+🎲 随机来一个
+🎲 Удиви меня
+
+Part
+Deel
+Bölüm
+Teil
+Parte
+段落
+Часть
+
+Loop this part
+Dit deel herhalen
+Bu bölümü döngüle
+Teil wiederholen
+Repetir esta parte
+循环此段
+Зациклить часть
+
+Play song
+Nummer afspelen
+Şarkıyı çal
+Song abspielen
+Tocar canción
+播放歌曲
+Играть песню
+
+Song
+Nummer
+Şarkı
+Song
+Canción
+歌曲
+Песня
+
+Tap a part in the song to remove it.
+Tik op een deel om het te verwijderen.
+Kaldırmak için bölüme dokun.
+Teil antippen zum Entfernen.
+Toca una parte para quitarla.
+点击段落可移除。
+Нажми на часть, чтобы убрать.
+
+Drums
+Drums
+Davul
+Drums
+Batería
+鼓
+Ударные
+
+Bass
+Bas
+Bas
+Bass
+Bajo
+贝斯
+Бас
+
+Melody
+Melodie
+Melodi
+Melodie
+Melodía
+旋律
+Мелодия
+
+Loud hits
+Harde slagen
+Sert vuruşlar
+Laute Schläge
+Golpes fuertes
+重击
+Громкие удары
+
+Soft hits
+Zachte slagen
+Yumuşak vuruşlar
+Leise Schläge
+Golpes suaves
+轻击
+Тихие удары
+
+Key
+Toonsoort
+Ton
+Tonart
+Tonalidad
+调
+Тональность
+
+Scale
+Toonladder
+Gam
+Tonleiter
+Escala
+音阶
+Гамма
+
+Melody sound
+Melodieklank
+Melodi sesi
+Melodieklang
+Sonido de melodía
+旋律音色
+Звук мелодии
+
+Steps {n}–{n1}
+Stappen {n}–{n1}
+Adım {n}–{n1}
+Schritte {n}–{n1}
+Pasos {n}–{n1}
+步 {n}–{n1}
+Шаги {n}–{n1}
+
+● Record taps
+● Tikken opnemen
+● Dokunuşları kaydet
+● Taps aufnehmen
+● Grabar toques
+● 录制敲击
+● Записать нажатия
+
+Kit
+Kit
+Set
+Kit
+Kit
+套鼓
+Набор
+
+Volume per sound
+Volume per geluid
+Ses başına düzey
+Lautstärke je Klang
+Volumen por sonido
+各音色音量
+Громкость звуков
+
+Name your beat
+Geef je beat een naam
+Ritmine ad ver
+Beat benennen
+Ponle nombre
+给节拍命名
+Назови бит
+
+Beat name
+Naam beat
+Ritim adı
+Beat-Name
+Nombre del ritmo
+节拍名称
+Название бита
+
+⬇ Audio file (WAV)
+⬇ Audiobestand (WAV)
+⬇ Ses dosyası (WAV)
+⬇ Audiodatei (WAV)
+⬇ Audio (WAV)
+⬇ 音频文件 (WAV)
+⬇ Аудиофайл (WAV)
+
+My beats
+Mijn beats
+Ritimlerim
+Meine Beats
+Mis ritmos
+我的节拍
+Мои биты
+
+drums.
+drums.
+davul.
+Drums.
+batería.
+鼓。
+ударные.
+
+Tempo in beats per minute
+Tempo in slagen per minuut
+Dakikadaki vuruş
+Tempo in BPM
+Tempo en pulsos por minuto
+每分钟节拍数
+Темп в ударах в минуту
+
+Tap tempo
+Tik het tempo
+Dokunarak tempo
+Tap-Tempo
+Marcar tempo
+敲击定速
+Настучать темп
+
+Space = start/stop · ↑↓ = tempo · click a dot to accent or mute it
+Spatie = start/stop · ↑↓ = tempo · klik een stip voor accent of stil
+Boşluk = başlat/durdur · ↑↓ = tempo · vurgu/sessiz için noktaya tıkla
+Leertaste = Start/Stopp · ↑↓ = Tempo · Punkt klicken: Akzent/stumm
+Espacio = iniciar/parar · ↑↓ = tempo · pulsa un punto para acentuar o silenciar
+空格=开始/停止 · ↑↓=速度 · 点圆点设重音或静音
+Пробел = старт/стоп · ↑↓ = темп · нажми точку: акцент или тишина
+
+Beats per bar
+Tellen per maat
+Ölçüdeki vuruş
+Schläge pro Takt
+Pulsos por compás
+每小节拍数
+Долей в такте
+
+Subdivision
+Onderverdeling
+Alt bölme
+Unterteilung
+Subdivisión
+细分
+Дробление
+
+Eighths (2)
+Achtsten (2)
+Sekizlik (2)
+Achtel (2)
+Corcheas (2)
+八分 (2)
+Восьмые (2)
+
+Triplets (3)
+Triolen (3)
+Üçleme (3)
+Triolen (3)
+Tresillos (3)
+三连音 (3)
+Триоли (3)
+
+Sixteenths (4)
+Zestienden (4)
+Onaltılık (4)
+Sechzehntel (4)
+Semicorcheas (4)
+十六分 (4)
+Шестнадцатые (4)
+
+Click
+Klik
+Klik
+Klick
+Clic
+咔嗒
+Щелчок
+
+Woodblock
+Houtblok
+Tahta blok
+Holzblock
+Caja china
+木鱼
+Деревяшка
+
+Beep
+Piep
+Bip
+Piepton
+Pitido
+哔声
+Писк
+
+Speed trainer
+Snelheidstrainer
+Hız antrenörü
+Tempotrainer
+Entrenar velocidad
+提速训练
+Тренировка темпа
+
+Speed up automatically
+Automatisch versnellen
+Otomatik hızlan
+Automatisch schneller
+Acelerar solo
+自动加速
+Ускорять автоматически
+
+Add BPM
+BPM erbij
+BPM ekle
+BPM dazu
+Sumar BPM
+增加 BPM
+Прибавлять BPM
+
+Every … bars
+Elke … maten
+Her … ölçüde
+Alle … Takte
+Cada … compases
+每 … 小节
+Каждые … тактов
+
+Stop at BPM
+Stop bij BPM
+Şu BPM'de dur
+Stopp bei BPM
+Parar en BPM
+停在 BPM
+Остановить на BPM
+
+Practise a hard passage slowly; the metronome speeds up a little every few bars until your target.
+Oefen een lastig stuk langzaam; de metronoom versnelt steeds iets tot je doel.
+Zor pasajı yavaş çalış; metronom hedefe dek azar azar hızlanır.
+Schwere Stellen langsam üben; das Metronom wird schrittweise schneller.
+Practica despacio; el metrónomo acelera poco a poco hasta tu meta.
+难段慢练，节拍器每隔几小节略微加速直到目标。
+Учи трудное место медленно — метроном понемногу ускоряется до цели.
+
+Press start and play a note
+Druk op start en speel een noot
+Başlat'a bas ve bir nota çal
+Start drücken und Ton spielen
+Pulsa empezar y toca una nota
+点开始并弹一个音
+Нажми старт и сыграй ноту
+
+🎤 Start tuner
+🎤 Stemmen starten
+🎤 Akort başlat
+🎤 Stimmgerät starten
+🎤 Afinar
+🎤 开始调音
+🎤 Включить тюнер
+
+■ Stop tuner
+■ Stemmen stoppen
+■ Akordu durdur
+■ Stimmgerät stoppen
+■ Parar afinador
+■ 停止调音
+■ Выключить тюнер
+
+Instrument
+Instrument
+Enstrüman
+Instrument
+Instrumento
+乐器
+Инструмент
+
+Tap a string to hear its reference tone. The microphone audio stays on your device.
+Tik op een snaar voor de referentietoon. Microfoongeluid blijft op je apparaat.
+Referans sesi için tele dokun. Mikrofon sesi cihazında kalır.
+Saite antippen für den Referenzton. Mikrofonton bleibt auf dem Gerät.
+Toca una cuerda para oír su nota. El audio no sale de tu dispositivo.
+点琴弦听标准音。麦克风声音只留在本设备。
+Нажми струну, чтобы услышать эталон. Звук с микрофона остаётся на устройстве.
+
+Intervals
+Intervallen
+Aralıklar
+Intervalle
+Intervalos
+音程
+Интервалы
+
+Chords
+Akkoorden
+Akorlar
+Akkorde
+Acordes
+和弦
+Аккорды
+
+Play together
+Tegelijk spelen
+Birlikte çal
+Gleichzeitig
+Sonar juntas
+同时弹奏
+Одновременно
+
+▶ New question
+▶ Nieuwe vraag
+▶ Yeni soru
+▶ Neue Frage
+▶ Nueva pregunta
+▶ 新题
+▶ Новый вопрос
+
+↻ Hear again
+↻ Nog eens horen
+↻ Tekrar dinle
+↻ Nochmal hören
+↻ Oír otra vez
+↻ 再听一次
+↻ Ещё раз
+
+Your accuracy per answer
+Je score per antwoord
+Cevap başına doğruluk
+Trefferquote je Antwort
+Tu acierto por respuesta
+各答案正确率
+Точность по ответам
+
+Find the tempo and key of a song
+Vind tempo en toonsoort van een nummer
+Şarkının tempo ve tonunu bul
+Tempo und Tonart eines Songs finden
+Halla el tempo y tono de una canción
+查找歌曲速度和调性
+Узнай темп и тональность песни
+
+For producers, DJs and anyone learning a song by ear. Drop in an audio file and TropMusic works out the BPM and key on your device – nothing is uploaded.
+Voor producers, dj's en op-gehoor-leerders. Sleep audio erin; TropMusic bepaalt BPM en toonsoort op je apparaat.
+Prodüktör, DJ ve kulaktan öğrenenler için. Ses dosyası bırak; BPM ve ton cihazında hesaplanır.
+Für Producer, DJs und Gehör-Lernende. Audio ablegen, BPM und Tonart werden lokal bestimmt.
+Para productores, DJs y quien aprende de oído. Suelta un audio: BPM y tono se calculan en tu dispositivo.
+适合制作人、DJ 和扒歌的人。拖入音频即可在本设备分析 BPM 和调性。
+Для продюсеров, диджеев и тех, кто подбирает на слух. BPM и тональность считаются на устройстве.
+
+🎵 Drop an audio file here
+🎵 Sleep een audiobestand hierheen
+🎵 Ses dosyasını buraya bırak
+🎵 Audiodatei hier ablegen
+🎵 Suelta un audio aquí
+🎵 把音频文件拖到这里
+🎵 Перетащи аудиофайл сюда
+
+or click to choose · MP3, WAV, M4A, OGG, FLAC
+of klik om te kiezen · MP3, WAV, M4A, OGG, FLAC
+veya seç · MP3, WAV, M4A, OGG, FLAC
+oder wählen · MP3, WAV, M4A, OGG, FLAC
+o elige · MP3, WAV, M4A, OGG, FLAC
+或点击选择 · MP3、WAV、M4A、OGG、FLAC
+или выбери · MP3, WAV, M4A, OGG, FLAC
+
+YouTube doesn't let other sites read a video's audio, so automatic detection isn't possible there. Paste the link to play it here and find the tempo by tapping along, and the key by matching a drone.
+YouTube geeft de audio niet vrij, dus automatisch kan niet. Plak de link, tik mee voor het tempo en vergelijk met een drone voor de toonsoort.
+YouTube sesi paylaşmaz, otomatik tespit olmaz. Linki yapıştır, tempoya dokunarak, tonu dem sesiyle bul.
+YouTube gibt den Ton nicht frei. Link einfügen, Tempo mittippen, Tonart per Bordunton finden.
+YouTube no deja leer el audio. Pega el enlace, marca el tempo y halla el tono con un bordón.
+YouTube 不允许读取音频，无法自动检测。粘贴链接播放，跟着敲出速度，用持续音对出调性。
+YouTube не даёт читать звук. Вставь ссылку, настучи темп и подбери тональность по дрону.
+
+YouTube link
+YouTube-link
+YouTube bağlantısı
+YouTube-Link
+Enlace de YouTube
+YouTube 链接
+Ссылка YouTube
+
+Load
+Laden
+Yükle
+Laden
+Cargar
+载入
+Загрузить
+
+👆 Tap the beat
+👆 Tik de maat
+👆 Ritme dokun
+👆 Takt tippen
+👆 Marca el pulso
+👆 跟拍敲击
+👆 Настучать бит
+
+BPM · tap 8+ times (or press T)
+BPM · tik 8× of vaker (of T)
+BPM · 8+ kez dokun (veya T)
+BPM · 8+ Mal tippen (oder T)
+BPM · toca 8+ veces (o T)
+BPM · 敲 8 次以上（或按 T）
+BPM · нажми 8+ раз (или T)
+
+Key drone
+Toonsoort-drone
+Ton demi
+Bordunton
+Bordón de tonalidad
+调性持续音
+Дрон тональности
+
+Drone key
+Droontoon
+Dem tonu
+Bordun-Tonart
+Tono del bordón
+持续音调
+Тон дрона
+
+Major or minor
+Majeur of mineur
+Majör veya minör
+Dur oder Moll
+Mayor o menor
+大调或小调
+Мажор или минор
+
+major
+majeur
+majör
+Dur
+mayor
+大调
+мажор
+
+minor
+mineur
+minör
+Moll
+menor
+小调
+минор
+
+Major
+Majeur
+Majör
+Dur
+Mayor
+大调
+Мажор
+
+Minor
+Mineur
+Minör
+Moll
+Menor
+小调
+Минор
+
+▶ Play drone
+▶ Drone afspelen
+▶ Dem çal
+▶ Bordun abspielen
+▶ Tocar bordón
+▶ 播放持续音
+▶ Включить дрон
+
+■ Stop drone
+■ Drone stoppen
+■ Demi durdur
+■ Bordun stoppen
+■ Parar bordón
+■ 停止持续音
+■ Выключить дрон
+
+Change the key until the drone sounds “at home” with the music.
+Wissel van toonsoort tot de drone ‘thuis’ klinkt.
+Dem müziğe “oturana” dek tonu değiştir.
+Tonart ändern, bis der Bordun „zuhause“ klingt.
+Cambia el tono hasta que el bordón encaje.
+更换调性直到持续音与音乐吻合。
+Меняй тональность, пока дрон не зазвучит «дома».
+
+Major scale
+Majeurladder
+Majör gam
+Dur-Tonleiter
+Escala mayor
+大调音阶
+Мажорная гамма
+
+Natural minor scale
+Natuurlijke mineur
+Doğal minör gam
+Natürliches Moll
+Menor natural
+自然小调
+Натуральный минор
+
+Harmonic minor
+Harmonische mineur
+Armonik minör
+Harmonisches Moll
+Menor armónica
+和声小调
+Гармонический минор
+
+Major pentatonic
+Majeur pentatonisch
+Majör pentatonik
+Dur-Pentatonik
+Pentatónica mayor
+大调五声
+Мажорная пентатоника
+
+Minor pentatonic
+Mineur pentatonisch
+Minör pentatonik
+Moll-Pentatonik
+Pentatónica menor
+小调五声
+Минорная пентатоника
+
+Blues scale
+Bluesladder
+Blues gamı
+Blues-Tonleiter
+Escala de blues
+布鲁斯音阶
+Блюзовая гамма
+
+Dorian mode
+Dorisch
+Dorian modu
+Dorisch
+Modo dórico
+多利亚调式
+Дорийский лад
+
+Mixolydian mode
+Mixolydisch
+Miksolidyen
+Mixolydisch
+Modo mixolidio
+混合利底亚
+Миксолидийский лад
+
+Chromatic
+Chromatisch
+Kromatik
+Chromatisch
+Cromática
+半音阶
+Хроматическая
+
+Major chord
+Majeurakkoord
+Majör akor
+Dur-Akkord
+Acorde mayor
+大三和弦
+Мажорный аккорд
+
+Minor chord
+Mineurakkoord
+Minör akor
+Moll-Akkord
+Acorde menor
+小三和弦
+Минорный аккорд
+
+7th chord
+Septiemakkoord
+Yedili akor
+Septakkord
+Acorde de séptima
+属七和弦
+Септаккорд
+
+Major 7th chord
+Groot-septiemakkoord
+Majör yedili
+Maj7-Akkord
+Acorde maj7
+大七和弦
+Большой мажорный септаккорд
+
+Minor 7th chord
+Mineur-septiemakkoord
+Minör yedili
+Moll-7-Akkord
+Acorde m7
+小七和弦
+Малый минорный септаккорд
+
+Diminished chord
+Verminderd akkoord
+Eksilmiş akor
+Verminderter Akkord
+Acorde disminuido
+减和弦
+Уменьшённый аккорд
+
+Augmented chord
+Overmatig akkoord
+Artık akor
+Übermäßiger Akkord
+Acorde aumentado
+增和弦
+Увеличенный аккорд
+
+Diminished
+Verminderd
+Eksilmiş
+Vermindert
+Disminuido
+减
+Уменьшённый
+
+Augmented
+Overmatig
+Artık
+Übermäßig
+Aumentado
+增
+Увеличенный
+
+Sus4 chord
+Sus4-akkoord
+Sus4 akor
+Sus4-Akkord
+Acorde sus4
+挂四和弦
+Аккорд sus4
+
+Sus2 chord
+Sus2-akkoord
+Sus2 akor
+Sus2-Akkord
+Acorde sus2
+挂二和弦
+Аккорд sus2
+
+Major 3rd
+Grote terts
+Büyük üçlü
+Große Terz
+3ª mayor
+大三度
+Большая терция
+
+Perfect 4th
+Reine kwart
+Tam dörtlü
+Reine Quarte
+4ª justa
+纯四度
+Чистая кварта
+
+Perfect 5th
+Reine kwint
+Tam beşli
+Reine Quinte
+5ª justa
+纯五度
+Чистая квинта
+
+Tritone
+Tritonus
+Tritone
+Tritonus
+Tritono
+三全音
+Тритон
+
+Chromatic (any note)
+Chromatisch (elke noot)
+Kromatik (her nota)
+Chromatisch (alle Töne)
+Cromático (cualquier nota)
+半音（任意音）
+Хроматический (любая нота)
+
+Guitar (standard)
+Gitaar (standaard)
+Gitar (standart)
+Gitarre (Standard)
+Guitarra (estándar)
+吉他（标准）
+Гитара (стандарт)
+
+Guitar (drop D)
+Gitaar (drop D)
+Gitar (drop D)
+Gitarre (Drop D)
+Guitarra (drop D)
+吉他（Drop D）
+Гитара (drop D)
+
+Bass (4 string)
+Basgitaar (4 snaren)
+Bas (4 telli)
+Bass (4-saitig)
+Bajo (4 cuerdas)
+贝斯（4 弦）
+Бас (4 струны)
+
+Ukulele
+Ukelele
+Ukulele
+Ukulele
+Ukelele
+尤克里里
+Укулеле
+
+Violin
+Viool
+Keman
+Violine
+Violín
+小提琴
+Скрипка
+
+Cello
+Cello
+Çello
+Cello
+Chelo
+大提琴
+Виолончель
+
+Click: normal → accent → mute
+Klik: normaal → accent → stil
+Tıkla: normal → vurgu → sessiz
+Klick: normal → Akzent → stumm
+Pulsa: normal → acento → mudo
+点击：正常→重音→静音
+Нажатие: обычно → акцент → тишина
+
+Deep 808
+Diepe 808
+Derin 808
+Tiefe 808
+808 profundo
+深沉 808
+Глубокий 808
+
+Punchy
+Krachtig
+Vurucu
+Knackig
+Contundente
+有力
+Плотный
+
+Dusty lo-fi
+Stoffige lo-fi
+Tozlu lo-fi
+Staubiges Lo-Fi
+Lo-fi polvoriento
+复古低保真
+Пыльный lo-fi
+
+Retro game
+Retrogame
+Retro oyun
+Retro-Spiel
+Juego retro
+复古游戏
+Ретро-игра
+
+Video game
+Videogame
+Video oyunu
+Videospiel
+Videojuego
+电子游戏
+Видеоигра
+
+Game
+Spel
+Oyun
+Spiel
+Juego
+游戏
+Игра
+
+Pluck
+Tokkel
+Tel çekme
+Zupfen
+Pellizco
+拨弦
+Щипок
+
+Bell
+Bel
+Çan
+Glocke
+Campana
+铃声
+Колокольчик
+
+Soft keys
+Zachte toetsen
+Yumuşak tuşlar
+Weiche Tasten
+Teclas suaves
+柔和键盘
+Мягкие клавиши
+
+Pick a style…
+Kies een stijl…
+Tarz seç…
+Stil wählen…
+Elige un estilo…
+选择风格…
+Выбери стиль…
+
+Part {x}, empty
+Deel {x}, leeg
+{x} bölümü, boş
+Teil {x}, leer
+Parte {x}, vacía
+段落 {x}，空
+Часть {x}, пусто
+
+Kick
+Basdrum
+Kick
+Kick
+Bombo
+底鼓
+Бочка
+
+Snare
+Snare
+Trampet
+Snare
+Caja
+军鼓
+Малый барабан
+
+Clap
+Klap
+Alkış
+Clap
+Palmada
+拍手
+Хлопок
+
+Hi-hat
+Hihat
+Hi-hat
+Hi-Hat
+Hi-hat
+踩镲
+Хай-хэт
+
+Open hat
+Open hihat
+Açık hi-hat
+Offene Hi-Hat
+Hi-hat abierto
+开镲
+Открытый хэт
+
+Tom
+Tom
+Tom
+Tom
+Tom
+通鼓
+Том
+
+Cowbell
+Koebel
+İnek çanı
+Kuhglocke
+Cencerro
+牛铃
+Ковбелл
+
+Shaker
+Shaker
+Shaker
+Shaker
+Shaker
+沙锤
+Шейкер
+
+{x} on
+{x} aan
+{x} açık
+{x} an
+{x} activado
+{x} 开
+{x}: вкл
+
+{x} volume
+{x} volume
+{x} ses düzeyi
+{x} Lautstärke
+Volumen: {x}
+{x} 音量
+{x}: громкость
+
+{x}, step {n}
+{x}, stap {n}
+{x}, adım {n}
+{x}, Schritt {n}
+{x}, paso {n}
+{x}，第 {n} 步
+{x}, шаг {n}
+
+Tap to hear it
+Tik om te horen
+Dinlemek için dokun
+Antippen zum Hören
+Toca para oír
+点击试听
+Нажми, чтобы услышать
+
+Tap a few squares first, or pick a style
+Tik eerst een paar vakjes of kies een stijl
+Önce birkaç kareye dokun veya tarz seç
+Erst Felder antippen oder Stil wählen
+Toca casillas o elige un estilo
+先点几个方格，或选一个风格
+Сначала отметь клетки или выбери стиль
+
+The parts in your song are still empty
+De delen in je nummer zijn nog leeg
+Şarkıdaki bölümler boş
+Die Teile im Song sind noch leer
+Las partes de tu canción están vacías
+歌曲里的段落还是空的
+Части песни пока пустые
+
+Changed since you saved
+Gewijzigd sinds bewaren
+Kayıttan beri değişti
+Seit dem Speichern geändert
+Cambiado desde que guardaste
+保存后有更改
+Изменено после сохранения
+
+There's nothing to export yet
+Nog niets te exporteren
+Henüz aktarılacak bir şey yok
+Noch nichts zu exportieren
+Aún no hay nada que exportar
+暂无可导出内容
+Пока нечего экспортировать
+
+Making the file…
+Bestand maken…
+Dosya hazırlanıyor…
+Datei wird erstellt…
+Creando el archivo…
+正在生成文件…
+Готовим файл…
+
+Couldn't make the file in this browser
+Deze browser kan het bestand niet maken
+Bu tarayıcıda dosya oluşturulamadı
+Datei in diesem Browser nicht möglich
+No se pudo crear aquí
+此浏览器无法生成文件
+Браузер не смог создать файл
+
+My beat
+Mijn beat
+Ritmim
+Mein Beat
+Mi ritmo
+我的节拍
+Мой бит
+
+Link copied. Anyone who opens it can play and change the beat
+Link gekopieerd. Wie hem opent kan de beat spelen en aanpassen
+Bağlantı kopyalandı. Açan çalıp değiştirebilir
+Link kopiert. Wer ihn öffnet, kann spielen und ändern
+Enlace copiado. Quien lo abra puede tocar y cambiar
+链接已复制，打开的人可播放和修改
+Ссылка скопирована: по ней можно играть и менять бит
+
+Copy this link:
+Kopieer deze link:
+Bu bağlantıyı kopyala:
+Diesen Link kopieren:
+Copia este enlace:
+复制此链接：
+Скопируй ссылку:
+
+Shared beat opened. Undo brings back your own
+Gedeelde beat geopend. Ongedaan maken geeft de jouwe terug
+Paylaşılan ritim açıldı. Geri al seninkini getirir
+Geteilter Beat offen. Rückgängig holt deinen zurück
+Ritmo compartido abierto. Deshacer recupera el tuyo
+已打开分享的节拍，撤销可恢复自己的
+Открыт чужой бит. «Отменить» вернёт твой
+
+Shared beat opened. Press Play
+Gedeelde beat geopend. Druk op Afspelen
+Paylaşılan ritim açıldı. Çal'a bas
+Geteilter Beat offen. Auf Play drücken
+Ritmo compartido abierto. Pulsa reproducir
+已打开分享的节拍，点播放
+Открыт чужой бит. Нажми «Играть»
+
+That beat link is damaged
+Die beatlink is beschadigd
+Ritim bağlantısı bozuk
+Beat-Link ist defekt
+El enlace está dañado
+节拍链接已损坏
+Ссылка на бит повреждена
+
+Tap the drum names in time (or keys 1–8)
+Tik de drumnamen op de maat (of toetsen 1–8)
+Davul adlarına ritimde dokun (veya 1–8)
+Drumnamen im Takt tippen (oder 1–8)
+Toca los nombres a tiempo (o 1–8)
+按节奏点鼓名（或按 1–8）
+Жми названия в такт (или 1–8)
+
+A song needs at least one part
+Een nummer heeft minstens één deel nodig
+Şarkıda en az bir bölüm olmalı
+Ein Song braucht mindestens einen Teil
+Una canción necesita al menos una parte
+歌曲至少需要一段
+В песне нужна хотя бы одна часть
+
+New beat. Undo brings the last one back
+Nieuwe beat. Ongedaan maken haalt de vorige terug
+Yeni ritim. Geri al öncekini getirir
+Neuer Beat. Rückgängig holt den letzten
+Ritmo nuevo. Deshacer recupera el anterior
+新节拍，撤销可恢复上一个
+Новый бит. «Отменить» вернёт прежний
+
+Microphone blocked. Allow it in your browser's site settings.
+Microfoon geblokkeerd. Sta hem toe in de site-instellingen.
+Mikrofon engelli. Site ayarlarından izin ver.
+Mikrofon blockiert. In den Website-Einstellungen erlauben.
+Micrófono bloqueado. Permítelo en los ajustes.
+麦克风被阻止，请在网站设置中允许。
+Микрофон заблокирован. Разреши в настройках сайта.
+
+That doesn't look like a YouTube link
+Dat lijkt geen YouTube-link
+Bu YouTube bağlantısına benzemiyor
+Das ist wohl kein YouTube-Link
+No parece un enlace de YouTube
+这不像 YouTube 链接
+Это не похоже на ссылку YouTube
+
+YouTube video
+YouTube-video
+YouTube videosu
+YouTube-Video
+Vídeo de YouTube
+YouTube 视频
+Видео YouTube
