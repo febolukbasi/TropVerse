@@ -1,0 +1,239 @@
+Split these costs in TropSplit
+Deel deze kosten in TropSplit
+Bu masrafları TropSplit'te paylaş
+Diese Kosten in TropSplit teilen
+Reparte estos gastos en TropSplit
+在 TropSplit 里分摊这些费用
+Разделить эти расходы в TropSplit
+
+You check them there before anything is added.
+Je controleert ze daar voordat er iets wordt toegevoegd.
+Bir şey eklenmeden önce orada kontrol edersin.
+Du prüfst sie dort, bevor etwas hinzugefügt wird.
+Los revisas allí antes de que se añada nada.
+添加之前，你可以先在那里核对。
+Там ты проверишь их, прежде чем что-то добавится.
+
+Check the costs before you add them.
+Controleer de kosten voordat je ze toevoegt.
+Masrafları eklemeden önce kontrol et.
+Prüf die Kosten, bevor du sie hinzufügst.
+Revisa los gastos antes de añadirlos.
+添加前请先核对费用。
+Проверь расходы, прежде чем добавить их.
+
+Flights (estimate)
+Vluchten (schatting)
+Uçuşlar (tahmini)
+Flüge (Schätzung)
+Vuelos (estimación)
+机票（估算）
+Перелёты (оценка)
+
+Luggage fees (estimate)
+Bagagekosten (schatting)
+Bagaj ücretleri (tahmini)
+Gepäckgebühren (Schätzung)
+Equipaje (estimación)
+行李费（估算）
+Плата за багаж (оценка)
+
+Accommodation (estimate)
+Verblijf (schatting)
+Konaklama (tahmini)
+Unterkunft (Schätzung)
+Alojamiento (estimación)
+住宿（估算）
+Жильё (оценка)
+
+Food & drink (estimate)
+Eten en drinken (schatting)
+Yeme içme (tahmini)
+Essen & Trinken (Schätzung)
+Comida y bebida (estimación)
+餐饮（估算）
+Еда и напитки (оценка)
+
+Basic food & water (estimate)
+Basiseten en water (schatting)
+Temel yiyecek ve su (tahmini)
+Grundverpflegung & Wasser (Schätzung)
+Comida básica y agua (estimación)
+基本食物和水（估算）
+Базовая еда и вода (оценка)
+
+Activities (estimate)
+Activiteiten (schatting)
+Aktiviteler (tahmini)
+Aktivitäten (Schätzung)
+Actividades (estimación)
+活动（估算）
+Развлечения (оценка)
+
+Local transport (estimate)
+Lokaal vervoer (schatting)
+Şehir içi ulaşım (tahmini)
+Nahverkehr (Schätzung)
+Transporte local (estimación)
+当地交通（估算）
+Местный транспорт (оценка)
+
+Trains & transfers (estimate)
+Treinen en transfers (schatting)
+Trenler ve transferler (tahmini)
+Züge & Transfers (Schätzung)
+Trenes y traslados (estimación)
+火车和接送（估算）
+Поезда и трансферы (оценка)
+
+Pick a trip. Next you can check what gets added.
+Kies een reis. Daarna kun je controleren wat er wordt toegevoegd.
+Bir seyahat seç. Sonra neyin ekleneceğini kontrol edebilirsin.
+Wähle eine Reise. Danach kannst du prüfen, was hinzugefügt wird.
+Elige un viaje. Después podrás revisar lo que se añade.
+选择一个行程。下一步可以核对要添加的内容。
+Выбери поездку. Дальше можно проверить, что добавится.
+
+Amounts are in {x} and the group uses {x1}, so today's rate is used.
+De bedragen zijn in {x} en de groep gebruikt {x1}, dus de koers van vandaag wordt gebruikt.
+Tutarlar {x}, grup ise {x1} kullanıyor; bu yüzden bugünkü kur uygulanır.
+Die Beträge sind in {x}, die Gruppe nutzt {x1}, daher gilt der heutige Kurs.
+Los importes están en {x} y el grupo usa {x1}, así que se usa el cambio de hoy.
+金额以 {x} 计，群组使用 {x1}，因此按今天的汇率换算。
+Суммы в {x}, а группа считает в {x1}, поэтому берётся сегодняшний курс.
+
+Amounts are in {x}.
+De bedragen zijn in {x}.
+Tutarlar {x} cinsinden.
+Die Beträge sind in {x}.
+Los importes están en {x}.
+金额以 {x} 计。
+Суммы в {x}.
+
+Logged expenses
+Genoteerde uitgaven
+Kaydedilen harcamalar
+Erfasste Ausgaben
+Gastos anotados
+已记录的支出
+Записанные расходы
+
+Estimates
+Schattingen
+Tahminler
+Schätzungen
+Estimaciones
+估算
+Оценки
+
+Already added: {x}
+Al toegevoegd: {x}
+Zaten eklendi: {x}
+Schon hinzugefügt: {x}
+Ya añadido: {x}
+已添加：{x}
+Уже добавлено: {x}
+
+Estimates are TravelTropia's guess, not real prices. Change any amount before you add it.
+Schattingen zijn een gok van TravelTropia, geen echte prijzen. Pas elk bedrag aan voordat je het toevoegt.
+Tahminler TravelTropia'nın öngörüsüdür, gerçek fiyat değildir. Eklemeden önce istediğin tutarı değiştir.
+Schätzungen sind TravelTropias Vermutung, keine echten Preise. Ändere jeden Betrag, bevor du ihn hinzufügst.
+Las estimaciones son un cálculo de TravelTropia, no precios reales. Cambia cualquier importe antes de añadirlo.
+估算是 TravelTropia 的推测，并非实际价格。添加前可以修改任何金额。
+Оценки — это предположение TravelTropia, а не настоящие цены. Любую сумму можно изменить перед добавлением.
+
+You've logged real expenses, so the estimates are unticked. Adding both would count costs twice.
+Je hebt echte uitgaven genoteerd, dus de schattingen staan uit. Beide toevoegen zou kosten dubbel tellen.
+Gerçek harcamalar kaydettiğin için tahminler işaretli değil. İkisini birden eklemek masrafları iki kez sayar.
+Du hast echte Ausgaben erfasst, daher sind die Schätzungen abgewählt. Beides hinzuzufügen würde doppelt zählen.
+Has anotado gastos reales, así que las estimaciones están desmarcadas. Añadir ambos contaría los gastos dos veces.
+你记录了实际支出，因此估算未勾选。两者都添加会重复计算。
+У тебя записаны настоящие расходы, поэтому оценки не отмечены. Если добавить и то и другое, расходы посчитаются дважды.
+
+Who paid the estimated costs?
+Wie betaalde de geschatte kosten?
+Tahmini masrafları kim ödedi?
+Wer hat die geschätzten Kosten bezahlt?
+¿Quién pagó los gastos estimados?
+估算费用由谁支付？
+Кто оплатил расходы по оценке?
+
+Add to group
+Aan groep toevoegen
+Gruba ekle
+Zur Gruppe hinzufügen
+Añadir al grupo
+添加到群组
+Добавить в группу
+
+Make group
+Groep maken
+Grubu oluştur
+Gruppe erstellen
+Crear grupo
+创建群组
+Создать группу
+
+Nothing added.
+Niets toegevoegd.
+Hiçbir şey eklenmedi.
+Nichts hinzugefügt.
+No se ha añadido nada.
+未添加任何内容。
+Ничего не добавлено.
+
+Couldn't get today's rate, so nothing was added. Try again when you're online.
+De koers van vandaag kon niet worden opgehaald, dus er is niets toegevoegd. Probeer het opnieuw als je online bent.
+Bugünkü kur alınamadı, bu yüzden hiçbir şey eklenmedi. Çevrimiçi olunca tekrar dene.
+Der heutige Kurs konnte nicht geladen werden, daher wurde nichts hinzugefügt. Versuch es online noch einmal.
+No se pudo obtener el cambio de hoy, así que no se añadió nada. Inténtalo de nuevo con conexión.
+无法获取今天的汇率，因此未添加任何内容。联网后请再试。
+Не удалось получить сегодняшний курс, поэтому ничего не добавлено. Попробуй снова, когда будет интернет.
+
+Added {n} costs to “{x}”.
+{n} kostenpost toegevoegd aan “{x}”.|{n} kostenposten toegevoegd aan “{x}”.
+“{x}” grubuna {n} masraf eklendi.
+{n} Posten zu „{x}“ hinzugefügt.|{n} Posten zu „{x}“ hinzugefügt.
+{n} gasto añadido a «{x}».|{n} gastos añadidos a «{x}».
+已向“{x}”添加 {n} 笔费用。
+В «{x}» добавлен {n} расход.|В «{x}» добавлено {n} расхода.|В «{x}» добавлено {n} расходов.
+
+Made the group “{x}”.
+Groep “{x}” gemaakt.
+“{x}” grubu oluşturuldu.
+Gruppe „{x}“ erstellt.
+Grupo «{x}» creado.
+已创建群组“{x}”。
+Группа «{x}» создана.
+
+Adds to your group:
+Wordt toegevoegd aan je groep:
+Şu gruba eklenir:
+Wird zu deiner Gruppe hinzugefügt:
+Se añade a tu grupo:
+添加到你的群组：
+Добавится в твою группу:
+
+Makes a new group:
+Maakt een nieuwe groep:
+Yeni bir grup oluşturur:
+Erstellt eine neue Gruppe:
+Crea un grupo nuevo:
+新建群组：
+Будет создана группа:
+
+Travellers:
+Reizigers:
+Yolcular:
+Reisende:
+Viajeros:
+旅行者：
+Путешественники:
+
+Added {n} cost to “{x}”.
+{n} kostenpost toegevoegd aan “{x}”.
+“{x}” grubuna {n} masraf eklendi.
+{n} Posten zu „{x}“ hinzugefügt.
+{n} gasto añadido a «{x}».
+已向“{x}”添加 {n} 笔费用。
+В «{x}» добавлен {n} расход.

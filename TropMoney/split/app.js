@@ -560,6 +560,7 @@
       amount: C.fromMinor(C.toMinor(amount, cur), cur), currency: cur, rate: cur === g.currency ? 1 : roundRate(rate),
       paidBy, date: $("fDate").value || todayISO(), category: k === "transfer" ? "other" : $("fCategory").value, split,
     };
+    if (editing && editing.tt) exp.tt = editing.tt;
     if (cur !== g.currency) state.rates[`${cur}>${g.currency}`] = exp.rate;
     if (editing) g.expenses[g.expenses.findIndex((x) => x.id === editing.id)] = exp;
     else { g.expenses.push(exp); window.TropVerse.log("tropsplit", k === "transfer" ? "Recorded a payment" : "Added an expense", g.name); }
@@ -791,13 +792,14 @@
     keys.forEach((k) => {
       let db; try { db = JSON.parse(localStorage.getItem(k)); } catch (e) { return; }
       if (!db || !Array.isArray(db.trips)) return;
-      const me = (db.profile && db.profile.name) || "You";
+      const me = (db.profile && db.profile.name) || "Me";
       const cur = TT_CUR[String((db.settings && db.settings.currency) || "€").trim()] || "EUR";
       db.trips.forEach((t) => {
         if (!t || seen.has(t.id)) return;
         seen.add(t.id);
-        const people = (Array.isArray(t.group) && t.group.length ? t.group : [{ me: true }]).map((p) => (p.me ? me : String(p.name || "Guest")));
-        out.push({ id: t.id, title: String(t.title || "Trip"), start: t.start, people, me, cur, expenses: Array.isArray(t.expenses) ? t.expenses : [] });
+        const people = (Array.isArray(t.group) && t.group.length ? t.group : [{ me: true }]).map((p) => (p.me ? { id: "me", name: me, me: true } : { id: String(p.id || p.name), name: String(p.name || "Guest") }));
+        const lines = (Array.isArray(t.expenses) ? t.expenses : []).map((e) => ({ key: "log:" + e.id, title: String(e.label || "Expense"), amount: Number(e.amount), category: "other", by: !e.by || e.by === "You" ? me : e.by }));
+        out.push({ trip: t.id, name: String(t.title || "Trip"), start: t.start, people, currency: cur, lines });
       });
     });
     return out;
@@ -816,28 +818,81 @@
     }
     const res = await modal({
       title: "Import from TravelTropia",
-      body: `<p>Pick a trip. Its travellers become the group, and any expenses logged in TravelTropia come along (split equally).</p>
+      body: `<p>Pick a trip. Next you can check what gets added.</p>
         <div class="pick-list">${trips.map((t, i) => `<label><input type="radio" name="ttTrip" value="${i}" ${i === 0 ? "checked" : ""}>
-          <span><b>${esc(t.title)}</b><br><span class="small">${t.people.length} ${t.people.length === 1 ? "person" : "people"}${t.start ? " · " + esc(fmtDate(String(t.start).slice(0, 10))) : ""} · ${t.expenses.length} expense${t.expenses.length === 1 ? "" : "s"}</span></span></label>`).join("")}</div>
-        <div class="field"><label for="mCur">Settle in</label><select id="mCur" class="select">${currencyOptions(trips[0].cur)}</select></div>`,
-      buttons: [{ label: "Cancel", value: null }, { label: "Import trip", value: "ok", primary: true }],
-      read: () => ({ i: Number(document.querySelector('input[name="ttTrip"]:checked').value), cur: $("mCur").value }),
+          <span><b translate="no">${esc(t.name)}</b><br><span class="small">${t.people.length} ${t.people.length === 1 ? "person" : "people"}${t.start ? " · " + esc(fmtDate(String(t.start).slice(0, 10))) : ""} · ${t.lines.length} expense${t.lines.length === 1 ? "" : "s"}</span></span></label>`).join("")}</div>`,
+      buttons: [{ label: "Cancel", value: null }, { label: "Next", value: "ok", primary: true }],
+      read: () => ({ i: Number(document.querySelector('input[name="ttTrip"]:checked').value) }),
+    });
+    if (res) reviewTrip(trips[res.i]);
+  }
+
+  /* A trip's costs, shown for checking. Nothing is saved until "Add". A group remembers its trip (ttTrip), who is who
+     (ttPeople) and which expense came from which cost (tt), so sending a trip again never makes a second copy. */
+  async function reviewTrip(d) {
+    if (!d || !d.trip || !Array.isArray(d.people) || !d.people.length || !Array.isArray(d.lines)) return;
+    const low = (v) => String(v || "").trim().toLowerCase();
+    const cur = /^[A-Z]{3}$/.test(d.currency) ? d.currency : "EUR";
+    const name = String(d.name || "Trip").slice(0, 60);
+    const all = Object.values(state.groups);
+    // a group made by an earlier import has no ttTrip yet: same name and same people
+    const old = all.find((g) => g.ttTrip === d.trip) || all.find((g) => !g.ttTrip && g.name === name && d.people.every((p) => g.members.some((m) => low(m.name) === low(p.name))));
+    const found = (l) => old && old.expenses.find((e) => e.tt === l.key || (!e.tt && low(e.title) === low(l.title)));
+    const lines = d.lines.filter((l) => l && l.key && Number(l.amount) > 0);
+    const logged = lines.some((l) => !l.est) || (old && old.expenses.some((e) => String(e.tt || "").startsWith("log:")));
+    const row = (l) => {
+      const i = lines.indexOf(l), was = found(l);
+      return `<div class="tt-row"><label><input type="checkbox" data-tt="${i}" ${was || (l.est && logged) ? "" : "checked"}><span><b ${l.est ? "" : 'translate="no"'}>${esc(l.title)}</b>${was ? `<small>Already added: ${esc(moneyAmt(was.amount, was.currency))}</small>` : ""}</span></label>
+        <input class="input input-sm num" data-amt="${i}" inputmode="decimal" aria-label="Amount" value="${esc(plain(C.toMinor(l.amount, cur), cur))}"></div>`;
+    };
+    const section = (title, list) => (list.length ? `<p class="menu-label">${title}</p>${list.map(row).join("")}` : "");
+    const est = lines.filter((l) => l.est);
+    const me = d.people.findIndex((p) => p.me);
+    const res = await modal({
+      title: "From TravelTropia",
+      body: `<p>${old ? "Adds to your group:" : "Makes a new group:"} <b translate="no">${esc(old ? old.name : name)}</b></p>
+        <p class="small">Travellers: <span translate="no">${esc(d.people.map((p) => p.name).join(", "))}</span></p>
+        <p class="small">${old && old.currency !== cur ? `Amounts are in ${cur} and the group uses ${old.currency}, so today's rate is used.` : `Amounts are in ${cur}.`}</p>
+        ${section("Logged expenses", lines.filter((l) => !l.est))}
+        ${section("Estimates", est)}
+        ${est.length ? `<p class="small">Estimates are TravelTropia's guess, not real prices. Change any amount before you add it.</p>` : ""}
+        ${est.length && logged ? `<p class="small">You've logged real expenses, so the estimates are unticked. Adding both would count costs twice.</p>` : ""}
+        ${est.length ? `<div class="field"><label for="mPayer">Who paid the estimated costs?</label><select id="mPayer" class="select">${d.people.map((p, i) => `<option translate="no" value="${i}" ${i === me ? "selected" : ""}>${esc(p.name)}</option>`).join("")}</select></div>` : ""}`,
+      buttons: [{ label: "Cancel", value: null }, { label: old ? "Add to group" : "Make group", value: "ok", primary: true }],
+      validate: () => ([...document.querySelectorAll("[data-tt]:checked")].some((c) => !(C.toMinor(C.parseMoney(document.querySelector(`[data-amt="${c.dataset.tt}"]`).value), cur) > 0)) ? "Enter an amount above zero." : ""),
+      read: () => ({
+        picked: [...document.querySelectorAll("[data-tt]:checked")].map((c) => ({ ...lines[Number(c.dataset.tt)], amount: C.parseMoney(document.querySelector(`[data-amt="${c.dataset.tt}"]`).value) })),
+        payer: $("mPayer") ? Number($("mPayer").value) : 0,
+      }),
     });
     if (!res) return;
-    const t = trips[res.i];
-    const g = normalizeGroup({ id: uid(), name: t.title, currency: res.cur, members: [], expenses: [], created: Date.now() });
-    t.people.forEach((n) => { if (!addMember(g, n, true)) addMember(g, n + " " + (g.members.length + 1), true); });
-    const byName = (n) => (g.members.find((m) => m.name.toLowerCase() === String(n || "").toLowerCase()) || null);
-    const date = /^\d{4}-\d{2}-\d{2}/.test(String(t.start || "")) ? String(t.start).slice(0, 10) : todayISO();
-    t.expenses.forEach((e) => {
-      const amt = Number(e.amount);
-      if (!(amt > 0)) return;
-      const payer = (e.by === "You" || !e.by ? byName(t.me) : byName(e.by)) || g.members[0];
-      g.expenses.push({ id: uid(), created: Date.now(), kind: "expense", title: String(e.label || "Expense").slice(0, 80), amount: C.fromMinor(C.toMinor(amt, res.cur), res.cur), currency: res.cur, rate: 1,
-        paidBy: payer.id, date, category: "other", split: { mode: "equal", members: g.members.map((m) => m.id) } });
+    if (old && !res.picked.length) return toast("Nothing added.");
+    const settle = old ? old.currency : cur;
+    let rate = 1;
+    if (cur !== settle) rate = (await fetchRate(cur, settle)) || Number(state.rates[`${cur}>${settle}`]) || 0;
+    if (!rate) return toast("Couldn't get today's rate, so nothing was added. Try again when you're online.");
+
+    const g = (old && state.groups[old.id]) || normalizeGroup({ id: uid(), name, currency: cur, members: [], expenses: [], created: Date.now() });
+    g.ttTrip = d.trip;
+    g.ttPeople = g.ttPeople || {};
+    const ids = d.people.map((p) => {
+      let m = member(g, g.ttPeople[p.id]) || g.members.find((x) => low(x.name) === low(p.name));
+      if (!m) { addMember(g, String(p.name), true); m = g.members[g.members.length - 1]; }
+      return (g.ttPeople[p.id] = m.id);
+    });
+    const date = /^\d{4}-\d{2}-\d{2}/.test(String(d.start || "")) ? String(d.start).slice(0, 10) : todayISO();
+    res.picked.forEach((l) => {
+      const money_ = { amount: C.fromMinor(C.toMinor(l.amount, cur), cur), currency: cur, rate };
+      const was = g.expenses.find((e) => e.tt === l.key || (!e.tt && low(e.title) === low(l.title)));
+      if (was) {
+        if (was.split.mode === "exact" && (was.amount !== money_.amount || was.currency !== cur)) was.split = { mode: "equal", members: Object.keys(was.split.exact) };
+        return Object.assign(was, money_, { tt: l.key });
+      }
+      const by = l.est ? ids[res.payer] : (g.members.find((m) => low(m.name) === low(l.by)) || {}).id || ids[Math.max(0, me)];
+      g.expenses.push({ id: uid(), created: Date.now(), kind: "expense", title: String(l.title).slice(0, 80), ...money_, paidBy: by, date, category: CATEGORIES[l.category] ? l.category : "other", split: { mode: "equal", members: ids.slice() }, tt: l.key });
     });
     state.groups[g.id] = g; state.activeId = g.id; save(); render();
-    toast(`Imported “${t.title}”.`);
+    toast(res.picked.length ? `Added ${res.picked.length} ${res.picked.length === 1 ? "cost" : "costs"} to “${g.name}”.` : `Made the group “${g.name}”.`);
   }
 
   /* ---------- Example group ---------- */
@@ -888,7 +943,7 @@
         };
       });
       $("modalForm").onsubmit = (ev) => { ev.preventDefault(); const p = $("modalFoot").querySelector('button[type="submit"]'); if (p) p.click(); };
-      m.onclose = () => { if (modalResolve) { const r = modalResolve; modalResolve = null; r(null); } };
+      m.onclose = () => { if (modalResolve && !m.open) { const r = modalResolve; modalResolve = null; r(null); } };
       m.showModal();
       if (onOpen) onOpen();
       const first = $("modalBody").querySelector("input:not([type=radio]), select") || $("modalFoot").querySelector(".btn-primary");
@@ -964,7 +1019,9 @@
   readShareHash();
   /* ---------- Sent from the hub box, the Ctrl K panel or the Claude chat ---------- */
   if (window.TropVerse) window.TropVerse.receive("tropsplit", (m) => {
-    const x = m.data; if (m.kind !== "split" || !x || !(x.amount > 0)) return false;
+    const x = m.data;
+    if (m.kind === "trip" && x) { setTimeout(() => reviewTrip(x)); return "Check the costs before you add them."; }
+    if (m.kind !== "split" || !x || !(x.amount > 0)) return false;
     const low = (s) => String(s || "").trim().toLowerCase(), isMe = (n) => ["me", "i", "myself", "you", "ik"].includes(low(n));
     const others = (x.people || []).filter((n) => !isMe(n)), has = (g, n) => g.members.find((y) => low(y.name) === low(n));
     const all = [group(), ...Object.values(state.groups)].filter(Boolean);

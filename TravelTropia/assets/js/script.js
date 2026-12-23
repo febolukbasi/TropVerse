@@ -357,6 +357,16 @@ function computeBudget(t){
   const total=lodging+food+acts+local+transport+flights+bags;const rest=total-flights;
   return {lodging,food,acts,local,transport,flights,bags,total,people:ages.length,payers,rooms,lines,lo:flLo+rest*.85,hi:flHi+rest*1.2};
 }
+/* Hand the trip's costs to TropSplit, which shows them for checking before it adds any. Amounts are in the currency shown here. */
+function sendToSplit(t){
+  const TV=window.TropVerse;if(!TV||!t)return;
+  const b=computeBudget(t),me=DB.profile.name||"Me";
+  const people=(t.group&&t.group.length?t.group:[meP()]).map(p=>isMe(p)?{id:"me",name:me,me:true}:{id:String(p.id||p.name),name:String(p.name||"Guest")});
+  const est=[["flights","Flights",b.flights,"transport"],["bags","Luggage fees",b.bags,"transport"],["lodging","Accommodation",b.lodging,"stay"],["food",t.bare?"Basic food & water":"Food & drink",b.food,"food"],["acts","Activities",b.acts,"activities"],["local","Local transport",b.local,"transport"],["transport","Trains & transfers",b.transport,"transport"]]
+    .filter(x=>x[2]>1).map(x=>({key:"est:"+x[0],title:x[1]+" (estimate)",amount:Math.round(toCur(x[2])),category:x[3],est:true}));
+  const spent=(t.expenses||[]).filter(e=>+e.amount>0).map(e=>({key:"log:"+e.id,title:String(e.label||"Expense"),amount:+e.amount,category:"other",by:!e.by||e.by==="You"?me:e.by}));
+  TV.send("tropsplit",{kind:"trip",title:t.title,data:{trip:t.id,name:t.title,start:t.start||"",currency:curCode(),people,lines:spent.concat(est)}});
+}
 function priceLabel(total,n,short){ if(DB.settings.pp&&n>1) return money(total/n)+(short?" pp":" per person"); return money(total)+(short&&n>1?" total":""); }
 
 /* ---------- Generator ---------- */
@@ -956,6 +966,7 @@ function tripBody(t,preview){
       <div class="muted" style="margin-top:8px">💡 Keep about 10 % extra (≈ ${money((DB.settings.pp&&n>1?tot/n:tot)*.1)}) as a buffer. Visa fees, insurance and souvenirs aren't included. Add your own prices to activities with <b>Edit</b> – they're counted here.</div></details>
       <div class="muted">${t.bare?`Barebones: flights${t.basics?", hotel and basic food & water":" and hotel only"}. `:""}Estimate for ${t.tier} level, ${t.luggage==="checked"?"with a checked bag":"carry-on only"}${t.flights?", flights from "+esc(cityQ((t.from||homeCity()).name)):", without flights from home"}. ${b.rooms} room${b.rooms>1?"s":""}; kids under 12 get child prices.</div>
       ${n>1?`<h3 style="margin:18px 0 8px">Split between everyone</h3>${t.group.map(p=>`<div class="pack">${avatar(p,26)}<span>${esc(isMe(p)?"You":p.name)}</span><b style="margin-left:auto">${money(tot/n)}</b></div>`).join("")}`:""}
+      ${!preview?`<button type="button" class="btn" style="margin-top:14px;width:100%;justify-content:center" data-a="split-send">Split these costs in TropSplit</button><div class="muted" style="margin-top:6px">You check them there before anything is added.</div>`:""}
       ${!preview?`<div class="field" style="margin-top:16px"><label>My budget (${curCode()})</label><input class="inp" type="number" min="0" data-f="myBudget" value="${t.myBudget||""}" placeholder="e.g. 2500">${t.myBudget?`<span class="muted">${toCur(tot)>t.myBudget?`⚠️ Estimate is ${fmtCur(toCur(tot)-t.myBudget)} over your budget`:`✓ ${fmtCur(t.myBudget-toCur(tot))} buffer`}</span>`:""}</div>`:""}
       </div>
       ${preview?"":`<div class="card pad"><div class="spread"><h3>Expense tracker</h3><b>${fmtCur(spent)}${t.myBudget?` <span class="muted">/ ${fmtCur(t.myBudget)}</span>`:""}</b></div>
@@ -1529,6 +1540,7 @@ document.addEventListener("click",async e=>{
   case "it-mv": moveArr(t.days[+el.dataset.d].items,+el.dataset.i,+el.dataset.x); rer(); break;
   case "trip-rm-cc": t.countries=t.countries.filter(c=>c!==el.dataset.cc); rer(); break;
   case "rm-pack": t.packing=t.packing.filter(p=>p.id!==el.dataset.id); rer(); break;
+  case "split-send": sendToSplit(t); break;
   case "rm-exp": t.expenses=t.expenses.filter(p=>p.id!==el.dataset.id); rer(); break;
   case "chal-more": {const lvl=+el.dataset.l;const have=new Set(t.challenges.map(c=>c.t));const c=pick(CHALLENGES.filter(x=>x[0]===lvl&&!have.has(x[2])),1)[0];if(c){t.challenges.push({id:uid(),lvl:c[0],em:c[1],t:c[2],done:false});rer();}else toast("You've got them all at this level!");break;}
   // passport
