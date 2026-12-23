@@ -705,14 +705,14 @@ function playBug(lang, item, card) {
       finish(card, "bugs", item, st, true, esc(item.why), b);
     } else {
       st.misses = (st.misses || 0) + 1; b.classList.add("bad", "shake"); b.disabled = true; miss(lang, "bugs", item);
-      if (st.misses >= 2) { lines.forEach(x => x.disabled = true); lines[item.bug].classList.add("good"); finish(card, "bugs", item, st, false, `The bug was on line ${item.bug + 1}. ${esc(item.why)}`); }
+      if (st.misses >= 2) { lines.forEach(x => x.disabled = true); lines[item.bug].classList.add("good"); finish(card, "bugs", item, st, false, `<span>The bug was on line ${item.bug + 1}.</span> <span>${esc(item.why)}</span>`); }
     }
   });
   card.querySelector("[data-hint]").onclick = e => {
     st.hint = true; e.target.disabled = true;
     const lo = Math.max(0, item.bug - 1), hi = Math.min(item.lines.length - 1, item.bug + 1);
     lines.forEach((x, i) => { if (i < lo || i > hi) { x.classList.add("dim"); x.disabled = true; } });
-    if (item.lines.length <= 3) toast("Hint", item.why.split(/[.;]/)[0] + ".");
+    if (item.lines.length <= 3) toast("Hint", TropVerse.t(item.why).split(/[.;。]/)[0] + ".");
   };
   wireCommon(card, lang, "bugs", item, st);
 }
@@ -720,7 +720,7 @@ function playBug(lang, item, card) {
 function playBlank(lang, item, card) {
   const st = { id: item.id };
   const [a, b] = item.code.split("____");
-  card.innerHTML = head(lang, "blanks", item) + `<div class="q">${esc(item.prompt)}</div>
+  card.innerHTML = head(lang, "blanks", item) + `<div class="q">${esc(item.prompt).replace(/^(Fill the gap so it prints:) (.*)$/, '$1 <span translate="no">$2</span>')}</div>
     <pre class="code">${hlCode(a, lang)}<input class="blank" aria-label="Missing code" autocomplete="off" autocapitalize="off" spellcheck="false">${hlCode(b, lang)}</pre>
     <div class="actions"><button class="btn sm pri" data-check>Check</button><button class="btn sm" data-hint>Hint</button><button class="btn sm ghost" data-skip>Skip</button><span class="sp"></span><span class="after"></span></div>
     <div class="fb hidden"></div>` + revealBlock(`<b>Answer:</b> <code>${item.accept.map(esc).join("</code> or <code>")}</code><p style="margin:8px 0 0">${esc(item.why)}</p>`);
@@ -735,7 +735,7 @@ function playBlank(lang, item, card) {
     else {
       st.misses = (st.misses || 0) + 1; miss(lang, "blanks", item); inp.classList.remove("bad"); void inp.offsetWidth; inp.classList.add("bad");
       const fb = card.querySelector(".fb");
-      if (st.misses >= 3) { inp.value = item.accept[0]; size(); inp.readOnly = true; finish(card, "blanks", item, st, false, `It was <code>${esc(item.accept[0])}</code>. ${esc(item.why)}`); }
+      if (st.misses >= 3) { inp.value = item.accept[0]; size(); inp.readOnly = true; finish(card, "blanks", item, st, false, `It was <code>${esc(item.accept[0])}</code>. <span>${esc(item.why)}</span>`); }
       else { fb.className = "fb bad"; fb.innerHTML = `<b>Try again</b>${3 - st.misses} ${3 - st.misses === 1 ? "try" : "tries"} left. Spelling and capitals count.`; }
     }
   };
@@ -757,8 +757,8 @@ function playOrder(lang, item, card) {
     <div class="actions"><button class="btn sm pri" data-check>Check</button><button class="btn sm" data-hint>Hint: place one line</button><button class="btn sm ghost" data-reset>Reset</button><button class="btn sm ghost" data-skip>Skip</button><span class="sp"></span><span class="after"></span></div>
     <div class="fb hidden"></div>` + revealBlock(`<b>Correct order:</b><pre>${esc(lines.join("\n"))}</pre>${item.why ? `<p style="margin:8px 0 0">${esc(item.why)}</p>` : ""}`);
   const draw = () => {
-    $("#oAns", card).innerHTML = '<span class="lab">Your program (click a line to send it back)</span>' + answer.map((v, i) => `<button class="oline" data-a="${i}">${hlCode(lines[v], lang) || " "}</button>`).join("");
-    $("#oPool", card).innerHTML = '<span class="lab">Shuffled lines (click to add)</span>' + poolIdx.map((v, i) => `<button class="oline" data-p="${i}">${hlCode(lines[v], lang) || " "}</button>`).join("");
+    $("#oAns", card).innerHTML = '<span class="lab">Your program (click a line to send it back)</span>' + answer.map((v, i) => `<button translate="no" class="oline" data-a="${i}">${hlCode(lines[v], lang) || " "}</button>`).join("");
+    $("#oPool", card).innerHTML = '<span class="lab">Shuffled lines (click to add)</span>' + poolIdx.map((v, i) => `<button translate="no" class="oline" data-p="${i}">${hlCode(lines[v], lang) || " "}</button>`).join("");
     $$("[data-a]", card).forEach(b => b.onclick = () => { if (st.done) return; poolIdx.push(answer.splice(+b.dataset.a, 1)[0]); draw(); });
     $$("[data-p]", card).forEach(b => b.onclick = () => { if (st.done) return; answer.push(poolIdx.splice(+b.dataset.p, 1)[0]); draw(); });
   };
@@ -772,7 +772,7 @@ function playOrder(lang, item, card) {
       st.misses = (st.misses || 0) + 1; miss(lang, "order", item);
       const el = $$("[data-a]", card)[bad]; el.classList.add("bad", "shake");
       const fb = card.querySelector(".fb"); fb.className = "fb bad"; fb.innerHTML = `<b>Line ${bad + 1} is out of place.</b>Everything above it is correct. Think about what each line needs to exist before it runs.`;
-      if (st.misses >= 4) { answer = lines.map((_, i) => i); poolIdx = []; draw(); finish(card, "order", item, st, false, "Here's the correct order. " + esc(item.why || "")); }
+      if (st.misses >= 4) { answer = lines.map((_, i) => i); poolIdx = []; draw(); finish(card, "order", item, st, false, `<span>Here's the correct order.</span> <span>${esc(item.why || "")}</span>`); }
     }
   };
   card.querySelector("[data-check]").onclick = check;
