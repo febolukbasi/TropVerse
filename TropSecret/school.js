@@ -244,7 +244,7 @@
     } },
   ];
 
-  TS.lessons = LESSONS;
+  TS.morse = { play: playMorse, stop: stopMorse };
   TS.add({
     id: "school",
     home(v) {
