@@ -10,12 +10,17 @@
   const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
   const parseDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
 
-  const CATS = { geo: "🌍 Geography", sci: "🔬 Science", his: "🏛️ History", nat: "🐾 Nature", space: "🚀 Space", sport: "⚽ Sport", food: "🍜 Food", lang: "🗣️ Words & language", tech: "💻 Technology", art: "🎨 Art & culture" };
+  const CATS = { geo: "🌍 Geography", sci: "🔬 Science", his: "🏛️ History", nat: "🐾 Nature", space: "🚀 Space", sport: "⚽ Sport", food: "🍜 Food", lang: "🗣️ Words & language", tech: "💻 Technology", art: "🎨 Art & culture", film: "🎬 Film & TV", music: "🎵 Music", lit: "📚 Books", myth: "🐉 Myths & legends", math: "🔢 Numbers", body: "🫀 Human body" };
+  const LEVELS = { 1: "Easy", 2: "Medium", 3: "Hard" };
   // the questions are in bank.js
   const RAW = window.TROP_TRIVIA;
-  const BANK = RAW.trim().split("\n").map((l, i) => { const [c, q, a, ...w] = l.split("|"); return { id: "b" + i, c, q, a, w }; });
+  const BANK = RAW.trim().split("\n").map((l, i) => { const [c, q, a, x, y, z, lv] = l.split("|"); return { id: "b" + i, c, q, a, w: [x, y, z], l: +lv || 1 }; });
   let state = TV.load(KEY, null) || {};
-  state = { cats: Object.keys(CATS), online: false, stats: {}, seen: [], best: {}, ...state };
+  state = { cats: Object.keys(CATS), levels: [1, 2, 3], online: false, stats: {}, seen: [], best: {}, ...state };
+  // categories added later are switched on once, unless you had narrowed your choice down
+  const FIRST_CATS = ["geo", "sci", "his", "nat", "space", "sport", "food", "lang", "tech", "art"], known = state.known || FIRST_CATS;
+  if (known.every((k) => state.cats.includes(k))) state.cats = [...new Set([...state.cats, ...Object.keys(CATS).filter((k) => !known.includes(k))])];
+  state.known = Object.keys(CATS);
   const save = () => TV.save(KEY, state);
   const MODES = { classic: ["🎯", "Classic", "10 questions, no rush."], timed: ["⏱️", "Against the clock", "15 questions, 15 seconds each. Faster = more points."], survival: ["❤️", "Survival", "Keep going until you get 3 wrong."], daily: ["📅", "Daily challenge", "Same 10 questions for everyone today."], battle: ["⚔️", "Friend battle", "Play 10 questions, then send a friend the same ones."] };
   // a question's own short code, made from its text, so battle links keep working when questions are added
@@ -39,6 +44,7 @@
     $("menu").hidden = false; $("play").hidden = true;
     $("modes").innerHTML = Object.entries(MODES).map(([k, [ic, n, d]]) => `<button class="mode" type="button" data-mode="${k}"><span class="ic">${ic}</span><b>${n}</b><span>${d}</span>${state.best[k] != null ? `<span style="color:var(--tv-accent);font-weight:700">Best: ${state.best[k]}${k === "daily" && state.dailyDone === dayKey(new Date()) ? " · done today ✓" : ""}</span>` : ""}</button>`).join("");
     $("cats").innerHTML = Object.entries(CATS).map(([k, n]) => `<button type="button" class="tv-chip" data-cat="${k}" aria-pressed="${state.cats.includes(k)}">${n}</button>`).join("") + `<button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="allCats">All</button>`;
+    $("levels").innerHTML = Object.entries(LEVELS).map(([k, n]) => `<button type="button" class="tv-chip" data-level="${k}" aria-pressed="${state.levels.includes(+k)}">${n}</button>`).join("");
     $("online").checked = state.online;
     const rows = Object.entries(CATS).map(([k, n]) => { const s = state.stats[k] || [0, 0]; return `<div class="row"><span>${n}</span><div class="tv-progress" style="--p:${s[1] ? (s[0] / s[1]) * 100 : 0}%"><i></i></div><b style="font-family:var(--tv-mono);text-align:right">${s[1] ? Math.round((s[0] / s[1]) * 100) + "%" : "–"}</b></div>`; });
     $("catstats").innerHTML = rows.join("");
@@ -50,6 +56,12 @@
     const b = e.target.closest("[data-cat]"); if (!b) return;
     const k = b.dataset.cat; state.cats = state.cats.includes(k) ? state.cats.filter((x) => x !== k) : [...state.cats, k];
     if (!state.cats.length) state.cats = [k];
+    save(); menu();
+  });
+  $("levels").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-level]"); if (!b) return;
+    const k = +b.dataset.level; state.levels = state.levels.includes(k) ? state.levels.filter((x) => x !== k) : [...state.levels, k];
+    if (!state.levels.length) state.levels = [k];
     save(); menu();
   });
   $("online").addEventListener("change", () => { state.online = $("online").checked; save(); });
@@ -64,11 +76,11 @@
       return j.results.map((r, i) => ({ id: "o" + Date.now() + i, c: guessCat(r.category), q: decode(r.question), a: decode(r.correct_answer), w: r.incorrect_answers.map(decode), online: true }));
     } catch { return []; }
   }
-  function guessCat(c) { c = c.toLowerCase(); return /geograph/.test(c) ? "geo" : /science: comp|gadget/.test(c) ? "tech" : /math|nature|science/.test(c) ? "sci" : /histor|politic/.test(c) ? "his" : /animal/.test(c) ? "nat" : /sport/.test(c) ? "sport" : /art|book|music|film|television|theatre|celebr|myth/.test(c) ? "art" : /vehicle|video game|board game|comic|cartoon|anime/.test(c) ? "tech" : "lang"; }
+  function guessCat(c) { c = c.toLowerCase(); return /mytholog/.test(c) ? "myth" : /book/.test(c) ? "lit" : /music/.test(c) ? "music" : /film|television/.test(c) ? "film" : /math/.test(c) ? "math" : /geograph/.test(c) ? "geo" : /science: comp|gadget/.test(c) ? "tech" : /nature|science/.test(c) ? "sci" : /histor|politic/.test(c) ? "his" : /animal/.test(c) ? "nat" : /sport/.test(c) ? "sport" : /art|theatre|celebr/.test(c) ? "art" : /vehicle|video game|board game|comic|cartoon|anime/.test(c) ? "tech" : "lang"; }
   let G = null, clockRaf = 0;
   async function start(mode, given) {
     if (!given) B.drop();
-    let pool = mode === "battle" ? BANK : BANK.filter((q) => state.cats.includes(q.c));
+    let pool = mode === "battle" ? BANK : BANK.filter((q) => state.cats.includes(q.c) && state.levels.includes(q.l));
     const n = mode === "timed" ? 15 : mode === "survival" ? 200 : 10;
     let qs;
     if (given) {
@@ -97,8 +109,8 @@
     if (!q) return end();
     G.answered = false;
     const total = G.mode === "survival" ? "" : ` / ${G.qs.length}`;
-    $("qbox").innerHTML = `<div class="qhead"><span>${CATS[q.c] || ""}</span><span>Question ${G.i + 1}${total}</span><span>${G.mode === "survival" ? "❤️".repeat(G.lives) + "🤍".repeat(3 - G.lives) : "Score " + G.score}</span></div>${G.mode === "timed" ? `<div class="clock" id="clock"><i style="width:100%"></i></div>` : ""}
-      <div class="q">${esc(q.q)}</div><div class="opts">${q.opts.map((o, k) => `<button class="opt" type="button" data-o="${k}"><kbd>${k + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
+    $("qbox").innerHTML = `<div class="qhead"><span>${CATS[q.c] || ""}${q.l > 1 ? ` · <span>${LEVELS[q.l]}</span>` : ""}</span><span>Question ${G.i + 1}${total}</span><span>${G.mode === "survival" ? "❤️".repeat(G.lives) + "🤍".repeat(3 - G.lives) : "Score " + G.score}</span></div>${G.mode === "timed" ? `<div class="clock" id="clock"><i style="width:100%"></i></div>` : ""}
+      <div class="q" translate="no">${esc(q.q)}</div><div class="opts" translate="no">${q.opts.map((o, k) => `<button class="opt" type="button" data-o="${k}"><kbd>${k + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
       <div class="fb" id="fb"></div><div class="tv-row" style="justify-content:space-between;margin-top:10px"><button class="tv-btn" type="button" id="quit">Quit</button><button class="tv-btn tv-btn--primary" type="button" id="next" hidden>Next →</button></div>`;
     if (G.mode === "timed") {
       const t0 = performance.now(), dur = 15000;
@@ -112,11 +124,11 @@
     const q = G.qs[G.i], ok = k >= 0 && q.opts[k] === q.a;
     if (ok) { G.right++; G.score += G.mode === "timed" ? 50 + Math.round(50 * (G.left || 0)) : 1; } else if (G.mode === "survival") G.lives--;
     const s = (state.stats[q.c] = state.stats[q.c] || [0, 0]); s[1]++; if (ok) s[0]++;
-    if (!q.online) state.seen = [...state.seen.filter((x) => x !== q.id), q.id].slice(-120);
+    if (!q.online) state.seen = [...state.seen.filter((x) => x !== q.id), q.id].slice(-500);
     G.log.push({ q: q.q, a: q.a, ok, code: q.online ? "" : qid(q.q) });
     save();
     $("qbox").querySelectorAll(".opt").forEach((b) => { b.disabled = true; const o = q.opts[+b.dataset.o]; if (o === q.a) b.classList.add("right"); else if (+b.dataset.o === k) b.classList.add("wrong"); });
-    $("fb").innerHTML = ok ? `<span style="color:var(--tv-ok)">✓ Correct!</span>` : `<span style="color:var(--tv-danger)">${k < 0 ? "⏱ Time's up." : "✗ Not quite."}</span> The answer is <b>${esc(q.a)}</b>.`;
+    $("fb").innerHTML = ok ? `<span style="color:var(--tv-ok)">✓ Correct!</span>` : `<span style="color:var(--tv-danger)">${k < 0 ? "⏱ Time's up." : "✗ Not quite."}</span> The answer is <b translate="no">${esc(q.a)}</b>.`;
     $("next").hidden = false; $("next").focus();
     if (G.mode === "survival" && G.lives <= 0) $("next").textContent = "See result →";
   }
@@ -134,7 +146,7 @@
     const pct = total ? score / total : null;
     $("qbox").innerHTML = `<div class="end"><p class="tv-muted">${MODES[G.mode][1]}</p><h2>${score}${total ? ` / ${total}` : ""}</h2><p>${G.mode === "survival" ? `${score} right before 3 mistakes` : `${G.right} of ${G.log.length} right`}${prev == null || score > prev ? " · 🏆 new best!" : ""}</p><p class="tv-muted">${pct == null ? "" : pct === 1 ? "Perfect score!" : pct >= 0.8 ? "Excellent!" : pct >= 0.5 ? "Nice work." : "Keep going — you'll remember these next time."}</p>${vs}
       <div class="tv-row" style="justify-content:center;margin-top:12px"><button class="tv-btn tv-btn--primary" type="button" id="again">Play again</button>${!vs && canBattle() ? B.offer({ t: G.mode === "daily" ? "battle" : G.mode, s: score, x: codeList }) : ""}<button class="tv-btn" type="button" id="toMenu">Menu</button></div>
-      <div class="review">${G.log.map((l) => `<div>${l.ok ? "✅" : "❌"} ${esc(l.q)} <b>${esc(l.a)}</b></div>`).join("")}</div></div>`;
+      <div class="review" translate="no">${G.log.map((l) => `<div>${l.ok ? "✅" : "❌"} ${esc(l.q)} <b>${esc(l.a)}</b></div>`).join("")}</div></div>`;
     $("again").focus();
   }
   $("qbox").addEventListener("click", (e) => {

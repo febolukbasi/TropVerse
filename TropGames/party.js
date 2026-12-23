@@ -107,7 +107,7 @@
       const qs = fresh("trivia", BANK.length, all.length * per); let i = 0;
       const ask = () => {
         if (i >= qs.length) return ctx.done(pts, `<h2>Quiz done</h2>`);
-        const n = all[i % all.length], [, q, a, ...w] = BANK[qs[i]], opts = shuffle([a, ...w]), gone = []; let turn = n, stop = null, left = 0, busy = false;
+        const n = all[i % all.length], [, q, a, x, y, z] = BANK[qs[i]], opts = shuffle([a, x, y, z]), gone = []; let turn = n, stop = null, left = 0, busy = false;
         const draw = () => {
           host.innerHTML = box(`<p class="k">Question ${i + 1} of ${qs.length}</p><p class="turn">${turn === n ? `${esc(n)}, this one's yours` : `${esc(turn)} can steal it`}</p><h2 class="q">${esc(q)}</h2><div class="opts">${opts.map((o, k) => `<button type="button" class="opt ${gone.includes(k) ? "no" : ""}" data-o="${k}" ${gone.includes(k) ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div><div class="tv-progress" style="--p:100%"><i></i></div>`);
           on(host, "[data-o]", (b) => answer(+b.dataset.o)); left = turn === n ? 20 : 10; const t0 = Date.now(), full = left; if (stop) stop();

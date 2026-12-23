@@ -1,0 +1,80 @@
+# TropGames: trivia categories and levels
+🎬 Film & TV
+🎬 Film & tv
+🎬 Film ve TV
+🎬 Film & TV
+🎬 Cine y TV
+🎬 影视
+🎬 Кино и ТВ
+
+🎵 Music
+🎵 Muziek
+🎵 Müzik
+🎵 Musik
+🎵 Música
+🎵 音乐
+🎵 Музыка
+
+📚 Books
+📚 Boeken
+📚 Kitaplar
+📚 Bücher
+📚 Libros
+📚 图书
+📚 Книги
+
+🐉 Myths & legends
+🐉 Mythen en sagen
+🐉 Mitler ve efsaneler
+🐉 Mythen und Sagen
+🐉 Mitos y leyendas
+🐉 神话传说
+🐉 Мифы и легенды
+
+🔢 Numbers
+🔢 Getallen
+🔢 Sayılar
+🔢 Zahlen
+🔢 Números
+🔢 数字
+🔢 Числа
+
+🫀 Human body
+🫀 Menselijk lichaam
+🫀 İnsan vücudu
+🫀 Menschlicher Körper
+🫀 Cuerpo humano
+🫀 人体
+🫀 Тело человека
+
+Easy
+Makkelijk
+Kolay
+Leicht
+Fácil
+简单
+Лёгкий
+
+Medium
+Gemiddeld
+Orta
+Mittel
+Medio
+中等
+Средний
+
+Hard
+Moeilijk
+Zor
+Schwer
+Difícil
+困难
+Сложный
+
+Difficulty
+Moeilijkheid
+Zorluk
+Schwierigkeit
+Dificultad
+难度
+Сложность
