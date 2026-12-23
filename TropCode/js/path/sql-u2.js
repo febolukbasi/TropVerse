@@ -1,6 +1,6 @@
 /* SQL path, unit 2: summarising. */
 (function () {
-const C = (label, spec = {}) => [label, spec];
+const C = (label, spec = {}) => [label, Object.assign({}, spec)];
 const L = (db, t, body, ex, task, start, sol, hint, checks) => ({ db, t, body, ex, task, start, sol, hint, checks });
 
 TropPath.unit("sql", {

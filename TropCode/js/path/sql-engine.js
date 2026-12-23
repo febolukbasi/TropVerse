@@ -52,6 +52,7 @@ function judge(spec, code, mine, ref) {
   }
   const at = spec.at == null ? -1 : spec.at;
   const want = ref.sets.at(at), got = mine.sets.at(at);
+  if (!want) return no("This check is broken: the model answer has no result (" + (ref.error || "no table") + ").");
   if (!got) return no(mine.sets.length ? "I expected " + ref.sets.length + " result tables, but your script shows " + mine.sets.length + "." : "Your script didn't show a result. Write a query that starts with SELECT.");
   const ordered = /\border\s+by\b/i.test(want.sql.replace(/over\s*\([^)]*\)/gi, ""));
   return compare(want, got, ordered, !!spec.names, "Your result");

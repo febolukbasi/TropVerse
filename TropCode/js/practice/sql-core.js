@@ -25,6 +25,13 @@ const dbs = {
       [7, "2026-03-04", 10, "Tea", 2, 2.0], [8, "2026-03-04", 13, "Latte", 1, 3.6], [9, "2026-03-05", 8, "Espresso", 5, 2.2],
       [10, "2026-03-05", 12, "Latte", 3, 3.6], [11, "2026-03-05", 16, "Cocoa", 2, 3.0], [12, "2026-03-06", 9, "Tea", 1, 2.0]]),
   },
+  library: {
+    books: t(["id INTEGER PRIMARY KEY", "title TEXT", "author TEXT"], [
+      [1, "The Salt Road", "Amara Vale"], [2, "Winter Maps", "J. Okafor"], [3, "A Field of Bells", "Rosa Lind"], [4, "Small Engines", "P. Duarte"], [5, "The Quiet Tide", "Amara Vale"], [6, "Paper Moons", "K. Sato"]]),
+    members: t(["id INTEGER PRIMARY KEY", "name TEXT"], [[1, "Noor"], [2, "Felix"], [3, "Ines"], [4, "Bo"]]),
+    loans: t(["id INTEGER PRIMARY KEY", "book_id INTEGER", "member_id INTEGER", "out_day TEXT", "back_day TEXT"], [
+      [1, 1, 1, "2026-04-02", "2026-04-16"], [2, 3, 2, "2026-04-05", "2026-04-12"], [3, 2, 1, "2026-04-18", null], [4, 1, 3, "2026-04-20", "2026-05-02"], [5, 4, 2, "2026-05-03", null], [6, 3, 1, "2026-05-06", null]]),
+  },
   school: {
     students: t(["id INTEGER PRIMARY KEY", "name TEXT", "year INTEGER", "city TEXT", "email TEXT"], [
       [1, "Mina", 10, "Oslo", "mina@school.test"], [2, "Omar", 11, "Bergen", null], [3, "Lea", 10, "Oslo", "lea@school.test"],
