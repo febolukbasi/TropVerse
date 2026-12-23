@@ -37,5 +37,16 @@ for (let t = 0; t < 2000; t++) {
   for (let c = 0; c < 2; c++) { const x = Math.floor(Math.random() * 52); d = [...d.slice(x), ...d.slice(0, x)]; }
   ok(d[(d.indexOf(key) + 1) % 52] === pick, "key card");
 }
+// knot drawings: every crossing has exactly one strand over and one under, and each rope lists the right number
+{
+  const window = {}; global.window = window;
+  require("../../TropTricks/knots.js");
+  const K = window.TK_KNOTS;
+  for (const name of ["EIGHT", "REEF", "BEND", "BOW"]) {
+    const k = K[name], r = K.crossings(k.ropes);
+    r.along.forEach((l, i) => ok(l.length === k.ropes[i].cross.replace(/\s/g, "").length, `${name} rope ${i}: ${l.length} crossings drawn, ${k.ropes[i].cross.replace(/\s/g, "").length} listed`));
+    r.found.forEach((c, i) => ok((c.ao === "o") !== (c.bo === "o"), `${name} crossing ${i} (${c.a} x ${c.b}) is ${c.ao}${c.bo}`));
+  }
+}
 console.log(bad ? bad + " failed" : "all TropTricks maths checks passed");
 process.exit(bad ? 1 : 0);
