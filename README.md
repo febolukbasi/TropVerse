@@ -1,13 +1,13 @@
 # TropVerse
 
-Thirty-four free tools in one website and one GitHub repo. Every tool shares one look
+Thirty-five free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Category | Tools |
 |---|---|
 | Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
-| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic, **TropCreator** |
+| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic, TropCreator, **TropTricks** |
 | Organise | TropNotes, TropShop |
 | Money | TropMoney (Tally, Split, Save, Budget and the Margin Calculator) |
 | Health | TropGym (programs, food plans and a workout log) |
@@ -23,6 +23,8 @@ front) and make your own collections with ＋.
 **Bold** = new.
 
 **TropCreator.** For YouTubers and streamers: video ideas (424 built in, six mixed ones per shuffle, `TropCreator/ideas.js`), a studio for titles, thumbnails, scripts and streams, a content calendar, money tools and a guide with sources. Platform rules in the guide and `money/app.js` were checked on 22 December 2026.
+
+**TropTricks.** A cool skill in about ten minutes: magic tricks, card handling, knots and memory stunts, with practice mode and a “show someone today” pick. `node dev/troptricks/check.js` checks the maths behind the methods.
 
 ## Put it online (one repo)
 

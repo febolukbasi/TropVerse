@@ -22,7 +22,7 @@
     "tropgym.v1": "tropgym", "tropbudget.v1": "tropmoney", "tropnotes.v1": "tropnotes", "tropshop.v1": "tropshop", "tropcards.v1": "tropcards",
     "tropchef.v1": "tropchef", "tropsave.v1": "tropmoney", "tropsplit.v1": "tropmoney", "troppack.v1": "troppack", "trally.v1": "tropmoney",
     "tropzone.v1": "tropzone", "tropunits.v1": "tropunits", "troptype.v1": "troptype", "troptrivia.v1": "tropgames", "tropsudoku.v1": "tropgames", "tropdaily.v1": "tropgames",
-    "troppick.v1": "troppick", "tropmusic.v1": "tropmusic", "tropgeo.v1": "tropmeta", "tropchess.v1": "tropmeta", "tropbench.v1": "tropbench", "tropgames.v1": "tropgames", "tropcreator.v1": "tropcreator", "tropcreatorplan.v1": "tropcreator",
+    "troppick.v1": "troppick", "tropmusic.v1": "tropmusic", "tropgeo.v1": "tropmeta", "tropchess.v1": "tropmeta", "tropbench.v1": "tropbench", "tropgames.v1": "tropgames", "tropcreator.v1": "tropcreator", "tropcreatorplan.v1": "tropcreator", "troptricks.v1": "troptricks",
     "tropcss.v1": "tropcss", "px-em-rem-settings": "tralue", "tropcode:local": "tropcode",
     "tropmandarin.v1": "tropyglot", "tropjapanese.v1": "tropyglot", "tropkorean.v1": "tropyglot", "tropkana.v1": "tropyglot", "troptones.v1": "tropyglot", "tg.data.guest": "tropyglot",
     "tropverse.profile": "", "tropverse.skin": "", "tropverse.favs": "", "tropverse.xp": "", "tropverse.battles": "", "tropverse.collections": "", "tropverse.chatseen": ""

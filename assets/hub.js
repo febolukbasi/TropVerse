@@ -68,6 +68,7 @@
     tropunits: "convert units metric imperial length weight temperature", troppass: "password generator passphrase strong security pin",
     tropgames: "sudoku trivia quiz daily challenge boss of the week wordle connections streak puzzle games party mr white undercover imposter drawing guessing reaction duel hot potato categories two player friends type race map quiz flags capitals four in a row battleship dots and boxes",
     tropcreator: "youtube video idea ideas generator content creator vlog channel shuffle inspiration twitch streamer stream tiktok shorts reels social media thumbnail title hook script calendar sponsor monetization monetisation guide",
+    troptricks: "magic trick tricks card cards shuffle riffle cardistry knot knots tie rope bowline shoelace memory palace memorise memorize party learn skill impress coin",
     troppick: "random wheel spin coin flip dice teams picker shuffle",
   };
   /* ---- favourites and collections ---- */

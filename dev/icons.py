@@ -60,6 +60,8 @@ GLYPHS = {
     "tropdev": '<path d="M8.5 3.5H8A2.5 2.5 0 0 0 5.5 6v3.2c0 1-.8 2-2 2.8 1.2.8 2 1.8 2 2.8V18A2.5 2.5 0 0 0 8 20.5h.5"/><path d="M15.5 3.5h.5A2.5 2.5 0 0 1 18.5 6v3.2c0 1 .8 2 2 2.8-1.2.8-2 1.8-2 2.8V18a2.5 2.5 0 0 1-2.5 2.5h-.5"/>',
     # video ideas: a light bulb with a play triangle
     "tropcreator": f'<path d="M9 18h6"/><path d="M10 21.500h4"/><path d="M12 2.500a7 7 0 0 0-4 12.700c.700.500 1 1.200 1 2h6c0-.800.300-1.500 1-2a7 7 0 0 0-4-12.700z"/><path d="M10.500 7l4 2.800-4 2.800z" {F}/>',
+    # tricks: a magic wand with sparkles
+    "troptricks": f'<path d="M4 20L15 9"/><path d="M12.500 11.500l1.500 1.500"/><path d="M17.500 2.500l.900 2.100 2.100.900-2.100.900-.900 2.100-.900-2.100-2.100-.900 2.100-.900z" {F}/><path d="M8 4v3"/><path d="M6.500 5.500h3"/><path d="M19.500 13v3"/><path d="M18 14.500h3"/>',
     # music: two beamed notes
     "tropmusic": f'<path d="M9 18V5.5l11-2.2V16"/><path d="M9 9.2l11-2.2"/><ellipse cx="6.3" cy="18" rx="2.8" ry="2.3" {F}/><ellipse cx="17.3" cy="16" rx="2.8" ry="2.3" {F}/>',
     # benchmark: a lightning bolt
