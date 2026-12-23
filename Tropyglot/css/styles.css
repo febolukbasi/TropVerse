@@ -772,3 +772,4 @@ a.stat-card:hover { border-color: var(--accent); text-decoration: none; transfor
 .talk-card:hover { text-decoration: none; border-color: var(--accent); }
 .talk-card span { font-size: 1.5rem; }
 .line-reading { margin: .1rem 0 0; }
+.course-parts { margin-bottom: 1rem; }

@@ -29,15 +29,13 @@ export async function courses(view) {
   const card = (flag, native, name, text, status, href, extra = '') => `<article class="card course-card">
       <div class="course-top"><span class="course-native" lang="${flag}">${native}</span><div><h2>${name}</h2><p class="muted small">${status}</p></div></div>
       <p>${text}</p>
-      <div class="btn-row"><a class="btn btn-primary" href="${href}">Open</a>${extra}</div></article>`;
+      <div class="btn-row wrap"><a class="btn btn-primary" href="${href}">Open</a>${extra}</div></article>`;
+  const ghost = (href, label) => `<a class="btn btn-ghost" href="${href}">${label}</a>`;
   view.innerHTML = `<div class="page-head"><h1>Courses</h1><p class="muted">Step-by-step practice for Mandarin, Japanese and Korean. Everything you do here counts toward your XP and streak.</p></div>
     <div class="course-grid">
-      ${card('zh-CN', '中文', 'Mandarin in 30 days', 'A daily plan with a 60-minute timer, flashcards, shadowing with a pronunciation check, travel and small-talk role-plays, and listening.', zhStatus, '#/mandarin')}
-      ${card('zh-CN', '声调', 'Mandarin tones', 'Hear it, read it, tone pairs, and say it: your microphone shows the pitch line of your tone.', tnStatus, '#/tones')}
-      ${card('ja', '日本語', 'Japanese in 30 days', 'Kana in week 1, then small talk, travel and real conversations, with flashcards, shadowing, role-plays and listening.', st('tropjapanese.v1', 140), '#/japanese')}
-      ${card('ko', '한국어', 'Korean in 30 days', 'Hangul in week 1, then small talk, travel and real conversations, with flashcards, shadowing, role-plays and listening.', st('tropkorean.v1', 135), '#/korean')}
-      ${card('ja', 'かな', 'Japanese kana', 'Learn hiragana and katakana: type romaji, pick the kana, and read real words.', knStatus, '#/kana', '<a class="btn btn-ghost" href="#/scripts?s=hiragana">Chart and writing</a>')}
-      ${card('ko', '한글', 'Korean Hangul', 'Learn the Korean alphabet: how letters build syllable blocks, with a chart, practice and writing.', 'Letters and syllable blocks', '#/scripts?s=hangul')}
+      ${card('zh-CN', '中文', 'Mandarin', 'A 30-day course with flashcards, shadowing and role-plays, plus the tone trainer with a microphone pitch check.', `${zhStatus}<br>${tnStatus}`, '#/mandarin', ghost('#/tones', 'Tone trainer'))}
+      ${card('ja', '日本語', 'Japanese', 'A 30-day course from kana to real conversations, plus the kana drill and a chart for writing practice.', `${st('tropjapanese.v1', 140)}<br>${knStatus}`, '#/japanese', ghost('#/kana', 'Kana drill') + ghost('#/scripts?s=hiragana', 'Chart and writing'))}
+      ${card('ko', '한국어', 'Korean', 'A 30-day course from Hangul to real conversations, plus the Hangul chart with writing practice.', st('tropkorean.v1', 135), '#/korean', ghost('#/scripts?s=hangul', 'Hangul chart'))}
     </div>
     <section class="talk" id="talk"></section>`;
   talk(view.querySelector('#talk'));
@@ -61,9 +59,18 @@ function talk(box) {
   };
 }
 
+/* each language is one course: its extra drills sit next to the 30-day plan */
+const GROUPS = [
+  [['mandarin', '30-day course'], ['tones', 'Tone trainer']],
+  [['japanese', '30-day course'], ['kana', 'Kana drill'], ['scripts?s=hiragana', 'Chart and writing']],
+  [['korean', '30-day course'], ['scripts?s=hangul', 'Hangul chart']],
+];
+const parts = (key) => `<nav class="btn-row wrap course-parts" aria-label="Parts of this course">${GROUPS.find((g) => g.some(([k]) => k === key))
+  .map(([k, label]) => `<a class="btn btn-sm ${k === key ? 'btn-primary' : 'btn-ghost'}" ${k === key ? 'aria-current="page" ' : ''}href="#/${k}">${label}</a>`).join('')}</nav>`;
+
 async function host(key, view, params) {
   const T = TOOLS[key];
-  view.innerHTML = `<div class="page-head"><a class="muted small back-link" href="#/courses">← Courses</a><h1>${esc(T.title)}</h1><p class="muted">${esc(T.sub)}</p></div><div class="tool-host"></div>`;
+  view.innerHTML = `<div class="page-head"><a class="muted small back-link" href="#/courses">← Courses</a><h1>${esc(T.title)}</h1><p class="muted">${esc(T.sub)}</p></div>${parts(key)}<div class="tool-host"></div>`;
   const shadow = view.querySelector('.tool-host').attachShadow({ mode: 'open' });
   const m = await T.load();
   if (!view.isConnected) return null;
