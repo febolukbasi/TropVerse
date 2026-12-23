@@ -29,3 +29,5 @@ Find what is missing (run from the repo root):
 
     python3 -m http.server 8765 &
     node dev/i18n/check.js de TropNotes/ --phone
+
+Pages with long English content get `<p class="tv-inenglish">Longer texts on this page are still in English.</p>` (hidden in English).

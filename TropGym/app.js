@@ -1176,7 +1176,7 @@
   }
   $("build").addEventListener("click", () => {
     const errs = validate();
-    if (errs.length) { $("askErr").textContent = "Please " + errs.join(", ") + "."; return; }
+    if (errs.length) { $("askErr").textContent = window.TropI18n ? errs.map((e) => TropI18n.t(e[0].toUpperCase() + e.slice(1) + ".")).join(" ") : "Please " + errs.join(", ") + "."; return; }
     $("askErr").textContent = "";
     const p = P(), notes = readNote(p.note);
     if (!p.target && notes.target) { p.target = String(r1(notes.target.abs || num(p.weight) + notes.target.delta)); }

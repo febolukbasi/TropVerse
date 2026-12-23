@@ -1634,3 +1634,12 @@ Kopiert. In Claude Haiku wählen, einfügen und senden.
 Copiado. En Claude elige Haiku, pega y envía.
 已复制。在 Claude 中选择 Haiku，粘贴并发送。
 Скопировано. В Claude выбери Haiku, вставь и отправь.
+
+Longer texts on this page are still in English.
+Langere teksten op deze pagina zijn nog in het Engels.
+Bu sayfadaki uzun metinler henüz İngilizce.
+Längere Texte auf dieser Seite sind noch auf Englisch.
+Los textos largos de esta página siguen en inglés.
+本页的长篇内容暂时仍为英文。
+Длинные тексты на этой странице пока на английском.
+

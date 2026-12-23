@@ -1,0 +1,3431 @@
+Your own coach,
+Je eigen coach,
+Kendi koçun,
+Dein eigener Coach,
+Tu entrenador personal,
+你的专属教练，
+Твой личный тренер,
+
+built around you.
+helemaal op jou.
+sana göre.
+ganz auf dich zugeschnitten.
+a tu medida.
+为你量身定制。
+всё под тебя.
+
+Tell TropGym your goal, your body, your days, what you love and what you won't eat. You get a weekly program with warm-ups and cardio, a goal-weight timeline, a 7-day meal plan that fits your cooking time, a food log and a workout log that tells you what to lift next.
+Vertel TropGym je doel, lichaam, dagen, en wat je lekker vindt of niet eet. Je krijgt een weekschema met warming-up en cardio, een tijdlijn naar je streefgewicht, een 7-daags voedingsplan dat past bij je kooktijd, een eetdagboek en een logboek dat zegt wat je volgende gewicht is.
+TropGym'e hedefini, vücudunu, günlerini, sevdiklerini ve yemediklerini söyle. Isınma ve kardiyolu haftalık program, hedef kilo takvimi, pişirme süreni gözeten 7 günlük beslenme planı, yemek günlüğü ve sıradaki ağırlığı söyleyen antrenman kaydı alırsın.
+Sag TropGym Ziel, Körper, Tage, was du magst und was nicht. Du bekommst einen Wochenplan mit Aufwärmen und Cardio, eine Zeitleiste zum Zielgewicht, einen 7-Tage-Essensplan passend zur Kochzeit, ein Ernährungstagebuch und ein Trainingslog mit dem nächsten Gewicht.
+Dile a TropGym tu meta, tu cuerpo, tus días, qué te gusta y qué no comes. Tendrás un programa semanal con calentamiento y cardio, un calendario hasta tu peso, un menú de 7 días según tu tiempo, un diario de comida y otro de entrenos que te dice qué levantar.
+告诉 TropGym 你的目标、身体数据、训练日、爱吃和不吃的东西。你会得到带热身和有氧的周计划、目标体重时间表、适合你做饭时间的 7 天食谱、饮食记录，以及告诉你下次举多重的训练记录。
+Расскажи TropGym о цели, теле, днях, что любишь и не ешь. Получишь недельную программу с разминкой и кардио, сроки до цели, меню на 7 дней под твоё время, дневник еды и тренировок с подсказкой следующего веса.
+
+🏋️ Program
+🏋️ Schema
+🏋️ Program
+🏋️ Plan
+🏋️ Programa
+🏋️ 训练计划
+🏋️ Программа
+
+🍽️ Meal plan
+🍽️ Voedingsplan
+🍽️ Beslenme planı
+🍽️ Essensplan
+🍽️ Plan de comidas
+🍽️ 饮食计划
+🍽️ Меню
+
+🥗 Food log
+🥗 Eetdagboek
+🥗 Yemek günlüğü
+🥗 Ernährungslog
+🥗 Diario de comida
+🥗 饮食记录
+🥗 Дневник еды
+
+📒 Workouts
+📒 Trainingen
+📒 Antrenmanlar
+📒 Trainings
+📒 Entrenos
+📒 训练记录
+📒 Тренировки
+
+📈 Body & goal
+📈 Lichaam & doel
+📈 Vücut ve hedef
+📈 Körper & Ziel
+📈 Cuerpo y meta
+📈 身体与目标
+📈 Тело и цель
+
+About you
+Over jou
+Hakkında
+Über dich
+Sobre ti
+关于你
+О тебе
+
+Sex (for the calorie formula)
+Geslacht (voor de calorieformule)
+Cinsiyet (kalori formülü için)
+Geschlecht (für die Kalorienformel)
+Sexo (para la fórmula)
+性别（用于热量公式）
+Пол (для формулы калорий)
+
+Male
+Man
+Erkek
+Männlich
+Hombre
+男
+Мужской
+
+Female
+Vrouw
+Kadın
+Weiblich
+Mujer
+女
+Женский
+
+Age
+Leeftijd
+Yaş
+Alter
+Edad
+年龄
+Возраст
+
+Height (cm)
+Lengte (cm)
+Boy (cm)
+Größe (cm)
+Altura (cm)
+身高 (cm)
+Рост (см)
+
+Height (ft, in)
+Lengte (ft, in)
+Boy (ft, in)
+Größe (ft, in)
+Altura (ft, in)
+身高 (ft, in)
+Рост (фт, дюйм)
+
+Feet
+Voet
+Fit
+Fuß
+Pies
+英尺
+Футы
+
+Inches
+Inches
+İnç
+Zoll
+Pulgadas
+英寸
+Дюймы
+
+Daily life (outside the gym)
+Dagelijks leven (buiten de gym)
+Günlük yaşam (salon dışında)
+Alltag (außerhalb des Gyms)
+Vida diaria (fuera del gym)
+日常活动（训练之外）
+Быт (вне зала)
+
+Mostly sitting
+Vooral zitten
+Çoğunlukla oturarak
+Meist sitzend
+Sobre todo sentado
+以坐为主
+В основном сижу
+
+On my feet some of the day
+Deel van de dag op de been
+Günün bir kısmı ayakta
+Teilweise auf den Beinen
+Parte del día de pie
+部分时间站立
+Часть дня на ногах
+
+Active job / lots of walking
+Actief werk / veel lopen
+Hareketli iş / çok yürüyüş
+Aktiver Job / viel Gehen
+Trabajo activo / mucho caminar
+活动型工作/常走动
+Активная работа / много хожу
+
+Physical labour
+Zwaar lichamelijk werk
+Bedensel iş
+Körperliche Arbeit
+Trabajo físico
+体力劳动
+Физический труд
+
+Steps a day now (optional)
+Stappen per dag nu (optioneel)
+Şu anki günlük adım (isteğe bağlı)
+Schritte pro Tag (optional)
+Pasos al día (opcional)
+目前每日步数（选填）
+Шагов в день сейчас (необязательно)
+
+1 · Your goal
+1 · Je doel
+1 · Hedefin
+1 · Dein Ziel
+1 · Tu meta
+1 · 你的目标
+1 · Твоя цель
+
+Your goal
+Je doel
+Hedefin
+Dein Ziel
+Tu meta
+你的目标
+Твоя цель
+
+🔥 Lose fat
+🔥 Vet verliezen
+🔥 Yağ yak
+🔥 Fett verlieren
+🔥 Perder grasa
+🔥 减脂
+🔥 Сбросить жир
+
+⚖️ Lose fat and build muscle
+⚖️ Vet eraf, spieren erbij
+⚖️ Yağ yak, kas yap
+⚖️ Fett ab, Muskeln auf
+⚖️ Menos grasa, más músculo
+⚖️ 减脂增肌
+⚖️ Меньше жира, больше мышц
+
+💪 Build muscle
+💪 Spieren opbouwen
+💪 Kas yap
+💪 Muskeln aufbauen
+💪 Ganar músculo
+💪 增肌
+💪 Набрать мышцы
+
+🏋️ Get stronger
+🏋️ Sterker worden
+🏋️ Güçlen
+🏋️ Stärker werden
+🏋️ Ganar fuerza
+🏋️ 增强力量
+🏋️ Стать сильнее
+
+❤️ Fit and healthy
+❤️ Fit en gezond
+❤️ Fit ve sağlıklı
+❤️ Fit und gesund
+❤️ En forma y sano
+❤️ 健康体能
+❤️ Форма и здоровье
+
+🏃 Endurance / sport
+🏃 Uithouding / sport
+🏃 Dayanıklılık / spor
+🏃 Ausdauer / Sport
+🏃 Resistencia / deporte
+🏃 耐力/运动
+🏃 Выносливость / спорт
+
+The look you're going for
+De look die je wilt
+İstediğin görünüm
+Dein Wunsch-Look
+El físico que buscas
+想要的体型
+Желаемый вид
+
+(optional, pick any)
+(optioneel, meerdere mag)
+(isteğe bağlı, birkaç tane)
+(optional, mehrere möglich)
+(opcional, varias)
+（选填，可多选）
+(необязательно, можно несколько)
+
+🎯 Flatter stomach / less belly fat
+🎯 Plattere buik / minder buikvet
+🎯 Düz karın / az göbek yağı
+🎯 Flacher Bauch / weniger Bauchfett
+🎯 Vientre plano / menos grasa
+🎯 平坦小腹/减腹脂
+🎯 Плоский живот
+
+✨ Lean and defined
+✨ Droog en afgetraind
+✨ Fit ve belirgin kaslar
+✨ Schlank und definiert
+✨ Fino y definido
+✨ 精瘦有线条
+✨ Сухой и рельефный
+
+🦍 Jacked (chest, shoulders, arms)
+🦍 Breed (borst, schouders, armen)
+🦍 İri (göğüs, omuz, kol)
+🦍 Massig (Brust, Schultern, Arme)
+🦍 Grande (pecho, hombros, brazos)
+🦍 壮硕（胸肩臂）
+🦍 Мощный (грудь, плечи, руки)
+
+🔻 V-taper (wide back and shoulders)
+🔻 V-vorm (brede rug en schouders)
+🔻 V şekli (geniş sırt ve omuz)
+🔻 V-Form (breiter Rücken)
+🔻 Forma de V (espalda ancha)
+🔻 倒三角（宽背宽肩）
+🔻 V-силуэт (широкая спина)
+
+🍑 Bigger glutes
+🍑 Grotere billen
+🍑 Büyük kalça
+🍑 Größerer Po
+🍑 Glúteos más grandes
+🍑 翘臀
+🍑 Крупнее ягодицы
+
+🧍 Better posture
+🧍 Betere houding
+🧍 Daha iyi duruş
+🧍 Bessere Haltung
+🧍 Mejor postura
+🧍 改善体态
+🧍 Лучше осанка
+
+Goal weight (kg)
+Streefgewicht (kg)
+Hedef kilo (kg)
+Zielgewicht (kg)
+Peso objetivo (kg)
+目标体重 (kg)
+Целевой вес (кг)
+
+How fast
+Hoe snel
+Ne hızla
+Wie schnell
+Ritmo
+速度
+Темп
+
+Weight change per week
+Gewichtsverandering per week
+Haftalık kilo değişimi
+Gewichtsänderung pro Woche
+Cambio de peso semanal
+每周体重变化
+Изменение веса в неделю
+
+Time to your goal
+Tijd tot je doel
+Hedefe süre
+Zeit bis zum Ziel
+Tiempo hasta la meta
+达成时间
+Срок до цели
+
+Weeks to goal
+Weken tot doel
+Hedefe hafta
+Wochen bis zum Ziel
+Semanas hasta la meta
+距目标周数
+Недель до цели
+
+{n} weeks
+{n} week|{n} weken
+{n} hafta
+{n} Woche|{n} Wochen
+{n} semana|{n} semanas
+{n} 周
+{n} неделя|{n} недели|{n} недель
+
+2 · Training
+2 · Training
+2 · Antrenman
+2 · Training
+2 · Entrenamiento
+2 · 训练
+2 · Тренировки
+
+Experience
+Ervaring
+Deneyim
+Erfahrung
+Experiencia
+训练经验
+Опыт
+
+Beginner (under 6 months)
+Beginner (korter dan 6 maanden)
+Yeni başlayan (6 aydan az)
+Anfänger (unter 6 Monaten)
+Principiante (menos de 6 meses)
+新手（不到 6 个月）
+Новичок (меньше 6 месяцев)
+
+Time per workout
+Tijd per training
+Antrenman süresi
+Zeit pro Training
+Tiempo por entreno
+每次训练时长
+Время тренировки
+
+{n} min
+{n} min
+{n} dk
+{n} Min.
+{n} min
+{n} 分钟
+{n} мин
+
+Equipment
+Materiaal
+Ekipman
+Ausrüstung
+Material
+器械
+Оборудование
+
+Full gym
+Volledige sportschool
+Tam donanımlı salon
+Komplettes Studio
+Gimnasio completo
+设备齐全的健身房
+Полный зал
+
+Home: barbell, rack and dumbbells
+Thuis: halterstang, rek en dumbbells
+Ev: barbell, rack ve dambıl
+Zuhause: Langhantel, Rack, Kurzhanteln
+Casa: barra, rack y mancuernas
+居家：杠铃、深蹲架、哑铃
+Дома: штанга, стойка, гантели
+
+Home: dumbbells and a bench
+Thuis: dumbbells en bankje
+Ev: dambıl ve sehpa
+Zuhause: Kurzhanteln und Bank
+Casa: mancuernas y banco
+居家：哑铃和训练凳
+Дома: гантели и скамья
+
+No equipment (bodyweight)
+Geen materiaal (lichaamsgewicht)
+Ekipmansız (vücut ağırlığı)
+Ohne Geräte (Körpergewicht)
+Sin material (peso corporal)
+无器械（自重）
+Без инвентаря (свой вес)
+
+Pick the best for me
+Kies het beste voor mij
+Bana en iyisini seç
+Das Beste für mich wählen
+Elige lo mejor para mí
+帮我选最合适的
+Выбери лучшее
+
+Full body every session
+Elke keer full body
+Her seferinde tüm vücut
+Jedes Mal Ganzkörper
+Cuerpo completo siempre
+每次全身
+Всё тело каждый раз
+
+Upper / lower
+Boven / onder
+Üst / alt
+Oberkörper / Unterkörper
+Torso / pierna
+上下肢分化
+Верх / низ
+
+Push / pull / legs
+Push / pull / benen
+İtiş / çekiş / bacak
+Push / Pull / Beine
+Empuje / tirón / pierna
+推/拉/腿
+Жим / тяга / ноги
+
+One muscle group a day
+Eén spiergroep per dag
+Günde bir kas grubu
+Eine Muskelgruppe pro Tag
+Un grupo muscular al día
+每天练一个部位
+Одна группа мышц в день
+
+I have a pull-up bar
+Ik heb een optrekstang
+Barfiks demirim var
+Ich habe eine Klimmzugstange
+Tengo barra de dominadas
+我有单杠
+Есть турник
+
+I have resistance bands
+Ik heb weerstandsbanden
+Direnç bandım var
+Ich habe Widerstandsbänder
+Tengo gomas
+我有弹力带
+Есть резинки
+
+Which days can you train?
+Op welke dagen kun je trainen?
+Hangi günler antrenman yapabilirsin?
+An welchen Tagen kannst du trainieren?
+¿Qué días puedes entrenar?
+哪几天可以训练？
+В какие дни тренируешься?
+
+Mon
+Ma
+Pzt
+Mo
+Lun
+周一
+Пн
+
+Tue
+Di
+Sal
+Di
+Mar
+周二
+Вт
+
+Wed
+Wo
+Çar
+Mi
+Mié
+周三
+Ср
+
+Thu
+Do
+Per
+Do
+Jue
+周四
+Чт
+
+Fri
+Vr
+Cum
+Fr
+Vie
+周五
+Пт
+
+Sat
+Za
+Cmt
+Sa
+Sáb
+周六
+Сб
+
+Sun
+Zo
+Paz
+So
+Dom
+周日
+Вс
+
+Want to improve
+Wil je verbeteren
+Geliştirmek istediklerin
+Verbessern möchtest du
+Quieres mejorar
+想加强的部位
+Хочешь улучшить
+
+(gets extra work)
+(krijgt extra werk)
+(ekstra çalışılır)
+(bekommt mehr Training)
+(recibe más trabajo)
+（增加训练量）
+(больше нагрузки)
+
+Chest
+Borst
+Göğüs
+Brust
+Pecho
+胸
+Грудь
+
+Back
+Rug
+Sırt
+Rücken
+Espalda
+背
+Спина
+
+Shoulders
+Schouders
+Omuz
+Schultern
+Hombros
+肩
+Плечи
+
+Arms
+Armen
+Kol
+Arme
+Brazos
+手臂
+Руки
+
+Legs
+Benen
+Bacak
+Beine
+Piernas
+腿
+Ноги
+
+Glutes
+Billen
+Kalça
+Gesäß
+Glúteos
+臀
+Ягодицы
+
+Core / abs
+Core / buik
+Karın / merkez
+Core / Bauch
+Core / abdomen
+核心/腹肌
+Кор / пресс
+
+Already strong or big
+Al sterk of groot
+Zaten güçlü veya iri
+Schon stark oder groß
+Ya fuerte o grande
+已经强壮的部位
+Уже сильные
+
+(kept, but less extra work)
+(behouden, minder extra werk)
+(korunur, az ekstra)
+(wird gehalten, weniger Zusatz)
+(se mantiene, menos extra)
+（保持，少加量）
+(поддержка без добавки)
+
+Anything that hurts or needs care?
+Iets dat pijn doet of aandacht vraagt?
+Ağrıyan veya dikkat isteyen yer var mı?
+Tut etwas weh?
+¿Algo duele o requiere cuidado?
+有疼痛或需注意的部位吗？
+Что-то болит или бережёшь?
+
+(optional)
+(optioneel)
+(isteğe bağlı)
+(optional)
+(opcional)
+（选填）
+(необязательно)
+
+Knees
+Knieën
+Diz
+Knie
+Rodillas
+膝盖
+Колени
+
+Lower back
+Onderrug
+Bel
+Unterer Rücken
+Lumbares
+下背
+Поясница
+
+Elbows
+Ellebogen
+Dirsek
+Ellbogen
+Codos
+手肘
+Локти
+
+Wrists
+Polsen
+Bilek
+Handgelenke
+Muñecas
+手腕
+Запястья
+
+Your current lifts (optional, gives you starting weights)
+Je huidige gewichten (optioneel, voor startgewichten)
+Mevcut ağırlıkların (isteğe bağlı, başlangıç için)
+Aktuelle Gewichte (optional, für Startwerte)
+Tus levantamientos (opcional, para empezar)
+当前成绩（选填，用于推算起始重量）
+Текущие веса (необязательно, для старта)
+
+A recent good set, like 60 × 8. Leave empty if you don't know; the workout log learns your weights as you go.
+Een recente goede set, bijv. 60 × 8. Weet je het niet, laat leeg; het logboek leert je gewichten.
+Yakın tarihli iyi bir set, örn. 60 × 8. Bilmiyorsan boş bırak; kayıt zamanla öğrenir.
+Ein guter Satz, z. B. 60 × 8. Leer lassen, wenn unbekannt; das Log lernt mit.
+Una buena serie reciente, p. ej. 60 × 8. Déjalo vacío si no sabes; el diario aprende.
+最近一组的好成绩，如 60 × 8。不知道就留空，训练记录会逐渐学习。
+Недавний хороший подход, напр. 60 × 8. Не знаешь — оставь пустым, дневник подстроится.
+
+3 · Cardio
+3 · Cardio
+3 · Kardiyo
+3 · Cardio
+3 · Cardio
+3 · 有氧
+3 · Кардио
+
+How much cardio?
+Hoeveel cardio?
+Ne kadar kardiyo?
+Wie viel Cardio?
+¿Cuánto cardio?
+做多少有氧？
+Сколько кардио?
+
+As little as possible
+Zo min mogelijk
+Mümkün olduğunca az
+So wenig wie möglich
+Lo mínimo
+尽量少
+Как можно меньше
+
+Some
+Wat
+Biraz
+Etwas
+Algo
+适量
+Немного
+
+I like cardio
+Ik hou van cardio
+Kardiyo severim
+Ich mag Cardio
+Me gusta el cardio
+喜欢有氧
+Люблю кардио
+
+Cardio you like
+Cardio die je leuk vindt
+Sevdiğin kardiyo
+Cardio, das du magst
+Cardio que te gusta
+喜欢的有氧
+Любимое кардио
+
+(pick any)
+(meerdere mag)
+(birkaç tane seç)
+(mehrere möglich)
+(elige varias)
+（可多选）
+(можно несколько)
+
+🚶 Walking / incline walk
+🚶 Wandelen / helling
+🚶 Yürüyüş / eğimli
+🚶 Gehen / Steigung
+🚶 Caminar / en cuesta
+🚶 走路/爬坡走
+🚶 Ходьба / в горку
+
+🏃 Running
+🏃 Hardlopen
+🏃 Koşu
+🏃 Laufen
+🏃 Correr
+🏃 跑步
+🏃 Бег
+
+🚴 Bike
+🚴 Fietsen
+🚴 Bisiklet
+🚴 Rad
+🚴 Bici
+🚴 单车
+🚴 Велосипед
+
+🚣 Rower
+🚣 Roeien
+🚣 Kürek
+🚣 Rudern
+🚣 Remo
+🚣 划船机
+🚣 Гребля
+
+🏊 Swimming
+🏊 Zwemmen
+🏊 Yüzme
+🏊 Schwimmen
+🏊 Natación
+🏊 游泳
+🏊 Плавание
+
+🪜 Stair climber
+🪜 Traploper
+🪜 Merdiven
+🪜 Stepper
+🪜 Escaladora
+🪜 爬楼机
+🪜 Степпер
+
+⛷️ Cross-trainer
+⛷️ Crosstrainer
+⛷️ Eliptik
+⛷️ Crosstrainer
+⛷️ Elíptica
+⛷️ 椭圆机
+⛷️ Эллипс
+
+🪢 Jump rope
+🪢 Touwtjespringen
+🪢 İp atlama
+🪢 Seilspringen
+🪢 Comba
+🪢 跳绳
+🪢 Скакалка
+
+⚽ Sport or classes
+⚽ Sport of lessen
+⚽ Spor veya dersler
+⚽ Sport oder Kurse
+⚽ Deporte o clases
+⚽ 球类或团课
+⚽ Спорт или группы
+
+4 · Food
+4 · Eten
+4 · Yemek
+4 · Essen
+4 · Comida
+4 · 饮食
+4 · Питание
+
+Diet
+Dieet
+Beslenme şekli
+Ernährungsweise
+Dieta
+饮食类型
+Тип питания
+
+I eat everything
+Ik eet alles
+Her şeyi yerim
+Ich esse alles
+Como de todo
+什么都吃
+Ем всё
+
+Pescatarian (fish, no meat)
+Pescotariër (vis, geen vlees)
+Peskateryan (balık var, et yok)
+Pescetarisch (Fisch, kein Fleisch)
+Pescetariana (pescado, sin carne)
+鱼素（吃鱼不吃肉）
+Пескетарианец (рыба без мяса)
+
+Vegan
+Veganistisch
+Vegan
+Vegan
+Vegana
+纯素
+Веган
+
+Meals per day
+Maaltijden per dag
+Günlük öğün
+Mahlzeiten pro Tag
+Comidas al día
+每日餐数
+Приёмов пищи в день
+
+{n} meals
+{n} maaltijden
+{n} öğün
+{n} Mahlzeiten
+{n} comidas
+{n} 餐
+{n} приёма
+
+{n} meals + {n1} snack
+{n} maaltijden + {n1} snack
+{n} öğün + {n1} ara öğün
+{n} Mahlzeiten + {n1} Snack
+{n} comidas + {n1} tentempié
+{n} 餐 + {n1} 次加餐
+{n} приёма + {n1} перекус
+
+{n} meals + {n1} snacks
+{n} maaltijden + {n1} snacks
+{n} öğün + {n1} ara öğün
+{n} Mahlzeiten + {n1} Snacks
+{n} comidas + {n1} tentempiés
+{n} 餐 + {n1} 次加餐
+{n} приёма + {n1} перекуса
+
+Cooking time on a weekday
+Kooktijd doordeweeks
+Hafta içi pişirme süresi
+Kochzeit unter der Woche
+Tiempo de cocina entre semana
+工作日做饭时间
+Время готовки в будни
+
+{n} min: no cooking
+{n} min: niet koken
+{n} dk: pişirmeden
+{n} Min.: ohne Kochen
+{n} min: sin cocinar
+{n} 分钟：不开火
+{n} мин: без готовки
+
+Up to {n} min
+Tot {n} min
+En fazla {n} dk
+Bis {n} Min.
+Hasta {n} min
+最多 {n} 分钟
+До {n} мин
+
+I like cooking (up to 1 h)
+Ik kook graag (tot 1 uur)
+Yemek yapmayı severim (1 saate kadar)
+Ich koche gern (bis 1 Std.)
+Me gusta cocinar (hasta 1 h)
+喜欢做饭（最长 1 小时）
+Люблю готовить (до 1 ч)
+
+Cooking time at the weekend
+Kooktijd in het weekend
+Hafta sonu pişirme süresi
+Kochzeit am Wochenende
+Tiempo de cocina el finde
+周末做饭时间
+Время готовки в выходные
+
+Up to 1 hour
+Tot 1 uur
+1 saate kadar
+Bis 1 Stunde
+Hasta 1 hora
+最长 1 小时
+До 1 часа
+
+Wake up
+Opstaan
+Uyanış
+Aufstehen
+Despertar
+起床
+Подъём
+
+Bedtime
+Bedtijd
+Yatış
+Schlafenszeit
+Hora de dormir
+就寝
+Отбой
+
+Usual training time
+Gebruikelijke trainingstijd
+Genel antrenman saati
+Übliche Trainingszeit
+Hora habitual de entreno
+常规训练时间
+Обычное время тренировки
+
+I'm happy to batch-cook (meal prep) once or twice a week
+Ik wil best 1–2 keer per week vooruit koken
+Haftada 1–2 kez toplu yemek hazırlarım
+Ich koche gern 1–2× pro Woche vor
+Puedo cocinar por tandas 1–2 veces por semana
+愿意每周批量备餐一两次
+Готов(а) готовить впрок 1–2 раза в неделю
+
+Allergies and rules
+Allergieën en regels
+Alerjiler ve kurallar
+Allergien und Regeln
+Alergias y normas
+过敏与忌口
+Аллергии и правила
+
+(never in your plan)
+(komt nooit in je plan)
+(planında asla olmaz)
+(nie im Plan)
+(nunca en tu plan)
+（计划中绝不出现）
+(никогда не попадёт в план)
+
+Halal
+Halal
+Helal
+Halal
+Halal
+清真
+Халяль
+
+No dairy / lactose
+Geen zuivel / lactose
+Süt ürünü / laktoz yok
+Keine Milch / Laktose
+Sin lácteos / lactosa
+无乳制品/乳糖
+Без молочного и лактозы
+
+Gluten-free
+Glutenvrij
+Glütensiz
+Glutenfrei
+Sin gluten
+无麸质
+Без глютена
+
+No nuts or peanuts
+Geen noten of pinda's
+Kuruyemiş ve fıstık yok
+Keine Nüsse oder Erdnüsse
+Sin frutos secos
+无坚果花生
+Без орехов и арахиса
+
+No eggs
+Geen ei
+Yumurta yok
+Keine Eier
+Sin huevo
+不吃蛋
+Без яиц
+
+No soy
+Geen soja
+Soya yok
+Kein Soja
+Sin soja
+无大豆
+Без сои
+
+No fish or seafood
+Geen vis of zeevruchten
+Balık ve deniz ürünü yok
+Kein Fisch oder Meeresfrüchte
+Sin pescado ni marisco
+不吃鱼和海鲜
+Без рыбы и морепродуктов
+
+No shellfish
+Geen schaaldieren
+Kabuklu deniz ürünü yok
+Keine Schalentiere
+Sin marisco
+无甲壳类
+Без моллюсков и раков
+
+Foods you love and foods you won't eat
+Wat je lekker vindt en niet eet
+Sevdiklerin ve yemediklerin
+Was du liebst und nicht isst
+Lo que te encanta y lo que no comes
+爱吃和不吃的食物
+Что любишь и что не ешь
+
+Tap a food once for 👍 love it (used more often), twice for 🚫 won't eat it, three times to reset. Only that exact food changes: no cottage cheese doesn't remove other cheese.
+Tik één keer voor 👍 lekker (vaker gebruikt), twee keer voor 🚫 eet ik niet, drie keer om te resetten. Alleen dat ene product verandert: geen hüttenkäse haalt andere kaas niet weg.
+Bir kez dokun: 👍 seviyorum (daha sık), iki kez: 🚫 yemem, üç kez: sıfırla. Yalnız o besin değişir: lor yok demek diğer peynirleri kaldırmaz.
+Einmal tippen: 👍 liebe ich (öfter), zweimal: 🚫 esse ich nicht, dreimal: zurück. Nur genau dieses Lebensmittel: kein Hüttenkäse entfernt nicht anderen Käse.
+Toca una vez: 👍 me encanta (más a menudo), dos: 🚫 no lo como, tres: restablecer. Solo cambia ese alimento: sin requesón no quita otros quesos.
+点一次 👍 喜欢（更常出现），两次 🚫 不吃，三次复原。只影响这一种食物：不要茅屋奶酪不会去掉其他奶酪。
+Нажми раз — 👍 люблю (чаще), два — 🚫 не ем, три — сброс. Меняется только этот продукт: отказ от творога не убирает сыр.
+
+5 · Anything else?
+5 · Nog iets?
+5 · Başka bir şey?
+5 · Sonst noch was?
+5 · ¿Algo más?
+5 · 还有别的吗？
+5 · Что-нибудь ещё?
+
+Tell it in your own words
+Vertel het in je eigen woorden (Engels werkt het best)
+Kendi sözlerinle anlat (İngilizce en iyisi)
+In eigenen Worten (am besten Englisch)
+Cuéntalo con tus palabras (mejor en inglés)
+用自己的话描述（最好用英语）
+Напиши своими словами (лучше по-английски)
+
+Make my plan
+Maak mijn plan
+Planımı oluştur
+Plan erstellen
+Crear mi plan
+生成我的计划
+Составить план
+
+Rest
+Rust
+Dinlen
+Pause
+Descanso
+休息
+Отдых
+
+Skip
+Overslaan
+Atla
+Überspringen
+Saltar
+跳过
+Пропустить
+
+Today's workout
+Training van vandaag
+Bugünün antrenmanı
+Heutiges Training
+Entreno de hoy
+今日训练
+Тренировка сегодня
+
+Workout date
+Trainingsdatum
+Antrenman tarihi
+Trainingsdatum
+Fecha del entreno
+训练日期
+Дата тренировки
+
+📖 Exercise guide
+📖 Oefeningengids
+📖 Hareket rehberi
+📖 Übungsguide
+📖 Guía de ejercicios
+📖 动作指南
+📖 Справочник упражнений
+
+Add an exercise…
+Oefening toevoegen…
+Hareket ekle…
+Übung hinzufügen…
+Añadir ejercicio…
+添加动作…
+Добавить упражнение…
+
+Exercise
+Oefening
+Hareket
+Übung
+Ejercicio
+动作
+Упражнение
+
+Start a day from your program, or add an exercise. Tick a set when it's done; the rest timer starts by itself.
+Start een dag uit je schema of voeg een oefening toe. Vink een set af; de rusttimer start vanzelf.
+Programından bir gün başlat veya hareket ekle. Seti işaretle; dinlenme sayacı kendiliğinden başlar.
+Starte einen Tag aus dem Plan oder füge eine Übung hinzu. Satz abhaken, der Pausentimer startet.
+Empieza un día del programa o añade un ejercicio. Marca la serie y el descanso arranca solo.
+从计划中开始一天，或添加动作。完成一组就打勾，休息计时自动开始。
+Начни день из программы или добавь упражнение. Отметь подход — таймер отдыха пойдёт сам.
+
+Rest timer
+Rusttimer
+Dinlenme sayacı
+Pausentimer
+Temporizador de descanso
+休息计时
+Таймер отдыха
+
+Program
+Schema
+Program
+Plan
+Programa
+计划
+Программа
+
+off
+uit
+kapalı
+aus
+no
+关
+выкл
+
+Progress
+Voortgang
+İlerleme
+Fortschritt
+Progreso
+进步
+Прогресс
+
+Estimated one-rep max over time
+Geschatte 1RM in de tijd
+Zaman içinde tahmini 1TM
+Geschätztes 1RM im Verlauf
+1RM estimado en el tiempo
+预估 1RM 走势
+Оценка 1ПМ во времени
+
+Line: estimated 1-rep max per workout (Epley formula).
+Lijn: geschatte 1RM per training (Epley).
+Çizgi: antrenman başına tahmini 1TM (Epley).
+Linie: geschätztes 1RM je Training (Epley).
+Línea: 1RM estimado por entreno (Epley).
+折线：每次训练的预估 1RM（Epley 公式）。
+Линия: оценка 1ПМ по тренировкам (формула Эпли).
+
+History
+Geschiedenis
+Geçmiş
+Verlauf
+Historial
+历史
+История
+
+Export CSV
+CSV exporteren
+CSV dışa aktar
+CSV exportieren
+Exportar CSV
+导出 CSV
+Экспорт CSV
+
+Backup everything
+Back-up van alles
+Her şeyi yedekle
+Alles sichern
+Copiar todo
+备份全部
+Копия всего
+
+✦ Ask Claude about my training
+✦ Vraag Claude over mijn training
+✦ Antrenmanımı Claude'a sor
+✦ Claude zu meinem Training fragen
+✦ Preguntar a Claude por mi entreno
+✦ 向 Claude 咨询训练
+✦ Спросить Claude о тренировках
+
+Back squat
+Back squat
+Barbell squat
+Kniebeuge
+Sentadilla
+杠铃深蹲
+Присед
+
+Bench press
+Bankdrukken
+Bench press
+Bankdrücken
+Press de banca
+卧推
+Жим лёжа
+
+Deadlift
+Deadlift
+Deadlift
+Kreuzheben
+Peso muerto
+硬拉
+Становая тяга
+
+Overhead press
+Overhead press
+Omuz presi
+Schulterdrücken
+Press militar
+站姿推举
+Жим стоя
+
+{x} (kg × reps)
+{x} (kg × herh.)
+{x} (kg × tekrar)
+{x} (kg × Wdh.)
+{x} (kg × rep.)
+{x}（kg × 次数）
+{x} (кг × повт.)
+
+{x} weight
+{x} gewicht
+{x} ağırlığı
+{x} Gewicht
+{x}: peso
+{x} 重量
+{x}: вес
+
+{x} reps
+{x} herhalingen
+{x} tekrarı
+{x} Wiederholungen
+{x}: repeticiones
+{x} 次数
+{x}: повторы
+
+Meat
+Vlees
+Et
+Fleisch
+Carne
+肉类
+Мясо
+
+Fish and seafood
+Vis en zeevruchten
+Balık ve deniz ürünleri
+Fisch & Meeresfrüchte
+Pescado y marisco
+鱼和海鲜
+Рыба и морепродукты
+
+Dairy and eggs
+Zuivel en eieren
+Süt ürünleri ve yumurta
+Milchprodukte & Eier
+Lácteos y huevos
+乳蛋
+Молочное и яйца
+
+Plant protein
+Plantaardig eiwit
+Bitkisel protein
+Pflanzliches Eiweiß
+Proteína vegetal
+植物蛋白
+Растительный белок
+
+Carbs
+Koolhydraten
+Karbonhidrat
+Kohlenhydrate
+Carbohidratos
+碳水
+Углеводы
+
+Fruit and veg
+Groente en fruit
+Meyve ve sebze
+Obst & Gemüse
+Fruta y verdura
+果蔬
+Овощи и фрукты
+
+Fats, nuts and extras
+Vetten, noten en extra's
+Yağlar, kuruyemiş ve ekstralar
+Fette, Nüsse & Extras
+Grasas, frutos secos y extras
+油脂坚果及其他
+Жиры, орехи и прочее
+
+{x}: neutral
+{x}: neutraal
+{x}: nötr
+{x}: neutral
+{x}: neutro
+{x}：无偏好
+{x}: нейтрально
+
+Chicken breast
+Kipfilet
+Tavuk göğsü
+Hähnchenbrust
+Pechuga de pollo
+鸡胸
+Куриная грудка
+
+Chicken thigh, skinless
+Kippendij zonder vel
+Derisiz tavuk but
+Hähnchenschenkel ohne Haut
+Muslo de pollo sin piel
+去皮鸡腿
+Куриное бедро без кожи
+
+Turkey breast slices
+Kalkoenfilet (plakjes)
+Hindi füme dilim
+Putenaufschnitt
+Lonchas de pavo
+火鸡胸切片
+Нарезка индейки
+
+Turkey mince, 5% fat
+Kalkoengehakt 5% vet
+Hindi kıyma %5 yağ
+Putenhack 5 % Fett
+Pavo picado 5 %
+5% 脂火鸡肉末
+Фарш индейки 5%
+
+Lean beef mince 5%
+Mager rundergehakt 5%
+Yağsız dana kıyma %5
+Mageres Rinderhack 5 %
+Carne picada magra 5 %
+5% 瘦牛肉末
+Постный говяжий фарш 5%
+
+Lean beef steak, e.g. sirloin
+Magere biefstuk
+Yağsız biftek
+Mageres Steak
+Filete magro
+瘦牛排（如西冷）
+Постный стейк
+
+Cooked ham slices
+Gekookte ham
+Haşlanmış jambon
+Kochschinken
+Jamón cocido
+熟火腿片
+Варёная ветчина
+
+Salmon
+Zalm
+Somon
+Lachs
+Salmón
+三文鱼
+Лосось
+
+Smoked salmon
+Gerookte zalm
+Füme somon
+Räucherlachs
+Salmón ahumado
+烟熏三文鱼
+Копчёный лосось
+
+Tuna in water
+Tonijn op water
+Suda ton balığı
+Thunfisch in Wasser
+Atún al natural
+水浸金枪鱼
+Тунец в собственном соку
+
+White fish, e.g. cod
+Witvis, bijv. kabeljauw
+Beyaz balık, örn. morina
+Weißfisch, z. B. Kabeljau
+Pescado blanco, p. ej. bacalao
+白肉鱼（如鳕鱼）
+Белая рыба (треска)
+
+Sardines in olive oil
+Sardines in olijfolie
+Zeytinyağlı sardalya
+Sardinen in Olivenöl
+Sardinas en aceite de oliva
+橄榄油沙丁鱼
+Сардины в оливковом масле
+
+Prawns / shrimp
+Garnalen
+Karides
+Garnelen
+Gambas
+虾
+Креветки
+
+Eggs
+Eieren
+Yumurta
+Eier
+Huevos
+鸡蛋
+Яйца
+
+Egg whites (carton)
+Eiwit (pak)
+Yumurta akı (kutu)
+Eiklar (Karton)
+Claras (brik)
+盒装蛋清
+Белки (в пакете)
+
+Skyr (plain)
+Skyr naturel
+Sade skyr
+Skyr natur
+Skyr natural
+原味冰岛酸奶
+Скир
+
+Low-fat quark
+Magere kwark
+Az yağlı quark
+Magerquark
+Queso fresco batido 0 %
+低脂夸克奶酪
+Обезжиренный творог
+
+Greek yoghurt 0% fat
+Griekse yoghurt 0%
+Yağsız süzme yoğurt
+Griechischer Joghurt 0 %
+Yogur griego 0 %
+0% 希腊酸奶
+Греческий йогурт 0%
+
+Cottage cheese
+Hüttenkäse
+Lor peyniri
+Hüttenkäse
+Requesón
+茅屋奶酪
+Зернёный творог
+
+Cheese, e.g. Gouda or cheddar
+Kaas, bijv. Gouda of cheddar
+Peynir, örn. Gouda veya cheddar
+Käse, z. B. Gouda oder Cheddar
+Queso, p. ej. Gouda o cheddar
+奶酪（高达/切达）
+Сыр (гауда, чеддер)
+
+Feta
+Feta
+Beyaz peynir
+Feta
+Feta
+菲达奶酪
+Фета
+
+Mozzarella, light
+Mozzarella light
+Light mozzarella
+Mozzarella light
+Mozzarella light
+低脂马苏里拉
+Лёгкая моцарелла
+
+Halloumi
+Halloumi
+Hellim
+Halloumi
+Halloumi
+哈罗米奶酪
+Халуми
+
+Semi-skimmed milk
+Halfvolle melk
+Yarım yağlı süt
+Fettarme Milch
+Leche semidesnatada
+半脱脂牛奶
+Молоко 1,5%
+
+Whey protein powder
+Whey-eiwitpoeder
+Whey protein tozu
+Whey-Protein
+Proteína de suero
+乳清蛋白粉
+Сывороточный протеин
+
+Vegan protein powder (pea)
+Vegan eiwitpoeder (erwt)
+Vegan protein tozu (bezelye)
+Veganes Protein (Erbse)
+Proteína vegana (guisante)
+植物蛋白粉（豌豆）
+Веганский протеин (горох)
+
+Oat milk (unsweetened)
+Havermelk (ongezoet)
+Şekersiz yulaf sütü
+Haferdrink (ungesüßt)
+Bebida de avena sin azúcar
+无糖燕麦奶
+Овсяное молоко без сахара
+
+Baked beans in tomato sauce
+Witte bonen in tomatensaus
+Domates soslu fasulye
+Baked Beans
+Alubias en salsa de tomate
+茄汁焗豆
+Фасоль в томате
+
+Firm tofu
+Stevige tofu
+Sert tofu
+Fester Tofu
+Tofu firme
+老豆腐
+Твёрдый тофу
+
+Tempeh
+Tempé
+Tempeh
+Tempeh
+Tempeh
+天贝
+Темпе
+
+Edamame beans (frozen, shelled)
+Edamame (diepvries, gedopt)
+Edamame (donmuş, ayıklanmış)
+Edamame (TK, gepalt)
+Edamame (congelado, pelado)
+冷冻毛豆仁
+Эдамаме (зам., очищ.)
+
+Seitan
+Seitan
+Seitan
+Seitan
+Seitán
+面筋
+Сейтан
+
+Soy milk (unsweetened)
+Sojamelk (ongezoet)
+Şekersiz soya sütü
+Sojadrink (ungesüßt)
+Bebida de soja sin azúcar
+无糖豆浆
+Соевое молоко без сахара
+
+Soy yoghurt (plain)
+Sojayoghurt naturel
+Sade soya yoğurdu
+Sojajoghurt natur
+Yogur de soja natural
+原味大豆酸奶
+Соевый йогурт
+
+Lentils
+Linzen
+Mercimek
+Linsen
+Lentejas
+小扁豆
+Чечевица
+
+Chickpeas
+Kikkererwten
+Nohut
+Kichererbsen
+Garbanzos
+鹰嘴豆
+Нут
+
+Black beans
+Zwarte bonen
+Siyah fasulye
+Schwarze Bohnen
+Frijoles negros
+黑豆
+Чёрная фасоль
+
+Kidney beans
+Kidneybonen
+Barbunya
+Kidneybohnen
+Alubias rojas
+红腰豆
+Красная фасоль
+
+Hummus
+Hummus
+Humus
+Hummus
+Hummus
+鹰嘴豆泥
+Хумус
+
+Oats
+Havermout
+Yulaf
+Haferflocken
+Avena
+燕麦
+Овсянка
+
+Rice
+Rijst
+Pirinç
+Reis
+Arroz
+米饭
+Рис
+
+Rice (cooked, or a microwave pouch)
+Rijst (gekookt of magnetronzak)
+Pişmiş pirinç (veya mikrodalga paketi)
+Reis (gekocht oder Mikrowellenbeutel)
+Arroz cocido (o bolsa de microondas)
+熟米饭（或微波米饭）
+Готовый рис (или пакет для СВЧ)
+
+Pasta
+Pasta
+Makarna
+Nudeln
+Pasta
+意面
+Макароны
+
+Quinoa
+Quinoa
+Kinoa
+Quinoa
+Quinoa
+藜麦
+Киноа
+
+Couscous
+Couscous
+Kuskus
+Couscous
+Cuscús
+古斯米
+Кускус
+
+Rice noodles
+Rijstnoedels
+Pirinç eriştesi
+Reisnudeln
+Fideos de arroz
+米粉
+Рисовая лапша
+
+Potatoes
+Aardappelen
+Patates
+Kartoffeln
+Patatas
+土豆
+Картофель
+
+Sweet potato
+Zoete aardappel
+Tatlı patates
+Süßkartoffel
+Boniato
+红薯
+Батат
+
+Wholegrain bread
+Volkorenbrood
+Tam tahıllı ekmek
+Vollkornbrot
+Pan integral
+全麦面包
+Цельнозерновой хлеб
+
+Bagel (plain)
+Bagel naturel
+Sade bagel
+Bagel natur
+Bagel
+原味贝果
+Бейгл
+
+Wholewheat wraps
+Volkorenwraps
+Tam buğday lavaş
+Vollkorn-Wraps
+Tortillas integrales
+全麦卷饼
+Цельнозерновые лепёшки
+
+Rice cakes
+Rijstwafels
+Pirinç patlağı
+Reiswaffeln
+Tortitas de arroz
+米饼
+Рисовые хлебцы
+
+Banana
+Banaan
+Muz
+Banane
+Plátano
+香蕉
+Банан
+
+Berries (fresh or frozen)
+Bessen (vers of diepvries)
+Orman meyvesi (taze/donmuş)
+Beeren (frisch oder TK)
+Frutos rojos (frescos o congelados)
+莓果（鲜或冻）
+Ягоды (свежие или зам.)
+
+Apple
+Appel
+Elma
+Apfel
+Manzana
+苹果
+Яблоко
+
+Orange: neutral
+Sinaasappel: neutraal
+Portakal: nötr
+Orange (Frucht): neutral
+Naranja (fruta): neutro
+橙子：无偏好
+Апельсин: нейтрально
+
+Dates
+Dadels
+Hurma
+Datteln
+Dátiles
+椰枣
+Финики
+
+Honey
+Honing
+Bal
+Honig
+Miel
+蜂蜜
+Мёд
+
+Mixed vegetables
+Gemengde groenten
+Karışık sebze
+Mischgemüse
+Verduras variadas
+什锦蔬菜
+Овощная смесь
+
+Broccoli
+Broccoli
+Brokoli
+Brokkoli
+Brócoli
+西兰花
+Брокколи
+
+Spinach
+Spinazie
+Ispanak
+Spinat
+Espinacas
+菠菜
+Шпинат
+
+Peppers
+Paprika's
+Biber
+Paprika
+Pimientos
+彩椒
+Перец
+
+Mushrooms
+Champignons
+Mantar
+Pilze
+Champiñones
+蘑菇
+Грибы
+
+Salad and tomato
+Sla en tomaat
+Salata ve domates
+Salat und Tomate
+Ensalada y tomate
+生菜番茄
+Салат и помидоры
+
+Passata / chopped tomatoes
+Passata / tomatenblokjes
+Domates püresi / doğranmış
+Passata / gehackte Tomaten
+Tomate triturado
+番茄泥/碎番茄
+Томаты протёртые/резаные
+
+Butter
+Boter
+Tereyağı
+Butter
+Mantequilla
+黄油
+Сливочное масло
+
+Olive oil
+Olijfolie
+Zeytinyağı
+Olivenöl
+Aceite de oliva
+橄榄油
+Оливковое масло
+
+Peanut butter
+Pindakaas
+Fıstık ezmesi
+Erdnussbutter
+Crema de cacahuete
+花生酱
+Арахисовая паста
+
+Almonds
+Amandelen
+Badem
+Mandeln
+Almendras
+杏仁
+Миндаль
+
+Avocado
+Avocado
+Avokado
+Avocado
+Aguacate
+牛油果
+Авокадо
+
+Pumpkin seeds
+Pompoenpitten
+Kabak çekirdeği
+Kürbiskerne
+Pipas de calabaza
+南瓜子
+Тыквенные семечки
+
+Chia seeds
+Chiazaad
+Chia tohumu
+Chiasamen
+Semillas de chía
+奇亚籽
+Семена чиа
+
+Dark chocolate (70%+)
+Pure chocolade (70%+)
+Bitter çikolata (%70+)
+Zartbitterschokolade (70 %+)
+Chocolate negro (70 %+)
+黑巧克力（70%+）
+Горький шоколад (70%+)
+
+Coconut milk, light
+Kokosmelk light
+Light hindistancevizi sütü
+Kokosmilch light
+Leche de coco light
+低脂椰奶
+Лёгкое кокосовое молоко
+
+Answer the questions above and press
+Beantwoord de vragen hierboven en druk op
+Yukarıdaki soruları yanıtla ve şuna bas:
+Beantworte die Fragen oben und drücke
+Responde arriba y pulsa
+回答以上问题后点击
+Ответь на вопросы выше и нажми
+
+. Your day will show up here: today's workout, cardio, meals and what's left to eat.
+. Hier verschijnt je dag: training, cardio, maaltijden en wat je nog mag eten.
+. Günün burada görünür: antrenman, kardiyo, öğünler ve kalan yiyecek.
+. Hier erscheint dein Tag: Training, Cardio, Mahlzeiten und was noch bleibt.
+. Aquí verás tu día: entreno, cardio, comidas y lo que queda.
+。这里会显示你的一天：训练、有氧、三餐和剩余额度。
+. Здесь появится твой день: тренировка, кардио, еда и остаток.
+
+Your note says you're allergic to this. Change the note to remove it.
+In je notitie staat dat je hier allergisch voor bent. Pas de notitie aan om dat te wijzigen.
+Notunda buna alerjin olduğu yazıyor. Kaldırmak için notu değiştir.
+Laut deiner Notiz bist du dagegen allergisch. Ändere die Notiz.
+Tu nota dice que eres alérgico. Cambia la nota para quitarlo.
+你的备注写着对此过敏。修改备注即可移除。
+В заметке указано, что у тебя аллергия на это. Измени заметку.
+
+Pick a food from the list
+Kies iets uit de lijst
+Listeden bir besin seç
+Wähle ein Lebensmittel aus der Liste
+Elige un alimento de la lista
+请从列表中选择食物
+Выбери продукт из списка
+
+Type an amount
+Vul een hoeveelheid in
+Miktar yaz
+Menge eingeben
+Escribe una cantidad
+请输入数量
+Введи количество
+
+Nothing logged the day before
+Gisteren niets genoteerd
+Önceki gün kayıt yok
+Am Vortag nichts erfasst
+Nada registrado el día anterior
+前一天没有记录
+За прошлый день записей нет
+
+Copied {n} items
+{n} item gekopieerd|{n} items gekopieerd
+{n} öğe kopyalandı
+{n} Eintrag kopiert|{n} Einträge kopiert
+{n} elemento copiado|{n} elementos copiados
+已复制 {n} 项
+Скопирована {n} запись|Скопировано {n} записи|Скопировано {n} записей
+
+Type the calories
+Vul de calorieën in
+Kaloriyi yaz
+Kalorien eingeben
+Escribe las calorías
+请输入热量
+Введи калории
+
+Give it a name and calories
+Geef een naam en calorieën
+Ad ve kalori gir
+Name und Kalorien eingeben
+Pon nombre y calorías
+请填写名称和热量
+Укажи название и калории
+
+Type your weight
+Vul je gewicht in
+Kilonu yaz
+Gewicht eingeben
+Escribe tu peso
+请输入体重
+Введи вес
+
+Delete this weigh-in?
+Deze weging verwijderen?
+Bu tartı silinsin mi?
+Diese Messung löschen?
+¿Eliminar este pesaje?
+删除这条体重记录？
+Удалить это взвешивание?
+
+Weight saved
+Gewicht bewaard
+Kilo kaydedildi
+Gewicht gespeichert
+Peso guardado
+体重已保存
+Вес сохранён
+
+Already in this workout
+Zit al in deze training
+Bu antrenmanda zaten var
+Schon in diesem Training
+Ya está en este entreno
+本次训练中已有
+Уже есть в тренировке
+
+Remove {x} from this workout?
+{x} uit deze training halen?
+{x} bu antrenmandan çıkarılsın mı?
+{x} aus dem Training entfernen?
+¿Quitar {x} de este entreno?
+从本次训练移除 {x}？
+Убрать {x} из тренировки?
+
+Fill in the reps first
+Vul eerst de herhalingen in
+Önce tekrarı gir
+Erst Wiederholungen eintragen
+Primero pon las repeticiones
+请先填写次数
+Сначала укажи повторы
+
+🏆 New record on {x}!
+🏆 Nieuw record: {x}!
+🏆 Yeni rekor: {x}!
+🏆 Neuer Rekord: {x}!
+🏆 ¡Récord en {x}!
+🏆 {x} 新纪录！
+🏆 Новый рекорд: {x}!
+
+That file isn't a TropGym backup
+Dat is geen TropGym-back-up
+Bu bir TropGym yedeği değil
+Kein TropGym-Backup
+No es una copia de TropGym
+这不是 TropGym 备份
+Это не копия TropGym
+
+Couldn't load the guide. Check your connection.
+Gids laden lukt niet. Controleer je verbinding.
+Rehber yüklenemedi. Bağlantını kontrol et.
+Guide nicht ladbar. Prüfe die Verbindung.
+No se pudo cargar la guía. Revisa tu conexión.
+无法加载指南，请检查网络。
+Не загрузился справочник. Проверь сеть.
+
+Couldn't load the list. Check your connection.
+Lijst laden lukt niet. Controleer je verbinding.
+Liste yüklenemedi. Bağlantını kontrol et.
+Liste nicht ladbar. Prüfe die Verbindung.
+No se pudo cargar la lista. Revisa tu conexión.
+无法加载列表，请检查网络。
+Не загрузился список. Проверь сеть.
+
+Added {x}
+{x} toegevoegd
+{x} eklendi
+{x} hinzugefügt
+{x} añadido
+已添加 {x}
+Добавлено: {x}
+
+Kept: it stays when you remake the plan
+Vastgehouden: blijft bij een nieuw plan
+Korundu: plan yenilense de kalır
+Behalten: bleibt beim Neuerstellen
+Fijado: se queda al rehacer el plan
+已保留：重新生成计划时仍在
+Закреплено: останется при пересоздании
+
+{x} won't be suggested again
+{x} wordt niet meer voorgesteld
+{x} bir daha önerilmeyecek
+{x} wird nicht mehr vorgeschlagen
+{x} no se volverá a sugerir
+不再推荐 {x}
+{x} больше не предложим
+
+Couldn't copy
+Kopiëren mislukt
+Kopyalanamadı
+Kopieren fehlgeschlagen
+No se pudo copiar
+无法复制
+Не удалось скопировать
+
+Log a workout first
+Log eerst een training
+Önce bir antrenman kaydet
+Erfasse zuerst ein Training
+Registra primero un entreno
+请先记录一次训练
+Сначала запиши тренировку
+
+10-minute mobility routine
+Mobiliteit in 10 minuten
+10 dakikalık mobilite
+10-Minuten-Mobility
+Movilidad de 10 minutos
+10 分钟灵活性训练
+10 минут на подвижность
+
+7-day meal plan
+Voedingsplan voor 7 dagen
+7 günlük beslenme planı
+7-Tage-Essensplan
+Menú de 7 días
+7 天饮食计划
+Меню на 7 дней
+
+Cardio and recovery
+Cardio en herstel
+Kardiyo ve toparlanma
+Cardio und Erholung
+Cardio y recuperación
+有氧与恢复
+Кардио и восстановление
+
+Change goal or pace (sliders)
+Doel of tempo wijzigen
+Hedefi veya hızı değiştir
+Ziel oder Tempo ändern
+Cambiar meta o ritmo
+调整目标或速度
+Изменить цель или темп
+
+Coach check-in
+Check-in met de coach
+Koç kontrolü
+Coach-Check-in
+Revisión del entrenador
+教练点评
+Проверка тренера
+
+Cool-down
+Cooling-down
+Soğuma
+Cool-down
+Vuelta a la calma
+放松整理
+Заминка
+
+Copy yesterday
+Gisteren kopiëren
+Dünü kopyala
+Gestern kopieren
+Copiar ayer
+复制昨天
+Как вчера
+
+Food log →
+Eetdagboek →
+Yemek günlüğü →
+Ernährungslog →
+Diario de comida →
+饮食记录 →
+Дневник еды →
+
+Body & goal →
+Lichaam & doel →
+Vücut ve hedef →
+Körper & Ziel →
+Cuerpo y meta →
+身体与目标 →
+Тело и цель →
+
+For the look you want
+Voor de look die je wilt
+İstediğin görünüm için
+Für deinen Wunsch-Look
+Para el físico que buscas
+针对你想要的体型
+Под желаемый вид
+
+Goal timeline
+Tijdlijn naar je doel
+Hedef takvimi
+Zeitleiste zum Ziel
+Calendario de la meta
+目标时间表
+Сроки цели
+
+Good to know
+Goed om te weten
+Bilmekte fayda var
+Gut zu wissen
+Conviene saber
+须知
+Полезно знать
+
+How to make it
+Zo maak je het
+Nasıl yapılır
+Zubereitung
+Cómo se hace
+做法
+Как приготовить
+
+How to progress
+Zo maak je vooruitgang
+Nasıl ilerlenir
+So steigerst du dich
+Cómo progresar
+如何进阶
+Как прогрессировать
+
+Last 7 days
+Laatste 7 dagen
+Son 7 gün
+Letzte 7 Tage
+Últimos 7 días
+最近 7 天
+Последние 7 дней
+
+Muscle map
+Spierkaart
+Kas haritası
+Muskelkarte
+Mapa muscular
+肌肉图
+Карта мышц
+
+New to the gym? Start here
+Nieuw in de gym? Begin hier
+Salonda yeni misin? Buradan başla
+Neu im Gym? Hier starten
+¿Nuevo en el gym? Empieza aquí
+健身新手？从这里开始
+Новичок в зале? Начни здесь
+
+Quick add (restaurant, takeaway…)
+Snel toevoegen (restaurant, afhaal…)
+Hızlı ekle (restoran, paket…)
+Schnell hinzufügen (Restaurant, Takeaway…)
+Añadir rápido (restaurante…)
+快速添加（餐厅、外卖…）
+Быстро добавить (кафе, доставка…)
+
+Same as last time
+Zelfde als vorige keer
+Geçen seferki gibi
+Wie letztes Mal
+Como la última vez
+和上次一样
+Как в прошлый раз
+
+Save food
+Eten bewaren
+Besini kaydet
+Lebensmittel speichern
+Guardar alimento
+保存食物
+Сохранить продукт
+
+Send to TropShop →
+Naar TropShop sturen →
+TropShop'a gönder →
+An TropShop senden →
+Enviar a TropShop →
+发送到 TropShop →
+Отправить в TropShop →
+
+Shopping list for the week
+Boodschappenlijst voor de week
+Haftalık alışveriş listesi
+Einkaufsliste der Woche
+Compra de la semana
+本周购物清单
+Список покупок на неделю
+
+Waist
+Taille
+Bel
+Taille
+Cintura
+腰围
+Талия
+
+Warm-up (8 min)
+Warming-up (8 min)
+Isınma (8 dk)
+Aufwärmen (8 Min.)
+Calentamiento (8 min)
+热身（8 分钟）
+Разминка (8 мин)
+
+Weekly check
+Weekcheck
+Haftalık kontrol
+Wochencheck
+Control semanal
+每周检查
+Итоги недели
+
+Your daily targets
+Je dagdoelen
+Günlük hedeflerin
+Deine Tagesziele
+Tus objetivos diarios
+你的每日目标
+Твои дневные цели
+
+Your weight
+Je gewicht
+Kilon
+Dein Gewicht
+Tu peso
+你的体重
+Твой вес
+
+↗ Other tools…
+↗ Andere tools…
+↗ Diğer araçlar…
+↗ Andere Tools…
+↗ Otras herramientas…
+↗ 其他工具…
+↗ Другие инструменты…
+
+▶ Start this workout
+▶ Deze training starten
+▶ Bu antrenmanı başlat
+▶ Training starten
+▶ Empezar entreno
+▶ 开始本次训练
+▶ Начать тренировку
+
+♡ keep
+♡ houden
+♡ tut
+♡ behalten
+♡ fijar
+♡ 保留
+♡ оставить
+
+⚠️ Common mistakes
+⚠️ Veelgemaakte fouten
+⚠️ Sık hatalar
+⚠️ Häufige Fehler
+⚠️ Errores comunes
+⚠️ 常见错误
+⚠️ Частые ошибки
+
+✅ Form tips
+✅ Techniektips
+✅ Form ipuçları
+✅ Technik-Tipps
+✅ Consejos de técnica
+✅ 动作要领
+✅ Техника
+
+✎ Change my answers
+✎ Mijn antwoorden wijzigen
+✎ Cevaplarımı değiştir
+✎ Antworten ändern
+✎ Cambiar respuestas
+✎ 修改我的回答
+✎ Изменить ответы
+
+✎ Food preferences
+✎ Voedselvoorkeuren
+✎ Yemek tercihleri
+✎ Essensvorlieben
+✎ Preferencias
+✎ 饮食偏好
+✎ Предпочтения
+
+＋ Add
+＋ Toevoegen
+＋ Ekle
+＋ Hinzufügen
+＋ Añadir
+＋ 添加
+＋ Добавить
+
+＋ Set
+＋ Set
+＋ Set
+＋ Satz
+＋ Serie
+＋ 一组
+＋ Подход
+
+🍔 Eating out: quick picks
+🍔 Uit eten: snelle keuzes
+🍔 Dışarıda: hızlı seçim
+🍔 Auswärts: Schnellwahl
+🍔 Comer fuera: opciones
+🍔 外食速选
+🍔 Вне дома: быстрый выбор
+
+🍽️ Food today
+🍽️ Eten vandaag
+🍽️ Bugünkü yemek
+🍽️ Essen heute
+🍽️ Comida de hoy
+🍽️ 今日饮食
+🍽️ Еда сегодня
+
+🏋️ Training
+🏋️ Training
+🏋️ Antrenman
+🏋️ Training
+🏋️ Entreno
+🏋️ 训练
+🏋️ Тренировка
+
+💚 favourite
+💚 favoriet
+💚 favori
+💚 Favorit
+💚 favorito
+💚 最爱
+💚 любимое
+
+📈 Weight
+📈 Gewicht
+📈 Kilo
+📈 Gewicht
+📈 Peso
+📈 体重
+📈 Вес
+
+📖 How to
+📖 Uitleg
+📖 Nasıl yapılır
+📖 Anleitung
+📖 Cómo
+📖 做法
+📖 Как делать
+
+📖 how to
+📖 uitleg
+📖 nasıl
+📖 Anleitung
+📖 cómo
+📖 做法
+📖 как
+
+🔁 New week
+🔁 Nieuwe week
+🔁 Yeni hafta
+🔁 Neue Woche
+🔁 Nueva semana
+🔁 换一周
+🔁 Новая неделя
+
+🔁 Other exercises
+🔁 Andere oefeningen
+🔁 Başka hareketler
+🔁 Andere Übungen
+🔁 Otros ejercicios
+🔁 换动作
+🔁 Другие упражнения
+
+🔁 swap
+🔁 wissel
+🔁 değiştir
+🔁 tauschen
+🔁 cambiar
+🔁 替换
+🔁 заменить
+
+🚫 Never
+🚫 Nooit
+🚫 Asla
+🚫 Nie
+🚫 Nunca
+🚫 永不
+🚫 Никогда
+
+🚫 not for me
+🚫 niets voor mij
+🚫 bana göre değil
+🚫 nichts für mich
+🚫 no es para mí
+🚫 不适合我
+🚫 не моё
+
+🧴 Supplements and extras
+🧴 Supplementen en extra's
+🧴 Takviyeler ve ekstralar
+🧴 Supplements & Extras
+🧴 Suplementos y extras
+🧴 补剂及其他
+🧴 Добавки и прочее
+
+🫀 Cardio and steps
+🫀 Cardio en stappen
+🫀 Kardiyo ve adımlar
+🫀 Cardio & Schritte
+🫀 Cardio y pasos
+🫀 有氧与步数
+🫀 Кардио и шаги
+
+Fill in the questions above and press
+Beantwoord de vragen hierboven en druk op
+Yukarıdaki soruları yanıtla ve şuna bas:
+Beantworte die Fragen oben und drücke
+Responde las preguntas y pulsa
+回答以上问题后点击
+Ответь на вопросы выше и нажми
+
+Fill in the questions and press
+Beantwoord de vragen en druk op
+Soruları yanıtla ve şuna bas:
+Beantworte die Fragen und drücke
+Responde y pulsa
+回答问题后点击
+Ответь на вопросы и нажми
+
+to get your meal plan.
+voor je voedingsplan.
+beslenme planın hazır olsun.
+für deinen Essensplan.
+para tu plan de comidas.
+即可生成饮食计划。
+чтобы получить меню.
+
+Previous day
+Vorige dag
+Önceki gün
+Vorheriger Tag
+Día anterior
+前一天
+Предыдущий день
+
+Next day
+Volgende dag
+Sonraki gün
+Nächster Tag
+Día siguiente
+后一天
+Следующий день
+
+Total: {n} kcal · {n1} g protein.
+Totaal: {n} kcal · {n1} g eiwit.
+Toplam: {n} kcal · {n1} g protein.
+Gesamt: {n} kcal · {n1} g Eiweiß.
+Total: {n} kcal · {n1} g de proteína.
+合计：{n} 千卡 · {n1} 克蛋白质。
+Всего: {n} ккал · {n1} г белка.
+
+Search: chicken, rice, pizza…
+Zoek: kip, rijst, pizza…
+Ara: tavuk, pirinç, pizza…
+Suche: Hähnchen, Reis, Pizza…
+Busca: pollo, arroz, pizza…
+搜索：鸡肉、米饭、披萨…
+Поиск: курица, рис, пицца…
+
+Unit
+Eenheid
+Birim
+Einheit
+Unidad
+单位
+Единица
+
+Meal
+Maaltijd
+Öğün
+Mahlzeit
+Comida
+餐次
+Приём пищи
+
+breakfast
+ontbijt
+kahvaltı
+Frühstück
+desayuno
+早餐
+завтрак
+
+lunch
+lunch
+öğle
+Mittag
+almuerzo
+午餐
+обед
+
+snack
+snack
+ara öğün
+Snack
+tentempié
+加餐
+перекус
+
+dinner
+avondeten
+akşam
+Abendessen
+cena
+晚餐
+ужин
+
+Water
+Water
+Su
+Wasser
+Agua
+饮水
+Вода
+
+{n} glasses
+{n} glas|{n} glazen
+{n} bardak
+{n} Glas|{n} Gläser
+{n} vaso|{n} vasos
+{n} 杯
+{n} стакан|{n} стакана|{n} стаканов
+
+Log a few days to see your weekly average.
+Log een paar dagen om je weekgemiddelde te zien.
+Haftalık ortalama için birkaç gün kayıt gir.
+Erfasse ein paar Tage für den Wochenschnitt.
+Registra unos días para ver la media semanal.
+记录几天后可查看周平均。
+Запиши несколько дней, чтобы увидеть среднее за неделю.
+
+What
+Wat
+Ne
+Was
+Qué
+内容
+Что
+
+e.g. Sushi lunch
+bijv. sushilunch
+örn. suşi öğle yemeği
+z. B. Sushi-Mittag
+p. ej. comida de sushi
+如：寿司午餐
+напр. суши на обед
+
+Protein (g)
+Eiwit (g)
+Protein (g)
+Eiweiß (g)
+Proteína (g)
+蛋白质 (g)
+Белок (г)
+
+Your own foods ({n})
+Je eigen producten ({n})
+Kendi besinlerin ({n})
+Eigene Lebensmittel ({n})
+Tus alimentos ({n})
+自定义食物（{n}）
+Свои продукты ({n})
+
+From the label, per 100 g.
+Van het etiket, per 100 g.
+Etiketten, 100 g başına.
+Vom Etikett, pro 100 g.
+De la etiqueta, por 100 g.
+按标签填写，每 100 克。
+С этикетки, на 100 г.
+
+Protein
+Eiwit
+Protein
+Eiweiß
+Proteína
+蛋白质
+Белок
+
+Fat
+Vet
+Yağ
+Fett
+Grasa
+脂肪
+Жиры
+
+Workouts this week
+Trainingen deze week
+Bu haftaki antrenman
+Trainings diese Woche
+Entrenos esta semana
+本周训练
+Тренировок за неделю
+
+Weeks in a row
+Weken op rij
+Art arda hafta
+Wochen in Folge
+Semanas seguidas
+连续周数
+Недель подряд
+
+Volume, last 30 days
+Volume, laatste 30 dagen
+Hacim, son 30 gün
+Volumen, 30 Tage
+Volumen, últimos 30 días
+近 30 天训练量
+Объём за 30 дней
+
+Workouts logged
+Gelogde trainingen
+Kayıtlı antrenman
+Erfasste Trainings
+Entrenos registrados
+已记录训练
+Записано тренировок
+
+No data yet
+Nog geen gegevens
+Henüz veri yok
+Noch keine Daten
+Sin datos aún
+暂无数据
+Данных пока нет
+
+Heaviest
+Zwaarste
+En ağır
+Schwerstes
+Más pesado
+最大重量
+Макс. вес
+
+Est. 1RM
+Gesch. 1RM
+Tahmini 1TM
+Gesch. 1RM
+1RM est.
+预估 1RM
+Оценка 1ПМ
+
+Finish some sets to see your progress
+Rond een paar sets af om voortgang te zien
+İlerleme için birkaç set tamamla
+Schließe Sätze ab, um Fortschritt zu sehen
+Completa series para ver tu progreso
+完成几组后即可查看进步
+Заверши несколько подходов, чтобы увидеть прогресс
+
+Your workouts appear here.
+Je trainingen verschijnen hier.
+Antrenmanların burada görünür.
+Deine Trainings erscheinen hier.
+Aquí aparecen tus entrenos.
+你的训练会显示在这里。
+Здесь появятся твои тренировки.
+
+This week
+Deze week
+Bu hafta
+Diese Woche
+Esta semana
+本周
+Эта неделя
+
+Muscles trained: none yet
+Getrainde spieren: nog geen
+Çalışan kas: henüz yok
+Trainierte Muskeln: noch keine
+Músculos entrenados: ninguno
+已训练肌群：暂无
+Проработанные мышцы: пока нет
+
+Shoulders: {n} sets
+Schouders: {n} sets
+Omuz: {n} set
+Schultern: {n} Sätze
+Hombros: {n} series
+肩：{n} 组
+Плечи: подходов {n}
+
+Chest: {n} sets
+Borst: {n} sets
+Göğüs: {n} set
+Brust: {n} Sätze
+Pecho: {n} series
+胸：{n} 组
+Грудь: подходов {n}
+
+Biceps: {n} sets
+Biceps: {n} sets
+Biseps: {n} set
+Bizeps: {n} Sätze
+Bíceps: {n} series
+肱二头肌：{n} 组
+Бицепс: подходов {n}
+
+Abs: {n} sets
+Buik: {n} sets
+Karın: {n} set
+Bauch: {n} Sätze
+Abdomen: {n} series
+腹肌：{n} 组
+Пресс: подходов {n}
+
+Sides (obliques): {n} sets
+Schuine buik: {n} sets
+Yan karın: {n} set
+Seitliche Bauchm.: {n} Sätze
+Oblicuos: {n} series
+腹斜肌：{n} 组
+Косые: подходов {n}
+
+Quads: {n} sets
+Quadriceps: {n} sets
+Ön bacak: {n} set
+Quadrizeps: {n} Sätze
+Cuádriceps: {n} series
+股四头肌：{n} 组
+Квадрицепсы: подходов {n}
+
+Calves: {n} sets
+Kuiten: {n} sets
+Baldır: {n} set
+Waden: {n} Sätze
+Gemelos: {n} series
+小腿：{n} 组
+Икры: подходов {n}
+
+Upper back: {n} sets
+Bovenrug: {n} sets
+Üst sırt: {n} set
+Oberer Rücken: {n} Sätze
+Espalda alta: {n} series
+上背：{n} 组
+Верх спины: подходов {n}
+
+Rear shoulders: {n} sets
+Achterste schouders: {n} sets
+Arka omuz: {n} set
+Hintere Schultern: {n} Sätze
+Hombro posterior: {n} series
+后肩：{n} 组
+Задние дельты: подходов {n}
+
+Triceps: {n} sets
+Triceps: {n} sets
+Triseps: {n} set
+Trizeps: {n} Sätze
+Tríceps: {n} series
+肱三头肌：{n} 组
+Трицепс: подходов {n}
+
+Lats: {n} sets
+Lats: {n} sets
+Kanat: {n} set
+Latissimus: {n} Sätze
+Dorsales: {n} series
+背阔肌：{n} 组
+Широчайшие: подходов {n}
+
+Lower back: {n} sets
+Onderrug: {n} sets
+Bel: {n} set
+Unterer Rücken: {n} Sätze
+Lumbares: {n} series
+下背：{n} 组
+Поясница: подходов {n}
+
+Glutes: {n} sets
+Billen: {n} sets
+Kalça: {n} set
+Gesäß: {n} Sätze
+Glúteos: {n} series
+臀：{n} 组
+Ягодицы: подходов {n}
+
+Hamstrings: {n} sets
+Hamstrings: {n} sets
+Arka bacak: {n} set
+Beinbeuger: {n} Sätze
+Isquios: {n} series
+腘绳肌：{n} 组
+Бицепс бедра: подходов {n}
+
+Front
+Voorkant
+Ön
+Vorne
+Frente
+正面
+Спереди
+
+missed
+gemist
+atlandı
+verpasst
+sin trabajar
+未练
+пропущено
+
+under 6 sets
+minder dan 6 sets
+6 setten az
+unter 6 Sätze
+menos de 6 series
+不足 6 组
+меньше 6 подходов
+
+6 sets or more
+6 sets of meer
+6 set ve üzeri
+6 Sätze oder mehr
+6 series o más
+6 组及以上
+6 подходов и больше
+
+Morning, after the toilet, before eating
+'s Ochtends, na het toilet, vóór het eten
+Sabah, tuvaletten sonra, yemeden önce
+Morgens, nach der Toilette, vor dem Essen
+Por la mañana, tras ir al baño y en ayunas
+早晨如厕后、进食前
+Утром, после туалета, до еды
+
+Waist in cm
+Taille in cm
+Bel (cm)
+Taille in cm
+Cintura en cm
+腰围 (cm)
+Талия, см
+
+Weight over time
+Gewicht in de tijd
+Zaman içinde kilo
+Gewichtsverlauf
+Evolución del peso
+体重走势
+Динамика веса
+
+Log your weight to see your trend
+Noteer je gewicht om de trend te zien
+Eğilim için kilonu kaydet
+Trage dein Gewicht ein, um den Trend zu sehen
+Registra tu peso para ver la tendencia
+记录体重即可查看趋势
+Записывай вес, чтобы видеть тренд
+
+7-day average
+7-daags gemiddelde
+7 günlük ortalama
+7-Tage-Schnitt
+Media de 7 días
+7 日平均
+Среднее за 7 дней
+
+Last 4 weeks
+Laatste 4 weken
+Son 4 hafta
+Letzte 4 Wochen
+Últimas 4 semanas
+最近 4 周
+Последние 4 недели
+
+Goal
+Doel
+Hedef
+Ziel
+Meta
+目标
+Цель
+
+No weigh-ins yet.
+Nog geen wegingen.
+Henüz tartı yok.
+Noch keine Messungen.
+Aún no hay pesajes.
+还没有称重记录。
+Взвешиваний пока нет.
+
+⬜ Workouts: {n}
+⬜ Trainingen: {n}
+⬜ Antrenman: {n}
+⬜ Trainings: {n}
+⬜ Entrenos: {n}
+⬜ 训练：{n}
+⬜ Тренировки: {n}
+
+⬜ Food logged on {n} of 7 days
+⬜ Eten genoteerd op {n} van 7 dagen
+⬜ 7 günün {n} tanesinde yemek kaydı
+⬜ Essen an {n} von 7 Tagen erfasst
+⬜ Comida registrada {n} de 7 días
+⬜ 7 天中记录了 {n} 天饮食
+⬜ Еда записана: {n} из 7 дней
+
+⬜ Weigh-ins: {n} (aim for 3–4)
+⬜ Wegingen: {n} (streef naar 3–4)
+⬜ Tartı: {n} (hedef 3–4)
+⬜ Messungen: {n} (Ziel 3–4)
+⬜ Pesajes: {n} (objetivo 3–4)
+⬜ 称重：{n}（目标 3–4 次）
+⬜ Взвешивания: {n} (цель 3–4)
+
+Mo
+Ma
+Pt
+Mo
+Lu
+一
+Пн
+
+Tu
+Di
+Sa
+Di
+Ma
+二
+Вт
+
+We
+Wo
+Ça
+Mi
+Mi
+三
+Ср
+
+Th
+Do
+Pe
+Do
+Ju
+四
+Чт
+
+Fr
+Vr
+Cu
+Fr
+Vi
+五
+Пт
+
+Sa
+Za
+Ct
+Sa
+Sá
+六
+Сб
+
+Su
+Zo
+Pz
+So
+Do
+日
+Вс
+
+Pick a goal.
+Kies een doel.
+Bir hedef seç.
+Wähle ein Ziel.
+Elige una meta.
+请选择目标。
+Выбери цель.
+
+Fill in your age (13–90).
+Vul je leeftijd in (13–90).
+Yaşını yaz (13–90).
+Gib dein Alter ein (13–90).
+Pon tu edad (13–90).
+请填写年龄（13–90）。
+Укажи возраст (13–90).
+
+Fill in your height.
+Vul je lengte in.
+Boyunu yaz.
+Gib deine Größe ein.
+Pon tu altura.
+请填写身高。
+Укажи рост.
+
+Fill in your weight.
+Vul je gewicht in.
+Kilonu yaz.
+Gib dein Gewicht ein.
+Pon tu peso.
+请填写体重。
+Укажи вес.
+
+Check your goal weight.
+Controleer je streefgewicht.
+Hedef kilonu kontrol et.
+Prüfe dein Zielgewicht.
+Revisa tu peso objetivo.
+请检查目标体重。
+Проверь целевой вес.
+
+Pick at least one training day.
+Kies minstens één trainingsdag.
+En az bir antrenman günü seç.
+Wähle mindestens einen Trainingstag.
+Elige al menos un día de entreno.
+请至少选一个训练日。
+Выбери хотя бы один день тренировки.
+
+Add what you eat above. Pick a food, type the amount (or choose a unit like “slice” or “egg”) and press Add.
+Voeg hierboven toe wat je eet. Kies iets, vul de hoeveelheid in (of een eenheid zoals ‘plak’ of ‘ei’) en druk op Toevoegen.
+Yediklerini yukarıdan ekle. Besini seç, miktarı yaz (veya “dilim”, “yumurta” gibi birim seç) ve Ekle'ye bas.
+Trag oben ein, was du isst. Lebensmittel wählen, Menge (oder Einheit wie „Scheibe“ oder „Ei“) und Hinzufügen drücken.
+Añade arriba lo que comes. Elige un alimento, pon la cantidad (o una unidad como «loncha» o «huevo») y pulsa Añadir.
+在上方添加你吃的东西。选择食物，填写数量（或选“片”“个蛋”等单位），然后点添加。
+Добавляй еду выше. Выбери продукт, укажи количество (или единицу вроде «ломтик» или «яйцо») и нажми «Добавить».
+
+No finished sets yet this week. Tick a set and the muscle lights up.
+Deze week nog geen sets af. Vink een set af en de spier licht op.
+Bu hafta henüz biten set yok. Seti işaretle, kas yansın.
+Diese Woche noch keine Sätze. Satz abhaken und der Muskel leuchtet.
+Aún no hay series esta semana. Marca una y el músculo se ilumina.
+本周还没有完成的组。打勾一组，对应肌肉就会点亮。
+На этой неделе подходов нет. Отметь подход — мышца подсветится.
+
+Dots: daily weigh-ins · line: 7-day average (this is the number that matters) · dashed: your plan to the goal.
+Punten: dagelijkse wegingen · lijn: 7-daags gemiddelde (daar gaat het om) · streepjes: je plan naar het doel.
+Noktalar: günlük tartı · çizgi: 7 günlük ortalama (önemli olan bu) · kesikli: hedefe planın.
+Punkte: tägliches Wiegen · Linie: 7-Tage-Schnitt (darauf kommt es an) · gestrichelt: Plan zum Ziel.
+Puntos: pesajes diarios · línea: media de 7 días (lo que importa) · discontinua: tu plan hasta la meta.
+点：每日体重 · 线：7 日平均（看这个）· 虚线：达标计划。
+Точки: взвешивания · линия: среднее за 7 дней (важно именно оно) · пунктир: план до цели.
+
+You're under 18, so TropGym doesn't plan weight loss or gain. Focus on training, sleep and good food.
+Je bent jonger dan 18, dus TropGym plant geen gewichtsverlies of -toename. Richt je op training, slaap en goed eten.
+18 yaşından küçüksün, bu yüzden TropGym kilo verme veya alma planlamaz. Antrenmana, uykuya ve iyi beslenmeye odaklan.
+Du bist unter 18, daher plant TropGym keine Gewichtsänderung. Konzentrier dich auf Training, Schlaf und gutes Essen.
+Eres menor de 18, así que TropGym no planifica perder ni ganar peso. Céntrate en entrenar, dormir y comer bien.
+你未满 18 岁，TropGym 不制定增减重计划。专注训练、睡眠和好好吃饭。
+Тебе меньше 18, поэтому TropGym не планирует изменение веса. Сосредоточься на тренировках, сне и хорошей еде.
+
+How fast to lose
+Hoe snel afvallen
+Ne hızla kilo ver
+Wie schnell abnehmen
+Ritmo de pérdida
+减重速度
+Как быстро худеть
+
+{n} kg a week
+{n} kg per week
+haftada {n} kg
+{n} kg pro Woche
+{n} kg por semana
+每周 {n} 公斤
+{n} кг в неделю
+
+Steady
+Gestaag
+Dengeli
+Gleichmäßig
+Constante
+稳步
+Ровный темп
+
+▶ Start today's workout
+▶ Training van vandaag starten
+▶ Bugünkü antrenmanı başlat
+▶ Heutiges Training starten
+▶ Empezar el entreno de hoy
+▶ 开始今天的训练
+▶ Начать сегодняшнюю тренировку
+
+No cardio session today.
+Vandaag geen cardio.
+Bugün kardiyo yok.
+Heute kein Cardio.
+Hoy no hay cardio.
+今天没有有氧。
+Сегодня без кардио.
+
+Calories
+Calorieën
+Kalori
+Kalorien
+Calorías
+热量
+Калории
+
+Ate it
+Gegeten
+Yedim
+Gegessen
+Comido
+吃了
+Съедено
+
+Monday
+Maandag
+Pazartesi
+Montag
+Lunes
+星期一
+Понедельник
+
+Tuesday
+Dinsdag
+Salı
+Dienstag
+Martes
+星期二
+Вторник
+
+Wednesday
+Woensdag
+Çarşamba
+Mittwoch
+Miércoles
+星期三
+Среда
+
+Thursday
+Donderdag
+Perşembe
+Donnerstag
+Jueves
+星期四
+Четверг
+
+Friday
+Vrijdag
+Cuma
+Freitag
+Viernes
+星期五
+Пятница
+
+Saturday
+Zaterdag
+Cumartesi
+Samstag
+Sábado
+星期六
+Суббота
+
+Sunday
+Zondag
+Pazar
+Sonntag
+Domingo
+星期日
+Воскресенье
+
+rest
+rust
+dinlenme
+Pause
+descanso
+休息
+отдых
+
+♡ Love it
+♡ Lekker
+♡ Sevdim
+♡ Gern
+♡ Me encanta
+♡ 喜欢
+♡ Нравится
+
+🔁 Swap ({n} more)
+🔁 Wissel (nog {n})
+🔁 Değiştir ({n} tane daha)
+🔁 Tauschen (noch {n})
+🔁 Cambiar ({n} más)
+🔁 换一个（还有 {n} 个）
+🔁 Заменить (ещё {n})
+
+before training
+vóór de training
+antrenmandan önce
+vor dem Training
+antes de entrenar
+训练前
+до тренировки
+
+after training
+na de training
+antrenmandan sonra
+nach dem Training
+después de entrenar
+训练后
+после тренировки
+
+Fibre
+Vezels
+Lif
+Ballaststoffe
+Fibra
+膳食纤维
+Клетчатка
+
+everything
+alles
+hepsi
+alles
+todo
+全部
+всё
+
+Nothing logged yet.
+Nog niets genoteerd.
+Henüz kayıt yok.
+Noch nichts erfasst.
+Aún nada registrado.
+还没有记录。
+Пока ничего не записано.
+
+From your meal plan:
+Uit je voedingsplan:
+Beslenme planından:
+Aus deinem Essensplan:
+De tu plan de comidas:
+来自你的饮食计划：
+Из твоего меню:
+
+From your program:
+Uit je schema:
+Programından:
+Aus deinem Plan:
+De tu programa:
+来自你的训练计划：
+Из твоей программы:
+
+Goal {n} kg around
+Doel {n} kg rond
+Hedef {n} kg, yaklaşık
+Ziel {n} kg etwa am
+Meta {n} kg hacia el
+目标 {n} 公斤，约
+Цель {n} кг примерно
+
+goal {x}
+doel {x}
+hedef {x}
+Ziel {x}
+meta {x}
+目标 {x}
+цель {x}
+
+Pace:
+Tempo:
+Hız:
+Tempo:
+Ritmo:
+速度：
+Темп:
+
+⬜ Workouts: {n} of {n1}
+⬜ Trainingen: {n} van {n1}
+⬜ Antrenman: {n}/{n1}
+⬜ Trainings: {n} von {n1}
+⬜ Entrenos: {n} de {n1}
+⬜ 训练：{n}/{n1}
+⬜ Тренировки: {n} из {n1}
+
+⬜ Protein target hit on {n} days
+⬜ Eiwitdoel gehaald op {n} dagen
+⬜ Protein hedefi {n} gün tuttu
+⬜ Eiweißziel an {n} Tagen erreicht
+⬜ Meta de proteína en {n} días
+⬜ 蛋白质达标 {n} 天
+⬜ Норма белка: дней {n}
