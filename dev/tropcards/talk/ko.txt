@@ -24,7 +24,7 @@
 육천오백 원입니다.|yukcheon obaek wonimnida.
 ## way
 실례합니다, 좀 도와주시겠어요?|sillyehamnida, jom dowajusigesseoyo?
-그럼요. 어디에 가세요?|geureomnyo. eodie gaseyo?
+그럼요. 어디에 가세요?|geureomyo. eodie gaseyo?
 기차역을 찾고 있어요.|gichayeogeul chatgo isseoyo.
 쭉 가다가 신호등에서 왼쪽으로 도세요.|jjuk gadaga sinhodeung-eseo oenjjogeuro doseyo.
 멀어요?|meoreoyo?
@@ -42,7 +42,7 @@
 미디엄인 것 같아요. 검은색 있어요?|midieomin geot gatayo. geomeunsaek isseoyo?
 네, 여기 있어요.|ne, yeogi isseoyo.
 입어 봐도 돼요?|ibeo bwado dwaeyo?
-그럼요. 탈의실은 안쪽에 있어요.|geureomnyo. taruisireun anjjoge isseoyo.
+그럼요. 탈의실은 안쪽에 있어요.|geureomyo. taruisireun anjjoge isseoyo.
 좀 커요. 더 작은 거 있어요?|jom keoyo. deo jageun geo isseoyo?
 여기 더 작은 거 있어요.|yeogi deo jageun geo isseoyo.
 이게 잘 맞아요. 얼마예요?|ige jal majayo. eolmayeyo?

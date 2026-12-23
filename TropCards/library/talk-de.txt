@@ -18,7 +18,7 @@ Möchten Sie auch etwas essen? |  | Anything to eat?
 Was empfehlen Sie? |  | What do you recommend?
 Der Apfelkuchen ist heute sehr gut. |  | The apple cake is very good today.
 Dann nehme ich ein Stück Apfelkuchen. |  | Then I'll have a piece of apple cake.
-Zum Hieressen oder zum Mitnehmen? |  | For here or to take away?
+Essen Sie hier, oder ist es zum Mitnehmen? |  | For here or to take away?
 Hier, bitte. Was macht das? |  | Here, please. How much is it?
 Das macht sechs fünfzig, bitte. |  | That's six fifty, please.
 ## talk-de-way

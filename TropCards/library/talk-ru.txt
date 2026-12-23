@@ -82,9 +82,9 @@
 Ваш номер двенадцать, на втором этаже. | vash nomer dvenadtsat', na vtorom etazhe. | You're in room twelve, on the second floor.
 Завтрак включён? | zavtrak vklyuchyon? | Is breakfast included?
 Да, с семи до десяти. | da, s semi do desyati. | Yes, it's from seven to ten.
-Какой пароль от вайфая? | kakoy parol' ot vayfaya? | What's the Wi-Fi password?
+Какой пароль от вай-фая? | kakoy parol' ot vay-faya? | What's the Wi-Fi password?
 Он написан на вашей карте-ключе. | on napisan na vashey karte-klyuche. | It's written on your key card.
-Отлично. До скольки нужно освободить номер? | otlichno. do skol'ki nuzhno osvobodit' nomer? | Great. What time do we need to check out?
+Отлично. До какого часа нужно освободить номер? | otlichno. do kakogo chasa nuzhno osvobodit' nomer? | Great. What time do we need to check out?
 До одиннадцати. Приятного отдыха! | do odinnadtsati. priyatnogo otdykha! | By eleven. Enjoy your stay!
 ## talk-ru-plans
 Ты свободен в эти выходные? | ty svoboden v eti vykhodnyye? | Are you free this weekend?

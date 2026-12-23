@@ -23,7 +23,7 @@
 육천오백 원입니다. | yukcheon obaek wonimnida. | That's six fifty, please.
 ## talk-ko-way
 실례합니다, 좀 도와주시겠어요? | sillyehamnida, jom dowajusigesseoyo? | Excuse me, can you help me?
-그럼요. 어디에 가세요? | geureomnyo. eodie gaseyo? | Of course. Where do you want to go?
+그럼요. 어디에 가세요? | geureomyo. eodie gaseyo? | Of course. Where do you want to go?
 기차역을 찾고 있어요. | gichayeogeul chatgo isseoyo. | I'm looking for the train station.
 쭉 가다가 신호등에서 왼쪽으로 도세요. | jjuk gadaga sinhodeung-eseo oenjjogeuro doseyo. | Go straight on, then turn left at the traffic lights.
 멀어요? | meoreoyo? | Is it far?
@@ -41,7 +41,7 @@
 미디엄인 것 같아요. 검은색 있어요? | midieomin geot gatayo. geomeunsaek isseoyo? | Medium, I think. Do you have it in black?
 네, 여기 있어요. | ne, yeogi isseoyo. | Yes, here it is.
 입어 봐도 돼요? | ibeo bwado dwaeyo? | Can I try it on?
-그럼요. 탈의실은 안쪽에 있어요. | geureomnyo. taruisireun anjjoge isseoyo. | Of course. The fitting rooms are at the back.
+그럼요. 탈의실은 안쪽에 있어요. | geureomyo. taruisireun anjjoge isseoyo. | Of course. The fitting rooms are at the back.
 좀 커요. 더 작은 거 있어요? | jom keoyo. deo jageun geo isseoyo? | It's a bit too big. Do you have a smaller one?
 여기 더 작은 거 있어요. | yeogi deo jageun geo isseoyo. | Here is a smaller one.
 이게 잘 맞아요. 얼마예요? | ige jal majayo. eolmayeyo? | This one fits well. How much is it?
