@@ -26,7 +26,7 @@
 .tk-warn { border-color: var(--tv-warn) !important; }
 .tk-art { display: block; width: 100%; max-width: 420px; height: auto; margin: 8px auto 4px; color: var(--tv-text); }
 .tk-art text { font: 500 13px var(--tv-font); fill: var(--tv-text-2); }
-.tk-step { font-size: 19px; min-height: 5em; }
+.tk-step { font-size: 19px; min-height: 5em; margin: 12px 0; }
 .tk-dots { height: 6px; border-radius: 4px; background: var(--tv-hover); overflow: hidden; margin-bottom: 12px; }
 .tk-dots i { display: block; height: 100%; background: var(--tv-accent); }
 .tk-nav { display: flex; gap: 10px; margin-top: 12px; }

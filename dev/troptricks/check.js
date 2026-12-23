@@ -48,5 +48,22 @@ for (let t = 0; t < 2000; t++) {
     r.found.forEach((c, i) => ok((c.ao === "o") !== (c.bo === "o"), `${name} crossing ${i} (${c.a} x ${c.b}) is ${c.ao}${c.bo}`));
   }
 }
+// weekday: the method as taught on the page, against the calendar, for every date 1900-2099
+for (let t = Date.UTC(1900, 0, 1); t <= Date.UTC(2099, 11, 31); t += 864e5) {
+  const d = new Date(t), y = d.getUTCFullYear(), m = d.getUTCMonth(), yy = y % 100, leap = y % 4 === 0 && y !== 1900;
+  const dooms = ((y < 2000 ? 3 : 2) + yy + Math.floor(yy / 4)) % 7;
+  const anchor = [leap ? 4 : 3, leap ? 29 : 28, 14, 4, 9, 6, 11, 8, 5, 10, 7, 12][m];
+  ok((((dooms + d.getUTCDate() - anchor) % 7) + 7) % 7 === d.getUTCDay(), "weekday " + d.toISOString());
+}
+// pi digits on the page (Machin's formula)
+{
+  const one = 10n ** 45n, atan = (x) => { let s = 0n, p = one / x; for (let k = 1n, g = 1n; p; k += 2n, g = -g) { s += g * (p / k); p /= x * x; } return s; };
+  const pi = String(16n * atan(5n) - 4n * atan(239n)).slice(1, 31);
+  const src = require("fs").readFileSync(__dirname + "/../../TropTricks/memory.js", "utf8");
+  ok(src.includes(`const PI = "${pi}"`), "pi constant");
+  ok([...src.matchAll(/<b>(\d{5}) · (\d{5})<\/b>/g)].map((m) => m[1] + m[2]).join("") === pi, "pi groups");
+}
+// head maths
+for (let n = 5; n < 1000; n += 10) { const a = (n - 5) / 10; ok(+(String(a * (a + 1)) + "25") === n * n, "square " + n); }
 console.log(bad ? bad + " failed" : "all TropTricks maths checks passed");
 process.exit(bad ? 1 : 0);

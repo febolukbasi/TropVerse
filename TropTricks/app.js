@@ -1,6 +1,6 @@
 /* TropTricks: the list, a skill's page, practice mode and progress.
    Skills come from magic.js, cards.js, knots.js and memory.js (window.TRICKS).
-   localStorage "troptricks.v1" = { done: { id: { learned: ms, shown: ms } } }, synced with the account. */
+   localStorage "troptricks.v1" = { done: { id: { learned: ms, shown: ms } }, best: { trainer: score } }, synced with the account. */
 (() => {
   "use strict";
   const TV = window.TropVerse;
@@ -8,6 +8,8 @@
   const KEY = "troptricks.v1", PICK = "troptricks.cat";
   const ALL = window.TRICKS;
   const CATS = ["Magic", "Cards", "Knots", "Memory"].filter((c) => ALL.some((s) => s.cat === c));
+  // a step is plain text, or { t: text, art: () => drawing }
+  ALL.forEach((s) => { s.steps = s.steps.map((x) => (typeof x === "string" ? { t: x } : x)); });
   const byId = (id) => ALL.find((s) => s.id === id);
   const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; };
   // every string written into the page below is built into TropTricks, never typed by anyone
@@ -19,7 +21,7 @@
     const all = done(), one = Object.assign({}, obj(all[id]));
     if (on) one[what] = Date.now(); else delete one[what];
     if (Object.keys(one).length) all[id] = one; else delete all[id];
-    TV.save(KEY, { done: all });
+    TV.save(KEY, Object.assign({}, obj(TV.load(KEY, {})), { done: all }));
     if (JSON.stringify(done()) !== JSON.stringify(all)) return TV.toast("Couldn't save: this browser's storage is full or blocked", 4000);
     if (on) {
       const s = byId(id), shown = what === "shown";
@@ -27,6 +29,12 @@
       if (!firsts.has(what + id)) { firsts.add(what + id); TV.award("troptricks", shown ? 15 : 10, shown ? "Showed someone" : "Learned a skill"); }
     }
   }
+  // memory trainers keep your best score
+  const best = (id, n) => {
+    const all = obj(obj(TV.load(KEY, {})).best), was = +all[id] || 0;
+    if (n !== undefined && n > was) { TV.save(KEY, Object.assign({}, obj(TV.load(KEY, {})), { best: Object.assign({}, all, { [id]: n }) })); return n; }
+    return was;
+  };
   const firsts = new Set(Object.entries(done()).flatMap(([id, d]) => Object.keys(obj(d)).map((w) => w + id))); // no XP for ticking twice
 
   /* ---- home ---- */
@@ -69,7 +77,7 @@
       open = !memory;
       box.innerHTML = `<h3>Practice: step ${i + 1} of ${s.steps.length}</h3><div class="tk-dots" aria-hidden="true"><i style="width:${((i + 1) / s.steps.length) * 100}%"></i></div>`;
       const body = el("div"); body.setAttribute("aria-live", "polite");
-      const text = () => { body.innerHTML = `<p class="tk-step">${step.t}</p>${step.art ? step.art() : ""}`; };
+      const text = () => { body.innerHTML = `<div class="tk-step">${step.t}</div>${step.art ? step.art() : ""}`; };
       if (memory) {
         body.innerHTML = `<p class="tk-step">Do step ${i + 1} from memory, then check yourself.</p>`;
         body.append(btn("Show the step", "", () => { open = true; text(); }));
@@ -106,7 +114,7 @@
     if (s.drill) {
       const box = el("section", "tv-card tv-card--pad tk-drill");
       a.insertBefore(box, $("practice"));
-      s.drill(box, { el, btn });
+      s.drill(box, { el, btn, best });
     }
     practise(s, $("practice"));
     const actions = a.querySelector(".tk-actions");
