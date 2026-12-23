@@ -1905,8 +1905,8 @@
   /* =====================================================================
      TABS + GLOBAL EVENTS
      ===================================================================== */
-  const TABS = ["today", "plan", "food", "flog", "log", "body"];
-  function renderCurrent() { const t = state.tab; if (t === "today") renderToday(); if (t === "plan") renderPlan(); if (t === "food") renderFood(); if (t === "flog") renderFlog(); if (t === "log") renderLog(); if (t === "body") renderBody(); }
+  const TABS = ["today", "plan", "ready", "food", "flog", "log", "body"];
+  function renderCurrent() { const t = state.tab; if (t === "today") renderToday(); if (t === "plan") renderPlan(); if (t === "ready") renderReady(); if (t === "food") renderFood(); if (t === "flog") renderFlog(); if (t === "log") renderLog(); if (t === "body") renderBody(); }
   function tab(t) {
     if (!TABS.includes(t)) t = "today";
     state.tab = t; save();
@@ -1917,6 +1917,34 @@
     renderCurrent();
   }
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-v]"); if (b) { if (b.dataset.v !== state.tab) state.editAsk = false; tab(b.dataset.v); } });
+  /* ---- ready-made plans (plans.js) ---- */
+  const PLANS = window.TG_PLANS || [];
+  const liftsOf = (day) => day[1].split(";").map((x) => { const [name, sets, reps, rest] = x.trim().split("|"); return { name, sets: +sets, reps, rest: +rest }; });
+  let readyGoal = "All";
+  function renderReady() {
+    const goals = ["All", ...new Set(PLANS.map((p) => p.goal))];
+    $("readyGoals").innerHTML = goals.map((g) => `<button type="button" class="tv-chip" data-goal="${g}" aria-pressed="${g === readyGoal}">${g}</button>`).join("");
+    $("readyList").innerHTML = PLANS.filter((p) => readyGoal === "All" || p.goal === readyGoal).map((p) => {
+      const n = p.days ? p.week.filter(Boolean).length : 3;
+      const head = `<summary><b>${esc(p.name)}</b><span class="tv-small"><span>${p.level}</span> · <span>${p.equip}</span> · <span>${n}× a week</span> · <span>about ${p.mins} min</span></span></summary>
+        <p translate="no">${esc(p.about)}</p><p><b>Warm-up:</b> <span translate="no">${esc(p.warm)}</span></p><p><b>How to progress:</b> <span translate="no">${esc(p.progress)}</span></p>`;
+      const body = p.days
+        ? `<h4>Your week</h4><ul>${p.week.map((d, i) => `<li><span>${WEEKDAY[i]}</span>: ${d ? `<span translate="no">${esc(p.days["ABCD".indexOf(d)][0])}</span>` : "<span>Rest</span>"}</li>`).join("")}</ul>` +
+          p.days.map((d, k) => `<h4 translate="no">${esc(d[0])}</h4><ul>${liftsOf(d).map((x) => `<li><button type="button" data-guide="${esc(x.name)}" translate="no">${esc(x.name)}</button> <span translate="no">${x.sets} × ${esc(x.reps)} · ${x.rest} s</span></li>`).join("")}</ul><button type="button" class="tv-btn tv-btn--sm tv-btn--primary" data-ready="${p.id}" data-day="${k}">Log this workout today</button>`).join("")
+        : `<h4>Week by week</h4><ol translate="no">${p.weeks.map((w) => `<li>${esc(w)}</li>`).join("")}</ol>`;
+      return `<details class="tv-card tv-card--pad rp" data-plan="${p.id}">${head}${body}</details>`;
+    }).join("");
+  }
+  $("ready-tab").addEventListener("click", (e) => {
+    const g = e.target.closest("[data-goal]");
+    if (g) { readyGoal = g.dataset.goal; renderReady(); return; }
+    const b = e.target.closest("[data-ready]"); if (!b) return;
+    const d = PLANS.find((p) => p.id === b.dataset.ready).days[+b.dataset.day];
+    date = dayKey(); $("wDate").value = date;
+    liftsOf(d).forEach((x) => addExercise(x.name, { sets: x.sets, target: x.reps, rest: x.rest, quiet: true }));
+    TV.toast(`${d[0]} added to today`);
+    tab("log");
+  });
   function swapExercise(ref, never) {
     const [wd, k] = ref.split("-").map(Number), pl = state.plan, d = pl.days.find((x) => x.wd === wd), x = d && d.exs[k]; if (!x) return;
     const p = P(), notes = readNote(p.note);

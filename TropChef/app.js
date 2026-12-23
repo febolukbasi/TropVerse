@@ -200,6 +200,48 @@
     if (r && confirm(`Delete “${r.name}”?`)) { state.recipes = state.recipes.filter((x) => x !== r); save(); renderRecipes(); }
   });
 
+  /* ---- recipe library (recipes.js) ---- */
+  const DIET = { vegan: "Vegan", veg: "Vegetarian", fish: "Fish and seafood", meat: "Meat" };
+  const LIB = String(window.TC_RECIPES || "").split(/^@/m).slice(1).map((block) => {
+    const [head, ing, ...steps] = block.trim().split("\n");
+    const [name, cuisine, diet, cost, mins, servings, allergens] = head.split("|");
+    return { name, cuisine, diet, cost: +cost, mins: +mins, servings: +servings, allergens: (allergens || "").split(",").filter(Boolean), ing: ing.split(";").map((x) => x.trim()), steps };
+  });
+  const PAGE = 24;
+  let libShown = PAGE, libLoaded = "";
+  $("libCuisine").innerHTML = `<option value="">Any cuisine</option>` + [...new Set(LIB.map((r) => r.cuisine))].sort().map((c) => `<option>${esc(c)}</option>`).join("");
+  function libMatches() {
+    const q = $("libQ").value.trim().toLowerCase(), c = $("libCuisine").value, d = $("libDiet").value, t = +$("libTime").value, cost = +$("libCost").value;
+    return LIB.map((r, i) => [r, i]).filter(([r]) => (!c || r.cuisine === c) && (!d || r.diet === d || (d === "veg" && r.diet === "vegan")) && (!t || r.mins <= t) && (!cost || r.cost <= cost) && (!q || `${r.name} ${r.cuisine} ${r.ing.join(" ")}`.toLowerCase().includes(q)));
+  }
+  function renderLib() {
+    const list = libMatches();
+    $("libCount").textContent = `${list.length} recipes`;
+    $("lib").innerHTML = list.slice(0, libShown).map(([r, i]) => `<details class="tv-card" data-i="${i}">
+      <summary><b translate="no">${esc(r.name)}</b><span class="tv-small"><span translate="no">${esc(r.cuisine)}</span> · <span>${DIET[r.diet]}</span> · <span>${r.mins} min</span> · <span translate="no">${"€".repeat(r.cost)}</span> · <span>Serves ${r.servings}</span></span></summary>
+      <p class="tv-small" style="margin:10px 0 0">${r.allergens.length ? `<span>Contains:</span> <span translate="no">${r.allergens.join(", ")}</span>` : "No common allergens in the ingredients as listed."}</p>
+      <ul translate="no">${r.ing.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      <ol translate="no">${r.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>
+      <div class="tv-row"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" data-act="scale">Scale this recipe</button><button class="tv-btn tv-btn--sm" type="button" data-act="shop">Add to shopping list</button></div></details>`).join("") || `<p class="tv-small">No recipes match. Try fewer filters.</p>`;
+    $("libMore").hidden = list.length <= libShown;
+  }
+  ["libQ", "libCuisine", "libDiet", "libTime", "libCost"].forEach((id) => $(id).addEventListener("input", () => { libShown = PAGE; renderLib(); }));
+  $("libMore").addEventListener("click", () => { libShown += PAGE; renderLib(); });
+  $("lib").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-act]"); if (!b) return;
+    const r = LIB[b.closest("[data-i]").dataset.i];
+    if (b.dataset.act === "shop") {
+      r.ing.forEach((t) => state.shop.push({ id: uid(), text: t, done: false }));
+      save(); renderShop();
+      return TV.toast(`${r.ing.length} items added to your shopping list`);
+    }
+    const typed = $("rText").value.trim();
+    if (typed && typed !== libLoaded && !state.recipes.some((x) => x.text.trim() === typed) && !confirm("Replace the ingredients you have in the scaler? They are not saved.")) return;
+    libLoaded = r.ing.join("\n");
+    $("rName").value = r.name; $("rText").value = libLoaded; $("from").value = r.servings; $("to").value = r.servings;
+    renderScale(); showTab("scale"); window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
   /* ---- convert ---- */
   const CONV = ["tsp", "tbsp", "cup", "fl oz", "ml", "l", "g", "kg", "oz", "lb"];
   $("cFrom").innerHTML = CONV.map((u) => `<option ${u === "cup" ? "selected" : ""}>${u}</option>`).join("");
@@ -279,8 +321,8 @@
 
   $("rText").value = state.text; $("rName").value = state.name;
   $("from").value = state.from; $("to").value = state.to; $("metric").checked = state.metric;
-  renderScale(); renderRecipes(); renderConvert(); renderShop();
-  if (["scale", "convert", "shop"].includes(location.hash.slice(1))) showTab(location.hash.slice(1));
+  renderScale(); renderRecipes(); renderConvert(); renderShop(); renderLib();
+  if (["scale", "ideas", "convert", "shop"].includes(location.hash.slice(1))) showTab(location.hash.slice(1));
   // a recipe sent from the Claude chat
   TV.receive("tropchef", (m) => {
     const x = m.data; if (m.kind !== "recipe" || !x || !x.text) return false;

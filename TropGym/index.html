@@ -29,6 +29,14 @@
     @media (max-width: 960px) { .wrap { grid-template-columns: 1fr; } }
     .grid2 { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); align-items: start; }
     .q { display: grid; gap: 16px; }
+    .rp { min-width: 0; overflow-wrap: anywhere; }
+    .rp summary { cursor: pointer; }
+    .rp summary b { font-size: 16px; }
+    .rp summary > span { display: block; margin-top: 4px; }
+    .rp p { font-size: 14px; line-height: 1.5; margin: 10px 0 0; }
+    .rp h4 { margin: 14px 0 4px; font-size: 14.5px; }
+    .rp ul, .rp ol { margin: 0 0 8px; padding-left: 20px; font-size: 14px; line-height: 1.7; }
+    .rp li button { border: 0; background: none; padding: 0; font: inherit; color: var(--tv-accent); cursor: pointer; text-align: left; }
     .qs { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
     .qh { font-size: 13px; font-weight: 700; color: var(--tv-text-2); text-transform: uppercase; letter-spacing: .05em; margin: 0; }
     .qh small { text-transform: none; font-weight: 500; letter-spacing: 0; }
@@ -190,7 +198,7 @@
   </header>
 
   <main class="tv-container tv-tool-main">
-    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="today">📅 Today</button><button type="button" data-v="plan">🏋️ Program</button><button type="button" data-v="food">🍽️ Meal plan</button><button type="button" data-v="flog">🥗 Food log</button><button type="button" data-v="log">📒 Workouts</button><button type="button" data-v="body">📈 Body &amp; goal</button></div>
+    <div class="tv-segmented tabs" id="tabs"><button type="button" data-v="today">📅 Today</button><button type="button" data-v="plan">🏋️ Program</button><button type="button" data-v="ready">📋 Ready plans</button><button type="button" data-v="food">🍽️ Meal plan</button><button type="button" data-v="flog">🥗 Food log</button><button type="button" data-v="log">📒 Workouts</button><button type="button" data-v="body">📈 Body &amp; goal</button></div>
     <p class="tv-inenglish">Longer texts on this page are still in English.</p>
     <section id="ask" class="tv-card tv-card--pad q">
       <div class="tv-card__head" style="margin:0"><h2>About you</h2><div class="tv-segmented" id="units"><button type="button" data-v="metric">kg · cm</button><button type="button" data-v="imperial">lb · ft</button></div></div>
@@ -278,6 +286,11 @@
     </section>
     <div id="today-tab" style="margin-top:16px"></div>
     <div id="plan-tab" style="margin-top:16px" hidden></div>
+    <div id="ready-tab" style="margin-top:16px" hidden>
+      <p class="tip" style="margin:0 0 10px">Pick a plan and follow it as written. It doesn't change your own program. See a doctor first if you have a health condition, are pregnant or have pain.</p>
+      <div class="chips" id="readyGoals"></div>
+      <div class="grid2" id="readyList" style="margin-top:12px"></div>
+    </div>
     <div id="food-tab" style="margin-top:16px" hidden></div>
     <div id="flog-tab" style="margin-top:16px" hidden></div>
     <div id="body-tab" style="margin-top:16px" hidden></div>
@@ -312,6 +325,7 @@
     </div>
   </main>
 
+  <script src="plans.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

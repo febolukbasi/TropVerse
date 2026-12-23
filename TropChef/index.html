@@ -37,6 +37,13 @@
     .ovens { width: 100%; border-collapse: collapse; font-size: 14px; }
     .ovens td, .ovens th { padding: 7px 8px; border-bottom: 1px solid var(--tv-line); text-align: left; }
     .ovens th { color: var(--tv-text-3); font-weight: 500; font-size: 12px; }
+    .lib-filters { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); }
+    .lib { display: grid; gap: 12px; margin-top: 14px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); align-items: start; }
+    .lib details { padding: 14px 16px; min-width: 0; overflow-wrap: anywhere; }
+    .lib summary { cursor: pointer; }
+    .lib summary b { font-size: 16px; }
+    .lib summary > span { display: block; margin-top: 4px; }
+    .lib ul, .lib ol { padding-left: 20px; margin: 10px 0; font-size: 14.5px; line-height: 1.5; }
     .shop .tv-item.is-done .tv-item__title { text-decoration: line-through; color: var(--tv-text-3); }
     .shop input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--tv-accent); }
   </style>
@@ -54,6 +61,7 @@
   <main class="tv-container tv-tool-main">
     <nav class="tv-tabs" role="tablist" id="tabs">
       <button role="tab" data-tab="scale" aria-selected="true">Scale a recipe</button>
+      <button role="tab" data-tab="ideas" aria-selected="false">Recipe ideas</button>
       <button role="tab" data-tab="convert" aria-selected="false">Convert</button>
       <button role="tab" data-tab="shop" aria-selected="false">Shopping list <span id="shopCount"></span></button>
     </nav>
@@ -85,6 +93,22 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <!-- Recipe library -->
+    <section class="panel" data-panel="ideas" hidden>
+      <div class="tv-card tv-card--pad tv-stack">
+        <div class="lib-filters">
+          <input class="tv-input" type="search" id="libQ" placeholder="Search by name or ingredient" aria-label="Search recipes">
+          <select class="tv-select" id="libCuisine" aria-label="Cuisine"></select>
+          <select class="tv-select" id="libDiet" aria-label="Diet"><option value="">Any diet</option><option value="vegan">Vegan</option><option value="veg">Vegetarian</option><option value="fish">Fish and seafood</option><option value="meat">Meat</option></select>
+          <select class="tv-select" id="libTime" aria-label="Time"><option value="0">Any time</option><option value="20">20 minutes or less</option><option value="40">40 minutes or less</option></select>
+          <select class="tv-select" id="libCost" aria-label="Cost"><option value="0">Any cost</option><option value="1">Low cost only</option></select>
+        </div>
+        <p class="tv-small" style="margin:0"><span id="libCount"></span> · <span>Allergens depend on the brand, so check the packet labels.</span></p>
+      </div>
+      <div class="lib" id="lib"></div>
+      <div style="margin-top:14px"><button class="tv-btn" type="button" id="libMore">Show more</button></div>
     </section>
 
     <!-- Convert -->
@@ -124,6 +148,7 @@
     </section>
   </main>
 
+  <script src="recipes.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

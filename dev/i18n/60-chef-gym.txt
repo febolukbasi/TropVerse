@@ -1,0 +1,345 @@
+# TropChef recipe ideas and TropGym ready plans
+
+Recipe ideas
+Receptideeën
+Tarif fikirleri
+Rezeptideen
+Ideas de recetas
+菜谱灵感
+Идеи рецептов
+
+Search by name or ingredient
+Zoek op naam of ingrediënt
+Ada veya malzemeye göre ara
+Nach Name oder Zutat suchen
+Busca por nombre o ingrediente
+按名称或食材搜索
+Поиск по названию или продукту
+
+Search recipes
+Recepten zoeken
+Tarif ara
+Rezepte suchen
+Buscar recetas
+搜索菜谱
+Поиск рецептов
+
+Cuisine
+Keuken
+Mutfak
+Küche
+Cocina
+菜系
+Кухня
+
+Any cuisine
+Elke keuken
+Tüm mutfaklar
+Jede Küche
+Cualquier cocina
+不限菜系
+Любая кухня
+
+Any diet
+Elk dieet
+Tüm beslenme türleri
+Jede Ernährung
+Cualquier dieta
+不限饮食
+Любая диета
+
+Any time
+Elke tijd
+Her süre
+Jede Dauer
+Cualquier tiempo
+不限时间
+Любое время
+
+20 minutes or less
+20 minuten of minder
+20 dakika veya daha az
+Höchstens 20 Minuten
+20 minutos o menos
+20 分钟以内
+Не больше 20 минут
+
+40 minutes or less
+40 minuten of minder
+40 dakika veya daha az
+Höchstens 40 Minuten
+40 minutos o menos
+40 分钟以内
+Не больше 40 минут
+
+Cost
+Kosten
+Maliyet
+Kosten
+Coste
+花费
+Стоимость
+
+Any cost
+Elke prijs
+Her fiyat
+Jeder Preis
+Cualquier precio
+不限花费
+Любая цена
+
+Low cost only
+Alleen goedkoop
+Yalnızca ucuz
+Nur günstig
+Solo económicas
+只看省钱的
+Только недорогие
+
+{n} recipes
+{n} recept|{n} recepten
+{n} tarif
+{n} Rezept|{n} Rezepte
+{n} receta|{n} recetas
+{n} 道菜谱
+{n} рецепт|{n} рецепта|{n} рецептов
+
+Allergens depend on the brand, so check the packet labels.
+Allergenen verschillen per merk, dus check het etiket.
+Alerjenler markaya göre değişir, etiketi kontrol et.
+Allergene hängen von der Marke ab, prüfe also die Packung.
+Los alérgenos dependen de la marca: revisa la etiqueta.
+过敏原因品牌而异，请查看包装标签。
+Аллергены зависят от производителя, проверяй этикетку.
+
+Show more
+Meer tonen
+Daha fazla göster
+Mehr anzeigen
+Ver más
+显示更多
+Показать ещё
+
+Serves {n}
+Voor {n}
+{n} kişilik
+Für {n}
+Para {n}
+{n} 人份
+Порций: {n}
+
+Contains:
+Bevat:
+İçerir:
+Enthält:
+Contiene:
+含有：
+Содержит:
+
+No common allergens in the ingredients as listed.
+Geen veelvoorkomende allergenen in de genoemde ingrediënten.
+Listelenen malzemelerde yaygın alerjen yok.
+Keine häufigen Allergene in den aufgeführten Zutaten.
+Sin alérgenos comunes en los ingredientes indicados.
+所列食材不含常见过敏原。
+В перечисленных продуктах нет распространённых аллергенов.
+
+Scale this recipe
+Recept omrekenen
+Bu tarifi ölçekle
+Rezept umrechnen
+Ajustar esta receta
+调整这道菜的份量
+Пересчитать рецепт
+
+No recipes match. Try fewer filters.
+Geen recepten gevonden. Gebruik minder filters.
+Eşleşen tarif yok. Daha az filtre dene.
+Keine passenden Rezepte. Nimm weniger Filter.
+Ninguna receta coincide. Prueba con menos filtros.
+没有匹配的菜谱，试试减少筛选条件。
+Ничего не найдено. Убери часть фильтров.
+
+Replace the ingredients you have in the scaler? They are not saved.
+De ingrediënten in de omrekenaar vervangen? Ze zijn niet opgeslagen.
+Ölçekleyicideki malzemeler değiştirilsin mi? Kaydedilmediler.
+Zutaten im Umrechner ersetzen? Sie sind nicht gespeichert.
+¿Reemplazar los ingredientes del ajustador? No están guardados.
+要替换换算器里的食材吗？它们还没有保存。
+Заменить продукты в калькуляторе? Они не сохранены.
+
+📋 Ready plans
+📋 Kant-en-klare schema's
+📋 Hazır programlar
+📋 Fertige Pläne
+📋 Planes listos
+📋 现成计划
+📋 Готовые планы
+
+Pick a plan and follow it as written. It doesn't change your own program. See a doctor first if you have a health condition, are pregnant or have pain.
+Kies een schema en volg het zoals het er staat. Je eigen programma verandert niet. Ga eerst naar een arts als je een aandoening of pijn hebt of zwanger bent.
+Bir program seç ve yazıldığı gibi uygula. Kendi programın değişmez. Sağlık sorunun, ağrın varsa veya hamileysen önce doktora danış.
+Wähle einen Plan und folge ihm. Dein eigenes Programm bleibt unverändert. Geh vorher zum Arzt, wenn du eine Erkrankung oder Schmerzen hast oder schwanger bist.
+Elige un plan y síguelo tal cual. No cambia tu propio programa. Consulta antes a un médico si tienes un problema de salud, dolor o estás embarazada.
+选一个计划照着练即可，它不会改动你自己的计划。如果你有健康问题、身体疼痛或怀孕，请先咨询医生。
+Выбери план и занимайся по нему. Твоя программа не изменится. Если есть заболевание, боль или беременность, сначала обратись к врачу.
+
+Beginner
+Beginner
+Başlangıç
+Anfänger
+Principiante
+初级
+Новичок
+
+Strength
+Kracht
+Güç
+Kraft
+Fuerza
+力量
+Сила
+
+Muscle
+Spieren
+Kas
+Muskeln
+Músculo
+增肌
+Мышцы
+
+Skill
+Vaardigheid
+Beceri
+Technik
+Habilidad
+技巧
+Навык
+
+Short on time
+Weinig tijd
+Zaman az
+Wenig Zeit
+Poco tiempo
+时间紧
+Мало времени
+
+Add-on
+Extra
+Ek
+Zusatz
+Extra
+附加
+Дополнение
+
+Running
+Hardlopen
+Koşu
+Laufen
+Correr
+跑步
+Бег
+
+No equipment
+Zonder materiaal
+Ekipmansız
+Ohne Geräte
+Sin equipamiento
+无器械
+Без оборудования
+
+Dumbbells and a bench
+Dumbbells en een bankje
+Dambıl ve sehpa
+Kurzhanteln und Bank
+Mancuernas y banco
+哑铃和训练凳
+Гантели и скамья
+
+Resistance bands
+Weerstandsbanden
+Direnç bantları
+Widerstandsbänder
+Bandas elásticas
+弹力带
+Эспандеры
+
+Barbell and rack
+Halterstang en rek
+Halter ve rack
+Langhantel und Rack
+Barra y rack
+杠铃和深蹲架
+Штанга и стойка
+
+Pull-up bar
+Optrekstang
+Barfiks barı
+Klimmzugstange
+Barra de dominadas
+引体向上杆
+Турник
+
+Running shoes
+Hardloopschoenen
+Koşu ayakkabısı
+Laufschuhe
+Zapatillas de correr
+跑鞋
+Кроссовки
+
+{n}× a week
+{n}× per week
+haftada {n} kez
+{n}× pro Woche
+{n}× por semana
+每周 {n} 次
+{n} раз в неделю
+
+about {n} min
+ongeveer {n} min
+yaklaşık {n} dk
+etwa {n} Min.
+unos {n} min
+约 {n} 分钟
+около {n} мин
+
+Warm-up:
+Warming-up:
+Isınma:
+Aufwärmen:
+Calentamiento:
+热身：
+Разминка:
+
+How to progress:
+Zo bouw je op:
+Nasıl ilerlersin:
+So steigerst du dich:
+Cómo progresar:
+如何进阶：
+Как прогрессировать:
+
+Your week
+Jouw week
+Haftan
+Deine Woche
+Tu semana
+每周安排
+Твоя неделя
+
+Week by week
+Week voor week
+Hafta hafta
+Woche für Woche
+Semana a semana
+逐周安排
+По неделям
+
+Log this workout today
+Deze training vandaag loggen
+Bu antrenmanı bugüne kaydet
+Dieses Training heute erfassen
+Registrar este entreno hoy
+记录到今天的训练
+Записать тренировку на сегодня
