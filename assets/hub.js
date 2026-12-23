@@ -336,7 +336,7 @@
       const out = total(m.filter((t) => t.kind !== "in")), inc = total(m.filter((t) => t.kind === "in"));
       const pool = inc || Object.values(bud.limits || {}).reduce((a, v) => a + (+v || 0), 0);
       const fmt = (v) => { try { return new Intl.NumberFormat(undefined, { style: "currency", currency: bud.currency || "EUR", maximumFractionDigits: 0 }).format(v); } catch (e) { return Math.round(v); } };
-      tile("tropbudget", out ? `${fmt(out)} spent` : "Nothing spent yet", pool ? `${fmt(pool - out)} left of ${fmt(pool)} this month` : "this month");
+      tile("tropbudget", out ? `${fmt(out)} spent` : "Nothing spent yet", pool ? `${fmt(pool - out)} left of ${fmt(pool)}` : "this month");
     }
     // Mandarin course
     const zh = J("tropmandarin.v1");

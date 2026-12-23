@@ -45,3 +45,11 @@ Noch nichts ausgegeben
 Aún sin gastos
 还没有支出
 Трат пока нет
+
+{x1} left of {x2}
+{x1} over van {x2}
+{x2} içinden {x1} kaldı
+noch {x1} von {x2}
+quedan {x1} de {x2}
+还剩 {x1}，共 {x2}
+осталось {x1} из {x2}
