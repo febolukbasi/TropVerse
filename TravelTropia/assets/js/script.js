@@ -809,7 +809,7 @@ function needsData(t){
 }
 function needsHTML(t,preview){const G=needsData(t);const ck=t.needs||{};const all=G.flatMap(g=>g.items);const done=all.filter(x=>ck[x.id]).length;
   return `<div class="spread" style="margin:-6px 0 14px"><div><h3 style="margin:0">Everything you need for this trip</h3><div class="muted">From your passports, dates, stops and activities.${t.start?"":" Add a start date to get exact “do by” dates."}</div></div>${preview?"":`<span class="pill ${done===all.length?"g":"b"}">${done}/${all.length} done</span>`}</div>
-  <div class="grid g2 needs" style="align-items:start">${G.map(g=>`<div class="card pad"><h3>${g.em} ${g.title}</h3>${g.items.map(x=>`<label class="need ${ck[x.id]?"done":""} ${x.warn?"warn":""}">${preview?`<span class="need-dot" aria-hidden="true"></span>`:`<input type="checkbox" data-need="${esc(x.id)}" ${ck[x.id]?"checked":""}>`}<span><b>${esc(x.text)}</b>${x.date?` <span class="pill ${x.date<today()?"a":"y"}">do by ${fmtD(x.date,{day:"numeric",month:"short"})}</span>`:""}${x.sub?`<span class="muted">${esc(x.sub)}</span>`:""}${x.link?`<a href="${x.link}" target="_blank" rel="noopener">Official site ↗</a>`:""}</span></label>`).join("")}</div>`).join("")}</div>
+  <div class="grid g2 needs" style="align-items:start">${G.map(g=>`<div class="card pad"><h3>${g.em} ${g.title}</h3>${g.items.map(x=>`<label class="need ${ck[x.id]?"done":""} ${x.warn?"warn":""}">${preview?`<span class="need-dot" aria-hidden="true"></span>`:`<input type="checkbox" data-need="${esc(x.id)}" ${ck[x.id]?"checked":""}>`}<span><b translate="no">${esc(x.text)}</b>${x.date?` <span class="pill ${x.date<today()?"a":"y"}">do by ${fmtD(x.date,{day:"numeric",month:"short"})}</span>`:""}${x.sub?`<span class="muted">${esc(x.sub)}</span>`:""}${x.link?`<a href="${x.link}" target="_blank" rel="noopener">Official site ↗</a>`:""}</span></label>`).join("")}</div>`).join("")}</div>
   <div class="muted" style="margin-top:12px">ℹ️ Indicative info, checked December 2026 – entry rules and prices change. Confirm visas on official sites before you book. The <b>Image / PDF</b> button turns this whole trip – days, budget and checklist – into one guide.</div>`;}
 
 /* ---------- Trips list ---------- */
@@ -819,7 +819,7 @@ function tripCard(t){
    ${st==="completed"?'<span class="stamp">VISITED</span>':""}
    <button class="fav ${t.fav?"on":""}" data-a="fav" data-id="${t.id}" title="Favourite">${ic("star","sm")}</button>
    <div class="body"><div class="spread"><span class="flags">${t.countries.map(flag).join("")}</span>${STATUS_PILL[st]}</div>
-   <h3>${esc(t.title)}</h3>
+   <h3 translate="no">${esc(t.title)}</h3>
    <div class="muted">${t.start?fmtD(t.start,{day:"numeric",month:"short"})+" – "+fmtD(tripEnd(t)):"No dates yet"} · ${dn(t.days.length)}${isCloud()&&t.owner&&t.owner!==CL.uid?` · shared by ${esc((CL.profiles[t.owner]||{}).name||"a friend")}`:""}</div>
    <div class="spread"><div class="row" style="gap:3px">${t.group.slice(0,5).map(p=>avatar(p,24)).join("")}${t.group.length>5?`<span class="muted">+${t.group.length-5}</span>`:""}</div><span class="muted">${stl?stl.emoji+" "+stl.name:"✍️ Custom"}</span></div></div></div>`;
 }
@@ -923,7 +923,7 @@ function tripBody(t,preview){
   const tabs=[["itin","list","Itinerary"]].concat(preview?[]:[["mode","sparkles","Trip mode"]]).concat([["map","map","Map & route"],["book","bed","Flights & stays"],["budget","wallet","Budget"],["needs","check","What you need"],["docs","shield","Visa & safety"],["pack","lug","Packing"],["dares","target","Challenges"],["notes","note","Notes"]]).concat(isCloud()&&!preview?[["chat","coffee","Chat"]]:[]);
   const tab=S.tab;
   const head=`<div class="thead">${scene(t.style||"custom",190)}<div class="over">
-    ${ed?`<input class="inp" data-f="title" value="${esc(t.title)}">`:`<h1>${esc(t.title)}</h1>`}
+    ${ed?`<input class="inp" data-f="title" value="${esc(t.title)}">`:`<h1 translate="no">${esc(t.title)}</h1>`}
     <div class="meta"><span>${t.countries.map(flag).join(" ")||"🌍"} ${t.countries.map(cname).join(", ")||"Add a country"}</span><span>${ic("calendar","sm")} ${t.start?fmtD(t.start,{day:"numeric",month:"short"})+" – "+fmtD(tripEnd(t)):"Flexible dates"}</span><span>${ic("clock","sm")} ${dn(t.days.length)}</span><span class="avs">${t.group.map(p=>avatar(p,22)).join("")} ${n}</span>${st?`<span>${st.emoji} ${st.name}</span>`:`<span>✍️ Custom</span>`}<button class="mbtn" data-a="pp" data-v="${DB.settings.pp?0:1}" title="Toggle total / per person">${ic("wallet","sm")} ≈ ${priceLabel(b.total,n,true)}${n>1?" ⇄":""}</button></div></div></div>`;
   let body="";
   if(tab==="itin"){
@@ -1081,10 +1081,10 @@ function meetCard(x){
   const T=MEET_TYPES[x.type]||MEET_TYPES.other;const att=x.attendees||[];const joined=att.some(a=>a.id===MEET.myId);const host=x.hostId===MEET.myId;const full=x.max&&att.length>=x.max;
   return `<div class="card meet">${`<div class="mban t-${x.type||"other"}"><span>${T[0]}</span></div>`}<div class="body">
     <div class="spread"><span class="pill">${T[0]} ${T[1]}</span>${x.match?`<span class="pill g">✨ You're there that day!</span>`:""}</div>
-    <h3>${esc(x.title)}</h3>
+    <h3 translate="no">${esc(x.title)}</h3>
     <div class="muted">📍 ${flag(x.cc)} ${esc(x.city)} · ${esc(x.place||"")}</div>
     <div class="muted">🗓️ ${fmtD(x.date,{weekday:"short",day:"numeric",month:"short"})}${x.time?" · "+esc(x.time):""}</div>
-    ${x.desc?`<p class="sub" style="margin:4px 0">${esc(x.desc)}</p>`:""}
+    ${x.desc?`<p translate="no" class="sub" style="margin:4px 0">${esc(x.desc)}</p>`:""}
     <div class="spread"><span class="muted">Hosted by <b>${esc(x.hostName||"a traveller")}</b>${host?" (you)":""}</span><span class="muted">${att.length}${x.max?"/"+x.max:""} going</span></div>
     ${att.length?`<div class="muted">👋 ${att.slice(0,6).map(a=>esc(a.name)).join(", ")}${att.length>6?"…":""}</div>`:""}
     ${joined&&x.contact?`<div class="muted">💬 Contact: <b>${esc(x.contact)}</b></div>`:""}
@@ -1767,7 +1767,7 @@ function adjModal(){
   const t=adjTrip();const A=S.adj;const total=A.stops.reduce((s,x)=>s+x.n,0);
   const opts=[...new Set([...t.countries,...A.stops.map(s=>s.cc)].filter(Boolean))].flatMap(cc=>citiesOf(cc).map(c=>c.name)).filter(n=>!A.stops.some(s=>s.name===n));
   modal(`<div class="mh"><h2>Change days & stops</h2>${X}</div><p class="sub" style="margin-top:-8px">Add or remove days per place – new days are filled with fresh activities automatically.</p>
-  <div class="adj">${A.stops.map((x,i)=>`<div class="adj-row"><span class="nb">${i+1}</span><span style="font-size:20px">${flag(x.cc)}</span><div style="flex:1;min-width:120px"><b>${esc(x.name)}</b><div class="muted">${x.seg<0?"new stop":x.n>segmentsOf(t)[x.seg].days.length?`+${x.n-segmentsOf(t)[x.seg].days.length} new day(s)`:x.n<segmentsOf(t)[x.seg].days.length?`−${segmentsOf(t)[x.seg].days.length-x.n} day(s)`:"unchanged"}</div></div>
+  <div class="adj">${A.stops.map((x,i)=>`<div class="adj-row"><span class="nb">${i+1}</span><span style="font-size:20px">${flag(x.cc)}</span><div style="flex:1;min-width:120px"><b translate="no">${esc(x.name)}</b><div class="muted">${x.seg<0?"new stop":x.n>segmentsOf(t)[x.seg].days.length?`+${x.n-segmentsOf(t)[x.seg].days.length} new day(s)`:x.n<segmentsOf(t)[x.seg].days.length?`−${segmentsOf(t)[x.seg].days.length-x.n} day(s)`:"unchanged"}</div></div>
     <div class="stepper"><button data-a="adj-n" data-i="${i}" data-d="-1">−</button><span>${x.n}</span><button data-a="adj-n" data-i="${i}" data-d="1">+</button></div><span class="muted" style="width:44px">${x.n===1?"day":"days"}</span>
     <button class="btn icon ghost" data-a="adj-mv" data-i="${i}" data-d="-1" title="Earlier">${ic("up","sm")}</button><button class="btn icon ghost" data-a="adj-mv" data-i="${i}" data-d="1" title="Later">${ic("down","sm")}</button><button class="btn icon ghost danger" data-a="adj-rm" data-i="${i}" title="Remove" ${A.stops.length<2?"disabled":""}>${ic("trash","sm")}</button></div>`).join("")}</div>
   <div class="row" style="margin-top:12px"><input class="inp" id="adjnew" list="adjcities" placeholder="+ Add a stop (any city)" style="flex:1;min-width:200px"><datalist id="adjcities">${opts.concat(Object.keys(CITY_DATA).flatMap(cc=>CITY_DATA[cc].map(r=>r[0])).filter(n=>!opts.includes(n))).map(n=>`<option value="${esc(n)}">`).join("")}</datalist><button class="btn" data-a="adj-add">${ic("plus","sm")} Add stop</button></div>
@@ -2256,7 +2256,7 @@ function chatHTML(t){
 }
 function chatList(){
   if(!CL.msgs.length)return `<div class="muted" style="text-align:center;padding:30px">No messages yet – say hi 👋</div>`;
-  return CL.msgs.map(m=>{const mine=m.uid===CL.uid;return `<div class="msg ${mine?"me":""}">${mine?"":personAv(m.uid,28)}<div><div class="bubble">${esc(m.text)}</div><div class="muted" style="font-size:11px">${mine?"":esc(m.name)+" · "}${new Date(m.at).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</div></div></div>`;}).join("");
+  return CL.msgs.map(m=>{const mine=m.uid===CL.uid;return `<div class="msg ${mine?"me":""}">${mine?"":personAv(m.uid,28)}<div><div translate="no" class="bubble">${esc(m.text)}</div><div class="muted" style="font-size:11px">${mine?"":esc(m.name)+" · "}${new Date(m.at).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</div></div></div>`;}).join("");
 }
 function boardHTML(){
   if(!isCloud())return "";

@@ -1,0 +1,2951 @@
+Loading TravelTropia…
+TravelTropia laden…
+TravelTropia yükleniyor…
+TravelTropia lädt…
+Cargando TravelTropia…
+正在加载 TravelTropia…
+Загружаем TravelTropia…
+
+Search places and pages
+Zoek plekken en pagina's
+Yer ve sayfa ara
+Orte und Seiten suchen
+Buscar lugares y páginas
+搜索地点和页面
+Поиск мест и страниц
+
+Plan a trip
+Reis plannen
+Gezi planla
+Reise planen
+Planear viaje
+规划行程
+Новая поездка
+
+My trips
+Mijn reizen
+Gezilerim
+Meine Reisen
+Mis viajes
+我的行程
+Мои поездки
+
+Explore
+Verkennen
+Keşfet
+Erkunden
+Explorar
+探索
+Обзор
+
+Meet-ups
+Meet-ups
+Buluşmalar
+Treffen
+Quedadas
+聚会
+Встречи
+
+Passport
+Paspoort
+Pasaport
+Reisepass
+Pasaporte
+护照
+Паспорт
+
+Build my own
+Zelf samenstellen
+Kendim kurayım
+Selbst bauen
+Crear el mío
+自己安排
+Собрать самому
+
+Traveler
+Reiziger
+Gezgin
+Reisende
+Viajero
+旅行者
+Путешественник
+
+🏡 Lv {n} · Homebody
+🏡 Niv. {n} · Huismus
+🏡 Sv. {n} · Evcimen
+🏡 Lv. {n} · Stubenhocker
+🏡 Niv. {n} · Casero
+🏡 {n} 级 · 宅家党
+🏡 Ур. {n} · Домосед
+
+countries · {n}% 🌍
+landen · {n}% 🌍
+ülke · %{n} 🌍
+Länder · {n} % 🌍
+países · {n}% 🌍
+个国家 · {n}% 🌍
+стран · {n}% 🌍
+
+Light mode
+Lichte modus
+Açık tema
+Heller Modus
+Modo claro
+浅色模式
+Светлая тема
+
+Good morning, {x}
+Goedemorgen, {x}
+Günaydın, {x}
+Guten Morgen, {x}
+Buenos días, {x}
+早上好，{x}
+Доброе утро, {x}
+
+Good afternoon, {x}
+Goedemiddag, {x}
+İyi günler, {x}
+Guten Tag, {x}
+Buenas tardes, {x}
+下午好，{x}
+Добрый день, {x}
+
+Good evening, {x}
+Goedenavond, {x}
+İyi akşamlar, {x}
+Guten Abend, {x}
+Buenas noches, {x}
+晚上好，{x}
+Добрый вечер, {x}
+
+Plan trips you'll actually take.
+Plan reizen die je echt maakt.
+Gerçekten çıkacağın geziler planla.
+Plane Reisen, die du wirklich machst.
+Planea viajes que sí harás.
+规划真正会成行的旅行。
+Планируй поездки, которые состоятся.
+
+Pick a country or a few cities. TravelTropia drafts the days, the route and the budget – you change whatever you like.
+Kies een land of paar steden. TravelTropia maakt dagen, route en budget – jij past aan wat je wilt.
+Ülke veya birkaç şehir seç. TravelTropia günleri, rotayı ve bütçeyi hazırlar; sen dilediğini değiştir.
+Land oder ein paar Städte wählen. TravelTropia entwirft Tage, Route und Budget – du änderst, was du willst.
+Elige un país o ciudades. TravelTropia propone días, ruta y presupuesto; tú cambias lo que quieras.
+选一个国家或几座城市，TravelTropia 生成日程、路线和预算，随你修改。
+Выбери страну или города. TravelTropia набросает дни, маршрут и бюджет — меняй что угодно.
+
+Start from scratch
+Zelf beginnen
+Sıfırdan başla
+Von null anfangen
+Empezar de cero
+从零开始
+С нуля
+
+Random destination
+Willekeurige bestemming
+Rastgele rota
+Zufallsziel
+Destino al azar
+随机目的地
+Случайное место
+
+Spin the globe
+Draai de wereldbol
+Küreyi çevir
+Globus drehen
+Gira el globo
+转动地球
+Крутить глобус
+
+Countries visited ›
+Bezochte landen ›
+Gezilen ülkeler ›
+Besuchte Länder ›
+Países visitados ›
+去过的国家 ›
+Посещённые страны ›
+
+Want to visit ›
+Nog te bezoeken ›
+Gitmek istenenler ›
+Wunschziele ›
+Quiero visitar ›
+想去 ›
+Хочу посетить ›
+
+Want to visit
+Nog te bezoeken
+Gitmek istiyorum
+Wunschziel
+Quiero ir
+想去
+Хочу посетить
+
+Saved itineraries ›
+Bewaarde reisplannen ›
+Kayıtlı rotalar ›
+Gespeicherte Pläne ›
+Itinerarios guardados ›
+已存行程 ›
+Сохранённые маршруты ›
+
+Next adventure
+Volgend avontuur
+Sıradaki macera
+Nächstes Abenteuer
+Próxima aventura
+下一次冒险
+Следующее приключение
+
+No dated trips yet. Give a trip a start date and a countdown appears here.
+Nog geen reizen met datum. Geef een reis een startdatum voor een aftelklok.
+Tarihli gezi yok. Bir geziye başlangıç tarihi ver, geri sayım burada görünür.
+Noch keine Reise mit Datum. Mit Startdatum erscheint hier ein Countdown.
+Aún no hay viajes con fecha. Ponle fecha a uno y verás la cuenta atrás.
+还没有定日期的行程。设定出发日期即可看到倒计时。
+Поездок с датой пока нет. Укажи дату начала — появится отсчёт.
+
+DAILY GEO-TRIVIA
+DAGELIJKSE GEOQUIZ
+GÜNLÜK COĞRAFYA SORUSU
+TÄGLICHES GEO-QUIZ
+GEOTRIVIA DIARIA
+每日地理题
+ГЕОВОПРОС ДНЯ
+
+Daily geo-trivia
+Dagelijkse geoquiz
+Günlük coğrafya sorusu
+Tägliches Geo-Quiz
+Geotrivia diaria
+每日地理题
+Геовопрос дня
+
+Click the spot on the world map – the closer you are, the more points (up to 1,000).
+Klik op de wereldkaart – hoe dichterbij, hoe meer punten (max 1.000).
+Haritada noktaya tıkla; ne kadar yakın, o kadar puan (en çok 1.000).
+Klick die Stelle auf der Karte – je näher, desto mehr Punkte (bis 1.000).
+Pulsa el punto en el mapa: cuanto más cerca, más puntos (hasta 1.000).
+在世界地图上点位置，越近得分越高（最多 1,000）。
+Кликни по карте: чем ближе, тем больше очков (до 1000).
+
+Play today's question
+Vraag van vandaag spelen
+Bugünün sorusunu oyna
+Heutige Frage spielen
+Jugar la de hoy
+答今天的题
+Ответить на вопрос дня
+
+TODAY'S COMFORT-ZONE DARE
+UITDAGING VAN VANDAAG
+BUGÜNÜN CESARET GÖREVİ
+MUTPROBE DES TAGES
+RETO DEL DÍA
+今日走出舒适区
+ВЫЗОВ ДНЯ
+
+Add dares to any trip with the comfort-zone dial in the planner – and level up your traveller rank.
+Voeg uitdagingen toe met de comfortzoneknop in de planner – en stijg in rang.
+Planlayıcıdaki konfor alanı ayarıyla geziye görev ekle ve rütbeni yükselt.
+Füge mit dem Komfortzonen-Regler Mutproben hinzu – und steig im Rang.
+Añade retos con el dial de zona de confort y sube de rango.
+用规划器里的舒适区旋钮给行程加挑战，提升旅行者等级。
+Добавляй вызовы регулятором зоны комфорта и повышай ранг.
+
+Find a meet-up
+Zoek een meet-up
+Buluşma bul
+Treffen finden
+Buscar quedada
+找聚会
+Найти встречу
+
+Trip inspiration
+Reisinspiratie
+Gezi ilhamı
+Reiseideen
+Inspiración
+旅行灵感
+Идеи поездок
+
+Click to pre-fill the planner
+Klik om de planner in te vullen
+Planlayıcıyı doldurmak için tıkla
+Klick füllt den Planer vor
+Pulsa para rellenar el planificador
+点击预填规划器
+Нажми, чтобы заполнить планировщик
+
+Recently saved
+Onlangs bewaard
+Son kaydedilenler
+Zuletzt gespeichert
+Guardado hace poco
+最近保存
+Недавно сохранённые
+
+Your collection is empty. Plan your first trip – or load a few examples to look around.
+Je verzameling is leeg. Plan je eerste reis – of laad voorbeelden.
+Koleksiyonun boş. İlk gezini planla veya örnek yükle.
+Deine Sammlung ist leer. Plane die erste Reise – oder lade Beispiele.
+Tu colección está vacía. Planea tu primer viaje o carga ejemplos.
+收藏为空。规划第一次旅行，或载入示例看看。
+Коллекция пуста. Спланируй первую поездку или загрузи примеры.
+
+Load example trips
+Voorbeeldreizen laden
+Örnek gezileri yükle
+Beispielreisen laden
+Cargar ejemplos
+载入示例行程
+Загрузить примеры
+
+Welcome to TravelTropia!
+Welkom bij TravelTropia!
+TravelTropia'ya hoş geldin!
+Willkommen bei TravelTropia!
+¡Bienvenido a TravelTropia!
+欢迎来到 TravelTropia！
+Добро пожаловать в TravelTropia!
+
+Plan smarter trips, travel with friends, meet people on the road – and watch your world map fill up.
+Plan slimmer, reis met vrienden, ontmoet mensen – en zie je wereldkaart vollopen.
+Akıllı planla, arkadaşlarla gez, yolda insanlarla tanış; dünya haritan dolsun.
+Klüger planen, mit Freunden reisen, Leute treffen – und die Weltkarte füllt sich.
+Planea mejor, viaja con amigos, conoce gente y llena tu mapamundi.
+聪明规划、结伴旅行、路上交友，看世界地图一点点填满。
+Планируй умнее, езди с друзьями, знакомься — и заполняй карту мира.
+
+Home country
+Thuisland
+Yaşadığın ülke
+Heimatland
+País de residencia
+居住国
+Страна проживания
+
+Main passport
+Belangrijkste paspoort
+Ana pasaport
+Hauptpass
+Pasaporte principal
+主护照
+Основной паспорт
+
+Tell us where – we'll suggest how.
+Zeg waarheen – wij stellen voor hoe.
+Nereye olduğunu söyle, nasılını biz önerelim.
+Sag wohin – wir schlagen vor wie.
+Di dónde y te proponemos cómo.
+告诉我们去哪儿，我们建议怎么去。
+Скажи куда — предложим как.
+
+Destinations
+Bestemmingen
+Rotalar
+Reiseziele
+Destinos
+目的地
+Направления
+
+Dates, people & budget
+Data, personen en budget
+Tarih, kişi ve bütçe
+Daten, Personen & Budget
+Fechas, personas y presupuesto
+日期、人数和预算
+Даты, люди и бюджет
+
+Pick your plan
+Kies je plan
+Planını seç
+Plan wählen
+Elige tu plan
+选方案
+Выбери план
+
+Search any country or city… (press / )
+Zoek land of stad… (druk /)
+Ülke veya şehir ara… (/ tuşu)
+Land oder Stadt suchen… (Taste /)
+Busca país o ciudad… (pulsa /)
+搜索国家或城市…（按 /）
+Найти страну или город… (клавиша /)
+
+Where do you want to go?
+Waar wil je heen?
+Nereye gitmek istersin?
+Wohin willst du?
+¿Adónde quieres ir?
+你想去哪儿？
+Куда хочешь поехать?
+
+Search above or pick from popular destinations. Add as many countries as you like – even Antarctica.
+Zoek hierboven of kies populair. Voeg zoveel landen toe als je wilt – zelfs Antarctica.
+Yukarıda ara veya popülerlerden seç. İstediğin kadar ülke ekle, Antarktika bile.
+Oben suchen oder beliebte Ziele wählen. Beliebig viele Länder – sogar die Antarktis.
+Busca arriba o elige destinos populares. Añade los países que quieras, incluso la Antártida.
+在上方搜索或选热门目的地。国家数量不限，南极洲也行。
+Ищи выше или выбери популярное. Добавляй сколько угодно стран, даже Антарктиду.
+
+Popular destinations
+Populaire bestemmingen
+Popüler rotalar
+Beliebte Ziele
+Destinos populares
+热门目的地
+Популярные направления
+
+{n} curated
+{n} geselecteerd
+{n} seçki
+{n} ausgewählt
+{n} seleccionados
+精选 {n} 个
+{n} в подборке
+
+{n} places
+{n} plekken
+{n} yer
+{n} Orte
+{n} lugares
+{n} 个地点
+{n} мест
+
+Low risk
+Laag risico
+Düşük risk
+Geringes Risiko
+Riesgo bajo
+低风险
+Низкий риск
+
+Load more ({n} left)
+Meer laden (nog {n})
+Daha fazla ({n} kaldı)
+Mehr laden (noch {n})
+Cargar más (quedan {n})
+加载更多（还剩 {n}）
+Ещё (осталось {n})
+
+Next: dates, people & budget
+Volgende: data, personen en budget
+Sonraki: tarih, kişi, bütçe
+Weiter: Daten, Personen, Budget
+Siguiente: fechas, personas y presupuesto
+下一步：日期、人数、预算
+Далее: даты, люди и бюджет
+
+Your collection of itineraries – mark a trip completed to cross its countries off.
+Je reisplannen – markeer een reis als voltooid om landen af te vinken.
+Rota koleksiyonun; geziyi tamamlandı işaretle, ülkeleri çiz.
+Deine Reisepläne – als erledigt markieren hakt die Länder ab.
+Tus itinerarios: marca un viaje como hecho para tachar sus países.
+你的行程收藏，标记完成即可划掉对应国家。
+Твои маршруты: отметь поездку завершённой — страны зачтутся.
+
+Planning
+In planning
+Planlanıyor
+In Planung
+Planeando
+规划中
+Планируется
+
+Upcoming
+Binnenkort
+Yaklaşan
+Bevorstehend
+Próximos
+即将出发
+Предстоящие
+
+Completed
+Voltooid
+Tamamlanan
+Abgeschlossen
+Completados
+已完成
+Завершённые
+
+Search trips or friends…
+Zoek reizen of vrienden…
+Gezi veya arkadaş ara…
+Reisen oder Freunde suchen…
+Buscar viajes o amigos…
+搜索行程或好友…
+Поиск поездок и друзей…
+
+By date
+Op datum
+Tarihe göre
+Nach Datum
+Por fecha
+按日期
+По дате
+
+Recently added
+Onlangs toegevoegd
+Son eklenen
+Zuletzt hinzugefügt
+Recientes
+最近添加
+Недавние
+
+No saved trips yet.
+Nog geen bewaarde reizen.
+Henüz kayıtlı gezi yok.
+Noch keine gespeicherten Reisen.
+Aún no hay viajes guardados.
+还没有保存的行程。
+Сохранённых поездок пока нет.
+
+Where can you go from {x}?
+Waar kun je heen vanaf {x}?
+{x} çıkışlı nereye gidilir?
+Wohin ab {x}?
+¿Adónde ir desde {x}?
+从 {x} 能去哪儿？
+Куда можно из города {x}?
+
+Return flight plus what it costs to stay – for every destination, on one map.
+Retourvlucht plus verblijfskosten – alle bestemmingen op één kaart.
+Gidiş-dönüş uçuş ve konaklama maliyeti; tüm rotalar tek haritada.
+Hin- und Rückflug plus Aufenthaltskosten – alle Ziele auf einer Karte.
+Vuelo de ida y vuelta más estancia, para cada destino, en un mapa.
+往返机票加住宿花费，所有目的地一图看全。
+Перелёт туда-обратно и расходы на месте — все направления на одной карте.
+
+Compare places
+Plekken vergelijken
+Yerleri karşılaştır
+Orte vergleichen
+Comparar lugares
+比较地点
+Сравнить места
+
+Flying from
+Vertrek vanaf
+Kalkış
+Abflug ab
+Saliendo de
+出发地
+Вылет из
+
+Any city or airport town
+Elke stad of luchthavenplaats
+Herhangi bir şehir veya havalimanı
+Beliebige Stadt oder Flughafenort
+Cualquier ciudad con aeropuerto
+任意城市或机场所在地
+Любой город или аэропорт
+
+Set
+Instellen
+Ayarla
+Setzen
+Fijar
+设定
+Задать
+
+Nights
+Nachten
+Gece
+Nächte
+Noches
+晚数
+Ночи
+
+What to include
+Wat meetellen
+Neler dahil
+Was zählt mit
+Qué incluir
+包含项目
+Что учитывать
+
+Flight, cheapest bed, groceries & water, local transport
+Vlucht, goedkoopste bed, boodschappen en water, lokaal vervoer
+Uçuş, en ucuz yatak, market ve su, yerel ulaşım
+Flug, günstigstes Bett, Lebensmittel & Wasser, Nahverkehr
+Vuelo, cama más barata, comida y agua, transporte local
+机票、最便宜床位、食品饮水、当地交通
+Перелёт, самое дешёвое место, продукты и вода, местный транспорт
+
+Bare minimum
+Absoluut minimum
+Asgari
+Nur das Nötigste
+Lo mínimo
+最低配置
+Самый минимум
+
+Full trip
+Complete reis
+Tam gezi
+Ganze Reise
+Viaje completo
+完整行程
+Полная поездка
+
+Jan
+Jan
+Oca
+Jan
+Ene
+1月
+Янв
+
+Feb
+Feb
+Şub
+Feb
+Feb
+2月
+Фев
+
+Mar
+Mrt
+Mar
+Mär
+Mar
+3月
+Мар
+
+Apr
+Apr
+Nis
+Apr
+Abr
+4月
+Апр
+
+May
+Mei
+May
+Mai
+May
+5月
+Май
+
+Jun
+Jun
+Haz
+Jun
+Jun
+6月
+Июн
+
+Jul
+Jul
+Tem
+Jul
+Jul
+7月
+Июл
+
+Aug
+Aug
+Ağu
+Aug
+Ago
+8月
+Авг
+
+Sep
+Sep
+Eyl
+Sep
+Sep
+9月
+Сен
+
+Oct
+Okt
+Eki
+Okt
+Oct
+10月
+Окт
+
+Nov
+Nov
+Kas
+Nov
+Nov
+11月
+Ноя
+
+Dec
+Dec
+Ara
+Dez
+Dic
+12月
+Дек
+
+Jul (peak)
+Jul (piek)
+Tem (yoğun)
+Jul (Hochsaison)
+Jul (alta)
+7月（旺季）
+Июл (пик)
+
+Aug (peak)
+Aug (piek)
+Ağu (yoğun)
+Aug (Hochsaison)
+Ago (alta)
+8月（旺季）
+Авг (пик)
+
+Dec (peak)
+Dec (piek)
+Ara (yoğun)
+Dez (Hochsaison)
+Dic (alta)
+12月（旺季）
+Дек (пик)
+
+Max
+Max
+En çok
+Max
+Máx
+上限
+Макс
+
+any
+alle
+fark etmez
+beliebig
+sin límite
+不限
+любой
+
+per person
+per persoon
+kişi başı
+pro Person
+por persona
+每人
+на человека
+
+Filter destinations…
+Bestemmingen filteren…
+Rotaları filtrele…
+Ziele filtern…
+Filtrar destinos…
+筛选目的地…
+Фильтр направлений…
+
+City
+Stad
+Şehir
+Stadt
+Ciudad
+城市
+Город
+
+Beach
+Strand
+Plaj
+Strand
+Playa
+海滩
+Пляж
+
+Ski
+Ski
+Kayak
+Ski
+Esquí
+滑雪
+Лыжи
+
+Nightlife
+Uitgaan
+Gece hayatı
+Nachtleben
+Vida nocturna
+夜生活
+Ночная жизнь
+
+Family
+Gezin
+Aile
+Familie
+Familia
+亲子
+Семья
+
+Romantic
+Romantisch
+Romantik
+Romantisch
+Romántico
+浪漫
+Романтика
+
+cheapest
+goedkoopst
+en ucuz
+am günstigsten
+más barato
+最便宜
+дешевле всего
+
+mid
+midden
+orta
+mittel
+medio
+中等
+средне
+
+priciest
+duurst
+en pahalı
+am teuersten
+más caro
+最贵
+дороже всего
+
+{n} destinations
+{n} bestemmingen
+{n} rota
+{n} Ziele
+{n} destinos
+{n} 个目的地
+{n} направлений
+
+Cheapest total
+Laagste totaal
+En ucuz toplam
+Günstigste Summe
+Total más barato
+总价最低
+Дешевле в сумме
+
+Cheapest flight
+Goedkoopste vlucht
+En ucuz uçuş
+Günstigster Flug
+Vuelo más barato
+机票最低
+Дешёвый перелёт
+
+Closest
+Dichtstbij
+En yakın
+Am nächsten
+Más cercano
+最近
+Ближайшие
+
+€{n} return
+€{n} retour
+€{n} gidiş-dönüş
+{n} € hin & zurück
+€{n} ida y vuelta
+往返 €{n}
+€{n} туда-обратно
+
+stay €{n}/night
+verblijf €{n}/nacht
+konaklama €{n}/gece
+Bett {n} €/Nacht
+cama €{n}/noche
+住宿 €{n}/晚
+жильё €{n}/ночь
+
+Which one should it be?
+Welke wordt het?
+Hangisi olsun?
+Welches soll es sein?
+¿Cuál elegir?
+选哪一个？
+Что выбрать?
+
+Put up to four places side by side – total cost, weather, flights, visas and local prices.
+Zet tot vier plekken naast elkaar – kosten, weer, vluchten, visa en prijzen.
+Dört yere kadar yan yana koy: toplam maliyet, hava, uçuş, vize, fiyatlar.
+Bis zu vier Orte vergleichen – Kosten, Wetter, Flüge, Visa, Preise.
+Compara hasta cuatro lugares: coste, clima, vuelos, visados y precios.
+最多四地并排比较：总花费、天气、航班、签证和物价。
+До четырёх мест рядом: стоимость, погода, перелёты, визы и цены.
+
+How long
+Hoe lang
+Ne kadar süre
+Wie lange
+Cuánto tiempo
+时长
+Надолго
+
+Fewer nights
+Minder nachten
+Daha az gece
+Weniger Nächte
+Menos noches
+减少晚数
+Меньше ночей
+
+More nights
+Meer nachten
+Daha çok gece
+Mehr Nächte
+Más noches
+增加晚数
+Больше ночей
+
+Leave
+Vertrek
+Gidiş
+Hinreise
+Ida
+出发
+Туда
+
+Return
+Terug
+Dönüş
+Rückreise
+Vuelta
+返回
+Обратно
+
+Or pick a month
+Of kies een maand
+Veya ay seç
+Oder Monat wählen
+O elige un mes
+或选月份
+Или выбери месяц
+
+Budget per person
+Budget per persoon
+Kişi başı bütçe
+Budget pro Person
+Presupuesto por persona
+人均预算
+Бюджет на человека
+
+Comfort
+Comfort
+Konfor
+Komfort
+Confort
+舒适
+Комфорт
+
+Luxury
+Luxe
+Lüks
+Luxus
+Lujo
+豪华
+Люкс
+
+Add any city, town or country – e.g. Sarajevo, Kyoto, Peru…
+Voeg stad of land toe – bv. Sarajevo, Kyoto, Peru…
+Şehir veya ülke ekle: Sarajevo, Kyoto, Peru…
+Stadt oder Land hinzufügen – z. B. Sarajevo, Kyoto, Peru…
+Añade ciudad o país: Sarajevo, Kioto, Perú…
+添加城市或国家，如萨拉热窝、京都、秘鲁…
+Добавь город или страну: Сараево, Киото, Перу…
+
+{n}/{n1} places
+{n}/{n1} plekken
+{n}/{n1} yer
+{n}/{n1} Orte
+{n}/{n1} lugares
+{n}/{n1} 个地点
+{n}/{n1} мест
+
+Try:
+Probeer:
+Dene:
+Probier:
+Prueba:
+试试：
+Попробуй:
+
+Nothing to compare yet
+Nog niets te vergelijken
+Karşılaştıracak bir şey yok
+Noch nichts zu vergleichen
+Nada que comparar aún
+暂无可比较内容
+Сравнивать пока нечего
+
+Type any city above – even small ones – or tap a suggestion. You can also add places with “+ Compare” on the Explore map.
+Typ hierboven een stad of tik een suggestie. Of voeg toe met “+ Compare” op de kaart.
+Yukarıya bir şehir yaz veya öneriye dokun. Keşfet haritasından “+ Compare” ile de eklenir.
+Oben eine Stadt eingeben oder Vorschlag antippen. Auch per „+ Compare“ auf der Karte.
+Escribe una ciudad o toca una sugerencia. También con “+ Compare” en el mapa.
+在上方输入城市或点建议，也可在探索地图上点“+ Compare”添加。
+Введи город или выбери подсказку. Ещё можно через «+ Compare» на карте.
+
+Click anywhere on the map to drop your pin. Scroll or use +/− to zoom.
+Klik op de kaart om te prikken. Scroll of +/− om te zoomen.
+İğne için haritaya tıkla. Yakınlaştırmak için kaydır veya +/−.
+Klick auf die Karte setzt die Nadel. Zoomen per Scrollen oder +/−.
+Pulsa en el mapa para marcar. Desplaza o usa +/− para ampliar.
+点击地图放置图钉。滚动或用 +/− 缩放。
+Кликни по карте, чтобы поставить метку. Масштаб: прокрутка или +/−.
+
+Your trivia stats
+Je quizstatistieken
+Bilgi yarışı istatistiklerin
+Deine Quiz-Statistik
+Tus estadísticas
+答题统计
+Твоя статистика
+
+Average
+Gemiddeld
+Ortalama
+Schnitt
+Media
+平均
+В среднем
+
+Days played
+Dagen gespeeld
+Oynanan gün
+Spieltage
+Días jugados
+参与天数
+Дней сыграно
+
+Last {n} days
+Laatste {n} dagen
+Son {n} gün
+Letzte {n} Tage
+Últimos {n} días
+最近 {n} 天
+Последние {n} дней
+
+Score scale
+Puntenschaal
+Puan ölçeği
+Punkteskala
+Escala de puntos
+分数等级
+Шкала очков
+
+Bullseye!
+Midden in de roos!
+Tam isabet!
+Volltreffer!
+¡Diana!
+正中靶心！
+В яблочко!
+
+Bullseye
+Roos
+Tam isabet
+Volltreffer
+Diana
+靶心
+Яблочко
+
+Cartographer
+Cartograaf
+Haritacı
+Kartograf
+Cartógrafo
+制图师
+Картограф
+
+Navigator
+Navigator
+Kılavuz
+Navigator
+Navegante
+领航员
+Штурман
+
+Explorer
+Ontdekker
+Kâşif
+Entdecker
+Explorador
+探险家
+Исследователь
+
+Lost tourist
+Verdwaalde toerist
+Kayıp turist
+Verirrter Tourist
+Turista perdido
+迷路游客
+Заблудший турист
+
+Meet fellow travellers in the same place at the same time – for a coffee, a hike or a food crawl.
+Ontmoet reizigers op dezelfde plek en tijd – voor koffie, een wandeling of eten.
+Aynı yerde, aynı zamanda gezginlerle buluş: kahve, yürüyüş veya lezzet turu.
+Triff Reisende zur selben Zeit am selben Ort – Kaffee, Wandern oder Essen.
+Conoce viajeros en el mismo lugar y fecha: café, caminata o tapeo.
+结识同时同地的旅行者：喝咖啡、徒步或觅食。
+Встречай путешественников там же и тогда же: кофе, поход или гастротур.
+
+Host a meet-up
+Meet-up organiseren
+Buluşma düzenle
+Treffen ausrichten
+Organizar quedada
+发起聚会
+Организовать встречу
+
+This device only.
+Alleen dit apparaat.
+Yalnız bu cihaz.
+Nur dieses Gerät.
+Solo este dispositivo.
+仅本设备。
+Только это устройство.
+
+You're not signed in, so meet-ups are saved in your browser. Sign in to TropVerse to post on the live board everyone sees.
+Niet ingelogd: meet-ups staan in je browser. Log in bij TropVerse voor het openbare bord.
+Giriş yapmadın, buluşmalar tarayıcıda kalır. Herkese açık pano için TropVerse'e giriş yap.
+Nicht angemeldet: Treffen bleiben im Browser. Mit TropVerse-Anmeldung aufs öffentliche Brett.
+Sin sesión, se guardan en tu navegador. Entra en TropVerse para el tablón público.
+未登录，聚会保存在浏览器。登录 TropVerse 可发布到公开看板。
+Без входа встречи хранятся в браузере. Войди в TropVerse для общей доски.
+
+Search a city…
+Zoek een stad…
+Şehir ara…
+Stadt suchen…
+Busca una ciudad…
+搜索城市…
+Найти город…
+
+☕ Coffee
+☕ Koffie
+☕ Kahve
+☕ Kaffee
+☕ Café
+☕ 咖啡
+☕ Кофе
+
+🥾 Hike
+🥾 Wandeling
+🥾 Yürüyüş
+🥾 Wandern
+🥾 Senderismo
+🥾 徒步
+🥾 Поход
+
+🏛️ Sightseeing
+🏛️ Bezienswaardigheden
+🏛️ Gezi
+🏛️ Sightseeing
+🏛️ Turismo
+🏛️ 观光
+🏛️ Достопримечательности
+
+📸 Photo walk
+📸 Fotowandeling
+📸 Fotoğraf turu
+📸 Fotospaziergang
+📸 Paseo fotográfico
+📸 摄影漫步
+📸 Фотопрогулка
+
+🏖️ Beach
+🏖️ Strand
+🏖️ Plaj
+🏖️ Strand
+🏖️ Playa
+🏖️ 海滩
+🏖️ Пляж
+
+Only where my trips are
+Alleen waar mijn reizen zijn
+Yalnız gezilerimin olduğu yerler
+Nur wo meine Reisen sind
+Solo donde viajo
+仅我的行程所在地
+Только где мои поездки
+
+No meet-ups yet
+Nog geen meet-ups
+Henüz buluşma yok
+Noch keine Treffen
+Aún no hay quedadas
+还没有聚会
+Встреч пока нет
+
+Be the first! Host a coffee or a walk where you're travelling – other TravelTropia travellers can join.
+Wees de eerste! Organiseer koffie of een wandeling – andere reizigers kunnen meedoen.
+İlk sen ol! Gittiğin yerde kahve veya yürüyüş düzenle; diğer gezginler katılabilir.
+Sei die Nummer eins! Lade zu Kaffee oder Spaziergang ein – andere können dazukommen.
+¡Estrena! Organiza un café o paseo donde viajes; otros pueden unirse.
+来当第一个！在旅途中发起咖啡或散步，其他旅行者可加入。
+Будь первым! Позови на кофе или прогулку — другие путешественники присоединятся.
+
+Meeting people safely
+Veilig mensen ontmoeten
+Güvenli buluşma
+Sicher Leute treffen
+Quedar con seguridad
+安全交友
+Безопасные встречи
+
+☀️ Meet in busy public places during the day
+☀️ Spreek overdag af op drukke openbare plekken
+☀️ Gündüz kalabalık yerlerde buluş
+☀️ Tagsüber an belebten Orten treffen
+☀️ Queda de día en sitios concurridos
+☀️ 白天在热闹公共场所见面
+☀️ Встречайся днём в людных местах
+
+📍 Tell a friend where you're going
+📍 Zeg een vriend waar je heen gaat
+📍 Nereye gittiğini bir arkadaşına söyle
+📍 Sag jemandem, wohin du gehst
+📍 Avisa a alguien de adónde vas
+📍 告诉朋友你去哪里
+📍 Скажи другу, куда идёшь
+
+🏨 Don't share your room number or travel documents
+🏨 Deel geen kamernummer of reisdocumenten
+🏨 Oda numaranı ve belgelerini paylaşma
+🏨 Zimmernummer und Dokumente nicht teilen
+🏨 No compartas habitación ni documentos
+🏨 不要透露房间号或证件
+🏨 Не называй номер комнаты и не показывай документы
+
+🍹 Watch your drink, pay your own way
+🍹 Let op je drankje, betaal zelf
+🍹 İçkine dikkat et, kendi hesabını öde
+🍹 Getränk im Blick, selbst zahlen
+🍹 Vigila tu bebida y paga lo tuyo
+🍹 看好饮料，各付各的
+🍹 Следи за напитком, плати за себя
+
+🚕 Arrange your own transport home
+🚕 Regel je eigen vervoer terug
+🚕 Dönüş ulaşımını kendin ayarla
+🚕 Eigene Heimfahrt organisieren
+🚕 Organiza tu propia vuelta
+🚕 自己安排返程交通
+🚕 Сам организуй дорогу назад
+
+🙅 Leave whenever you feel uncomfortable
+🙅 Ga weg zodra het niet goed voelt
+🙅 Rahatsız olursan ayrıl
+🙅 Geh, wenn du dich unwohl fühlst
+🙅 Vete si te sientes incómodo
+🙅 感到不适随时离开
+🙅 Уходи, если стало некомфортно
+
+Upload a profile picture
+Profielfoto uploaden
+Profil fotoğrafı yükle
+Profilbild hochladen
+Subir foto de perfil
+上传头像
+Загрузить фото
+
+Traveler's passport
+Reispaspoort
+Gezgin pasaportu
+Reisepass
+Pasaporte viajero
+旅行护照
+Паспорт путешественника
+
+🏡 Level {n}/{n1} · Homebody
+🏡 Niveau {n}/{n1} · Huismus
+🏡 Seviye {n}/{n1} · Evcimen
+🏡 Level {n}/{n1} · Stubenhocker
+🏡 Nivel {n}/{n1} · Casero
+🏡 {n}/{n1} 级 · 宅家党
+🏡 Уровень {n}/{n1} · Домосед
+
+Edit profile
+Profiel bewerken
+Profili düzenle
+Profil bearbeiten
+Editar perfil
+编辑资料
+Изменить профиль
+
+Continents
+Continenten
+Kıtalar
+Kontinente
+Continentes
+大洲
+Континенты
+
+Trips completed
+Voltooide reizen
+Biten geziler
+Abgeschlossene Reisen
+Viajes completados
+完成行程
+Завершено поездок
+
+Your world map
+Je wereldkaart
+Dünya haritan
+Deine Weltkarte
+Tu mapamundi
+你的世界地图
+Твоя карта мира
+
+Click a country to mark it · scroll or use +/− to zoom
+Klik op een land om te markeren · scroll of +/− om te zoomen
+İşaretlemek için ülkeye tıkla · kaydır veya +/−
+Land anklicken zum Markieren · Zoom per Scrollen oder +/−
+Pulsa un país para marcarlo · desplaza o +/− para ampliar
+点国家做标记 · 滚动或 +/− 缩放
+Нажми на страну, чтобы отметить · масштаб прокруткой или +/−
+
+🏰 Europe
+🏰 Europa
+🏰 Avrupa
+🏰 Europa
+🏰 Europa
+🏰 欧洲
+🏰 Европа
+
+🏯 Asia
+🏯 Azië
+🏯 Asya
+🏯 Asien
+🏯 Asia
+🏯 亚洲
+🏯 Азия
+
+🦁 Africa
+🦁 Afrika
+🦁 Afrika
+🦁 Afrika
+🦁 África
+🦁 非洲
+🦁 Африка
+
+🗽 North America
+🗽 Noord-Amerika
+🗽 Kuzey Amerika
+🗽 Nordamerika
+🗽 Norteamérica
+🗽 北美洲
+🗽 Северная Америка
+
+🦙 South America
+🦙 Zuid-Amerika
+🦙 Güney Amerika
+🦙 Südamerika
+🦙 Sudamérica
+🦙 南美洲
+🦙 Южная Америка
+
+🐨 Oceania
+🐨 Oceanië
+🐨 Okyanusya
+🐨 Ozeanien
+🐨 Oceanía
+🐨 大洋洲
+🐨 Океания
+
+🐧 Antarctica
+🐧 Antarctica
+🐧 Antarktika
+🐧 Antarktis
+🐧 Antártida
+🐧 南极洲
+🐧 Антарктида
+
+View details
+Details bekijken
+Ayrıntıları gör
+Details ansehen
+Ver detalles
+查看详情
+Подробнее
+
+Complete your first trip.
+Voltooi je eerste reis.
+İlk gezini tamamla.
+Erste Reise abschließen.
+Completa tu primer viaje.
+完成第一次旅行。
+Заверши первую поездку.
+
+First trip
+Eerste reis
+İlk gezi
+Erste Reise
+Primer viaje
+首次旅行
+Первая поездка
+
+Visit {n} sovereign countries.
+Bezoek {n} soevereine landen.
+{n} bağımsız ülke gez.
+{n} souveräne Staaten besuchen.
+Visita {n} países soberanos.
+到访 {n} 个主权国家。
+Посети {n} суверенных стран.
+
+{n} countries
+{n} landen
+{n} ülke
+{n} Länder
+{n} países
+{n} 个国家
+{n} стран
+
+Visit {n} overseas territories or island regions (like Aruba or Réunion).
+Bezoek {n} overzeese gebieden of eilandregio's (zoals Aruba of Réunion).
+{n} denizaşırı bölge veya ada gez (Aruba, Réunion gibi).
+{n} Überseegebiete oder Inselregionen besuchen (z. B. Aruba, Réunion).
+Visita {n} territorios de ultramar o islas (como Aruba o Reunión).
+到访 {n} 个海外领地或海岛（如阿鲁巴、留尼汪）。
+Посети {n} заморских территорий или островов (как Аруба или Реюньон).
+
+Island hopper
+Eilandhopper
+Ada gezgini
+Inselhüpfer
+Salta islas
+跳岛达人
+Островной прыгун
+
+Set foot on {n} different continents.
+Zet voet op {n} continenten.
+{n} farklı kıtaya ayak bas.
+{n} Kontinente betreten.
+Pisa {n} continentes.
+踏足 {n} 个大洲。
+Побывай на {n} континентах.
+
+{n} continents
+{n} continenten
+{n} kıta
+{n} Kontinente
+{n} continentes
+{n} 大洲
+{n} континента
+
+Visit every continent – Antarctica included.
+Bezoek elk continent – ook Antarctica.
+Antarktika dahil her kıtayı gez.
+Jeden Kontinent besuchen – auch die Antarktis.
+Visita todos los continentes, incluida la Antártida.
+走遍所有大洲，包括南极洲。
+Посети все континенты, включая Антарктиду.
+
+All {n} continents
+Alle {n} continenten
+{n} kıtanın hepsi
+Alle {n} Kontinente
+Los {n} continentes
+全部 {n} 大洲
+Все {n} континентов
+
+Mark Antarctica as visited.
+Markeer Antarctica als bezocht.
+Antarktika'yı gezildi işaretle.
+Antarktis als besucht markieren.
+Marca la Antártida como visitada.
+把南极洲标为去过。
+Отметь Антарктиду посещённой.
+
+Antarctica!
+Antarctica!
+Antarktika!
+Antarktis!
+¡Antártida!
+南极！
+Антарктида!
+
+Put {n} places on your wishlist.
+Zet {n} plekken op je wensenlijst.
+İstek listene {n} yer ekle.
+{n} Orte auf die Wunschliste setzen.
+Pon {n} lugares en tu lista.
+在心愿单加入 {n} 个地点。
+Добавь {n} мест в список желаний.
+
+Dreamer
+Dromer
+Hayalperest
+Träumer
+Soñador
+梦想家
+Мечтатель
+
+Complete {n} comfort-zone challenges.
+Voltooi {n} comfortzone-uitdagingen.
+{n} cesaret görevi tamamla.
+{n} Mutproben bestehen.
+Completa {n} retos.
+完成 {n} 个舒适区挑战。
+Выполни {n} вызовов.
+
+Brave soul
+Durfal
+Cesur ruh
+Mutige Seele
+Alma valiente
+勇者
+Смельчак
+
+Plan a trip with {n} or more people.
+Plan een reis met {n} of meer personen.
+{n} veya daha fazla kişiyle gezi planla.
+Reise mit {n} oder mehr Personen planen.
+Planea un viaje con {n} o más personas.
+规划 {n} 人以上的行程。
+Спланируй поездку от {n} человек.
+
+Squad trip
+Groepsreis
+Ekip gezisi
+Gruppenreise
+Viaje en grupo
+组团出游
+Поездка компанией
+
+Join or host a meet-up.
+Doe mee aan of organiseer een meet-up.
+Bir buluşmaya katıl veya düzenle.
+An einem Treffen teilnehmen oder eins ausrichten.
+Únete u organiza una quedada.
+参加或发起一次聚会。
+Приди на встречу или организуй.
+
+Social butterfly
+Sociale vlinder
+Sosyal kelebek
+Gesellig
+Alma social
+社交达人
+Душа компании
+
+Save {n} itineraries.
+Bewaar {n} reisplannen.
+{n} rota kaydet.
+{n} Reisepläne speichern.
+Guarda {n} itinerarios.
+保存 {n} 个行程。
+Сохрани {n} маршрутов.
+
+Collector
+Verzamelaar
+Koleksiyoncu
+Sammler
+Coleccionista
+收藏家
+Коллекционер
+
+Play the daily trivia {n} days in a row.
+Speel de dagquiz {n} dagen op rij.
+Günlük soruyu {n} gün üst üste oyna.
+Tagesquiz {n} Tage in Folge spielen.
+Juega la trivia {n} días seguidos.
+连续 {n} 天答每日题。
+Отвечай на вопрос дня {n} дней подряд.
+
+Trivia streak
+Quizreeks
+Bilgi serisi
+Quiz-Serie
+Racha de trivia
+答题连胜
+Серия викторин
+
+Score a perfect 1000 in the daily trivia.
+Haal de volle 1000 in de dagquiz.
+Günlük soruda tam 1000 puan al.
+Volle 1000 im Tagesquiz holen.
+Consigue 1000 en la trivia diaria.
+每日题拿满分 1000。
+Набери 1000 в вопросе дня.
+
+Add a second passport to your profile.
+Voeg een tweede paspoort toe aan je profiel.
+Profiline ikinci pasaport ekle.
+Zweiten Pass im Profil hinzufügen.
+Añade un segundo pasaporte al perfil.
+在资料中添加第二本护照。
+Добавь в профиль второй паспорт.
+
+Multi-passport
+Meerdere paspoorten
+Çok pasaportlu
+Mehrere Pässe
+Multipasaporte
+多护照
+Несколько паспортов
+
+Traveller levels
+Reizigersniveaus
+Gezgin seviyeleri
+Reise-Level
+Niveles de viajero
+旅行者等级
+Уровни путешественника
+
+{n} levels to unlock – you're level {n1}.
+{n} niveaus – jij bent niveau {n1}.
+{n} seviye var; sen {n1}. seviyedesin.
+{n} Level – du bist auf Level {n1}.
+{n} niveles; estás en el {n1}.
+共 {n} 级，你现在 {n1} 级。
+Всего уровней: {n}, у тебя {n1}.
+
+How to earn XP
+Hoe verdien je XP
+XP nasıl kazanılır
+So gibt's XP
+Cómo ganar XP
+如何赚 XP
+Как получить XP
+
+Travel with friends online
+Online met vrienden reizen
+Arkadaşlarla çevrimiçi gez
+Online mit Freunden reisen
+Viaja con amigos en línea
+与好友在线同游
+Путешествуй с друзьями онлайн
+
+Sign in to TropVerse to add friends, share trips and chat.
+Log in bij TropVerse om vrienden toe te voegen, reizen te delen en te chatten.
+Arkadaş eklemek, gezi paylaşmak ve sohbet için TropVerse'e giriş yap.
+Bei TropVerse anmelden: Freunde, Reisen teilen, chatten.
+Entra en TropVerse para añadir amigos, compartir viajes y chatear.
+登录 TropVerse 即可加好友、分享行程和聊天。
+Войди в TropVerse, чтобы добавлять друзей, делиться поездками и общаться.
+
+Travel companions
+Reisgenoten
+Yol arkadaşları
+Mitreisende
+Acompañantes
+旅伴
+Попутчики
+
+People without an account
+Mensen zonder account
+Hesabı olmayanlar
+Personen ohne Konto
+Personas sin cuenta
+没有账号的人
+Люди без аккаунта
+
+Kids, family or friends who aren't on TravelTropia – add them to any itinerary for visa checks and cost splitting.
+Kinderen, familie of vrienden zonder TravelTropia – voeg ze toe voor visumchecks en kostenverdeling.
+TravelTropia'da olmayan çocuk, aile veya arkadaşlar: vize kontrolü ve masraf paylaşımı için ekle.
+Kinder, Familie oder Freunde ohne TravelTropia – für Visa-Check und Kostenteilung hinzufügen.
+Niños, familia o amigos sin cuenta: añádelos para revisar visados y repartir gastos.
+没用 TravelTropia 的孩子、家人或朋友，加入行程即可查签证、分摊费用。
+Дети, семья и друзья без TravelTropia — добавь для проверки виз и деления расходов.
+
+Add companion
+Reisgenoot toevoegen
+Yol arkadaşı ekle
+Person hinzufügen
+Añadir acompañante
+添加旅伴
+Добавить попутчика
+
+No companions added yet.
+Nog geen reisgenoten.
+Henüz yol arkadaşı yok.
+Noch keine Mitreisenden.
+Aún no hay acompañantes.
+还没有旅伴。
+Попутчиков пока нет.
+
+Manage countries
+Landen beheren
+Ülkeleri yönet
+Länder verwalten
+Gestionar países
+管理国家
+Управлять странами
+
+Find a country…
+Zoek een land…
+Ülke bul…
+Land finden…
+Buscar país…
+查找国家…
+Найти страну…
+
+Type to search all {n} countries, territories and Antarctica.
+Typ om alle {n} landen, gebieden en Antarctica te zoeken.
+{n} ülke, bölge ve Antarktika içinde ara.
+Tippe, um alle {n} Länder, Gebiete und die Antarktis zu durchsuchen.
+Escribe para buscar entre {n} países, territorios y la Antártida.
+输入即可搜索 {n} 个国家、地区和南极洲。
+Ищи среди {n} стран, территорий и Антарктиды.
+
+Open the app
+Open de app
+Uygulamayı aç
+App öffnen
+Abrir la app
+打开应用
+Открыть приложение
+
+Free travel planner
+Gratis reisplanner
+Ücretsiz gezi planlayıcı
+Kostenloser Reiseplaner
+Planificador gratuito
+免费旅行规划器
+Бесплатный планировщик
+
+Plan trips you'll
+Plan reizen die je
+Gerçekten çıkacağın
+Plane Reisen, die du
+Planea viajes que
+规划真正
+Планируй поездки,
+
+actually take.
+echt maakt.
+geziler planla.
+wirklich machst.
+sí harás.
+会成行的旅行。
+которые состоятся.
+
+Choose a country, your dates and a budget. TravelTropia drafts a day-by-day plan with the route, the costs and the paperwork – then you make it yours.
+Kies land, data en budget. TravelTropia maakt een dagplan met route, kosten en papieren – jij maakt het eigen.
+Ülke, tarih ve bütçe seç. TravelTropia rota, masraf ve evraklarla gün gün plan hazırlar; sen kendine uyarla.
+Land, Daten und Budget wählen. TravelTropia entwirft einen Tagesplan mit Route, Kosten und Papieren.
+Elige país, fechas y presupuesto. TravelTropia propone un plan diario con ruta, costes y trámites.
+选国家、日期和预算，TravelTropia 生成含路线、费用和证件的每日计划，再由你调整。
+Выбери страну, даты и бюджет. TravelTropia составит план по дням с маршрутом, расходами и документами.
+
+Start planning – it's free
+Begin met plannen – gratis
+Planlamaya başla, ücretsiz
+Jetzt planen – gratis
+Empieza gratis
+免费开始规划
+Начать — бесплатно
+
+No account needed. Works on your phone and your laptop.
+Geen account nodig. Werkt op telefoon en laptop.
+Hesap gerekmez. Telefon ve bilgisayarda çalışır.
+Kein Konto nötig. Läuft auf Handy und Laptop.
+Sin cuenta. Funciona en móvil y portátil.
+无需账号，手机电脑都能用。
+Без аккаунта. Работает на телефоне и ноутбуке.
+
+Trip styles
+Reisstijlen
+Gezi tarzları
+Reisestile
+Estilos de viaje
+旅行风格
+Стили поездок
+
+City breaks
+Stedentrips
+Şehir kaçamakları
+Städtetrips
+Escapadas urbanas
+城市短途
+Города на выходные
+
+Great outdoors
+Natuur
+Doğa
+Natur
+Naturaleza
+户外自然
+На природе
+
+Snow & ski
+Sneeuw en ski
+Kar ve kayak
+Schnee & Ski
+Nieve y esquí
+滑雪
+Снег и лыжи
+
+Food & wine
+Eten en wijn
+Yemek ve şarap
+Essen & Wein
+Comida y vino
+美食美酒
+Еда и вино
+
+Road trips
+Roadtrips
+Karayolu gezileri
+Roadtrips
+Viajes en coche
+自驾游
+Автопутешествия
+
+Backpacking
+Backpacken
+Sırt çantalı
+Backpacking
+Mochilero
+背包游
+Бэкпекинг
+
+Wellness
+Wellness
+Sağlık ve spa
+Wellness
+Bienestar
+康养
+Велнес
+
+Barebones
+Basis
+Sade
+Minimal
+Básico
+极简
+Минимум
+
+Itineraries
+Reisschema's
+Rotalar
+Reisepläne
+Itinerarios
+行程
+Маршруты
+
+A plan that fits the budget you actually have.
+Een plan dat past bij je echte budget.
+Gerçek bütçene uyan plan.
+Ein Plan, der zu deinem Budget passt.
+Un plan a la medida de tu presupuesto.
+贴合你实际预算的计划。
+План под твой настоящий бюджет.
+
+Paperwork
+Papierwerk
+Evrak
+Papierkram
+Trámites
+证件手续
+Документы
+
+Visa and safety checks for every passport in your group.
+Visum- en veiligheidschecks voor elk paspoort in je groep.
+Gruptaki her pasaport için vize ve güvenlik kontrolü.
+Visa- und Sicherheitscheck für jeden Pass der Gruppe.
+Visados y seguridad para cada pasaporte del grupo.
+为团队中每本护照查签证和安全信息。
+Проверка виз и безопасности для каждого паспорта в группе.
+
+Together
+Samen
+Birlikte
+Zusammen
+Juntos
+结伴
+Вместе
+
+Plan with friends, in real time.
+Plan live met vrienden.
+Arkadaşlarla anlık planla.
+Mit Freunden in Echtzeit planen.
+Planea con amigos en tiempo real.
+与好友实时规划。
+Планируй с друзьями в реальном времени.
+
+Explore & compare
+Verkennen en vergelijken
+Keşfet ve karşılaştır
+Erkunden & vergleichen
+Explora y compara
+探索与比较
+Обзор и сравнение
+
+See what a day really costs – anywhere.
+Zie wat een dag echt kost – overal.
+Her yerde bir günün gerçek maliyetini gör.
+Was ein Tag wirklich kostet – überall.
+Mira cuánto cuesta un día, donde sea.
+看清任何地方一天的真实花费。
+Сколько реально стоит день — где угодно.
+
+Your passport
+Je paspoort
+Pasaportun
+Dein Pass
+Tu pasaporte
+你的护照
+Твой паспорт
+
+Fill in your map. Beat your friends at geography.
+Vul je kaart. Versla je vrienden in aardrijkskunde.
+Haritanı doldur. Coğrafyada arkadaşlarını geç.
+Fülle deine Karte. Schlag Freunde in Geografie.
+Rellena tu mapa. Gana a tus amigos en geografía.
+填满地图，在地理上胜过朋友。
+Заполняй карту. Обыграй друзей в географии.
+
+How it works
+Zo werkt het
+Nasıl çalışır
+So geht's
+Cómo funciona
+使用方法
+Как это работает
+
+Pick where
+Kies waar
+Yeri seç
+Wohin
+Elige dónde
+选地点
+Выбери куда
+
+Set when, who and how much
+Stel in wanneer, wie en hoeveel
+Ne zaman, kim, ne kadar
+Wann, wer, wie viel
+Di cuándo, quién y cuánto
+定时间、人员和预算
+Когда, кто и сколько
+
+Choose a plan and tweak it
+Kies een plan en pas aan
+Plan seç ve düzenle
+Plan wählen und anpassen
+Elige un plan y ajústalo
+选方案并微调
+Выбери план и подправь
+
+Is TravelTropia free?
+Is TravelTropia gratis?
+TravelTropia ücretsiz mi?
+Ist TravelTropia kostenlos?
+¿Es gratis TravelTropia?
+TravelTropia 免费吗？
+TravelTropia бесплатен?
+
+Yes. There are no paid plans and no ads.
+Ja. Geen betaalde abonnementen, geen advertenties.
+Evet. Ücretli plan da reklam da yok.
+Ja. Keine Bezahlpläne, keine Werbung.
+Sí. Sin planes de pago ni anuncios.
+免费，没有付费套餐，也没有广告。
+Да. Ни платных тарифов, ни рекламы.
+
+Do I need an account?
+Heb ik een account nodig?
+Hesap gerekli mi?
+Brauche ich ein Konto?
+¿Necesito cuenta?
+需要账号吗？
+Нужен ли аккаунт?
+
+How accurate are prices, weather and visa rules?
+Hoe nauwkeurig zijn prijzen, weer en visumregels?
+Fiyat, hava ve vize bilgileri ne kadar doğru?
+Wie genau sind Preise, Wetter und Visaregeln?
+¿Qué precisión tienen precios, clima y visados?
+价格、天气和签证规定有多准？
+Насколько точны цены, погода и визовые правила?
+
+Where is my data stored?
+Waar staan mijn gegevens?
+Verilerim nerede?
+Wo liegen meine Daten?
+¿Dónde se guardan mis datos?
+我的数据存在哪里？
+Где хранятся мои данные?
+
+Can I delete my account?
+Kan ik mijn account verwijderen?
+Hesabımı silebilir miyim?
+Kann ich mein Konto löschen?
+¿Puedo borrar mi cuenta?
+可以删除账号吗？
+Можно ли удалить аккаунт?
+
+Where are you going next?
+Waar ga je nu heen?
+Sırada neresi?
+Wohin geht's als Nächstes?
+¿Adónde vas ahora?
+下一站去哪儿？
+Куда дальше?
+
+Privacy
+Privacy
+Gizlilik
+Datenschutz
+Privacidad
+隐私
+Конфиденциальность
+
+privacy policy
+privacybeleid
+gizlilik politikası
+Datenschutzerklärung
+política de privacidad
+隐私政策
+политику конфиденциальности
+
+Features
+Functies
+Özellikler
+Funktionen
+Funciones
+功能
+Возможности
+
+FAQ
+FAQ
+SSS
+FAQ
+FAQ
+常见问题
+FAQ
+
+Footer
+Voettekst
+Alt bilgi
+Fußzeile
+Pie de página
+页脚
+Подвал
+
+Visa, safety and price information is indicative – always check official sources before you book. Map data © Natural Earth · Flag icons © Twemoji (CC-BY 4.0)
+Visum-, veiligheids- en prijsinfo is indicatief – check officiële bronnen. Kaartdata © Natural Earth · Vlaggen © Twemoji (CC-BY 4.0)
+Vize, güvenlik ve fiyat bilgisi yaklaşıktır; resmi kaynaktan doğrula. Harita © Natural Earth · Bayraklar © Twemoji (CC-BY 4.0)
+Visa-, Sicherheits- und Preisangaben sind Richtwerte – offizielle Quellen prüfen. Karte © Natural Earth · Flaggen © Twemoji (CC-BY 4.0)
+Visados, seguridad y precios son orientativos; consulta fuentes oficiales. Mapa © Natural Earth · Banderas © Twemoji (CC-BY 4.0)
+签证、安全和价格信息仅供参考，预订前请查官方来源。地图 © Natural Earth · 国旗 © Twemoji (CC-BY 4.0)
+Данные о визах, безопасности и ценах ориентировочны — проверяй официальные источники. Карта © Natural Earth · Флаги © Twemoji (CC-BY 4.0)
+
+TravelTropia showing several itinerary options for Italy and France with prices
+TravelTropia met reisopties voor Italië en Frankrijk met prijzen
+İtalya ve Fransa için fiyatlı rota seçenekleri gösteren TravelTropia
+TravelTropia mit Reisevorschlägen für Italien und Frankreich samt Preisen
+TravelTropia con itinerarios para Italia y Francia y sus precios
+TravelTropia 显示意大利和法国的多个带价格行程
+TravelTropia с вариантами по Италии и Франции и ценами
+
+Carry-on or checked bag, budget or luxury
+Handbagage of ruimbagage, budget of luxe
+Kabin veya bagaj, ekonomik veya lüks
+Hand- oder Aufgabegepäck, günstig oder luxuriös
+Equipaje de mano o facturado, económico o lujo
+手提或托运，经济或豪华
+Ручная кладь или багаж, эконом или люкс
+
+Or start from a barebones template: just flights and a bed
+Of begin kaal: alleen vlucht en bed
+Ya da sade şablonla başla: yalnız uçuş ve yatak
+Oder minimal starten: nur Flug und Bett
+O empieza con lo básico: vuelo y cama
+或从极简模板开始：只有机票和床位
+Или начни с минимума: перелёт и кровать
+
+Trip mode turns a trip into a packing list, a budget, clocks and phrase cards in your other TropVerse tools
+De reismodus maakt paklijst, budget, klokken en taalkaartjes in je andere TropVerse-tools
+Gezi modu, diğer TropVerse araçlarında bavul listesi, bütçe, saatler ve ifade kartları oluşturur
+Der Reisemodus erzeugt Packliste, Budget, Uhren und Sprachkarten in deinen TropVerse-Tools
+El modo viaje crea lista de equipaje, presupuesto, relojes y frases en tus otras herramientas TropVerse
+旅行模式会在其他 TropVerse 工具中生成行李清单、预算、时钟和短语卡
+Режим поездки создаёт список вещей, бюджет, часы и фразы в других инструментах TropVerse
+
+A day-by-day itinerary for a trip
+Een dag-tot-dag reisschema
+Gün gün gezi programı
+Ein Tagesplan für eine Reise
+Un itinerario día a día
+逐日行程安排
+Маршрут поездки по дням
+
+Visa and safety information for a destination
+Visum- en veiligheidsinfo per bestemming
+Rota için vize ve güvenlik bilgisi
+Visa- und Sicherheitsinfos zum Ziel
+Visado y seguridad de un destino
+目的地签证与安全信息
+Визы и безопасность по направлению
+
+Add friends by their @handle, invite them to a trip and edit it together. Like the activities you want, chat in the trip, and settle up who paid what at the end.
+Voeg vrienden toe via @naam, nodig ze uit en bewerk samen. Like activiteiten, chat en verreken na afloop.
+Arkadaşlarını @adıyla ekle, geziye davet et, birlikte düzenle. Etkinlikleri beğen, sohbet et, sonunda hesaplaş.
+Freunde per @Name hinzufügen, einladen, gemeinsam planen. Aktivitäten liken, chatten und am Ende abrechnen.
+Añade amigos por @usuario, invítalos y editad juntos. Dad me gusta, chatead y saldad cuentas al final.
+用 @用户名加好友，邀请并共同编辑。给活动点赞、聊天，最后结清费用。
+Добавляй друзей по @имени, приглашай и редактируйте вместе. Лайкайте, общайтесь и рассчитайтесь в конце.
+
+Shared trips update live for everyone
+Gedeelde reizen worden live bijgewerkt
+Paylaşılan geziler herkeste anında güncellenir
+Geteilte Reisen aktualisieren sich live
+Los viajes compartidos se actualizan en vivo
+共享行程实时同步
+Общие поездки обновляются у всех сразу
+
+Public read-only link for family
+Openbare alleen-lezenlink voor familie
+Aile için salt okunur bağlantı
+Nur-Lese-Link für die Familie
+Enlace de solo lectura para la familia
+给家人的只读公开链接
+Ссылка только для чтения для семьи
+
+Meet-ups with other travellers in the same city
+Meet-ups met reizigers in dezelfde stad
+Aynı şehirdeki gezginlerle buluşmalar
+Treffen mit Reisenden in derselben Stadt
+Quedadas con viajeros en la misma ciudad
+与同城旅行者聚会
+Встречи с путешественниками в том же городе
+
+Budget split between travellers
+Budget verdelen over reizigers
+Bütçe gezginler arasında paylaşılır
+Budget unter Reisenden aufteilen
+Presupuesto repartido entre viajeros
+旅伴之间分摊预算
+Бюджет делится между участниками
+
+Real weather for your month, from last year's records
+Echt weer voor jouw maand, uit vorig jaar
+Geçen yılın verilerinden o ayın gerçek havası
+Echtes Wetter deines Monats aus dem Vorjahr
+Clima real de tu mes, del año pasado
+基于去年记录的当月真实天气
+Реальная погода месяца по прошлогодним данным
+
+Live exchange rates in the local currency
+Actuele wisselkoersen in lokale valuta
+Yerel para biriminde güncel kur
+Aktuelle Wechselkurse in Landeswährung
+Cambio actual en moneda local
+当地货币实时汇率
+Актуальный курс местной валюты
+
+Flight time, visa and safety in the same table
+Vliegtijd, visum en veiligheid in één tabel
+Uçuş süresi, vize ve güvenlik tek tabloda
+Flugzeit, Visum und Sicherheit in einer Tabelle
+Vuelo, visado y seguridad en una tabla
+飞行时间、签证和安全一表呈现
+Время полёта, виза и безопасность в одной таблице
+
+Comparing four destinations side by side
+Vier bestemmingen naast elkaar
+Dört rota yan yana
+Vier Ziele im Vergleich
+Cuatro destinos lado a lado
+四个目的地并排比较
+Сравнение четырёх направлений
+
+Every trip you complete colours in your world map. Earn levels and badges, and play one geo-trivia question a day – click the map, the closer you get, the more points.
+Elke voltooide reis kleurt je wereldkaart. Verdien niveaus en badges en speel dagelijks een geoquiz – hoe dichterbij, hoe meer punten.
+Tamamlanan her gezi haritanı boyar. Seviye ve rozet kazan, günde bir coğrafya sorusu oyna; ne kadar yakın, o kadar puan.
+Jede Reise färbt deine Weltkarte. Level und Abzeichen sammeln, täglich eine Geo-Frage – je näher, desto mehr Punkte.
+Cada viaje completado colorea tu mapa. Gana niveles e insignias y juega una geotrivia al día.
+每完成一次旅行，世界地图就多一块颜色。升级、拿徽章，每天一道地理题，越近分越高。
+Каждая поездка раскрашивает карту. Получай уровни и значки и отвечай на геовопрос дня: чем ближе, тем больше очков.
+
+Daily geography trivia on a world map
+Dagelijkse aardrijkskundequiz op de wereldkaart
+Dünya haritasında günlük coğrafya sorusu
+Tägliches Geografie-Quiz auf der Weltkarte
+Trivia diaria de geografía en el mapa
+世界地图上的每日地理题
+Ежедневный геовопрос на карте мира
+
+One country or several, specific cities or just "surprise me".
+Een of meer landen, bepaalde steden of “verras me”.
+Bir ya da birkaç ülke, belirli şehirler veya “şaşırt beni”.
+Ein Land oder mehrere, bestimmte Städte oder „Überrasch mich“.
+Uno o varios países, ciudades concretas o “sorpréndeme”.
+一个或多个国家、指定城市，或“给我惊喜”。
+Одна страна или несколько, конкретные города или «удиви меня».
+
+Dates, the people coming along, ages, passports and a budget.
+Data, medereizigers, leeftijden, paspoorten en budget.
+Tarihler, kimler, yaşlar, pasaportlar ve bütçe.
+Daten, Mitreisende, Alter, Pässe und Budget.
+Fechas, acompañantes, edades, pasaportes y presupuesto.
+日期、同行者、年龄、护照和预算。
+Даты, попутчики, возраст, паспорта и бюджет.
+
+Compare trip styles side by side, save one, and change anything.
+Vergelijk reisstijlen, bewaar er een en pas alles aan.
+Gezi tarzlarını karşılaştır, birini kaydet, dilediğini değiştir.
+Reisestile vergleichen, einen speichern, alles ändern.
+Compara estilos, guarda uno y cambia lo que quieras.
+并排比较旅行风格，保存一个并随意修改。
+Сравни стили поездок, сохрани один и меняй что угодно.
+
+No – everything works without one and your trips stay in your browser. Sign in with your TropVerse account and your trips are on all your devices and you can plan with friends.
+Nee – alles werkt zonder en reizen blijven in je browser. Log in met TropVerse voor al je apparaten en samen plannen.
+Hayır; her şey hesapsız çalışır, geziler tarayıcıda kalır. TropVerse ile giriş yaparsan tüm cihazlarda olur ve arkadaşlarla planlarsın.
+Nein – alles geht ohne, Reisen bleiben im Browser. Mit TropVerse-Anmeldung auf allen Geräten und mit Freunden planen.
+No: todo funciona sin ella y tus viajes quedan en el navegador. Con TropVerse los tienes en todo y planeas con amigos.
+不需要，没有账号也能用，行程保存在浏览器。登录 TropVerse 可多设备同步并与好友规划。
+Нет: всё работает без него, поездки хранятся в браузере. С TropVerse они на всех устройствах и можно планировать с друзьями.
+
+Accounts and trips are stored with Google Firebase. Only you and the friends you invite can see your trips, unless you turn on a public link. Read the
+Accounts en reizen staan bij Google Firebase. Alleen jij en genodigden zien ze, tenzij je een openbare link aanzet. Lees het
+Hesap ve geziler Google Firebase'de saklanır. Herkese açık bağlantı açmazsan yalnız sen ve davetlilerin görür. Oku:
+Konten und Reisen liegen bei Google Firebase. Nur du und Eingeladene sehen sie, außer mit öffentlichem Link. Lies die
+Cuentas y viajes se guardan en Google Firebase. Solo tú y tus invitados los veis, salvo enlace público. Lee la
+账号和行程保存在 Google Firebase。除非开启公开链接，只有你和受邀好友可见。请阅读
+Аккаунты и поездки хранятся в Google Firebase. Их видишь только ты и приглашённые, если не включить ссылку. Читай
+
+Yes, any time from Settings – it removes your TropVerse account with your profile, trips, friends and synced data from the database.
+Ja, altijd via Instellingen – je TropVerse-account met profiel, reizen, vrienden en gegevens wordt gewist.
+Evet, Ayarlar'dan her zaman; TropVerse hesabın, profilin, gezilerin, arkadaşların ve verilerin silinir.
+Ja, jederzeit in den Einstellungen – TropVerse-Konto samt Profil, Reisen, Freunden und Daten wird gelöscht.
+Sí, desde Ajustes: se borra tu cuenta TropVerse con perfil, viajes, amigos y datos.
+可以，随时在设置中删除 TropVerse 账号及资料、行程、好友和同步数据。
+Да, в любой момент в настройках: удалятся аккаунт TropVerse, профиль, поездки, друзья и данные.
+
+TravelTropia – plan trips you'll actually take
+TravelTropia – plan reizen die je echt maakt
+TravelTropia – gerçekten çıkacağın geziler planla
+TravelTropia – Reisen planen, die du machst
+TravelTropia: planea viajes que sí harás
+TravelTropia：规划真正会成行的旅行
+TravelTropia — поездки, которые состоятся
+
+TravelTropia home
+TravelTropia start
+TravelTropia ana sayfa
+TravelTropia Start
+Inicio de TravelTropia
+TravelTropia 首页
+Главная TravelTropia
+
+A free travel planner for people who'd rather be travelling.
+Een gratis reisplanner voor wie liever op reis is.
+Yolda olmayı sevenler için ücretsiz planlayıcı.
+Kostenloser Reiseplaner für alle, die lieber unterwegs sind.
+Un planificador gratis para quien prefiere viajar.
+为更想在路上的人打造的免费规划器。
+Бесплатный планировщик для тех, кто предпочитает путешествовать.
+
+Got more passports? Add them in Settings.
+Meer paspoorten? Voeg ze toe in Instellingen.
+Başka pasaportun mu var? Ayarlar'dan ekle.
+Weitere Pässe? In den Einstellungen hinzufügen.
+¿Más pasaportes? Añádelos en Ajustes.
+还有其他护照？到设置里添加。
+Есть ещё паспорта? Добавь их в настройках.
+
+Let's go
+Aan de slag
+Hadi başlayalım
+Los geht's
+Vamos
+出发
+Поехали
+
+Loaded {n} example trips & {n1} friends ✨
+{n} voorbeeldreizen en {n1} vrienden geladen ✨
+{n} örnek gezi ve {n1} arkadaş yüklendi ✨
+{n} Beispielreisen & {n1} Freunde geladen ✨
+Cargados {n} viajes de ejemplo y {n1} amigos ✨
+已载入 {n} 个示例行程和 {n1} 位好友 ✨
+Загружено примеров: {n}, друзей: {n1} ✨
+
+days to go
+dagen te gaan
+gün kaldı
+Tage noch
+días para salir
+天后出发
+дней до поездки
+
+Open itinerary
+Reisschema openen
+Programı aç
+Plan öffnen
+Abrir itinerario
+打开行程
+Открыть маршрут
+
+Trip mode
+Reismodus
+Gezi modu
+Reisemodus
+Modo viaje
+旅行模式
+Режим поездки
+
+Visa & safety
+Visum en veiligheid
+Vize ve güvenlik
+Visa & Sicherheit
+Visado y seguridad
+签证与安全
+Визы и безопасность
+
+Packing
+Inpakken
+Bavul
+Packen
+Equipaje
+行李
+Сборы
+
+Mark completed
+Als voltooid markeren
+Tamamlandı işaretle
+Als erledigt markieren
+Marcar completado
+标记完成
+Отметить завершённой
+
+Image / PDF
+Afbeelding / PDF
+Görsel / PDF
+Bild / PDF
+Imagen / PDF
+图片 / PDF
+Картинка / PDF
+
+Toggle total / per person
+Totaal / per persoon
+Toplam / kişi başı
+Gesamt / pro Person
+Total / por persona
+总价 / 人均
+Всего / на человека
+
+Itinerary
+Reisschema
+Program
+Reiseplan
+Itinerario
+日程
+Маршрут
+
+Map & route
+Kaart en route
+Harita ve rota
+Karte & Route
+Mapa y ruta
+地图与路线
+Карта и путь
+
+Flights & stays
+Vluchten en verblijf
+Uçuş ve konaklama
+Flüge & Unterkunft
+Vuelos y alojamiento
+机票与住宿
+Рейсы и жильё
+
+What you need
+Wat je nodig hebt
+Gerekenler
+Was du brauchst
+Qué necesitas
+所需事项
+Что нужно
+
+Tip: tick off activities as you do them on the road ✓
+Tip: vink onderweg activiteiten af ✓
+İpucu: yolda yaptıkça etkinlikleri işaretle ✓
+Tipp: Aktivitäten unterwegs abhaken ✓
+Consejo: marca las actividades al hacerlas ✓
+提示：旅途中完成的活动打个勾 ✓
+Совет: отмечай сделанное в пути ✓
+
+Like
+Leuk
+Beğen
+Gefällt
+Me gusta
+赞
+Нравится
+
+Street map
+Stratenkaart
+Sokak haritası
+Straßenkarte
+Callejero
+街道图
+Карта улиц
+
+Simple map
+Eenvoudige kaart
+Sade harita
+Einfache Karte
+Mapa simple
+简易地图
+Простая карта
+
+Loading weather…
+Weer laden…
+Hava yükleniyor…
+Wetter lädt…
+Cargando el tiempo…
+正在加载天气…
+Загружаем погоду…
+
+Route
+Route
+Rota
+Route
+Ruta
+路线
+Маршрут
+
+prices
+prijzen
+fiyatlar
+Preise
+precios
+价格
+цены
+
+Meet-ups here
+Meet-ups hier
+Buradaki buluşmalar
+Treffen hier
+Quedadas aquí
+此地聚会
+Встречи здесь
+
+Total distance ≈ {n} km
+Totale afstand ≈ {n} km
+Toplam mesafe ≈ {n} km
+Gesamtstrecke ≈ {n} km
+Distancia total ≈ {n} km
+总距离约 {n} 公里
+Всего ≈ {n} км
+
+Flight suggestions
+Vluchtsuggesties
+Uçuş önerileri
+Flugvorschläge
+Vuelos sugeridos
+航班建议
+Варианты рейсов
+
+🎒 Carry-on
+🎒 Handbagage
+🎒 Kabin bagajı
+🎒 Handgepäck
+🎒 De mano
+🎒 手提
+🎒 Ручная кладь
+
+🧳 + Checked
+🧳 + Ruimbagage
+🧳 + Verilen bagaj
+🧳 + Aufgabegepäck
+🧳 + Facturado
+🧳 + 托运
+🧳 + Багаж
+
+From {x} · economy estimates per person.
+Vanaf {x} · economy-schatting per persoon.
+{x} çıkışlı · kişi başı ekonomi tahmini.
+Ab {x} · Economy-Schätzung pro Person.
+Desde {x} · estimación turista por persona.
+从 {x} 出发 · 经济舱人均估价。
+Из {x} · оценка эконома на человека.
+
+Outbound
+Heenreis
+Gidiş
+Hinflug
+Ida
+去程
+Туда
+
+Where to stay
+Waar verblijven
+Nerede kalınır
+Unterkunft
+Dónde dormir
+住哪里
+Где жить
+
+📍 Where to stay:
+📍 Waar verblijven:
+📍 Nerede kalınır:
+📍 Wo wohnen:
+📍 Dónde dormir:
+📍 推荐住处：
+📍 Где жить:
+
+Everything you need for this trip
+Alles wat je nodig hebt voor deze reis
+Bu gezi için gereken her şey
+Alles für diese Reise
+Todo lo que necesitas para este viaje
+本次旅行所需的一切
+Всё нужное для поездки
+
+From your passports, dates, stops and activities.
+Op basis van paspoorten, data, stops en activiteiten.
+Pasaport, tarih, durak ve etkinliklerine göre.
+Aus Pässen, Daten, Stopps und Aktivitäten.
+Según pasaportes, fechas, paradas y actividades.
+根据护照、日期、停留地和活动生成。
+По паспортам, датам, остановкам и занятиям.
+
+🛂 Documents & entry
+🛂 Documenten en inreis
+🛂 Belgeler ve giriş
+🛂 Dokumente & Einreise
+🛂 Documentos y entrada
+🛂 证件与入境
+🛂 Документы и въезд
+
+📅 Book before you go
+📅 Vooraf boeken
+📅 Gitmeden ayır
+📅 Vorab buchen
+📅 Reserva antes
+📅 出发前预订
+📅 Забронируй заранее
+
+📱 Phone, power & local tips
+📱 Telefoon, stroom en tips
+📱 Telefon, priz ve ipuçları
+📱 Handy, Strom & Tipps
+📱 Móvil, enchufes y consejos
+📱 电话、电源与当地贴士
+📱 Связь, розетки и советы
+
+🌦️ Weather & events
+🌦️ Weer en evenementen
+🌦️ Hava ve etkinlikler
+🌦️ Wetter & Events
+🌦️ Clima y eventos
+🌦️ 天气与活动
+🌦️ Погода и события
+
+Packing list
+Paklijst
+Bavul listesi
+Packliste
+Lista de equipaje
+行李清单
+Список вещей
+
+{n}/{n1} packed
+{n}/{n1} ingepakt
+{n}/{n1} hazır
+{n}/{n1} gepackt
+{n}/{n1} en la maleta
+已装 {n}/{n1}
+собрано {n}/{n1}
+
+Reservation list
+Reserveringen
+Rezervasyonlar
+Reservierungen
+Reservas
+预订清单
+Брони
+
+Add an item…
+Item toevoegen…
+Eşya ekle…
+Etwas hinzufügen…
+Añadir algo…
+添加物品…
+Добавить вещь…
+
++ Add a city ↵
++ Stad toevoegen ↵
++ Şehir ekle ↵
++ Stadt hinzufügen ↵
++ Añadir ciudad ↵
++ 添加城市 ↵
++ Добавить город ↵
+
+I want to…
+Ik wil…
+İstediklerim…
+Ich möchte…
+Quiero…
+我想…
+Хочу…
+
+(we plan & price it)
+(wij plannen en begroten het)
+(planlayıp fiyatlarız)
+(wir planen und kalkulieren)
+(lo planeamos y presupuestamos)
+（我们来安排和估价）
+(спланируем и посчитаем)
+
+Horseback riding
+Paardrijden
+Ata binme
+Reiten
+Montar a caballo
+骑马
+Верховая езда
+
+Hiking
+Wandelen
+Yürüyüş
+Wandern
+Senderismo
+徒步
+Походы
+
+Desert & camels
+Woestijn en kamelen
+Çöl ve deve
+Wüste & Kamele
+Desierto y camellos
+沙漠骆驼
+Пустыня и верблюды
+
+Wildlife
+Wilde dieren
+Yaban hayatı
+Tierwelt
+Fauna
+野生动物
+Дикая природа
+
+Museums & history
+Musea en geschiedenis
+Müze ve tarih
+Museen & Geschichte
+Museos e historia
+博物馆与历史
+Музеи и история
+
+Local food & markets
+Lokaal eten en markten
+Yerel lezzet ve pazarlar
+Lokales Essen & Märkte
+Comida local y mercados
+当地美食与市场
+Местная еда и рынки
+
+Cooking class
+Kookles
+Yemek kursu
+Kochkurs
+Clase de cocina
+烹饪课
+Кулинарный класс
+
+Wine tasting
+Wijnproeven
+Şarap tadımı
+Weinprobe
+Cata de vinos
+品酒
+Дегустация вин
+
+Beach time
+Strandtijd
+Plaj keyfi
+Strandzeit
+Playa
+海滩时光
+Пляж
+
+Snorkel or dive
+Snorkelen of duiken
+Şnorkel veya dalış
+Schnorcheln oder Tauchen
+Snorkel o buceo
+浮潜或潜水
+Снорклинг и дайвинг
+
+Skiing
+Skiën
+Kayak
+Skifahren
+Esquí
+滑雪
+Лыжи
+
+Spa & hot springs
+Spa en warmwaterbronnen
+Spa ve kaplıca
+Spa & Thermen
+Spa y termas
+水疗温泉
+Спа и термы
+
+Boat or kayak
+Boot of kajak
+Tekne veya kano
+Boot oder Kajak
+Barco o kayak
+乘船或皮划艇
+Лодка или каяк
+
+Shows & nightlife
+Shows en uitgaan
+Gösteri ve gece hayatı
+Shows & Nachtleben
+Espectáculos y noche
+演出与夜生活
+Шоу и ночная жизнь
+
+Change
+Wijzigen
+Değiştir
+Ändern
+Cambiar
+更改
+Изменить
+
+Visa & safety check
+Visum- en veiligheidscheck
+Vize ve güvenlik kontrolü
+Visa- & Sicherheitscheck
+Revisión de visado y seguridad
+签证与安全检查
+Проверка виз и безопасности
+
+Start date
+Begindatum
+Başlangıç tarihi
+Startdatum
+Fecha de inicio
+开始日期
+Дата начала
+
+End date
+Einddatum
+Bitiş tarihi
+Enddatum
+Fecha de fin
+结束日期
+Дата окончания
+
+Trip length:
+Reisduur:
+Gezi süresi:
+Reisedauer:
+Duración:
+行程天数：
+Длительность:
+
+Who's going
+Wie gaat mee
+Kimler gidiyor
+Wer reist mit
+Quién va
+同行人员
+Кто едет
+
+{n} yrs
+{n} jr
+{n} yaş
+{n} J.
+{n} años
+{n} 岁
+{n} лет
+
++ Add a friend…
++ Vriend toevoegen…
++ Arkadaş ekle…
++ Freund hinzufügen…
++ Añadir amigo…
++ 添加好友…
++ Добавить друга…
+
+Add person
+Persoon toevoegen
+Kişi ekle
+Person hinzufügen
+Añadir persona
+添加人员
+Добавить человека
+
+New friend
+Nieuwe vriend
+Yeni arkadaş
+Neuer Freund
+Nuevo amigo
+新朋友
+Новый друг
+
+Budget & style
+Budget en stijl
+Bütçe ve tarz
+Budget & Stil
+Presupuesto y estilo
+预算与风格
+Бюджет и стиль
+
+Comfort level
+Comfortniveau
+Konfor seviyesi
+Komfortstufe
+Nivel de confort
+舒适度
+Уровень комфорта
+
+Pace
+Tempo
+Tempo
+Tempo
+Ritmo
+节奏
+Темп
+
+🐢 Relaxed
+🐢 Rustig
+🐢 Sakin
+🐢 Gemütlich
+🐢 Tranquilo
+🐢 悠闲
+🐢 Спокойный
+
+⚡ Packed
+⚡ Vol
+⚡ Dolu
+⚡ Voll
+⚡ Intenso
+⚡ 紧凑
+⚡ Насыщенный
+
+Maximum budget
+Maximumbudget
+En yüksek bütçe
+Höchstbudget
+Presupuesto máximo
+最高预算
+Максимальный бюджет
+
+(optional – plans above it are hidden)
+(optioneel – duurdere plannen worden verborgen)
+(isteğe bağlı; üstündekiler gizlenir)
+(optional – teurere Pläne werden ausgeblendet)
+(opcional: oculta planes más caros)
+（可选，超出的方案会隐藏）
+(необязательно: планы дороже скрываются)
+
+Getting there
+Erheen reizen
+Ulaşım
+Anreise
+Cómo llegar
+前往方式
+Как добраться
+
+Luggage
+Bagage
+Bagaj
+Gepäck
+Equipaje
+行李
+Багаж
+
+🎒 Carry-on only
+🎒 Alleen handbagage
+🎒 Yalnız kabin
+🎒 Nur Handgepäck
+🎒 Solo de mano
+🎒 仅手提
+🎒 Только ручная кладь
+
+🧳 + Checked bag
+🧳 + Ruimbagage
+🧳 + Verilen bagaj
+🧳 + Aufgabegepäck
+🧳 + Maleta facturada
+🧳 + 托运行李
+🧳 + Сдаваемый багаж
+
+Include flights from home in the budget
+Vluchten vanaf huis meetellen
+Uçuşları bütçeye kat
+Flüge ab Zuhause einrechnen
+Incluir vuelos en el presupuesto
+预算包含往返机票
+Учитывать перелёт из дома
+
+Comfort-zone dial
+Comfortzoneknop
+Konfor alanı ayarı
+Komfortzonen-Regler
+Dial de zona de confort
+舒适区旋钮
+Регулятор зоны комфорта
+
+Adds little dares to your days – from tasting something new to a sunrise swim.
+Voegt kleine uitdagingen toe – van iets nieuws proeven tot zwemmen bij zonsopgang.
+Günlerine küçük görevler ekler: yeni tat denemekten gün doğumunda yüzmeye.
+Kleine Mutproben – von Neuem probieren bis zum Schwimmen bei Sonnenaufgang.
+Añade pequeños retos: de probar algo nuevo a nadar al amanecer.
+每天加点小挑战，从尝新菜到日出游泳。
+Добавляет маленькие вызовы: от новой еды до заплыва на рассвете.
+
+😬 Spicy
+😬 Pittig
+😬 Cesur
+😬 Mutig
+😬 Picante
+😬 刺激
+😬 Острее
+
+🤯 Wild
+🤯 Wild
+🤯 Çılgın
+🤯 Wild
+🤯 Salvaje
+🤯 疯狂
+🤯 Безумно
+
+Create itineraries
+Reisschema's maken
+Programları oluştur
+Pläne erstellen
+Crear itinerarios
+生成行程
+Составить маршруты
+
+Visa, entry & safety
+Visum, inreis en veiligheid
+Vize, giriş ve güvenlik
+Visum, Einreise & Sicherheit
+Visado, entrada y seguridad
+签证、入境与安全
+Виза, въезд и безопасность
+
+No visa needed
+Geen visum nodig
+Vize gerekmez
+Kein Visum nötig
+Sin visado
+免签
+Виза не нужна
+
+Trip length: {n} days · {n1} nights
+Reisduur: {n} dagen · {n1} nachten
+Gezi süresi: {n} gün · {n1} gece
+Reisedauer: {n} Tage · {n1} Nächte
+Duración: {n} días · {n1} noches
+行程：{n} 天 {n1} 晚
+Длительность: {n} дн. · {n1} ноч.
