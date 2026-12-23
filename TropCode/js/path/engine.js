@@ -407,7 +407,7 @@ function viewLesson(lang, app, u, i) {
   const next = i + 1 < u.lessons.length ? { page: `u${u.n}l${i + 2}`, label: "Next lesson" } : u.project ? { page: "p" + u.n, label: "Build the project: " + u.project.title } : { page: "", label: "Back to the path" };
   app.innerHTML = `<section class="band"><div class="wrap tp tp-narrow">
     <div class="gtop"><a href="${href(lang)}" class="btn sm ghost">← Path</a><span class="status">Unit ${u.n} · lesson ${i + 1} of ${u.lessons.length}</span></div>
-    <div class="card lesson"><h2>${esc(l.t)}</h2>${l.body.map(p => `<p${lang === "js" ? "" : ' translate="no"'}>${rich(p)}</p>`).join("")}
+    <div class="card lesson"><h2>${esc(l.t)}</h2>${l.body.map(p => `<p${lang === "js" || lang === "py" ? "" : ' translate="no"'}>${rich(p)}</p>`).join("")}
       <pre class="code">${A.hlCode(l.ex, lang)}</pre>
       <button class="btn sm" id="tpEx">▶ Run this example</button>
       <div class="preview tp-view hidden" id="tpExView"></div><div class="console hidden" id="tpExOut"></div></div>
