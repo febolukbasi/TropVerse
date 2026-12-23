@@ -176,12 +176,12 @@
   G.push({
     id: "code", name: "Codebreaker", group: "Puzzles", blurb: "Crack four hidden colours", more: ["tropsecret", "Real codes in TropSecret"],
     icon: '<rect x="3" y="8" width="18" height="8" rx="4"/><circle cx="7.5" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="16.500" cy="12" r="1.3"/>',
-    how: "Find the four colours and their order in eight tries. Colours can repeat. After each try, a green dot means a right colour in the right place and a yellow dot means a right colour in the wrong place.",
+    how: "Find the four colours and their order in eight tries. Colours can repeat. After each try you get two counts: colours in the right place, and right colours in the wrong place. The counts don't say which pegs they are.",
     make: codeMake,
     play(el, q, p, api) {
       p.g = p.g || []; let now = [];
       const draw = () => {
-        const rows = p.g.map((g) => { const [a, b] = mark(q.c, g); return `<li><span class="pegs">${g.map((c) => `<i class="peg" style="--p:${c}" role="img" aria-label="${PEG_NAMES[c]}"></i>`).join("")}</span><span class="keys" role="img" aria-label="${a} in the right place, ${b} in the wrong place">${"<i class='k a'></i>".repeat(a)}${"<i class='k b'></i>".repeat(b)}${"<i class='k'></i>".repeat(4 - a - b)}</span></li>`; }).join("");
+        const rows = p.g.map((g) => { const [a, b] = mark(q.c, g); return `<li><span class="pegs">${g.map((c) => `<i class="peg" style="--p:${c}" role="img" aria-label="${PEG_NAMES[c]}"></i>`).join("")}</span><span class="marks"><span><b>✓</b> ${a} right place</span><span><b>↔</b> ${b} wrong place</span></span></li>`; }).join("");
         el.innerHTML = `<ol class="code">${rows}</ol>${api.done ? `<p class="g-q" style="text-align:center">The code</p><div class="pegs mid">${q.c.map((c) => `<i class="peg" style="--p:${c}" role="img" aria-label="${PEG_NAMES[c]}"></i>`).join("")}</div>` : `<p class="g-count"><span>Try ${p.g.length + 1} of ${TRIES}</span><span></span></p><div class="pegs mid">${[0, 1, 2, 3].map((i) => `<button type="button" class="peg ${now[i] === undefined ? "none" : ""}" data-s="${i}" style="--p:${now[i]}" aria-label="Place ${i + 1}: ${now[i] === undefined ? "empty" : PEG_NAMES[now[i]] + ", tap to remove"}"></button>`).join("")}</div><div class="pegs mid pick">${PEGS.map((_, c) => `<button type="button" class="peg" data-c="${c}" style="--p:${c}" aria-label="${PEG_NAMES[c]}"></button>`).join("")}</div>${row(`<button class="tv-btn tv-btn--primary" type="button" id="ok" ${now.filter((x) => x !== undefined).length === 4 ? "" : "disabled"}>Try this code</button><button class="tv-btn tv-btn--ghost" type="button" id="stop">Give up</button>`)}`}`;
       };
       const result = () => p.g.map((g) => { const [a, b] = mark(q.c, g); return "🟢".repeat(a) + "🟡".repeat(b) || "➖"; }).join("\n");

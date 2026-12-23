@@ -95,13 +95,13 @@ Descubre cuatro colores ocultos
 破解四个隐藏颜色
 Разгадай четыре скрытых цвета
 
-Find the four colours and their order in eight tries. Colours can repeat. After each try, a green dot means a right colour in the right place and a yellow dot means a right colour in the wrong place.
-Vind de vier kleuren en hun volgorde in acht pogingen. Kleuren mogen vaker voorkomen. Na elke poging betekent een groene stip een goede kleur op de goede plek en een gele stip een goede kleur op de verkeerde plek.
-Dört rengi ve sırasını sekiz denemede bul. Renkler tekrar edebilir. Her denemeden sonra yeşil nokta doğru rengin doğru yerde, sarı nokta doğru rengin yanlış yerde olduğunu gösterir.
-Finde die vier Farben und ihre Reihenfolge in acht Versuchen. Farben können sich wiederholen. Nach jedem Versuch heißt ein grüner Punkt: richtige Farbe am richtigen Platz, ein gelber: richtige Farbe am falschen Platz.
-Halla los cuatro colores y su orden en ocho intentos. Los colores pueden repetirse. Tras cada intento, un punto verde indica un color correcto en su sitio y uno amarillo, un color correcto en otro sitio.
-在八次内找出四种颜色及其顺序。颜色可以重复。每次尝试后，绿点表示颜色和位置都对，黄点表示颜色对但位置错。
-Угадай четыре цвета и их порядок за восемь попыток. Цвета могут повторяться. После каждой попытки зелёная точка значит верный цвет на верном месте, жёлтая значит верный цвет не на своём месте.
+Find the four colours and their order in eight tries. Colours can repeat. After each try you get two counts: colours in the right place, and right colours in the wrong place. The counts don't say which pegs they are.
+Vind de vier kleuren en hun volgorde in acht pogingen. Kleuren mogen vaker voorkomen. Na elke poging krijg je twee aantallen: kleuren op de goede plek en goede kleuren op de verkeerde plek. De aantallen zeggen niet welke pinnen het zijn.
+Dört rengi ve sırasını sekiz denemede bul. Renkler tekrar edebilir. Her denemeden sonra iki sayı alırsın: doğru yerdeki renkler ve yanlış yerdeki doğru renkler. Sayılar hangi taşlar olduğunu söylemez.
+Finde die vier Farben und ihre Reihenfolge in acht Versuchen. Farben können sich wiederholen. Nach jedem Versuch bekommst du zwei Zahlen: Farben am richtigen Platz und richtige Farben am falschen Platz. Die Zahlen sagen nicht, welche Stecker es sind.
+Halla los cuatro colores y su orden en ocho intentos. Los colores pueden repetirse. Tras cada intento ves dos cifras: colores en su sitio y colores correctos en otro sitio. Las cifras no dicen qué fichas son.
+在八次内找出四种颜色及其顺序。颜色可以重复。每次尝试后会给出两个数字：位置正确的颜色数，以及颜色对但位置错的数量。数字不会说明是哪几颗。
+Угадай четыре цвета и их порядок за восемь попыток. Цвета могут повторяться. После каждой попытки ты видишь два числа: цвета на своём месте и верные цвета не на месте. Числа не говорят, какие это фишки.
 
 Hint (−10)
 Hint (−10)
@@ -206,3 +206,35 @@ Unos pasos en la buena dirección
 🔥 {n} días seguidos en este.
 🔥 这一项已连续 {n} 天。
 🔥 {n} день подряд в этой игре.|🔥 {n} дня подряд в этой игре.|🔥 {n} дней подряд в этой игре.
+
+{n} right place
+{n} goede plek
+{n} doğru yerde
+{n} richtiger Platz
+{n} en su sitio
+{n} 个位置对
+{n} на месте
+
+{n} wrong place
+{n} verkeerde plek
+{n} yanlış yerde
+{n} falscher Platz
+{n} en otro sitio
+{n} 个位置错
+{n} не на месте
+
+Not today. Tomorrow there's a new one.
+Vandaag niet. Morgen is er een nieuwe.
+Bugün olmadı. Yarın yenisi var.
+Heute nicht. Morgen gibt es ein neues.
+Hoy no ha podido ser. Mañana hay uno nuevo.
+今天没成。明天有新的。
+Сегодня не вышло. Завтра будет новое.
+
+Find the English word. Green is the right letter in the right place, yellow is in the word but somewhere else.
+Zoek het Engelse woord. Groen is de goede letter op de goede plek, geel zit wel in het woord maar ergens anders.
+İngilizce kelimeyi bul. Yeşil doğru yerdeki doğru harftir, sarı kelimede var ama başka yerdedir.
+Finde das englische Wort. Grün ist der richtige Buchstabe am richtigen Platz, Gelb kommt im Wort an anderer Stelle vor.
+Encuentra la palabra en inglés. Verde es la letra correcta en su sitio; amarillo está en la palabra, pero en otro sitio.
+找出这个英语单词。绿色表示字母和位置都对，黄色表示单词里有这个字母但位置不对。
+Угадай английское слово. Зелёный цвет значит верная буква на своём месте, жёлтый значит буква есть в слове, но в другом месте.

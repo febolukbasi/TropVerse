@@ -223,7 +223,7 @@ html.d-playing main { padding-top: 14px; }
 .trail button.on { background: var(--tv-accent-soft); }
 .trail b { position: relative; z-index: 2; width: 62%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: var(--tv-text); color: var(--tv-surface); font: 700 15px var(--tv-font); }
 .trail button.head { border: 2px solid var(--tv-accent); }
-.code { list-style: none; padding: 0; margin: 0 auto 14px; max-width: 300px; display: grid; gap: 6px; }
+.code { list-style: none; padding: 0; margin: 0 auto 14px; max-width: 340px; display: grid; gap: 6px; }
 .code li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 10px; border-radius: 12px; background: var(--tv-raised); }
 .pegs { display: flex; gap: 8px; }
 .pegs.mid { justify-content: center; margin-bottom: 14px; flex-wrap: wrap; }
@@ -236,7 +236,5 @@ html.d-playing main { padding-top: 14px; }
 .pegs .peg[style="--p:5"] { background: #9557c9; }
 button.peg { width: 44px; height: 44px; cursor: pointer; }
 .pegs .peg.none { background: transparent; box-shadow: none; border: 2px dashed var(--tv-line-2); }
-.keys { display: grid; grid-template-columns: repeat(2, 12px); gap: 4px; }
-.keys .k { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--tv-line-2); }
-.keys .k.a { background: #35a86b; border-color: #35a86b; }
-.keys .k.b { background: #f4d03f; border-color: #c9a300; }
+.marks { display: grid; gap: 2px; font: 600 13px/1.25 var(--tv-font); color: var(--tv-text-2); text-align: left; min-width: 0; }
+.marks b { display: inline-block; width: 1.3em; color: var(--tv-text); }
