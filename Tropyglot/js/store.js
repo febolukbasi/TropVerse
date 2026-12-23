@@ -67,7 +67,9 @@ export function levelFromXP(xp) {
 }
 
 export function defaultData() {
-  const nav = normalizeLang(navigator.language || 'en') || 'en';
+  const picked = window.TropVerse?.lang; // the language picked in the TropVerse bar
+  const site = picked && picked !== 'en' ? picked : null;
+  const nav = normalizeLang(site || navigator.language || 'en') || 'en';
   return {
     v: 1, nativeLang: nav, uiLang: 'auto', targetLangs: [], level: 'beginner', dailyGoal: 50,
     interests: [], theme: 'auto', onboarded: false,
