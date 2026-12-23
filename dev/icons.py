@@ -61,6 +61,8 @@ GLYPHS = {
     # video ideas: a light bulb with a play triangle
     "tropcreator": f'<path d="M9 18h6"/><path d="M10 21.500h4"/><path d="M12 2.500a7 7 0 0 0-4 12.700c.700.500 1 1.200 1 2h6c0-.800.300-1.500 1-2a7 7 0 0 0-4-12.700z"/><path d="M10.500 7l4 2.800-4 2.800z" {F}/>',
     # tricks: a magic wand with sparkles
+    # spy: a hat and round glasses
+    "tropsecret": '<path d="M3 10.500h18"/><path d="M6 10.500l1.600-6.200c.200-.700 1-1.100 1.700-.800L12 4.600l2.700-1.100c.700-.300 1.500.100 1.700.800l1.600 6.200"/><circle cx="7.500" cy="17" r="3"/><circle cx="16.500" cy="17" r="3"/><path d="M10.500 16.500c.9-.8 2.100-.8 3 0"/>',
     "troptricks": f'<path d="M4 20L15 9"/><path d="M12.500 11.500l1.500 1.500"/><path d="M17.500 2.500l.900 2.100 2.100.900-2.100.900-.900 2.100-.900-2.100-2.100-.900 2.100-.900z" {F}/><path d="M8 4v3"/><path d="M6.500 5.500h3"/><path d="M19.500 13v3"/><path d="M18 14.500h3"/>',
     # music: two beamed notes
     "tropmusic": f'<path d="M9 18V5.5l11-2.2V16"/><path d="M9 9.2l11-2.2"/><ellipse cx="6.3" cy="18" rx="2.8" ry="2.3" {F}/><ellipse cx="17.3" cy="16" rx="2.8" ry="2.3" {F}/>',
