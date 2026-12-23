@@ -5,7 +5,7 @@ A .txt file is blocks of 7 lines separated by an empty line:
 English, Dutch, Turkish, German, Spanish, Mandarin (Simplified), Russian.
 {n}, {n1} = a number; {x}, {x1} = any text; <1>…</1> = a link or bold word inside a sentence.
 "a|b" = plural forms of the first number (Russian: one|few|many).
-Lines starting with # are comments.
+A # line on its own, or on top of a block, is a comment.
 lessons/<name>.txt holds long texts: it becomes <name>.<lang>.js, loaded only by a page whose
 tropverse.js tag says data-lessons="<name>".
 
@@ -22,10 +22,13 @@ problems, stale, total = [], [], 0
 def read(paths):
     entries, where = {}, {}
     for path in paths:
-        text = "\n".join(l for l in open(path, encoding="utf-8").read().split("\n") if not l.startswith("#"))
+        text = open(path, encoding="utf-8").read()
         for block in re.split(r"\n\s*\n", text):
             lines = [l.strip() for l in block.strip().split("\n")]
-            if lines == [""]:
+            # lessons about # ids have entries starting with #, so only extra lines on top of a block are comments
+            while len(lines) > 7 and lines[0].startswith("#"):
+                del lines[0]
+            if lines == [""] or all(l.startswith("#") for l in lines) and len(lines) != 7:
                 continue
             key = lines[0]
             name = os.path.basename(path)

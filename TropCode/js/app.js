@@ -628,7 +628,8 @@ function viewPractice(lang, lesson, at) {
   window.scrollTo(0, 0);
 }
 /* what a program should print stays as it is in every language */
-const goalHtml = g => esc(g).replace(/^(It should print:) (.*)$/, '<span>$1</span> <span translate="no">$2</span>');
+const goalHtml = g => esc(g).replace(/^(It should print:) (.*)$/, '<span>$1</span> <span translate="no">$2</span>')
+    .replace(/^(.*?) (HTML: .*)$/, '<span>$1</span> <span translate="no">$2</span>');
 function head(lang, kind, item) {
   const db = lang === "sql" && item.db ? sqlTables(item.db) : "";
   return `<div class="qhead"><span class="pill l${item.lvl}">${LVL[item.lvl]}</span>${item.topic ? `<span>${esc(item.topic)}</span>` : ""}<span>· #${items(lang, kind).indexOf(item) + 1} of ${items(lang, kind).length}</span>${item.ctx ? `<span class="ctx">${esc(item.ctx)}</span>` : ""}${S.s[item.id] ? '<span class="pass">✓ solved</span>' : ""}</div>` + db;
@@ -722,7 +723,7 @@ function playBug(lang, item, card) {
 function playBlank(lang, item, card) {
   const st = { id: item.id };
   const [a, b] = item.code.split("____");
-  card.innerHTML = head(lang, "blanks", item) + `<div class="q">${esc(item.prompt).replace(/^(Fill the gap so it prints:) (.*)$/, '$1 <span translate="no">$2</span>')}</div>
+  card.innerHTML = head(lang, "blanks", item) + `<div class="q">${esc(item.prompt).replace(/^(Fill the gap so (?:it prints|the result is):) (.*)$/, '$1 <span translate="no">$2</span>')}</div>
     <pre class="code">${hlCode(a, lang)}<input class="blank" aria-label="Missing code" autocomplete="off" autocapitalize="off" spellcheck="false">${hlCode(b, lang)}</pre>
     <div class="actions"><button class="btn sm pri" data-check>Check</button><button class="btn sm" data-hint>Hint</button><button class="btn sm ghost" data-skip>Skip</button><span class="sp"></span><span class="after"></span></div>
     <div class="fb hidden"></div>` + revealBlock(`<b>Answer:</b> <code>${item.accept.map(esc).join("</code> or <code>")}</code><p style="margin:8px 0 0">${esc(item.why)}</p>`);
