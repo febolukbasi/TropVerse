@@ -144,7 +144,7 @@
       const got = giftsIn(seen, lv), gift = !got.length ? "" : got.length > 2 ? ` You unlocked ${got.length} new themes.` : ` You unlocked ${got.map((g) => `${g.name} (${WHAT[g.kind]})`).join(" and ")}.`;
       TV.toast(`Level ${lv}!${titleOf(lv) === titleOf(seen) ? "" : ` New title: ${titleOf(lv)}.`}${gift}`, gift ? 6000 : 4000);
     }
-    if (names.length) TV.toast(names.length > 2 ? `${names.length} new badges` : `New badge: ${names.join(" and ")}`, 4000);
+    if (names.length) TV.toast(names.length > 2 ? `${names.length} badges earned` : `Badge earned: ${names.join(" and ")}`, 4000);
   }
   let timer = 0;
   const soon = (silent) => { clearTimeout(timer); timer = setTimeout(() => news(silent), 400); }; // after the tool has saved

@@ -136,7 +136,7 @@
     if (!state.items.length) {
       el.innerHTML = `<div class="hero">
         <div class="hero-text">
-          <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true">Ft</span><p class="eyebrow" style="margin:0">Your closet, styled</p></div>
+          <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7.5a2.2 2.2 0 1 1 2.2-2.2c0 1-.8 1.5-1.5 1.9-.5.3-.7.6-.7 1.1V9"/><path d="M12 9l-8.6 6.2c-.9.7-.4 2 .7 2h15.8c1.1 0 1.6-1.3.7-2z"/></svg></span><p class="eyebrow" style="margin:0">Your closet, styled</p></div>
           <h1>Turn photos of your clothes into outfits that <span class="tv-accent">actually go together.</span></h1>
           <p class="lead">Upload your pieces. TropFit reads their colours and builds balanced outfits for the occasion and the weather, using real styling rules instead of random picks.</p>
           <div class="row"><button class="btn primary lg" data-action="upload">${I.upload} Add clothing photos</button>

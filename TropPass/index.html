@@ -27,6 +27,7 @@
     .pw { flex: 1; min-width: 0; padding: 16px 18px; border-radius: 16px; border: 1px solid var(--tv-line); background: var(--tv-raised); font: 600 22px/1.4 var(--tv-mono); word-break: break-all; letter-spacing: 0.02em; user-select: all; }
     .pw .d { color: var(--tv-accent); } .pw .s { color: var(--tv-warn); }
     .out .tv-btn { height: auto; }
+    @media (max-width: 560px) { .pw { font-size: 19px; word-break: normal; overflow-wrap: anywhere; } .pw:only-of-type { flex-basis: 100%; } .out:has(.pw) { flex-wrap: wrap; } .out #copy { flex: 1; } .out #copy, .out #regen { min-height: 46px; } }
     .meter { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin: 14px 0 6px; }
     .meter i { height: 6px; border-radius: 9px; background: var(--tv-hover); }
     .meter.l1 i:nth-child(-n+1) { background: var(--tv-danger); }

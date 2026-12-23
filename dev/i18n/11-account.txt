@@ -647,21 +647,21 @@ Level {n}!
 {n} 级！
 Уровень {n}!
 
-{n} new badges
-{n} nieuwe badge|{n} nieuwe badges
-{n} yeni rozet
-{n} neues Abzeichen|{n} neue Abzeichen
-{n} insignia nueva|{n} insignias nuevas
-{n} 个新徽章
-{n} новый значок|{n} новых значка|{n} новых значков
+{n} badges earned
+{n} badge verdiend|{n} badges verdiend
+{n} rozet kazanıldı
+{n} Abzeichen verdient
+{n} insignia conseguida|{n} insignias conseguidas
+获得了 {n} 个徽章
+Получен {n} значок|Получено {n} значка|Получено {n} значков
 
-New badge: {x}
-Nieuwe badge: {x}
-Yeni rozet: {x}
-Neues Abzeichen: {x}
-Nueva insignia: {x}
-新徽章：{x}
-Новый значок: {x}
+Badge earned: {x}
+Badge verdiend: {x}
+Rozet kazanıldı: {x}
+Abzeichen verdient: {x}
+Insignia conseguida: {x}
+获得徽章：{x}
+Получен значок: {x}
 
 # themes
 House style

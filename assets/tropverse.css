@@ -1599,6 +1599,7 @@ button.tv-do__row:hover, button.tv-do__row:focus-visible { background: var(--tv-
 @media (max-width: 860px) { .tv-split { grid-template-columns: minmax(0, 1fr) !important; } } /* also when a page sets its own columns */
 @media (max-width: 560px) { .tv-segmented.tabs { flex-wrap: wrap; max-width: 100%; } .tv-segmented.tabs > * { flex: 0 0 auto; white-space: nowrap; } }
 .tv-select, .tv-input { max-width: 100%; }
+@media (max-width: 560px) { .tv-tabs > * { padding-left: 7px; padding-right: 7px; font-size: 13px; white-space: nowrap; } .tv-tabs { gap: 0; } }
 .tv-card, .tv-toast, .tv-h1, .tv-empty { overflow-wrap: break-word; }
 .tv-btn, .tv-chip, .tv-segmented > *, .tv-kpi b { overflow-wrap: normal; }
 .tv-toasts { width: max-content; max-width: calc(100vw - 24px); }
