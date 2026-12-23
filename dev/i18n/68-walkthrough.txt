@@ -1,0 +1,335 @@
+Alfa, Bravo, Charlie: spell it so nobody mishears.
+Alfa, Bravo, Charlie: spel het zo dat niemand het verkeerd verstaat.
+Alfa, Bravo, Charlie: kimse yanlış duymasın diye kodla.
+Alfa, Bravo, Charlie: buchstabiere so, dass sich niemand verhört.
+Alfa, Bravo, Charlie: deletrea sin que nadie entienda mal.
+Alfa、Bravo、Charlie：这样拼读，没人会听错。
+Alfa, Bravo, Charlie: диктуй по буквам, чтобы никто не ослышался.
+
+Alpha, beta, gamma: all 24 letters.
+Alfa, bèta, gamma: alle 24 letters.
+Alfa, beta, gama: 24 harfin hepsi.
+Alpha, Beta, Gamma: alle 24 Buchstaben.
+Alfa, beta, gamma: las 24 letras.
+Alpha、beta、gamma：全部 24 个字母。
+Альфа, бета, гамма: все 24 буквы.
+
+Letters you read with your fingertips.
+Letters die je met je vingertoppen leest.
+Parmak uçlarınla okunan harfler.
+Buchstaben, die man mit den Fingerspitzen liest.
+Letras que se leen con la yema de los dedos.
+用指尖阅读的字母。
+Буквы, которые читают кончиками пальцев.
+
+Spell words by holding two flags.
+Spel woorden met twee vlaggen.
+İki bayrak tutarak kelimeleri hecele.
+Buchstabiere Wörter mit zwei Flaggen.
+Deletrea palabras con dos banderas.
+手持两面旗子拼写单词。
+Передавай слова двумя флажками.
+
+Read the numbers on clocks and monuments.
+Lees de cijfers op klokken en monumenten.
+Saatlerdeki ve anıtlardaki sayıları oku.
+Lies die Zahlen auf Uhren und Denkmälern.
+Lee los números de relojes y monumentos.
+读懂钟表和纪念碑上的数字。
+Читай числа на часах и памятниках.
+
+Julius Caesar's trick: slide the alphabet.
+De truc van Julius Caesar: schuif het alfabet op.
+Jül Sezar'ın numarası: alfabeyi kaydır.
+Julius Cäsars Trick: das Alphabet verschieben.
+El truco de Julio César: desplaza el alfabeto.
+凯撒大帝的妙招：移动字母表。
+Трюк Юлия Цезаря: сдвинь алфавит.
+
+The mirror alphabet: A is Z.
+Het spiegelalfabet: A is Z.
+Ayna alfabesi: A, Z olur.
+Das gespiegelte Alphabet: A ist Z.
+El alfabeto espejo: la A es la Z.
+镜像字母表：A 就是 Z。
+Зеркальный алфавит: A — это Z.
+
+A secret word changes the shift every letter.
+Een geheim woord verandert de verschuiving bij elke letter.
+Gizli bir kelime her harfte kaydırmayı değiştirir.
+Ein geheimes Wort ändert die Verschiebung bei jedem Buchstaben.
+Una palabra secreta cambia el desplazamiento en cada letra.
+一个密钥词让每个字母的移位都不同。
+Секретное слово меняет сдвиг на каждой букве.
+
+Write in a zigzag, read in rows.
+Schrijf zigzaggend, lees per rij.
+Zikzak yaz, satır satır oku.
+Im Zickzack schreiben, zeilenweise lesen.
+Escribe en zigzag, lee por filas.
+之字形书写，按行读取。
+Пиши зигзагом, читай по строкам.
+
+The famous German cipher machine of the Second World War.
+De beroemde Duitse codeermachine uit de Tweede Wereldoorlog.
+İkinci Dünya Savaşı'nın ünlü Alman şifre makinesi.
+Die berühmte deutsche Chiffriermaschine des Zweiten Weltkriegs.
+La famosa máquina de cifrado alemana de la Segunda Guerra Mundial.
+二战中著名的德国密码机。
+Знаменитая немецкая шифровальная машина Второй мировой войны.
+
+Lost: what to do first
+Verdwaald: wat je eerst doet
+Kaybolunca: önce ne yapmalı
+Verirrt: was zuerst zu tun ist
+Perdido: qué hacer primero
+迷路了：先做什么
+Заблудился: что делать сначала
+
+Stop, think, look, plan.
+Stop, denk na, kijk, maak een plan.
+Dur, düşün, bak, planla.
+Anhalten, nachdenken, umschauen, planen.
+Para, piensa, observa y planifica.
+停下、思考、观察、计划。
+Остановись, подумай, осмотрись, составь план.
+
+Calling for help
+Hulp roepen
+Yardım çağırmak
+Hilfe rufen
+Pedir ayuda
+呼救
+Как позвать на помощь
+
+Which number, and what to say.
+Welk nummer, en wat je zegt.
+Hangi numara ve ne söylemeli.
+Welche Nummer und was man sagt.
+Qué número y qué decir.
+打哪个号码，说什么。
+Какой номер и что говорить.
+
+SOS and rescue signals
+SOS en reddingssignalen
+SOS ve kurtarma işaretleri
+SOS und Rettungssignale
+SOS y señales de rescate
+SOS 与求救信号
+SOS и сигналы спасателям
+
+Whistle, torch and marks a helicopter can read.
+Fluit, zaklamp en tekens die een helikopter kan lezen.
+Düdük, fener ve helikopterden okunabilen işaretler.
+Pfeife, Taschenlampe und Zeichen, die ein Hubschrauber lesen kann.
+Silbato, linterna y marcas que un helicóptero puede leer.
+哨子、手电和直升机能看懂的标记。
+Свисток, фонарь и знаки, видные с вертолёта.
+
+Finding north
+Het noorden vinden
+Kuzeyi bulmak
+Norden finden
+Encontrar el norte
+寻找北方
+Как найти север
+
+With the sun, or with the stars.
+Met de zon of met de sterren.
+Güneşle ya da yıldızlarla.
+Mit der Sonne oder den Sternen.
+Con el sol o con las estrellas.
+靠太阳，或靠星星。
+По солнцу или по звёздам.
+
+Reading a map
+Een kaart lezen
+Harita okumak
+Karten lesen
+Leer un mapa
+读地图
+Чтение карты
+
+Grid references, scale and hills.
+Coördinaten, schaal en heuvels.
+Kare koordinatları, ölçek ve tepeler.
+Gitterkoordinaten, Maßstab und Höhen.
+Coordenadas, escala y relieve.
+网格坐标、比例尺和山丘。
+Координаты по сетке, масштаб и рельеф.
+
+Reading the weather
+Het weer lezen
+Havayı okumak
+Das Wetter lesen
+Leer el tiempo
+看天气
+Как читать погоду
+
+Clouds that warn you, and lightning.
+Wolken die je waarschuwen, en bliksem.
+Uyaran bulutlar ve yıldırım.
+Warnende Wolken und Blitze.
+Nubes que avisan, y los rayos.
+预警的云和雷电。
+Облака-предвестники и молния.
+
+Dangerous cold
+Gevaarlijke kou
+Tehlikeli soğuk
+Gefährliche Kälte
+Frío peligroso
+危险的寒冷
+Опасный холод
+
+Spot hypothermia and act.
+Onderkoeling herkennen en handelen.
+Hipotermiyi fark et ve harekete geç.
+Unterkühlung erkennen und handeln.
+Reconoce la hipotermia y actúa.
+识别失温并采取行动。
+Распознай переохлаждение и действуй.
+
+Very hard
+Heel moeilijk
+Çok zor
+Sehr schwer
+Muy difícil
+很难
+Очень сложно
+
+A piano you can play with mouse, touch or keyboard (it shows any scale or chord and records your melody), a beat maker for drums, bass and melody, a precise metronome with a speed trainer, a microphone tuner, and ear training for intervals and chords.
+Een piano die je met muis, vinger of toetsenbord bespeelt (met elke toonladder of akkoord, en hij neemt je melodie op), een beatmaker voor drums, bas en melodie, een precieze metronoom met snelheidstrainer, een stemapparaat met microfoon en gehoortraining voor intervallen en akkoorden.
+Fareyle, dokunarak ya da klavyeyle çalınan bir piyano (her gamı ve akoru gösterir, melodini kaydeder), davul, bas ve melodi için ritim yapıcı, hız çalıştırıcılı hassas bir metronom, mikrofonlu akort aleti ve aralık ile akor kulak eğitimi.
+Ein Klavier für Maus, Touch oder Tastatur (zeigt jede Tonleiter und jeden Akkord und nimmt deine Melodie auf), ein Beatmaker für Drums, Bass und Melodie, ein genaues Metronom mit Tempotrainer, ein Stimmgerät mit Mikrofon und Gehörbildung für Intervalle und Akkorde.
+Un piano para tocar con ratón, dedo o teclado (muestra cualquier escala o acorde y graba tu melodía), un creador de ritmos con batería, bajo y melodía, un metrónomo preciso con entrenador de velocidad, un afinador con micrófono y entrenamiento auditivo de intervalos y acordes.
+可用鼠标、触摸或键盘弹奏的钢琴（显示任意音阶或和弦并录下旋律），鼓、贝斯和旋律的节拍制作器，带速度训练的精准节拍器，麦克风调音器，以及音程与和弦的听力训练。
+Пианино для мыши, пальца или клавиатуры (показывает любую гамму и аккорд и записывает мелодию), создатель битов с ударными, басом и мелодией, точный метроном с тренировкой скорости, тюнер через микрофон и тренировка слуха на интервалы и аккорды.
+
+Tap squares to switch sounds on, or drag to fill a row. Tap a name on the left to hear it. Bass and melody only offer notes from your scale, so they fit together. The beat keeps going on the Piano tab, so you can play along. Keys:
+Tik op vakjes om geluiden aan te zetten, of sleep om een rij te vullen. Tik links op een naam om hem te horen. Bas en melodie bieden alleen noten uit je toonladder, zodat ze bij elkaar passen. De beat loopt door op het tabblad Piano, dus je kunt meespelen. Toetsen:
+Sesleri açmak için karelere dokun ya da bir satırı doldurmak için sürükle. Duymak için soldaki ada dokun. Bas ve melodi yalnızca gamındaki notaları sunar, böylece uyumlu olur. Ritim Piyano sekmesinde de sürer, eşlik edebilirsin. Tuşlar:
+Tippe auf Felder, um Klänge einzuschalten, oder ziehe, um eine Reihe zu füllen. Tippe links auf einen Namen, um ihn zu hören. Bass und Melodie bieten nur Töne deiner Tonleiter, damit alles zusammenpasst. Der Beat läuft im Klavier-Tab weiter, du kannst also mitspielen. Tasten:
+Toca las casillas para activar sonidos o arrastra para llenar una fila. Toca un nombre a la izquierda para oírlo. El bajo y la melodía solo ofrecen notas de tu escala, así encajan. El ritmo sigue en la pestaña Piano, para que toques encima. Teclas:
+点方格开启声音，或拖动填满一行。点左侧名称可试听。贝斯和旋律只提供你音阶里的音，所以听起来和谐。切到钢琴页节拍仍在继续，可以跟着弹。按键：
+Нажимай клетки, чтобы включить звуки, или проведи, чтобы заполнить ряд. Нажми на название слева, чтобы услышать. Бас и мелодия предлагают только ноты твоей гаммы, поэтому звучат слаженно. Бит играет и на вкладке «Пианино», можно подыгрывать. Клавиши:
+
+play,
+afspelen,
+çal,
+abspielen,
+reproducir,
+播放，
+— играть,
+
+Tip: link intervals to songs you know. Perfect 4th = “Here comes the bride”, perfect 5th = Star Wars theme, major 6th = “My Bonnie”, octave = “Somewhere over the rainbow”.
+Tip: koppel intervallen aan liedjes die je kent. Reine kwart = “Here comes the bride”, reine kwint = de Star Wars-tune, grote sext = “My Bonnie”, octaaf = “Somewhere over the rainbow”.
+İpucu: aralıkları bildiğin şarkılarla eşleştir. Tam dörtlü = “Here comes the bride”, tam beşli = Star Wars teması, büyük altılı = “My Bonnie”, oktav = “Somewhere over the rainbow”.
+Tipp: Verbinde Intervalle mit bekannten Liedern. Reine Quarte = „Here comes the bride“, reine Quinte = Star-Wars-Thema, große Sexte = „My Bonnie“, Oktave = „Somewhere over the rainbow“.
+Consejo: asocia los intervalos a canciones que conozcas. Cuarta justa = “Here comes the bride”, quinta justa = tema de Star Wars, sexta mayor = “My Bonnie”, octava = “Somewhere over the rainbow”.
+技巧：把音程和熟悉的歌联系起来。纯四度 =“Here comes the bride”，纯五度 =《星球大战》主题曲，大六度 =“My Bonnie”，八度 =“Somewhere over the rainbow”。
+Совет: связывай интервалы со знакомыми мелодиями. Чистая кварта — “Here comes the bride”, чистая квинта — тема «Звёздных войн», большая секста — “My Bonnie”, октава — “Somewhere over the rainbow”.
+
+A simple drawing board with brush, marker, shapes, text and paint bucket, plus a pixel art maker for small animations you can save as a GIF. Works with mouse, finger or stylus (with pressure) and keeps everything in your own gallery.
+Een eenvoudig tekenbord met penseel, stift, vormen, tekst en verfemmer, plus een pixel-artmaker voor kleine animaties die je als GIF bewaart. Werkt met muis, vinger of stylus (met druk) en bewaart alles in je eigen galerij.
+Fırça, keçeli kalem, şekiller, metin ve boya kovası olan sade bir çizim tahtası; ayrıca GIF olarak kaydedilen küçük animasyonlar için piksel sanatı aracı. Fare, parmak ya da kalemle (basınç duyarlı) çalışır ve her şeyi kendi galerinde tutar.
+Ein einfaches Zeichenbrett mit Pinsel, Marker, Formen, Text und Farbeimer, dazu ein Pixel-Art-Werkzeug für kleine Animationen, die du als GIF speicherst. Funktioniert mit Maus, Finger oder Stift (mit Druck) und bewahrt alles in deiner eigenen Galerie auf.
+Un tablero de dibujo sencillo con pincel, rotulador, formas, texto y bote de pintura, y un editor de pixel art para pequeñas animaciones que se guardan como GIF. Funciona con ratón, dedo o lápiz (con presión) y lo guarda todo en tu galería.
+简单的画板，有画笔、马克笔、形状、文字和油漆桶，还有可将小动画存为 GIF 的像素画工具。支持鼠标、手指或触控笔（带压感），作品都保存在你的画廊里。
+Простая доска для рисования с кистью, маркером, фигурами, текстом и заливкой, а также редактор пиксель-арта для небольших анимаций в GIF. Работает с мышью, пальцем или стилусом (с нажимом) и хранит всё в твоей галерее.
+
+Tell us what you can spend – total or per person – and we only show trips that fit. Every plan includes flights from your home city, stays, food and activities, with a per-person split for groups.
+Vertel wat je kunt uitgeven, in totaal of per persoon, en we tonen alleen reizen die passen. Elk plan bevat vluchten vanuit jouw stad, verblijf, eten en activiteiten, met een verdeling per persoon voor groepen.
+Ne kadar harcayabileceğini söyle (toplam ya da kişi başı), yalnızca bütçene uyan gezileri gösterelim. Her planda şehrinden uçuş, konaklama, yemek ve etkinlikler var; gruplar için kişi başı bölüşüm de.
+Sag uns, was du ausgeben kannst, insgesamt oder pro Person, und wir zeigen nur passende Reisen. Jeder Plan enthält Flüge ab deiner Stadt, Unterkunft, Essen und Aktivitäten, für Gruppen mit Aufteilung pro Person.
+Dinos cuánto puedes gastar, en total o por persona, y solo verás viajes que encajen. Cada plan incluye vuelos desde tu ciudad, alojamiento, comida y actividades, con reparto por persona para grupos.
+告诉我们你的预算（总额或人均），只显示负担得起的行程。每个计划都包含从你所在城市出发的航班、住宿、餐饮和活动，团体出行还会按人分摊。
+Укажи, сколько можешь потратить, всего или на человека, и мы покажем только подходящие поездки. В каждом плане есть перелёт из твоего города, жильё, еда и развлечения, а для групп — доля каждого.
+
+Add all the passports you hold – and your friends' – and see who needs a visa, an e-visa or nothing at all. Each country gets a calm, honest safety summary, the emergency number and the plug type.
+Voeg alle paspoorten toe die je hebt, ook die van je vrienden, en zie wie een visum, een e-visum of niets nodig heeft. Elk land krijgt een rustig, eerlijk veiligheidsoverzicht, het alarmnummer en het stekkertype.
+Sahip olduğun tüm pasaportları (arkadaşlarınınkini de) ekle ve kime vize, e-vize gerektiğini ya da hiçbir şey gerekmediğini gör. Her ülke için sakin ve dürüst bir güvenlik özeti, acil numarası ve priz tipi var.
+Füge alle Pässe hinzu, die du hast, auch die deiner Freunde, und sieh, wer ein Visum, ein E-Visum oder gar nichts braucht. Jedes Land hat eine ruhige, ehrliche Sicherheitsübersicht, die Notrufnummer und den Steckertyp.
+Añade todos tus pasaportes, y los de tus amigos, y mira quién necesita visado, visado electrónico o nada. Cada país tiene un resumen de seguridad sereno y sincero, el número de emergencias y el tipo de enchufe.
+添加你和朋友持有的所有护照，看看谁需要签证、电子签或什么都不用。每个国家都有冷静客观的安全概况、紧急电话和插头类型。
+Добавь все свои паспорта и паспорта друзей и узнай, кому нужна виза, электронная виза или ничего. По каждой стране — спокойная и честная сводка о безопасности, номер экстренной помощи и тип розеток.
+
+Browse every destination on a map, coloured by what a typical day costs. Filter by budget, month and trip type, open local prices for coffee, meals, hotels and transport, and put up to four places side by side.
+Bekijk elke bestemming op een kaart, gekleurd naar wat een gewone dag kost. Filter op budget, maand en soort reis, bekijk lokale prijzen voor koffie, maaltijden, hotels en vervoer en zet tot vier plekken naast elkaar.
+Tüm varış yerlerini, sıradan bir günün maliyetine göre renklendirilmiş haritada gez. Bütçe, ay ve gezi türüne göre süz; kahve, yemek, otel ve ulaşım fiyatlarına bak ve dört yere kadar karşılaştır.
+Stöbere auf einer Karte durch alle Ziele, eingefärbt nach den Kosten eines typischen Tages. Filtere nach Budget, Monat und Reiseart, sieh dir Preise für Kaffee, Essen, Hotels und Verkehr an und vergleiche bis zu vier Orte.
+Explora todos los destinos en un mapa coloreado según lo que cuesta un día normal. Filtra por presupuesto, mes y tipo de viaje, consulta precios de café, comidas, hoteles y transporte y compara hasta cuatro lugares.
+在地图上浏览所有目的地，按日常一天的花费着色。按预算、月份和旅行类型筛选，查看咖啡、餐饮、酒店和交通价格，最多并排比较四个地方。
+Смотри все направления на карте, раскрашенной по стоимости обычного дня. Фильтруй по бюджету, месяцу и типу поездки, открывай цены на кофе, еду, отели и транспорт и сравнивай до четырёх мест.
+
+Daily costs are built from typical local prices (coffee, meals, hotels, transport and sights) per country, and exchange rates update daily. Weather comes from real measurements via Open-Meteo – a live forecast for the next two weeks, otherwise last year's records for your dates. Flight prices are estimates – the flight and hotel buttons open real search results with your dates filled in. Visa and safety information was checked in December 2026, but rules change, so always confirm on the official sites we link to.
+Dagkosten zijn opgebouwd uit gewone lokale prijzen (koffie, maaltijden, hotels, vervoer en bezienswaardigheden) per land, en wisselkoersen worden dagelijks bijgewerkt. Het weer komt van echte metingen via Open-Meteo: een verwachting voor de komende twee weken, anders de cijfers van vorig jaar voor jouw data. Vluchtprijzen zijn schattingen; de knoppen voor vluchten en hotels openen echte zoekresultaten met jouw data. Visum- en veiligheidsinformatie is in december 2026 gecontroleerd, maar regels veranderen, dus controleer altijd op de officiële sites waar we naar linken.
+Günlük maliyetler her ülkenin tipik yerel fiyatlarından (kahve, yemek, otel, ulaşım ve gezilecek yerler) hesaplanır; döviz kurları her gün güncellenir. Hava durumu Open-Meteo üzerinden gerçek ölçümlerden gelir: önümüzdeki iki hafta için canlı tahmin, sonrası için geçen yılın aynı tarihleri. Uçuş fiyatları tahminidir; uçuş ve otel düğmeleri tarihlerinle gerçek arama sonuçları açar. Vize ve güvenlik bilgileri Aralık 2026'da kontrol edildi ama kurallar değişir, bağlantı verdiğimiz resmi sitelerden mutlaka doğrula.
+Die Tageskosten beruhen auf typischen Preisen vor Ort (Kaffee, Essen, Hotels, Verkehr und Sehenswürdigkeiten) je Land, Wechselkurse werden täglich aktualisiert. Das Wetter stammt aus echten Messungen über Open-Meteo: eine Vorhersage für die nächsten zwei Wochen, sonst die Werte des Vorjahres für deine Daten. Flugpreise sind Schätzungen; die Flug- und Hotelknöpfe öffnen echte Suchergebnisse mit deinen Daten. Visa- und Sicherheitsangaben wurden im Dezember 2026 geprüft, doch Regeln ändern sich, also prüfe immer auf den verlinkten offiziellen Seiten.
+El coste diario se calcula con precios locales típicos (café, comidas, hoteles, transporte y visitas) de cada país, y los tipos de cambio se actualizan a diario. El tiempo procede de mediciones reales de Open-Meteo: previsión para las próximas dos semanas y, si no, los datos del año pasado para tus fechas. Los precios de vuelos son estimaciones; los botones de vuelos y hoteles abren búsquedas reales con tus fechas. La información de visados y seguridad se revisó en diciembre de 2026, pero las normas cambian, así que confírmala en las webs oficiales que enlazamos.
+每日花费根据各国当地常见价格（咖啡、餐饮、酒店、交通和景点）计算，汇率每日更新。天气来自 Open-Meteo 的实测数据：未来两周为实时预报，否则使用去年同期记录。机票价格为估算，航班和酒店按钮会按你的日期打开真实搜索结果。签证和安全信息于 2026 年 12 月核对，但规定会变化，请务必在我们链接的官方网站确认。
+Дневные расходы рассчитаны по типичным местным ценам (кофе, еда, отели, транспорт и достопримечательности), курсы валют обновляются ежедневно. Погода — из реальных измерений через Open-Meteo: прогноз на две недели, дальше — прошлогодние данные на твои даты. Цены на перелёты приблизительные; кнопки рейсов и отелей открывают настоящий поиск с твоими датами. Информация о визах и безопасности проверена в декабре 2026 года, но правила меняются, поэтому сверяйся с официальными сайтами по ссылкам.
+
+Scripts, driving side, road lines, plates, phone codes, landscapes and drills.
+Schriften, rijrichting, wegmarkeringen, kentekens, landnummers, landschappen en oefeningen.
+Yazı sistemleri, trafik yönü, yol çizgileri, plakalar, telefon kodları, manzaralar ve alıştırmalar.
+Schriften, Fahrtrichtung, Fahrbahnmarkierungen, Kennzeichen, Vorwahlen, Landschaften und Übungen.
+Escrituras, lado de circulación, líneas de carretera, matrículas, prefijos, paisajes y ejercicios.
+文字、行驶方向、道路标线、车牌、电话区号、地貌和练习。
+Письменности, сторона движения, разметка, номера машин, телефонные коды, пейзажи и тренировки.
+
+Blunder check, openings, tactics, mates, endgames, rated puzzles and board drills.
+Blundercontrole, openingen, tactiek, mat, eindspelen, puzzels met rating en bordoefeningen.
+Hata kontrolü, açılışlar, taktikler, matlar, oyun sonları, dereceli bulmacalar ve tahta alıştırmaları.
+Patzer-Check, Eröffnungen, Taktik, Matts, Endspiele, gewertete Aufgaben und Brettübungen.
+Revisión de errores, aperturas, táctica, mates, finales, problemas puntuados y ejercicios de tablero.
+漏着检查、开局、战术、将杀、残局、等级分题目和棋盘练习。
+Проверка зевков, дебюты, тактика, маты, эндшпили, задачи с рейтингом и тренировки на доске.
+
+Normal text: jumps over the lazy dog. Body copy at 16px needs a ratio of at least 4.5:1 to pass AA.
+Gewone tekst: springt over de luie hond. Lopende tekst van 16px heeft een verhouding van minstens 4,5:1 nodig voor AA.
+Normal metin: tembel köpeğin üstünden atlar. 16px gövde metni AA için en az 4,5:1 oran ister.
+Normaler Text: springt über den faulen Hund. Fließtext in 16px braucht für AA ein Verhältnis von mindestens 4,5:1.
+Texto normal: salta sobre el perro perezoso. El texto de 16px necesita al menos 4,5:1 para cumplir AA.
+普通文本：跳过那只懒狗。16px 正文需要至少 4.5:1 的对比度才能通过 AA。
+Обычный текст: прыгает через ленивую собаку. Основному тексту 16px нужно не менее 4,5:1 для AA.
+
+(24px and up, or 18.66px and up when bold) needs 3:1 for AA and 4.5:1 for AAA.
+(24px en groter, of 18,66px en groter indien vet) heeft 3:1 nodig voor AA en 4,5:1 voor AAA.
+(24px ve üstü, ya da kalınsa 18,66px ve üstü) AA için 3:1, AAA için 4,5:1 ister.
+(ab 24px, oder ab 18,66px fett) braucht 3:1 für AA und 4,5:1 für AAA.
+(desde 24px, o desde 18,66px en negrita) necesita 3:1 para AA y 4,5:1 para AAA.
+（24px 及以上，或加粗时 18.66px 及以上）AA 需要 3:1，AAA 需要 4.5:1。
+(от 24px или от 18,66px жирным) нужно 3:1 для AA и 4,5:1 для AAA.
+
+UI components and graphics
+UI-onderdelen en afbeeldingen
+Arayüz öğeleri ve grafikler
+UI-Elemente und Grafiken
+Componentes y gráficos de interfaz
+界面组件和图形
+Элементы интерфейса и графика
+
+such as icons, input borders and focus rings need 3:1 (WCAG 1.4.11).
+zoals iconen, randen van invoervelden en focusringen, hebben 3:1 nodig (WCAG 1.4.11).
+(simgeler, giriş kenarlıkları, odak halkaları) 3:1 ister (WCAG 1.4.11).
+wie Symbole, Feldränder und Fokusringe brauchen 3:1 (WCAG 1.4.11).
+como iconos, bordes de campos y anillos de foco, necesitan 3:1 (WCAG 1.4.11).
+如图标、输入框边框和焦点环，需要 3:1（WCAG 1.4.11）。
+вроде значков, рамок полей и обводки фокуса требуют 3:1 (WCAG 1.4.11).
+
+The ratio runs from 1:1 (same color) to 21:1 (black on white). TropPalette never rounds a ratio up, so a pass is a real pass.
+De verhouding loopt van 1:1 (dezelfde kleur) tot 21:1 (zwart op wit). TropPalette rondt nooit naar boven af, dus geslaagd is echt geslaagd.
+Oran 1:1 (aynı renk) ile 21:1 (beyaz üstüne siyah) arasındadır. TropPalette oranı asla yukarı yuvarlamaz; geçen gerçekten geçmiştir.
+Das Verhältnis reicht von 1:1 (gleiche Farbe) bis 21:1 (Schwarz auf Weiß). TropPalette rundet nie auf, bestanden heißt also wirklich bestanden.
+La relación va de 1:1 (mismo color) a 21:1 (negro sobre blanco). TropPalette nunca redondea hacia arriba, así que aprobar es aprobar de verdad.
+对比度从 1:1（同色）到 21:1（白底黑字）。TropPalette 从不向上取整，通过就是真的通过。
+Контраст — от 1:1 (один цвет) до 21:1 (чёрный на белом). TropPalette никогда не округляет вверх, так что «пройдено» значит пройдено.
+
+TropPalette · Made for designers and developers · Runs fully in your browser
+TropPalette · Gemaakt voor ontwerpers en ontwikkelaars · Draait helemaal in je browser
+TropPalette · Tasarımcılar ve geliştiriciler için · Tamamen tarayıcında çalışır
+TropPalette · Für Designer und Entwickler · Läuft ganz in deinem Browser
+TropPalette · Para diseñadores y desarrolladores · Funciona todo en tu navegador
+TropPalette · 为设计师和开发者打造 · 完全在浏览器中运行
+TropPalette · Для дизайнеров и разработчиков · Работает целиком в браузере

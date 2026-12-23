@@ -98,7 +98,7 @@
     v.replaceChildren(card(`<span class="tv-eyebrow">Your agent rank</span><h2 class="ts-rank">${r.name}</h2>
       <div class="ts-meter" role="progressbar" aria-label="Progress to the next rank" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${pct}"><i style="width:${pct}%"></i></div>
       <p class="tv-small">${r.points} points. ${r.next ? `${r.next[1] - r.points} more to become ${r.next[0]}.` : "The highest rank there is."}</p>
-      <p class="tv-small ts-ranks">${RANKS.map((x, i) => (i === r.i ? `<b>${x[0]}</b>` : x[0])).join(" → ")}</p>`, "ts-rankcard"));
+      <p class="tv-small ts-ranks">${RANKS.map((x, i) => { const n = window.TropVerse?.t?.(x[0]) || x[0]; return i === r.i ? `<b>${n}</b>` : n; }).join(" → ")}</p>`, "ts-rankcard"));
     sections.forEach((s) => s.home(v));
   }
   let cleanups = [];
