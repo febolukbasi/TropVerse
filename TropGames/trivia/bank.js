@@ -509,7 +509,7 @@ body|How many lungs does a healthy human have?|2|1|3|4
 body|Which organ do we mainly think with?|Brain|Heart|Liver|Spleen
 body|What is the hard case of bone around the brain called?|Skull|Ribcage|Pelvis|Spine
 body|Which part of the body does a dentist look after?|Teeth|Feet|Eyes|Skin
-body|What carries oxygen around in the blood?|Red blood cells|White blood cells|Platelets|Plasma
+body|What carries oxygen around in the blood?|Red blood cells|White blood cells|Platelets|Antibodies
 body|Where is the kneecap?|In the knee|In the elbow|In the shoulder|In the ankle
 body|How many chambers does the human heart have?|4|2|3|6|2
 body|Which organs filter the blood to make urine?|Kidneys|Lungs|Spleen|Pancreas|2
@@ -524,7 +524,7 @@ body|Which protein gives blood its red colour?|Haemoglobin|Insulin|Keratin|Colla
 body|Which part of the brain mainly controls balance?|Cerebellum|Cerebrum|Hypothalamus|Frontal lobe|2
 body|What are nails and hair mostly made of?|Keratin|Calcium|Cartilage|Elastin|2
 body|What is the largest bone of the pelvis called?|Ilium|Ischium|Pubis|Sacrum|3
-body|Which gland at the base of the brain is often called the master gland?|Pituitary|Thyroid|Adrenal|Pineal|3
+body|Which gland sits at the base of the brain, just below the hypothalamus?|Pituitary|Thyroid|Adrenal|Pineal|3
 body|Where is the stirrup bone?|Middle ear|Ankle|Wrist|Jaw|3
 body|Which vitamin is needed by the liver to make several clotting factors?|Vitamin K|Vitamin C|Vitamin B1|Vitamin E|3
 body|What are the tiny air sacs in the lungs called?|Alveoli|Villi|Nephrons|Bronchioles|3
@@ -661,7 +661,6 @@ food|What is the main ingredient of traditional Ethiopian injera?|Teff|Millet|So
 food|In 2022 UNESCO listed the borscht-cooking culture of which country?|Ukraine|Georgia|Lithuania|Belarus|3
 food|Which fermented milk drink is made with "grains" of bacteria and yeast?|Kefir|Lassi|Ayran|Buttermilk|3
 lang|What is a word or phrase that reads the same backwards?|Palindrome|Anagram|Acrostic|Oxymoron|2
-lang|Which of these is an oxymoron?|Deafening silence|Bright light|Busy as a bee|The wind whispered|2
 lang|What is the plural of "criterion"?|Criteria|Criterions|Criterias|Criterion|2
 lang|What does "carpe diem" mean?|Seize the day|Buyer beware|Know yourself|Time flies|2
 lang|Which language has the words "obrigado" and "saudade"?|Portuguese|Spanish|Italian|Romanian|2
