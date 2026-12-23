@@ -206,6 +206,16 @@
   });
   $("saveBtn").addEventListener("click", saveArt);
   $("png").addEventListener("click", () => { finishText(); cv.toBlob((b) => { const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = ($("name").value.trim() || "drawing").replace(/[^\w\- ]+/g, "") + ".png"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }); });
+  // on a phone, the share sheet is the easy way to Photos or a chat
+  $("sharePic").hidden = !(navigator.canShare && navigator.canShare({ files: [new File([""], "a.png", { type: "image/png" })] }));
+  $("sharePic").addEventListener("click", () => {
+    finishText();
+    cv.toBlob(async (b) => {
+      const file = new File([b], (($("name").value.trim() || "drawing").replace(/[^\w\- ]+/g, "") || "drawing") + ".png", { type: "image/png" });
+      try { await navigator.share({ files: [file] }); }
+      catch (e) { if (e.name !== "AbortError") TV.toast("Couldn't share here. Use Download instead."); }
+    }, "image/png");
+  });
   $("newBtn").addEventListener("click", () => { if (dirty && !confirm("Start a new drawing? Unsaved changes will be lost.")) return; blank(); undoStack = [snap()]; redoStack = []; currentId = null; $("name").value = ""; dirty = false; ui(); autosave(); });
   $("openImg").addEventListener("change", (e) => { const f = e.target.files[0]; if (!f) return; const url = URL.createObjectURL(f); loadImage(url, () => { URL.revokeObjectURL(url); currentId = null; $("name").value = f.name.replace(/\.[^.]+$/, ""); dirty = true; ui(); }); e.target.value = ""; });
   window.addEventListener("pagehide", () => { clearTimeout(asT); writeWip(); });

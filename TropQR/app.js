@@ -150,6 +150,21 @@
     ctx.drawImage(old, 0, 0, 1024, 1024);
     big.toBlob((b) => { TV.download(fileBase() + ".png", b); TV.log("tropqr", "Made a QR code", type); }, "image/png");
   });
+  // on a phone, the share sheet is the easy way to Photos or a chat
+  const canShare = (file) => !!(navigator.canShare && navigator.canShare({ files: [file] }));
+  $("shareBtn").hidden = !canShare(new File([""], "a.png", { type: "image/png" }));
+  $("shareBtn").addEventListener("click", () => {
+    if (!qr) return TV.toast("Fill in the fields first");
+    const big = document.createElement("canvas");
+    big.width = big.height = 1024;
+    const ctx = big.getContext("2d");
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage($("canvas"), 0, 0, 1024, 1024);
+    big.toBlob(async (b) => {
+      try { await navigator.share({ files: [new File([b], fileBase() + ".png", { type: "image/png" })] }); TV.log("tropqr", "Made a QR code", type); }
+      catch (e) { if (e.name !== "AbortError") TV.toast("Couldn't share here. Use Download instead."); }
+    }, "image/png");
+  });
   $("svgBtn").addEventListener("click", () => {
     if (!qr) return TV.toast("Fill in the fields first");
     TV.download(fileBase() + ".svg", svgString(), "image/svg+xml");
