@@ -1,0 +1,2807 @@
+Every file job,
+Elke bestandsklus,
+Her dosya işi,
+Jeder Dateijob,
+Cualquier archivo,
+所有文件处理，
+Любые файлы —
+
+one place.
+op één plek.
+tek yerde.
+an einem Ort.
+en un solo lugar.
+一站搞定。
+в одном месте.
+
+Resize and compress images, convert audio, video and images between formats, and merge, split or build PDFs. Everything runs in your browser – files never leave your device.
+Verklein en comprimeer foto's, zet audio, video en beeld om en voeg pdf's samen, splits of maak ze. Alles draait in je browser; bestanden blijven op je apparaat.
+Görselleri boyutlandır ve sıkıştır, ses, video ve görsel formatlarını dönüştür, PDF birleştir, böl veya oluştur. Her şey tarayıcında çalışır, dosyalar cihazından çıkmaz.
+Bilder verkleinern und komprimieren, Audio, Video und Bilder konvertieren, PDFs zusammenfügen, teilen oder erstellen. Alles im Browser, nichts verlässt dein Gerät.
+Redimensiona y comprime imágenes, convierte audio, vídeo e imágenes y une, divide o crea PDF. Todo en tu navegador; nada sale de tu dispositivo.
+调整和压缩图片，转换音频、视频和图片格式，合并、拆分或生成 PDF。全部在浏览器中完成，文件不离开设备。
+Уменьшай и сжимай картинки, конвертируй аудио, видео и изображения, объединяй, дели и создавай PDF. Всё в браузере, файлы не покидают устройство.
+
+File tools
+Bestandstools
+Dosya araçları
+Datei-Tools
+Herramientas de archivos
+文件工具
+Инструменты для файлов
+
+🖼️ Images
+🖼️ Afbeeldingen
+🖼️ Görseller
+🖼️ Bilder
+🖼️ Imágenes
+🖼️ 图片
+🖼️ Картинки
+
+Resize, crop, compress, rename in bulk
+Verkleinen, bijsnijden, comprimeren, hernoemen
+Boyutlandır, kırp, sıkıştır, toplu adlandır
+Größe, Zuschnitt, Kompression, Umbenennen
+Redimensionar, recortar, comprimir y renombrar
+批量缩放、裁剪、压缩、重命名
+Размер, обрезка, сжатие, переименование
+
+Audio, video and image formats
+Audio-, video- en beeldformaten
+Ses, video ve görsel formatları
+Audio-, Video- und Bildformate
+Formatos de audio, vídeo e imagen
+音频、视频和图片格式
+Форматы аудио, видео и картинок
+
+Merge, split, reorder, images → PDF
+Samenvoegen, splitsen, ordenen, foto's → pdf
+Birleştir, böl, sırala, görsel → PDF
+Zusammenfügen, teilen, sortieren, Bilder → PDF
+Unir, dividir, ordenar, imágenes → PDF
+合并、拆分、排序、图片转 PDF
+Объединить, разделить, переставить, картинки → PDF
+
+Tip: link straight to a tab, e.g.
+Tip: link direct naar een tab, bijv.
+İpucu: doğrudan sekmeye bağlantı ver, örn.
+Tipp: direkt auf einen Tab verlinken, z. B.
+Consejo: enlaza directo a una pestaña, p. ej.
+提示：可直接链接到某个标签页，例如
+Совет: можно дать ссылку на вкладку, напр.
+
+. Files are processed on your device and never uploaded.
+. Bestanden worden op je apparaat verwerkt en nooit geüpload.
+. Dosyalar cihazında işlenir, yüklenmez.
+. Dateien werden lokal verarbeitet, nie hochgeladen.
+. Los archivos se procesan en tu dispositivo y no se suben.
+。文件在本设备处理，从不上传。
+. Файлы обрабатываются на устройстве и никуда не отправляются.
+
+The right size,
+Het juiste formaat,
+Doğru boyut,
+Die richtige Größe,
+El tamaño justo,
+合适的尺寸，
+Нужный размер —
+
+every time.
+elke keer.
+her seferinde.
+jedes Mal.
+siempre.
+次次到位。
+каждый раз.
+
+Resize, crop and compress photos for the web, social media or email. Everything happens on your device.
+Verklein, snijd bij en comprimeer foto's voor web, social media of mail. Alles op je apparaat.
+Fotoğrafları web, sosyal medya veya e-posta için boyutlandır, kırp, sıkıştır. Hepsi cihazında.
+Fotos für Web, Social Media oder E-Mail anpassen und komprimieren. Alles auf deinem Gerät.
+Redimensiona, recorta y comprime fotos para web, redes o correo. Todo en tu dispositivo.
+为网页、社交媒体或邮件缩放、裁剪、压缩照片，全部在本设备完成。
+Меняй размер, обрезай и сжимай фото для сайта, соцсетей и писем — всё на устройстве.
+
+Size
+Formaat
+Boyut
+Größe
+Tamaño
+尺寸
+Размер
+
+Fit inside a size
+Passend binnen formaat
+Boyuta sığdır
+In Größe einpassen
+Ajustar a un tamaño
+适应尺寸
+Вписать в размер
+
+Scale by percent
+Schalen in procent
+Yüzdeyle ölçekle
+Prozentual skalieren
+Escalar por porcentaje
+按百分比缩放
+В процентах
+
+Exact size (crop to fill)
+Exact formaat (bijsnijden)
+Tam boyut (kırparak)
+Exakt (mit Zuschnitt)
+Tamaño exacto (recortando)
+精确尺寸（裁剪填满）
+Точный размер (с обрезкой)
+
+Keep the size
+Formaat houden
+Boyutu koru
+Größe behalten
+Mantener tamaño
+保持尺寸
+Не менять размер
+
+Social media
+Social media
+Sosyal medya
+Social Media
+Redes sociales
+社交媒体
+Соцсети
+
+Width
+Breedte
+Genişlik
+Breite
+Ancho
+宽
+Ширина
+
+Height
+Hoogte
+Yükseklik
+Höhe
+Alto
+高
+Высота
+
+Scale:
+Schaal:
+Ölçek:
+Skalierung:
+Escala:
+缩放：
+Масштаб:
+
+Crop
+Bijsnijden
+Kırp
+Zuschneiden
+Recorte
+裁剪
+Обрезка
+
+No crop
+Niet bijsnijden
+Kırpma
+Kein Zuschnitt
+Sin recorte
+不裁剪
+Без обрезки
+
+Square 1:1
+Vierkant 1:1
+Kare 1:1
+Quadrat 1:1
+Cuadrado 1:1
+方形 1:1
+Квадрат 1:1
+
+Portrait 4:5
+Staand 4:5
+Dikey 4:5
+Hochformat 4:5
+Vertical 4:5
+竖版 4:5
+Портрет 4:5
+
+Landscape 3:2
+Liggend 3:2
+Yatay 3:2
+Querformat 3:2
+Horizontal 3:2
+横版 3:2
+Альбом 3:2
+
+Wide 16:9
+Breed 16:9
+Geniş 16:9
+Breit 16:9
+Panorámico 16:9
+宽屏 16:9
+Широкий 16:9
+
+Tall 9:16
+Hoog 9:16
+Uzun 9:16
+Hoch 9:16
+Alto 9:16
+长图 9:16
+Высокий 9:16
+
+Keep this part when cropping
+Dit deel houden bij bijsnijden
+Kırparken bu kısmı tut
+Diesen Teil behalten
+Parte que conservar
+裁剪时保留的部分
+Что оставить при обрезке
+
+Turn
+Draaien
+Döndür
+Drehen
+Girar
+旋转
+Поворот
+
+Turn left
+Linksom draaien
+Sola döndür
+Links drehen
+Girar a la izquierda
+向左旋转
+Повернуть влево
+
+Turn right
+Rechtsom draaien
+Sağa döndür
+Rechts drehen
+Girar a la derecha
+向右旋转
+Повернуть вправо
+
+Mirror
+Spiegelen
+Aynala
+Spiegeln
+Espejo
+镜像
+Отразить
+
+⇋ Mirror
+⇋ Spiegelen
+⇋ Aynala
+⇋ Spiegeln
+⇋ Espejo
+⇋ 镜像
+⇋ Отразить
+
+Format
+Indeling
+Format
+Format
+Formato
+格式
+Формат
+
+Fill
+Vulling
+Dolgu
+Füllung
+Relleno
+填充色
+Заливка
+
+Colour behind see-through parts (JPG has no transparency)
+Kleur achter transparante delen (JPG kent geen transparantie)
+Saydam kısımların rengi (JPG saydam olmaz)
+Farbe hinter Transparenz (JPG kann keine)
+Color tras las partes transparentes (JPG no admite)
+透明部分的底色（JPG 不支持透明）
+Цвет под прозрачностью (в JPG её нет)
+
+Quality:
+Kwaliteit:
+Kalite:
+Qualität:
+Calidad:
+质量：
+Качество:
+
+Allow making images bigger
+Vergroten toestaan
+Büyütmeye izin ver
+Vergrößern erlauben
+Permitir ampliar
+允许放大图片
+Разрешить увеличение
+
+Drop images here, paste, or click to choose
+Sleep foto's hierheen, plak of klik
+Görselleri bırak, yapıştır veya seç
+Bilder ablegen, einfügen oder wählen
+Suelta, pega o elige imágenes
+拖入、粘贴或点击选择图片
+Перетащи, вставь или выбери картинки
+
+JPG, PNG, WebP, GIF, AVIF. Nothing leaves your device.
+JPG, PNG, WebP, GIF, AVIF. Niets verlaat je apparaat.
+JPG, PNG, WebP, GIF, AVIF. Hiçbir şey cihazından çıkmaz.
+JPG, PNG, WebP, GIF, AVIF. Nichts verlässt dein Gerät.
+JPG, PNG, WebP, GIF, AVIF. Nada sale de tu dispositivo.
+JPG、PNG、WebP、GIF、AVIF。文件不离开设备。
+JPG, PNG, WebP, GIF, AVIF. Всё остаётся на устройстве.
+
+Download this one
+Deze downloaden
+Bunu indir
+Dieses laden
+Descargar esta
+下载这张
+Скачать эту
+
+Download all as ZIP ({n})
+Alles als ZIP ({n})
+Tümünü ZIP indir ({n})
+Alle als ZIP ({n})
+Descargar todo en ZIP ({n})
+全部打包 ZIP（{n}）
+Скачать всё в ZIP ({n})
+
+Make favicon set
+Faviconset maken
+Favicon seti oluştur
+Favicon-Set erstellen
+Crear favicons
+生成 favicon 套图
+Сделать набор favicon
+
+favicon.ico, apple-touch-icon and app icons from this image
+favicon.ico, apple-touch-icon en app-iconen uit deze afbeelding
+Bu görselden favicon.ico, apple-touch-icon ve uygulama ikonları
+favicon.ico, apple-touch-icon und App-Icons aus diesem Bild
+favicon.ico, apple-touch-icon e iconos desde esta imagen
+用此图生成 favicon.ico、apple-touch-icon 和应用图标
+favicon.ico, apple-touch-icon и значки из этой картинки
+
+Before
+Voor
+Önce
+Vorher
+Antes
+处理前
+До
+
+After
+Na
+Sonra
+Nachher
+Después
+处理后
+После
+
+Those aren't images this browser can open.
+Die afbeeldingen kan deze browser niet openen.
+Bu tarayıcı bu görselleri açamıyor.
+Diese Bilder kann der Browser nicht öffnen.
+El navegador no puede abrir esas imágenes.
+此浏览器无法打开这些图片。
+Браузер не может открыть эти картинки.
+
+Couldn't open {x}. HEIC photos: export them as JPG first.
+{x} openen lukt niet. HEIC: eerst als JPG exporteren.
+{x} açılamadı. HEIC: önce JPG olarak aktar.
+{x} nicht zu öffnen. HEIC: erst als JPG exportieren.
+No se pudo abrir {x}. HEIC: expórtalo a JPG.
+无法打开 {x}。HEIC 照片请先导出为 JPG。
+Не открылся {x}. HEIC сначала сохрани как JPG.
+
+Making {n} of {n1}…
+{n} van {n1} maken…
+{n}/{n1} hazırlanıyor…
+{n} von {n1}…
+Creando {n} de {n1}…
+正在处理 {n}/{n1}…
+Готовим {n} из {n1}…
+
+{n} images saved in one ZIP file
+{n} afbeeldingen in één ZIP bewaard
+{n} görsel tek ZIP'e kaydedildi
+{n} Bilder in einer ZIP gespeichert
+{n} imágenes en un ZIP
+{n} 张图片已打包保存
+Сохранено в ZIP: {n}
+
+Favicon set saved: favicon.ico, apple-touch-icon.png, icon-192.png and icon-512.png
+Faviconset bewaard: favicon.ico, apple-touch-icon.png, icon-192.png en icon-512.png
+Favicon seti kaydedildi: favicon.ico, apple-touch-icon.png, icon-192.png, icon-512.png
+Favicon-Set gespeichert: favicon.ico, apple-touch-icon.png, icon-192.png, icon-512.png
+Favicons guardados: favicon.ico, apple-touch-icon.png, icon-192.png, icon-512.png
+图标套图已保存：favicon.ico、apple-touch-icon.png、icon-192.png、icon-512.png
+Набор сохранён: favicon.ico, apple-touch-icon.png, icon-192.png, icon-512.png
+
+PDFs,
+Pdf's,
+PDF'ler,
+PDFs,
+PDF,
+PDF —
+PDF —
+
+your way.
+op jouw manier.
+istediğin gibi.
+wie du willst.
+a tu manera.
+随你处理。
+как тебе нужно.
+
+Put PDFs and photos together, sort, turn or drop pages, or split a PDF into parts. All on your device.
+Voeg pdf's en foto's samen, sorteer, draai of verwijder pagina's, of splits een pdf. Alles op je apparaat.
+PDF ve fotoğrafları birleştir, sayfaları sırala, döndür, sil veya PDF'i böl. Hepsi cihazında.
+PDFs und Fotos zusammenfügen, Seiten sortieren, drehen, entfernen oder PDFs teilen. Alles lokal.
+Une PDF y fotos, ordena, gira o quita páginas, o divide un PDF. Todo en tu dispositivo.
+合并 PDF 和照片，排序、旋转、删除页面，或拆分 PDF。全部在本设备完成。
+Объединяй PDF и фото, переставляй, поворачивай и удаляй страницы или дели PDF. Всё на устройстве.
+
+Combine & edit
+Samenvoegen en bewerken
+Birleştir ve düzenle
+Zusammenfügen & bearbeiten
+Unir y editar
+合并与编辑
+Объединить и править
+
+Drop PDFs and images here, or click to choose
+Sleep pdf's en foto's hierheen of klik
+PDF ve görselleri bırak veya seç
+PDFs und Bilder ablegen oder wählen
+Suelta PDF e imágenes o elige
+拖入 PDF 和图片，或点击选择
+Перетащи PDF и картинки или выбери
+
+Add as many as you like. Drag the pages to put them in order.
+Voeg er zoveel toe als je wilt. Sleep pagina's om te ordenen.
+İstediğin kadar ekle. Sıralamak için sayfaları sürükle.
+So viele du willst. Seiten zum Sortieren ziehen.
+Añade las que quieras. Arrastra para ordenar.
+可添加任意多个，拖动页面排序。
+Добавляй сколько угодно. Перетаскивай страницы для порядка.
+
+File name
+Bestandsnaam
+Dosya adı
+Dateiname
+Nombre del archivo
+文件名
+Имя файла
+
+Page size for images
+Paginagrootte voor foto's
+Görseller için sayfa boyutu
+Seitengröße für Bilder
+Tamaño de página para imágenes
+图片页面尺寸
+Размер страницы для картинок
+
+Images: page fits the image
+Foto's: pagina volgt de foto
+Görsel: sayfa görsele uyar
+Bilder: Seite passt zum Bild
+Imágenes: página a su medida
+图片：页面适应图片
+Картинки: страница по размеру
+
+Images: on A4 pages
+Foto's: op A4
+Görsel: A4 sayfa
+Bilder: auf A4
+Imágenes: en A4
+图片：放在 A4 页
+Картинки: на А4
+
+Images: on Letter pages
+Foto's: op Letter
+Görsel: Letter sayfa
+Bilder: auf Letter
+Imágenes: en Carta
+图片：放在 Letter 页
+Картинки: на Letter
+
+Page numbers
+Paginanummers
+Sayfa numaraları
+Seitenzahlen
+Números de página
+页码
+Номера страниц
+
+No page numbers
+Geen paginanummers
+Sayfa numarası yok
+Keine Seitenzahlen
+Sin números
+不加页码
+Без номеров
+
+Page numbers: bottom centre
+Nummers: onder midden
+Numara: alt orta
+Seitenzahlen: unten Mitte
+Números: abajo centro
+页码：底部居中
+Номера: снизу по центру
+
+Page numbers: bottom right
+Nummers: rechtsonder
+Numara: sağ alt
+Seitenzahlen: unten rechts
+Números: abajo derecha
+页码：右下角
+Номера: снизу справа
+
+Page numbers: “2 of 9”
+Nummers: ‘2 van 9’
+Numara: “2/9”
+Seitenzahlen: „2 von 9“
+Números: «2 de 9»
+页码：“2/9”
+Номера: «2 из 9»
+
+Watermark (optional), e.g. DRAFT
+Watermerk (optioneel), bijv. CONCEPT
+Filigran (isteğe bağlı), örn. TASLAK
+Wasserzeichen (optional), z. B. ENTWURF
+Marca de agua (opcional), p. ej. BORRADOR
+水印（选填），如：草稿
+Водяной знак (необязательно), напр. ЧЕРНОВИК
+
+Watermark text
+Watermerktekst
+Filigran metni
+Wasserzeichentext
+Texto de la marca de agua
+水印文字
+Текст водяного знака
+
+Save PDF
+Pdf bewaren
+PDF kaydet
+PDF speichern
+Guardar PDF
+保存 PDF
+Сохранить PDF
+
+Choose a PDF to split
+Kies een pdf om te splitsen
+Bölünecek PDF'i seç
+PDF zum Teilen wählen
+Elige un PDF para dividir
+选择要拆分的 PDF
+Выбери PDF для разделения
+
+or drop it here
+of sleep hem hierheen
+veya buraya bırak
+oder hier ablegen
+o suéltalo aquí
+或拖到这里
+или перетащи сюда
+
+How
+Hoe
+Nasıl
+Wie
+Cómo
+方式
+Как
+
+Pick pages
+Pagina's kiezen
+Sayfa seç
+Seiten wählen
+Elegir páginas
+选择页面
+Выбрать страницы
+
+Every N pages
+Elke N pagina's
+Her N sayfada
+Alle N Seiten
+Cada N páginas
+每 N 页
+Каждые N страниц
+
+Pages
+Pagina's
+Sayfalar
+Seiten
+Páginas
+页面
+Страницы
+
+e.g. 1-3, 5, 8-
+bijv. 1-3, 5, 8-
+örn. 1-3, 5, 8-
+z. B. 1-3, 5, 8-
+p. ej. 1-3, 5, 8-
+如 1-3, 5, 8-
+напр. 1-3, 5, 8-
+
+Makes one new PDF with these pages, in this order. “8-” means page 8 to the end.
+Maakt één pdf met deze pagina's in deze volgorde. ‘8-’ is pagina 8 tot het eind.
+Bu sayfalarla bu sırada tek PDF oluşturur. “8-” 8. sayfadan sona demektir.
+Eine neue PDF mit diesen Seiten in dieser Reihenfolge. „8-“ heißt Seite 8 bis Ende.
+Crea un PDF con esas páginas en ese orden. «8-» es de la 8 al final.
+按此顺序生成一个新 PDF。“8-”表示第 8 页到末页。
+Создаст один PDF из этих страниц в этом порядке. «8-» — с 8-й до конца.
+
+Pages per file
+Pagina's per bestand
+Dosya başına sayfa
+Seiten pro Datei
+Páginas por archivo
+每个文件页数
+Страниц в файле
+
+1 gives you every page as its own PDF.
+1 maakt van elke pagina een eigen pdf.
+1 her sayfayı ayrı PDF yapar.
+1 macht aus jeder Seite eine PDF.
+Con 1, cada página es un PDF.
+填 1 则每页单独成 PDF。
+1 — каждая страница отдельным PDF.
+
+What you'll get
+Dit krijg je
+Ne elde edeceksin
+Das bekommst du
+Lo que obtendrás
+生成结果
+Что получится
+
+Choose a PDF first.
+Kies eerst een pdf.
+Önce bir PDF seç.
+Erst eine PDF wählen.
+Elige primero un PDF.
+请先选择 PDF。
+Сначала выбери PDF.
+
+Loading…
+Laden…
+Yükleniyor…
+Lädt…
+Cargando…
+加载中…
+Загрузка…
+
+Working…
+Bezig…
+Çalışıyor…
+Läuft…
+Procesando…
+处理中…
+Обработка…
+
+Move earlier
+Naar voren
+Öne al
+Nach vorn
+Mover antes
+前移
+Раньше
+
+Move later
+Naar achteren
+Geriye al
+Nach hinten
+Mover después
+后移
+Позже
+
+Move page {n} earlier
+Pagina {n} naar voren
+{n}. sayfayı öne al
+Seite {n} nach vorn
+Adelantar página {n}
+第 {n} 页前移
+Страницу {n} раньше
+
+Move page {n} later
+Pagina {n} naar achteren
+{n}. sayfayı geriye al
+Seite {n} nach hinten
+Atrasar página {n}
+第 {n} 页后移
+Страницу {n} позже
+
+Turn page {n}
+Pagina {n} draaien
+{n}. sayfayı döndür
+Seite {n} drehen
+Girar página {n}
+旋转第 {n} 页
+Повернуть страницу {n}
+
+Remove page
+Pagina verwijderen
+Sayfayı sil
+Seite entfernen
+Quitar página
+删除页面
+Убрать страницу
+
+Remove page {n}
+Pagina {n} verwijderen
+{n}. sayfayı sil
+Seite {n} entfernen
+Quitar página {n}
+删除第 {n} 页
+Убрать страницу {n}
+
+Remove all pages and start over?
+Alle pagina's wissen en opnieuw beginnen?
+Tüm sayfalar silinip baştan başlansın mı?
+Alle Seiten entfernen und neu anfangen?
+¿Quitar todo y empezar de nuevo?
+删除所有页面重新开始？
+Убрать все страницы и начать заново?
+
+{x}: only PDFs and JPG, PNG, WebP or GIF images
+{x}: alleen pdf, JPG, PNG, WebP of GIF
+{x}: yalnız PDF, JPG, PNG, WebP veya GIF
+{x}: nur PDF, JPG, PNG, WebP oder GIF
+{x}: solo PDF, JPG, PNG, WebP o GIF
+{x}：仅支持 PDF、JPG、PNG、WebP、GIF
+{x}: только PDF, JPG, PNG, WebP, GIF
+
+{x} couldn't be opened. Is it a damaged or protected PDF?
+{x} opent niet. Is de pdf beschadigd of beveiligd?
+{x} açılamadı. PDF bozuk veya korumalı mı?
+{x} nicht zu öffnen. Beschädigt oder geschützt?
+No se pudo abrir {x}. ¿PDF dañado o protegido?
+无法打开 {x}，PDF 是否损坏或受保护？
+Не открылся {x}. PDF повреждён или защищён?
+
+{x} is password-protected. Pages may come out blank.
+{x} heeft een wachtwoord. Pagina's kunnen leeg blijven.
+{x} parola korumalı. Sayfalar boş çıkabilir.
+{x} ist passwortgeschützt. Seiten evtl. leer.
+{x} tiene contraseña. Pueden salir en blanco.
+{x} 有密码保护，页面可能空白。
+{x} под паролем, страницы могут быть пустыми.
+
+Something went wrong making the PDF. A protected PDF can't be edited.
+Pdf maken mislukte. Een beveiligde pdf kun je niet bewerken.
+PDF oluşturulamadı. Korumalı PDF düzenlenemez.
+PDF-Erstellung fehlgeschlagen. Geschützte PDFs sind nicht bearbeitbar.
+No se pudo crear el PDF. Uno protegido no se puede editar.
+生成 PDF 出错。受保护的 PDF 无法编辑。
+Не удалось создать PDF. Защищённый PDF править нельзя.
+
+“{x}” isn't a page or range
+‘{x}’ is geen pagina of bereik
+“{x}” sayfa veya aralık değil
+„{x}“ ist keine Seite oder Bereich
+«{x}» no es página ni rango
+“{x}”不是页码或范围
+«{x}» — не страница и не диапазон
+
+This PDF has {n} pages
+Deze pdf heeft {n} pagina's
+Bu PDF {n} sayfa
+Diese PDF hat {n} Seiten
+Este PDF tiene {n} páginas
+此 PDF 共 {n} 页
+В этом PDF страниц: {n}
+
+Type the pages you want
+Typ de gewenste pagina's
+İstediğin sayfaları yaz
+Gewünschte Seiten eingeben
+Escribe las páginas
+请输入页码
+Введи нужные страницы
+
+{n} pages · click to choose another
+{n} pagina's · klik voor een andere
+{n} sayfa · başkası için tıkla
+{n} Seiten · klicken für andere
+{n} páginas · clic para otro
+{n} 页 · 点击更换
+Страниц: {n} · нажми, чтобы выбрать другой
+
+That PDF couldn't be opened.
+Die pdf opent niet.
+PDF açılamadı.
+PDF nicht zu öffnen.
+No se pudo abrir ese PDF.
+无法打开该 PDF。
+Не удалось открыть PDF.
+
+This makes {n} separate files. Continue?
+Dit maakt {n} bestanden. Doorgaan?
+{n} ayrı dosya oluşacak. Devam?
+Das ergibt {n} Dateien. Weiter?
+Se crearán {n} archivos. ¿Continuar?
+将生成 {n} 个文件，继续吗？
+Получится файлов: {n}. Продолжить?
+
+Couldn't split this PDF.
+Splitsen mislukt.
+PDF bölünemedi.
+PDF konnte nicht geteilt werden.
+No se pudo dividir.
+无法拆分此 PDF。
+Не удалось разделить PDF.
+
+Convert any file,
+Zet elk bestand om,
+Her dosyayı dönüştür,
+Jede Datei konvertieren,
+Convierte cualquier archivo,
+任意文件转换，
+Конвертируй любые файлы
+
+right here.
+hier meteen.
+hemen burada.
+direkt hier.
+aquí mismo.
+就在这里。
+прямо здесь.
+
+Convert images, audio and video in your browser. Nothing is uploaded.
+Zet beeld, audio en video om in je browser. Niets wordt geüpload.
+Görsel, ses ve videoyu tarayıcında dönüştür. Hiçbir şey yüklenmez.
+Bilder, Audio und Video im Browser konvertieren. Nichts wird hochgeladen.
+Convierte imágenes, audio y vídeo en el navegador. Nada se sube.
+在浏览器里转换图片、音频和视频，不上传任何内容。
+Картинки, аудио и видео в браузере. Ничего не загружается на сервер.
+
+Drop files here or
+Sleep bestanden hierheen of
+Dosyaları bırak veya
+Dateien ablegen oder
+Suelta archivos o
+拖入文件或
+Перетащи файлы или
+
+browse
+blader
+gözat
+durchsuchen
+explora
+浏览
+выбери
+
+JPG, PNG, WEBP, GIF, MP3, WAV, MOV, MP4 and many more
+JPG, PNG, WEBP, GIF, MP3, WAV, MOV, MP4 en meer
+JPG, PNG, WEBP, GIF, MP3, WAV, MOV, MP4 ve daha fazlası
+JPG, PNG, WEBP, GIF, MP3, WAV, MOV, MP4 und mehr
+JPG, PNG, WEBP, GIF, MP3, WAV, MOV, MP4 y más
+支持 JPG、PNG、WEBP、GIF、MP3、WAV、MOV、MP4 等
+JPG, PNG, WEBP, GIF, MP3, WAV, MOV, MP4 и другие
+
+Convert all to
+Alles omzetten naar
+Tümünü şuna çevir
+Alle konvertieren in
+Convertir todo a
+全部转换为
+Всё в формат
+
+Download all (.zip)
+Alles downloaden (.zip)
+Tümünü indir (.zip)
+Alle laden (.zip)
+Descargar todo (.zip)
+全部下载 (.zip)
+Скачать всё (.zip)
+
+Converting…
+Omzetten…
+Dönüştürülüyor…
+Konvertiert…
+Convirtiendo…
+转换中…
+Конвертируем…
+
+Zipping…
+Inpakken…
+Sıkıştırılıyor…
+Packt…
+Comprimiendo…
+打包中…
+Упаковываем…
+
+Options
+Opties
+Seçenekler
+Optionen
+Opciones
+选项
+Настройки
+
+Image quality
+Beeldkwaliteit
+Görsel kalitesi
+Bildqualität
+Calidad de imagen
+图片质量
+Качество картинок
+
+Image size
+Beeldgrootte
+Görsel boyutu
+Bildgröße
+Tamaño de imagen
+图片尺寸
+Размер картинок
+
+JPG and WEBP
+JPG en WEBP
+JPG ve WEBP
+JPG und WEBP
+JPG y WEBP
+JPG 和 WEBP
+JPG и WEBP
+
+Shrink images while converting
+Foto's verkleinen bij omzetten
+Dönüştürürken küçült
+Beim Konvertieren verkleinern
+Reducir al convertir
+转换时缩小图片
+Уменьшать при конвертации
+
+Audio bitrate
+Audiobitrate
+Ses bit hızı
+Audio-Bitrate
+Bitrate de audio
+音频码率
+Битрейт аудио
+
+Video quality
+Videokwaliteit
+Video kalitesi
+Videoqualität
+Calidad de vídeo
+视频质量
+Качество видео
+
+High (bigger file)
+Hoog (groter bestand)
+Yüksek (büyük dosya)
+Hoch (größere Datei)
+Alta (archivo mayor)
+高（文件更大）
+Высокое (файл больше)
+
+Balanced
+Gebalanceerd
+Dengeli
+Ausgewogen
+Equilibrada
+均衡
+Сбалансированное
+
+Small file
+Klein bestand
+Küçük dosya
+Kleine Datei
+Archivo pequeño
+小文件
+Маленький файл
+
+Used when video is re-encoded
+Geldt bij opnieuw coderen
+Video yeniden kodlanınca kullanılır
+Gilt beim Neukodieren
+Se usa al recodificar
+重新编码时生效
+Применяется при перекодировании
+
+Supported formats
+Ondersteunde formaten
+Desteklenen formatlar
+Unterstützte Formate
+Formatos compatibles
+支持的格式
+Поддерживаемые форматы
+
+How does it work?
+Hoe werkt het?
+Nasıl çalışır?
+Wie funktioniert das?
+¿Cómo funciona?
+工作原理
+Как это работает?
+
+Private by design — your files never leave your device
+Privé van opzet: bestanden blijven op je apparaat
+Gizlilik esaslı: dosyaların cihazından çıkmaz
+Privat konzipiert: Dateien bleiben bei dir
+Privado por diseño: tus archivos no salen
+隐私优先：文件不离开设备
+Приватно: файлы не покидают устройство
+
+Convert to
+Omzetten naar
+Şuna dönüştür
+Konvertieren in
+Convertir a
+转换为
+Конвертировать в
+
+Remove file
+Bestand verwijderen
+Dosyayı kaldır
+Datei entfernen
+Quitar archivo
+移除文件
+Убрать файл
+
+All done.
+Klaar.
+Tamamlandı.
+Fertig.
+Listo.
+全部完成。
+Всё готово.
+
+{n} files could not be converted. Hover the error for details.
+{n} bestanden mislukt. Wijs de fout aan voor details.
+{n} dosya dönüştürülemedi. Ayrıntı için hatanın üstüne gel.
+{n} Dateien fehlgeschlagen. Details beim Fehler.
+{n} archivos fallaron. Pasa el cursor por el error.
+{n} 个文件转换失败，悬停错误查看详情。
+Не удалось: {n}. Наведи на ошибку для деталей.
+
+"{x}" is not a supported file type.
+‘{x}’ is geen ondersteund bestandstype.
+“{x}” desteklenmeyen bir tür.
+„{x}“ wird nicht unterstützt.
+«{x}» no es un tipo compatible.
+不支持“{x}”这种文件类型。
+Формат «{x}» не поддерживается.
+
+Every text fix,
+Elke tekstklus,
+Her metin düzeltmesi,
+Jede Textkorrektur,
+Cualquier arreglo de texto,
+文本处理，
+Любая правка текста —
+
+Count words, change case, clean up pasted text, find and replace, and compare two versions line by line.
+Tel woorden, wissel hoofdletters, ruim geplakte tekst op, zoek en vervang en vergelijk twee versies regel voor regel.
+Sözcük say, büyük/küçük harf değiştir, metni temizle, bul-değiştir ve iki sürümü satır satır karşılaştır.
+Wörter zählen, Schreibweise ändern, Text bereinigen, suchen/ersetzen und zwei Versionen zeilenweise vergleichen.
+Cuenta palabras, cambia mayúsculas, limpia texto, busca y reemplaza y compara versiones línea a línea.
+统计字数、转换大小写、清理文本、查找替换、逐行比较两个版本。
+Считай слова, меняй регистр, чисти текст, ищи и заменяй, сравнивай две версии построчно.
+
+Count & clean
+Tellen en opschonen
+Say ve temizle
+Zählen & säubern
+Contar y limpiar
+统计与清理
+Подсчёт и чистка
+
+Compare
+Vergelijken
+Karşılaştır
+Vergleichen
+Comparar
+比较
+Сравнить
+
+Paste or type your text here…
+Plak of typ hier je tekst…
+Metni buraya yapıştır veya yaz…
+Text einfügen oder tippen…
+Pega o escribe tu texto…
+在此粘贴或输入文本…
+Вставь или напиши текст…
+
+Your text
+Je tekst
+Metnin
+Dein Text
+Tu texto
+你的文本
+Твой текст
+
+Download .txt
+Download .txt
+.txt indir
+.txt laden
+Descargar .txt
+下载 .txt
+Скачать .txt
+
+✦ Proofread
+✦ Nakijken
+✦ Yazım denetimi
+✦ Korrekturlesen
+✦ Corregir
+✦ 校对
+✦ Проверить
+
+Saved in this browser as you type
+Wordt tijdens het typen in deze browser bewaard
+Yazdıkça bu tarayıcıya kaydedilir
+Wird beim Tippen im Browser gespeichert
+Se guarda en este navegador al escribir
+输入时自动保存在本浏览器
+Сохраняется в браузере по мере ввода
+
+Case
+Hoofdletters
+Harf düzeni
+Schreibweise
+Mayúsculas
+大小写
+Регистр
+
+Clean up
+Opschonen
+Temizle
+Bereinigen
+Limpiar
+清理
+Очистка
+
+Lines
+Regels
+Satırlar
+Zeilen
+Líneas
+行
+Строки
+
+Encode
+Coderen
+Kodla
+Kodieren
+Codificar
+编码
+Кодировать
+
+Find & replace
+Zoeken en vervangen
+Bul ve değiştir
+Suchen & Ersetzen
+Buscar y reemplazar
+查找替换
+Найти и заменить
+
+Find
+Zoeken
+Bul
+Suchen
+Buscar
+查找
+Найти
+
+Replace with
+Vervangen door
+Şununla değiştir
+Ersetzen durch
+Reemplazar por
+替换为
+Заменить на
+
+Match case
+Hoofdlettergevoelig
+Büyük/küçük harf duyarlı
+Groß/klein beachten
+Distinguir mayúsculas
+区分大小写
+С учётом регистра
+
+Regex
+Regex
+Regex
+Regex
+Regex
+正则
+Regex
+
+Most used words
+Meestgebruikte woorden
+En sık sözcükler
+Häufigste Wörter
+Palabras más usadas
+高频词
+Частые слова
+
+Original
+Origineel
+Özgün
+Original
+Original
+原文
+Оригинал
+
+Paste the first version
+Plak de eerste versie
+İlk sürümü yapıştır
+Erste Version einfügen
+Pega la primera versión
+粘贴第一个版本
+Вставь первую версию
+
+Changed
+Gewijzigd
+Değiştirilmiş
+Geändert
+Modificado
+修改后
+Изменённый
+
+Paste the second version
+Plak de tweede versie
+İkinci sürümü yapıştır
+Zweite Version einfügen
+Pega la segunda versión
+粘贴第二个版本
+Вставь вторую версию
+
+Ignore spaces at line ends
+Spaties aan regeleinde negeren
+Satır sonu boşluklarını yok say
+Leerzeichen am Zeilenende ignorieren
+Ignorar espacios finales
+忽略行尾空格
+Игнорировать пробелы в конце строк
+
+Only show changes
+Alleen wijzigingen
+Yalnız değişiklikler
+Nur Änderungen
+Solo cambios
+只看差异
+Только изменения
+
+words
+woorden
+sözcük
+Wörter
+palabras
+词
+слов
+
+characters
+tekens
+karakter
+Zeichen
+caracteres
+字符
+знаков
+
+without spaces
+zonder spaties
+boşluksuz
+ohne Leerzeichen
+sin espacios
+不含空格
+без пробелов
+
+sentences
+zinnen
+cümle
+Sätze
+frases
+句
+предложений
+
+paragraphs
+alinea's
+paragraf
+Absätze
+párrafos
+段
+абзацев
+
+lines
+regels
+satır
+Zeilen
+líneas
+行
+строк
+
+to read
+leestijd
+okuma
+Lesezeit
+de lectura
+阅读时间
+на чтение
+
+to say out loud
+hardop
+sesli okuma
+laut gesprochen
+en voz alta
+朗读时间
+вслух
+
+Type something to see it here.
+Typ iets om het hier te zien.
+Burada görmek için bir şey yaz.
+Tipp etwas, um es hier zu sehen.
+Escribe algo para verlo aquí.
+输入内容后显示在这里。
+Напиши что-нибудь, и оно появится здесь.
+
+UPPER
+HOOFDLETTERS
+BÜYÜK
+GROSS
+MAYÚSCULAS
+大写
+ПРОПИСНЫЕ
+
+lower
+kleine letters
+küçük
+klein
+minúsculas
+小写
+строчные
+
+Title Case
+Titelletters
+Başlık Düzeni
+Titel-Schreibung
+Tipo Título
+首字母大写
+Каждое С Большой
+
+Sentence case
+Zinsvorm
+Cümle düzeni
+Satzschreibung
+Tipo oración
+句首大写
+Как в предложении
+
+Trim lines
+Regels bijknippen
+Satır kenarlarını kırp
+Zeilen trimmen
+Recortar líneas
+去除首尾空格
+Обрезать строки
+
+Single spaces
+Enkele spaties
+Tek boşluk
+Einfache Leerzeichen
+Espacios simples
+合并空格
+Один пробел
+
+Remove empty lines
+Lege regels weg
+Boş satırları sil
+Leerzeilen entfernen
+Quitar líneas vacías
+删除空行
+Убрать пустые строки
+
+Join lines
+Regels samenvoegen
+Satırları birleştir
+Zeilen verbinden
+Unir líneas
+合并行
+Склеить строки
+
+Straight quotes
+Rechte aanhalingstekens
+Düz tırnaklar
+Gerade Anführungszeichen
+Comillas rectas
+直引号
+Прямые кавычки
+
+Remove accents
+Accenten weg
+Aksanları kaldır
+Akzente entfernen
+Quitar acentos
+去除重音符号
+Убрать диакритику
+
+Remove duplicates
+Dubbele weg
+Yinelenenleri sil
+Duplikate entfernen
+Quitar duplicados
+删除重复
+Убрать повторы
+
+Sort A–Z
+Sorteer A–Z
+A–Z sırala
+A–Z sortieren
+Ordenar A–Z
+按 A–Z 排序
+А–Я
+
+Sort Z–A
+Sorteer Z–A
+Z–A sırala
+Z–A sortieren
+Ordenar Z–A
+按 Z–A 排序
+Я–А
+
+Sort by length
+Sorteer op lengte
+Uzunluğa göre
+Nach Länge
+Ordenar por longitud
+按长度排序
+По длине
+
+Reverse
+Omkeren
+Ters çevir
+Umkehren
+Invertir
+倒序
+Обратный порядок
+
+Number lines
+Regels nummeren
+Satır numarala
+Zeilen nummerieren
+Numerar líneas
+添加行号
+Нумеровать
+
+Add bullets
+Opsommingstekens
+Madde imi ekle
+Aufzählungszeichen
+Añadir viñetas
+添加项目符号
+Добавить маркеры
+
+Remove bullets/numbers
+Tekens/nummers weg
+İm/numara sil
+Zeichen/Nummern weg
+Quitar viñetas/números
+去除符号/编号
+Убрать маркеры и номера
+
+Slug
+Slug
+Slug
+Slug
+Slug
+网址别名
+Slug
+
+URL encode
+URL coderen
+URL kodla
+URL kodieren
+Codificar URL
+URL 编码
+URL-кодировать
+
+URL decode
+URL decoderen
+URL çöz
+URL dekodieren
+Decodificar URL
+URL 解码
+URL-декодировать
+
+Base64 encode
+Base64 coderen
+Base64 kodla
+Base64 kodieren
+Codificar Base64
+Base64 编码
+В Base64
+
+Base64 decode
+Base64 decoderen
+Base64 çöz
+Base64 dekodieren
+Decodificar Base64
+Base64 解码
+Из Base64
+
+HTML escape
+HTML escapen
+HTML kaçışla
+HTML maskieren
+Escapar HTML
+HTML 转义
+Экранировать HTML
+
+HTML unescape
+HTML unescapen
+HTML kaçışını çöz
+HTML demaskieren
+Desescapar HTML
+HTML 反转义
+Разэкранировать HTML
+
+Nothing to change
+Niets te wijzigen
+Değişecek bir şey yok
+Nichts zu ändern
+Nada que cambiar
+无需修改
+Менять нечего
+
+Paste some text first
+Plak eerst tekst
+Önce metin yapıştır
+Erst Text einfügen
+Pega primero un texto
+请先粘贴文本
+Сначала вставь текст
+
+Paste or type some text first
+Plak of typ eerst tekst
+Önce metin yapıştır veya yaz
+Erst Text einfügen oder tippen
+Pega o escribe texto primero
+请先粘贴或输入文本
+Сначала вставь или напиши текст
+
+That text isn't encoded that way.
+De tekst is niet zo gecodeerd.
+Metin bu biçimde kodlanmamış.
+Text ist nicht so kodiert.
+El texto no está codificado así.
+文本不是这种编码。
+Текст закодирован не так.
+
+Couldn't do that.
+Dat lukte niet.
+Yapılamadı.
+Das ging nicht.
+No se pudo.
+操作失败。
+Не получилось.
+
+Invalid pattern
+Ongeldig patroon
+Geçersiz desen
+Ungültiges Muster
+Patrón no válido
+无效的表达式
+Неверный шаблон
+
+{n} found
+{n} gevonden
+{n} bulundu
+{n} gefunden
+{n} encontrados
+找到 {n} 处
+Найдено: {n}
+
+Fix the pattern first
+Herstel eerst het patroon
+Önce deseni düzelt
+Erst Muster korrigieren
+Corrige antes el patrón
+请先修正表达式
+Сначала исправь шаблон
+
+Type what to find
+Typ wat je zoekt
+Aranacak metni yaz
+Suchtext eingeben
+Escribe qué buscar
+请输入查找内容
+Введи, что искать
+
+Nothing found
+Niets gevonden
+Bulunamadı
+Nichts gefunden
+No se encontró nada
+未找到
+Ничего не найдено
+
+Cleared. Undo brings it back.
+Gewist. Ongedaan maken haalt het terug.
+Temizlendi. Geri al ile döner.
+Geleert. Rückgängig holt es zurück.
+Borrado. Deshacer lo recupera.
+已清空，可撤销恢复。
+Очищено. «Отменить» вернёт.
+
+Paste two versions above to see what changed.
+Plak twee versies hierboven om het verschil te zien.
+Farkı görmek için yukarıya iki sürüm yapıştır.
+Zwei Versionen oben einfügen, um Unterschiede zu sehen.
+Pega dos versiones arriba para ver los cambios.
+在上方粘贴两个版本即可查看差异。
+Вставь выше две версии, чтобы увидеть отличия.
+
+No differences 🎉
+Geen verschillen 🎉
+Fark yok 🎉
+Keine Unterschiede 🎉
+Sin diferencias 🎉
+没有差异 🎉
+Различий нет 🎉
+
+These texts are too long to compare here (over ~2000 lines each).
+Te lang om hier te vergelijken (meer dan ~2000 regels).
+Metinler karşılaştırmak için çok uzun (~2000+ satır).
+Zu lang zum Vergleichen (über ~2000 Zeilen).
+Demasiado largos para comparar (más de ~2000 líneas).
+文本过长（超过约 2000 行），无法比较。
+Слишком длинно для сравнения (больше ~2000 строк).
+
+Small dev tools,
+Kleine dev-tools,
+Küçük geliştirici araçları,
+Kleine Dev-Tools,
+Pequeñas utilidades,
+开发小工具，
+Мелкие инструменты разработчика —
+
+no ads, no upload.
+geen reclame, geen upload.
+reklamsız, yüklemesiz.
+ohne Werbung, ohne Upload.
+sin anuncios ni subidas.
+无广告，不上传。
+без рекламы и загрузки.
+
+Format JSON, test a regex, encode and decode Base64 or URLs, make hashes and UUIDs, convert timestamps and number bases, and peek inside a JWT. Everything runs in your browser.
+Formatteer JSON, test regex, codeer Base64 of URL's, maak hashes en UUID's, reken tijdstempels en talstelsels om en bekijk een JWT. Alles in je browser.
+JSON biçimlendir, regex dene, Base64/URL kodla-çöz, hash ve UUID üret, zaman damgası ve taban dönüştür, JWT'ye bak. Hepsi tarayıcında.
+JSON formatieren, Regex testen, Base64/URL kodieren, Hashes und UUIDs erzeugen, Zeitstempel und Zahlensysteme umrechnen, JWTs ansehen. Alles im Browser.
+Formatea JSON, prueba regex, codifica Base64 o URL, genera hashes y UUID, convierte fechas y bases y mira un JWT. Todo en tu navegador.
+格式化 JSON、测试正则、Base64/URL 编解码、生成哈希和 UUID、转换时间戳和进制、查看 JWT，全部在浏览器中完成。
+Форматируй JSON, тестируй regex, кодируй Base64 и URL, делай хеши и UUID, переводи время и системы счисления, заглядывай в JWT. Всё в браузере.
+
+Hash
+Hash
+Özet (hash)
+Hash
+Hash
+哈希
+Хеш
+
+Timestamp
+Tijdstempel
+Zaman damgası
+Zeitstempel
+Marca de tiempo
+时间戳
+Метка времени
+
+Number base
+Talstelsel
+Sayı tabanı
+Zahlensystem
+Base numérica
+进制
+Система счисления
+
+✦ Explain with Claude
+✦ Uitleg van Claude
+✦ Claude açıklasın
+✦ Claude erklärt
+✦ Explicar con Claude
+✦ 让 Claude 解释
+✦ Объяснить с Claude
+
+Minify
+Verkleinen
+Sıkıştır
+Minimieren
+Minificar
+压缩
+Сжать
+
+Sort keys
+Sleutels sorteren
+Anahtarları sırala
+Schlüssel sortieren
+Ordenar claves
+键排序
+Сортировать ключи
+
+Indent
+Inspringen
+Girinti
+Einzug
+Sangría
+缩进
+Отступ
+
+2 spaces
+2 spaties
+2 boşluk
+2 Leerzeichen
+2 espacios
+2 空格
+2 пробела
+
+4 spaces
+4 spaties
+4 boşluk
+4 Leerzeichen
+4 espacios
+4 空格
+4 пробела
+
+tabs
+tabs
+sekme
+Tabs
+tabulaciones
+制表符
+табы
+
+Copy result
+Resultaat kopiëren
+Sonucu kopyala
+Ergebnis kopieren
+Copiar resultado
+复制结果
+Копировать результат
+
+JSON to check
+Te controleren JSON
+Denetlenecek JSON
+Zu prüfendes JSON
+JSON a comprobar
+待检查的 JSON
+JSON для проверки
+
+Flags
+Vlaggen
+Bayraklar
+Flags
+Indicadores
+标志
+Флаги
+
+Text to search
+Te doorzoeken tekst
+Aranacak metin
+Zu durchsuchender Text
+Texto donde buscar
+待搜索文本
+Текст для поиска
+
+Replace with ($1, $2 for groups)
+Vervangen door ($1, $2 voor groepen)
+Değiştir ($1, $2 gruplar)
+Ersetzen durch ($1, $2 für Gruppen)
+Reemplazar ($1, $2 para grupos)
+替换为（$1、$2 代表分组）
+Заменить на ($1, $2 — группы)
+
+Match
+Treffer
+Eşleşme
+Treffer
+Coincidencia
+匹配
+Совпадение
+
+At
+Positie
+Konum
+Position
+Posición
+位置
+Позиция
+
+Groups
+Groepen
+Gruplar
+Gruppen
+Grupos
+分组
+Группы
+
+Encode →
+Coderen →
+Kodla →
+Kodieren →
+Codificar →
+编码 →
+Кодировать →
+
+← Decode
+← Decoderen
+← Çöz
+← Dekodieren
+← Decodificar
+← 解码
+← Декодировать
+
+Plain text
+Platte tekst
+Düz metin
+Klartext
+Texto plano
+纯文本
+Обычный текст
+
+Encoded
+Gecodeerd
+Kodlanmış
+Kodiert
+Codificado
+编码结果
+Закодировано
+
+Encoded text
+Gecodeerde tekst
+Kodlanmış metin
+Kodierter Text
+Texto codificado
+编码文本
+Закодированный текст
+
+Text to hash
+Te hashen tekst
+Özetlenecek metin
+Text zum Hashen
+Texto para el hash
+待哈希文本
+Текст для хеша
+
+Hash a file instead
+Liever een bestand hashen
+Bunun yerine dosya özetle
+Stattdessen Datei hashen
+Mejor un archivo
+改为计算文件哈希
+Хеш файла
+
+File permissions (chmod)
+Bestandsrechten (chmod)
+Dosya izinleri (chmod)
+Dateirechte (chmod)
+Permisos (chmod)
+文件权限 (chmod)
+Права файла (chmod)
+
+Execute (1)
+Uitvoeren (1)
+Çalıştır (1)
+Ausführen (1)
+Ejecutar (1)
+执行 (1)
+Выполнение (1)
+
+Octal
+Octaal
+Sekizlik
+Oktal
+Octal
+八进制
+Восьмеричный
+
+Symbolic
+Symbolisch
+Sembolik
+Symbolisch
+Simbólico
+符号
+Символьный
+
+Common:
+Veelgebruikt:
+Sık:
+Üblich:
+Comunes:
+常用：
+Частые:
+
+644 files
+644 bestanden
+644 dosyalar
+644 Dateien
+644 archivos
+644 文件
+644 файлы
+
+755 folders & scripts
+755 mappen en scripts
+755 klasör ve betik
+755 Ordner & Skripte
+755 carpetas y scripts
+755 文件夹和脚本
+755 папки и скрипты
+
+600 private keys
+600 privésleutels
+600 özel anahtar
+600 private Schlüssel
+600 claves privadas
+600 私钥
+600 приватные ключи
+
+700 private folder
+700 privémap
+700 özel klasör
+700 privater Ordner
+700 carpeta privada
+700 私有文件夹
+700 личная папка
+
+775 shared group
+775 gedeelde groep
+775 grup paylaşımı
+775 Gruppenfreigabe
+775 grupo compartido
+775 组共享
+775 общая группа
+
+New UUIDs
+Nieuwe UUID's
+Yeni UUID
+Neue UUIDs
+Nuevos UUID
+生成新 UUID
+Новые UUID
+
+How many
+Hoeveel
+Kaç tane
+Wie viele
+Cuántos
+数量
+Сколько
+
+UPPERCASE
+HOOFDLETTERS
+BÜYÜK HARF
+GROSSBUCHSTABEN
+MAYÚSCULAS
+大写
+ПРОПИСНЫЕ
+
+no dashes
+zonder streepjes
+tiresiz
+ohne Striche
+sin guiones
+无连字符
+без дефисов
+
+Copy all
+Alles kopiëren
+Tümünü kopyala
+Alle kopieren
+Copiar todo
+全部复制
+Копировать всё
+
+Now:
+Nu:
+Şimdi:
+Jetzt:
+Ahora:
+现在：
+Сейчас:
+
+Unix seconds
+Unix-seconden
+Unix saniye
+Unix-Sekunden
+Segundos Unix
+Unix 秒
+Секунды Unix
+
+Milliseconds
+Milliseconden
+Milisaniye
+Millisekunden
+Milisegundos
+毫秒
+Миллисекунды
+
+Your local time
+Jouw lokale tijd
+Yerel saatin
+Deine Ortszeit
+Tu hora local
+本地时间
+Местное время
+
+Paste a JWT (eyJ…)
+Plak een JWT (eyJ…)
+JWT yapıştır (eyJ…)
+JWT einfügen (eyJ…)
+Pega un JWT (eyJ…)
+粘贴 JWT (eyJ…)
+Вставь JWT (eyJ…)
+
+Decoding only: the signature is not checked. Don't paste tokens from production systems into websites you don't trust; this page sends nothing anywhere.
+Alleen decoderen: de handtekening wordt niet gecontroleerd. Plak geen productietokens op sites die je niet vertrouwt; deze pagina verstuurt niets.
+Yalnız çözer, imza doğrulanmaz. Üretim token'larını güvenmediğin sitelere yapıştırma; bu sayfa hiçbir şey göndermez.
+Nur Dekodierung, Signatur wird nicht geprüft. Keine Produktiv-Tokens in fremde Seiten einfügen; diese Seite sendet nichts.
+Solo decodifica: no verifica la firma. No pegues tokens de producción en webs que no conozcas; esta no envía nada.
+仅解码，不验证签名。不要把生产环境令牌粘贴到不信任的网站；本页不发送任何数据。
+Только декодирование, подпись не проверяется. Не вставляй боевые токены на чужие сайты; эта страница ничего не отправляет.
+
+Cron expression (minute hour day month weekday)
+Cron-expressie (minuut uur dag maand weekdag)
+Cron ifadesi (dakika saat gün ay haftagünü)
+Cron-Ausdruck (Minute Stunde Tag Monat Wochentag)
+Expresión cron (minuto hora día mes semana)
+Cron 表达式（分 时 日 月 周）
+Cron (минута час день месяц день недели)
+
+Cron expression
+Cron-expressie
+Cron ifadesi
+Cron-Ausdruck
+Expresión cron
+Cron 表达式
+Выражение cron
+
+Copy URL
+URL kopiëren
+URL'yi kopyala
+URL kopieren
+Copiar URL
+复制网址
+Копировать URL
+
+Type something first
+Typ eerst iets
+Önce bir şey yaz
+Erst etwas eingeben
+Escribe algo primero
+请先输入内容
+Сначала что-нибудь введи
+
+Type a pattern
+Typ een patroon
+Desen yaz
+Muster eingeben
+Escribe un patrón
+请输入表达式
+Введи шаблон
+
+{n} matches
+{n} treffer|{n} treffers
+{n} eşleşme
+{n} Treffer|{n} Treffer
+{n} coincidencia|{n} coincidencias
+{n} 处匹配
+Совпадений: {n}
+
+✓ Valid JSON · {n} values · {n1} bytes
+✓ Geldige JSON · {n} waarden · {n1} bytes
+✓ Geçerli JSON · {n} değer · {n1} bayt
+✓ Gültiges JSON · {n} Werte · {n1} Bytes
+✓ JSON válido · {n} valores · {n1} bytes
+✓ JSON 有效 · {n} 个值 · {n1} 字节
+✓ JSON верен · значений: {n} · байт: {n1}
+
+✗ That isn't valid
+✗ Dit is niet geldig
+✗ Geçerli değil
+✗ Ungültig
+✗ No es válido
+✗ 无效
+✗ Неверно
+
+Hashing needs a secure (https) page.
+Hashen kan alleen op een veilige (https) pagina.
+Özetleme güvenli (https) sayfa ister.
+Hashen braucht eine sichere (https) Seite.
+El hash requiere una página segura (https).
+计算哈希需要安全 (https) 页面。
+Для хеша нужна https-страница.
+
+✗ A JWT has three parts separated by dots
+✗ Een JWT heeft drie delen met punten ertussen
+✗ JWT noktayla ayrılmış üç parçadır
+✗ Ein JWT hat drei durch Punkte getrennte Teile
+✗ Un JWT tiene tres partes separadas por puntos
+✗ JWT 由点分隔的三部分组成
+✗ В JWT три части через точки
+
+✗ Couldn't decode this token
+✗ Token niet te decoderen
+✗ Token çözülemedi
+✗ Token nicht dekodierbar
+✗ No se pudo decodificar
+✗ 无法解码此令牌
+✗ Не удалось декодировать токен
+
+A cron expression has 5 parts (it has {n}).
+Een cron-expressie heeft 5 delen (deze {n}).
+Cron ifadesi 5 parçadır (bunda {n}).
+Cron hat 5 Teile (hier {n}).
+Una expresión cron tiene 5 partes (hay {n}).
+Cron 表达式应有 5 段（现有 {n} 段）。
+В cron 5 частей (здесь {n}).
+
+Next runs (your time zone)
+Volgende keren (jouw tijdzone)
+Sonraki çalışmalar (saat diliminde)
+Nächste Läufe (deine Zeitzone)
+Próximas ejecuciones (tu zona)
+接下来的执行时间（本地时区）
+Ближайшие запуски (твой пояс)
+
+Never runs in the next year (check the day and month).
+Draait het komende jaar niet (controleer dag en maand).
+Gelecek yıl hiç çalışmaz (gün ve ayı kontrol et).
+Läuft im nächsten Jahr nie (Tag und Monat prüfen).
+No se ejecuta en un año (revisa día y mes).
+未来一年内不会执行（请检查日和月）。
+В ближайший год не запустится (проверь день и месяц).
+
+That isn't a complete URL (it needs https:// at the start).
+Geen volledige URL (begin met https://).
+Tam URL değil (https:// ile başlamalı).
+Keine vollständige URL (https:// fehlt).
+URL incompleta (debe empezar con https://).
+网址不完整（需以 https:// 开头）。
+Неполный URL (нужно https:// в начале).
+
+Protocol
+Protocol
+Protokol
+Protokoll
+Protocolo
+协议
+Протокол
+
+Host
+Host
+Ana makine
+Host
+Host
+主机
+Хост
+
+Port
+Poort
+Port
+Port
+Puerto
+端口
+Порт
+
+Path
+Pad
+Yol
+Pfad
+Ruta
+路径
+Путь
+
+Origin
+Origin
+Köken
+Origin
+Origen
+源
+Origin
+
+Query parameter
+Queryparameter
+Sorgu parametresi
+Query-Parameter
+Parámetro de consulta
+查询参数
+Параметр запроса
+
+Parameter name
+Parameternaam
+Parametre adı
+Parametername
+Nombre del parámetro
+参数名
+Имя параметра
+
+Parameter value
+Parameterwaarde
+Parametre değeri
+Parameterwert
+Valor del parámetro
+参数值
+Значение параметра
+
+tracking parameter
+trackingparameter
+izleme parametresi
+Tracking-Parameter
+parámetro de rastreo
+跟踪参数
+трекинговый параметр
+
+No query parameters.
+Geen queryparameters.
+Sorgu parametresi yok.
+Keine Query-Parameter.
+Sin parámetros.
+没有查询参数。
+Параметров нет.
+
+Removed {n} tracking parameter(s)
+{n} trackingparameter(s) verwijderd
+{n} izleme parametresi silindi
+{n} Tracking-Parameter entfernt
+{n} parámetro(s) de rastreo quitados
+已移除 {n} 个跟踪参数
+Убрано трекинговых параметров: {n}
+
+Owner
+Eigenaar
+Sahip
+Besitzer
+Propietario
+所有者
+Владелец
+
+Others
+Anderen
+Diğerleri
+Andere
+Otros
+其他
+Остальные
+
+Owner read
+Eigenaar lezen
+Sahip okuma
+Besitzer lesen
+Propietario: leer
+所有者读
+Владелец: чтение
+
+Owner write
+Eigenaar schrijven
+Sahip yazma
+Besitzer schreiben
+Propietario: escribir
+所有者写
+Владелец: запись
+
+Owner execute
+Eigenaar uitvoeren
+Sahip çalıştırma
+Besitzer ausführen
+Propietario: ejecutar
+所有者执行
+Владелец: выполнение
+
+Group read
+Groep lezen
+Grup okuma
+Gruppe lesen
+Grupo: leer
+组读
+Группа: чтение
+
+Group write
+Groep schrijven
+Grup yazma
+Gruppe schreiben
+Grupo: escribir
+组写
+Группа: запись
+
+Group execute
+Groep uitvoeren
+Grup çalıştırma
+Gruppe ausführen
+Grupo: ejecutar
+组执行
+Группа: выполнение
+
+Others read
+Anderen lezen
+Diğer okuma
+Andere lesen
+Otros: leer
+其他读
+Остальные: чтение
+
+Others write
+Anderen schrijven
+Diğer yazma
+Andere schreiben
+Otros: escribir
+其他写
+Остальные: запись
+
+Others execute
+Anderen uitvoeren
+Diğer çalıştırma
+Andere ausführen
+Otros: ejecutar
+其他执行
+Остальные: выполнение
+
+Point, scan,
+Richten, scannen,
+Tut, tara,
+Zielen, scannen,
+Apunta, escanea
+对准、扫描，
+Навёл, отсканировал —
+
+done.
+klaar.
+bitti.
+fertig.
+y listo.
+搞定。
+готово.
+
+QR codes for links, Wi-Fi, contacts and more. Made in your browser, never expire, no tracking.
+QR-codes voor links, wifi, contacten en meer. Gemaakt in je browser, verlopen nooit, geen tracking.
+Bağlantı, Wi-Fi, kişi ve daha fazlası için QR kodlar. Tarayıcında üretilir, süresi dolmaz, izleme yok.
+QR-Codes für Links, WLAN, Kontakte und mehr. Im Browser erzeugt, ohne Ablauf und Tracking.
+Códigos QR para enlaces, wifi, contactos y más. Creados en tu navegador, no caducan, sin rastreo.
+链接、Wi-Fi、联系人等二维码。浏览器内生成，永不过期，无跟踪。
+QR-коды для ссылок, Wi-Fi, контактов и не только. Создаются в браузере, не истекают, без слежки.
+
+What should the code contain?
+Wat moet de code bevatten?
+Kod ne içersin?
+Was soll der Code enthalten?
+¿Qué debe contener el código?
+二维码内容是什么？
+Что должно быть в коде?
+
+Text
+Tekst
+Metin
+Text
+Texto
+文本
+Текст
+
+Anything you like
+Wat je maar wilt
+İstediğin her şey
+Was du willst
+Lo que quieras
+任意内容
+Что угодно
+
+Network name
+Netwerknaam
+Ağ adı
+Netzwerkname
+Nombre de la red
+网络名称
+Имя сети
+
+Home Wi-Fi
+Wifi thuis
+Ev Wi-Fi
+Heim-WLAN
+Wifi de casa
+家里的 Wi-Fi
+Домашний Wi-Fi
+
+Security
+Beveiliging
+Güvenlik
+Sicherheit
+Seguridad
+加密方式
+Защита
+
+Hidden network
+Verborgen netwerk
+Gizli ağ
+Verstecktes Netzwerk
+Red oculta
+隐藏网络
+Скрытая сеть
+
+First name
+Voornaam
+Ad
+Vorname
+Nombre
+名
+Имя
+
+Last name
+Achternaam
+Soyad
+Nachname
+Apellidos
+姓
+Фамилия
+
+Phone
+Telefoon
+Telefon
+Telefon
+Teléfono
+电话
+Телефон
+
+Company
+Bedrijf
+Şirket
+Firma
+Empresa
+公司
+Компания
+
+Website
+Website
+Web sitesi
+Website
+Sitio web
+网站
+Сайт
+
+Subject
+Onderwerp
+Konu
+Betreff
+Asunto
+主题
+Тема
+
+Message
+Bericht
+Mesaj
+Nachricht
+Mensaje
+消息
+Сообщение
+
+Phone number
+Telefoonnummer
+Telefon numarası
+Telefonnummer
+Número de teléfono
+电话号码
+Номер телефона
+
+What's inside the code
+Wat in de code staat
+Kodun içindeki
+Inhalt des Codes
+Contenido del código
+二维码内容
+Что внутри кода
+
+QR code preview
+Voorbeeld QR-code
+QR kod önizlemesi
+QR-Vorschau
+Vista previa del QR
+二维码预览
+Предпросмотр QR
+
+Code colour
+Codekleur
+Kod rengi
+Codefarbe
+Color del código
+码颜色
+Цвет кода
+
+Background
+Achtergrond
+Arka plan
+Hintergrund
+Fondo
+背景
+Фон
+
+Style
+Stijl
+Stil
+Stil
+Estilo
+样式
+Стиль
+
+Squares
+Vierkantjes
+Kare
+Quadrate
+Cuadrados
+方块
+Квадраты
+
+Rounded
+Afgerond
+Yuvarlak
+Abgerundet
+Redondeado
+圆角
+Скруглённые
+
+Error fixing
+Foutcorrectie
+Hata düzeltme
+Fehlerkorrektur
+Corrección de errores
+容错级别
+Коррекция ошибок
+
+Higher survives scratches and logos, but makes a denser code
+Hoger overleeft krassen en logo's, maar maakt de code drukker
+Yüksek seviye çizik ve logoya dayanır ama kod sıklaşır
+Höher verträgt Kratzer und Logos, macht den Code dichter
+Más alta resiste arañazos y logos, pero es más densa
+级别越高越耐刮和遮挡，但码更密
+Выше — устойчивее к царапинам и логотипам, но код плотнее
+
+Highest
+Hoogst
+En yüksek
+Höchste
+Máxima
+最高
+Максимальный
+
+Download PNG
+PNG downloaden
+PNG indir
+PNG laden
+Descargar PNG
+下载 PNG
+Скачать PNG
+
+Copy image
+Afbeelding kopiëren
+Görseli kopyala
+Bild kopieren
+Copiar imagen
+复制图片
+Копировать картинку
+
+Test the code with your phone camera before you print it.
+Test de code met je telefooncamera vóór het printen.
+Basmadan önce kodu telefon kamerasıyla dene.
+Vor dem Drucken mit der Handykamera testen.
+Prueba el código con la cámara antes de imprimir.
+打印前请用手机相机测试。
+Перед печатью проверь камерой телефона.
+
+Scan a QR code
+Een QR-code scannen
+QR kod tara
+QR-Code scannen
+Escanear un QR
+扫描二维码
+Сканировать QR-код
+
+With your camera or from a picture. Nothing is uploaded.
+Met je camera of uit een afbeelding. Niets wordt geüpload.
+Kamerayla veya görselden. Hiçbir şey yüklenmez.
+Mit Kamera oder aus einem Bild. Kein Upload.
+Con la cámara o una imagen. No se sube nada.
+用相机或图片扫描，不上传。
+Камерой или из картинки. Без загрузки на сервер.
+
+🖼 From an image
+🖼 Uit een afbeelding
+🖼 Görselden
+🖼 Aus Bild
+🖼 Desde una imagen
+🖼 从图片
+🖼 Из картинки
+
+📷 Use camera
+📷 Camera gebruiken
+📷 Kamerayı kullan
+📷 Kamera nutzen
+📷 Usar cámara
+📷 使用相机
+📷 Камера
+
+■ Stop camera
+■ Camera stoppen
+■ Kamerayı durdur
+■ Kamera stoppen
+■ Parar cámara
+■ 关闭相机
+■ Выключить камеру
+
+📝 Text
+📝 Tekst
+📝 Metin
+📝 Text
+📝 Texto
+📝 文本
+📝 Текст
+
+📶 Wi-Fi
+📶 Wifi
+📶 Wi-Fi
+📶 WLAN
+📶 Wifi
+📶 Wi-Fi
+📶 Wi-Fi
+
+👤 Contact
+👤 Contact
+👤 Kişi
+👤 Kontakt
+👤 Contacto
+👤 联系人
+👤 Контакт
+
+📞 Phone
+📞 Telefoon
+📞 Telefon
+📞 Telefon
+📞 Teléfono
+📞 电话
+📞 Телефон
+
+💬 SMS
+💬 Sms
+💬 SMS
+💬 SMS
+💬 SMS
+💬 短信
+💬 SMS
+
+The colours are too close: some phones won't read this code.
+De kleuren lijken te veel op elkaar: sommige telefoons lezen dit niet.
+Renkler çok yakın: bazı telefonlar okuyamaz.
+Farben zu ähnlich: Manche Handys lesen das nicht.
+Colores muy parecidos: algunos móviles no lo leerán.
+颜色太接近，部分手机可能无法识别。
+Цвета слишком близки: некоторые телефоны не прочитают.
+
+Light code on a dark background doesn't scan on every phone. Dark on light is safest.
+Licht op donker scant niet op elke telefoon. Donker op licht is het veiligst.
+Koyu zeminde açık kod her telefonda okunmaz. Açık zeminde koyu en güvenlisi.
+Hell auf Dunkel scannt nicht überall. Dunkel auf Hell ist am sichersten.
+Claro sobre oscuro no siempre escanea. Mejor oscuro sobre claro.
+深底浅码并非所有手机都能扫，浅底深码最稳妥。
+Светлый код на тёмном читают не все. Надёжнее тёмный на светлом.
+
+That's too much for one QR code. Shorten the text.
+Te veel voor één QR-code. Maak de tekst korter.
+Tek QR için fazla. Metni kısalt.
+Zu viel für einen QR-Code. Text kürzen.
+Demasiado para un QR. Acorta el texto.
+内容太多，请缩短文本。
+Слишком много для одного QR. Сократи текст.
+
+Fill in the fields
+Vul de velden in
+Alanları doldur
+Felder ausfüllen
+Rellena los campos
+请填写内容
+Заполни поля
+
+Fill in the fields first
+Vul eerst de velden in
+Önce alanları doldur
+Erst Felder ausfüllen
+Rellena primero los campos
+请先填写内容
+Сначала заполни поля
+
+Couldn't share here. Use Download instead.
+Delen lukt hier niet. Gebruik Downloaden.
+Burada paylaşılamıyor. İndir'i kullan.
+Teilen geht hier nicht. Bitte herunterladen.
+No se puede compartir aquí. Descárgalo.
+此处无法分享，请下载。
+Здесь нельзя поделиться. Скачай.
+
+QR code copied
+QR-code gekopieerd
+QR kod kopyalandı
+QR-Code kopiert
+QR copiado
+二维码已复制
+QR-код скопирован
+
+This browser can't copy images. Use Download instead.
+Deze browser kopieert geen afbeeldingen. Gebruik Downloaden.
+Bu tarayıcı görsel kopyalayamıyor. İndir'i kullan.
+Dieser Browser kopiert keine Bilder. Bitte herunterladen.
+Este navegador no copia imágenes. Descárgala.
+此浏览器无法复制图片，请下载。
+Браузер не копирует картинки. Скачай.
+
+No QR code found. Try a sharper, closer picture.
+Geen QR-code gevonden. Probeer scherper en dichterbij.
+QR kod bulunamadı. Daha net ve yakın çek.
+Kein QR-Code gefunden. Schärfer und näher versuchen.
+No se encontró QR. Prueba más nítido y cerca.
+未找到二维码，请拍得更近更清晰。
+QR-код не найден. Сними ближе и чётче.
+
+The camera is blocked or not available. Allow it in your browser's site settings, or scan from an image.
+Camera geblokkeerd of niet beschikbaar. Sta hem toe in de site-instellingen of scan een afbeelding.
+Kamera engelli veya yok. Site ayarlarından izin ver veya görselden tara.
+Kamera blockiert oder nicht verfügbar. In den Website-Einstellungen erlauben oder Bild scannen.
+Cámara bloqueada o no disponible. Permítela en los ajustes o usa una imagen.
+相机被阻止或不可用。请在网站设置中允许，或从图片扫描。
+Камера заблокирована или недоступна. Разреши в настройках сайта или сканируй из картинки.
+
+Point the camera at a QR code…
+Richt de camera op een QR-code…
+Kamerayı QR koda tut…
+Kamera auf einen QR-Code richten…
+Apunta a un código QR…
+将相机对准二维码…
+Наведи камеру на QR-код…
+
+(empty)
+(leeg)
+(boş)
+(leer)
+(vacío)
+（空）
+(пусто)
+
+Share
+Delen
+Paylaş
+Teilen
+Compartir
+分享
+Поделиться
+
+High
+Hoog
+Yüksek
+Hoch
+Alta
+高
+Высокий
+
+Images
+Afbeeldingen
+Görseller
+Bilder
+Imágenes
+图片
+Картинки
+
+PDF tools
+Pdf-tools
+PDF araçları
+PDF-Werkzeuge
+Herramientas PDF
+PDF 工具
+Инструменты PDF
+
+Convert files
+Bestanden omzetten
+Dosya dönüştür
+Dateien konvertieren
+Convertir archivos
+转换文件
+Конвертация файлов
