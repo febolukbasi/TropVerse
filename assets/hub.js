@@ -72,13 +72,33 @@
     tropsecret: "spy spies secret agent detective code codes cipher morse binary nato phonetic alphabet greek alpha beta gamma braille semaphore flags roman numerals caesar atbash vigenere rail fence enigma encrypt decode secret message hide picture survival lost sos rescue signals compass north map weather lightning hypothermia case cases mystery suspect solve",
     troppick: "random wheel spin coin flip dice teams picker shuffle",
   };
+  /* ---- the orrery: every category is a planet, bigger when it holds more tools ---- */
+  const HUES = { Learn: "#b8a4ff", Skills: "#f77fd0", Organise: "#9be36b", Money: "#5fd3a5", Health: "#ff8a5c", Travel: "#6ad1dc", Design: "#6fa3f2", "Files & text": "#a6bbc9", Everyday: "#f2879b", Play: "#ffd45c" };
+  const hue = (c) => HUES[c] || "#c9d3cf";
+  function orrery() {
+    const W = 520, H = 450, cx = 260, cy = 218, tilt = -10 * Math.PI / 180, rings = [[98, 70], [166, 122], [228, 180]];
+    // which ring each category travels on, and where on it (degrees)
+    const places = { Organise: [0, 205], Money: [0, 20], Learn: [1, 252], Travel: [1, 142], Health: [1, 36], Skills: [2, 200], Design: [2, 318], "Files & text": [2, 4], Everyday: [2, 66], Play: [2, 112] };
+    const lines = rings.map(([rx, ry], i) => {
+      const e = `cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" transform="rotate(-10 ${cx} ${cy})"`;
+      return `<ellipse class="hub-orbit" ${e}/><ellipse class="hub-comet hub-comet--${i}" pathLength="100" ${e}/>`;
+    }).join("");
+    const planets = TV.categories.map((c, i) => {
+      const [r, deg] = places[c] || [2, i * 36], [rx, ry] = rings[r], a = deg * Math.PI / 180;
+      const x = rx * Math.cos(a), y = ry * Math.sin(a);
+      const n = sites.filter((s) => s.cat === c).length;
+      return `<button type="button" class="hub-planet" data-pick="cat:${esc(c)}" style="--c:${hue(c)};--s:${24 + n * 4}px;--d:${-i * 0.7}s;left:${((cx + x * Math.cos(tilt) - y * Math.sin(tilt)) / W) * 100}%;top:${((cy + x * Math.sin(tilt) + y * Math.cos(tilt)) / H) * 100}%"><i aria-hidden="true"></i><span>${esc(c)}</span></button>`;
+    }).join("");
+    $("orrery").innerHTML = `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${lines}</svg><button type="button" class="hub-sun" data-pick="all" style="top:${(cy / H) * 100}%"><b>${sites.length}</b><span>tools</span></button>${planets}`;
+  }
+  orrery();
+
   /* ---- favourites and collections ---- */
   const card = (s, q) => `
         <div class="hub-cell">
           <a class="hub-card" href="${TV.url(s.id)}" style="--c:${s.color}">
-            <div class="hub-card__top"><span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span><span class="hub-card__name">${mark(s.name, q)}</span></div>
-            <p class="hub-card__desc">${mark(s.desc, q)}</p>
-            <span class="hub-card__go">${esc(s.cat)}<span aria-hidden="true">→</span></span>
+            <span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span>
+            <span class="hub-card__text"><span class="hub-card__name">${mark(s.name, q)}</span><span class="hub-card__desc">${mark(s.desc, q)}</span></span>
           </a>
           <div class="hub-card__tools">
             <button type="button" class="hub-icon hub-star" data-fav="${s.id}" aria-pressed="${TV.getFavs().includes(s.id)}" aria-label="${TV.getFavs().includes(s.id) ? "Remove " + esc(s.name) + " from favourites" : "Add " + esc(s.name) + " to favourites"}" title="Favourite">${TV.getFavs().includes(s.id) ? "★" : "☆"}</button>
@@ -98,17 +118,36 @@
   }
   // what the search looks in: the English words and, in another language, the translated ones
   const hay = (s) => `${s.name} ${s.desc} ${s.cat} ${TV.t(s.desc)} ${TV.t(s.cat)} ${TAGS[s.id] || ""}`.toLowerCase();
+  /* icons (a whole screen of tools on a phone) or a list with descriptions; your choice is remembered */
+  const narrow = matchMedia("(max-width: 640px)");
+  const view = () => { let v = null; try { v = localStorage.getItem("tropverse.view"); } catch (e) {} return v === "icons" || v === "list" ? v : narrow.matches ? "icons" : "list"; };
+  $("viewBtn").addEventListener("click", () => {
+    try { localStorage.setItem("tropverse.view", view() === "icons" ? "list" : "icons"); } catch (e) {}
+    render($("q").value);
+  });
+  narrow.addEventListener("change", () => render($("q").value));
+  const group = (title, c, list, q) => `<section class="hub-group"${c ? ` style="--c:${c}"` : ""}>${title ? `<h2 class="hub-group__h">${title}</h2>` : ""}<div class="hub-grid">${list.map((s) => card(s, q)).join("")}</div></section>`;
   function render(q) {
     q = (q || "").trim().toLowerCase();
     const cols = TV.getCollections(), favs = TV.getFavs();
     const chips = [["all", "All"], ...(favs.length ? [["favs", "★ Favourites"]] : []), ...cols.map((c) => ["col:" + c.id, `${c.emoji} ${c.name}`]), ...TV.categories.map((c) => ["cat:" + c, c])];
     if (!chips.some(([id]) => id === pick)) choose("all");
     const row = $("chips"), x = row.scrollLeft, had = document.activeElement && document.activeElement.closest("#chips [data-pick]"), hadId = had && had.dataset.pick;
-    row.innerHTML = chips.map(([id, name]) => `<button type="button" class="hub-chip" data-pick="${esc(id)}" aria-pressed="${!q && id === pick}"${id.startsWith("col:") ? ' translate="no"' : ""}>${esc(name)}</button>`).join("") + '<button type="button" class="hub-chip hub-chip--new" id="newCol" title="Make a collection of your own">＋ Collection</button>';
+    row.innerHTML = chips.map(([id, name]) => `<button type="button" class="hub-chip" data-pick="${esc(id)}" aria-pressed="${!q && id === pick}"${id.startsWith("col:") ? ' translate="no"' : ""}${id.startsWith("cat:") ? ` style="--c:${hue(id.slice(4))}"` : ""}>${esc(name)}</button>`).join("") + '<button type="button" class="hub-chip hub-chip--new" id="newCol" title="Make a collection of your own">＋ Collection</button>';
     row.scrollLeft = x;
     if (hadId) { const again = [...row.children].find((b) => b.dataset.pick === hadId); if (again) again.focus({ preventScroll: true }); }
     const list = q ? inOrder.filter((s) => hay(s).includes(q)) : listFor(pick);
-    $("grid").innerHTML = list.map((s) => card(s, q)).join("");
+    // searching always shows descriptions; "All" in the list is sorted into its categories
+    const v = q ? "list" : view(), grid = $("grid");
+    grid.className = "hub-tools is-" + v;
+    if (v === "list" && !q && pick === "all") {
+      const mine = favs.map(TV.find).filter(Boolean);
+      grid.innerHTML = (mine.length ? group("★ Favourites", "var(--tv-warn)", mine) : "") +
+        TV.categories.map((c) => { const l = sites.filter((s) => s.cat === c && !mine.includes(s)); return l.length ? group(esc(c), hue(c), l) : ""; }).join("");
+    } else grid.innerHTML = group("", "", list, q);
+    $("viewBtn").hidden = !!q;
+    $("viewBtn").textContent = view() === "icons" ? "☰ Show as list" : "⊞ Show as icons";
+    document.querySelectorAll("#orrery [data-pick]").forEach((b) => b.setAttribute("aria-pressed", !q && b.dataset.pick === pick && pick !== "all"));
     const col = !q && pick.startsWith("col:") && cols.find((c) => c.id === pick.slice(4));
     $("colBar").hidden = !col;
     $("colBar").innerHTML = col ? `<p>${list.length ? "Your own collection." : "Empty for now. Choose All and press ＋ on a tool to add it here."}</p><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" data-rename="${col.id}">Rename</button><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" data-delcol="${col.id}">Delete</button>` : "";

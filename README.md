@@ -1,7 +1,7 @@
 # TropVerse
 
-Thirty-five free tools in one website and one GitHub repo. Every tool shares one look
-(TropCode style, each with its own colour), one light/dark switch, one site menu
+Thirty-five free tools in one website and one GitHub repo. Every tool shares one look ("star atlas": each tool is a planet)
+(each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Category | Tools |

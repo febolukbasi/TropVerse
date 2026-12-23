@@ -252,9 +252,9 @@
   }
   // the backgrounds, lines and text of tropverse.css as [brightness dark, brightness light, how much tint]
   var TOKENS = {
-    bg: [0.181, 0.968, 1], bar: [0.199, 0.983, 1], surface: [0.219, 1, 1], raised: [0.25, 0.978, 1], hover: [0.286, 0.945, 1.1],
-    line: [0.306, 0.919, 1.1], "line-strong": [0.352, 0.876, 1.1], "line-bold": [0.4, 0.792, 1.1],
-    text: [0.905, 0.232, 0.5], "text-2": [0.68, 0.488, 0.7], "text-3": [0.652, 0.533, 0.7]
+    bg: [0.162, 0.961, 1], bar: [0.188, 0.981, 1], surface: [0.21, 0.997, 1], raised: [0.242, 0.97, 1], hover: [0.285, 0.93, 1.1],
+    line: [0.3, 0.9, 1.1], "line-strong": [0.362, 0.843, 1.1], "line-bold": [0.44, 0.73, 1.1],
+    text: [0.933, 0.226, 0.5], "text-2": [0.74, 0.44, 0.7], "text-3": [0.665, 0.502, 0.7]
   };
   function oklch(l, c, h) {
     var a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
@@ -285,7 +285,7 @@
     var keep = !t || (s.own && siteId && siteId !== "trophub"), col = keep ? siteColor : t["--sk-a"];
     root.classList.toggle("tv-skin-own", !!t && !!keep);
     if (/^#[0-9a-f]{3,8}$/i.test(col)) st.setProperty("--tv-site", col); else st.removeProperty("--tv-site");
-    return t ? t["--tv-bg"] : theme === "dark" ? "#0e1215" : "#f2f5f4";
+    return t ? t["--tv-bg"] : theme === "dark" ? "#0a0d19" : "#f4f2eb";
   }
   function skinChanged() {
     applyTheme(getTheme());

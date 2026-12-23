@@ -5,8 +5,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#0e1215",
- "theme_color": "#0e1215",
+ "background_color": "#0a0d19",
+ "theme_color": "#0a0d19",
  "description": "Free tools for learning, money, health and everyday life. Saved on your device, and synced only if you sign in.",
  "icons": [
   {

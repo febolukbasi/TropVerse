@@ -45,7 +45,7 @@ self.addEventListener("fetch", (event) => {
           return res;
         } catch (e) {
           const cached = (await caches.match(req, { ignoreSearch: true })) || (await caches.match(new URL("index.html", url.href.endsWith("/") ? url.href : url.href + "/").href, { ignoreSearch: true }));
-          return cached || new Response("<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width'><title>Offline</title><body style='font-family:system-ui;padding:40px;background:#0e1215;color:#eee'><h1>You're offline</h1><p>This page hasn't been saved on this device yet. Open TropVerse once while online and every tool works offline after that.</p>", { headers: { "Content-Type": "text/html; charset=utf-8" } });
+          return cached || new Response("<!doctype html><meta charset=utf-8><meta name=viewport content='width=device-width'><title>Offline</title><body style='font-family:system-ui;padding:40px;background:#0a0d19;color:#eee'><h1>You're offline</h1><p>This page hasn't been saved on this device yet. Open TropVerse once while online and every tool works offline after that.</p>", { headers: { "Content-Type": "text/html; charset=utf-8" } });
         }
       })()
     );

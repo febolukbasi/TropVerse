@@ -18,14 +18,15 @@
   <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="TropVerse">
   <!-- /tv:head -->
   <meta name="description" content="TropVerse: free tools for learning, money, travel, design, files and everyday life. Everything runs in your browser.">
-  <meta name="theme-color" content="#0e1215">
+  <meta name="theme-color" content="#0a0d19">
   <link rel="stylesheet" href="assets/tropverse.css">
   <link rel="stylesheet" href="assets/hub.css">
   <script src="assets/tropverse.js" data-site="trophub"></script>
 </head>
 <body>
   <header class="hub-hero">
-    <div class="tv-container">
+    <div class="tv-container hub-hero__in">
+      <div class="hub-hero__main">
       <p class="tv-eyebrow" id="hello">Welcome to the TropVerse</p>
       <h1 class="tv-h1"><span id="greet">Good day.</span><br><span class="tv-accent">What are we doing?</span></h1>
       <h2 class="hub-searchh" id="searchh">What do you want to do?</h2>
@@ -41,6 +42,8 @@
         <button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="pasteAns">Paste its answer</button>
       </div>
       <div class="hub-stats" id="stats"></div>
+      </div>
+      <nav class="hub-orrery" id="orrery" aria-label="Show tools from"></nav>
     </div>
   </header>
 
@@ -49,7 +52,6 @@
       <h2 class="hub-h2" id="todayTitle">Today</h2>
       <div class="hub-today" id="today"></div>
     </section>
-    <section class="hub-level tv-card tv-card--pad" id="level" aria-label="Your level"><div data-tv-levels></div></section>
     <section id="recentWrap" hidden>
       <h2 class="hub-h2">Pick up where you left off</h2>
       <div class="hub-recent" id="recent"></div>
@@ -57,11 +59,13 @@
 
     <section id="sites">
       <div class="hub-filter" id="filter"><div class="hub-filter__row" id="chips" role="group" aria-label="Show tools from"></div></div>
+      <div class="hub-viewbar"><button type="button" class="tv-btn tv-btn--sm tv-btn--ghost" id="viewBtn"></button></div>
       <div class="hub-bar" id="colBar" hidden></div>
-      <div class="hub-grid" id="grid"></div>
+      <div id="grid"></div>
       <p class="tv-empty" id="none" hidden><strong>No tool matches that</strong><span>Try another word, like “money” or “image”.</span></p>
     </section>
 
+    <section class="hub-level tv-card tv-card--pad" id="level" aria-label="Your level"><div data-tv-levels></div></section>
     <section class="hub-activity tv-card tv-card--pad" id="activity">
       <div class="tv-card__head"><h2>Recent activity</h2><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="clearAct">Clear</button></div>
       <ul class="tv-list" id="feed"></ul>
