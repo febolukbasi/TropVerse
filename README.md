@@ -129,7 +129,7 @@ or in the account window; a locked one can be tried on first. The house style st
 theme replaces the tool's colour, unless you tick "Keep each tool's own colour". The choice syncs with the
 account. To add one: a line in `SKINS` in `assets/tropverse.js` (plus its drawing there, for a logo or frame).
 
-**December 2026, part 20: TropDaily.** Fourteen short games that are new every day and the same for
+**December 2026, part 20: TropDaily.** Eighteen short games that are new every day and the same for
 everyone: Warmer, Roadside, Outline, Pinpoint, Versus, Fiver, Quartets, Ladder, Rare Catch, Timeline,
 Ballpark, Lanterns, Make It and Eyeball. Three finished games a day keep the streak; the daily sudoku,
 trivia, chess puzzle (`TropChess/#daily`) and a drawing prompt count too. Past days stay playable.

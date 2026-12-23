@@ -198,3 +198,45 @@ html.d-playing main { padding-top: 14px; }
 .bd .sel { box-shadow: inset 0 0 0 4px var(--tv-accent); } .bd .good { box-shadow: inset 0 0 0 4px #2f8f5f; }
 .arena { position: relative; height: min(340px, 48vh); border-radius: 18px; background: var(--tv-raised); display: grid; place-items: center; overflow: hidden; touch-action: manipulation; user-select: none; -webkit-user-select: none; color: var(--tv-text-2); }
 .tgt { position: absolute; width: 64px; height: 64px; margin: -32px 0 0 -32px; border: 0; padding: 0; border-radius: 50%; cursor: pointer; background: radial-gradient(circle, #fff 0 20%, #e2574c 21% 45%, #fff 46% 68%, #e2574c 69%); }
+
+/* the made-fresh puzzles */
+.pipes, .trail { display: grid; grid-template-columns: repeat(6, 1fr); width: min(100%, 390px); margin: 0 auto 14px; }
+.pipes { gap: 3px; }
+.pipes button, .trail button, .pix button { aspect-ratio: 1; padding: 0; border: 1px solid var(--tv-line); background: var(--tv-surface); color: var(--tv-text); cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.pipes button { border-radius: 8px; }
+.pipes button.src { background: var(--tv-accent-soft); border-color: var(--tv-accent); }
+.pipes button.told { border-color: var(--tv-ok); border-width: 2px; }
+.pipes svg { width: 100%; height: 100%; display: block; fill: var(--tv-text-3); stroke: var(--tv-text-3); stroke-width: 7; }
+.pipes .wet svg { fill: #3aa7e0; stroke: #3aa7e0; }
+.pix { display: grid; grid-template-columns: minmax(46px, auto) repeat(7, 1fr); width: min(100%, 420px); margin: 0 auto 14px; gap: 2px; }
+.pix span { font: 700 13px var(--tv-mono); line-height: 1.25; color: var(--tv-text); }
+.pix span.ok { color: var(--tv-text-3); }
+.pix .top { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding-bottom: 4px; }
+.pix .side { display: flex; justify-content: flex-end; align-items: center; padding-right: 6px; white-space: nowrap; }
+.pix button { border-radius: 5px; font: 600 18px var(--tv-font); color: var(--tv-text-3); min-width: 0; }
+.pix button.on { background: var(--tv-accent); border-color: var(--tv-accent); }
+.pix button.x::after { content: "×"; }
+.trail { position: relative; touch-action: none; user-select: none; -webkit-user-select: none; }
+.trail > svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
+.trail path { fill: none; stroke: var(--tv-accent); stroke-width: .34; stroke-linecap: round; stroke-linejoin: round; opacity: .6; }
+.trail button { touch-action: none; position: relative; display: grid; place-items: center; }
+.trail button.on { background: var(--tv-accent-soft); }
+.trail b { position: relative; z-index: 2; width: 62%; aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: var(--tv-text); color: var(--tv-surface); font: 700 15px var(--tv-font); }
+.trail button.head { border: 2px solid var(--tv-accent); }
+.code { list-style: none; padding: 0; margin: 0 auto 14px; max-width: 300px; display: grid; gap: 6px; }
+.code li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 6px 10px; border-radius: 12px; background: var(--tv-raised); }
+.pegs { display: flex; gap: 8px; }
+.pegs.mid { justify-content: center; margin-bottom: 14px; flex-wrap: wrap; }
+.peg { display: inline-block; width: 34px; height: 34px; border-radius: 50%; border: 0; padding: 0; background: var(--tv-raised); box-shadow: inset 0 -3px 0 rgba(0,0,0,.2); }
+.pegs .peg[style="--p:0"] { background: #e2453c; }
+.pegs .peg[style="--p:1"] { background: #f28c28; }
+.pegs .peg[style="--p:2"] { background: #f4d03f; }
+.pegs .peg[style="--p:3"] { background: #35a86b; }
+.pegs .peg[style="--p:4"] { background: #3181d6; }
+.pegs .peg[style="--p:5"] { background: #9557c9; }
+button.peg { width: 44px; height: 44px; cursor: pointer; }
+.pegs .peg.none { background: transparent; box-shadow: none; border: 2px dashed var(--tv-line-2); }
+.keys { display: grid; grid-template-columns: repeat(2, 12px); gap: 4px; }
+.keys .k { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--tv-line-2); }
+.keys .k.a { background: #35a86b; border-color: #35a86b; }
+.keys .k.b { background: #f4d03f; border-color: #c9a300; }

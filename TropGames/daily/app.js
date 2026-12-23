@@ -1,4 +1,4 @@
-/* TropDaily: fourteen little challenges a day. Scores stay in this browser (localStorage "tropdaily.v1")
+/* TropDaily: eighteen little challenges a day. Scores stay in this browser (localStorage "tropdaily.v1")
    and follow your TropVerse account when you're signed in.
    { days: { "2026-12-22": { warmer: { s: 80, m: "🟨🟩", p: {…progress} } } }, aw: { "2026-12-22": 1 } }
    s = score (only once it's finished), late = played after its own day, so it doesn't count for the streak. */
@@ -32,6 +32,8 @@
   const total = (d) => played(d).reduce((a, g) => a + entry(d, g.id).s, 0);
   function streak() { let n = 0, d = count(today) >= GOAL ? today : addDays(today, -1); while (count(d) >= GOAL) { n++; d = addDays(d, -1); } return n; }
   function longest() { let best = 0, n = 0, last = ""; Object.keys(state.days).sort().forEach((d) => { if (count(d) < GOAL) return; n = last && addDays(last, 1) === d ? n + 1 : 1; last = d; best = Math.max(best, n); }); return best; }
+  // days in a row you finished this one game on its own day
+  function runOf(id) { const ok = (d) => { const e = entry(d, id); return isDone(e) && !e.late; }; let n = 0, d = ok(today) ? today : addDays(today, -1); while (ok(d)) { n++; d = addDays(d, -1); } return n; }
   function reward() { // extra XP, once for the goal and once for the full set
     const n = count(today), full = GAMES.every((g) => isDone(entry(today, g.id)) && !entry(today, g.id).late), had = state.aw[today] || 0, now = full ? 2 : n >= GOAL ? 1 : 0;
     if (now <= had) return; state.aw[today] = now; save();
@@ -99,7 +101,7 @@
     const again = GAMES.slice(GAMES.indexOf(g) + 1).concat(GAMES).find((x) => x !== g && !isDone(entry(d, x.id)));
     document.title = `${g.name} · TropGames`;
     $("game").innerHTML = `<div class="g-wrap"><div class="g-bar"><a class="tv-btn tv-btn--sm" href="${link(d)}" aria-label="All games">←</a><h1>${g.name}</h1><span class="day">${esc(nice(d, { day: "numeric", month: "long" }))}</span></div>
-      ${done ? `<section class="g-res" id="res" tabindex="-1"><div class="n"><b>${e.s}</b><span>out of 100</span></div><p>${cheer(e.s)} ${g.answer && e.p ? g.answer(q) : ""}</p><div class="tv-row">${again ? `<a class="tv-btn tv-btn--primary" href="${link(d, again.id)}">Next: ${again.name}</a>` : `<a class="tv-btn tv-btn--primary" href="${link(d)}">See the day</a>`}<button class="tv-btn" type="button" id="gshare">Share</button><a class="tv-btn tv-btn--ghost" href="${TV.url(g.more[0])}">${g.more[1]}</a></div></section>` : `<p class="g-how">${g.how}</p>`}<div id="play"></div></div>`;
+      ${done ? `<section class="g-res" id="res" tabindex="-1"><div class="n"><b>${e.s}</b><span>out of 100</span></div><p>${cheer(e.s)} ${g.answer && e.p ? g.answer(q) : ""}${live && runOf(g.id) > 1 ? ` 🔥 ${runOf(g.id)} days in a row on this one.` : ""}</p><div class="tv-row">${again ? `<a class="tv-btn tv-btn--primary" href="${link(d, again.id)}">Next: ${again.name}</a>` : `<a class="tv-btn tv-btn--primary" href="${link(d)}">See the day</a>`}<button class="tv-btn" type="button" id="gshare">Share</button><a class="tv-btn tv-btn--ghost" href="${TV.url(g.more[0])}">${g.more[1]}</a></div></section>` : `<p class="g-how">${g.how}</p>`}<div id="play"></div></div>`;
     const p = e.p || {}, api = {
       done, onLeave: (f) => leave.push(f), onKey: (f) => (onKey = f),
       save() { const all = (state.days[d] = state.days[d] || {}); if (!isDone(all[g.id])) { all[g.id] = { ...all[g.id], p }; save(); } },
@@ -112,7 +114,7 @@
     };
     if (done && !e.p) { $("play").innerHTML = `<p class="tv-small">Your answers from this day aren't kept any more, only the score.</p>`; }
     else g.play($("play"), q, p, api);
-    if (done) $("gshare").addEventListener("click", () => share(`TropGames Daily, ${g.name}, ${nice(d, { day: "numeric", month: "short" })}: ${e.s}/100${e.m ? "\n" + e.m : ""}`));
+    if (done) $("gshare").addEventListener("click", () => share(`TropGames Daily, ${g.name}, ${nice(d, { day: "numeric", month: "short" })}: ${e.s}/100${e.m ? "\n" + e.m : ""}${live && runOf(g.id) > 1 ? `\n🔥 ${runOf(g.id)} days in a row` : ""}`));
   }
   document.addEventListener("keydown", (e) => { if (!onKey || e.ctrlKey || e.metaKey || e.altKey || e.target.closest("input,textarea,select,a,button:not([data-k])")) return; onKey(e); });
 
@@ -121,7 +123,7 @@
     const m = location.hash.match(/^#(?:(\d{4}-\d\d-\d\d)\/?)?([a-z]*)$/) || [];
     day = m[1] && m[1] >= FIRST && m[1] <= today && dayKey(parseDay(m[1])) === m[1] ? m[1] : today; cur = m[2] === "boss" ? "boss" : GAMES.find((g) => g.id === m[2]) || null; if (cur === "boss") day = today;
     clear(); document.documentElement.classList.toggle("d-playing", !!cur); $("home").hidden = !!cur; $("game").hidden = !cur;
-    if (cur === "boss") openBoss(); else if (cur) open(cur); else { $("game").innerHTML = ""; document.title = "Daily · TropGames · Fourteen little challenges a day"; collect(); home(); reward(); }
+    if (cur === "boss") openBoss(); else if (cur) open(cur); else { $("game").innerHTML = ""; document.title = "Daily · TropGames · Eighteen little challenges a day"; collect(); home(); reward(); }
   }
   window.addEventListener("hashchange", () => { show(); window.scrollTo(0, 0); });
   const wake = () => { if (document.hidden) return; const now = dayKey(); if (now !== today && !cur) { today = now; state = load(); show(); } else if (now !== today) { today = now; } else if (!cur) { state = load(); collect(); home(); reward(); } };

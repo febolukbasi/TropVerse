@@ -1,0 +1,208 @@
+# TropGames: the made-fresh daily puzzles
+Puzzles
+Puzzels
+Bulmacalar
+Rätsel
+Rompecabezas
+谜题
+Головоломки
+
+Pipeworks
+Leidingwerk
+Boru Hattı
+Rohrwerk
+Tuberías
+水管工程
+Водопровод
+
+Turn the pipes, water every square
+Draai de buizen, geef elk vakje water
+Boruları çevir, her kareye su ulaştır
+Dreh die Rohre, bewässere jedes Feld
+Gira los tubos y lleva agua a cada casilla
+转动水管，让每个格子都通水
+Поворачивай трубы и полей каждую клетку
+
+Tap a square to turn its pipe. Join them all so the water from the middle reaches every square, with no open ends.
+Tik op een vakje om de buis te draaien. Verbind alles zodat het water vanuit het midden elk vakje bereikt, zonder open uiteinden.
+Boruyu çevirmek için bir kareye dokun. Ortadaki su her kareye ulaşacak ve açık uç kalmayacak şekilde hepsini birleştir.
+Tippe auf ein Feld, um das Rohr zu drehen. Verbinde alle, sodass das Wasser aus der Mitte jedes Feld erreicht und kein Ende offen bleibt.
+Toca una casilla para girar su tubo. Únelos todos para que el agua del centro llegue a cada casilla, sin extremos abiertos.
+点一下格子即可转动水管。把它们全部接通，让中间的水流到每个格子，且没有敞开的管口。
+Нажми на клетку, чтобы повернуть трубу. Соедини все так, чтобы вода из середины дошла до каждой клетки и не осталось открытых концов.
+
+Pixel Clues
+Pixelhints
+Piksel İpuçları
+Pixelrätsel
+Pistas de píxeles
+像素线索
+Пиксельные подсказки
+
+Paint the picture from its numbers
+Kleur het plaatje aan de hand van de getallen
+Resmi sayılardan yola çıkarak boya
+Male das Bild nach den Zahlen
+Pinta el dibujo a partir de sus números
+按数字画出图案
+Раскрась картинку по числам
+
+The numbers tell you the blocks of filled squares in each row and column, in order, with at least one gap between blocks. Tap once to fill, twice to cross out. No guessing is needed.
+De getallen geven per rij en kolom de blokken gevulde vakjes aan, op volgorde, met minstens één leeg vakje ertussen. Tik één keer om te vullen, twee keer om af te strepen. Gokken is niet nodig.
+Sayılar her satır ve sütundaki dolu kare bloklarını sırayla gösterir; bloklar arasında en az bir boşluk vardır. Doldurmak için bir kez, çizmek için iki kez dokun. Tahmin gerekmez.
+Die Zahlen nennen die Blöcke gefüllter Felder in jeder Zeile und Spalte, in Reihenfolge, mit mindestens einer Lücke dazwischen. Einmal tippen füllt, zweimal streicht durch. Raten ist nicht nötig.
+Los números indican los bloques de casillas rellenas de cada fila y columna, en orden y con al menos un hueco entre ellos. Toca una vez para rellenar y dos para tachar. No hace falta adivinar.
+数字按顺序表示每行每列中连续涂色格子的数量，各组之间至少空一格。点一次涂色，点两次打叉。无需猜测。
+Числа показывают группы закрашенных клеток в каждой строке и столбце по порядку, между группами хотя бы одна пустая. Нажми раз, чтобы закрасить, дважды, чтобы вычеркнуть. Угадывать не нужно.
+
+Trail
+Spoor
+İz
+Pfad
+Sendero
+路径
+Тропинка
+
+One line through every square
+Eén lijn door elk vakje
+Her kareden geçen tek çizgi
+Eine Linie durch jedes Feld
+Una sola línea por todas las casillas
+一笔走过所有格子
+Одна линия через все клетки
+
+Start at 1 and draw one line that visits every square once, meeting the numbers in order and ending on the last one. Tap the next square or drag. Tap an earlier square to go back.
+Begin bij 1 en trek één lijn die elk vakje één keer bezoekt, de getallen op volgorde raakt en op het laatste eindigt. Tik op het volgende vakje of sleep. Tik op een eerder vakje om terug te gaan.
+1'den başla ve her kareye bir kez uğrayan, sayıları sırayla geçip sonuncuda biten tek bir çizgi çiz. Sonraki kareye dokun veya sürükle. Geri dönmek için önceki bir kareye dokun.
+Beginne bei 1 und zieh eine Linie, die jedes Feld einmal besucht, die Zahlen der Reihe nach trifft und auf der letzten endet. Tippe auf das nächste Feld oder ziehe. Tippe auf ein früheres Feld, um zurückzugehen.
+Empieza en el 1 y traza una línea que pase una vez por cada casilla, toque los números en orden y termine en el último. Toca la casilla siguiente o arrastra. Toca una anterior para retroceder.
+从 1 开始画一条线，每个格子只经过一次，按顺序经过数字，并在最后一个数字结束。点下一格或拖动。点之前的格子可以退回。
+Начни с 1 и проведи одну линию, которая проходит каждую клетку один раз, числа по порядку и заканчивается на последнем. Нажимай на следующую клетку или веди пальцем. Нажми на пройденную клетку, чтобы вернуться.
+
+Codebreaker
+Codekraker
+Şifre Kırıcı
+Codeknacker
+Descifrador
+破译密码
+Взломщик кода
+
+Crack four hidden colours
+Kraak vier verborgen kleuren
+Dört gizli rengi bul
+Knacke vier versteckte Farben
+Descubre cuatro colores ocultos
+破解四个隐藏颜色
+Разгадай четыре скрытых цвета
+
+Find the four colours and their order in eight tries. Colours can repeat. After each try, a green dot means a right colour in the right place and a yellow dot means a right colour in the wrong place.
+Vind de vier kleuren en hun volgorde in acht pogingen. Kleuren mogen vaker voorkomen. Na elke poging betekent een groene stip een goede kleur op de goede plek en een gele stip een goede kleur op de verkeerde plek.
+Dört rengi ve sırasını sekiz denemede bul. Renkler tekrar edebilir. Her denemeden sonra yeşil nokta doğru rengin doğru yerde, sarı nokta doğru rengin yanlış yerde olduğunu gösterir.
+Finde die vier Farben und ihre Reihenfolge in acht Versuchen. Farben können sich wiederholen. Nach jedem Versuch heißt ein grüner Punkt: richtige Farbe am richtigen Platz, ein gelber: richtige Farbe am falschen Platz.
+Halla los cuatro colores y su orden en ocho intentos. Los colores pueden repetirse. Tras cada intento, un punto verde indica un color correcto en su sitio y uno amarillo, un color correcto en otro sitio.
+在八次内找出四种颜色及其顺序。颜色可以重复。每次尝试后，绿点表示颜色和位置都对，黄点表示颜色对但位置错。
+Угадай четыре цвета и их порядок за восемь попыток. Цвета могут повторяться. После каждой попытки зелёная точка значит верный цвет на верном месте, жёлтая значит верный цвет не на своём месте.
+
+Hint (−10)
+Hint (−10)
+İpucu (−10)
+Tipp (−10)
+Pista (−10)
+提示（−10）
+Подсказка (−10)
+
+Start over
+Opnieuw beginnen
+Baştan başla
+Neu anfangen
+Empezar de nuevo
+重新开始
+Начать заново
+
+Give up
+Opgeven
+Pes et
+Aufgeben
+Rendirse
+放弃
+Сдаться
+
+Try this code
+Probeer deze code
+Bu şifreyi dene
+Diesen Code testen
+Probar este código
+试这个密码
+Проверить код
+
+The code
+De code
+Şifre
+Der Code
+El código
+密码
+Код
+
+Try {n} of {n1}
+Poging {n} van {n1}
+Deneme {n}/{n1}
+Versuch {n} von {n1}
+Intento {n} de {n1}
+第 {n} 次，共 {n1} 次
+Попытка {n} из {n1}
+
+One pipe set right
+Eén buis goed gezet
+Bir boru doğru çevrildi
+Ein Rohr richtig gedreht
+Un tubo colocado bien
+已摆正一根水管
+Одна труба повёрнута верно
+
+That square should be empty
+Dat vakje hoort leeg te zijn
+Bu kare boş olmalı
+Dieses Feld sollte leer sein
+Esa casilla debe quedar vacía
+那个格子应该是空的
+Эта клетка должна быть пустой
+
+One square filled in
+Eén vakje ingevuld
+Bir kare dolduruldu
+Ein Feld ausgefüllt
+Una casilla rellenada
+已填好一格
+Одна клетка закрашена
+
+{n} comes later
+{n} komt later
+{n} daha sonra gelir
+{n} kommt später
+El {n} viene más tarde
+{n} 在后面
+{n} идёт позже
+
+Carry on from the end of your line
+Ga verder vanaf het eind van je lijn
+Çizginin ucundan devam et
+Mach am Ende deiner Linie weiter
+Sigue desde el final de tu línea
+从线的末端继续
+Продолжай с конца линии
+
+A few steps in the right direction
+Een paar stappen in de goede richting
+Doğru yönde birkaç adım
+Ein paar Schritte in die richtige Richtung
+Unos pasos en la buena dirección
+朝正确方向走几步
+Несколько шагов в нужную сторону
+
+🔥 {n} days in a row on this one.
+🔥 {n} dagen op rij bij deze.
+🔥 Bunda {n} gün üst üste.
+🔥 {n} Tage in Folge bei diesem.
+🔥 {n} días seguidos en este.
+🔥 这一项已连续 {n} 天。
+🔥 {n} день подряд в этой игре.|🔥 {n} дня подряд в этой игре.|🔥 {n} дней подряд в этой игре.
