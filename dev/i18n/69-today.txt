@@ -1,0 +1,47 @@
+Meals
+Maaltijden
+Öğünler
+Mahlzeiten
+Comidas
+饮食
+Питание
+
+Nothing logged
+Niets genoteerd
+Kayıt yok
+Nichts eingetragen
+Nada anotado
+还没有记录
+Пока пусто
+
+add what you ate
+noteer wat je at
+yediklerini ekle
+trag ein, was du gegessen hast
+añade lo que comiste
+添加你吃的东西
+добавь, что ты ел
+
+{n} logged
+{n} genoteerd
+{n} kayıt
+{n} eingetragen
+{n} anotado|{n} anotados
+已记录 {n} 项
+записано: {n}
+
+{n} g protein today
+{n} g eiwit vandaag
+bugün {n} g protein
+{n} g Eiweiß heute
+{n} g de proteína hoy
+今天蛋白质 {n} 克
+{n} г белка сегодня
+
+Nothing spent yet
+Nog niets uitgegeven
+Henüz harcama yok
+Noch nichts ausgegeben
+Aún sin gastos
+还没有支出
+Трат пока нет

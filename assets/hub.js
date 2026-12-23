@@ -297,15 +297,46 @@
     const now = new Date(), todayKey = dk(now), wd = (now.getDay() + 6) % 7, ym = todayKey.slice(0, 7);
     const eod = new Date(now); eod.setHours(23, 59, 59, 999);
     const tiles = [];
-    const tile = (id, big, small, extra) => { const s = TV.find(id), name = { tropdaily: "Daily", tropsudoku: "Sudoku", tropbudget: "Budget", tropsave: "Savings goal" }[id] || (s && s.name); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${TV.glyph(s)}</span>${esc(name)}</span><b>${big}</b><small>${small}</small></a>`); };
+    const tile = (id, big, small, extra, label) => { const s = TV.find(id), name = label || { tropdaily: "Daily", tropsudoku: "Sudoku", tropbudget: "Budget", tropsave: "Savings goal" }[id] || (s && s.name); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${TV.glyph(s)}</span>${esc(name)}</span><b>${big}</b><small>${small}</small></a>`); };
     const mine = (html) => `<span translate="no">${html}</span>`; // your own words stay as written
     const esc2 = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    // your day first: workout, meals, cards, budget (the other tools follow)
+    const gym = J("tropgym.v1");
+    if (gym) {
+      const d = gym.plan && gym.plan.days && gym.plan.days.find((x) => x.wd === wd);
+      const doneToday = (gym.workouts || []).some((w) => w.date === todayKey && w.items.some((i) => i.sets.some((x) => x.done)));
+      if (doneToday || (gym.plan && gym.plan.days)) tile("tropgym", doneToday ? "Trained ✓" : d ? esc2(d.title) : "Rest day", d ? `${d.exs.length} exercises · ~${d.est} min` : doneToday ? "today" : "walk, stretch or do some cardio", "#today");
+      // meals: what's in TropGym's food log today (under 18s see no calorie numbers, as in TropGym)
+      if (gym.plan || Object.keys(gym.flog || {}).length) {
+        const ate = ((gym.flog || {})[todayKey] || {}).items || [], sum = (k) => Math.round(ate.reduce((a, x) => a + (+x[k] || 0), 0));
+        const young = +((gym.profile || {}).age) < 18 && +((gym.profile || {}).age) > 0;
+        tile("tropgym", !ate.length ? "Nothing logged" : young ? `${ate.length} logged` : `${sum("kcal").toLocaleString()} kcal`, !ate.length ? "add what you ate" : young ? "today" : `${sum("p")} g protein today`, "#flog", "Meals");
+      }
+    }
     // flashcards due
     const cards = J("tropcards.v1");
     if (cards && cards.decks && cards.decks.some((d) => d.cards && d.cards.length)) {
-      const due = cards.decks.reduce((a, d) => a + (d.cards || []).filter((c) => c.s === "learn" || (c.s === "review" && c.due <= eod.getTime())).length, 0);
-      const fresh = cards.decks.reduce((a, d) => a + Math.min((d.cards || []).filter((c) => c.s === "new").length, d.newPerDay || 15), 0);
-      tile("tropcards", due ? `${due} to review` : fresh ? `${fresh} new card${fresh === 1 ? "" : "s"}` : "All done ✓", due ? `plus up to ${fresh} new` : fresh ? "nothing to review today" : "come back tomorrow");
+      const t = cards.today && cards.today.date === todayKey ? cards.today : {};
+      const per = cards.decks.map((d) => {
+        const all = d.cards || [];
+        const due = all.filter((c) => c.s === "learn" || (c.s === "review" && c.due <= eod.getTime())).length;
+        const left = Math.max(0, (d.newPerDay || 15) + ((t.extra || {})[d.id] || 0) - ((t.newSeen || {})[d.id] || 0));
+        return { id: d.id, due, fresh: Math.min(all.filter((c) => c.s === "new").length, left) };
+      });
+      const due = per.reduce((a, d) => a + d.due, 0), fresh = per.reduce((a, d) => a + d.fresh, 0);
+      const top = per.slice().sort((a, b) => b.due - a.due || b.fresh - a.fresh)[0];
+      tile("tropcards", due ? `${due} to review` : fresh ? `${fresh} new card${fresh === 1 ? "" : "s"}` : "All done ✓", due ? `plus up to ${fresh} new` : fresh ? "nothing to review today" : "come back tomorrow", due || fresh ? `#/study/${encodeURIComponent(top.id)}` : "");
+    }
+    // budget this month, counting repeating items TropMoney hasn't added yet (read only)
+    const bud = J("tropbudget.v1");
+    if (bud && ((bud.tx && bud.tx.length) || (bud.recur && bud.recur.length))) {
+      const m = (bud.tx || []).filter((t) => (t.date || "").startsWith(ym));
+      (bud.recur || []).forEach((r) => { if (r.start <= ym && !(r.skip || []).includes(ym) && !m.some((t) => t.recurId === r.id)) m.push(r); });
+      const total = (list) => list.reduce((a, t) => a + (+t.amount || 0), 0);
+      const out = total(m.filter((t) => t.kind !== "in")), inc = total(m.filter((t) => t.kind === "in"));
+      const pool = inc || Object.values(bud.limits || {}).reduce((a, v) => a + (+v || 0), 0);
+      const fmt = (v) => { try { return new Intl.NumberFormat(undefined, { style: "currency", currency: bud.currency || "EUR", maximumFractionDigits: 0 }).format(v); } catch (e) { return Math.round(v); } };
+      tile("tropbudget", out ? `${fmt(out)} spent` : "Nothing spent yet", pool ? `${fmt(pool - out)} left of ${fmt(pool)} this month` : "this month");
     }
     // Mandarin course
     const zh = J("tropmandarin.v1");
@@ -313,27 +344,12 @@
       const did = zh.log && zh.log[todayKey];
       tile("tropyglot", did ? `Mandarin day ${zh.sum.day} ✓` : `Mandarin day ${zh.sum.day}`, `${esc2(zh.sum.title)}${zh.sum.due ? " · " + zh.sum.due + " cards due" : ""}`, "#/mandarin");
     }
-    // today's workout
-    const gym = J("tropgym.v1");
-    if (gym && gym.plan && gym.plan.days) {
-      const d = gym.plan.days.find((x) => x.wd === wd);
-      const doneToday = (gym.workouts || []).some((w) => w.date === todayKey && w.items.some((i) => i.sets.some((x) => x.done)));
-      tile("tropgym", doneToday ? "Trained ✓" : d ? esc2(d.title) : "Rest day", d ? `${d.exs.length} exercises · ~${d.est} min` : "walk, stretch or do some cardio");
-    }
     // shopping
     const shop = J("tropshop.v1");
     if (shop && shop.lists) {
       const l = shop.lists.find((x) => x.id === shop.cur) || shop.lists[0];
       const open = l ? l.items.filter((i) => !i.done) : [];
       if (open.length) tile("tropshop", `${open.length} to buy`, mine(esc2(open.slice(0, 3).map((i) => i.name).join(", ") + (open.length > 3 ? "…" : ""))));
-    }
-    // budget this month
-    const bud = J("tropbudget.v1");
-    if (bud && bud.tx && bud.tx.some((t) => (t.date || "").startsWith(ym))) {
-      const m = bud.tx.filter((t) => (t.date || "").startsWith(ym));
-      const out = m.filter((t) => t.kind !== "in").reduce((a, t) => a + t.amount, 0), inc = m.filter((t) => t.kind === "in").reduce((a, t) => a + t.amount, 0);
-      const fmt = (v) => { try { return new Intl.NumberFormat(undefined, { style: "currency", currency: bud.currency || "EUR", maximumFractionDigits: 0 }).format(v); } catch (e) { return Math.round(v); } };
-      tile("tropbudget", `${fmt(out)} spent`, inc ? `${fmt(inc - out)} left of ${fmt(inc)} this month` : "this month");
     }
     // savings goal
     const sv = J("tropsave.v1");

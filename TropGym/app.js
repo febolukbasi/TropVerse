@@ -1988,6 +1988,9 @@
   seg("restSel", state.rest); seg("unitSel", state.unit);
   window.TropGym = { readFoods: (t) => readFoods(t), extrasList, rateOf, recRate, zoneOf, LOOKS, e1rm, readNote, buildProgram, targets, buildWeek, buildFood: (p, n, s) => { const W = buildWeek(p, n, s); return { tg: W.tg, meals: W.days[todayWd()].meals, seed: s }; }, schedule, cardioWeek, allowedFood, foodPrefs, scanBody, blockInfo, nextTime, EX, MEALS, FOOD, state: () => state };
   fillAsk();
+  // links from the home page open a tab: TropGym/#today, TropGym/#flog
+  const linked = location.hash.slice(1);
+  if (TABS.includes(linked)) { state.tab = linked; history.replaceState(null, "", location.pathname + location.search); }
   tab(state.tab);
 
   /* =====================================================================
