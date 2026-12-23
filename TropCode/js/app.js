@@ -31,6 +31,7 @@ const LANGS = {
   cpp: { name: "C++", mono: "C++", color: "#6f9fd8", blurb: "Close to the metal: games, engines and performance-critical code." },
   html: { name: "HTML", mono: "</>", color: "#d98266", blurb: "The structure of every web page.", run: "web" },
   css: { name: "CSS", mono: "{ }", color: "#5fa9c9", blurb: "How web pages look: colour, layout and responsiveness.", run: "web" },
+  sql: { name: "SQL", mono: "SQL", color: "#cf7fa8", blurb: "Ask questions of data: the language of databases everywhere." },
 };
 const LANG_IDS = Object.keys(LANGS);
 const GAMES = {
@@ -52,6 +53,7 @@ const KW = {
   js: "const|let|var|function|return|if|else|for|while|do|switch|case|break|continue|new|class|extends|super|this|typeof|instanceof|in|of|async|await|try|catch|finally|throw|null|undefined|true|false|import|export|default|yield|delete|void",
   java: "public|private|protected|static|final|void|class|interface|extends|implements|new|return|if|else|for|while|do|switch|case|break|continue|try|catch|finally|throw|throws|import|package|this|super|null|true|false|int|long|double|float|boolean|char|byte|short|var",
   cs: "public|private|protected|internal|static|readonly|void|class|struct|record|interface|new|return|if|else|for|foreach|in|while|do|switch|case|break|continue|try|catch|finally|throw|using|namespace|this|base|null|true|false|int|long|double|float|decimal|bool|char|byte|string|var|async|await|get|set|init|is|not|and|or|default|typeof|object|override|virtual",
+  sql: "SELECT|FROM|WHERE|AND|OR|NOT|IN|BETWEEN|LIKE|IS|NULL|ORDER|BY|ASC|DESC|LIMIT|OFFSET|DISTINCT|AS|GROUP|HAVING|CASE|WHEN|THEN|ELSE|END|JOIN|LEFT|INNER|CROSS|ON|UNION|ALL|INSERT|INTO|VALUES|UPDATE|SET|DELETE|CREATE|TABLE|VIEW|INDEX|DROP|ALTER|ADD|COLUMN|PRIMARY|KEY|FOREIGN|REFERENCES|UNIQUE|CHECK|DEFAULT|INTEGER|TEXT|REAL|WITH|RECURSIVE|EXISTS|OVER|PARTITION|BEGIN|COMMIT|ROLLBACK|CONFLICT|DO|EXPLAIN|QUERY|PLAN",
   cpp: "int|long|double|float|bool|char|void|auto|const|static|struct|class|public|private|protected|virtual|override|return|if|else|for|while|do|switch|case|break|continue|new|delete|this|nullptr|true|false|using|namespace|template|typename|unsigned|signed|sizeof",
 };
 const BI = {
@@ -59,14 +61,15 @@ const BI = {
   js: "console|Math|JSON|Array|Object|String|Number|Promise|Set|Map|Boolean|parseInt|setTimeout",
   java: "System|Math|Integer|String|List|ArrayList|Map|HashMap|StringBuilder|Arrays|Object",
   cs: "Console|Math|List|Dictionary|Array|Task|Exception|String",
+  sql: "COUNT|SUM|AVG|MIN|MAX|ROUND|COALESCE|UPPER|LOWER|LENGTH|SUBSTR|REPLACE|TRIM|ABS|ROW_NUMBER|RANK|DENSE_RANK|LAG|LEAD|STRFTIME|DATE|TOTAL",
   cpp: "cout|cin|endl|vector|string|map|sort|std|reverse|accumulate|max|min|make_unique|include",
 };
 const RX = {};
 function rxFor(lang) {
   if (RX[lang]) return RX[lang];
-  const com = lang === "py" ? "#[^\\n]*" : "\\/\\/[^\\n]*|\\/\\*[\\s\\S]*?\\*\\/|^#\\w+[^\\n]*";
+  const com = lang === "sql" ? "--[^\\n]*|\\/\\*[\\s\\S]*?\\*\\/" : lang === "py" ? "#[^\\n]*" : "\\/\\/[^\\n]*|\\/\\*[\\s\\S]*?\\*\\/|^#\\w+[^\\n]*";
   const str = lang === "js" ? "`(?:\\\\.|[^`\\\\])*`|\"(?:\\\\.|[^\"\\\\\\n])*\"|'(?:\\\\.|[^'\\\\\\n])*'" : "[fF$]?\"(?:\\\\.|[^\"\\\\\\n])*\"|[fF]?'(?:\\\\.|[^'\\\\\\n])*'";
-  return (RX[lang] = new RegExp(`(${com})|(${str})|\\b(\\d+(?:\\.\\d+)?[LlfFmM]?)\\b|\\b(${KW[lang]})\\b|\\b(${BI[lang]})\\b`, "gm"));
+  return (RX[lang] = new RegExp(`(${com})|(${str})|\\b(\\d+(?:\\.\\d+)?[LlfFmM]?)\\b|\\b(${KW[lang]})\\b|\\b(${BI[lang]})\\b`, lang === "sql" ? "gmi" : "gm"));
 }
 function hlCode(code, lang) {
   if (lang === "html" || lang === "css") return code.includes("<") ? hlHTML(code) : hlCSS(code);
@@ -241,7 +244,7 @@ const ACH = [
   ["web", "Web Weaver", "Pass an HTML lab and a CSS lab", () => solvedIn("html", "labs") > 0 && solvedIn("css", "labs") > 0],
   ["expert15", "Deep Diver", "Solve 15 Expert exercises", () => expertSolved() >= 15],
   ["poly", "Polyglot", "Solve exercises in 4 languages", () => langsTouched(S) >= 4],
-  ["seven", "Seven Seas", "Solve exercises in all 7 languages", () => langsTouched(S) >= 7],
+  ["seven", "Seven Seas", "Solve exercises in 7 languages", () => langsTouched(S) >= 7],
   ["fullstack", "Full Stack", "Solve exercises in HTML, CSS and JavaScript", () => ["html", "css", "js"].every(l => solvedLang(l) > 0)],
   ["typed", "Type Safe", "Solve exercises in Java, C# and C++", () => ["java", "cs", "cpp"].every(l => solvedLang(l) > 0)],
   ["master", "Specialist", "Solve every exercise in one language", () => LANG_IDS.some(l => solvedLang(l) === totalIn(l))],
@@ -374,15 +377,15 @@ let keyHandler = null, pendingChallenge = null;
 const cur = {};
 function parseHash() {
   const h = (location.hash || "#home").slice(1);
-  const p = h.match(/^(py|js|html|css|java|cpp|cs)-path(?:\/([a-z0-9]+))?$/);
+  const p = h.match(/^(py|js|html|css|java|cpp|cs|sql)-path(?:\/([a-z0-9]+))?$/);
   if (p) return { lang: p[1], game: "path", sub: p[2] || "" };
   const pl = h.match(/^pagelab(?:\/([a-z]+))?$/);
   if (pl) return { page: "pagelab", sub: pl[1] || "" };
-  const d = h.match(/^(py|js|html|css|java|cpp|cs)-practice\/([a-z0-9]+)$/);
+  const d = h.match(/^(py|js|html|css|java|cpp|cs|sql)-practice\/([a-z0-9]+)$/);
   if (d) return { lang: d[1], game: "practice", sub: d[2] };
   const mp = h.match(/^(py|java|cs|cpp|html|css)-(map|final)(?:\/([123]))?$/);
   if (mp) return { lang: mp[1], game: mp[2], sub: mp[3] || "" };
-  const m = h.match(/^(py|js|java|cs|cpp|html|css)(?:-(oracle|bugs|blanks|order|match|lightning|lab|learn))?$/);
+  const m = h.match(/^(py|js|java|cs|cpp|html|css|sql)(?:-(oracle|bugs|blanks|order|match|lightning|lab|learn))?$/);
   if (m) return { lang: m[1], game: m[2] || "" };
   return { page: h };
 }
@@ -462,7 +465,7 @@ function viewHome() {
   <section class="hero"><div class="wrap">
     <div>
       <h1>Hey ${esc(S.handle || "coder")}, ready to <em>level up</em>?</h1>
-      <p class="lead">Tiny games for Python, JavaScript, Java, C#, C++, HTML and CSS. Predict outputs, hunt bugs, fill gaps, order lines, race the clock and write real code, from first steps to expert tricks.</p>
+      <p class="lead">Tiny games for Python, JavaScript, Java, C#, C++, HTML, CSS and SQL. Predict outputs, hunt bugs, fill gaps, order lines, race the clock and write real code, from first steps to expert tricks.</p>
       <div class="cta"><a class="btn pri" href="#daily">Daily Trio · ${dn}/3</a>${reviewDue().length ? `<a class="btn" href="#review">Review · ${reviewDue().length} due</a>` : ""}<a class="btn" href="#${S.lang}">Continue ${esc(LANGS[S.lang].name)}</a></div>
       <div class="statrow"><div><b>${lv}</b><span>${esc(titleOf(lv))}</span></div><div><b>${totalSolved()}</b><span>of ${allCount()} solved</span></div><div><b>${Object.keys(S.ach).length}</b><span>of ${ACH.length} badges</span></div><div><b>${streakNow()}</b><span>day streak</span></div></div>
     </div>
@@ -620,7 +623,14 @@ function viewPractice(lang, lesson, at) {
   window.scrollTo(0, 0);
 }
 function head(lang, kind, item) {
-  return `<div class="qhead"><span class="pill l${item.lvl}">${LVL[item.lvl]}</span>${item.topic ? `<span>${esc(item.topic)}</span>` : ""}<span>· #${items(lang, kind).indexOf(item) + 1} of ${items(lang, kind).length}</span>${item.ctx ? `<span class="ctx">${esc(item.ctx)}</span>` : ""}${S.s[item.id] ? '<span class="pass">✓ solved</span>' : ""}</div>`;
+  const db = lang === "sql" && item.db ? sqlTables(item.db) : "";
+  return `<div class="qhead"><span class="pill l${item.lvl}">${LVL[item.lvl]}</span>${item.topic ? `<span>${esc(item.topic)}</span>` : ""}<span>· #${items(lang, kind).indexOf(item) + 1} of ${items(lang, kind).length}</span>${item.ctx ? `<span class="ctx">${esc(item.ctx)}</span>` : ""}${S.s[item.id] ? '<span class="pass">✓ solved</span>' : ""}</div>` + db;
+}
+/* the sample tables behind a SQL exercise */
+function sqlTables(name) {
+  const cell = v => v === null ? '<td class="null">NULL</td>' : `<td${typeof v === "number" ? ' class="num"' : ""}>${esc(v)}</td>`;
+  const list = Object.entries(TropSql.dbs[name]);
+  return `<details class="sq-db"><summary>See the tables: ${list.map(([t]) => `<code>${esc(t)}</code>`).join(" ")}</summary>${list.map(([t, d]) => `<div class="previewlab">${esc(t)}</div><div class="sq-scroll" translate="no"><table class="sq"><thead><tr>${d.cols.map(c => `<th>${esc(c.split(" ")[0])}</th>`).join("")}</tr></thead><tbody>${d.rows.map(r => `<tr>${r.map(cell).join("")}</tr>`).join("")}</tbody></table></div>`).join("")}</details>`;
 }
 const revealBlock = html => `<div class="reveal"><button class="btn sm ghost" data-reveal>Reveal answer</button><div class="ans hidden">${html}</div></div>`;
 const nextBtns = () => drill ? `<button class="btn pri" data-next>${drill.last ? drill.label : "Next →"}</button>` : ctx.daily ? '<a class="btn pri" href="#daily">Back to Daily Trio</a>' : '<button class="btn pri" data-next>Next puzzle →</button>';
@@ -819,7 +829,7 @@ function endMatch(lang, n) {
 /* ---------- lightning ---------- */
 let L = null;
 function stopLightning() { if (L && L.timer) clearInterval(L.timer); L = null; }
-const isWeb = lang => lang === "html" || lang === "css";
+const isWeb = lang => lang === "html" || lang === "css" || lang === "sql"; // these quiz statements, not expressions
 const verb = lang => lang === "py" || lang === "js" ? "evaluates to" : "prints";
 function viewLightning(lang, ch) {
   app.innerHTML = `<section class="band"><div class="wrap game"><div class="gtop"><a href="#${lang}" class="btn sm ghost">← ${esc(LANGS[lang].name)}</a></div>
@@ -1192,18 +1202,18 @@ function viewLearn(lang) {
 /* ---------- learning path (loaded only when opened) ---------- */
 const unitFiles = lang => [1, 2, 3, 4, 5].map(n => lang + "-u" + n);
 /* the CSS path builds on the site made in the HTML path, so it loads both */
-const PATHS = { js: unitFiles("js"), html: unitFiles("html"), css: unitFiles("css"), py: unitFiles("py"), java: unitFiles("java"), cpp: unitFiles("cpp"), cs: unitFiles("cs") };
-const NEEDS = { js: ["js"], html: ["html"], css: ["html", "css"], py: ["py"], java: ["java"], cpp: ["cpp"], cs: ["cs"] };
+const PATHS = { sql: ["sql-u1", "sql-u2"], js: unitFiles("js"), html: unitFiles("html"), css: unitFiles("css"), py: unitFiles("py"), java: unitFiles("java"), cpp: unitFiles("cpp"), cs: unitFiles("cs") };
+const NEEDS = { sql: ["sql"], js: ["js"], html: ["html"], css: ["html", "css"], py: ["py"], java: ["java"], cpp: ["cpp"], cs: ["cs"] };
 /* languages that can't run in a browser also load the code reader and their recorded output */
 const EXTRA = { java: ["static-check", "static", "java-p", "java-out"], cpp: ["static-check", "static", "cpp-check", "cpp-p", "cpp-out"], cs: ["static-check", "static", "cs-check", "cs-p", "cs-out"] };
-const PATH_INFO = { cs: "50 lessons and 5 projects you download and run, from your first line to an expense tracker that saves to a file.", cpp: "50 lessons and 5 projects you download and compile, from your first line to an expense tracker that saves to a file.", java: "50 lessons and 5 projects you download and run, from your first line to an expense tracker that saves to a file.", py: "50 lessons and 5 projects, from your first line to an expense tracker and your own adventure game.", js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page.", css: "50 lessons and 5 projects that design the website you built in HTML." };
+const PATH_INFO = { sql: "20 lessons and 2 projects on a real database that runs in your browser, starting from your first SELECT.", cs: "50 lessons and 5 projects you download and run, from your first line to an expense tracker that saves to a file.", cpp: "50 lessons and 5 projects you download and compile, from your first line to an expense tracker that saves to a file.", java: "50 lessons and 5 projects you download and run, from your first line to an expense tracker that saves to a file.", py: "50 lessons and 5 projects, from your first line to an expense tracker and your own adventure game.", js: "50 lessons and 5 real projects, from your first variable to live weather and a game.", html: "50 lessons and 5 projects that build your own website, page by page.", css: "50 lessons and 5 projects that design the website you built in HTML." };
 const pathLoads = {}, scripts = {};
 const addAsset = (tag, props) => new Promise((res, rej) => { const e = Object.assign(document.createElement(tag), props); e.onload = res; e.onerror = () => { e.remove(); rej(new Error("load")); }; document.head.appendChild(e); });
 function loadPath(lang) {
   const script = f => scripts[f] || (scripts[f] = addAsset("script", { src: "js/path/" + f + ".js", async: false }).catch(e => { delete scripts[f]; throw e; }));
   return pathLoads[lang] || (pathLoads[lang] = Promise.all([
     addAsset("link", { rel: "stylesheet", href: "css/path.css" }),
-    window.acorn ? null : script("acorn.min"), lang === "py" ? script("py-engine") : null, window.TropPath && window.TropPath.view ? null : script("engine"),
+    window.acorn ? null : script("acorn.min"), lang === "py" ? script("py-engine") : lang === "sql" ? script("sql-engine") : null, window.TropPath && window.TropPath.view ? null : script("engine"),
   ]).then(() => Promise.all(NEEDS[lang].flatMap(l => PATHS[l]).concat("guided", "finals", "capstone", EXTRA[lang] || []).map(script))).catch(e => { delete pathLoads[lang]; throw e; }));
 }
 const pathApi = { runPy: (...a) => runPy(...a), LANGS, explain, explainBtn, explainNote, mapHtml: c => mapHtml(c), esc, hlCode, editorKeys, addXP, beep, confetti, checkAch, save, modal: (h, b) => modal(h, b), closeModal: () => closeModal(), state: () => S };

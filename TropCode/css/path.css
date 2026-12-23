@@ -69,3 +69,5 @@ iframe.tp-hidden { position: fixed; left: -2000px; top: 0; width: 360px; height:
 .tp-chapter { overflow: hidden; }
 .tp-inputs { display: block; margin: 10px 0; font-size: .85em; color: var(--mute); }
 .tp-inputs .editor { display: block; width: 100%; margin-top: 4px; min-height: 0; }
+
+.tp-view:has(.sq) { height: auto; min-height: 0; background: transparent; border: 0; overflow: visible; }

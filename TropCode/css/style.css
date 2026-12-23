@@ -303,3 +303,13 @@ footer a { color: var(--mute); }
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
 @keyframes bounce { from { transform: scale(.96); } 60% { transform: scale(1.015); } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* ---------- SQL tables ---------- */
+.sq-scroll { overflow: auto; max-height: 340px; max-width: 100%; margin: 0 0 10px; -webkit-overflow-scrolling: touch; }
+table.sq { border-collapse: collapse; font: 13px/1.4 'JetBrains Mono', ui-monospace, monospace; min-width: 60%; }
+.sq th, .sq td { border: 1px solid var(--line); padding: 5px 9px; text-align: left; white-space: nowrap; }
+.sq th { background: var(--card2); position: sticky; top: 0; }
+.sq td.num { text-align: right; }
+.sq td.null { color: var(--mute); font-style: italic; }
+.sq-db { margin: 8px 0 12px; }
+.sq-db summary { cursor: pointer; padding: 8px 0; min-height: 40px; font-weight: 600; font-size: 14px; }
