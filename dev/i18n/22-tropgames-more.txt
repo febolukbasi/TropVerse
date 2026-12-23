@@ -1,0 +1,264 @@
+# TropGames: Reversi, Hangman, Slide Puzzle
+Reversi
+Reversi
+Reversi
+Reversi
+Reversi
+黑白棋
+Реверси
+
+Trap their discs and flip them
+Sluit hun schijven in en draai ze om
+Rakibin taşlarını kıstır ve çevir
+Kessle die Steine ein und dreh sie um
+Encierra sus fichas y dales la vuelta
+夹住对方棋子并翻转
+Зажимай фишки соперника и переворачивай
+
+Vs computer
+Tegen de computer
+Bilgisayara karşı
+Gegen den Computer
+Contra el ordenador
+对战电脑
+Против компьютера
+
+Two players
+Twee spelers
+İki oyuncu
+Zwei Spieler
+Dos jugadores
+双人
+Два игрока
+
+Computer
+Computer
+Bilgisayar
+Computer
+Ordenador
+电脑
+Компьютер
+
+wins!
+wint!
+kazandı!
+gewinnt!
+¡gana!
+获胜！
+побеждает!
+
+to move
+is aan zet
+sırada
+ist am Zug
+mueve
+走棋
+ходит
+
+It's a draw
+Gelijkspel
+Berabere
+Unentschieden
+Empate
+平局
+Ничья
+
+No move for the other side, so it's the same turn again.
+De ander kan niet zetten, dus dezelfde speler is weer aan de beurt.
+Rakibin hamlesi yok, sıra yine aynı oyuncuda.
+Die andere Seite hat keinen Zug, also ist derselbe Spieler noch einmal dran.
+El rival no puede mover, así que repite el mismo jugador.
+对方无子可下，仍由同一方走。
+У соперника нет хода, поэтому ходит тот же игрок.
+
+Start a new game?
+Nieuw spel beginnen?
+Yeni oyun başlatılsın mı?
+Neues Spiel beginnen?
+¿Empezar una partida nueva?
+开始新游戏？
+Начать новую игру?
+
+Hangman
+Galgje
+Adam Asmaca
+Galgenmännchen
+El ahorcado
+猜单词
+Виселица
+
+Guess the word letter by letter
+Raad het woord letter voor letter
+Kelimeyi harf harf tahmin et
+Errate das Wort Buchstabe für Buchstabe
+Adivina la palabra letra a letra
+逐个字母猜单词
+Угадай слово по буквам
+
+Animals
+Dieren
+Hayvanlar
+Tiere
+Animales
+动物
+Животные
+
+Food
+Eten
+Yiyecek
+Essen
+Comida
+食物
+Еда
+
+Countries
+Landen
+Ülkeler
+Länder
+Países
+国家
+Страны
+
+At home
+In huis
+Evde
+Zu Hause
+En casa
+家里
+Дома
+
+Sport and hobbies
+Sport en hobby's
+Spor ve hobiler
+Sport und Hobbys
+Deporte y aficiones
+运动和爱好
+Спорт и хобби
+
+Your friend's word
+Het woord van je vriend
+Arkadaşının kelimesi
+Das Wort deines Freundes
+La palabra de tu amigo
+朋友出的词
+Слово друга
+
+{n} lives left
+{n} leven over|{n} levens over
+{n} can kaldı
+{n} Leben übrig
+Te queda {n} vida|Te quedan {n} vidas
+还剩 {n} 条命
+Осталась {n} жизнь|Осталось {n} жизни|Осталось {n} жизней
+
+You got it!
+Geraden!
+Bildin!
+Geschafft!
+¡Acertaste!
+猜对了！
+Угадано!
+
+Out of lives.
+Geen levens meer.
+Canın kalmadı.
+Keine Leben mehr.
+Sin vidas.
+机会用完了。
+Жизни кончились.
+
+Next word
+Volgend woord
+Sonraki kelime
+Nächstes Wort
+Siguiente palabra
+下一个词
+Следующее слово
+
+Let a friend pick the word
+Laat een vriend het woord kiezen
+Kelimeyi arkadaşın seçsin
+Ein Freund wählt das Wort
+Que un amigo elija la palabra
+让朋友出题
+Пусть друг загадает слово
+
+Type a word for your friend to guess, then pass the phone.
+Typ een woord dat je vriend moet raden en geef dan de telefoon door.
+Arkadaşının tahmin edeceği bir kelime yaz, sonra telefonu ver.
+Tippe ein Wort, das dein Freund erraten soll, und gib dann das Handy weiter.
+Escribe una palabra para que tu amigo la adivine y pásale el móvil.
+输入一个让朋友猜的单词，然后把手机递过去。
+Введи слово, которое угадает друг, и передай телефон.
+
+Hide it and pass the phone
+Verberg en geef de telefoon door
+Gizle ve telefonu ver
+Verstecken und Handy weitergeben
+Ocultar y pasar el móvil
+隐藏并递出手机
+Скрыть и передать телефон
+
+Use a random word
+Gebruik een willekeurig woord
+Rastgele kelime kullan
+Zufälliges Wort nehmen
+Usar una palabra al azar
+使用随机单词
+Взять случайное слово
+
+Use 3 to 16 letters, A to Z
+Gebruik 3 tot 16 letters, A tot Z
+A'dan Z'ye 3–16 harf kullan
+Nimm 3 bis 16 Buchstaben, A bis Z
+Usa de 3 a 16 letras, de la A a la Z
+请用 3 到 16 个字母（A–Z）
+От 3 до 16 букв, от A до Z
+
+Slide Puzzle
+Schuifpuzzel
+Kaydırma Bulmacası
+Schiebepuzzle
+Puzle deslizante
+数字华容道
+Пятнашки
+
+Slide the tiles back into order
+Schuif de tegels weer op volgorde
+Karoları kaydırıp sıraya diz
+Schieb die Kacheln wieder in Ordnung
+Desliza las fichas hasta ordenarlas
+把方块滑回顺序
+Расставь плитки по порядку
+
+{n} moves
+{n} zet|{n} zetten
+{n} hamle
+{n} Zug|{n} Züge
+{n} movimiento|{n} movimientos
+{n} 步
+{n} ход|{n} хода|{n} ходов
+
+Best {n}
+Beste {n}
+En iyi {n}
+Rekord {n}
+Récord {n}
+最佳 {n}
+Рекорд {n}
+
+Solved in {n} moves!
+Opgelost in {n} zet!|Opgelost in {n} zetten!
+{n} hamlede çözüldü!
+In {n} Zug gelöst!|In {n} Zügen gelöst!
+¡Resuelto en {n} movimiento!|¡Resuelto en {n} movimientos!
+{n} 步完成！
+Решено за {n} ход!|Решено за {n} хода!|Решено за {n} ходов!
+
+Shuffle again
+Opnieuw schudden
+Yeniden karıştır
+Neu mischen
+Mezclar de nuevo
+重新打乱
+Перемешать заново

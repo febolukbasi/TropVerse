@@ -212,3 +212,26 @@ html.g-playing main { padding-top: 14px; }
 .pairs button { aspect-ratio: 1; border-radius: 14px; border: 1px solid var(--tv-line-bold); background: var(--tv-accent-soft); font-size: clamp(30px, 10vw, 46px); line-height: 1; padding: 0; cursor: pointer; color: var(--tv-text); }
 .pairs .up { background: var(--tv-surface); }
 .pairs .done { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
+
+/* reversi, hangman, slide puzzle */
+.rev { display: grid; grid-template-columns: repeat(8, 1fr); gap: 3px; width: min(100%, 420px); margin: 0 auto 12px; }
+.rev button { aspect-ratio: 1; padding: 0; border: 0; border-radius: 6px; background: #1f6b4c; display: grid; place-items: center; touch-action: manipulation; }
+.rev i { width: 78%; aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 -3px 0 rgba(0,0,0,.25); }
+.rev i.d0 { background: #14181b; }
+.rev i.d1 { background: #f6f3ea; }
+.rev button.can { cursor: pointer; }
+.rev button.can::after { content: ""; width: 28%; aspect-ratio: 1; border-radius: 50%; background: rgba(255,255,255,.35); }
+.rev button.last { box-shadow: inset 0 0 0 2px #ffd166; }
+.hang { display: block; width: 130px; margin: 0 auto; fill: none; stroke: var(--tv-text); stroke-width: 3.5; stroke-linecap: round; }
+.hword { display: flex; justify-content: center; gap: 4px; margin: 10px 0 16px; }
+.hword span { flex: 0 1 30px; min-width: 0; height: 38px; border-bottom: 3px solid var(--tv-line-2); font: 700 24px var(--tv-mono); text-align: center; }
+.hword span.miss { color: var(--tv-danger); }
+.keys26 { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; max-width: 420px; margin: 0 auto; }
+.keys26 button { height: 44px; border-radius: 9px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); font: 700 16px var(--tv-font); cursor: pointer; touch-action: manipulation; }
+.keys26 button.in { background: var(--tv-ok-soft); border-color: var(--tv-ok); }
+.keys26 button.out { opacity: .35; }
+.slide { display: grid; gap: 5px; width: min(100%, 360px); margin: 0 auto 14px; }
+.slide button { aspect-ratio: 1; padding: 0; border-radius: 10px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); font: 700 clamp(18px, 6vw, 28px) var(--tv-font); cursor: pointer; touch-action: manipulation; }
+.slide button.home { background: var(--tv-accent-soft); border-color: var(--tv-accent); }
+.slide button.gap { visibility: hidden; }
+.g-count { display: flex; justify-content: space-between; gap: 12px; color: var(--tv-text-2); font: 600 14px var(--tv-mono); }
