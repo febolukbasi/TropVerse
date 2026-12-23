@@ -1,0 +1,303 @@
+American
+Amerikaans
+Amerikan
+Amerikanisch
+Estadounidense
+美式
+Американская
+
+British
+Brits
+İngiliz
+Britisch
+Británica
+英式
+Британская
+
+Caribbean
+Caribisch
+Karayip
+Karibisch
+Caribeña
+加勒比
+Карибская
+
+Chinese
+Chinees
+Çin
+Chinesisch
+China
+中式
+Китайская
+
+Dutch
+Nederlands
+Hollanda
+Niederländisch
+Neerlandesa
+荷兰
+Голландская
+
+French
+Frans
+Fransız
+Französisch
+Francesa
+法式
+Французская
+
+German
+Duits
+Alman
+Deutsch
+Alemana
+德式
+Немецкая
+
+Greek
+Grieks
+Yunan
+Griechisch
+Griega
+希腊
+Греческая
+
+Indian
+Indiaas
+Hint
+Indisch
+India
+印度
+Индийская
+
+Italian
+Italiaans
+İtalyan
+Italienisch
+Italiana
+意式
+Итальянская
+
+Japanese
+Japans
+Japon
+Japanisch
+Japonesa
+日式
+Японская
+
+Korean
+Koreaans
+Kore
+Koreanisch
+Coreana
+韩式
+Корейская
+
+Mexican
+Mexicaans
+Meksika
+Mexikanisch
+Mexicana
+墨西哥
+Мексиканская
+
+Middle Eastern
+Midden-Oosters
+Orta Doğu
+Nahöstlich
+De Oriente Medio
+中东
+Ближневосточная
+
+Moroccan
+Marokkaans
+Fas
+Marokkanisch
+Marroquí
+摩洛哥
+Марокканская
+
+Russian
+Russisch
+Rus
+Russisch
+Rusa
+俄式
+Русская
+
+Spanish
+Spaans
+İspanyol
+Spanisch
+Española
+西班牙
+Испанская
+
+Thai
+Thais
+Tayland
+Thailändisch
+Tailandesa
+泰式
+Тайская
+
+Turkish
+Turks
+Türk
+Türkisch
+Turca
+土耳其
+Турецкая
+
+Vietnamese
+Vietnamees
+Vietnam
+Vietnamesisch
+Vietnamita
+越南
+Вьетнамская
+
+West African
+West-Afrikaans
+Batı Afrika
+Westafrikanisch
+De África occidental
+西非
+Западноафриканская
+
+Gym beginner: full body
+Beginner: full body
+Salona yeni: tüm vücut
+Gym-Einstieg: Ganzkörper
+Principiante: cuerpo completo
+健身新手：全身
+Новичок: всё тело
+
+Machines only
+Alleen apparaten
+Sadece makineler
+Nur Maschinen
+Solo máquinas
+纯器械
+Только тренажёры
+
+Home start: no equipment
+Thuis starten: zonder materiaal
+Evde başlangıç: ekipmansız
+Start zuhause: ohne Geräte
+Inicio en casa: sin material
+居家入门：无器械
+Старт дома: без инвентаря
+
+Home, no equipment: level 2
+Thuis zonder materiaal: niveau 2
+Evde ekipmansız: seviye 2
+Zuhause ohne Geräte: Stufe 2
+En casa sin material: nivel 2
+居家无器械：进阶
+Дома без инвентаря: уровень 2
+
+Resistance bands anywhere
+Weerstandsbanden, overal
+Her yerde direnç bandı
+Widerstandsbänder überall
+Gomas en cualquier sitio
+随处弹力带
+Резинки где угодно
+
+Strength 3 × a week
+Kracht 3× per week
+Haftada 3 kuvvet
+Kraft 3× pro Woche
+Fuerza 3 × semana
+每周 3 次力量
+Сила 3 раза в неделю
+
+Strength upper / lower
+Kracht boven / onder
+Kuvvet üst / alt
+Kraft Ober-/Unterkörper
+Fuerza torso / pierna
+力量：上下肢
+Сила: верх / низ
+
+Muscle: upper / lower
+Spiermassa: boven / onder
+Kas: üst / alt
+Muskeln: Ober-/Unterkörper
+Músculo: torso / pierna
+增肌：上下肢
+Масса: верх / низ
+
+Muscle: push / pull / legs
+Spiermassa: push / pull / benen
+Kas: itiş / çekiş / bacak
+Muskeln: Push / Pull / Beine
+Músculo: empuje / tirón / pierna
+增肌：推/拉/腿
+Масса: жим / тяга / ноги
+
+Glutes and legs
+Billen en benen
+Kalça ve bacak
+Po und Beine
+Glúteos y piernas
+臀腿
+Ягодицы и ноги
+
+First pull-up
+Eerste optrekken
+İlk barfiks
+Erster Klimmzug
+Primera dominada
+第一个引体向上
+Первое подтягивание
+
+Two short days
+Twee korte dagen
+İki kısa gün
+Zwei kurze Tage
+Dos días cortos
+两个短训练日
+Два коротких дня
+
+20 minutes at home
+20 minuten thuis
+Evde 20 dakika
+20 Minuten zuhause
+20 minutos en casa
+居家 20 分钟
+20 минут дома
+
+Core and upper back add-on
+Extra: core en bovenrug
+Ek: karın ve üst sırt
+Zusatz: Core und oberer Rücken
+Extra: core y espalda alta
+加练：核心和上背
+Дополнение: кор и верх спины
+
+Strength for runners
+Kracht voor lopers
+Koşucular için kuvvet
+Kraft für Läufer
+Fuerza para corredores
+跑者力量训练
+Сила для бегунов
+
+Run your first 5 km
+Je eerste 5 km
+İlk 5 km koşun
+Deine ersten 5 km
+Tus primeros 5 km
+跑出首个 5 公里
+Первые 5 км
+
+From 5 km to 10 km
+Van 5 naar 10 km
+5 km'den 10 km'ye
+Von 5 auf 10 km
+De 5 a 10 km
+从 5 公里到 10 公里
+От 5 к 10 км
