@@ -16,7 +16,7 @@
   const obj = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
   const done = () => obj(obj(TV.load(KEY, {})).done);
   const POINTS = { l: 10, m: 10, s: 10, c: 40 }; // lesson, mission, survival, case
-  const RANKS = [["Recruit", 0], ["Trainee", 20], ["Field Agent", 60], ["Operative", 110], ["Senior Agent", 200], ["Spymaster", 300]];
+  const RANKS = [["Recruit", 0], ["Trainee", 20], ["Field Agent", 60], ["Operative", 110], ["Senior Agent", 200], ["Spymaster", 300], ["Shadow Agent", 420], ["Spy Chief", 580], ["Legend", 750]];
   const points = () => Object.keys(done()).reduce((a, k) => a + (POINTS[k[0]] || 0), 0);
   const rank = (p = points()) => {
     let i = 0;
