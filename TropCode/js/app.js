@@ -627,6 +627,8 @@ function viewPractice(lang, lesson, at) {
   ({ oracle: playOracle, bugs: playBug, blanks: playBlank, order: playOrder })[kind](lang, item, $("#gcard"));
   window.scrollTo(0, 0);
 }
+/* what a program should print stays as it is in every language */
+const goalHtml = g => esc(g).replace(/^(It should print:) (.*)$/, '<span>$1</span> <span translate="no">$2</span>');
 function head(lang, kind, item) {
   const db = lang === "sql" && item.db ? sqlTables(item.db) : "";
   return `<div class="qhead"><span class="pill l${item.lvl}">${LVL[item.lvl]}</span>${item.topic ? `<span>${esc(item.topic)}</span>` : ""}<span>· #${items(lang, kind).indexOf(item) + 1} of ${items(lang, kind).length}</span>${item.ctx ? `<span class="ctx">${esc(item.ctx)}</span>` : ""}${S.s[item.id] ? '<span class="pass">✓ solved</span>' : ""}</div>` + db;
@@ -691,7 +693,7 @@ function playOracle(lang, item, card) {
 
 function playBug(lang, item, card) {
   const st = { id: item.id };
-  card.innerHTML = head(lang, "bugs", item) + `<div class="q">${esc(item.title)}: click the buggy line</div><div class="goal"><b>Goal:</b> ${esc(item.goal)}</div>
+  card.innerHTML = head(lang, "bugs", item) + `<div class="q">${esc(item.title)}: click the buggy line</div><div class="goal"><b>Goal:</b> ${goalHtml(item.goal)}</div>
     <div translate="no" class="lines">${item.lines.map((l, i) => `<button class="ln" data-i="${i}"><span class="no">${i + 1}</span><span>${hlCode(l, lang) || " "}</span></button>`).join("")}</div>
     <div class="actions"><button class="btn sm" data-hint>Hint: narrow it down</button><button class="btn sm ghost" data-skip>Skip</button><span class="sp"></span><span class="after"></span></div>
     <div class="fb hidden"></div>` + revealBlock(`<b>Line ${item.bug + 1}</b> is the bug. Fix:<pre>${esc(item.fix.trim())}</pre><p style="margin:8px 0 0">${esc(item.why)}</p>`);
@@ -752,7 +754,7 @@ function playOrder(lang, item, card) {
   let poolIdx = lines.map((_, i) => i), tries = 0;
   do { poolIdx = shuffle(poolIdx); tries++; } while (poolIdx.every((v, i) => lines[v] === lines[i]) && tries < 20);
   let answer = [];
-  card.innerHTML = head(lang, "order", item) + `<div class="q">${esc(item.title)}</div><div class="goal"><b>Goal:</b> ${esc(item.goal)}</div>
+  card.innerHTML = head(lang, "order", item) + `<div class="q">${esc(item.title)}</div><div class="goal"><b>Goal:</b> ${goalHtml(item.goal)}</div>
     <div class="order"><div class="olist" id="oAns"><span class="lab">Your program (click a line to send it back)</span></div><div class="olist" id="oPool"><span class="lab">Shuffled lines (click to add)</span></div></div>
     <div class="actions"><button class="btn sm pri" data-check>Check</button><button class="btn sm" data-hint>Hint: place one line</button><button class="btn sm ghost" data-reset>Reset</button><button class="btn sm ghost" data-skip>Skip</button><span class="sp"></span><span class="after"></span></div>
     <div class="fb hidden"></div>` + revealBlock(`<b>Correct order:</b><pre>${esc(lines.join("\n"))}</pre>${item.why ? `<p style="margin:8px 0 0">${esc(item.why)}</p>` : ""}`);

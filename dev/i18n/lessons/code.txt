@@ -14675,3 +14675,4261 @@ Python hat nicht geantwortet. Versuch es noch einmal.
 Python no respondió. Inténtalo de nuevo.
 Python 没有响应。请重试。
 Python не ответил. Попробуй ещё раз.
+
+# python exercises
+
+Each print makes its own line, top to bottom. Quotes aren't printed.
+Elke print maakt een eigen regel, van boven naar beneden. Aanhalingstekens worden niet getoond.
+Her print yukarıdan aşağıya kendi satırını yazar. Tırnaklar yazdırılmaz.
+Jedes print erzeugt eine eigene Zeile, von oben nach unten. Anführungszeichen erscheinen nicht.
+Cada print crea su propia línea, de arriba abajo. Las comillas no se imprimen.
+每个 print 从上到下各占一行。引号不会打印出来。
+Каждый print выводит свою строку, сверху вниз. Кавычки не печатаются.
+
+In quotes it is just text. Without quotes Python does the maths.
+Tussen aanhalingstekens is het gewoon tekst. Zonder rekent Python het uit.
+Tırnak içinde yalnızca metindir. Tırnaksız olursa Python hesabı yapar.
+In Anführungszeichen ist es nur Text. Ohne sie rechnet Python.
+Entre comillas es solo texto. Sin comillas, Python hace la cuenta.
+在引号里它只是文本。不加引号，Python 会做运算。
+В кавычках это просто текст. Без кавычек Python считает.
+
+Adding strings joins them, adding numbers adds. A comma prints both with a space.
+Strings optellen plakt ze samen, getallen optellen telt op. Een komma toont beide met een spatie.
+Metinleri toplamak birleştirir, sayıları toplamak toplar. Virgül ikisini boşlukla yazdırır.
+Strings addieren verkettet sie, Zahlen addieren rechnet. Ein Komma gibt beide mit Leerzeichen aus.
+Sumar cadenas las une; sumar números los suma. Una coma imprime ambos con un espacio.
+字符串相加是拼接，数字相加是求和。逗号会把两者用空格隔开打印。
+Сложение строк их склеивает, чисел — складывает. Запятая печатает оба через пробел.
+
+print is what shows things on the screen.
+print is wat iets op het scherm toont.
+Ekranda gösteren print'tir.
+print zeigt etwas am Bildschirm an.
+print es lo que muestra cosas en pantalla.
+负责在屏幕上显示内容的是 print。
+На экран выводит print.
+
+Every opening bracket needs a closing one.
+Elke openingshaak heeft een sluithaak nodig.
+Her açılan parantez kapanmalı.
+Jede öffnende Klammer braucht eine schließende.
+Cada paréntesis que se abre necesita cerrarse.
+每个左括号都要有右括号。
+Каждой открывающей скобке нужна закрывающая.
+
+Without quotes, Python looks for a variable called Hello.
+Zonder aanhalingstekens zoekt Python een variabele die Hello heet.
+Tırnaksız olunca Python Hello adlı bir değişken arar.
+Ohne Anführungszeichen sucht Python eine Variable namens Hello.
+Sin comillas, Python busca una variable llamada Hello.
+不加引号时，Python 会去找名为 Hello 的变量。
+Без кавычек Python ищет переменную Hello.
+
+Quotes turn the sum into text, so it isn't worked out.
+Door de aanhalingstekens is de som tekst, dus die wordt niet uitgerekend.
+Tırnaklar toplamayı metne çevirir, bu yüzden hesaplanmaz.
+Die Anführungszeichen machen die Rechnung zu Text, sie wird nicht ausgerechnet.
+Las comillas convierten la suma en texto, así que no se calcula.
+引号把算式变成了文本，所以不会计算。
+Кавычки превращают пример в текст, поэтому он не считается.
+
+Lines run from top to bottom.
+Regels lopen van boven naar beneden.
+Satırlar yukarıdan aşağıya çalışır.
+Zeilen laufen von oben nach unten.
+Las líneas se ejecutan de arriba abajo.
+代码从上到下运行。
+Строки выполняются сверху вниз.
+
+The old value plus 3 is stored back in cups.
+De oude waarde plus 3 wordt weer in cups opgeslagen.
+Eski değer artı 3, yeniden cups'a kaydedilir.
+Der alte Wert plus 3 wird wieder in cups gespeichert.
+El valor anterior más 3 se guarda de nuevo en cups.
+旧值加 3 后又存回 cups。
+Старое значение плюс 3 снова сохраняется в cups.
+
+b gets the value of a. Changing b leaves a alone.
+b krijgt de waarde van a. b veranderen laat a met rust.
+b, a'nın değerini alır. b'yi değiştirmek a'yı etkilemez.
+b bekommt den Wert von a. Ändert man b, bleibt a unberührt.
+b recibe el valor de a. Cambiar b no toca a.
+b 得到 a 的值。修改 b 不影响 a。
+b получает значение a. Изменение b не трогает a.
+
+y was worked out once, when x was 1.
+y werd één keer berekend, toen x 1 was.
+y, x 1 iken bir kez hesaplandı.
+y wurde einmal berechnet, als x 1 war.
+y se calculó una vez, cuando x era 1.
+y 只在 x 为 1 时计算过一次。
+y вычислили один раз, когда x был 1.
+
+One = stores a value in a name.
+Eén = bewaart een waarde in een naam.
+Tek = bir değeri bir ada kaydeder.
+Ein = speichert einen Wert in einem Namen.
+Un = guarda un valor en un nombre.
+单个 = 把值存到一个名称里。
+Один = записывает значение в имя.
+
+-= takes away and stores the result.
+-= haalt eraf en slaat het resultaat op.
+-= çıkarır ve sonucu kaydeder.
+-= zieht ab und speichert das Ergebnis.
+-= resta y guarda el resultado.
+-= 做减法并保存结果。
+-= вычитает и сохраняет результат.
+
+total + 1 works out 6 and throws it away.
+total + 1 berekent 6 en gooit het weg.
+total + 1 sonucu 6 bulur ve atar.
+total + 1 ergibt 6 und verwirft es.
+total + 1 calcula 6 y lo tira.
+total + 1 算出 6 就丢掉了。
+total + 1 вычисляет 6 и выбрасывает.
+
+Name it properly
+Geef een goede naam
+Doğru adlandır
+Richtig benennen
+Ponle un buen nombre
+起个合规的名字
+Назови правильно
+
+Names can't contain spaces. Use an underscore.
+Namen mogen geen spaties bevatten. Gebruik een underscore.
+Adlar boşluk içeremez. Alt çizgi kullan.
+Namen dürfen keine Leerzeichen enthalten. Nimm einen Unterstrich.
+Los nombres no pueden tener espacios. Usa un guion bajo.
+名称不能含空格。用下划线。
+В именах не бывает пробелов. Используй подчёркивание.
+
+Each line changes money, so their order matters.
+Elke regel verandert money, dus hun volgorde telt.
+Her satır money'yi değiştirir, sıraları önemlidir.
+Jede Zeile ändert money, die Reihenfolge zählt also.
+Cada línea cambia money, así que su orden importa.
+每一行都改变 money，所以顺序很重要。
+Каждая строка меняет money, поэтому порядок важен.
+
+Multiplication happens before addition.
+Vermenigvuldigen gaat vóór optellen.
+Çarpma toplamadan önce gelir.
+Punkt vor Strich.
+La multiplicación va antes que la suma.
+乘法先于加法。
+Умножение раньше сложения.
+
+17 holds 3 whole fives with 2 left over.
+17 bevat 3 hele vijven met 2 over.
+17'de 3 tam 5 ve 2 artan vardır.
+In 17 stecken 3 ganze Fünfer mit Rest 2.
+17 contiene 3 cincos enteros y sobran 2.
+17 里有 3 个整 5，余 2。
+В 17 три полные пятёрки и 2 в остатке.
+
+** is a power and / always gives a float.
+** is een macht en / geeft altijd een float.
+** üs alır, / her zaman float verir.
+** ist eine Potenz, / liefert immer einen float.
+** es una potencia y / siempre da un float.
+** 是乘方，/ 总是得到 float。
+** — степень, а / всегда даёт float.
+
+// divides and drops the remainder.
+// deelt en gooit de rest weg.
+// böler ve kalanı atar.
+// teilt und verwirft den Rest.
+// divide y descarta el resto.
+// 做整除并丢掉余数。
+// делит и отбрасывает остаток.
+
+round goes to the nearest whole number.
+round gaat naar het dichtstbijzijnde gehele getal.
+round en yakın tam sayıya yuvarlar.
+round rundet zur nächsten ganzen Zahl.
+round va al entero más cercano.
+round 取最接近的整数。
+round округляет до ближайшего целого.
+
+Sharing is division.
+Verdelen is delen.
+Paylaştırmak bölmedir.
+Aufteilen heißt dividieren.
+Repartir es dividir.
+分配要用除法。
+Делить поровну — это деление.
+
+Without brackets only b is halved.
+Zonder haakjes wordt alleen b gehalveerd.
+Parantez olmadan yalnızca b ikiye bölünür.
+Ohne Klammern wird nur b halbiert.
+Sin paréntesis solo se divide b.
+没有括号时只有 b 被减半。
+Без скобок пополам делится только b.
+
+Square plus one
+Kwadraat plus één
+Kare artı bir
+Quadrat plus eins
+Cuadrado más uno
+平方加一
+Квадрат плюс один
+
+Square first, then add one.
+Eerst kwadrateren, dan één erbij.
+Önce karesini al, sonra bir ekle.
+Erst quadrieren, dann eins addieren.
+Primero eleva al cuadrado y luego suma uno.
+先平方，再加一。
+Сначала квадрат, потом плюс один.
+
+Three letters, and position 0 is the first.
+Drie letters, en positie 0 is de eerste.
+Üç harf; 0. konum ilkidir.
+Drei Buchstaben, Position 0 ist der erste.
+Tres letras, y la posición 0 es la primera.
+三个字母，位置 0 是第一个。
+Три буквы, позиция 0 — первая.
+
+String methods return a new string. s itself is unchanged.
+Stringmethodes geven een nieuwe string terug. s zelf blijft gelijk.
+String yöntemleri yeni string döndürür. s'nin kendisi değişmez.
+String-Methoden liefern einen neuen String. s selbst bleibt unverändert.
+Los métodos de cadena devuelven una cadena nueva. s no cambia.
+字符串方法返回新字符串。s 本身不变。
+Строковые методы возвращают новую строку. Сама s не меняется.
+
+-1 is the last letter and 1 is the second.
+-1 is de laatste letter en 1 de tweede.
+-1 son harf, 1 ikinci harftir.
+-1 ist der letzte Buchstabe, 1 der zweite.
+-1 es la última letra y 1 la segunda.
+-1 是最后一个字母，1 是第二个。
+-1 — последняя буква, 1 — вторая.
+
+title() capitalises each word.
+title() geeft elk woord een hoofdletter.
+title() her sözcüğün ilk harfini büyütür.
+title() schreibt jedes Wort groß.
+title() pone en mayúscula cada palabra.
+title() 把每个单词首字母大写。
+title() делает первую букву каждого слова заглавной.
+
+strip removes spaces at both ends.
+strip haalt spaties aan beide kanten weg.
+strip iki uçtaki boşlukları siler.
+strip entfernt Leerzeichen an beiden Enden.
+strip quita los espacios de ambos extremos.
+strip 去掉两端的空格。
+strip убирает пробелы с обоих концов.
+
+Quiet please
+Stil alsjeblieft
+Sessiz olalım
+Bitte leise
+Silencio, por favor
+请小声
+Потише
+
+Without () the method isn't run.
+Zonder () wordt de methode niet uitgevoerd.
+() olmadan yöntem çalışmaz.
+Ohne () wird die Methode nicht ausgeführt.
+Sin () el método no se ejecuta.
+不加 ()，方法不会执行。
+Без () метод не выполняется.
+
+Positions run 0, 1, 2. There is no position 3.
+Posities zijn 0, 1, 2. Er is geen positie 3.
+Konumlar 0, 1, 2'dir. 3. konum yoktur.
+Die Positionen sind 0, 1, 2. Eine Position 3 gibt es nicht.
+Las posiciones son 0, 1, 2. No hay posición 3.
+位置是 0、1、2。没有位置 3。
+Позиции — 0, 1, 2. Позиции 3 нет.
+
+Clean a name
+Maak een naam netjes
+Adı temizle
+Einen Namen säubern
+Limpia un nombre
+整理名字
+Приведи имя в порядок
+
+Each line builds on the last value of w.
+Elke regel bouwt voort op de laatste waarde van w.
+Her satır w'nin son değeri üzerine kurulur.
+Jede Zeile baut auf dem letzten Wert von w auf.
+Cada línea parte del último valor de w.
+每一行都基于 w 的上一个值。
+Каждая строка строится на последнем значении w.
+
+f-strings
+f-strings
+f-string'ler
+f-Strings
+f-strings
+f-string
+f-строки
+
+Inside an f-string, {} is replaced by its value.
+Binnen een f-string wordt {} vervangen door de waarde.
+f-string içinde {} değeriyle değiştirilir.
+In einem f-String wird {} durch den Wert ersetzt.
+Dentro de una f-string, {} se sustituye por su valor.
+在 f-string 里，{} 会替换成它的值。
+В f-строке {} заменяется значением.
+
+Without the f, the braces are ordinary text.
+Zonder de f zijn de accolades gewone tekst.
+f olmadan süslü parantezler düz metindir.
+Ohne das f sind die Klammern normaler Text.
+Sin la f, las llaves son texto normal.
+没有 f，花括号只是普通文本。
+Без f фигурные скобки — обычный текст.
+
+.2f always shows two decimals.
+.2f toont altijd twee decimalen.
+.2f her zaman iki ondalık gösterir.
+.2f zeigt immer zwei Nachkommastellen.
+.2f siempre muestra dos decimales.
+.2f 总是显示两位小数。
+.2f всегда показывает два знака.
+
+The f before the quote switches on {}.
+De f vóór het aanhalingsteken zet {} aan.
+Tırnaktan önceki f, {}'yi etkinleştirir.
+Das f vor dem Anführungszeichen aktiviert {}.
+La f antes de la comilla activa {}.
+引号前的 f 让 {} 生效。
+Буква f перед кавычкой включает {}.
+
+:.2f formats with two decimals.
+:.2f maakt op met twee decimalen.
+:.2f iki ondalıkla biçimlendirir.
+:.2f formatiert mit zwei Nachkommastellen.
+:.2f da formato con dos decimales.
+:.2f 按两位小数格式化。
+:.2f форматирует с двумя знаками.
+
+Show the age
+Toon de leeftijd
+Yaşı göster
+Das Alter anzeigen
+Muestra la edad
+显示年龄
+Покажи возраст
+
+The f is missing.
+De f ontbreekt.
+f eksik.
+Das f fehlt.
+Falta la f.
+缺少 f。
+Не хватает f.
+
+Join them
+Voeg ze samen
+Birleştir
+Zusammenfügen
+Únelos
+连接起来
+Соедини их
+
+Text and numbers can't be added. Use str() or an f-string.
+Tekst en getallen kun je niet optellen. Gebruik str() of een f-string.
+Metin ile sayı toplanamaz. str() ya da f-string kullan.
+Text und Zahlen lassen sich nicht addieren. Nimm str() oder einen f-String.
+No se pueden sumar texto y números. Usa str() o una f-string.
+文本和数字不能相加。用 str() 或 f-string。
+Текст и числа не складываются. Используй str() или f-строку.
+
+Receipt line
+Bonregel
+Fiş satırı
+Belegzeile
+Línea de recibo
+收据行
+Строка чека
+
+The names must exist before the f-string uses them.
+De namen moeten bestaan voordat de f-string ze gebruikt.
+f-string kullanmadan önce adlar var olmalı.
+Die Namen müssen existieren, bevor der f-String sie nutzt.
+Los nombres deben existir antes de que la f-string los use.
+f-string 使用前，这些名称必须已存在。
+Имена должны существовать до того, как их использует f-строка.
+
+input gives strings like these, and + joins strings.
+input geeft zulke strings, en + plakt strings aan elkaar.
+input böyle string'ler verir ve + string'leri birleştirir.
+input liefert solche Strings, und + verkettet Strings.
+input da cadenas como estas, y + une cadenas.
+input 返回的就是这样的字符串，而 + 会拼接字符串。
+input даёт именно такие строки, а + их склеивает.
+
+int makes a number; without it + joins text.
+int maakt er een getal van; zonder plakt + de tekst.
+int sayıya çevirir; o olmadan + metni birleştirir.
+int macht eine Zahl daraus; ohne verkettet + den Text.
+int crea un número; sin él, + une el texto.
+int 把它变成数字；否则 + 只会拼接文本。
+int превращает в число; без него + склеивает текст.
+
+float turns the text into a decimal number.
+float maakt van de tekst een kommagetal.
+float metni ondalıklı sayıya çevirir.
+float macht aus dem Text eine Kommazahl.
+float convierte el texto en decimal.
+float 把文本转成小数。
+float превращает текст в дробное число.
+
+int() turns digits in a string into a whole number.
+int() maakt van cijfers in een string een geheel getal.
+int() string'deki rakamları tam sayıya çevirir.
+int() macht aus Ziffern in einem String eine ganze Zahl.
+int() convierte los dígitos de una cadena en un entero.
+int() 把字符串里的数字转成整数。
+int() превращает цифры в строке в целое число.
+
+str() turns a number into text.
+str() maakt van een getal tekst.
+str() sayıyı metne çevirir.
+str() macht aus einer Zahl Text.
+str() convierte un número en texto.
+str() 把数字变成文本。
+str() превращает число в текст.
+
+Next birthday
+Volgende verjaardag
+Sonraki doğum günü
+Nächster Geburtstag
+Próximo cumpleaños
+下一个生日
+Следующий день рождения
+
+Convert the text before doing maths.
+Zet de tekst om vóór je rekent.
+Hesaptan önce metni dönüştür.
+Wandle den Text vor dem Rechnen um.
+Convierte el texto antes de calcular.
+做运算前先转换文本。
+Преобразуй текст до вычислений.
+
+Read a price
+Lees een prijs
+Fiyat oku
+Einen Preis lesen
+Lee un precio
+读取价格
+Прочитай цену
+
+int() can't read a decimal. Use float().
+int() kan geen kommagetal lezen. Gebruik float().
+int() ondalıklı sayı okuyamaz. float() kullan.
+int() kann keine Kommazahl lesen. Nimm float().
+int() no puede leer un decimal. Usa float().
+int() 读不了小数。用 float()。
+int() не читает дробные числа. Используй float().
+
+Double it
+Verdubbel het
+İkiye katla
+Verdopple es
+Duplícalo
+翻倍
+Удвой
+
+Convert first, then calculate.
+Eerst omzetten, dan rekenen.
+Önce dönüştür, sonra hesapla.
+Erst umwandeln, dann rechnen.
+Convierte primero y luego calcula.
+先转换，再计算。
+Сначала преобразуй, потом считай.
+
+A number and a string are never equal.
+Een getal en een string zijn nooit gelijk.
+Sayı ile string asla eşit olmaz.
+Eine Zahl und ein String sind nie gleich.
+Un número y una cadena nunca son iguales.
+数字和字符串永远不相等。
+Число и строка никогда не равны.
+
+10 is bigger than 9, and it is not different from 10.
+10 is groter dan 9, en niet verschillend van 10.
+10, 9'dan büyüktür ve 10'dan farklı değildir.
+10 ist größer als 9 und nicht ungleich 10.
+10 es mayor que 9 y no es distinto de 10.
+10 大于 9，且与 10 并无不同。
+10 больше 9 и не отличается от 10.
+
+in is case sensitive.
+in is hoofdlettergevoelig.
+in büyük/küçük harfe duyarlıdır.
+in unterscheidet Groß- und Kleinschreibung.
+in distingue mayúsculas de minúsculas.
+in 区分大小写。
+in чувствителен к регистру.
+
+>= includes 18 itself.
+>= telt 18 zelf mee.
+>= 18'in kendisini de kapsar.
+>= schließt die 18 selbst ein.
+>= incluye el propio 18.
+>= 包含 18 本身。
+>= включает само 18.
+
+!= means not equal.
+!= betekent ongelijk.
+!= eşit değil demektir.
+!= heißt ungleich.
+!= significa distinto.
+!= 表示不等于。
+!= значит «не равно».
+
+Compare it
+Vergelijk het
+Karşılaştır
+Vergleiche es
+Compáralo
+做比较
+Сравни
+
+One = stores, two compare.
+Eén = bewaart, twee vergelijken.
+Tek = kaydeder, iki tanesi karşılaştırır.
+Ein = speichert, zwei vergleichen.
+Un = guarda, dos comparan.
+一个 = 是赋值，两个是比较。
+Один = сохраняет, два сравнивают.
+
+Find the at
+Zoek de at
+@ işaretini bul
+Das @ finden
+Busca la arroba
+查找 @
+Найди @
+
+Look for the @ inside the address, not the other way round.
+Zoek de @ in het adres, niet andersom.
+@'i adresin içinde ara, tersini değil.
+Suche das @ in der Adresse, nicht umgekehrt.
+Busca la @ dentro de la dirección, no al revés.
+是在地址里找 @，不是反过来。
+Ищи @ внутри адреса, а не наоборот.
+
+Is it big?
+Is het groot?
+Büyük mü?
+Ist es groß?
+¿Es grande?
+大不大？
+Оно большое?
+
+Each name is needed by the next line.
+Elke naam is nodig voor de volgende regel.
+Her ad sonraki satır için gereklidir.
+Jeder Name wird von der nächsten Zeile gebraucht.
+Cada nombre lo necesita la línea siguiente.
+每个名称都是下一行需要的。
+Каждое имя нужно следующей строке.
+
+The first True condition wins, and the rest are skipped.
+De eerste ware voorwaarde wint, de rest wordt overgeslagen.
+İlk True koşul kazanır, gerisi atlanır.
+Die erste wahre Bedingung gewinnt, der Rest wird übersprungen.
+Gana la primera condición True y el resto se salta.
+第一个为 True 的条件胜出，其余跳过。
+Побеждает первое True, остальное пропускается.
+
+Only the indented line belongs to the if.
+Alleen de ingesprongen regel hoort bij de if.
+Yalnızca girintili satır if'e aittir.
+Nur die eingerückte Zeile gehört zum if.
+Solo la línea sangrada pertenece al if.
+只有缩进的那行属于 if。
+К if относится только строка с отступом.
+
+The 50 test comes first and is already True.
+De test met 50 komt eerst en is al True.
+50 koşulu önce gelir ve zaten True'dur.
+Die Prüfung auf 50 kommt zuerst und ist schon True.
+La prueba de 50 va primero y ya es True.
+50 的判断在前，且已经为 True。
+Проверка на 50 идёт первой и уже True.
+
+if starts the decision.
+if begint de keuze.
+Kararı if başlatır.
+if beginnt die Entscheidung.
+if inicia la decisión.
+判断从 if 开始。
+Решение начинается с if.
+
+else catches everything left.
+else vangt al het overige.
+else geri kalan her şeyi yakalar.
+else fängt alles Übrige ab.
+else recoge todo lo demás.
+else 处理其余所有情况。
+else ловит всё остальное.
+
+Missing piece
+Ontbrekend stuk
+Eksik parça
+Fehlendes Stück
+La pieza que falta
+缺失的部分
+Недостающая часть
+
+The line needs a colon at the end.
+De regel heeft een dubbele punt aan het eind nodig.
+Satırın sonunda iki nokta gerekir.
+Die Zeile braucht am Ende einen Doppelpunkt.
+La línea necesita dos puntos al final.
+这一行末尾需要冒号。
+В конце строки нужно двоеточие.
+
+Full tank
+Volle tank
+Depo dolu
+Voller Tank
+Depósito lleno
+油箱已满
+Полный бак
+
+> 100 leaves out 100 itself.
+> 100 laat 100 zelf erbuiten.
+> 100, 100'ün kendisini dışarıda bırakır.
+> 100 schließt 100 selbst aus.
+> 100 deja fuera el propio 100.
+> 100 不包含 100 本身。
+> 100 не включает само 100.
+
+Weather word
+Weerwoord
+Hava sözcüğü
+Wetterwort
+Palabra del tiempo
+天气词语
+Слово о погоде
+
+if comes before else, each with its own indented line.
+if komt vóór else, elk met een eigen ingesprongen regel.
+if, else'ten önce gelir; her birinin girintili kendi satırı vardır.
+if kommt vor else, jedes mit eigener eingerückter Zeile.
+if va antes que else, cada uno con su línea sangrada.
+if 在 else 之前，各自有一行缩进代码。
+if идёт перед else, у каждого своя строка с отступом.
+
+and needs both, or needs one.
+and heeft beide nodig, or maar één.
+and ikisini de ister, or için biri yeter.
+and braucht beide, or nur eins.
+and necesita ambos, or solo uno.
+and 要两个都成立，or 一个即可。
+and требует оба, or — одного.
+
+3 > 5 is False, and not flips it.
+3 > 5 is False, en not draait het om.
+3 > 5 False'tur, not bunu çevirir.
+3 > 5 ist False, not kehrt es um.
+3 > 5 es False, y not lo invierte.
+3 > 5 为 False，not 把它反过来。
+3 > 5 — False, а not переворачивает.
+
+15 is inside the range.
+15 ligt binnen het bereik.
+15 aralığın içindedir.
+15 liegt im Bereich.
+15 está dentro del rango.
+15 在范围内。
+15 входит в диапазон.
+
+Both are True.
+Beide zijn True.
+İkisi de True.
+Beide sind True.
+Ambos son True.
+两者都为 True。
+Оба True.
+
+not turns False into True.
+not maakt van False True.
+not, False'u True yapar.
+not macht aus False True.
+not convierte False en True.
+not 把 False 变成 True。
+not превращает False в True.
+
+Weekend?
+Weekend?
+Hafta sonu mu?
+Wochenende?
+¿Fin de semana?
+周末吗？
+Выходной?
+
+A day can't be both, so use or.
+Een dag kan niet beide zijn, dus gebruik or.
+Bir gün ikisi birden olamaz, or kullan.
+Ein Tag kann nicht beides sein, also or.
+Un día no puede ser ambos, así que usa or.
+一天不可能同时是两个，所以用 or。
+День не может быть и тем и другим, нужен or.
+
+The chain 0 < n < 10 checks both ends.
+De keten 0 < n < 10 controleert beide kanten.
+0 < n < 10 zinciri iki ucu da denetler.
+Die Kette 0 < n < 10 prüft beide Enden.
+La cadena 0 < n < 10 comprueba ambos extremos.
+链式比较 0 < n < 10 同时检查两端。
+Цепочка 0 < n < 10 проверяет обе границы.
+
+Entry check
+Toegangscontrole
+Giriş kontrolü
+Einlasskontrolle
+Control de entrada
+入场检查
+Проверка на входе
+
+Both values must exist before combining them.
+Beide waarden moeten bestaan voordat je ze combineert.
+Birleştirmeden önce iki değer de var olmalı.
+Beide Werte müssen existieren, bevor man sie verknüpft.
+Ambos valores deben existir antes de combinarlos.
+组合之前两个值都必须存在。
+Оба значения должны существовать до объединения.
+
+str lets a number be joined to text.
+str laat je een getal aan tekst plakken.
+str, sayıyı metne eklemeyi sağlar.
+str erlaubt, eine Zahl an Text zu hängen.
+str permite unir un número a un texto.
+str 让数字可以和文本拼接。
+str позволяет присоединить число к тексту.
+
+Names are case sensitive: these are two variables.
+Namen zijn hoofdlettergevoelig: dit zijn twee variabelen.
+Adlarda büyük/küçük harf önemlidir: bunlar iki ayrı değişken.
+Namen unterscheiden Groß- und Kleinschreibung: Das sind zwei Variablen.
+Los nombres distinguen mayúsculas: son dos variables.
+名称区分大小写：这是两个变量。
+Имена чувствительны к регистру: это две переменные.
+
+A string times a number repeats it.
+Een string keer een getal herhaalt hem.
+String çarpı sayı, onu tekrarlar.
+String mal Zahl wiederholt ihn.
+Una cadena por un número la repite.
+字符串乘以数字会重复它。
+Строка, умноженная на число, повторяется.
+
+Text + number is a TypeError.
+Tekst + getal is een TypeError.
+Metin + sayı TypeError'dır.
+Text + Zahl ist ein TypeError.
+Texto + número es un TypeError.
+文本 + 数字会抛出 TypeError。
+Текст + число — это TypeError.
+
+if lines end with a colon.
+if-regels eindigen met een dubbele punt.
+if satırları iki noktayla biter.
+if-Zeilen enden mit einem Doppelpunkt.
+Las líneas con if terminan en dos puntos.
+if 行以冒号结尾。
+Строки с if заканчиваются двоеточием.
+
+Find the name
+Zoek de naam
+Adı bul
+Den Namen finden
+Busca el nombre
+找出名字
+Найди имя
+
+NameError: the spelling must match.
+NameError: de spelling moet overeenkomen.
+NameError: yazım birebir aynı olmalı.
+NameError: Die Schreibweise muss passen.
+NameError: la grafía debe coincidir.
+NameError：拼写必须一致。
+NameError: написание должно совпадать.
+
+Count brackets
+Tel haakjes
+Parantezleri say
+Klammern zählen
+Cuenta paréntesis
+数括号
+Посчитай скобки
+
+A bracket was never closed.
+Een haakje is nooit gesloten.
+Bir parantez hiç kapatılmamış.
+Eine Klammer wurde nie geschlossen.
+Un paréntesis nunca se cerró.
+有个括号没有闭合。
+Одна скобка не закрыта.
+
+Fix the types
+Repareer de types
+Türleri düzelt
+Die Typen reparieren
+Arregla los tipos
+修正类型
+Исправь типы
+
+Adding before converting would be a TypeError.
+Optellen vóór omzetten zou een TypeError zijn.
+Dönüştürmeden toplamak TypeError olurdu.
+Vor dem Umwandeln zu addieren gäbe einen TypeError.
+Sumar antes de convertir daría un TypeError.
+转换之前就相加会引发 TypeError。
+Сложение до преобразования дало бы TypeError.
+
+range(3) starts at 0 and stops before 3.
+range(3) begint bij 0 en stopt vóór 3.
+range(3) 0'dan başlar ve 3'ten önce durur.
+range(3) beginnt bei 0 und stoppt vor 3.
+range(3) empieza en 0 y para antes de 3.
+range(3) 从 0 开始，到 3 之前停止。
+range(3) начинается с 0 и останавливается перед 3.
+
+Start at 2, step 3, stop before 8.
+Begin bij 2, stap 3, stop vóór 8.
+2'den başla, 3'er atla, 8'den önce dur.
+Start bei 2, Schritt 3, Stopp vor 8.
+Empieza en 2, paso 3, para antes de 8.
+从 2 开始，步长 3，到 8 之前停止。
+Начало 2, шаг 3, стоп перед 8.
+
+A step of -1 counts down and stops before 0.
+Stap -1 telt af en stopt vóór 0.
+-1 adımı geriye sayar ve 0'dan önce durur.
+Schritt -1 zählt rückwärts und stoppt vor 0.
+Un paso de -1 cuenta hacia atrás y para antes de 0.
+步长 -1 倒数，到 0 之前停止。
+Шаг -1 считает назад и останавливается перед 0.
+
+range(2) gives two turns.
+range(2) geeft twee rondes.
+range(2) iki tur verir.
+range(2) ergibt zwei Durchläufe.
+range(2) da dos vueltas.
+range(2) 执行两轮。
+range(2) даёт два повтора.
+
+Up to five
+Tot vijf
+Beşe kadar
+Bis fünf
+Hasta cinco
+数到五
+До пяти
+
+The end of range is not included.
+Het einde van range telt niet mee.
+range'in sonu dahil değildir.
+Das Ende von range zählt nicht mit.
+El final de range no se incluye.
+range 的终点不包含在内。
+Конец range не входит.
+
+= replaces the total each time. += adds to it.
+= vervangt het totaal elke keer. += telt erbij op.
+= her seferinde toplamı değiştirir. += ekler.
+= ersetzt die Summe jedes Mal. += addiert dazu.
+= sustituye el total cada vez. += le suma.
+= 每次都覆盖总和。+= 是累加。
+= каждый раз заменяет сумму. += прибавляет.
+
+Factorial
+Faculteit
+Faktöriyel
+Fakultät
+Factorial
+阶乘
+Факториал
+
+Start the total before the loop and print after it.
+Begin het totaal vóór de lus en toon het erna.
+Toplamı döngüden önce başlat, sonra yazdır.
+Die Summe vor der Schleife anlegen und danach ausgeben.
+Inicia el total antes del bucle e imprímelo después.
+循环前初始化总和，循环后打印。
+Заведи итог до цикла, выведи после.
+
+1, 3, 9 are under 10, so it triples once more to 27.
+1, 3, 9 zijn onder 10, dus het verdrievoudigt nog eens tot 27.
+1, 3, 9 10'un altında, bu yüzden bir kez daha üçe katlanıp 27 olur.
+1, 3, 9 sind unter 10, also wird noch einmal auf 27 verdreifacht.
+1, 3 y 9 son menores de 10, así que se triplica una vez más hasta 27.
+1、3、9 都小于 10，所以再乘三变成 27。
+1, 3, 9 меньше 10, поэтому ещё раз утраивается до 27.
+
+0 counts as False, so the loop stops there.
+0 telt als False, dus daar stopt de lus.
+0 False sayılır, döngü orada durur.
+0 gilt als False, dort endet die Schleife.
+0 cuenta como False, así que el bucle para ahí.
+0 被视为 False，循环在此停止。
+0 считается False, и цикл там останавливается.
+
+a goes 3, 6, 9 and only then fails the test.
+a gaat 3, 6, 9 en zakt pas dan voor de test.
+a 3, 6, 9 olur ve ancak sonra koşul tutmaz.
+a wird 3, 6, 9 und fällt erst dann durch die Prüfung.
+a pasa por 3, 6, 9 y solo entonces falla la prueba.
+a 依次为 3、6、9，之后条件才不成立。
+a проходит 3, 6, 9 и лишь затем не проходит проверку.
+
+while repeats as long as the condition holds.
+while herhaalt zolang de voorwaarde geldt.
+while koşul geçerli oldukça tekrarlar.
+while wiederholt, solange die Bedingung gilt.
+while repite mientras se cumpla la condición.
+while 在条件成立时一直重复。
+while повторяется, пока условие выполняется.
+
+The counter must change or the loop never ends.
+De teller moet veranderen, anders stopt de lus nooit.
+Sayaç değişmeli, yoksa döngü hiç bitmez.
+Der Zähler muss sich ändern, sonst endet die Schleife nie.
+El contador debe cambiar o el bucle no acaba.
+计数器必须变化，否则循环不会结束。
+Счётчик должен меняться, иначе цикл не кончится.
+
+Stop at five
+Stop bij vijf
+Beşte dur
+Bei fünf stoppen
+Para en cinco
+到五停止
+Остановись на пяти
+
+<= 5 runs one time too many.
+<= 5 loopt één keer te vaak.
+<= 5 bir kez fazla çalışır.
+<= 5 läuft einmal zu oft.
+<= 5 se ejecuta una vez de más.
+<= 5 会多执行一次。
+<= 5 выполняется на один раз больше.
+
+Get going
+Op gang komen
+Harekete geçir
+In Gang kommen
+En marcha
+让它动起来
+Запусти
+
+The condition was False from the start.
+De voorwaarde was vanaf het begin False.
+Koşul baştan beri False'tu.
+Die Bedingung war von Anfang an False.
+La condición era False desde el principio.
+条件一开始就是 False。
+Условие было False с самого начала.
+
+Keep doubling
+Blijf verdubbelen
+Katlamaya devam
+Weiter verdoppeln
+Sigue duplicando
+不断翻倍
+Удваивай дальше
+
+Set up, loop, then print.
+Klaarzetten, lus, dan tonen.
+Hazırla, döngü, sonra yazdır.
+Vorbereiten, Schleife, dann ausgeben.
+Prepara, bucle y luego imprime.
+准备、循环，然后打印。
+Подготовка, цикл, затем вывод.
+
+break leaves the loop before 3 is printed.
+break verlaat de lus voordat 3 wordt getoond.
+break, 3 yazdırılmadan döngüden çıkar.
+break verlässt die Schleife, bevor 3 ausgegeben wird.
+break sale del bucle antes de imprimir 3.
+break 在打印 3 之前跳出循环。
+break выходит из цикла до вывода 3.
+
+continue skips only that turn.
+continue slaat alleen die ronde over.
+continue yalnızca o turu atlar.
+continue überspringt nur diesen Durchlauf.
+continue solo se salta esa vuelta.
+continue 只跳过这一轮。
+continue пропускает только этот шаг.
+
+n becomes 6, which is the first value over 5.
+n wordt 6, de eerste waarde boven 5.
+n 6 olur; 5'i geçen ilk değer budur.
+n wird 6, der erste Wert über 5.
+n llega a 6, el primer valor mayor que 5.
+n 变为 6，是第一个大于 5 的值。
+n становится 6 — первое значение больше 5.
+
+continue jumps to the next letter.
+continue springt naar de volgende letter.
+continue sonraki harfe atlar.
+continue springt zum nächsten Buchstaben.
+continue salta a la siguiente letra.
+continue 跳到下一个字母。
+continue переходит к следующей букве.
+
+break ends an endless loop.
+break beëindigt een eindeloze lus.
+break sonsuz döngüyü bitirir.
+break beendet eine Endlosschleife.
+break termina un bucle infinito.
+break 结束无限循环。
+break завершает бесконечный цикл.
+
+Stop at three
+Stop bij drie
+Üçte dur
+Bei drei stoppen
+Para en tres
+到三停止
+Остановись на трёх
+
+continue keeps looping to 9. break stops at 3.
+continue blijft lussen tot 9. break stopt bij 3.
+continue 9'a kadar döner. break 3'te durur.
+continue läuft weiter bis 9. break stoppt bei 3.
+continue sigue hasta 9. break para en 3.
+continue 会一直循环到 9。break 在 3 处停止。
+continue крутит цикл до 9. break останавливает на 3.
+
+Evens only
+Alleen even getallen
+Yalnızca çiftler
+Nur gerade Zahlen
+Solo pares
+只要偶数
+Только чётные
+
+This skipped the even numbers instead of the odd ones.
+Dit sloeg de even getallen over in plaats van de oneven.
+Bu, tekler yerine çiftleri atladı.
+Hier wurden die geraden statt der ungeraden übersprungen.
+Esto saltaba los pares en vez de los impares.
+这里跳过的是偶数而不是奇数。
+Здесь пропускались чётные вместо нечётных.
+
+First multiple
+Eerste veelvoud
+İlk kat
+Erstes Vielfaches
+Primer múltiplo
+第一个倍数
+Первое кратное
+
+Print inside the if, then leave.
+Toon binnen de if en ga dan weg.
+if içinde yazdır, sonra çık.
+Im if ausgeben, dann verlassen.
+Imprime dentro del if y sal.
+在 if 里打印，然后退出。
+Выведи внутри if и выходи.
+
+0 is the first item and -1 the last.
+0 is het eerste item en -1 het laatste.
+0 ilk öğe, -1 son öğedir.
+0 ist das erste Element, -1 das letzte.
+0 es el primer elemento y -1 el último.
+0 是第一个元素，-1 是最后一个。
+0 — первый элемент, -1 — последний.
+
+Position 1 is the second item, and it is replaced.
+Positie 1 is het tweede item, en dat wordt vervangen.
+1. konum ikinci öğedir ve değiştirilir.
+Position 1 ist das zweite Element, und es wird ersetzt.
+La posición 1 es el segundo elemento, y se reemplaza.
+位置 1 是第二个元素，它被替换了。
+Позиция 1 — второй элемент, и его заменяют.
+
+Two items, and z isn't one of them.
+Twee items, en z zit er niet bij.
+İki öğe var, z bunlardan biri değil.
+Zwei Elemente, und z ist keins davon.
+Dos elementos, y z no está.
+两个元素，z 不在其中。
+Два элемента, и z среди них нет.
+
+Positions start at 0.
+Posities beginnen bij 0.
+Konumlar 0'dan başlar.
+Positionen beginnen bei 0.
+Las posiciones empiezan en 0.
+位置从 0 开始。
+Позиции начинаются с 0.
+
+len counts the items.
+len telt de items.
+len öğeleri sayar.
+len zählt die Elemente.
+len cuenta los elementos.
+len 统计元素个数。
+len считает элементы.
+
+Second colour
+Tweede kleur
+İkinci renk
+Zweite Farbe
+Segundo color
+第二种颜色
+Второй цвет
+
+With two items the positions are 0 and 1.
+Bij twee items zijn de posities 0 en 1.
+İki öğede konumlar 0 ve 1'dir.
+Bei zwei Elementen sind die Positionen 0 und 1.
+Con dos elementos, las posiciones son 0 y 1.
+两个元素的位置是 0 和 1。
+У двух элементов позиции 0 и 1.
+
+Square brackets make a list.
+Vierkante haken maken een lijst.
+Köşeli parantez liste oluşturur.
+Eckige Klammern bilden eine Liste.
+Los corchetes crean una lista.
+方括号创建列表。
+Квадратные скобки создают список.
+
+Update and add
+Bijwerken en toevoegen
+Güncelle ve ekle
+Ändern und ergänzen
+Actualiza y añade
+更新并添加
+Обнови и добавь
+
+The first item changes before the total.
+Het eerste item verandert vóór het totaal.
+İlk öğe toplamdan önce değişir.
+Das erste Element ändert sich vor der Summe.
+El primer elemento cambia antes del total.
+第一个元素在求和之前改变。
+Первый элемент меняется до подсчёта.
+
+append adds at the end.
+append voegt achteraan toe.
+append sona ekler.
+append fügt hinten an.
+append añade al final.
+append 添加到末尾。
+append добавляет в конец.
+
+sorted gives a copy and leaves a alone.
+sorted geeft een kopie en laat a met rust.
+sorted kopya verir, a'ya dokunmaz.
+sorted liefert eine Kopie und lässt a unverändert.
+sorted da una copia y deja a igual.
+sorted 返回副本，a 保持不变。
+sorted даёт копию и не трогает a.
+
+pop removes the last item and returns it.
+pop verwijdert het laatste item en geeft het terug.
+pop son öğeyi çıkarıp döndürür.
+pop entfernt das letzte Element und gibt es zurück.
+pop quita el último elemento y lo devuelve.
+pop 删除并返回最后一个元素。
+pop удаляет последний элемент и возвращает его.
+
+insert(0, x) puts x at the front.
+insert(0, x) zet x vooraan.
+insert(0, x), x'i başa koyar.
+insert(0, x) setzt x nach vorne.
+insert(0, x) pone x al principio.
+insert(0, x) 把 x 放到最前面。
+insert(0, x) ставит x в начало.
+
+remove deletes the first matching value.
+remove verwijdert de eerste passende waarde.
+remove eşleşen ilk değeri siler.
+remove löscht den ersten passenden Wert.
+remove borra el primer valor que coincide.
+remove 删除第一个匹配的值。
+remove удаляет первое совпадающее значение.
+
+Sort it
+Sorteer het
+Sırala
+Sortiere es
+Ordénalo
+排序
+Отсортируй
+
+sort changes the list and returns None.
+sort verandert de lijst en geeft None terug.
+sort listeyi değiştirir ve None döndürür.
+sort ändert die Liste und gibt None zurück.
+sort cambia la lista y devuelve None.
+sort 修改列表并返回 None。
+sort меняет список и возвращает None.
+
+Add one more
+Voeg er nog een toe
+Bir tane daha ekle
+Noch eins hinzufügen
+Añade uno más
+再添加一个
+Добавь ещё
+
+Lists use append, not add.
+Lijsten gebruiken append, niet add.
+Listeler add değil append kullanır.
+Listen nutzen append, nicht add.
+Las listas usan append, no add.
+列表用 append，不是 add。
+У списков есть append, а не add.
+
+Take the smallest
+Neem de kleinste
+En küçüğü al
+Das Kleinste nehmen
+Toma el menor
+取最小值
+Возьми наименьшее
+
+Add, sort, then take the smallest.
+Toevoegen, sorteren, dan de kleinste nemen.
+Ekle, sırala, sonra en küçüğü al.
+Hinzufügen, sortieren, dann das Kleinste nehmen.
+Añade, ordena y toma el menor.
+添加、排序，然后取最小值。
+Добавь, отсортируй, затем возьми наименьшее.
+
+Each item is visited once and doubled.
+Elk item wordt één keer bezocht en verdubbeld.
+Her öğe bir kez gezilir ve ikiye katlanır.
+Jedes Element wird einmal besucht und verdoppelt.
+Cada elemento se visita una vez y se duplica.
+每个元素访问一次并翻倍。
+Каждый элемент обходят один раз и удваивают.
+
+enumerate gives position and value, from 0.
+enumerate geeft positie en waarde, vanaf 0.
+enumerate 0'dan başlayarak konum ve değer verir.
+enumerate liefert Position und Wert, ab 0.
+enumerate da posición y valor, desde 0.
+enumerate 给出位置和值，从 0 开始。
+enumerate даёт позицию и значение, с 0.
+
+Only 2 and 4 are added.
+Alleen 2 en 4 worden opgeteld.
+Yalnızca 2 ve 4 toplanır.
+Nur 2 und 4 werden addiert.
+Solo se suman 2 y 4.
+只累加 2 和 4。
+Складываются только 2 и 4.
+
+enumerate numbers the items.
+enumerate nummert de items.
+enumerate öğeleri numaralar.
+enumerate nummeriert die Elemente.
+enumerate numera los elementos.
+enumerate 给元素编号。
+enumerate нумерует элементы.
+
+One per line
+Eén per regel
+Her satırda bir
+Eins pro Zeile
+Uno por línea
+每行一个
+По одному в строке
+
+Print the single item, not the whole list.
+Toon het losse item, niet de hele lijst.
+Tüm listeyi değil, tek öğeyi yazdır.
+Gib das einzelne Element aus, nicht die ganze Liste.
+Imprime cada elemento, no la lista entera.
+打印单个元素，而不是整个列表。
+Выводи отдельный элемент, а не весь список.
+
+Number them
+Nummer ze
+Numaralandır
+Nummeriere sie
+Numéralos
+给它们编号
+Пронумеруй
+
+Plain numbers can't be unpacked into two names.
+Gewone getallen kun je niet in twee namen uitpakken.
+Düz sayılar iki ada açılamaz.
+Einfache Zahlen lassen sich nicht in zwei Namen entpacken.
+Los números sueltos no se pueden desempaquetar en dos nombres.
+普通数字无法解包成两个名称。
+Простые числа нельзя распаковать в два имени.
+
+Find the best
+Zoek de beste
+En iyiyi bul
+Den Besten finden
+Encuentra el mejor
+找出最大值
+Найди лучшее
+
+Compare, then remember the bigger one.
+Vergelijk en onthoud dan de grootste.
+Karşılaştır, büyüğünü aklında tut.
+Vergleichen, dann das Größere merken.
+Compara y recuerda el mayor.
+比较后记住较大者。
+Сравни и запомни большее.
+
+From position 1 up to but not including 4.
+Van positie 1 tot, maar niet met, 4.
+1. konumdan 4'e kadar (4 hariç).
+Von Position 1 bis vor 4.
+Desde la posición 1 hasta la 4 sin incluirla.
+从位置 1 到 4（不含 4）。
+С позиции 1 до 4, не включая.
+
+The first two and the last two letters.
+De eerste twee en de laatste twee letters.
+İlk iki ve son iki harf.
+Die ersten und die letzten beiden Buchstaben.
+Las dos primeras y las dos últimas letras.
+前两个和后两个字母。
+Первые две и последние две буквы.
+
+A step of -1 reverses.
+Stap -1 keert om.
+-1 adımı ters çevirir.
+Schritt -1 dreht um.
+Un paso de -1 invierte.
+步长 -1 会反转。
+Шаг -1 переворачивает.
+
+:2 takes the first two.
+:2 neemt de eerste twee.
+:2 ilk ikiyi alır.
+:2 nimmt die ersten beiden.
+:2 toma los dos primeros.
+:2 取前两个。
+:2 берёт первые два.
+
+::-1 walks backwards.
+::-1 loopt achteruit.
+::-1 geriye doğru gider.
+::-1 läuft rückwärts.
+::-1 recorre hacia atrás.
+::-1 从后往前走。
+::-1 идёт задом наперёд.
+
+Last two
+Laatste twee
+Son iki
+Die letzten zwei
+Los dos últimos
+最后两个
+Последние два
+
+:-2 is everything except the last two.
+:-2 is alles behalve de laatste twee.
+:-2 son ikisi dışındaki her şeydir.
+:-2 ist alles außer den letzten beiden.
+:-2 es todo menos los dos últimos.
+:-2 是除最后两个外的全部。
+:-2 — всё, кроме последних двух.
+
+Three letters
+Drie letters
+Üç harf
+Drei Buchstaben
+Tres letras
+三个字母
+Три буквы
+
+The end position is not included.
+De eindpositie telt niet mee.
+Bitiş konumu dahil değildir.
+Die Endposition zählt nicht mit.
+La posición final no se incluye.
+结束位置不包含在内。
+Конечная позиция не входит.
+
+Two biggest
+Twee grootste
+En büyük iki
+Die zwei größten
+Los dos mayores
+最大的两个
+Два наибольших
+
+Sort before taking the end.
+Sorteer voordat je het einde neemt.
+Sondan almadan önce sırala.
+Sortiere, bevor du das Ende nimmst.
+Ordena antes de tomar el final.
+取末尾之前先排序。
+Отсортируй, прежде чем брать конец.
+
+split cuts at spaces.
+split knipt op spaties.
+split boşluklardan böler.
+split trennt an Leerzeichen.
+split corta por los espacios.
+split 按空格切分。
+split режет по пробелам.
+
+The joiner goes only between items.
+Het verbindstuk komt alleen tussen items.
+Birleştirici yalnızca öğelerin arasına girer.
+Das Verbindungsstück steht nur zwischen Elementen.
+El separador va solo entre elementos.
+连接符只放在元素之间。
+Разделитель ставится только между элементами.
+
+The pieces are strings, so + joins them.
+De stukken zijn strings, dus + plakt ze.
+Parçalar string'dir, + onları birleştirir.
+Die Teile sind Strings, + verkettet sie also.
+Los trozos son cadenas, así que + los une.
+各段是字符串，所以 + 是拼接。
+Части — строки, поэтому + их склеивает.
+
+split cuts at the text you give.
+split knipt op de tekst die je geeft.
+split verdiğin metinden böler.
+split trennt am angegebenen Text.
+split corta por el texto que le das.
+split 按你给的文本切分。
+split режет по заданному тексту.
+
+join glues a list together.
+join plakt een lijst aan elkaar.
+join listeyi birleştirir.
+join klebt eine Liste zusammen.
+join une una lista.
+join 把列表连起来。
+join склеивает список.
+
+Cut at commas
+Knip op komma's
+Virgülden böl
+An Kommas trennen
+Corta por comas
+按逗号切分
+Разрежь по запятым
+
+Without an argument it cuts only at spaces.
+Zonder argument knipt het alleen op spaties.
+Argüman verilmezse yalnızca boşluktan böler.
+Ohne Argument trennt es nur an Leerzeichen.
+Sin argumento solo corta por espacios.
+不带参数时只按空格切分。
+Без аргумента режет только по пробелам.
+
+Join numbers
+Plak getallen
+Sayıları birleştir
+Zahlen verbinden
+Une números
+连接数字
+Соедини числа
+
+join only accepts strings.
+join accepteert alleen strings.
+join yalnızca string kabul eder.
+join nimmt nur Strings.
+join solo admite cadenas.
+join 只接受字符串。
+join принимает только строки.
+
+Rebuild it
+Bouw het opnieuw
+Yeniden kur
+Neu zusammensetzen
+Reconstrúyelo
+重新组合
+Собери заново
+
+Split, change the list, join.
+Splits, verander de lijst, plak.
+Böl, listeyi değiştir, birleştir.
+Trennen, Liste ändern, verbinden.
+Divide, cambia la lista y une.
+切分、修改列表、再连接。
+Раздели, измени список, соедини.
+
+Total, biggest, smallest.
+Totaal, grootste, kleinste.
+Toplam, en büyük, en küçük.
+Summe, Größtes, Kleinstes.
+Total, mayor y menor.
+总和、最大值、最小值。
+Сумма, наибольшее, наименьшее.
+
+banana has three a's.
+banana heeft drie a's.
+banana'da üç a vardır.
+banana hat drei a.
+banana tiene tres a.
+banana 有三个 a。
+В banana три буквы a.
+
+The average is 10 divided by 4.
+Het gemiddelde is 10 gedeeld door 4.
+Ortalama 10 bölü 4'tür.
+Der Durchschnitt ist 10 geteilt durch 4.
+La media es 10 dividido entre 4.
+平均值是 10 除以 4。
+Среднее — это 10 делить на 4.
+
+sum adds a list up.
+sum telt een lijst op.
+sum listeyi toplar.
+sum addiert eine Liste.
+sum suma una lista.
+sum 对列表求和。
+sum складывает список.
+
+max finds the biggest.
+max vindt de grootste.
+max en büyüğü bulur.
+max findet das Größte.
+max halla el mayor.
+max 找最大值。
+max находит наибольшее.
+
+Right total
+Juiste totaal
+Doğru toplam
+Richtige Summe
+El total correcto
+正确的总和
+Верный итог
+
+A total starts at 0.
+Een totaal begint bij 0.
+Toplam 0'dan başlar.
+Eine Summe beginnt bei 0.
+Un total empieza en 0.
+总和从 0 开始。
+Итог начинают с 0.
+
+Print once
+Eén keer tonen
+Bir kez yazdır
+Einmal ausgeben
+Imprime una vez
+只打印一次
+Выведи один раз
+
+Indented, it prints on every turn.
+Ingesprongen wordt het bij elke ronde getoond.
+Girintili olunca her turda yazdırılır.
+Eingerückt wird bei jedem Durchlauf ausgegeben.
+Con sangría, se imprime en cada vuelta.
+缩进后每一轮都会打印。
+С отступом печатается на каждом шаге.
+
+Find the lowest
+Zoek de laagste
+En düşüğü bul
+Den Kleinsten finden
+Encuentra el menor
+找出最小值
+Найди наименьшее
+
+Start high and keep the smaller value.
+Begin hoog en bewaar de kleinere waarde.
+Yüksekten başla ve küçük değeri tut.
+Hoch beginnen und den kleineren Wert behalten.
+Empieza alto y quédate con el menor.
+从大值开始，保留较小者。
+Начни с большого и сохраняй меньшее.
+
+The inner loop runs fully for each outer value.
+De binnenste lus loopt helemaal voor elke ronde van de buitenste.
+İç döngü, dıştakinin her turunda baştan sona çalışır.
+Die innere Schleife läuft bei jedem äußeren Durchgang komplett.
+El bucle interior se ejecuta entero en cada vuelta del exterior.
+外层每执行一轮，内层完整运行一遍。
+Внутренний цикл проходит целиком на каждом шаге внешнего.
+
+3 times 4 turns.
+3 keer 4 rondes.
+3 kere 4 tur.
+3 mal 4 Durchläufe.
+3 por 4 vueltas.
+3 乘 4 次循环。
+3 раза по 4 повтора.
+
+Each row repeats the star r times.
+Elke rij herhaalt de ster r keer.
+Her satır yıldızı r kez tekrarlar.
+Jede Reihe wiederholt den Stern r-mal.
+Cada fila repite el asterisco r veces.
+每一行把星号重复 r 次。
+Каждый ряд повторяет звёздочку r раз.
+
+end replaces the new line.
+end vervangt de nieuwe regel.
+end, yeni satırın yerini alır.
+end ersetzt den Zeilenumbruch.
+end sustituye al salto de línea.
+end 替换换行符。
+end заменяет перевод строки.
+
+* repeats a string.
+* herhaalt een string.
+* bir string'i tekrarlar.
+* wiederholt einen String.
+* repite una cadena.
+* 重复字符串。
+* повторяет строку.
+
+Every pair
+Elk paar
+Her çift
+Jedes Paar
+Todas las parejas
+每一对
+Все пары
+
+It must be inside the inner loop.
+Het moet binnen de binnenste lus staan.
+İç döngünün içinde olmalı.
+Es muss in der inneren Schleife stehen.
+Debe estar dentro del bucle interior.
+它必须放在内层循环里。
+Это должно быть внутри внутреннего цикла.
+
+Three steps
+Drie treden
+Üç basamak
+Drei Stufen
+Tres peldaños
+三级台阶
+Три ступени
+
+range(3) starts at 0, giving an empty first row.
+range(3) begint bij 0, wat een lege eerste rij geeft.
+range(3) 0'dan başlar ve ilk satır boş kalır.
+range(3) beginnt bei 0, das ergibt eine leere erste Reihe.
+range(3) empieza en 0 y deja vacía la primera fila.
+range(3) 从 0 开始，导致第一行是空的。
+range(3) начинается с 0, и первый ряд пуст.
+
+Two rows
+Twee rijen
+İki satır
+Zwei Reihen
+Dos filas
+两行
+Два ряда
+
+Reset the line for each row and print after the inner loop.
+Zet de regel elke rij terug en toon na de binnenste lus.
+Her satırda line'ı sıfırla, iç döngüden sonra yazdır.
+Die Zeile pro Reihe zurücksetzen und nach der inneren Schleife ausgeben.
+Reinicia la línea en cada fila e imprime tras el bucle interior.
+每行重置该行内容，内层循环后打印。
+Сбрасывай строку на каждом ряду и выводи после внутреннего цикла.
+
+A function runs only when called.
+Een functie loopt alleen als je haar aanroept.
+Fonksiyon yalnızca çağrılınca çalışır.
+Eine Funktion läuft nur, wenn man sie aufruft.
+Una función solo se ejecuta al llamarla.
+函数只有被调用时才运行。
+Функция выполняется только при вызове.
+
+x receives the value passed in.
+x krijgt de meegegeven waarde.
+x verilen değeri alır.
+x erhält den übergebenen Wert.
+x recibe el valor que se pasa.
+x 接收传入的值。
+x получает переданное значение.
+
+It was defined but never called.
+Ze is gedefinieerd maar nooit aangeroepen.
+Tanımlandı ama hiç çağrılmadı.
+Sie wurde definiert, aber nie aufgerufen.
+Se definió pero nunca se llamó.
+它定义了，但从未调用。
+Её объявили, но не вызвали.
+
+def starts a function.
+def begint een functie.
+Fonksiyon def ile başlar.
+def beginnt eine Funktion.
+def empieza una función.
+def 开始一个函数。
+def начинает функцию.
+
+Call it by its name.
+Roep haar bij naam aan.
+Adıyla çağır.
+Rufe sie beim Namen auf.
+Llámala por su nombre.
+用名字调用它。
+Вызови её по имени.
+
+Run it
+Voer uit
+Çalıştır
+Ausführen
+Ejecútala
+运行它
+Запусти
+
+Without () nothing runs.
+Zonder () loopt er niets.
+() olmadan hiçbir şey çalışmaz.
+Ohne () läuft nichts.
+Sin () no se ejecuta nada.
+不加 () 什么都不会运行。
+Без () ничего не выполнится.
+
+Pass it in
+Geef het mee
+Değeri ver
+Übergib es
+Pásalo
+传进去
+Передай значение
+
+The function needs a parameter to receive the value.
+De functie heeft een parameter nodig om de waarde te ontvangen.
+Fonksiyonun değeri alacak bir parametreye ihtiyacı var.
+Die Funktion braucht einen Parameter für den Wert.
+La función necesita un parámetro para recibir el valor.
+函数需要一个参数来接收值。
+Функции нужен параметр, чтобы принять значение.
+
+Framed word
+Woord met rand
+Çerçeveli sözcük
+Gerahmtes Wort
+Palabra enmarcada
+带边框的词
+Слово в рамке
+
+Define first, then call around the text.
+Eerst definiëren, dan aanroepen rond de tekst.
+Önce tanımla, sonra metnin öncesinde ve sonrasında çağır.
+Erst definieren, dann rund um den Text aufrufen.
+Define primero y llama antes y después del texto.
+先定义，再在文本前后调用。
+Сначала объяви, потом вызывай вокруг текста.
+
+The inner call gives 2, the outer one 3.
+De binnenste aanroep geeft 2, de buitenste 3.
+İçteki çağrı 2, dıştaki 3 verir.
+Der innere Aufruf ergibt 2, der äußere 3.
+La llamada interior da 2 y la exterior 3.
+内层调用得 2，外层得 3。
+Внутренний вызов даёт 2, внешний — 3.
+
+With no return the result is None.
+Zonder return is het resultaat None.
+return olmadan sonuç None'dır.
+Ohne return ist das Ergebnis None.
+Sin return el resultado es None.
+没有 return，结果是 None。
+Без return результат — None.
+
+return ends the function at once.
+return beëindigt de functie meteen.
+return fonksiyonu hemen bitirir.
+return beendet die Funktion sofort.
+return termina la función al instante.
+return 立即结束函数。
+return сразу завершает функцию.
+
+return hands the value back.
+return geeft de waarde terug.
+return değeri geri verir.
+return gibt den Wert zurück.
+return devuelve el valor.
+return 把值交回去。
+return возвращает значение.
+
+Add the two parameters.
+Tel de twee parameters op.
+İki parametreyi topla.
+Addiere die beiden Parameter.
+Suma los dos parámetros.
+把两个参数相加。
+Сложи два параметра.
+
+Give it back
+Geef het terug
+Geri döndür
+Gib es zurück
+Devuélvelo
+返回它
+Верни значение
+
+Printing isn't returning, so None is printed too.
+Printen is niet teruggeven, dus None wordt ook getoond.
+Yazdırmak döndürmek değildir, bu yüzden None da yazdırılır.
+Ausgeben ist nicht Zurückgeben, deshalb erscheint auch None.
+Imprimir no es devolver, así que también se imprime None.
+打印不是返回，所以 None 也会打印出来。
+Печать — не возврат, поэтому выводится и None.
+
+The bigger one
+De grootste
+Büyük olan
+Der Größere
+El mayor
+较大者
+Большее
+
+This returned the smaller one.
+Dit gaf de kleinste terug.
+Bu küçük olanı döndürdü.
+Hier wurde der kleinere zurückgegeben.
+Esto devolvía el menor.
+这里返回的是较小值。
+Здесь возвращалось меньшее.
+
+Area
+Oppervlakte
+Alan
+Fläche
+Área
+面积
+Площадь
+
+Define, call, then print the result.
+Definieer, roep aan en toon het resultaat.
+Tanımla, çağır, sonucu yazdır.
+Definieren, aufrufen, Ergebnis ausgeben.
+Define, llama e imprime el resultado.
+定义、调用，然后打印结果。
+Объяви, вызови и выведи результат.
+
+The default is used only when b is left out.
+De standaardwaarde geldt alleen als b wordt weggelaten.
+Varsayılan yalnızca b verilmezse kullanılır.
+Der Standardwert gilt nur, wenn b fehlt.
+El valor por defecto solo se usa si se omite b.
+只有省略 b 时才使用默认值。
+Значение по умолчанию используется, только если b не передан.
+
+Named arguments can go in any order.
+Benoemde argumenten mogen in elke volgorde.
+Adlı argümanlar herhangi bir sırayla verilebilir.
+Benannte Argumente dürfen in beliebiger Reihenfolge stehen.
+Los argumentos con nombre pueden ir en cualquier orden.
+关键字参数顺序任意。
+Именованные аргументы можно передавать в любом порядке.
+
+The named value replaces the default.
+De benoemde waarde vervangt de standaardwaarde.
+Adıyla verilen değer varsayılanın yerine geçer.
+Der benannte Wert ersetzt den Standardwert.
+El valor con nombre sustituye al de por defecto.
+按名称传入的值会替换默认值。
+Именованное значение заменяет значение по умолчанию.
+
+= gives a parameter a default.
+= geeft een parameter een standaardwaarde.
+= parametreye varsayılan verir.
+= gibt einem Parameter einen Standardwert.
+= da a un parámetro un valor por defecto.
+= 给参数设默认值。
+= задаёт параметру значение по умолчанию.
+
+Name the argument you want to set.
+Noem het argument dat je wilt instellen.
+Ayarlamak istediğin argümanın adını yaz.
+Nenne das Argument, das du setzen willst.
+Nombra el argumento que quieras fijar.
+写出你要设置的参数名。
+Назови аргумент, который хочешь задать.
+
+Order matters
+Volgorde telt
+Sıra önemli
+Die Reihenfolge zählt
+El orden importa
+顺序很重要
+Порядок важен
+
+Parameters with defaults go last.
+Parameters met een standaardwaarde komen achteraan.
+Varsayılanlı parametreler sona yazılır.
+Parameter mit Standardwert stehen hinten.
+Los parámetros con valor por defecto van al final.
+带默认值的参数放在最后。
+Параметры со значениями по умолчанию идут последними.
+
+Optional price
+Optionele prijs
+İsteğe bağlı fiyat
+Optionaler Preis
+Precio opcional
+可选价格
+Необязательная цена
+
+Without a default, price must be given.
+Zonder standaardwaarde moet price worden meegegeven.
+Varsayılan olmazsa price verilmek zorundadır.
+Ohne Standardwert muss price übergeben werden.
+Sin valor por defecto hay que pasar price.
+没有默认值时必须传入 price。
+Без значения по умолчанию price обязателен.
+
+Box it
+Zet het in een kader
+Çerçeve içine al
+Einrahmen
+Encuádralo
+加上框
+Помести в рамку
+
+edge must exist before it is used.
+edge moet bestaan voordat het wordt gebruikt.
+edge kullanılmadan önce var olmalı.
+edge muss existieren, bevor es benutzt wird.
+edge debe existir antes de usarse.
+edge 必须先存在才能使用。
+edge должен существовать до использования.
+
+The x inside the function is a different, local one.
+De x in de functie is een andere, lokale.
+Fonksiyondaki x farklı, yerel bir x'tir.
+Das x in der Funktion ist ein anderes, lokales.
+La x de la función es otra, local.
+函数里的 x 是另一个局部变量。
+x внутри функции — другая, локальная переменная.
+
+A function can read an outside variable.
+Een functie kan een variabele van buiten lezen.
+Fonksiyon dışarıdaki bir değişkeni okuyabilir.
+Eine Funktion kann eine äußere Variable lesen.
+Una función puede leer una variable externa.
+函数可以读取外部变量。
+Функция может читать внешнюю переменную.
+
+Changing the parameter leaves v alone.
+De parameter veranderen laat v met rust.
+Parametreyi değiştirmek v'ye dokunmaz.
+Den Parameter zu ändern lässt v unberührt.
+Cambiar el parámetro no afecta a v.
+修改参数不影响 v。
+Изменение параметра не трогает v.
+
+Send the result back and store it.
+Geef het resultaat terug en bewaar het.
+Sonucu döndür ve sakla.
+Ergebnis zurückgeben und speichern.
+Devuelve el resultado y guárdalo.
+把结果返回并保存。
+Верни результат и сохрани.
+
+Pass the value in as an argument.
+Geef de waarde als argument mee.
+Değeri argüman olarak ver.
+Übergib den Wert als Argument.
+Pasa el valor como argumento.
+把值作为参数传入。
+Передай значение аргументом.
+
+The returned value has to be stored.
+De teruggegeven waarde moet bewaard worden.
+Dönen değer saklanmalı.
+Der Rückgabewert muss gespeichert werden.
+Hay que guardar el valor devuelto.
+返回值必须保存下来。
+Возвращённое значение нужно сохранить.
+
+Out of reach
+Buiten bereik
+Erişim dışı
+Außer Reichweite
+Fuera de alcance
+访问不到
+Вне доступа
+
+y only exists inside f.
+y bestaat alleen binnen f.
+y yalnızca f içinde vardır.
+y existiert nur in f.
+y solo existe dentro de f.
+y 只存在于 f 内部。
+y существует только внутри f.
+
+Running total
+Lopend totaal
+Biriken toplam
+Laufende Summe
+Total acumulado
+累计总和
+Накопительный итог
+
+The function must exist before the call.
+De functie moet bestaan vóór de aanroep.
+Fonksiyon çağrıdan önce var olmalı.
+Die Funktion muss vor dem Aufruf existieren.
+La función debe existir antes de llamarla.
+函数必须在调用前定义。
+Функция должна существовать до вызова.
+
+Unpacking gives x=3 and y=4.
+Uitpakken geeft x=3 en y=4.
+Açınca x=3 ve y=4 olur.
+Entpacken ergibt x=3 und y=4.
+Al desempaquetar queda x=3 e y=4.
+解包得到 x=3、y=4。
+Распаковка даёт x=3 и y=4.
+
+The two values swap.
+De twee waarden wisselen.
+İki değer yer değiştirir.
+Die beiden Werte werden getauscht.
+Los dos valores se intercambian.
+两个值互换。
+Два значения меняются местами.
+
+Returning two values makes a tuple.
+Twee waarden teruggeven maakt een tuple.
+İki değer döndürmek tuple oluşturur.
+Zwei Werte zurückzugeben erzeugt ein Tupel.
+Devolver dos valores crea una tupla.
+返回两个值会形成元组。
+Возврат двух значений создаёт кортеж.
+
+One name for each value.
+Eén naam per waarde.
+Her değere bir ad.
+Ein Name für jeden Wert.
+Un nombre para cada valor.
+每个值一个名称。
+По имени на каждое значение.
+
+Tuples are indexed like lists.
+Tuples worden geïndexeerd zoals lijsten.
+Tuple'lar listeler gibi indekslenir.
+Tupel werden wie Listen indiziert.
+Las tuplas se indexan como las listas.
+元组像列表一样按索引访问。
+Кортежи индексируются как списки.
+
+Add the pair
+Tel het paar op
+Çifti topla
+Das Paar addieren
+Suma la pareja
+求一对数之和
+Сложи пару
+
+A pair has positions 0 and 1.
+Een paar heeft posities 0 en 1.
+Bir çiftin konumları 0 ve 1'dir.
+Ein Paar hat die Positionen 0 und 1.
+Una pareja tiene las posiciones 0 y 1.
+一对值的位置是 0 和 1。
+У пары позиции 0 и 1.
+
+Unpack all
+Alles uitpakken
+Hepsini aç
+Alles entpacken
+Desempaqueta todo
+全部解包
+Распакуй всё
+
+The number of names must match.
+Het aantal namen moet kloppen.
+Ad sayısı eşleşmeli.
+Die Anzahl der Namen muss passen.
+El número de nombres debe coincidir.
+名称个数必须一致。
+Число имён должно совпадать.
+
+Range of values
+Spreiding van waarden
+Değer aralığı
+Spannweite
+Rango de valores
+数值范围
+Разброс значений
+
+Define, unpack, then subtract.
+Definieer, pak uit en trek af.
+Tanımla, aç, sonra çıkar.
+Definieren, entpacken, dann subtrahieren.
+Define, desempaqueta y resta.
+定义、解包，然后相减。
+Объяви, распакуй, затем вычти.
+
+A new key is added.
+Er komt een nieuwe sleutel bij.
+Yeni bir anahtar eklenir.
+Ein neuer Schlüssel kommt hinzu.
+Se añade una clave nueva.
+新增了一个键。
+Добавляется новый ключ.
+
+get uses the fallback only for missing keys.
+get gebruikt de reservewaarde alleen bij ontbrekende sleutels.
+get yedek değeri yalnızca anahtar yoksa kullanır.
+get nutzt den Ersatzwert nur bei fehlenden Schlüsseln.
+get usa el valor de reserva solo si falta la clave.
+只有键不存在时 get 才用默认值。
+get берёт запасное значение только для отсутствующих ключей.
+
+del removes the pair.
+del verwijdert het paar.
+del çifti siler.
+del entfernt das Paar.
+del elimina la pareja.
+del 删除该键值对。
+del удаляет пару.
+
+Look up by key, in square brackets.
+Zoek op sleutel, tussen vierkante haken.
+Anahtarla, köşeli parantez içinde ara.
+Nachschlagen per Schlüssel, in eckigen Klammern.
+Busca por clave, entre corchetes.
+按键查找，写在方括号里。
+Ищи по ключу в квадратных скобках.
+
+get avoids a KeyError.
+get voorkomt een KeyError.
+get KeyError'ı önler.
+get vermeidet einen KeyError.
+get evita un KeyError.
+get 可避免 KeyError。
+get избавляет от KeyError.
+
+Find the cat
+Zoek de kat
+Kediyi bul
+Die Katze finden
+Encuentra el gato
+找到猫
+Найди кошку
+
+The key is a string, so it needs quotes.
+De sleutel is een string, dus met aanhalingstekens.
+Anahtar bir string, tırnak ister.
+Der Schlüssel ist ein String, braucht also Anführungszeichen.
+La clave es una cadena, así que lleva comillas.
+键是字符串，所以要加引号。
+Ключ — строка, ему нужны кавычки.
+
+Make a dictionary
+Maak een dictionary
+Sözlük oluştur
+Ein Dictionary anlegen
+Crea un diccionario
+创建字典
+Создай словарь
+
+A dictionary uses {key: value}.
+Een dictionary gebruikt {key: value}.
+Sözlük {key: value} biçimini kullanır.
+Ein Dictionary nutzt {key: value}.
+Un diccionario usa {key: value}.
+字典写作 {key: value}。
+Словарь записывается как {key: value}.
+
+Restock
+Aanvullen
+Stok yenile
+Auffüllen
+Reponer
+补货
+Пополни запас
+
+The new key is added after the old one is updated.
+De nieuwe sleutel komt erbij nadat de oude is bijgewerkt.
+Eskisi güncellendikten sonra yeni anahtar eklenir.
+Der neue Schlüssel kommt nach der Änderung des alten hinzu.
+La clave nueva se añade tras actualizar la antigua.
+先更新旧键，再添加新键。
+Новый ключ добавляется после обновления старого.
+
+Looping a dictionary gives its keys.
+Door een dictionary lopen geeft de sleutels.
+Sözlükte döngü anahtarları verir.
+Eine Schleife über ein Dictionary liefert die Schlüssel.
+Recorrer un diccionario da sus claves.
+遍历字典得到的是键。
+Обход словаря даёт его ключи.
+
+items gives key and value.
+items geeft sleutel en waarde.
+items anahtar ve değeri verir.
+items liefert Schlüssel und Wert.
+items da clave y valor.
+items 给出键和值。
+items даёт ключ и значение.
+
+Each letter's count goes up by one.
+De telling van elke letter gaat met één omhoog.
+Her harfin sayısı bir artar.
+Die Anzahl jedes Buchstabens steigt um eins.
+La cuenta de cada letra sube en uno.
+每个字母的计数加一。
+Счётчик каждой буквы растёт на один.
+
+values gives just the values.
+values geeft alleen de waarden.
+values yalnızca değerleri verir.
+values liefert nur die Werte.
+values da solo los valores.
+values 只给出值。
+values даёт только значения.
+
+items gives pairs.
+items geeft paren.
+items çiftler verir.
+items liefert Paare.
+items da parejas.
+items 给出键值对。
+items даёт пары.
+
+Both parts
+Beide delen
+İki parça da
+Beide Teile
+Ambas partes
+两部分都要
+Обе части
+
+Looping d alone gives only keys.
+Alleen door d lussen geeft enkel sleutels.
+Yalnızca d üzerinde dönmek sadece anahtarları verir.
+Nur über d zu laufen liefert nur Schlüssel.
+Recorrer solo d da solo claves.
+只遍历 d 只能得到键。
+Обход самого d даёт только ключи.
+
+Count safely
+Veilig tellen
+Güvenli sayma
+Sicher zählen
+Contar con seguridad
+安全计数
+Безопасный подсчёт
+
+The first time, the key doesn't exist yet.
+De eerste keer bestaat de sleutel nog niet.
+İlk seferde anahtar henüz yoktur.
+Beim ersten Mal gibt es den Schlüssel noch nicht.
+La primera vez, la clave aún no existe.
+第一次时这个键还不存在。
+В первый раз ключа ещё нет.
+
+Add the prices
+Tel de prijzen op
+Fiyatları topla
+Die Preise addieren
+Suma los precios
+价格求和
+Сложи цены
+
+Start the total before the loop.
+Begin het totaal vóór de lus.
+Toplamı döngüden önce başlat.
+Die Summe vor der Schleife anlegen.
+Inicia el total antes del bucle.
+循环前初始化总和。
+Заведи итог до цикла.
+
+A set keeps each value once.
+Een set bewaart elke waarde één keer.
+Küme her değeri bir kez tutar.
+Ein Set speichert jeden Wert einmal.
+Un conjunto guarda cada valor una vez.
+集合中每个值只保存一次。
+Множество хранит каждое значение один раз.
+
+& keeps what both have.
+& houdt wat beide hebben.
+& ortak olanları tutar.
+& behält, was beide haben.
+& conserva lo común.
+& 保留两者共有的。
+& оставляет общее.
+
+- removes b's items from a copy of a.
+- haalt de items van b uit een kopie van a.
+-, a'nın kopyasından b'dekileri çıkarır.
+- entfernt die Elemente von b aus einer Kopie von a.
+- quita los elementos de b de una copia de a.
+- 从 a 的副本中去掉 b 的元素。
+- убирает элементы b из копии a.
+
+set removes repeats.
+set haalt herhalingen weg.
+set tekrarları atar.
+set entfernt Wiederholungen.
+set elimina repetidos.
+set 去掉重复项。
+set убирает повторы.
+
+| combines both sets.
+| voegt beide sets samen.
+| iki kümeyi birleştirir.
+| vereint beide Sets.
+| combina ambos conjuntos.
+| 合并两个集合。
+| объединяет оба множества.
+
+Empty set
+Lege set
+Boş küme
+Leeres Set
+Conjunto vacío
+空集合
+Пустое множество
+
+{} is an empty dictionary. Use set().
+{} is een lege dictionary. Gebruik set().
+{} boş bir sözlüktür. set() kullan.
+{} ist ein leeres Dictionary. Nimm set().
+{} es un diccionario vacío. Usa set().
+{} 是空字典。要用 set()。
+{} — это пустой словарь. Используй set().
+
+Only in a
+Alleen in a
+Yalnız a'da
+Nur in a
+Solo en a
+只在 a 中
+Только в a
+
+The order of - matters.
+De volgorde van - maakt uit.
+- işleminde sıra önemlidir.
+Bei - kommt es auf die Reihenfolge an.
+El orden importa con -.
+做 - 运算时顺序很重要。
+Для - порядок важен.
+
+Unique numbers
+Unieke getallen
+Benzersiz sayılar
+Eindeutige Zahlen
+Números únicos
+不重复的数
+Уникальные числа
+
+Create the set before filling it.
+Maak de set voordat je hem vult.
+Kümeyi doldurmadan önce oluştur.
+Lege das Set an, bevor du es füllst.
+Crea el conjunto antes de llenarlo.
+先创建集合再填充。
+Создай множество до заполнения.
+
+Each value is doubled.
+Elke waarde wordt verdubbeld.
+Her değer ikiye katlanır.
+Jeder Wert wird verdoppelt.
+Cada valor se duplica.
+每个值翻倍。
+Каждое значение удваивается.
+
+Only the even ones are kept.
+Alleen de even worden bewaard.
+Yalnızca çiftler tutulur.
+Nur die geraden bleiben.
+Solo se conservan los pares.
+只保留偶数。
+Остаются только чётные.
+
+The first letter of each word.
+De eerste letter van elk woord.
+Her sözcüğün ilk harfi.
+Der erste Buchstabe jedes Worts.
+La primera letra de cada palabra.
+每个单词的首字母。
+Первая буква каждого слова.
+
+if filters the items.
+if filtert de items.
+if öğeleri süzer.
+if filtert die Elemente.
+if filtra los elementos.
+if 过滤元素。
+if фильтрует элементы.
+
+Squares
+Kwadraten
+Kareler
+Quadratzahlen
+Cuadrados
+平方数
+Квадраты
+
+Without square brackets it is not a list.
+Zonder vierkante haken is het geen lijst.
+Köşeli parantez olmadan liste olmaz.
+Ohne eckige Klammern ist es keine Liste.
+Sin corchetes no es una lista.
+没有方括号就不是列表。
+Без квадратных скобок это не список.
+
+Letter by letter
+Letter voor letter
+Harf harf
+Buchstabe für Buchstabe
+Letra a letra
+逐个字母
+Буква за буквой
+
+That loops over one whole word, not its letters.
+Dat loopt over één heel woord, niet over de letters.
+Bu, harfleri değil tek bir bütün sözcüğü gezer.
+Das läuft über ein ganzes Wort, nicht über seine Buchstaben.
+Eso recorre una palabra entera, no sus letras.
+那样遍历的是整个单词，而不是字母。
+Так обходится целое слово, а не его буквы.
+
+Positives only
+Alleen positieve
+Yalnızca pozitifler
+Nur Positive
+Solo positivos
+只要正数
+Только положительные
+
+Filter before adding up.
+Filter voordat je optelt.
+Toplamadan önce süz.
+Vor dem Addieren filtern.
+Filtra antes de sumar.
+求和之前先过滤。
+Отфильтруй перед сложением.
+
+reverse=True puts the biggest first.
+reverse=True zet de grootste eerst.
+reverse=True en büyüğü öne koyar.
+reverse=True stellt das Größte nach vorn.
+reverse=True pone primero el mayor.
+reverse=True 让最大的排在前面。
+reverse=True ставит большее первым.
+
+They are ordered by length.
+Ze zijn op lengte gesorteerd.
+Uzunluğa göre sıralanırlar.
+Sie werden nach Länge geordnet.
+Se ordenan por longitud.
+它们按长度排序。
+Они упорядочены по длине.
+
+Sorted by the number, b comes first.
+Op getal gesorteerd komt b eerst.
+Sayıya göre sıralanınca b önce gelir.
+Nach der Zahl sortiert kommt b zuerst.
+Ordenado por el número, b va primero.
+按数字排序时，b 排在前面。
+При сортировке по числу b идёт первым.
+
+key says what to sort by.
+key zegt waarop gesorteerd wordt.
+key neye göre sıralanacağını söyler.
+key legt fest, wonach sortiert wird.
+key indica por qué ordenar.
+key 指定排序依据。
+key задаёт, по чему сортировать.
+
+lambda makes a small function.
+lambda maakt een kleine functie.
+lambda küçük bir fonksiyon yapar.
+lambda erzeugt eine kleine Funktion.
+lambda crea una función pequeña.
+lambda 创建小函数。
+lambda создаёт маленькую функцию.
+
+Show them sorted
+Toon ze gesorteerd
+Sıralı göster
+Sortiert anzeigen
+Muéstralos ordenados
+排序后显示
+Покажи отсортированными
+
+sort() returns None.
+sort() geeft None terug.
+sort() None döndürür.
+sort() gibt None zurück.
+sort() devuelve None.
+sort() 返回 None。
+sort() возвращает None.
+
+Longest word
+Langste woord
+En uzun sözcük
+Längstes Wort
+La palabra más larga
+最长的单词
+Самое длинное слово
+
+Without a key it compares alphabetically.
+Zonder key vergelijkt het alfabetisch.
+key olmadan alfabetik karşılaştırır.
+Ohne key wird alphabetisch verglichen.
+Sin key compara alfabéticamente.
+没有 key 时按字母顺序比较。
+Без key сравнение алфавитное.
+
+Podium
+Podium
+Podyum
+Siegertreppchen
+Podio
+领奖台
+Пьедестал
+
+Sort, then slice.
+Sorteer en snijd dan.
+Sırala, sonra dilimle.
+Sortieren, dann ausschneiden.
+Ordena y luego recorta.
+先排序，再切片。
+Отсортируй, затем сделай срез.
+
+The error jumps straight to except.
+De fout springt meteen naar except.
+Hata doğrudan except'e atlar.
+Der Fehler springt direkt zu except.
+El error salta directo a except.
+错误直接跳到 except。
+Ошибка сразу переходит в except.
+
+No error, so except is skipped.
+Geen fout, dus except wordt overgeslagen.
+Hata yok, except atlanır.
+Kein Fehler, also wird except übersprungen.
+Sin error, así que except se salta.
+没有错误，所以跳过 except。
+Ошибки нет, и except пропускается.
+
+Dividing by zero raises, and -1 is returned.
+Delen door nul geeft een fout, en -1 wordt teruggegeven.
+Sıfıra bölmek hata verir ve -1 döndürülür.
+Teilen durch null löst einen Fehler aus, und -1 wird zurückgegeben.
+Dividir entre cero lanza un error y se devuelve -1.
+除以零会抛错，于是返回 -1。
+Деление на ноль вызывает ошибку, и возвращается -1.
+
+except handles the error.
+except handelt de fout af.
+Hatayı except ele alır.
+except behandelt den Fehler.
+except gestiona el error.
+except 处理错误。
+except обрабатывает ошибку.
+
+Text that isn't a number raises ValueError.
+Tekst die geen getal is geeft ValueError.
+Sayı olmayan metin ValueError verir.
+Text, der keine Zahl ist, löst ValueError aus.
+Un texto que no es número lanza ValueError.
+不是数字的文本会抛出 ValueError。
+Нечисловой текст вызывает ValueError.
+
+Catch the right one
+Vang de juiste
+Doğrusunu yakala
+Den richtigen fangen
+Captura el correcto
+捕获正确的错误
+Лови нужную
+
+It is a ValueError, so KeyError doesn't catch it.
+Het is een ValueError, dus KeyError vangt hem niet.
+Bu bir ValueError, KeyError onu yakalamaz.
+Es ist ein ValueError, KeyError fängt ihn nicht.
+Es un ValueError, así que KeyError no lo captura.
+这是 ValueError，KeyError 捕获不到。
+Это ValueError, и KeyError её не поймает.
+
+Guard the lookup
+Bescherm het opzoeken
+Aramayı koru
+Das Nachschlagen absichern
+Protege la búsqueda
+保护查找操作
+Защити поиск
+
+except needs a try above it.
+except heeft een try erboven nodig.
+except'in üstünde try gerekir.
+except braucht ein try darüber.
+except necesita un try encima.
+except 上面必须有 try。
+Перед except нужен try.
+
+Safe add
+Veilig optellen
+Güvenli toplama
+Sicher addieren
+Suma segura
+安全相加
+Безопасное сложение
+
+The risky lines go inside try.
+De riskante regels komen in try.
+Riskli satırlar try içine girer.
+Die riskanten Zeilen gehören ins try.
+Las líneas arriesgadas van dentro de try.
+可能出错的代码放在 try 里。
+Рискованные строки помещают внутрь try.
+
+The message travels with the error.
+De melding reist mee met de fout.
+Mesaj hatayla birlikte taşınır.
+Die Meldung wandert mit dem Fehler mit.
+El mensaje viaja con el error.
+消息随错误一起传递。
+Сообщение передаётся вместе с ошибкой.
+
+Nothing after raise runs.
+Na raise loopt niets meer.
+raise'den sonra hiçbir şey çalışmaz.
+Nach raise läuft nichts mehr.
+Nada se ejecuta después de raise.
+raise 之后的代码不再运行。
+После raise ничего не выполняется.
+
+4 is allowed, so no error is raised.
+4 mag, dus er komt geen fout.
+4 kabul edilir, hata fırlatılmaz.
+4 ist erlaubt, also kein Fehler.
+4 está permitido, así que no hay error.
+4 是允许的，所以不抛错。
+4 допустимо, поэтому ошибки нет.
+
+raise creates the error.
+raise maakt de fout.
+raise hatayı oluşturur.
+raise erzeugt den Fehler.
+raise crea el error.
+raise 创建错误。
+raise создаёт ошибку.
+
+as gives the error a name.
+as geeft de fout een naam.
+as hataya bir ad verir.
+as gibt dem Fehler einen Namen.
+as da nombre al error.
+as 给错误起名。
+as даёт ошибке имя.
+
+Check the age
+Controleer de leeftijd
+Yaşı denetle
+Das Alter prüfen
+Comprueba la edad
+检查年龄
+Проверь возраст
+
+This rejected every valid age.
+Dit weigerde elke geldige leeftijd.
+Bu, her geçerli yaşı reddetti.
+Hier wurde jedes gültige Alter abgelehnt.
+Esto rechazaba todas las edades válidas.
+这里拒绝了所有合法年龄。
+Здесь отклонялся любой верный возраст.
+
+Throw it
+Werp het op
+Fırlat
+Auslösen
+Lánzalo
+抛出它
+Брось ошибку
+
+Errors are raised, and return only works in a function.
+Fouten werp je op, en return werkt alleen in een functie.
+Hatalar fırlatılır; return yalnızca fonksiyonda çalışır.
+Fehler werden ausgelöst, und return geht nur in Funktionen.
+Los errores se lanzan, y return solo funciona en una función.
+错误要用 raise 抛出，return 只能在函数里用。
+Ошибки бросают, а return работает только в функции.
+
+Check then pay
+Controleer en betaal dan
+Denetle, sonra öde
+Erst prüfen, dann zahlen
+Comprueba y paga
+先检查再支付
+Проверь, потом плати
+
+Check before doing the work.
+Controleer voordat je het werk doet.
+İşi yapmadan önce denetle.
+Erst prüfen, dann arbeiten.
+Comprueba antes de hacer el trabajo.
+先检查，再干活。
+Проверяй до выполнения работы.
+
+"w" replaces the whole file.
+"w" vervangt het hele bestand.
+"w" tüm dosyanın yerine yazar.
+"w" ersetzt die ganze Datei.
+"w" sustituye todo el archivo.
+"w" 覆盖整个文件。
+"w" заменяет весь файл.
+
+"a" adds to the end.
+"a" voegt achteraan toe.
+"a" sona ekler.
+"a" hängt am Ende an.
+"a" añade al final.
+"a" 追加到末尾。
+"a" дописывает в конец.
+
+write adds no new line.
+write voegt geen nieuwe regel toe.
+write yeni satır eklemez.
+write fügt keine neue Zeile an.
+write no añade salto de línea.
+write 不会换行。
+write не переносит строку.
+
+w opens for writing.
+w opent om te schrijven.
+w yazmak için açar.
+w öffnet zum Schreiben.
+w abre para escribir.
+w 以写入方式打开。
+w открывает на запись.
+
+open gives you the file.
+open geeft je het bestand.
+open dosyayı verir.
+open liefert dir die Datei.
+open te da el archivo.
+open 返回文件对象。
+open даёт тебе файл.
+
+Write a number
+Schrijf een getal
+Sayı yaz
+Eine Zahl schreiben
+Escribe un número
+写入数字
+Запиши число
+
+write only takes text.
+write accepteert alleen tekst.
+write yalnızca metin alır.
+write nimmt nur Text.
+write solo admite texto.
+write 只接受文本。
+write принимает только текст.
+
+Two lines
+Twee regels
+İki satır
+Zwei Zeilen
+Dos líneas
+两行
+Две строки
+
+\n is what starts a new line.
+\n begint een nieuwe regel.
+Yeni satırı \n başlatır.
+\n beginnt eine neue Zeile.
+\n es lo que empieza una línea nueva.
+换行靠 \n。
+Новую строку начинает \n.
+
+Write a list
+Schrijf een lijst
+Liste yaz
+Eine Liste schreiben
+Escribe una lista
+写入列表
+Запиши список
+
+Open, loop, write, then read.
+Openen, lussen, schrijven, dan lezen.
+Aç, döngü kur, yaz, sonra oku.
+Öffnen, schleifen, schreiben, dann lesen.
+Abre, recorre, escribe y luego lee.
+打开、循环、写入，然后读取。
+Открой, пройди циклом, запиши, затем прочитай.
+
+strip removes the new line from each line.
+strip haalt de nieuwe regel van elke regel.
+strip her satırdaki yeni satır karakterini siler.
+strip entfernt den Umbruch von jeder Zeile.
+strip quita el salto de cada línea.
+strip 去掉每行的换行符。
+strip убирает перевод строки.
+
+readlines gives one item per line.
+readlines geeft één item per regel.
+readlines her satır için bir öğe verir.
+readlines liefert ein Element pro Zeile.
+readlines da un elemento por línea.
+readlines 每行给一个元素。
+readlines даёт по элементу на строку.
+
+int ignores the trailing new line.
+int negeert de nieuwe regel aan het eind.
+int sondaki yeni satırı yok sayar.
+int ignoriert den Zeilenumbruch am Ende.
+int ignora el salto de línea final.
+int 忽略末尾的换行。
+int игнорирует перевод строки в конце.
+
+read gives the whole file.
+read geeft het hele bestand.
+read tüm dosyayı verir.
+read liefert die ganze Datei.
+read da el archivo entero.
+read 返回整个文件。
+read даёт весь файл.
+
+That is the error for a missing file.
+Dat is de fout bij een ontbrekend bestand.
+Bu, olmayan dosyanın hatasıdır.
+Das ist der Fehler für eine fehlende Datei.
+Ese es el error de un archivo ausente.
+那是文件缺失时的错误。
+Это ошибка для отсутствующего файла.
+
+Read the words
+Lees de woorden
+Sözcükleri oku
+Die Wörter lesen
+Lee las palabras
+读取单词
+Прочитай слова
+
+Without () nothing is read.
+Zonder () wordt er niets gelezen.
+() olmadan hiçbir şey okunmaz.
+Ohne () wird nichts gelesen.
+Sin () no se lee nada.
+不加 () 什么都读不到。
+Без () ничего не читается.
+
+Double the number
+Verdubbel het getal
+Sayıyı ikiye katla
+Die Zahl verdoppeln
+Duplica el número
+把数字翻倍
+Удвой число
+
+The file gives text. Convert it.
+Het bestand geeft tekst. Zet die om.
+Dosya metin verir. Dönüştür.
+Die Datei liefert Text. Wandle ihn um.
+El archivo da texto. Conviértelo.
+文件给的是文本，要转换。
+Файл даёт текст. Преобразуй его.
+
+Count the words
+Tel de woorden
+Sözcükleri say
+Die Wörter zählen
+Cuenta las palabras
+统计单词数
+Посчитай слова
+
+Write before you read.
+Schrijf voordat je leest.
+Okumadan önce yaz.
+Erst schreiben, dann lesen.
+Escribe antes de leer.
+先写再读。
+Запиши до чтения.
+
+JSON uses double quotes and lowercase true.
+JSON gebruikt dubbele aanhalingstekens en true in kleine letters.
+JSON çift tırnak ve küçük harfle true kullanır.
+JSON nutzt doppelte Anführungszeichen und kleingeschriebenes true.
+JSON usa comillas dobles y true en minúscula.
+JSON 用双引号和小写的 true。
+JSON использует двойные кавычки и true в нижнем регистре.
+
+loads turns the text into a real list.
+loads maakt van de tekst een echte lijst.
+loads metni gerçek bir listeye çevirir.
+loads macht aus dem Text eine echte Liste.
+loads convierte el texto en una lista real.
+loads 把文本变成真正的列表。
+loads превращает текст в настоящий список.
+
+None becomes null and strings keep quotes.
+None wordt null en strings houden aanhalingstekens.
+None null olur, string'ler tırnaklı kalır.
+None wird null, Strings behalten Anführungszeichen.
+None pasa a null y las cadenas conservan las comillas.
+None 变成 null，字符串保留引号。
+None становится null, а строки остаются в кавычках.
+
+dumps makes text.
+dumps maakt tekst.
+dumps metin üretir.
+dumps erzeugt Text.
+dumps crea texto.
+dumps 生成文本。
+dumps создаёт текст.
+
+loads reads text.
+loads leest tekst.
+loads metni okur.
+loads liest Text.
+loads lee texto.
+loads 读取文本。
+loads читает текст.
+
+Import it
+Importeer het
+İçe aktar
+Importieren
+Impórtalo
+导入它
+Импортируй
+
+Module names are case sensitive.
+Modulenamen zijn hoofdlettergevoelig.
+Modül adlarında büyük/küçük harf önemlidir.
+Modulnamen unterscheiden Groß- und Kleinschreibung.
+Los nombres de módulo distinguen mayúsculas.
+模块名区分大小写。
+Имена модулей чувствительны к регистру.
+
+Save it
+Bewaar het
+Kaydet
+Speichern
+Guárdalo
+保存它
+Сохрани
+
+dump writes to a file; dumps only makes a string.
+dump schrijft naar een bestand; dumps maakt alleen een string.
+dump dosyaya yazar; dumps yalnızca string üretir.
+dump schreibt in eine Datei; dumps erzeugt nur einen String.
+dump escribe en un archivo; dumps solo crea una cadena.
+dump 写入文件；dumps 只生成字符串。
+dump пишет в файл, а dumps только создаёт строку.
+
+Make the text, then read it back.
+Maak de tekst en lees hem dan terug.
+Metni üret, sonra geri oku.
+Text erzeugen, dann wieder einlesen.
+Crea el texto y vuelve a leerlo.
+生成文本，再读回来。
+Создай текст, затем прочитай обратно.
+
+Both ends are included, so only 4 is possible.
+Beide einden tellen mee, dus alleen 4 kan.
+İki uç da dahil, yani yalnızca 4 mümkün.
+Beide Enden zählen, also ist nur 4 möglich.
+Ambos extremos cuentan, así que solo puede salir 4.
+两端都包含，所以只可能是 4。
+Оба конца входят, поэтому возможно только 4.
+
+choice picks one item from the list.
+choice kiest één item uit de lijst.
+choice listeden bir öğe seçer.
+choice wählt ein Element aus der Liste.
+choice elige un elemento de la lista.
+choice 从列表中挑一个。
+choice выбирает один элемент из списка.
+
+The same seed repeats the same numbers.
+Dezelfde seed herhaalt dezelfde getallen.
+Aynı tohum aynı sayıları tekrarlar.
+Derselbe Seed wiederholt dieselben Zahlen.
+La misma semilla repite los mismos números.
+相同的种子产生相同的数。
+Одинаковое зерно повторяет те же числа.
+
+import brings the module in.
+import haalt de module binnen.
+import modülü içeri getirir.
+import holt das Modul herein.
+import trae el módulo.
+import 引入模块。
+import подключает модуль.
+
+randint gives a whole number.
+randint geeft een geheel getal.
+randint tam sayı verir.
+randint liefert eine ganze Zahl.
+randint da un número entero.
+randint 返回整数。
+randint даёт целое число.
+
+The function lives inside the random module.
+De functie zit in de module random.
+Fonksiyon random modülünün içindedir.
+Die Funktion liegt im Modul random.
+La función está en el módulo random.
+这个函数在 random 模块里。
+Функция находится в модуле random.
+
+Shuffle
+Schudden
+Karıştır
+Mischen
+Barajar
+洗牌
+Перемешай
+
+shuffle changes the list and returns None.
+shuffle verandert de lijst en geeft None terug.
+shuffle listeyi değiştirir ve None döndürür.
+shuffle ändert die Liste und gibt None zurück.
+shuffle cambia la lista y devuelve None.
+shuffle 修改列表并返回 None。
+shuffle меняет список и возвращает None.
+
+Use the die
+Gebruik de dobbelsteen
+Zarı kullan
+Den Würfel nutzen
+Usa el dado
+使用骰子
+Используй кубик
+
+Import before use.
+Importeer vóór gebruik.
+Kullanmadan önce içe aktar.
+Vor der Nutzung importieren.
+Importa antes de usar.
+使用前先导入。
+Импортируй до использования.
+
+Dates print as year-month-day.
+Datums worden getoond als jaar-maand-dag.
+Tarihler yıl-ay-gün olarak yazdırılır.
+Daten erscheinen als Jahr-Monat-Tag.
+Las fechas se imprimen como año-mes-día.
+日期按年-月-日打印。
+Даты выводятся как год-месяц-день.
+
+Nine days lie between them.
+Er liggen negen dagen tussen.
+Aralarında dokuz gün var.
+Dazwischen liegen neun Tage.
+Hay nueve días entre ambas.
+两者相隔九天。
+Между ними девять дней.
+
+It rolls over into February.
+Het rolt door naar februari.
+Şubata taşar.
+Es springt in den Februar.
+Pasa a febrero.
+会顺延到二月。
+Дата переходит в февраль.
+
+Import the date type.
+Importeer het type date.
+date türünü içe aktar.
+Importiere den Typ date.
+Importa el tipo date.
+导入 date 类型。
+Импортируй тип date.
+
+month is a part of the date.
+month is een deel van de datum.
+month tarihin bir parçasıdır.
+month ist ein Teil des Datums.
+month es una parte de la fecha.
+month 是日期的一部分。
+month — это часть даты.
+
+The order is year, month, day.
+De volgorde is jaar, maand, dag.
+Sıra yıl, ay, gündür.
+Die Reihenfolge ist Jahr, Monat, Tag.
+El orden es año, mes, día.
+顺序是年、月、日。
+Порядок: год, месяц, день.
+
+Read a date
+Lees een datum
+Tarih oku
+Ein Datum lesen
+Lee una fecha
+读取日期
+Прочитай дату
+
+Text has no month until it becomes a date.
+Tekst heeft geen maand tot het een datum wordt.
+Metin tarihe dönüşene kadar ayı yoktur.
+Text hat keinen Monat, bis er ein Datum wird.
+El texto no tiene mes hasta convertirse en fecha.
+文本变成日期之前没有月份。
+У текста нет месяца, пока он не стал датой.
+
+Due date
+Vervaldatum
+Son tarih
+Fälligkeitsdatum
+Fecha límite
+到期日
+Срок
+
+Each line uses the one before.
+Elke gebruikt de vorige.
+Her biri öncekini kullanır.
+Jede Zeile nutzt die vorige.
+Cada una usa la anterior.
+每一行都用到上一行。
+Каждая использует предыдущую.
+
+a appears twice.
+a komt twee keer voor.
+a iki kez geçer.
+a kommt zweimal vor.
+a aparece dos veces.
+a 出现两次。
+a встречается дважды.
+
+ceil goes up, floor goes down.
+ceil gaat omhoog, floor omlaag.
+ceil yukarı, floor aşağı yuvarlar.
+ceil rundet auf, floor ab.
+ceil sube, floor baja.
+ceil 向上取整，floor 向下取整。
+ceil округляет вверх, floor — вниз.
+
+You get a list of (item, count) pairs.
+Je krijgt een lijst met (item, aantal)-paren.
+(öğe, sayı) çiftlerinden bir liste alırsın.
+Du bekommst eine Liste von (Element, Anzahl)-Paaren.
+Obtienes una lista de parejas (elemento, cuenta).
+得到 (元素, 次数) 对组成的列表。
+Получается список пар (элемент, количество).
+
+sqrt is the square root.
+sqrt is de vierkantswortel.
+sqrt kareköktür.
+sqrt ist die Quadratwurzel.
+sqrt es la raíz cuadrada.
+sqrt 是平方根。
+sqrt — квадратный корень.
+
+Counter counts things.
+Counter telt dingen.
+Counter sayar.
+Counter zählt Dinge.
+Counter cuenta cosas.
+Counter 用来计数。
+Counter считает элементы.
+
+Round down
+Naar beneden afronden
+Aşağı yuvarla
+Abrunden
+Redondea hacia abajo
+向下取整
+Округли вниз
+
+floor is inside math.
+floor zit in math.
+floor math içindedir.
+floor liegt in math.
+floor está en math.
+floor 在 math 模块里。
+floor находится в math.
+
+Most common
+Meest voorkomend
+En sık geçen
+Am häufigsten
+El más común
+最常见的
+Самое частое
+
+That gives the pair, not just the letter.
+Dat geeft het paar, niet alleen de letter.
+Bu yalnızca harfi değil, çifti verir.
+Das liefert das Paar, nicht nur den Buchstaben.
+Eso da la pareja, no solo la letra.
+那样得到的是一对值，而不只是字母。
+Так получится пара, а не только буква.
+
+Tally
+Telling
+Sayım
+Strichliste
+Recuento
+计数统计
+Подсчёт
+
+Import, then count.
+Importeer en tel dan.
+İçe aktar, sonra say.
+Importieren, dann zählen.
+Importa y luego cuenta.
+先导入，再计数。
+Импортируй, затем считай.
+
+zip pairs items by position.
+zip koppelt items op positie.
+zip öğeleri konuma göre eşler.
+zip paart Elemente nach Position.
+zip empareja por posición.
+zip 按位置配对。
+zip объединяет элементы по позиции.
+
+any needs one, all needs every one.
+any heeft er één nodig, all allemaal.
+any için biri yeter, all hepsini ister.
+any braucht eines, all jedes.
+any necesita uno, all todos.
+any 只需一个，all 需要全部。
+any хватает одного, all нужны все.
+
+Keys come from the first, values from the second.
+Sleutels komen uit de eerste, waarden uit de tweede.
+Anahtarlar birinciden, değerler ikinciden gelir.
+Schlüssel aus der ersten, Werte aus der zweiten.
+Las claves vienen de la primera y los valores de la segunda.
+键来自第一个，值来自第二个。
+Ключи берутся из первого, значения — из второго.
+
+zip walks two lists together.
+zip loopt twee lijsten samen door.
+zip iki listeyi birlikte gezer.
+zip geht zwei Listen gemeinsam durch.
+zip recorre dos listas a la vez.
+zip 同时遍历两个列表。
+zip идёт по двум спискам сразу.
+
+all of them are above 0.
+ze zijn allemaal boven 0.
+hepsi 0'dan büyük.
+alle sind größer als 0.
+todos son mayores que 0.
+它们全部大于 0。
+все они больше 0.
+
+Any digit
+Een cijfer
+Herhangi bir rakam
+Irgendeine Ziffer
+Algún dígito
+任一数字
+Есть ли цифра
+
+Only one needs to be a digit.
+Er hoeft er maar één een cijfer te zijn.
+Yalnızca birinin rakam olması yeter.
+Nur eines muss eine Ziffer sein.
+Basta con que uno sea un dígito.
+只要有一个是数字就行。
+Достаточно одной цифры.
+
+Pair up
+Maak paren
+Eşleştir
+Paare bilden
+Forma parejas
+配对
+Составь пары
+
+zip is what pairs them.
+zip is wat ze koppelt.
+Onları eşleyen zip'tir.
+zip bildet die Paare.
+zip es lo que los empareja.
+配对靠 zip。
+Пары составляет zip.
+
+Build a dictionary
+Bouw een dictionary
+Sözlük kur
+Ein Dictionary bauen
+Construye un diccionario
+生成字典
+Построй словарь
+
+Both lists must exist first.
+Beide lijsten moeten eerst bestaan.
+Önce iki liste de var olmalı.
+Beide Listen müssen zuerst existieren.
+Ambas listas deben existir antes.
+两个列表必须先存在。
+Оба списка должны существовать заранее.
+
+main uses the small function.
+main gebruikt de kleine functie.
+main küçük fonksiyonu kullanır.
+main nutzt die kleine Funktion.
+main usa la función pequeña.
+main 调用那个小函数。
+main использует маленькую функцию.
+
+Run directly, the name is __main__.
+Direct uitgevoerd is de naam __main__.
+Doğrudan çalıştırılınca ad __main__ olur.
+Direkt ausgeführt ist der Name __main__.
+Ejecutado directamente, el nombre es __main__.
+直接运行时名称是 __main__。
+При прямом запуске имя — __main__.
+
+Strip first, then lower.
+Eerst strippen, dan kleine letters.
+Önce strip, sonra küçük harf.
+Erst strip, dann Kleinbuchstaben.
+Primero recorta y luego pasa a minúsculas.
+先 strip，再转小写。
+Сначала обрежь, потом в нижний регистр.
+
+__name__ tells how the file is being run.
+__name__ zegt hoe het bestand wordt uitgevoerd.
+__name__ dosyanın nasıl çalıştırıldığını söyler.
+__name__ sagt, wie die Datei ausgeführt wird.
+__name__ indica cómo se ejecuta el archivo.
+__name__ 表明文件是怎样运行的。
+__name__ показывает, как запущен файл.
+
+Call the helper from main.
+Roep de helper aan vanuit main.
+Yardımcıyı main'den çağır.
+Rufe die Hilfsfunktion aus main auf.
+Llama al ayudante desde main.
+在 main 里调用辅助函数。
+Вызови помощника из main.
+
+Start it
+Start het
+Başlat
+Starten
+Arráncalo
+启动它
+Запусти
+
+main is only run when it has ().
+main loopt alleen als er () achter staat.
+main yalnızca () varsa çalışır.
+main läuft nur mit ().
+main solo se ejecuta si lleva ().
+只有带 () 时 main 才运行。
+main выполняется только с ().
+
+Parse it
+Parse het
+Ayrıştır
+Parsen
+Analízalo
+解析它
+Разбери
+
+The value must be returned.
+De waarde moet worden teruggegeven.
+Değer döndürülmeli.
+Der Wert muss zurückgegeben werden.
+El valor debe devolverse.
+必须返回这个值。
+Значение нужно вернуть.
+
+Put it together
+Zet het samen
+Bir araya getir
+Zusammensetzen
+Júntalo todo
+组装起来
+Собери вместе
+
+Helpers first, then main, then the call.
+Eerst helpers, dan main, dan de aanroep.
+Önce yardımcılar, sonra main, sonra çağrı.
+Erst Helfer, dann main, dann der Aufruf.
+Primero ayudantes, luego main y después la llamada.
+先辅助函数，再 main，最后调用。
+Сначала помощники, потом main, затем вызов.
+
+Each object keeps its own data.
+Elk object bewaart eigen data.
+Her nesne kendi verisini tutar.
+Jedes Objekt hält seine eigenen Daten.
+Cada objeto guarda sus propios datos.
+每个对象保存自己的数据。
+Каждый объект хранит свои данные.
+
+__init__ runs for every new object.
+__init__ loopt voor elk nieuw object.
+__init__ her yeni nesne için çalışır.
+__init__ läuft für jedes neue Objekt.
+__init__ se ejecuta con cada objeto nuevo.
+每个新对象都会运行 __init__。
+__init__ выполняется для каждого нового объекта.
+
+b takes its default.
+b neemt de standaardwaarde.
+b varsayılanı alır.
+b nimmt den Standardwert.
+b toma el valor por defecto.
+b 使用默认值。
+b берёт значение по умолчанию.
+
+class defines a new type.
+class definieert een nieuw type.
+class yeni bir tür tanımlar.
+class definiert einen neuen Typ.
+class define un tipo nuevo.
+class 定义新类型。
+class объявляет новый тип.
+
+__init__ sets the object up.
+__init__ zet het object klaar.
+__init__ nesneyi hazırlar.
+__init__ richtet das Objekt ein.
+__init__ prepara el objeto.
+__init__ 初始化对象。
+__init__ настраивает объект.
+
+Keep the name
+Bewaar de naam
+Adı sakla
+Den Namen behalten
+Guarda el nombre
+保存名字
+Сохрани имя
+
+Without self. it is thrown away.
+Zonder self. wordt het weggegooid.
+self. olmadan atılır.
+Ohne self. geht es verloren.
+Sin self. se descarta.
+没有 self. 就会被丢掉。
+Без self. значение теряется.
+
+Don't forget self
+Vergeet self niet
+self'i unutma
+self nicht vergessen
+No olvides self
+别忘了 self
+Не забудь self
+
+The first parameter is always self.
+De eerste parameter is altijd self.
+İlk parametre her zaman self'tir.
+Der erste Parameter ist immer self.
+El primer parámetro siempre es self.
+第一个参数永远是 self。
+Первый параметр всегда self.
+
+Build a car
+Bouw een auto
+Araba yap
+Ein Auto bauen
+Construye un coche
+造一辆车
+Построй машину
+
+Define the class before making an object.
+Definieer de klasse vóór je een object maakt.
+Nesne oluşturmadan önce sınıfı tanımla.
+Definiere die Klasse, bevor du ein Objekt erzeugst.
+Define la clase antes de crear un objeto.
+创建对象前先定义类。
+Объяви класс до создания объекта.
+
+Each call changes the same object.
+Elke aanroep verandert hetzelfde object.
+Her çağrı aynı nesneyi değiştirir.
+Jeder Aufruf ändert dasselbe Objekt.
+Cada llamada cambia el mismo objeto.
+每次调用都修改同一个对象。
+Каждый вызов меняет один и тот же объект.
+
+self is filled in for you.
+self wordt voor je ingevuld.
+self senin için doldurulur.
+self wird für dich ausgefüllt.
+self se rellena solo.
+self 会自动传入。
+self подставляется сам.
+
+After two adds there are two items.
+Na twee toevoegingen zijn er twee items.
+İki eklemeden sonra iki öğe olur.
+Nach zweimal Hinzufügen sind es zwei Elemente.
+Tras dos añadidos hay dos elementos.
+添加两次后有两个元素。
+После двух добавлений элементов два.
+
+Methods take self first.
+Methodes nemen self eerst.
+Yöntemler önce self alır.
+Methoden nehmen zuerst self.
+Los métodos reciben self primero.
+方法的第一个参数是 self。
+Методы первым принимают self.
+
+self. reaches the object's data.
+self. bereikt de data van het object.
+self. nesnenin verisine erişir.
+self. greift auf die Daten des Objekts zu.
+self. accede a los datos del objeto.
+self. 访问对象的数据。
+self. обращается к данным объекта.
+
+Call it
+Roep het aan
+Çağır
+Aufrufen
+Llámalo
+调用它
+Вызови
+
+The method needs () to run.
+De methode heeft () nodig om te lopen.
+Yöntemin çalışması için () gerekir.
+Die Methode braucht () zum Ausführen.
+El método necesita () para ejecutarse.
+方法要加 () 才会运行。
+Методу нужны (), чтобы выполниться.
+
+Show the number
+Toon het getal
+Sayıyı göster
+Die Zahl anzeigen
+Muestra el número
+显示数字
+Покажи число
+
+The value lives on self.
+De waarde staat op self.
+Değer self üzerindedir.
+Der Wert liegt auf self.
+El valor está en self.
+值保存在 self 上。
+Значение хранится в self.
+
+Pay in
+Storten
+Para yatır
+Einzahlen
+Ingresa
+存款
+Пополни
+
+Make the object, call, then read.
+Maak het object, roep aan, lees dan.
+Nesneyi yap, çağır, sonra oku.
+Objekt erzeugen, aufrufen, dann lesen.
+Crea el objeto, llama y luego lee.
+创建对象、调用，然后读取。
+Создай объект, вызови, затем прочитай.
+
+print uses __str__.
+print gebruikt __str__.
+print __str__ kullanır.
+print nutzt __str__.
+print usa __str__.
+print 使用 __str__。
+print использует __str__.
+
+len calls __len__.
+len roept __len__ aan.
+len __len__'i çağırır.
+len ruft __len__ auf.
+len llama a __len__.
+len 调用 __len__。
+len вызывает __len__.
+
+__eq__ compares the numbers.
+__eq__ vergelijkt de getallen.
+__eq__ sayıları karşılaştırır.
+__eq__ vergleicht die Zahlen.
+__eq__ compara los números.
+__eq__ 比较数字。
+__eq__ сравнивает числа.
+
+__str__ gives the printed text.
+__str__ geeft de getoonde tekst.
+__str__ yazdırılacak metni verir.
+__str__ liefert den ausgegebenen Text.
+__str__ da el texto que se imprime.
+__str__ 给出打印的文本。
+__str__ задаёт выводимый текст.
+
+__len__ makes len work.
+__len__ laat len werken.
+__len__ len'i çalıştırır.
+__len__ macht len möglich.
+__len__ hace que len funcione.
+__len__ 让 len 可用。
+__len__ позволяет работать len.
+
+Return the text
+Geef de tekst terug
+Metni döndür
+Den Text zurückgeben
+Devuelve el texto
+返回文本
+Верни текст
+
+__str__ must return the text.
+__str__ moet de tekst teruggeven.
+__str__ metni döndürmeli.
+__str__ muss den Text zurückgeben.
+__str__ debe devolver el texto.
+__str__ 必须返回文本。
+__str__ должен вернуть текст.
+
+Label it
+Geef het een etiket
+Etiketle
+Beschriften
+Ponle etiqueta
+贴标签
+Подпиши
+
+Join only text to text.
+Plak alleen tekst aan tekst.
+Metni yalnızca metne ekle.
+Nur Text an Text hängen.
+Une solo texto con texto.
+只能文本接文本。
+Соединяй только текст с текстом.
+
+Print a tag
+Toon een etiket
+Etiket yazdır
+Ein Etikett ausgeben
+Imprime una etiqueta
+打印标签
+Выведи метку
+
+Define, create, print.
+Definiëren, maken, tonen.
+Tanımla, oluştur, yazdır.
+Definieren, erzeugen, ausgeben.
+Define, crea e imprime.
+定义、创建、打印。
+Объяви, создай, выведи.
+
+The prices are added.
+De prijzen worden opgeteld.
+Fiyatlar toplanır.
+Die Preise werden addiert.
+Los precios se suman.
+价格被累加。
+Цены складываются.
+
+The comprehension collects each name.
+De comprehension verzamelt elke naam.
+Comprehension her adı toplar.
+Die Comprehension sammelt jeden Namen.
+La comprensión recoge cada nombre.
+推导式收集每个名字。
+Генератор собирает все имена.
+
+max compares by v.
+max vergelijkt op v.
+max v'ye göre karşılaştırır.
+max vergleicht nach v.
+max compara por v.
+max 按 v 比较。
+max сравнивает по v.
+
+A dot reads the attribute.
+Een punt leest het attribuut.
+Nokta özniteliği okur.
+Ein Punkt liest das Attribut.
+Un punto lee el atributo.
+点号读取属性。
+Точка читает атрибут.
+
+if filters the objects.
+if filtert de objecten.
+if nesneleri süzer.
+if filtert die Objekte.
+if filtra los objetos.
+if 过滤对象。
+if фильтрует объекты.
+
+First object
+Eerste object
+İlk nesne
+Erstes Objekt
+Primer objeto
+第一个对象
+Первый объект
+
+k is a list. Pick an item first.
+k is een lijst. Kies eerst een item.
+k bir listedir. Önce bir öğe seç.
+k ist eine Liste. Wähle erst ein Element.
+k es una lista. Elige antes un elemento.
+k 是列表，要先取一个元素。
+k — список. Сначала выбери элемент.
+
+Total them
+Tel ze op
+Topla
+Zusammenzählen
+Súmalos
+求和
+Сложи их
+
+Objects can't be added; add their numbers.
+Objecten kun je niet optellen; tel hun getallen op.
+Nesneler toplanamaz; sayılarını topla.
+Objekte lassen sich nicht addieren; addiere ihre Zahlen.
+Los objetos no se suman; suma sus números.
+对象不能相加，要加它们的数值。
+Объекты не складываются, складывай их числа.
+
+Newest pet
+Nieuwste huisdier
+En yeni evcil hayvan
+Neuestes Haustier
+La mascota más nueva
+最新的宠物
+Новый питомец
+
+Create the list before appending.
+Maak de lijst voordat je toevoegt.
+Eklemeden önce listeyi oluştur.
+Lege die Liste an, bevor du anhängst.
+Crea la lista antes de añadir.
+添加前先创建列表。
+Создай список до добавления.
+
+B inherits f from A.
+B erft f van A.
+B, f'yi A'dan devralır.
+B erbt f von A.
+B hereda f de A.
+B 从 A 继承 f。
+B наследует f от A.
+
+super() calls the parent's version.
+super() roept de versie van de ouder aan.
+super() üst sınıfın sürümünü çağırır.
+super() ruft die Version der Elternklasse auf.
+super() llama a la versión del padre.
+super() 调用父类版本。
+super() вызывает версию родителя.
+
+A B is an A, but not the other way round.
+Een B is een A, maar niet andersom.
+B bir A'dır ama tersi değil.
+Ein B ist ein A, aber nicht umgekehrt.
+Un B es un A, pero no al revés.
+B 是一种 A，反过来则不是。
+B — это A, но не наоборот.
+
+The parent goes in the brackets.
+De ouder staat tussen de haakjes.
+Üst sınıf parantez içine yazılır.
+Die Elternklasse steht in den Klammern.
+El padre va entre paréntesis.
+父类写在括号里。
+Родитель указывается в скобках.
+
+super() reaches the parent.
+super() bereikt de ouder.
+super() üst sınıfa ulaşır.
+super() erreicht die Elternklasse.
+super() accede al padre.
+super() 访问父类。
+super() обращается к родителю.
+
+Override it
+Overschrijf het
+Geçersiz kıl
+Überschreiben
+Sobrescríbelo
+覆盖它
+Переопредели
+
+Use the same name to replace a method.
+Gebruik dezelfde naam om een methode te vervangen.
+Yöntemi değiştirmek için aynı adı kullan.
+Zum Ersetzen einer Methode denselben Namen verwenden.
+Usa el mismo nombre para sustituir un método.
+用同名方法来替换。
+Чтобы заменить метод, используй то же имя.
+
+Inherit it
+Erf het
+Devral
+Erben
+Herédalo
+继承它
+Унаследуй
+
+Without (A), B has none of A's setup.
+Zonder (A) heeft B niets van de opzet van A.
+(A) olmadan B, A'nın kurulumundan hiçbir şey almaz.
+Ohne (A) hat B nichts von A.
+Sin (A), B no tiene nada de A.
+没有 (A)，B 得不到 A 的任何初始化。
+Без (A) у B нет ничего от A.
+
+Child class
+Kindklasse
+Alt sınıf
+Kindklasse
+Clase hija
+子类
+Дочерний класс
+
+The parent must be defined first.
+De ouder moet eerst gedefinieerd zijn.
+Üst sınıf önce tanımlanmalı.
+Die Elternklasse muss zuerst definiert sein.
+El padre debe definirse antes.
+父类必须先定义。
+Родитель должен быть объявлен раньше.
+
+The printed form names each field.
+De getoonde vorm noemt elk veld.
+Yazdırılan biçim her alanı gösterir.
+Die Ausgabeform nennt jedes Feld.
+La forma impresa nombra cada campo.
+打印结果会列出每个字段。
+При выводе называется каждое поле.
+
+Dataclasses compare their fields.
+Dataclasses vergelijken hun velden.
+Dataclass'lar alanlarını karşılaştırır.
+Dataclasses vergleichen ihre Felder.
+Las dataclasses comparan sus campos.
+数据类比较各字段。
+Дата-классы сравнивают поля.
+
+Each object has its own value.
+Elk object heeft zijn eigen waarde.
+Her nesnenin kendi değeri var.
+Jedes Objekt hat seinen eigenen Wert.
+Cada objeto tiene su propio valor.
+每个对象有自己的值。
+У каждого объекта своё значение.
+
+@dataclass writes __init__ for you.
+@dataclass schrijft __init__ voor je.
+@dataclass, __init__'i senin için yazar.
+@dataclass schreibt __init__ für dich.
+@dataclass escribe __init__ por ti.
+@dataclass 替你写好 __init__。
+@dataclass сам пишет __init__.
+
+Import the decorator first.
+Importeer eerst de decorator.
+Önce dekoratörü içe aktar.
+Zuerst den Dekorator importieren.
+Importa antes el decorador.
+先导入装饰器。
+Сначала импортируй декоратор.
+
+Add the type
+Voeg het type toe
+Türü ekle
+Den Typ ergänzen
+Añade el tipo
+加上类型
+Добавь тип
+
+A field needs a type, or it can't be passed in.
+Een veld heeft een type nodig, anders kun je het niet meegeven.
+Alanın türü olmalı, yoksa verilemez.
+Ein Feld braucht einen Typ, sonst kann man es nicht übergeben.
+Un campo necesita tipo o no se puede pasar.
+字段需要类型，否则无法传入。
+Полю нужен тип, иначе его не передать.
+
+Decorate it
+Versier het
+Dekoratör ekle
+Dekorieren
+Decóralo
+加上装饰器
+Добавь декоратор
+
+Without the decorator there is no __init__ taking w.
+Zonder de decorator is er geen __init__ die w aanneemt.
+Dekoratör olmadan w alan bir __init__ yoktur.
+Ohne den Dekorator gibt es kein __init__ mit w.
+Sin el decorador no hay un __init__ que reciba w.
+没有装饰器，就没有接收 w 的 __init__。
+Без декоратора нет __init__, принимающего w.
+
+Make a box
+Maak een doos
+Kutu yap
+Eine Kiste bauen
+Crea una caja
+做一个盒子
+Сделай коробку
+
+Import, decorate, define, use.
+Importeren, versieren, definiëren, gebruiken.
+İçe aktar, dekore et, tanımla, kullan.
+Importieren, dekorieren, definieren, nutzen.
+Importa, decora, define y usa.
+导入、装饰、定义、使用。
+Импортируй, декорируй, объяви, используй.
+
+It is worked out when you read it.
+Het wordt berekend als je het leest.
+Okuduğunda hesaplanır.
+Es wird beim Lesen berechnet.
+Se calcula al leerlo.
+读取时才计算。
+Оно вычисляется при чтении.
+
+No brackets are needed.
+Er zijn geen haakjes nodig.
+Parantez gerekmez.
+Keine Klammern nötig.
+No hacen falta paréntesis.
+不需要括号。
+Скобки не нужны.
+
+3 is not over 100.
+3 is niet boven 100.
+3, 100'den büyük değil.
+3 ist nicht größer als 100.
+3 no es mayor que 100.
+3 不大于 100。
+3 не больше 100.
+
+property reads like a value.
+property leest als een waarde.
+property değer gibi okunur.
+property liest sich wie ein Wert.
+property se lee como un valor.
+property 像值一样读取。
+property читается как значение.
+
+Read it without brackets.
+Lees het zonder haakjes.
+Parantezsiz oku.
+Ohne Klammern lesen.
+Léelo sin paréntesis.
+读取时不加括号。
+Читай без скобок.
+
+Just read it
+Gewoon lezen
+Yalnızca oku
+Einfach lesen
+Solo léelo
+直接读取
+Просто прочитай
+
+A property is not called.
+Een property roep je niet aan.
+Property çağrılmaz.
+Eine Property ruft man nicht auf.
+Una propiedad no se llama.
+属性不需要调用。
+Свойство не вызывают.
+
+Half of it
+De helft ervan
+Yarısı
+Die Hälfte davon
+La mitad
+它的一半
+Половина
+
+The value is on self.
+De waarde staat op self.
+Değer self'in üzerindedir.
+Der Wert steckt in self.
+El valor está guardado en self.
+值在 self 上。
+Значение лежит в self.
+
+Perimeter
+Omtrek
+Çevre
+Umfang
+Perímetro
+周长
+Периметр
+
+The decorator sits right above the method.
+De decorator staat direct boven de methode.
+Dekoratör yöntemin hemen üstünde durur.
+Der Dekorator steht direkt über der Methode.
+El decorador va justo encima del método.
+装饰器紧挨在方法上方。
+Декоратор стоит прямо над методом.
+
+Each yield hands out one value.
+Elke yield geeft één waarde.
+Her yield bir değer verir.
+Jedes yield gibt einen Wert heraus.
+Cada yield entrega un valor.
+每个 yield 交出一个值。
+Каждый yield выдаёт одно значение.
+
+It runs only up to the first yield.
+Het loopt alleen tot de eerste yield.
+Yalnızca ilk yield'e kadar çalışır.
+Es läuft nur bis zum ersten yield.
+Solo se ejecuta hasta el primer yield.
+只运行到第一个 yield。
+Выполнение идёт только до первого yield.
+
+list collects every yielded value.
+list verzamelt elke opgeleverde waarde.
+list üretilen her değeri toplar.
+list sammelt alle gelieferten Werte.
+list recoge todos los valores producidos.
+list 收集所有产出的值。
+list собирает все выданные значения.
+
+yield makes a generator.
+yield maakt een generator.
+yield üreteç oluşturur.
+yield macht einen Generator.
+yield crea un generador.
+yield 创建生成器。
+yield создаёт генератор.
+
+next takes one value.
+next neemt één waarde.
+next bir değer alır.
+next holt einen Wert.
+next toma un valor.
+next 取一个值。
+next берёт одно значение.
+
+Two values
+Twee waarden
+İki değer
+Zwei Werte
+Dos valores
+两个值
+Два значения
+
+return ends at once, so there is nothing to add up.
+return stopt meteen, dus er valt niets op te tellen.
+return hemen bitirir, toplanacak bir şey kalmaz.
+return endet sofort, es gibt nichts zu addieren.
+return termina al instante, así que no hay nada que sumar.
+return 立即结束，所以没有可相加的值。
+return сразу завершает, складывать нечего.
+
+Hand them out
+Deel ze uit
+Teker teker ver
+Werte herausgeben
+Repártelos
+逐个交出
+Раздай значения
+
+Printing doesn't hand the value out.
+Printen geeft de waarde niet af.
+Yazdırmak değeri dışarı vermez.
+Ausgeben liefert den Wert nicht heraus.
+Imprimir no entrega el valor.
+打印并不会交出值。
+Печать не выдаёт значение.
+
+Join letters
+Plak letters
+Harfleri birleştir
+Buchstaben verbinden
+Une letras
+连接字母
+Соедини буквы
+
+Define the generator, then use it.
+Definieer de generator en gebruik hem dan.
+Üreteci tanımla, sonra kullan.
+Den Generator definieren, dann nutzen.
+Define el generador y úsalo.
+先定义生成器，再使用。
+Объяви генератор, затем используй.
+
+A true assert does nothing.
+Een ware assert doet niets.
+Doğru bir assert hiçbir şey yapmaz.
+Ein wahres assert tut nichts.
+Un assert verdadero no hace nada.
+成立的 assert 什么也不做。
+Верный assert ничего не делает.
+
+The message is shown.
+De melding wordt getoond.
+Mesaj gösterilir.
+Die Meldung wird angezeigt.
+Se muestra el mensaje.
+会显示该消息。
+Показывается сообщение.
+
+Adding strings joins them.
+Strings optellen plakt ze samen.
+String'leri toplamak birleştirir.
+Strings addieren verkettet sie.
+Sumar cadenas las une.
+字符串相加就是拼接。
+Сложение строк их склеивает.
+
+assert checks something is true.
+assert controleert dat iets waar is.
+assert bir şeyin doğru olduğunu denetler.
+assert prüft, dass etwas wahr ist.
+assert comprueba que algo es cierto.
+assert 检查某个条件是否成立。
+assert проверяет, что условие истинно.
+
+== compares.
+== vergelijkt.
+== karşılaştırır.
+== vergleicht.
+== compara.
+== 用于比较。
+== сравнивает.
+
+Pass the test
+Laat de test slagen
+Testi geçir
+Den Test bestehen
+Pasa la prueba
+让测试通过
+Пройди тест
+
+The test catches that nothing was added.
+De test merkt dat er niets is toegevoegd.
+Test hiçbir şeyin eklenmediğini yakalar.
+Der Test bemerkt, dass nichts hinzugefügt wurde.
+La prueba detecta que no se añadió nada.
+测试发现什么都没添加。
+Тест замечает, что ничего не добавилось.
+
+Fix the test
+Repareer de test
+Testi düzelt
+Den Test reparieren
+Arregla la prueba
+修正测试
+Исправь тест
+
+The test itself expected the wrong thing.
+De test zelf verwachtte het verkeerde.
+Testin kendisi yanlış şey bekliyordu.
+Der Test selbst hat das Falsche erwartet.
+La propia prueba esperaba algo erróneo.
+是测试本身的预期错了。
+Сам тест ожидал не то.
+
+Check then add
+Controleer en voeg toe
+Denetle, sonra ekle
+Prüfen, dann addieren
+Comprueba y suma
+检查后添加
+Проверь и добавь
+
+Change, check, then use.
+Wijzig, controleer, gebruik dan.
+Değiştir, denetle, sonra kullan.
+Ändern, prüfen, dann nutzen.
+Cambia, comprueba y usa.
+先修改、检查，再使用。
+Измени, проверь, затем используй.
+
+Every value is read as text.
+Elke waarde wordt als tekst gelezen.
+Her değer metin olarak okunur.
+Jeder Wert wird als Text gelesen.
+Cada valor se lee como texto.
+每个值都按文本读取。
+Каждое значение читается как текст.
+
+The first line gives the keys.
+De eerste regel geeft de sleutels.
+İlk satır anahtarları verir.
+Die erste Zeile liefert die Schlüssel.
+La primera línea da las claves.
+第一行提供键名。
+Первая строка задаёт ключи.
+
+Convert each value, then add.
+Zet elke waarde om en tel dan op.
+Her değeri dönüştür, sonra topla.
+Jeden Wert umwandeln, dann addieren.
+Convierte cada valor y luego suma.
+先转换每个值，再相加。
+Преобразуй каждое значение, затем сложи.
+
+reader gives each row as a list.
+reader geeft elke rij als lijst.
+reader her satırı liste olarak verir.
+reader liefert jede Zeile als Liste.
+reader da cada fila como lista.
+reader 把每行作为列表返回。
+reader выдаёт каждую строку списком.
+
+DictReader uses the header as keys.
+DictReader gebruikt de kop als sleutels.
+DictReader başlığı anahtar yapar.
+DictReader nutzt die Kopfzeile als Schlüssel.
+DictReader usa la cabecera como claves.
+DictReader 用表头作键。
+DictReader берёт ключи из заголовка.
+
+The value is text, so it was repeated.
+De waarde is tekst, dus die werd herhaald.
+Değer metin olduğu için tekrarlandı.
+Der Wert ist Text, deshalb wurde er wiederholt.
+El valor es texto, así que se repitió.
+值是文本，所以被重复了。
+Значение — текст, поэтому оно повторилось.
+
+Second column
+Tweede kolom
+İkinci sütun
+Zweite Spalte
+Segunda columna
+第二列
+Второй столбец
+
+A plain reader gives lists: use a position.
+Een gewone reader geeft lijsten: gebruik een positie.
+Düz reader liste verir: konum kullan.
+Ein einfacher reader liefert Listen: nutze eine Position.
+Un reader simple da listas: usa una posición.
+普通 reader 返回列表：要用位置索引。
+Обычный reader даёт списки: бери по позиции.
+
+Read a table
+Lees een tabel
+Tablo oku
+Eine Tabelle lesen
+Lee una tabla
+读取表格
+Прочитай таблицу
+
+It should print:
+Het moet dit tonen:
+Şunu yazdırmalı:
+Es soll ausgeben:
+Debe imprimir:
+应打印：
+Должно вывести:
