@@ -1,0 +1,931 @@
+
+# TropNotes
+Write it down,
+Schrijf het op,
+Yaz,
+Schreib es auf,
+Anótalo,
+写下来，
+Запиши,
+
+find it later.
+vind het later terug.
+sonra bul.
+finde es später.
+encuéntralo luego.
+随时找回。
+найдёшь потом.
+
+Fast notes that save as you type. Use Markdown for headings, lists and checkboxes, pin what matters and search everything.
+Snelle notities die vanzelf bewaren. Gebruik Markdown voor koppen, lijsten en vinkjes, zet belangrijks vast en doorzoek alles.
+Yazdıkça kaydedilen hızlı notlar. Başlık, liste ve onay kutusu için Markdown kullan, önemlileri sabitle, her şeyde ara.
+Schnelle Notizen, die beim Tippen speichern. Nutze Markdown für Überschriften, Listen und Häkchen, hefte Wichtiges an und durchsuche alles.
+Notas rápidas que se guardan al escribir. Usa Markdown para títulos, listas y casillas, fija lo importante y busca en todo.
+边打边存的快速笔记。用 Markdown 写标题、列表和复选框，置顶重点，全文搜索。
+Быстрые заметки с автосохранением. Markdown для заголовков, списков и галочек, закрепляй важное и ищи по всему.
+
+Search notes…
+Zoek in notities…
+Notlarda ara…
+Notizen durchsuchen…
+Buscar notas…
+搜索笔记…
+Поиск по заметкам…
+
+Search notes
+Zoek in notities
+Notlarda ara
+Notizen durchsuchen
+Buscar notas
+搜索笔记
+Поиск по заметкам
+
+Open today's daily note
+Open de dagnotitie van vandaag
+Bugünün günlük notunu aç
+Heutige Tagesnotiz öffnen
+Abrir la nota diaria de hoy
+打开今日笔记
+Открыть заметку дня
+
+New note (Alt+N)
+Nieuwe notitie (Alt+N)
+Yeni not (Alt+N)
+Neue Notiz (Alt+N)
+Nota nueva (Alt+N)
+新建笔记 (Alt+N)
+Новая заметка (Alt+N)
+
+New note
+Nieuwe notitie
+Yeni not
+Neue Notiz
+Nota nueva
+新建笔记
+Новая заметка
+
+New note from a template
+Nieuwe notitie uit sjabloon
+Şablondan yeni not
+Neue Notiz aus Vorlage
+Nota nueva desde plantilla
+用模板新建笔记
+Новая заметка по шаблону
+
+From a template…
+Uit een sjabloon…
+Şablondan…
+Aus Vorlage…
+Desde plantilla…
+从模板…
+Из шаблона…
+
+Daily note
+Dagnotitie
+Günlük not
+Tagesnotiz
+Nota diaria
+每日笔记
+Заметка дня
+
+Meeting notes
+Vergadernotities
+Toplantı notları
+Besprechungsnotizen
+Notas de reunión
+会议记录
+Заметки встречи
+
+To-do list
+Takenlijst
+Yapılacaklar listesi
+Aufgabenliste
+Lista de tareas
+待办清单
+Список дел
+
+Idea
+Idee
+Fikir
+Idee
+Idea
+想法
+Идея
+
+Book notes
+Boeknotities
+Kitap notları
+Buchnotizen
+Notas de libro
+读书笔记
+Заметки о книге
+
+Sort notes
+Notities sorteren
+Notları sırala
+Notizen sortieren
+Ordenar notas
+排序笔记
+Сортировка
+
+Recent
+Recent
+Son kullanılan
+Zuletzt
+Recientes
+最近
+Недавние
+
+Newest
+Nieuwste
+En yeni
+Neueste
+Más nuevas
+最新
+Новые
+
+Backup all
+Alles back-uppen
+Tümünü yedekle
+Alles sichern
+Copiar todo
+全部备份
+Сохранить всё
+
+Import
+Importeren
+İçe aktar
+Importieren
+Importar
+导入
+Импорт
+
+← Notes
+← Notities
+← Notlar
+← Notizen
+← Notas
+← 笔记
+← Заметки
+
+Write
+Schrijven
+Yaz
+Schreiben
+Escribir
+编辑
+Писать
+
+Both
+Beide
+İkisi
+Beides
+Ambos
+双栏
+Оба
+
+Read
+Lezen
+Oku
+Lesen
+Leer
+阅读
+Читать
+
+Pin note
+Notitie vastzetten
+Notu sabitle
+Notiz anheften
+Fijar nota
+置顶笔记
+Закрепить заметку
+
+Pin to top
+Bovenaan vastzetten
+Üste sabitle
+Oben anheften
+Fijar arriba
+置顶
+Закрепить вверху
+
+Copy note
+Notitie kopiëren
+Notu kopyala
+Notiz kopieren
+Copiar nota
+复制笔记
+Копировать заметку
+
+Copy
+Kopiëren
+Kopyala
+Kopieren
+Copiar
+复制
+Копировать
+
+Send this note to another tool
+Stuur deze notitie naar een andere tool
+Bu notu başka araca gönder
+Notiz an anderes Tool senden
+Enviar nota a otra herramienta
+把笔记发到其他工具
+Отправить заметку в другой инструмент
+
+↗ Send to…
+↗ Sturen naar…
+↗ Gönder…
+↗ Senden an…
+↗ Enviar a…
+↗ 发送到…
+↗ Отправить в…
+
+Download as Markdown
+Downloaden als Markdown
+Markdown olarak indir
+Als Markdown herunterladen
+Descargar como Markdown
+下载为 Markdown
+Скачать как Markdown
+
+Download .md
+.md downloaden
+.md indir
+.md laden
+Descargar .md
+下载 .md
+Скачать .md
+
+Tidy this note with your Claude
+Laat je Claude de notitie opruimen
+Notu Claude'una düzenlettir
+Notiz mit deinem Claude aufräumen
+Ordenar la nota con tu Claude
+用你的 Claude 整理笔记
+Причесать заметку с Claude
+
+✦ Tidy
+✦ Opruimen
+✦ Düzenle
+✦ Aufräumen
+✦ Ordenar
+✦ 整理
+✦ Причесать
+
+Delete note
+Notitie verwijderen
+Notu sil
+Notiz löschen
+Eliminar nota
+删除笔记
+Удалить заметку
+
+Note text (Markdown)
+Notitietekst (Markdown)
+Not metni (Markdown)
+Notiztext (Markdown)
+Texto de la nota (Markdown)
+笔记内容 (Markdown)
+Текст заметки (Markdown)
+
+No note contains “{x}”.
+Geen notitie bevat “{x}”.
+“{x}” içeren not yok.
+Keine Notiz enthält „{x}“.
+Ninguna nota contiene “{x}”.
+没有包含“{x}”的笔记。
+Нет заметок с «{x}».
+
+Nothing to show yet.
+Nog niets te zien.
+Henüz gösterilecek bir şey yok.
+Noch nichts zu sehen.
+Aún no hay nada.
+暂无内容。
+Пока нечего показать.
+
+Made a note
+Notitie gemaakt
+Not oluşturuldu
+Notiz erstellt
+Nota creada
+新建了笔记
+Создана заметка
+
+Saved
+Opgeslagen
+Kaydedildi
+Gespeichert
+Guardado
+已保存
+Сохранено
+
+Copied
+Gekopieerd
+Kopyalandı
+Kopiert
+Copiado
+已复制
+Скопировано
+
+Couldn't copy here
+Kopiëren lukt hier niet
+Burada kopyalanamadı
+Kopieren geht hier nicht
+No se pudo copiar
+此处无法复制
+Не удалось скопировать
+
+Note deleted
+Notitie verwijderd
+Not silindi
+Notiz gelöscht
+Nota eliminada
+笔记已删除
+Заметка удалена
+
+Delete “{x1}”?
+“{x1}” verwijderen?
+“{x1}” silinsin mi?
+„{x1}“ löschen?
+¿Eliminar “{x1}”?
+删除“{x1}”？
+Удалить «{x1}»?
+
+{x} isn't a TropNotes backup
+{x} is geen TropNotes-back-up
+{x} bir TropNotes yedeği değil
+{x} ist kein TropNotes-Backup
+{x} no es una copia de TropNotes
+{x} 不是 TropNotes 备份
+{x} — не копия TropNotes
+
+Write something first
+Schrijf eerst iets
+Önce bir şeyler yaz
+Schreib erst etwas
+Escribe algo primero
+请先写点内容
+Сначала напиши что-нибудь
+
+{n} notes
+{n} notitie|{n} notities
+{n} not
+{n} Notiz|{n} Notizen
+{n} nota|{n} notas
+{n} 条笔记
+{n} заметка|{n} заметки|{n} заметок
+
+{n} note
+{n} notitie
+{n} not
+{n} Notiz
+{n} nota
+{n} 条笔记
+{n} заметка
+
+Imported {n} notes
+{n} notitie geïmporteerd|{n} notities geïmporteerd
+{n} not içe aktarıldı
+{n} Notiz importiert|{n} Notizen importiert
+{n} nota importada|{n} notas importadas
+已导入 {n} 条笔记
+Импортирована {n} заметка|Импортировано {n} заметки|Импортировано {n} заметок
+
+{n} words
+{n} woord|{n} woorden
+{n} kelime
+{n} Wort|{n} Wörter
+{n} palabra|{n} palabras
+{n} 词
+{n} слово|{n} слова|{n} слов
+
+{n} word
+{n} woord
+{n} kelime
+{n} Wort
+{n} palabra
+{n} 词
+{n} слово
+
+{n} min read
+{n} min lezen
+{n} dk okuma
+{n} Min. Lesezeit
+{n} min de lectura
+阅读约 {n} 分钟
+{n} мин чтения
+
+{n}/{n1} done
+{n}/{n1} klaar
+{n}/{n1} tamam
+{n}/{n1} erledigt
+{n}/{n1} hechas
+完成 {n}/{n1}
+{n}/{n1} готово
+
+saved {x}
+bewaard {x}
+kaydedildi {x}
+gespeichert {x}
+guardado {x}
+保存于 {x}
+сохранено {x}
+
+# TropShop
+Shopping lists
+Boodschappenlijsten
+Alışveriş listeleri
+Einkaufslisten,
+Listas de la compra
+购物清单
+Списки покупок,
+
+that sort themselves.
+die zichzelf sorteren.
+kendiliğinden sıralanır.
+die sich selbst sortieren.
+que se ordenan solas.
+自动分类排序。
+которые сортируются сами.
+
+Type what you need and TropShop puts it in the right aisle, in the order of your shop. Tick things off as you go. Your usual items are one tap away.
+Typ wat je nodig hebt en TropShop zet het in het juiste gangpad, in de volgorde van jouw winkel. Vink af tijdens het winkelen. Je vaste spullen zijn één tik weg.
+İhtiyacını yaz, TropShop onu dükkânının sırasına göre doğru reyona koysun. Aldıkça işaretle. Sık aldıkların bir dokunuş uzakta.
+Tipp ein, was du brauchst, und TropShop sortiert es in den richtigen Gang. Hak beim Einkaufen ab. Deine Standardartikel sind einen Tipp entfernt.
+Escribe lo que necesitas y TropShop lo pone en su pasillo, en el orden de tu tienda. Marca según compras. Lo habitual, a un toque.
+输入要买的东西，TropShop 按你常去商店的货架顺序排好。边买边勾，常买物品一点即加。
+Напиши, что нужно, и TropShop разложит по отделам в порядке твоего магазина. Отмечай по пути. Частые покупки — в одно касание.
+
+🛒 Shopping mode
+🛒 Winkelmodus
+🛒 Alışveriş modu
+🛒 Einkaufsmodus
+🛒 Modo compra
+🛒 购物模式
+🛒 Режим покупок
+
+Add: 2 milk, bananas, 500g mince, cheese €3.49…
+Bijv.: 2 milk, bananas, 500g mince, cheese €3.49…
+Örn.: 2 milk, bananas, 500g mince, cheese €3.49…
+Z. B.: 2 milk, bananas, 500g mince, cheese €3.49…
+Ej.: 2 milk, bananas, 500g mince, cheese €3.49…
+例如：2 milk, bananas, 500g mince, cheese €3.49…
+Напр.: 2 milk, bananas, 500g mince, cheese €3.49…
+
+Add an item
+Voeg iets toe
+Ürün ekle
+Artikel hinzufügen
+Añadir artículo
+添加物品
+Добавить товар
+
+Add
+Toevoegen
+Ekle
+Hinzufügen
+Añadir
+添加
+Добавить
+
+Your list is empty
+Je lijst is leeg
+Listen boş
+Deine Liste ist leer
+Tu lista está vacía
+清单是空的
+Список пуст
+
+Add things above. You can paste a whole list too, one item per line.
+Voeg hierboven iets toe. Je kunt ook een hele lijst plakken, één per regel.
+Yukarıdan ekle. Her satıra bir ürün olacak şekilde liste de yapıştırabilirsin.
+Oben hinzufügen. Du kannst auch eine ganze Liste einfügen, ein Artikel pro Zeile.
+Añade arriba. También puedes pegar una lista, un artículo por línea.
+在上方添加。也可以粘贴整个清单，每行一项。
+Добавь выше. Можно вставить целый список, по товару в строке.
+
+Copy as text
+Kopiëren als tekst
+Metin olarak kopyala
+Als Text kopieren
+Copiar como texto
+复制为文本
+Копировать текстом
+
+✦ Dinner ideas from Claude
+✦ Kookideeën van Claude
+✦ Claude'dan yemek fikirleri
+✦ Essensideen von Claude
+✦ Ideas de cena de Claude
+✦ 让 Claude 出晚餐点子
+✦ Идеи ужина от Claude
+
+🔗 Share link
+🔗 Deellink
+🔗 Paylaşım bağlantısı
+🔗 Link teilen
+🔗 Compartir enlace
+🔗 分享链接
+🔗 Ссылка
+
+Clear ticked items
+Afgevinkte wissen
+İşaretlileri temizle
+Abgehakte entfernen
+Quitar marcados
+清除已勾选
+Убрать отмеченные
+
+Empty list
+Lijst leegmaken
+Listeyi boşalt
+Liste leeren
+Vaciar lista
+清空清单
+Очистить список
+
+Aisle order of your shop
+Gangvolgorde van je winkel
+Dükkânının reyon sırası
+Gangreihenfolge deines Ladens
+Orden de pasillos de tu tienda
+商店货架顺序
+Порядок отделов в магазине
+
+Put the aisles in the order you walk through your supermarket.
+Zet de gangpaden in de volgorde waarin je door de winkel loopt.
+Reyonları markette yürüdüğün sıraya koy.
+Ordne die Gänge so, wie du durch den Markt gehst.
+Pon los pasillos en el orden en que recorres el súper.
+按你逛超市的顺序排列货架。
+Расставь отделы в порядке обхода магазина.
+
+＋ List
+＋ Lijst
+＋ Liste
+＋ Liste
+＋ Lista
+＋ 清单
+＋ Список
+
+Fruit & veg
+Groente & fruit
+Meyve ve sebze
+Obst & Gemüse
+Fruta y verdura
+果蔬
+Овощи и фрукты
+
+Bread & bakery
+Brood & bakkerij
+Ekmek ve fırın
+Brot & Backwaren
+Pan y bollería
+面包烘焙
+Хлеб и выпечка
+
+Dairy & eggs
+Zuivel & eieren
+Süt ürünleri ve yumurta
+Milchprodukte & Eier
+Lácteos y huevos
+乳品蛋类
+Молочное и яйца
+
+Meat & fish
+Vlees & vis
+Et ve balık
+Fleisch & Fisch
+Carne y pescado
+肉类水产
+Мясо и рыба
+
+Vegetarian
+Vegetarisch
+Vejetaryen
+Vegetarisch
+Vegetariano
+素食
+Вегетарианское
+
+Pasta, rice & tins
+Pasta, rijst & blikken
+Makarna, pirinç ve konserve
+Nudeln, Reis & Dosen
+Pasta, arroz y latas
+面米罐头
+Макароны, крупы, консервы
+
+Spices & world food
+Kruiden & wereldkeuken
+Baharat ve dünya mutfağı
+Gewürze & Internationales
+Especias y comida del mundo
+调料与各国食品
+Специи и кухни мира
+
+Breakfast & spreads
+Ontbijt & beleg
+Kahvaltılık
+Frühstück & Aufstriche
+Desayuno y untables
+早餐与抹酱
+Завтрак и намазки
+
+Snacks & sweets
+Snacks & snoep
+Atıştırmalık ve tatlı
+Snacks & Süßes
+Picoteo y dulces
+零食甜品
+Снеки и сладости
+
+Drinks
+Dranken
+İçecekler
+Getränke
+Bebidas
+饮品
+Напитки
+
+Frozen
+Diepvries
+Donmuş gıda
+Tiefkühl
+Congelados
+冷冻
+Заморозка
+
+Personal care
+Verzorging
+Kişisel bakım
+Körperpflege
+Cuidado personal
+个人护理
+Уход
+
+Household
+Huishouden
+Ev ürünleri
+Haushalt
+Hogar
+家居日用
+Для дома
+
+Baby
+Baby
+Bebek
+Baby
+Bebé
+母婴
+Детское
+
+Pets
+Huisdieren
+Evcil hayvan
+Haustiere
+Mascotas
+宠物
+Питомцы
+
+Used recently
+Recent gebruikt
+Son kullanılan
+Zuletzt benutzt
+Usado hace poco
+最近使用
+Недавнее
+
+recent
+recent
+yeni
+zuletzt
+reciente
+最近
+недавно
+
+Up
+Omhoog
+Yukarı
+Nach oben
+Subir
+上移
+Выше
+
+Down
+Omlaag
+Aşağı
+Nach unten
+Bajar
+下移
+Ниже
+
+Aisle
+Gangpad
+Reyon
+Gang
+Pasillo
+分区
+Отдел
+
+Remove
+Verwijderen
+Kaldır
+Entfernen
+Quitar
+移除
+Убрать
+
+Remove {x}
+{x} verwijderen
+{x} kaldır
+{x} entfernen
+Quitar {x}
+移除 {x}
+Убрать {x}
+
+Tick {x}
+{x} afvinken
+{x} işaretle
+{x} abhaken
+Marcar {x}
+勾选 {x}
+Отметить {x}
+
+Untick {x}
+{x} uitvinken
+{x} işaretini kaldır
+{x} Haken entfernen
+Desmarcar {x}
+取消勾选 {x}
+Снять отметку {x}
+
+Usual:
+Vaak:
+Sık alınan:
+Üblich:
+Habitual:
+常买：
+Обычное:
+
+🛒 In the cart
+🛒 In het mandje
+🛒 Sepette
+🛒 Im Wagen
+🛒 En el carro
+🛒 已入车
+🛒 В корзине
+
+💶 Estimated total
+💶 Geschat totaal
+💶 Tahmini toplam
+💶 Geschätzte Summe
+💶 Total estimado
+💶 预计总价
+💶 Примерный итог
+
+Still to buy
+Nog te kopen
+Daha alınacak
+Noch zu kaufen
+Por comprar
+还需购买
+Осталось купить
+
+Added your list
+Lijst toegevoegd
+Liste eklendi
+Liste hinzugefügt
+Lista añadida
+已添加清单
+Список добавлен
+
+Finished a list
+Lijst afgerond
+Liste tamamlandı
+Liste erledigt
+Lista terminada
+完成了一张清单
+Список закончен
+
+Name of the new list:
+Naam van de nieuwe lijst:
+Yeni listenin adı:
+Name der neuen Liste:
+Nombre de la lista nueva:
+新清单名称：
+Название нового списка:
+
+Weekend
+Weekend
+Hafta sonu
+Wochenende
+Fin de semana
+周末
+Выходные
+
+Delete the list “{x1}”?
+Lijst “{x1}” verwijderen?
+“{x1}” listesi silinsin mi?
+Liste „{x1}“ löschen?
+¿Eliminar la lista “{x1}”?
+删除清单“{x1}”？
+Удалить список «{x1}»?
+
+Nothing to share
+Niets te delen
+Paylaşılacak bir şey yok
+Nichts zu teilen
+Nada que compartir
+没有可分享的内容
+Нечем делиться
+
+Copied. Paste it in WhatsApp or anywhere
+Gekopieerd. Plak het in WhatsApp of ergens anders
+Kopyalandı. WhatsApp'a veya istediğin yere yapıştır
+Kopiert. Füge es in WhatsApp oder sonstwo ein
+Copiado. Pégalo en WhatsApp o donde quieras
+已复制，可粘贴到微信等任意地方
+Скопировано. Вставь в WhatsApp или куда угодно
+
+Remove everything from this list?
+Alles van deze lijst verwijderen?
+Listedeki her şey silinsin mi?
+Alles von der Liste entfernen?
+¿Quitar todo de la lista?
+清空这张清单？
+Убрать всё из списка?
+
+{n} of {n1} in the basket
+{n} van {n1} in het mandje
+{n1} üründen {n} sepette
+{n} von {n1} im Korb
+{n} de {n1} en la cesta
+已拿 {n}/{n1}
+{n} из {n1} в корзине
+
+✕ Done shopping
+✕ Klaar met winkelen
+✕ Alışveriş bitti
+✕ Einkauf beenden
+✕ Terminar compra
+✕ 结束购物
+✕ Закончить
+
+Add a few things first
+Voeg eerst wat toe
+Önce birkaç şey ekle
+Füge erst etwas hinzu
+Añade algo primero
+请先添加几样
+Сначала добавь что-нибудь
+
+Nothing on the list to share
+Niets op de lijst om te delen
+Listede paylaşılacak bir şey yok
+Nichts auf der Liste zum Teilen
+La lista está vacía
+清单上没有可分享的
+Список пуст, делиться нечем
+
+Link copied: whoever opens it gets this list
+Link gekopieerd: wie hem opent krijgt deze lijst
+Bağlantı kopyalandı: açan bu listeyi alır
+Link kopiert: Wer ihn öffnet, bekommt die Liste
+Enlace copiado: quien lo abra recibe la lista
+链接已复制：打开者会得到这张清单
+Ссылка скопирована: по ней получат этот список
+
+Copy this link
+Kopieer deze link
+Bu bağlantıyı kopyala
+Kopiere diesen Link
+Copia este enlace
+复制此链接
+Скопируй ссылку
+
+Someone shared “{x1}” with {n} items. Add it as a new list?
+Iemand deelde “{x1}” met {n} items. Als nieuwe lijst toevoegen?
+Biri {n} ürünlü “{x1}” listesini paylaştı. Yeni liste olarak eklensin mi?
+Jemand hat „{x1}“ mit {n} Artikeln geteilt. Als neue Liste hinzufügen?
+Te han compartido “{x1}” con {n} artículos. ¿Añadirla como lista nueva?
+有人分享了“{x1}”（{n} 项）。添加为新清单？
+С тобой поделились «{x1}» ({n} шт.). Добавить как новый список?
+
+Shared list added
+Gedeelde lijst toegevoegd
+Paylaşılan liste eklendi
+Geteilte Liste hinzugefügt
+Lista compartida añadida
+已添加分享的清单
+Список добавлен
+
+That share link is broken
+Die deellink werkt niet
+Paylaşım bağlantısı bozuk
+Der Link ist defekt
+El enlace está roto
+分享链接已损坏
+Ссылка повреждена
+

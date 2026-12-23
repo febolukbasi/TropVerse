@@ -61,10 +61,18 @@
       var mid = find(cut[2], depth + 1);
       if (mid) return cut[1] + mid + cut[3];
     }
+    // "millimetre (mm)"
+    var br = /^(.+?) (\([^()]*\))$/.exec(s);
+    if (br) { var head = find(br[1], depth + 1); if (head) return head + " " + br[2]; }
     // "Label · label"
     if (s.indexOf(" · ") > 0) {
       var hit = false, parts = s.split(" · ").map(function (p) { var t = find(p, depth + 1); if (t) hit = true; return t || p; });
       if (hit) return parts.join(" · ");
+    }
+    // "Mild, City": only when every part is a known word
+    if (s.indexOf(", ") > 0) {
+      var list = s.split(", ").map(function (p) { return p in dict ? dict[p] : find(p, depth + 2); });
+      if (list.every(Boolean)) return list.join(lang === "zh" ? "、" : ", ");
     }
     return null;
   }
@@ -195,6 +203,16 @@
     p[0][p[1]] = function (locales, options) {
       return native.call(this, locales === undefined || (Array.isArray(locales) && !locales.length) ? lang : locales, options);
     };
+  });
+
+  ["DateTimeFormat", "NumberFormat"].forEach(function (name) {
+    var Native = Intl[name];
+    var Wrapped = function (locales, options) {
+      return new Native(locales === undefined || (Array.isArray(locales) && !locales.length) ? lang : locales, options);
+    };
+    Wrapped.prototype = Native.prototype;
+    Wrapped.supportedLocalesOf = Native.supportedLocalesOf;
+    Intl[name] = Wrapped;
   });
 
   window.TropI18n = { lang: lang, load: load, t: t, missing: missing };

@@ -92,7 +92,7 @@
     renderTags();
     const list = state.notes.filter((n) => (!q || n.text.toLowerCase().includes(q)) && (!tagFilter || tagsOf(n.text).includes(tagFilter)))
       .sort((a, b) => (b.pinned - a.pinned) || sorters[state.sort || "updated"](a, b));
-    $("list").innerHTML = list.map((n) => `<li><button type="button" class="nitem" data-id="${n.id}" aria-current="${n.id === state.current}"><b>${n.pinned ? "📌 " : ""}${esc(titleOf(n.text))}</b><span>${when(n.updated)} · ${esc(snippetOf(n.text)) || "Empty note"}</span></button></li>`).join("") ||
+    $("list").innerHTML = list.map((n) => `<li><button type="button" class="nitem" data-id="${n.id}" aria-current="${n.id === state.current}"><b translate="no">${n.pinned ? "📌 " : ""}${esc(titleOf(n.text))}</b><span>${when(n.updated)} · <span translate="no">${esc(snippetOf(n.text)) || "Empty note"}</span></button></li>`).join("") ||
       `<li class="tv-small" style="padding:8px">No note contains “${esc(q)}”.</li>`;
     $("count").textContent = `${state.notes.length} note${state.notes.length === 1 ? "" : "s"}`;
   }

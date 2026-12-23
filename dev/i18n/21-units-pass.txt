@@ -1,0 +1,891 @@
+
+# TropUnits
+Feet, cups, Fahrenheit:
+Voet, cups, Fahrenheit:
+Fit, cup, Fahrenhayt:
+Fuß, Cups, Fahrenheit:
+Pies, tazas, Fahrenheit:
+英尺、杯、华氏度：
+Футы, чашки, Фаренгейт:
+
+sorted.
+geregeld.
+tamam.
+erledigt.
+resuelto.
+一键搞定。
+всё просто.
+
+Pick a kind of unit, or just type “5 ft to cm”. You see the answer and every other unit at once.
+Kies een soort eenheid, of typ gewoon “5 ft to cm”. Je ziet het antwoord en alle andere eenheden tegelijk.
+Birim türü seç ya da “5 ft to cm” yaz. Cevabı ve diğer tüm birimleri birlikte görürsün.
+Wähle eine Einheitenart oder tipp „5 ft to cm“. Du siehst das Ergebnis und alle anderen Einheiten.
+Elige un tipo de unidad o escribe “5 ft to cm”. Verás la respuesta y todas las demás unidades.
+选择单位类型，或直接输入“5 ft to cm”。结果和其他所有单位一次显示。
+Выбери тип или напиши «5 ft to cm». Увидишь ответ и все остальные единицы.
+
+Try: 5 ft to cm · 30 c in f · 2 cups to ml · 1 gb to mb
+Probeer: 5 ft to cm · 30 c in f · 2 cups to ml · 1 gb to mb
+Dene: 5 ft to cm · 30 c in f · 2 cups to ml · 1 gb to mb
+Probier: 5 ft to cm · 30 c in f · 2 cups to ml · 1 gb to mb
+Prueba: 5 ft to cm · 30 c in f · 2 cups to ml · 1 gb to mb
+试试：5 ft to cm · 30 c in f · 2 cups to ml · 1 gb to mb
+Попробуй: 5 ft to cm · 30 c in f · 2 cups to ml · 1 gb to mb
+
+Type a conversion
+Typ een omrekening
+Bir dönüştürme yaz
+Umrechnung eingeben
+Escribe una conversión
+输入换算式
+Введи перевод
+
+Value
+Waarde
+Değer
+Wert
+Valor
+数值
+Значение
+
+From unit
+Van eenheid
+Kaynak birim
+Von Einheit
+Unidad de origen
+原单位
+Из единицы
+
+To unit
+Naar eenheid
+Hedef birim
+Zu Einheit
+Unidad de destino
+目标单位
+В единицу
+
+Swap units
+Eenheden omwisselen
+Birimleri değiştir
+Einheiten tauschen
+Intercambiar
+交换单位
+Поменять местами
+
+Result
+Resultaat
+Sonuç
+Ergebnis
+Resultado
+结果
+Результат
+
+In every unit
+In elke eenheid
+Tüm birimlerde
+In allen Einheiten
+En todas las unidades
+所有单位
+Во всех единицах
+
+click a row to convert to it
+tik op een regel om daarheen om te rekenen
+dönüştürmek için satıra dokun
+Zeile antippen, um dorthin umzurechnen
+toca una fila para convertir a ella
+点击某行即换算到该单位
+нажми строку, чтобы перевести в неё
+
+Type it like: 12 kg to lb
+Typ het zo: 12 kg to lb
+Şöyle yaz: 12 kg to lb
+So eingeben: 12 kg to lb
+Escríbelo así: 12 kg to lb
+格式如：12 kg to lb
+Пиши так: 12 kg to lb
+
+I don't know how to convert “{x1}” to “{x2}”.
+Ik kan “{x1}” niet omrekenen naar “{x2}”.
+“{x1}” biriminden “{x2}” birimine çeviremiyorum.
+Ich kann „{x1}“ nicht in „{x2}“ umrechnen.
+No sé convertir “{x1}” a “{x2}”.
+无法把“{x1}”换算成“{x2}”。
+Не умею переводить «{x1}» в «{x2}».
+
+Length
+Lengte
+Uzunluk
+Länge
+Longitud
+长度
+Длина
+
+Weight
+Gewicht
+Ağırlık
+Gewicht
+Peso
+重量
+Вес
+
+Temperature
+Temperatuur
+Sıcaklık
+Temperatur
+Temperatura
+温度
+Температура
+
+Volume
+Inhoud
+Hacim
+Volumen
+Volumen
+体积
+Объём
+
+Area
+Oppervlakte
+Alan
+Fläche
+Área
+面积
+Площадь
+
+Speed
+Snelheid
+Hız
+Geschwindigkeit
+Velocidad
+速度
+Скорость
+
+Time
+Tijd
+Zaman
+Zeit
+Tiempo
+时间
+Время
+
+Data
+Data
+Veri
+Daten
+Datos
+数据
+Данные
+
+Energy
+Energie
+Enerji
+Energie
+Energía
+能量
+Энергия
+
+Pressure
+Druk
+Basınç
+Druck
+Presión
+压强
+Давление
+
+Power
+Vermogen
+Güç
+Leistung
+Potencia
+功率
+Мощность
+
+Angle
+Hoek
+Açı
+Winkel
+Ángulo
+角度
+Угол
+
+Frequency
+Frequentie
+Frekans
+Frequenz
+Frecuencia
+频率
+Частота
+
+Force
+Kracht
+Kuvvet
+Kraft
+Fuerza
+力
+Сила
+
+Torque
+Koppel
+Tork
+Drehmoment
+Par
+扭矩
+Момент
+
+Density
+Dichtheid
+Yoğunluk
+Dichte
+Densidad
+密度
+Плотность
+
+Fuel economy
+Brandstofverbruik
+Yakıt tüketimi
+Kraftstoffverbrauch
+Consumo
+油耗
+Расход топлива
+
+millimetre
+millimeter
+milimetre
+Millimeter
+milímetro
+毫米
+миллиметр
+
+centimetre
+centimeter
+santimetre
+Zentimeter
+centímetro
+厘米
+сантиметр
+
+metre
+meter
+metre
+Meter
+metro
+米
+метр
+
+kilometre
+kilometer
+kilometre
+Kilometer
+kilómetro
+千米
+километр
+
+inch
+inch
+inç
+Zoll
+pulgada
+英寸
+дюйм
+
+foot
+voet
+fit
+Fuß
+pie
+英尺
+фут
+
+yard
+yard
+yarda
+Yard
+yarda
+码
+ярд
+
+mile
+mijl
+mil
+Meile
+milla
+英里
+миля
+
+nautical mile
+zeemijl
+deniz mili
+Seemeile
+milla náutica
+海里
+морская миля
+
+# TropPass
+Strong passwords
+Sterke wachtwoorden
+Güçlü parolalar,
+Starke Passwörter,
+Contraseñas seguras
+强密码，
+Надёжные пароли,
+
+you can actually remember.
+die je kunt onthouden.
+üstelik akılda kalır.
+die man sich merken kann.
+que sí puedes recordar.
+还记得住。
+которые реально запомнить.
+
+Make random passwords, easy-to-type passphrases and PINs, or check how strong a password is. Everything happens on your device: nothing is saved or sent.
+Maak willekeurige wachtwoorden, makkelijke wachtzinnen en pincodes, of test hoe sterk een wachtwoord is. Alles gebeurt op je apparaat: niets wordt bewaard of verstuurd.
+Rastgele parola, kolay yazılan parola cümlesi ve PIN üret ya da parolanın gücünü ölç. Her şey cihazında olur: hiçbir şey kaydedilmez veya gönderilmez.
+Erzeuge Zufallspasswörter, tippfreundliche Passphrasen und PINs oder prüfe die Stärke. Alles passiert auf deinem Gerät: nichts wird gespeichert oder gesendet.
+Crea contraseñas aleatorias, frases fáciles y PIN, o comprueba su fortaleza. Todo ocurre en tu dispositivo: nada se guarda ni se envía.
+生成随机密码、易输入的密码短语和 PIN，或检测密码强度。全部在本机完成，不保存不发送。
+Создавай случайные пароли, удобные фразы и PIN или проверяй надёжность. Всё происходит на устройстве: ничего не сохраняется и не отправляется.
+
+Passphrase
+Wachtzin
+Parola cümlesi
+Passphrase
+Frase
+密码短语
+Фраза
+
+PIN
+Pincode
+PIN
+PIN
+PIN
+PIN
+PIN
+
+Check mine
+Test de mijne
+Benimkini ölç
+Meins prüfen
+Probar la mía
+检测我的
+Проверить свой
+
+New one
+Nieuwe
+Yenisi
+Neu
+Otra
+换一个
+Новый
+
+New one (Space)
+Nieuwe (spatie)
+Yenisi (Boşluk)
+Neu (Leertaste)
+Otra (Espacio)
+换一个（空格）
+Новый (Пробел)
+
+Type a password to test it. It is not saved, and it never leaves this device.
+Typ een wachtwoord om te testen. Het wordt niet bewaard en verlaat dit apparaat nooit.
+Test için bir parola yaz. Kaydedilmez ve cihazdan çıkmaz.
+Gib ein Passwort zum Testen ein. Es wird nicht gespeichert und bleibt auf dem Gerät.
+Escribe una contraseña para probarla. No se guarda ni sale de este dispositivo.
+输入密码进行检测。不会保存，也不会离开本机。
+Введи пароль для проверки. Он не сохраняется и не покидает устройство.
+
+Check data breaches
+Datalekken controleren
+Veri sızıntılarını kontrol et
+Datenlecks prüfen
+Buscar en filtraciones
+查询泄露记录
+Проверить утечки
+
+The breach check uses Have I Been Pwned's private method: only the first 5 characters of a scrambled (SHA-1) version of your password leave this device, never the password itself. Nothing happens until you press the button.
+De lekcontrole gebruikt de privémethode van Have I Been Pwned: alleen de eerste 5 tekens van een versleutelde (SHA-1) versie verlaten je apparaat, nooit het wachtwoord zelf. Er gebeurt niets tot je op de knop drukt.
+Sızıntı kontrolü Have I Been Pwned'in gizli yöntemini kullanır: parolanın karılmış (SHA-1) hâlinin yalnızca ilk 5 karakteri cihazdan çıkar, parola asla. Düğmeye basmadan hiçbir şey olmaz.
+Die Leck-Prüfung nutzt die datensparsame Methode von Have I Been Pwned: Nur die ersten 5 Zeichen eines SHA-1-Hashes verlassen das Gerät, nie das Passwort. Erst beim Klick passiert etwas.
+La comprobación usa el método privado de Have I Been Pwned: solo salen los 5 primeros caracteres de un hash SHA-1, nunca la contraseña. No pasa nada hasta que pulses el botón.
+泄露查询使用 Have I Been Pwned 的隐私方法：只发送密码哈希值 (SHA-1) 的前 5 位，绝不发送密码本身。按下按钮前什么都不会发生。
+Проверка использует приватный метод Have I Been Pwned: устройство покидают лишь первые 5 символов хеша SHA-1, не сам пароль. Ничего не происходит, пока не нажмёшь кнопку.
+
+Good habits
+Goede gewoontes
+İyi alışkanlıklar
+Gute Gewohnheiten
+Buenos hábitos
+好习惯
+Полезные привычки
+
+A different password for every site.
+Een ander wachtwoord per site.
+Her siteye ayrı parola.
+Für jede Seite ein eigenes Passwort.
+Una contraseña distinta por sitio.
+每个网站用不同密码。
+Свой пароль для каждого сайта.
+
+When one site leaks, the rest stay safe. A password manager (Bitwarden, 1Password, your browser's) remembers them for you.
+Lekt één site, dan blijft de rest veilig. Een wachtwoordmanager (Bitwarden, 1Password, je browser) onthoudt ze voor je.
+Bir site sızarsa diğerleri güvende kalır. Parola yöneticisi (Bitwarden, 1Password, tarayıcınınki) senin yerine hatırlar.
+Wird eine Seite gehackt, bleibt der Rest sicher. Ein Passwortmanager (Bitwarden, 1Password, der Browser) merkt sie sich.
+Si un sitio se filtra, el resto queda a salvo. Un gestor (Bitwarden, 1Password, el del navegador) las recuerda por ti.
+某个网站泄露时，其他仍安全。密码管理器（Bitwarden、1Password、浏览器自带）替你记住。
+Если утечёт один сайт, остальные в безопасности. Менеджер паролей (Bitwarden, 1Password, браузерный) запомнит их.
+
+Length beats weird symbols.
+Lengte wint van rare tekens.
+Uzunluk garip sembolleri yener.
+Länge schlägt Sonderzeichen.
+La longitud gana a los símbolos raros.
+长度胜过怪符号。
+Длина важнее странных символов.
+
+Five or six random words are stronger than
+Vijf of zes willekeurige woorden zijn sterker dan
+Beş altı rastgele kelime şundan güçlüdür:
+Fünf oder sechs Zufallswörter sind stärker als
+Cinco o seis palabras al azar son más fuertes que
+五六个随机单词比它更强：
+Пять-шесть случайных слов надёжнее, чем
+
+and much easier to type.
+en veel makkelijker te typen.
+ve yazması çok daha kolaydır.
+und viel leichter zu tippen.
+y mucho más fáciles de escribir.
+而且好输入得多。
+и печатать их гораздо проще.
+
+Turn on two-step login
+Zet tweestapsverificatie aan
+İki adımlı girişi aç
+Aktiviere die Zwei-Faktor-Anmeldung
+Activa la verificación en dos pasos
+开启两步验证
+Включи двухфакторный вход
+
+(an app or a key, not only SMS) for email, bank and social accounts.
+(een app of sleutel, niet alleen sms) voor mail, bank en sociale media.
+(yalnız SMS değil, uygulama veya anahtar) e-posta, banka ve sosyal hesaplarda.
+(App oder Schlüssel, nicht nur SMS) für E-Mail, Bank und soziale Netze.
+(app o llave, no solo SMS) en correo, banco y redes.
+（用验证器应用或安全密钥，不只短信），用于邮箱、银行和社交账户。
+(приложение или ключ, не только SMS) для почты, банка и соцсетей.
+
+Your email password matters most
+Je e-mailwachtwoord is het belangrijkst
+En önemlisi e-posta parolan
+Am wichtigsten ist dein E-Mail-Passwort
+La del correo es la más importante
+邮箱密码最重要
+Важнее всего пароль от почты
+
+, because it can reset all the others.
+, want daarmee kun je alle andere resetten.
+, çünkü diğerlerinin hepsini sıfırlayabilir.
+, denn damit lassen sich alle anderen zurücksetzen.
+, porque permite restablecer todas las demás.
+，因为它能重置其他所有密码。
+: через него сбрасываются все остальные.
+
+Never reuse a password that appeared in a data breach. You can check your email address at
+Hergebruik nooit een gelekt wachtwoord. Controleer je e-mailadres op
+Sızmış bir parolayı asla yeniden kullanma. E-postanı şurada kontrol edebilirsin:
+Verwende nie ein geleaktes Passwort erneut. Prüfe deine E-Mail auf
+No reutilices una contraseña filtrada. Puedes comprobar tu correo en
+切勿再用泄露过的密码。可在此查询你的邮箱：
+Не используй повторно утёкший пароль. Почту можно проверить на
+
+Words
+Woorden
+Kelime
+Wörter
+Palabras
+单词
+Слова
+
+Number of words
+Aantal woorden
+Kelime sayısı
+Anzahl Wörter
+Número de palabras
+单词数
+Число слов
+
+Separator
+Scheidingsteken
+Ayırıcı
+Trennzeichen
+Separador
+分隔符
+Разделитель
+
+dash -
+streepje -
+tire -
+Bindestrich -
+guion -
+连字符 -
+дефис -
+
+space
+spatie
+boşluk
+Leerzeichen
+espacio
+空格
+пробел
+
+dot .
+punt .
+nokta .
+Punkt .
+punto .
+点 .
+точка .
+
+underscore _
+liggend streepje _
+alt çizgi _
+Unterstrich _
+guion bajo _
+下划线 _
+подчёркивание _
+
+none
+geen
+yok
+keins
+ninguno
+无
+нет
+
+Capitals
+Hoofdletters
+Büyük harfler
+Großbuchstaben
+Mayúsculas
+大写字母
+Заглавные
+
+Add a number
+Cijfer toevoegen
+Rakam ekle
+Zahl hinzufügen
+Añadir un número
+加一个数字
+Добавить цифру
+
+{n} words to pick from. Six words or more makes a strong password for most accounts.
+{n} woorden om uit te kiezen. Zes of meer geeft een sterk wachtwoord voor de meeste accounts.
+Seçilecek {n} kelime var. Altı veya daha fazla kelime çoğu hesap için güçlü parola olur.
+{n} Wörter zur Auswahl. Ab sechs Wörtern ist es für die meisten Konten stark.
+{n} palabras para elegir. Seis o más dan una contraseña fuerte para casi todo.
+共 {n} 个词可选。六个及以上对多数账户足够强。
+Выбор из {n} слов. Шесть и больше — надёжно для большинства аккаунтов.
+
+{x} · {n} bits of randomness · a fast attacker would need {x1}
+{x} · {n} bits willekeur · een snelle aanvaller doet er {x1} over
+{x} · {n} bit rastgelelik · hızlı bir saldırgana {x1} gerekir
+{x} · {n} Bit Zufall · ein schneller Angreifer bräuchte {x1}
+{x} · {n} bits de azar · un atacante rápido tardaría {x1}
+{x} · {n} 位随机性 · 快速攻击者需要 {x1}
+{x} · {n} бит случайности · быстрому взломщику нужно {x1}
+
+{x} · roughly {n} bits · a fast attacker would need {x1}. This is an estimate.
+{x} · ongeveer {n} bits · een snelle aanvaller doet er {x1} over. Dit is een schatting.
+{x} · yaklaşık {n} bit · hızlı bir saldırgana {x1} gerekir. Bu bir tahmindir.
+{x} · etwa {n} Bit · ein schneller Angreifer bräuchte {x1}. Eine Schätzung.
+{x} · unos {n} bits · un atacante rápido tardaría {x1}. Es una estimación.
+{x} · 约 {n} 位 · 快速攻击者需要 {x1}。仅为估计。
+{x} · примерно {n} бит · быстрому взломщику нужно {x1}. Это оценка.
+
+{n} bits. Fine for a phone or card, where wrong tries are limited. Never use a PIN as a password.
+{n} bits. Prima voor telefoon of pas, waar pogingen beperkt zijn. Gebruik nooit een pincode als wachtwoord.
+{n} bit. Deneme sayısı sınırlı telefon veya kart için uygun. PIN'i asla parola yapma.
+{n} Bit. Gut für Handy oder Karte mit begrenzten Versuchen. Nutze nie eine PIN als Passwort.
+{n} bits. Vale para móvil o tarjeta, con intentos limitados. Nunca uses un PIN como contraseña.
+{n} 位。用于手机或银行卡（有尝试次数限制）没问题。切勿用 PIN 当密码。
+{n} бит. Годится для телефона или карты с ограничением попыток. Не используй PIN как пароль.
+
+Weak
+Zwak
+Zayıf
+Schwach
+Débil
+弱
+Слабый
+
+Okay
+Redelijk
+İdare eder
+Okay
+Aceptable
+一般
+Средний
+
+Strong
+Sterk
+Güçlü
+Stark
+Fuerte
+强
+Надёжный
+
+Very strong
+Zeer sterk
+Çok güçlü
+Sehr stark
+Muy fuerte
+很强
+Очень надёжный
+
+longer than the age of the universe
+langer dan het universum bestaat
+evrenin yaşından uzun
+länger als das Universum alt ist
+más que la edad del universo
+比宇宙年龄还长
+дольше возраста Вселенной
+
+about {x}
+ongeveer {x}
+yaklaşık {x}
+etwa {x}
+unos {x}
+约 {x}
+около {x}
+
+less than a second
+minder dan een seconde
+bir saniyeden az
+unter einer Sekunde
+menos de un segundo
+不到一秒
+меньше секунды
+
+{n} seconds
+{n} seconde|{n} seconden
+{n} saniye
+{n} Sekunde|{n} Sekunden
+{n} segundo|{n} segundos
+{n} 秒
+{n} секунда|{n} секунды|{n} секунд
+
+{n} minutes
+{n} minuut|{n} minuten
+{n} dakika
+{n} Minute|{n} Minuten
+{n} minuto|{n} minutos
+{n} 分钟
+{n} минута|{n} минуты|{n} минут
+
+{n} hours
+{n} uur
+{n} saat
+{n} Stunde|{n} Stunden
+{n} hora|{n} horas
+{n} 小时
+{n} час|{n} часа|{n} часов
+
+{n} months
+{n} maand|{n} maanden
+{n} ay
+{n} Monat|{n} Monate
+{n} mes|{n} meses
+{n} 个月
+{n} месяц|{n} месяца|{n} месяцев
+
+{n} years
+{n} jaar
+{n} yıl
+{n} Jahr|{n} Jahre
+{n} año|{n} años
+{n} 年
+{n} год|{n} года|{n} лет
+
+{n} thousand years
+{n} duizend jaar
+{n} bin yıl
+{n} Tausend Jahre
+{n} mil años
+{n} 千年
+{n} тыс. лет
+
+{n} million years
+{n} miljoen jaar
+{n} milyon yıl
+{n} Millionen Jahre
+{n} millones de años
+{n} 百万年
+{n} млн лет
+
+{n} billion years
+{n} miljard jaar
+{n} milyar yıl
+{n} Milliarden Jahre
+{n} mil millones de años
+{n} 十亿年
+{n} млрд лет
+
+Skip look-alikes (l, 1, O, 0)
+Verwarrende tekens overslaan (l, 1, O, 0)
+Benzer karakterleri atla (l, 1, O, 0)
+Ähnliche Zeichen auslassen (l, 1, O, 0)
+Omitir parecidos (l, 1, O, 0)
+排除易混字符 (l, 1, O, 0)
+Без похожих символов (l, 1, O, 0)
+
+Digits
+Cijfers
+Rakamlar
+Ziffern
+Dígitos
+数字
+Цифры
+
+Skips obvious PINs like 1234, 0000 and years.
+Slaat voor de hand liggende pins over, zoals 1234, 0000 en jaartallen.
+1234, 0000 ve yıllar gibi bariz PIN'leri atlar.
+Lässt offensichtliche PINs wie 1234, 0000 und Jahreszahlen aus.
+Evita PIN obvios como 1234, 0000 y años.
+会跳过 1234、0000 和年份等明显的 PIN。
+Пропускает очевидные PIN вроде 1234, 0000 и годов.
+
+Copied. Paste it, then clear your clipboard.
+Gekopieerd. Plak het en leeg daarna je klembord.
+Kopyalandı. Yapıştır, sonra panoyu temizle.
+Kopiert. Einfügen, dann Zwischenablage leeren.
+Copiada. Pégala y luego vacía el portapapeles.
+已复制。粘贴后请清空剪贴板。
+Скопировано. Вставь и очисти буфер.
+
+Couldn't copy, select it instead
+Kopiëren mislukt, selecteer het zelf
+Kopyalanamadı, elle seç
+Kopieren ging nicht, bitte markieren
+No se pudo copiar, selecciónala
+无法复制，请手动选择
+Не скопировалось, выдели вручную
+
+This is one of the most used passwords. Attackers try it first.
+Dit is een van de meestgebruikte wachtwoorden. Aanvallers proberen het eerst.
+Bu en çok kullanılan parolalardan. Saldırganlar önce bunu dener.
+Eines der häufigsten Passwörter. Angreifer probieren es zuerst.
+Es de las contraseñas más usadas. Es lo primero que prueban.
+这是最常用的密码之一，攻击者会最先尝试。
+Один из самых частых паролей. Его пробуют первым.
+
+A common password with a few characters added. Attackers try those right away.
+Een veelgebruikt wachtwoord met een paar tekens erbij. Die proberen aanvallers meteen.
+Birkaç karakter eklenmiş yaygın bir parola. Saldırganlar hemen dener.
+Ein häufiges Passwort mit ein paar Zusatzzeichen. Das wird sofort probiert.
+Una contraseña común con algo añadido. La prueban enseguida.
+常见密码加了几个字符，攻击者马上会试。
+Частый пароль с добавками. Такие пробуют сразу.
+
+It contains a very common password.
+Er zit een heel gewoon wachtwoord in.
+İçinde çok yaygın bir parola var.
+Enthält ein sehr häufiges Passwort.
+Contiene una contraseña muy común.
+其中包含非常常见的密码。
+Содержит очень распространённый пароль.
+
+Repeated characters (like aaa) add almost nothing.
+Herhaalde tekens (zoals aaa) voegen bijna niets toe.
+Tekrarlanan karakterler (aaa gibi) neredeyse hiçbir şey katmaz.
+Wiederholungen (wie aaa) bringen fast nichts.
+Repetir caracteres (como aaa) casi no suma.
+重复字符（如 aaa）几乎不加强度。
+Повторы (вроде aaa) почти ничего не дают.
+
+It has a sequence or keyboard pattern (abcd, 1234, qwer).
+Er zit een reeks of toetsenbordpatroon in (abcd, 1234, qwer).
+Dizi veya klavye deseni içeriyor (abcd, 1234, qwer).
+Enthält eine Folge oder ein Tastaturmuster (abcd, 1234, qwer).
+Tiene una secuencia o patrón de teclado (abcd, 1234, qwer).
+含有顺序或键盘规律（abcd、1234、qwer）。
+Есть последовательность или узор клавиатуры (abcd, 1234, qwer).
+
+It contains a year. Birthdays and years are easy to guess.
+Er zit een jaartal in. Verjaardagen en jaren zijn makkelijk te raden.
+İçinde yıl var. Doğum günleri ve yıllar kolay tahmin edilir.
+Enthält eine Jahreszahl. Geburtstage und Jahre sind leicht zu raten.
+Contiene un año. Cumpleaños y años se adivinan fácil.
+含有年份。生日和年份很好猜。
+Есть год. Даты и годы легко угадать.
+
+Word + numbers (+ !) is the most common pattern there is.
+Woord + cijfers (+ !) is het meest voorkomende patroon.
+Kelime + sayı (+ !) en yaygın desendir.
+Wort + Zahlen (+ !) ist das häufigste Muster überhaupt.
+Palabra + números (+ !) es el patrón más común.
+“单词+数字(+!)”是最常见的套路。
+Слово + цифры (+ !) — самый частый шаблон.
+
+Swapping letters for look-alikes (a→@, o→0) barely helps; cracking tools try that.
+Letters vervangen (a→@, o→0) helpt amper; kraaktools proberen dat.
+Harfleri benzerleriyle değiştirmek (a→@, o→0) pek işe yaramaz; kırma araçları dener.
+Buchstaben ersetzen (a→@, o→0) hilft kaum; Knackprogramme testen das.
+Cambiar letras por símbolos (a→@, o→0) apenas ayuda; lo prueban.
+用形近符号替换字母（a→@、o→0）几乎没用，破解工具会试。
+Замены вроде a→@, o→0 почти не помогают: взломщики это проверяют.
+
+Only {n} characters. Aim for at least 12, or 4–5 random words.
+Maar {n} tekens. Mik op minstens 12, of 4–5 willekeurige woorden.
+Yalnızca {n} karakter. En az 12 veya 4–5 rastgele kelime hedefle.
+Nur {n} Zeichen. Mindestens 12 oder 4–5 Zufallswörter.
+Solo {n} caracteres. Apunta a 12 o más, o 4–5 palabras al azar.
+只有 {n} 个字符。建议至少 12 个，或 4–5 个随机词。
+Всего {n} симв. Нужно минимум 12 или 4–5 случайных слов.
+
+{n} characters: nice and long.
+{n} tekens: lekker lang.
+{n} karakter: güzel uzun.
+{n} Zeichen: schön lang.
+{n} caracteres: bien larga.
+{n} 个字符：长度很好。
+{n} симв.: хорошая длина.
+
+No obvious patterns found.
+Geen duidelijke patronen gevonden.
+Belirgin bir desen yok.
+Keine offensichtlichen Muster.
+Sin patrones evidentes.
+未发现明显规律。
+Явных шаблонов нет.
+
+Checking…
+Controleren…
+Kontrol ediliyor…
+Prüfe…
+Comprobando…
+查询中…
+Проверяю…
+
+⚠️ Found in {n} leaked password lists.
+⚠️ Gevonden in {n} gelekte lijsten.
+⚠️ Sızdırılmış {n} listede bulundu.
+⚠️ In {n} geleakten Listen gefunden.
+⚠️ Aparece en {n} listas filtradas.
+⚠️ 在 {n} 个泄露库中发现。
+⚠️ Найден в утечках: {n}.
+
+✅ Not found in known breaches.
+✅ Niet gevonden in bekende lekken.
+✅ Bilinen sızıntılarda yok.
+✅ In keinem bekannten Leck gefunden.
+✅ No aparece en filtraciones conocidas.
+✅ 未在已知泄露中发现。
+✅ В известных утечках не найден.
+
+Couldn't reach the breach service (are you offline?).
+Lekdienst niet bereikbaar (ben je offline?).
+Sızıntı servisine ulaşılamadı (çevrimdışı mısın?).
+Leck-Dienst nicht erreichbar (offline?).
+No se pudo contactar el servicio (¿sin conexión?).
+无法连接查询服务（你离线了吗？）。
+Сервис недоступен (нет сети?).
+

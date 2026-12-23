@@ -181,7 +181,7 @@
     $("saved").innerHTML = state.lists.map((x) => {
       const done = x.items.filter((i) => i.done).length;
       return `<li class="tv-item" data-id="${x.id}" style="${x.id === state.active ? "border-color:var(--tv-accent)" : ""}">
-        <button class="tv-item__main" data-act="open" style="all:unset;flex:1;cursor:pointer;min-width:0"><span class="tv-item__title" style="display:block">${esc(x.name)}</span><span class="tv-item__meta" style="display:block">${x.nights} night${x.nights === 1 ? "" : "s"} · ${done}/${x.items.length} packed</span></button>
+        <button class="tv-item__main" data-act="open" style="all:unset;flex:1;cursor:pointer;min-width:0"><span class="tv-item__title" style="display:block" translate="no">${esc(x.name)}</span><span class="tv-item__meta" style="display:block">${x.nights} night${x.nights === 1 ? "" : "s"} · ${done}/${x.items.length} packed</span></button>
         <button class="tv-icon-btn tv-icon-btn--danger" data-act="del" aria-label="Delete ${esc(x.name)}" title="Delete list">✕</button></li>`;
     }).join("");
     if (!l) return;

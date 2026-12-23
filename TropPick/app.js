@@ -91,7 +91,7 @@
   // wheels you keep: "where to eat", "who cooks"…
   function renderSaved(pick) {
     const list = state.wheels || [];
-    $("wheelSaved").innerHTML = `<option value="">Saved wheels (${list.length})</option>` + list.map((w, i) => `<option value="${i}">${esc(w.name)}</option>`).join("");
+    $("wheelSaved").innerHTML = `<option value="">Saved wheels (${list.length})</option>` + list.map((w, i) => `<option value="${i}" translate="no">${esc(w.name)}</option>`).join("");
     $("wheelSaved").value = pick == null ? "" : pick;
     $("wheelDel").hidden = pick == null;
   }
@@ -177,7 +177,7 @@
     const teams = Array.from({ length: k }, () => []);
     names.forEach((n, i) => teams[i % k].push(n));
     lastTeams = teams;
-    $("teams").innerHTML = teams.map((t, i) => `<div class="team"><b>Team ${i + 1} · ${t.length}</b><ol>${t.map((n) => `<li>${esc(n)}</li>`).join("")}</ol></div>`).join("");
+    $("teams").innerHTML = teams.map((t, i) => `<div class="team"><b>Team ${i + 1} · ${t.length}</b><ol>${t.map((n) => `<li translate="no">${esc(n)}</li>`).join("")}</ol></div>`).join("");
   });
   $("copyTeams").addEventListener("click", () => navigator.clipboard.writeText(lastTeams.map((t, i) => `Team ${i + 1}: ${t.join(", ")}`).join("\n")).then(() => TV.toast("Copied"), () => TV.toast("Couldn't copy")));
 
@@ -185,7 +185,7 @@
   $("orderText").value = state.order;
   $("orderText").addEventListener("input", () => { state.order = $("orderText").value; save(); });
   let lastOrder = [];
-  $("shuffle").addEventListener("click", () => { lastOrder = shuffle(lines("orderText")); $("order").innerHTML = lastOrder.map((x) => `<li>${esc(x)}</li>`).join(""); });
+  $("shuffle").addEventListener("click", () => { lastOrder = shuffle(lines("orderText")); $("order").innerHTML = lastOrder.map((x) => `<li translate="no">${esc(x)}</li>`).join(""); });
   $("copyOrder").addEventListener("click", () => navigator.clipboard.writeText(lastOrder.map((x, i) => `${i + 1}. ${x}`).join("\n")).then(() => TV.toast("Copied"), () => TV.toast("Couldn't copy")));
 
   window.TropPick = { rand };

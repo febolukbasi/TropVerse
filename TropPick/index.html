@@ -68,10 +68,10 @@
     <div class="tv-segmented tabs" id="tabs"><button type="button" data-tab="wheel">🎡 Wheel</button><button type="button" data-tab="coin">🪙 Coin</button><button type="button" data-tab="dice">🎲 Dice</button><button type="button" data-tab="num">🔢 Number</button><button type="button" data-tab="teams">👥 Teams</button><button type="button" data-tab="order">🔀 Shuffle</button><button type="button" data-tab="ask">🔮 Yes / No</button><button type="button" data-tab="letter">🔤 Letter</button></div>
 
     <section data-p="wheel" class="pane">
-      <div class="tv-card tv-card--pad"><div class="wheelbox"><canvas id="wheel" width="920" height="920"></canvas><span class="pointer"></span></div><div class="winner" id="winner"></div><div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="spin">Spin</button></div></div>
+      <div class="tv-card tv-card--pad"><div class="wheelbox"><canvas id="wheel" width="920" height="920"></canvas><span class="pointer"></span></div><div class="winner" id="winner" translate="no"></div><div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="spin">Spin</button></div></div>
       <div class="tv-card tv-card--pad tv-stack">
         <label class="tv-field"><span class="tv-label">Options, one per line</span><textarea class="tv-textarea" id="wheelText" rows="10"></textarea></label>
-        <div class="tv-row"><select class="tv-select" id="wheelSaved" aria-label="Saved wheels" style="flex:1;min-width:0"></select><button class="tv-btn tv-btn--sm" type="button" id="wheelSave">Save wheel</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="wheelDel" hidden>Delete</button></div>
+        <div class="tv-row"><select class="tv-select" id="wheelSaved" translate="no" aria-label="Saved wheels" style="flex:1;min-width:0"></select><button class="tv-btn tv-btn--sm" type="button" id="wheelSave">Save wheel</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="wheelDel" hidden>Delete</button></div>
         <label class="tv-check"><input type="checkbox" id="removeWin"> Remove the winner after each spin</label>
         <div class="tv-row"><button class="tv-btn tv-btn--sm" type="button" id="wheelShuffle">Shuffle order</button><button class="tv-btn tv-btn--sm tv-btn--ghost" type="button" id="wheelReset">Restore removed</button></div>
       </div>

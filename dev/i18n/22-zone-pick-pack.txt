@@ -1,0 +1,2068 @@
+
+# TropZone
+What time is it
+Hoe laat is het
+Orada saat
+Wie spät ist es
+¿Qué hora es
+那边现在
+Который час
+
+over there?
+daar?
+kaç?
+dort?
+allí?
+几点了？
+там?
+
+Live clocks for your places, and a planner that finds a meeting time that works for everyone.
+Live klokken voor jouw plekken, en een planner die een vergadertijd vindt die iedereen past.
+Yerlerin için canlı saatler ve herkese uyan toplantı saatini bulan planlayıcı.
+Live-Uhren für deine Orte und ein Planer, der eine passende Meetingzeit findet.
+Relojes en vivo para tus lugares y un planificador que encuentra una hora para todos.
+你关注地点的实时时钟，以及帮大家找到合适开会时间的规划器。
+Живые часы для твоих мест и планировщик удобного всем времени.
+
+Your places
+Jouw plekken
+Yerlerin
+Deine Orte
+Tus lugares
+你的地点
+Твои места
+
+Add a city, e.g. Tokyo
+Voeg een stad toe, bijv. Tokyo
+Şehir ekle, örn. Tokyo
+Stadt hinzufügen, z. B. Tokyo
+Añade una ciudad, p. ej. Tokyo
+添加城市，如 Tokyo
+Добавь город, напр. Tokyo
+
+Add a city or time zone
+Stad of tijdzone toevoegen
+Şehir veya saat dilimi ekle
+Stadt oder Zeitzone hinzufügen
+Añadir ciudad o zona horaria
+添加城市或时区
+Добавить город или часовой пояс
+
+Meeting planner
+Vergaderplanner
+Toplantı planlayıcı
+Meeting-Planer
+Planificador de reuniones
+会议规划
+Планировщик встреч
+
+Date
+Datum
+Tarih
+Datum
+Fecha
+日期
+Дата
+
+Work hours
+Werktijden
+Mesai saatleri
+Arbeitszeit
+Horario laboral
+工作时间
+Рабочие часы
+
+work hours
+werktijd
+mesai
+Arbeitszeit
+horario laboral
+工作时间
+рабочее время
+
+Work starts
+Begin werkdag
+Mesai başlangıcı
+Arbeitsbeginn
+Inicio de jornada
+上班时间
+Начало дня
+
+Work ends
+Einde werkdag
+Mesai bitişi
+Arbeitsende
+Fin de jornada
+下班时间
+Конец дня
+
+Early or late
+Vroeg of laat
+Erken veya geç
+Früh oder spät
+Temprano o tarde
+偏早或偏晚
+Рано или поздно
+
+early/late
+vroeg/laat
+erken/geç
+früh/spät
+pronto/tarde
+偏早/偏晚
+рано/поздно
+
+Night
+Nacht
+Gece
+Nacht
+Noche
+深夜
+Ночь
+
+night
+nacht
+gece
+Nacht
+noche
+深夜
+ночь
+
+Works for everyone
+Past iedereen
+Herkese uyuyor
+Passt allen
+Va bien a todos
+所有人都合适
+Удобно всем
+
+Selected time
+Gekozen tijd
+Seçilen saat
+Gewählte Zeit
+Hora elegida
+所选时间
+Выбранное время
+
+Copy for an invite
+Kopiëren voor uitnodiging
+Davet için kopyala
+Für Einladung kopieren
+Copiar para invitación
+复制用于邀请
+Скопировать для приглашения
+
+📅 Add to calendar
+📅 Aan agenda toevoegen
+📅 Takvime ekle
+📅 Zum Kalender
+📅 Añadir al calendario
+📅 添加到日历
+📅 В календарь
+
+home
+thuis
+ev
+Zuhause
+casa
+本地
+дом
+
+same time
+zelfde tijd
+aynı saat
+gleiche Zeit
+misma hora
+时间相同
+то же время
+
+{x} h
+{x} u
+{x} sa
+{x} Std.
+{x} h
+{x} 小时
+{x} ч
+
+Make this home
+Als thuis instellen
+Ev yap
+Als Zuhause festlegen
+Poner como casa
+设为本地
+Сделать домом
+
+Make {x} home
+{x} als thuis instellen
+{x} evin olsun
+{x} als Zuhause
+Poner {x} como casa
+将 {x} 设为本地
+Сделать {x} домом
+
+Couldn't find that place. Try a big city nearby.
+Die plek niet gevonden. Probeer een grote stad in de buurt.
+Yer bulunamadı. Yakındaki büyük bir şehri dene.
+Ort nicht gefunden. Probiere eine große Stadt in der Nähe.
+No encontré ese lugar. Prueba una ciudad grande cercana.
+找不到该地点，试试附近的大城市。
+Место не найдено. Попробуй крупный город рядом.
+
+{x} is already there
+{x} staat er al
+{x} zaten ekli
+{x} ist schon da
+{x} ya está
+{x} 已在列表中
+{x} уже есть
+
+10 places at most
+Maximaal 10 plekken
+En fazla 10 yer
+Höchstens 10 Orte
+Máximo 10 lugares
+最多 10 个地点
+Не больше 10 мест
+
+Times that work for everyone
+Tijden die iedereen passen
+Herkese uyan saatler
+Zeiten, die allen passen
+Horas que van bien a todos
+所有人都合适的时间
+Время, удобное всем
+
+No hour is inside everyone's work hours. Look for the lightest column.
+Geen uur valt binnen ieders werktijd. Kijk naar de lichtste kolom.
+Hiçbir saat herkesin mesaisinde değil. En açık sütuna bak.
+Keine Stunde liegt in allen Arbeitszeiten. Nimm die hellste Spalte.
+Ninguna hora cae en el horario de todos. Busca la columna más clara.
+没有所有人都在工作的时间，请看颜色最浅的一列。
+Нет часа, рабочего для всех. Ищи самый светлый столбец.
+
+Times copied
+Tijden gekopieerd
+Saatler kopyalandı
+Zeiten kopiert
+Horas copiadas
+时间已复制
+Время скопировано
+
+Meeting time
+Vergadertijd
+Toplantı saati
+Meetingzeit
+Hora de reunión
+会议时间
+Время встречи
+
+Here's the time in every place
+Dit is de tijd op elke plek
+Her yerdeki saat
+Die Zeit an jedem Ort
+La hora en cada lugar
+各地对应时间
+Время в каждом месте
+
+Link copied: it shows the time in each person's own time zone
+Link gekopieerd: iedereen ziet de tijd in zijn eigen tijdzone
+Bağlantı kopyalandı: herkes kendi saatini görür
+Link kopiert: Jeder sieht die Zeit in seiner Zeitzone
+Enlace copiado: cada persona ve la hora de su zona
+链接已复制：各人看到自己时区的时间
+Ссылка скопирована: каждый увидит время в своём поясе
+
+Name of the event
+Naam van de afspraak
+Etkinliğin adı
+Name des Termins
+Nombre del evento
+活动名称
+Название события
+
+Meeting
+Vergadering
+Toplantı
+Meeting
+Reunión
+会议
+Встреча
+
+You
+Jij
+Sen
+Du
+Tú
+你
+Ты
+
+Someone shared a time with you
+Iemand deelde een tijd met je
+Biri seninle bir saat paylaştı
+Jemand hat eine Zeit mit dir geteilt
+Alguien te ha compartido una hora
+有人向你分享了一个时间
+С тобой поделились временем
+
+Add these places to mine
+Deze plekken toevoegen
+Bu yerleri ekle
+Diese Orte übernehmen
+Añadir estos lugares
+把这些地点加到我的列表
+Добавить эти места к моим
+
+Places added
+Plekken toegevoegd
+Yerler eklendi
+Orte hinzugefügt
+Lugares añadidos
+地点已添加
+Места добавлены
+
+This browser doesn't know that time zone.
+Deze browser kent die tijdzone niet.
+Tarayıcı bu saat dilimini bilmiyor.
+Der Browser kennt diese Zeitzone nicht.
+El navegador no conoce esa zona.
+浏览器不识别该时区。
+Браузер не знает этот пояс.
+
+{x}: already on your clocks
+{x}: staat al bij je klokken
+{x}: saatlerinde zaten var
+{x}: schon bei deinen Uhren
+{x}: ya está en tus relojes
+{x}：时钟列表中已有
+{x}: уже в часах
+
+You already have 10 clocks. Remove one in TropZone first.
+Je hebt al 10 klokken. Verwijder er eerst een in TropZone.
+Zaten 10 saatin var. Önce TropZone'da birini sil.
+Du hast schon 10 Uhren. Entferne erst eine in TropZone.
+Ya tienes 10 relojes. Quita uno en TropZone.
+已有 10 个时钟，请先在 TropZone 移除一个。
+Уже 10 часов. Сначала убери одни в TropZone.
+
+Selected: {x}
+Gekozen: {x}
+Seçilen: {x}
+Gewählt: {x}
+Elegido: {x}
+所选：{x}
+Выбрано: {x}
+
+# TropPick
+Can't decide?
+Kun je niet kiezen?
+Karar veremiyor musun?
+Unentschlossen?
+¿No te decides?
+拿不定主意？
+Не можешь решить?
+
+Let chance pick.
+Laat het toeval kiezen.
+Şans seçsin.
+Lass den Zufall wählen.
+Que elija el azar.
+交给运气。
+Пусть решит случай.
+
+Spin a wheel of names, flip a coin, roll dice, draw random numbers, split people into fair teams or shuffle a list. Truly random, using your browser's secure random numbers.
+Draai een namenrad, gooi een munt of dobbelstenen, trek getallen, verdeel eerlijke teams of schud een lijst. Echt willekeurig, met de veilige toevalsgetallen van je browser.
+İsim çarkını çevir, yazı tura at, zar salla, sayı çek, adil takımlar kur veya listeyi karıştır. Tarayıcının güvenli rastgele sayılarıyla gerçekten rastgele.
+Dreh ein Namensrad, wirf Münze oder Würfel, zieh Zahlen, bilde faire Teams oder mische eine Liste. Echt zufällig, mit den sicheren Zufallszahlen des Browsers.
+Gira una ruleta de nombres, lanza moneda o dados, saca números, forma equipos justos o baraja una lista. Azar real con los números seguros del navegador.
+转姓名转盘、抛硬币、掷骰子、抽数字、公平分组或打乱清单。使用浏览器的安全随机数，真正随机。
+Крути колесо с именами, бросай монету и кубики, тяни числа, дели на команды или перемешивай список. Настоящая случайность от браузера.
+
+Wheel
+Rad
+Çark
+Glücksrad
+Ruleta
+转盘
+Колесо
+
+Coin
+Munt
+Yazı tura
+Münze
+Moneda
+硬币
+Монета
+
+Dice
+Dobbelstenen
+Zar
+Würfel
+Dados
+骰子
+Кубики
+
+Number
+Getal
+Sayı
+Zahl
+Número
+数字
+Число
+
+Teams
+Teams
+Takımlar
+Teams
+Equipos
+分组
+Команды
+
+Shuffle
+Schudden
+Karıştır
+Mischen
+Barajar
+打乱
+Перемешать
+
+Yes / No
+Ja / Nee
+Evet / Hayır
+Ja / Nein
+Sí / No
+是 / 否
+Да / Нет
+
+Letter
+Letter
+Harf
+Buchstabe
+Letra
+字母
+Буква
+
+Spin
+Draaien
+Çevir
+Drehen
+Girar
+旋转
+Крутить
+
+Options, one per line
+Opties, één per regel
+Seçenekler, her satıra bir tane
+Optionen, eine pro Zeile
+Opciones, una por línea
+选项，每行一个
+Варианты, по одному в строке
+
+Saved wheels
+Bewaarde raden
+Kayıtlı çarklar
+Gespeicherte Räder
+Ruletas guardadas
+已保存的转盘
+Сохранённые колёса
+
+Saved wheels ({n})
+Bewaarde raden ({n})
+Kayıtlı çarklar ({n})
+Gespeicherte Räder ({n})
+Ruletas guardadas ({n})
+已保存的转盘 ({n})
+Сохранённые колёса ({n})
+
+Save wheel
+Rad bewaren
+Çarkı kaydet
+Rad speichern
+Guardar ruleta
+保存转盘
+Сохранить колесо
+
+Remove the winner after each spin
+Winnaar na elke draai verwijderen
+Her çevirmeden sonra kazananı çıkar
+Gewinner nach jedem Dreh entfernen
+Quitar al ganador tras cada giro
+每次抽中后移除
+Убирать победителя после вращения
+
+Shuffle order
+Volgorde schudden
+Sırayı karıştır
+Reihenfolge mischen
+Barajar orden
+打乱顺序
+Перемешать порядок
+
+Restore removed
+Verwijderde terugzetten
+Çıkarılanları geri al
+Entfernte zurückholen
+Recuperar quitados
+恢复已移除
+Вернуть убранные
+
+Ask a yes-or-no question (optional)
+Stel een ja/nee-vraag (optioneel)
+Evet/hayır sorusu sor (isteğe bağlı)
+Stell eine Ja/Nein-Frage (optional)
+Haz una pregunta de sí o no (opcional)
+问一个是非题（选填）
+Задай вопрос «да или нет» (необязательно)
+
+Your question
+Je vraag
+Sorun
+Deine Frage
+Tu pregunta
+你的问题
+Твой вопрос
+
+Yes / No / Maybe
+Ja / Nee / Misschien
+Evet / Hayır / Belki
+Ja / Nein / Vielleicht
+Sí / No / Quizá
+是 / 否 / 也许
+Да / Нет / Возможно
+
+Magic answers
+Magische antwoorden
+Sihirli cevaplar
+Orakel-Antworten
+Respuestas mágicas
+神奇回答
+Волшебные ответы
+
+Ask
+Vraag
+Sor
+Fragen
+Preguntar
+提问
+Спросить
+
+Leave out hard letters (Q, X, Z, Y)
+Moeilijke letters overslaan (Q, X, Z, Y)
+Zor harfleri çıkar (Q, X, Z, Y)
+Schwere Buchstaben auslassen (Q, X, Z, Y)
+Omitir letras difíciles (Q, X, Z, Y)
+排除难字母 (Q, X, Z, Y)
+Без сложных букв (Q, X, Z, Y)
+
+No repeats until all are used
+Geen herhaling tot alles geweest is
+Hepsi kullanılana dek tekrar yok
+Keine Wiederholung, bis alle dran waren
+Sin repetir hasta usarlas todas
+用完之前不重复
+Без повторов, пока не выпадут все
+
+Pick a letter
+Kies een letter
+Harf seç
+Buchstabe ziehen
+Sacar letra
+抽一个字母
+Выбрать букву
+
+Great for Scattergories, word games and “name a country that starts with…”.
+Handig voor woordspelletjes en “noem een land dat begint met…”.
+İsim şehir gibi kelime oyunları için ideal.
+Ideal für Stadt-Land-Fluss und Wortspiele.
+Ideal para juegos de palabras como “di un país que empiece por…”.
+适合各种文字游戏，比如“说一个以…开头的国家”。
+Отлично для «городов» и других словесных игр.
+
+Flip
+Gooien
+At
+Werfen
+Lanzar
+抛
+Бросить
+
+Sides
+Zijden
+Yüz sayısı
+Seiten
+Caras
+面数
+Граней
+
+Roll
+Gooi
+Salla
+Würfeln
+Tirar
+掷
+Бросить
+
+From
+Van
+Başlangıç
+Von
+Desde
+从
+От
+
+to
+tot
+bitiş
+bis
+hasta
+到
+до
+
+· how many
+· hoeveel
+· kaç tane
+· wie viele
+· cuántos
+· 数量
+· сколько
+
+no repeats
+geen herhalingen
+tekrarsız
+ohne Wiederholung
+sin repetir
+不重复
+без повторов
+
+sorted
+gesorteerd
+sıralı
+sortiert
+ordenados
+排序
+по порядку
+
+Draw
+Trekken
+Çek
+Ziehen
+Sacar
+抽取
+Тянуть
+
+Number of teams
+Aantal teams
+Takım sayısı
+Anzahl Teams
+Número de equipos
+组数
+Число команд
+
+People per team
+Personen per team
+Takım başına kişi
+Personen pro Team
+Personas por equipo
+每组人数
+Человек в команде
+
+Make teams
+Teams maken
+Takım kur
+Teams bilden
+Formar equipos
+分组
+Разделить
+
+Names, one per line
+Namen, één per regel
+İsimler, her satıra bir tane
+Namen, einer pro Zeile
+Nombres, uno por línea
+姓名，每行一个
+Имена, по одному в строке
+
+Your list, one per line
+Je lijst, één per regel
+Listen, her satıra bir tane
+Deine Liste, eins pro Zeile
+Tu lista, una por línea
+你的清单，每行一项
+Твой список, по пункту в строке
+
+Team {n} · {n1}
+Team {n} · {n1}
+Takım {n} · {n1}
+Team {n} · {n1}
+Equipo {n} · {n1}
+第 {n} 组 · {n1}
+Команда {n} · {n1}
+
+Add some options →
+Voeg opties toe →
+Seçenek ekle →
+Optionen hinzufügen →
+Añade opciones →
+添加选项 →
+Добавь варианты →
+
+Add at least two options
+Voeg minstens twee opties toe
+En az iki seçenek ekle
+Mindestens zwei Optionen
+Añade al menos dos opciones
+请至少添加两个选项
+Нужно минимум два варианта
+
+Spun the wheel
+Rad gedraaid
+Çark çevrildi
+Rad gedreht
+Ruleta girada
+转动了转盘
+Колесо крутили
+
+Name this wheel
+Geef dit rad een naam
+Bu çarka ad ver
+Name für dieses Rad
+Nombre de la ruleta
+给转盘命名
+Назови колесо
+
+Nothing was removed
+Er is niets verwijderd
+Hiçbir şey çıkarılmamış
+Nichts wurde entfernt
+No se ha quitado nada
+没有移除任何项
+Ничего не убиралось
+
+Heads
+Kop
+Tura
+Kopf
+Cara
+正面
+Орёл
+
+Tails
+Munt
+Yazı
+Zahl
+Cruz
+反面
+Решка
+
+Heads {n} · Tails {n1} · {n2} flips
+Kop {n} · Munt {n1} · {n2} worpen
+Tura {n} · Yazı {n1} · {n2} atış
+Kopf {n} · Zahl {n1} · {n2} Würfe
+Cara {n} · Cruz {n1} · {n2} lanzamientos
+正面 {n} · 反面 {n1} · 共 {n2} 次
+Орёл {n} · Решка {n1} · бросков: {n2}
+
+Total {n}
+Totaal {n}
+Toplam {n}
+Summe {n}
+Total {n}
+合计 {n}
+Сумма {n}
+
+Total
+Totaal
+Toplam
+Summe
+Total
+合计
+Сумма
+
+Enter two whole numbers
+Vul twee hele getallen in
+İki tam sayı gir
+Gib zwei ganze Zahlen ein
+Introduce dos números enteros
+请输入两个整数
+Введи два целых числа
+
+Only {n} different numbers fit in that range
+In dat bereik passen maar {n} verschillende getallen
+Bu aralıkta yalnızca {n} farklı sayı var
+Der Bereich hat nur {n} verschiedene Zahlen
+En ese rango solo caben {n} números
+该范围只有 {n} 个不同数字
+В этом диапазоне только {n} разных чисел
+
+Add at least two names
+Voeg minstens twee namen toe
+En az iki isim ekle
+Mindestens zwei Namen
+Añade al menos dos nombres
+请至少添加两个名字
+Нужно минимум два имени
+
+Used: {x}
+Gebruikt: {x}
+Kullanılan: {x}
+Benutzt: {x}
+Usadas: {x}
+已用：{x}
+Были: {x}
+
+It is certain.
+Zeker weten.
+Kesinlikle.
+Ganz sicher.
+Es seguro.
+肯定是。
+Бесспорно.
+
+Without a doubt.
+Zonder twijfel.
+Hiç şüphesiz.
+Ohne Zweifel.
+Sin duda.
+毫无疑问。
+Без сомнений.
+
+Most likely.
+Zeer waarschijnlijk.
+Büyük ihtimalle.
+Sehr wahrscheinlich.
+Muy probable.
+很有可能。
+Скорее всего.
+
+Signs point to yes.
+Alles wijst op ja.
+İşaretler evet diyor.
+Die Zeichen sagen ja.
+Todo apunta a que sí.
+迹象表明是的。
+Знаки говорят «да».
+
+Ask again later.
+Vraag later opnieuw.
+Sonra tekrar sor.
+Frag später noch mal.
+Pregunta más tarde.
+晚点再问。
+Спроси позже.
+
+Better not tell you now.
+Dat zeg ik nu liever niet.
+Şimdi söylemesem iyi.
+Sag ich lieber noch nicht.
+Mejor no decírtelo ahora.
+现在最好不告诉你。
+Лучше пока не говорить.
+
+Cannot predict now.
+Nu niet te voorspellen.
+Şu an kestiremiyorum.
+Gerade nicht vorhersehbar.
+No puedo predecirlo ahora.
+现在无法预测。
+Сейчас не предсказать.
+
+Don't count on it.
+Reken er niet op.
+Pek güvenme.
+Verlass dich nicht drauf.
+No cuentes con ello.
+别指望了。
+Не рассчитывай.
+
+My reply is no.
+Mijn antwoord is nee.
+Cevabım hayır.
+Meine Antwort ist nein.
+Mi respuesta es no.
+我的回答是不。
+Мой ответ — нет.
+
+Very doubtful.
+Zeer twijfelachtig.
+Çok şüpheli.
+Sehr zweifelhaft.
+Muy dudoso.
+非常悬。
+Очень сомнительно.
+
+Outlook not so good.
+Ziet er niet best uit.
+Görünüm pek iyi değil.
+Sieht nicht gut aus.
+No pinta bien.
+前景不太妙。
+Перспективы так себе.
+
+Yes
+Ja
+Evet
+Ja
+Sí
+是
+Да
+
+No
+Nee
+Hayır
+Nein
+No
+否
+Нет
+
+Maybe
+Misschien
+Belki
+Vielleicht
+Quizá
+也许
+Возможно
+
+# TropPack
+Pack once,
+Eén keer pakken,
+Bir kez hazırlan,
+Einmal packen,
+Haz la maleta una vez,
+一次收拾，
+Собери раз —
+
+forget nothing.
+niets vergeten.
+hiçbir şeyi unutma.
+nichts vergessen.
+sin olvidar nada.
+什么都不落。
+ничего не забудь.
+
+Tell it how long, what weather and what you'll do. You get a full list with the right amounts to tick off.
+Vertel hoe lang, welk weer en wat je gaat doen. Je krijgt een complete lijst met de juiste aantallen om af te vinken.
+Kaç gün, hava nasıl ve ne yapacağını söyle. Doğru adetlerle işaretlenecek tam bir liste al.
+Sag, wie lange, welches Wetter und was du vorhast. Du bekommst eine komplette Liste mit passenden Mengen.
+Di cuántos días, qué tiempo y qué harás. Tendrás una lista completa con las cantidades para marcar.
+告诉它几天、什么天气、要做什么，即可得到数量合适、可逐项勾选的完整清单。
+Укажи срок, погоду и планы — получишь полный список с количеством.
+
+Your trip
+Je reis
+Gezin
+Deine Reise
+Tu viaje
+你的行程
+Твоя поездка
+
+Trip name
+Naam van de reis
+Gezinin adı
+Name der Reise
+Nombre del viaje
+行程名称
+Название поездки
+
+e.g. Lisbon in May
+bijv. Lissabon in mei
+örn. Mayısta Lizbon
+z. B. Lissabon im Mai
+p. ej. Lisboa en mayo
+如：五月的里斯本
+напр. Лиссабон в мае
+
+Nights:
+Nachten:
+Gece:
+Nächte:
+Noches:
+晚数：
+Ночей:
+
+Weather
+Weer
+Hava
+Wetter
+Tiempo
+天气
+Погода
+
+What you'll do
+Wat je gaat doen
+Ne yapacaksın
+Was du vorhast
+Qué harás
+活动安排
+Чем займёшься
+
+Going abroad
+Naar het buitenland
+Yurt dışı
+Ins Ausland
+Al extranjero
+出国
+За границу
+
+Flying
+Vliegen
+Uçakla
+Flug
+En avión
+乘飞机
+Самолётом
+
+Hand luggage only
+Alleen handbagage
+Yalnız el bagajı
+Nur Handgepäck
+Solo equipaje de mano
+仅随身行李
+Только ручная кладь
+
+hand luggage
+handbagage
+el bagajı
+Handgepäck
+equipaje de mano
+随身行李
+ручная кладь
+
+I can do laundry there
+Ik kan er wassen
+Orada çamaşır yıkayabilirim
+Ich kann dort waschen
+Puedo lavar allí
+那里可以洗衣服
+Там можно постирать
+
+laundry
+wassen
+çamaşır
+Wäsche
+lavandería
+可洗衣
+стирка
+
+Make my list
+Maak mijn lijst
+Listemi yap
+Liste erstellen
+Crear mi lista
+生成清单
+Составить список
+
+Saved lists
+Bewaarde lijsten
+Kayıtlı listeler
+Gespeicherte Listen
+Listas guardadas
+已保存清单
+Сохранённые списки
+
+No list yet
+Nog geen lijst
+Henüz liste yok
+Noch keine Liste
+Aún no hay lista
+还没有清单
+Списка пока нет
+
+Fill in your trip on the left and press “Make my list”.
+Vul links je reis in en druk op “Maak mijn lijst”.
+Soldan gezini doldur ve “Listemi yap”a bas.
+Fülle links deine Reise aus und drücke „Liste erstellen“.
+Rellena tu viaje a la izquierda y pulsa “Crear mi lista”.
+在左侧填写行程，然后点“生成清单”。
+Заполни поездку слева и нажми «Составить список».
+
+Print
+Afdrukken
+Yazdır
+Drucken
+Imprimir
+打印
+Печать
+
+✦ What am I forgetting?
+✦ Wat vergeet ik?
+✦ Neyi unutuyorum?
+✦ Was fehlt mir?
+✦ ¿Qué se me olvida?
+✦ 我忘了什么？
+✦ Что я забыл?
+
+Untick all
+Alles uitvinken
+Tüm işaretleri kaldır
+Alle Haken entfernen
+Desmarcar todo
+取消全部勾选
+Снять все отметки
+
+Add your own item
+Eigen item toevoegen
+Kendi eşyanı ekle
+Eigenen Gegenstand hinzufügen
+Añade algo tuyo
+添加自定义物品
+Добавить своё
+
+Item
+Item
+Eşya
+Gegenstand
+Artículo
+物品
+Вещь
+
+Category
+Categorie
+Kategori
+Kategorie
+Categoría
+类别
+Категория
+
+☀️ Hot
+☀️ Heet
+☀️ Sıcak
+☀️ Heiß
+☀️ Calor
+☀️ 炎热
+☀️ Жара
+
+🌤 Mild
+🌤 Zacht
+🌤 Ilık
+🌤 Mild
+🌤 Templado
+🌤 温和
+🌤 Тепло
+
+🧣 Cold
+🧣 Koud
+🧣 Soğuk
+🧣 Kalt
+🧣 Frío
+🧣 寒冷
+🧣 Холодно
+
+🌧 Rain
+🌧 Regen
+🌧 Yağmur
+🌧 Regen
+🌧 Lluvia
+🌧 有雨
+🌧 Дождь
+
+❄️ Snow
+❄️ Sneeuw
+❄️ Kar
+❄️ Schnee
+❄️ Nieve
+❄️ 有雪
+❄️ Снег
+
+🏙 City
+🏙 Stad
+🏙 Şehir
+🏙 Stadt
+🏙 Ciudad
+🏙 城市
+🏙 Город
+
+🏖 Beach
+🏖 Strand
+🏖 Plaj
+🏖 Strand
+🏖 Playa
+🏖 海滩
+🏖 Пляж
+
+🥾 Hiking
+🥾 Wandelen
+🥾 Yürüyüş
+🥾 Wandern
+🥾 Senderismo
+🥾 徒步
+🥾 Походы
+
+💼 Work
+💼 Werk
+💼 İş
+💼 Arbeit
+💼 Trabajo
+💼 工作
+💼 Работа
+
+⛷ Skiing
+⛷ Skiën
+⛷ Kayak
+⛷ Skifahren
+⛷ Esquí
+⛷ 滑雪
+⛷ Лыжи
+
+⛺ Camping
+⛺ Kamperen
+⛺ Kamp
+⛺ Camping
+⛺ Camping
+⛺ 露营
+⛺ Кемпинг
+
+🎪 Festival
+🎪 Festival
+🎪 Festival
+🎪 Festival
+🎪 Festival
+🎪 音乐节
+🎪 Фестиваль
+
+🍷 Going out
+🍷 Uitgaan
+🍷 Gece hayatı
+🍷 Ausgehen
+🍷 Salir
+🍷 外出娱乐
+🍷 Вечеринки
+
+🏃 Sport
+🏃 Sport
+🏃 Spor
+🏃 Sport
+🏃 Deporte
+🏃 运动
+🏃 Спорт
+
+🍼 With a baby
+🍼 Met een baby
+🍼 Bebekle
+🍼 Mit Baby
+🍼 Con un bebé
+🍼 带宝宝
+🍼 С малышом
+
+Documents
+Documenten
+Belgeler
+Dokumente
+Documentos
+证件
+Документы
+
+Clothes
+Kleding
+Giysiler
+Kleidung
+Ropa
+衣物
+Одежда
+
+Shoes
+Schoenen
+Ayakkabı
+Schuhe
+Calzado
+鞋子
+Обувь
+
+Toiletries
+Toiletartikelen
+Bakım ürünleri
+Toilettenartikel
+Aseo
+洗漱用品
+Гигиена
+
+Tech
+Techniek
+Teknoloji
+Technik
+Tecnología
+电子设备
+Техника
+
+Activity
+Activiteit
+Aktivite
+Aktivität
+Actividad
+活动用品
+Для занятий
+
+Extras
+Extra's
+Ekstralar
+Extras
+Extras
+其他
+Дополнительно
+
+Passport or ID card
+Paspoort of ID-kaart
+Pasaport veya kimlik
+Reisepass oder Ausweis
+Pasaporte o DNI
+护照或身份证
+Паспорт или удостоверение
+
+Tickets and bookings
+Tickets en boekingen
+Biletler ve rezervasyonlar
+Tickets und Buchungen
+Billetes y reservas
+票据和预订单
+Билеты и брони
+
+Bank cards and some cash
+Bankpassen en wat contant geld
+Banka kartları ve biraz nakit
+Karten und etwas Bargeld
+Tarjetas y algo de efectivo
+银行卡和少量现金
+Карты и немного наличных
+
+Travel insurance details
+Reisverzekeringsgegevens
+Seyahat sigortası bilgileri
+Reiseversicherungsdaten
+Datos del seguro de viaje
+旅行保险信息
+Данные страховки
+
+Driving licence
+Rijbewijs
+Ehliyet
+Führerschein
+Carné de conducir
+驾照
+Водительские права
+
+Visa or entry permit (check if you need one)
+Visum of inreisvergunning (check of je die nodig hebt)
+Vize veya giriş izni (gerekip gerekmediğine bak)
+Visum oder Einreisegenehmigung (prüfe, ob nötig)
+Visado o permiso (comprueba si lo necesitas)
+签证或入境许可（确认是否需要）
+Виза или разрешение на въезд (проверь, нужно ли)
+
+Photo or copy of your passport (kept separately)
+Foto of kopie van je paspoort (apart bewaren)
+Pasaport fotoğrafı veya kopyası (ayrı sakla)
+Foto oder Kopie des Passes (getrennt aufbewahren)
+Foto o copia del pasaporte (aparte)
+护照照片或复印件（分开存放）
+Фото или копия паспорта (отдельно)
+
+Pen for arrival forms
+Pen voor aankomstformulieren
+Giriş formları için kalem
+Stift für Einreiseformulare
+Bolígrafo para los formularios
+填表用的笔
+Ручка для анкет
+
+Ski pass or lift booking
+Skipas of liftreservering
+Kayak kartı veya lift rezervasyonu
+Skipass oder Liftbuchung
+Forfait o reserva de remontes
+雪票或缆车预订
+Ски-пасс или бронь подъёмника
+
+Underwear
+Ondergoed
+İç çamaşırı
+Unterwäsche
+Ropa interior
+内衣裤
+Нижнее бельё
+
+Socks
+Sokken
+Çorap
+Socken
+Calcetines
+袜子
+Носки
+
+T-shirts / tops
+T-shirts / tops
+Tişört / üst
+T-Shirts / Oberteile
+Camisetas / tops
+T 恤/上衣
+Футболки и топы
+
+Trousers / jeans
+Broeken / jeans
+Pantolon / kot
+Hosen / Jeans
+Pantalones / vaqueros
+长裤/牛仔裤
+Брюки и джинсы
+
+Shorts / skirts
+Shorts / rokken
+Şort / etek
+Shorts / Röcke
+Shorts / faldas
+短裤/裙子
+Шорты и юбки
+
+Sleepwear
+Nachtkleding
+Pijama
+Schlafkleidung
+Pijama
+睡衣
+Пижама
+
+Sweater or hoodie
+Trui of hoodie
+Kazak veya kapüşonlu
+Pullover oder Hoodie
+Jersey o sudadera
+毛衣或卫衣
+Свитер или худи
+
+Warm coat
+Warme jas
+Kalın mont
+Warmer Mantel
+Abrigo
+厚外套
+Тёплая куртка
+
+Hat, gloves and scarf
+Muts, handschoenen en sjaal
+Bere, eldiven ve atkı
+Mütze, Handschuhe, Schal
+Gorro, guantes y bufanda
+帽子、手套和围巾
+Шапка, перчатки и шарф
+
+Thermal base layers
+Thermokleding
+Termal içlik
+Thermounterwäsche
+Ropa térmica
+保暖内衣
+Термобельё
+
+Rain jacket
+Regenjas
+Yağmurluk
+Regenjacke
+Chubasquero
+雨衣
+Дождевик
+
+Swimwear
+Zwemkleding
+Mayo
+Badesachen
+Bañador
+泳衣
+Купальник или плавки
+
+Sun hat
+Zonnehoed
+Güneş şapkası
+Sonnenhut
+Sombrero para el sol
+遮阳帽
+Панама
+
+Smart outfit
+Nette outfit
+Şık kıyafet
+Schickes Outfit
+Ropa elegante
+正装
+Нарядный комплект
+
+Sportswear
+Sportkleding
+Spor kıyafeti
+Sportkleidung
+Ropa deportiva
+运动服
+Спортивная одежда
+
+Comfortable walking shoes
+Comfortabele wandelschoenen
+Rahat yürüyüş ayakkabısı
+Bequeme Laufschuhe
+Zapatos cómodos
+舒适的步行鞋
+Удобная обувь
+
+Hiking boots
+Wandelschoenen
+Yürüyüş botu
+Wanderschuhe
+Botas de senderismo
+登山鞋
+Треккинговые ботинки
+
+Waterproof boots
+Waterdichte laarzen
+Su geçirmez bot
+Wasserfeste Stiefel
+Botas impermeables
+防水靴
+Непромокаемые ботинки
+
+Smart shoes
+Nette schoenen
+Şık ayakkabı
+Schicke Schuhe
+Zapatos de vestir
+正装鞋
+Туфли
+
+Sports shoes
+Sportschoenen
+Spor ayakkabı
+Sportschuhe
+Zapatillas
+运动鞋
+Кроссовки
+
+Toothbrush and toothpaste
+Tandenborstel en tandpasta
+Diş fırçası ve macunu
+Zahnbürste und Zahnpasta
+Cepillo y pasta de dientes
+牙刷牙膏
+Зубная щётка и паста
+
+Deodorant
+Deodorant
+Deodorant
+Deo
+Desodorante
+止汗露
+Дезодорант
+
+Shampoo and shower gel
+Shampoo en douchegel
+Şampuan ve duş jeli
+Shampoo und Duschgel
+Champú y gel
+洗发水和沐浴露
+Шампунь и гель для душа
+
+Skincare and moisturiser
+Huidverzorging en crème
+Cilt bakımı ve nemlendirici
+Hautpflege und Creme
+Cuidado de la piel e hidratante
+护肤品
+Уход и крем
+
+Razor
+Scheermes
+Tıraş bıçağı
+Rasierer
+Maquinilla
+剃须刀
+Бритва
+
+Sunscreen
+Zonnebrand
+Güneş kremi
+Sonnencreme
+Protector solar
+防晒霜
+Солнцезащитный крем
+
+Lip balm
+Lippenbalsem
+Dudak kremi
+Lippenbalsam
+Bálsamo labial
+润唇膏
+Бальзам для губ
+
+Clear bag for liquids (100 ml bottles)
+Doorzichtig zakje voor vloeistoffen (flesjes van 100 ml)
+Sıvılar için şeffaf poşet (100 ml şişeler)
+Klarer Beutel für Flüssigkeiten (100-ml-Flaschen)
+Bolsa transparente para líquidos (botes de 100 ml)
+液体透明袋（100 毫升瓶）
+Прозрачный пакет для жидкостей (до 100 мл)
+
+Your medication
+Je medicijnen
+İlaçların
+Deine Medikamente
+Tu medicación
+你的药品
+Твои лекарства
+
+Painkillers
+Pijnstillers
+Ağrı kesici
+Schmerzmittel
+Analgésicos
+止痛药
+Обезболивающее
+
+Plasters
+Pleisters
+Yara bandı
+Pflaster
+Tiritas
+创可贴
+Пластыри
+
+Insect repellent
+Muggenspray
+Sinek kovucu
+Insektenschutz
+Repelente
+驱蚊液
+Репеллент
+
+Hand sanitiser
+Handgel
+El dezenfektanı
+Handdesinfektion
+Gel de manos
+免洗洗手液
+Антисептик
+
+Earplugs and eye mask
+Oordoppen en slaapmasker
+Kulak tıkacı ve göz bandı
+Ohrstöpsel und Schlafmaske
+Tapones y antifaz
+耳塞和眼罩
+Беруши и маска для сна
+
+Small first-aid kit
+Kleine EHBO-set
+Küçük ilk yardım çantası
+Kleines Erste-Hilfe-Set
+Botiquín pequeño
+小急救包
+Маленькая аптечка
+
+Baby thermometer and baby paracetamol
+Babythermometer en baby-paracetamol
+Bebek ateş ölçeri ve parasetamolü
+Babythermometer und Baby-Paracetamol
+Termómetro y paracetamol infantil
+婴儿体温计和退烧药
+Детский термометр и парацетамол
+
+Phone and charger
+Telefoon en oplader
+Telefon ve şarj aleti
+Handy und Ladegerät
+Móvil y cargador
+手机和充电器
+Телефон и зарядка
+
+Power bank
+Powerbank
+Powerbank
+Powerbank
+Batería externa
+充电宝
+Пауэрбанк
+
+Headphones
+Koptelefoon
+Kulaklık
+Kopfhörer
+Auriculares
+耳机
+Наушники
+
+Travel adapter
+Reisstekker
+Priz adaptörü
+Reiseadapter
+Adaptador de enchufe
+转换插头
+Переходник
+
+Laptop and charger
+Laptop en oplader
+Dizüstü ve şarj aleti
+Laptop und Ladegerät
+Portátil y cargador
+笔记本电脑和充电器
+Ноутбук и зарядка
+
+Camera
+Camera
+Fotoğraf makinesi
+Kamera
+Cámara
+相机
+Камера
+
+Day bag
+Dagrugzak
+Günlük çanta
+Tagesrucksack
+Mochila de día
+随身小包
+Дневной рюкзак
+
+Beach towel
+Strandlaken
+Plaj havlusu
+Strandtuch
+Toalla de playa
+沙滩巾
+Пляжное полотенце
+
+Sunglasses
+Zonnebril
+Güneş gözlüğü
+Sonnenbrille
+Gafas de sol
+太阳镜
+Солнцезащитные очки
+
+Daypack and water bottle
+Dagrugzak en waterfles
+Sırt çantası ve matara
+Rucksack und Trinkflasche
+Mochila y botella
+背包和水壶
+Рюкзак и бутылка воды
+
+Ski jacket and trousers
+Skijas en -broek
+Kayak montu ve pantolonu
+Skijacke und -hose
+Chaqueta y pantalón de esquí
+滑雪服和滑雪裤
+Лыжная куртка и брюки
+
+Goggles and helmet
+Skibril en helm
+Gözlük ve kask
+Skibrille und Helm
+Gafas y casco
+雪镜和头盔
+Очки и шлем
+
+Tent and sleeping bag
+Tent en slaapzak
+Çadır ve uyku tulumu
+Zelt und Schlafsack
+Tienda y saco
+帐篷和睡袋
+Палатка и спальник
+
+Sleeping mat and pillow
+Slaapmat en kussen
+Mat ve yastık
+Isomatte und Kissen
+Esterilla y almohada
+睡垫和枕头
+Коврик и подушка
+
+Camping stove, gas and lighter
+Brander, gas en aansteker
+Kamp ocağı, gaz ve çakmak
+Kocher, Gas und Feuerzeug
+Hornillo, gas y mechero
+炉头、气罐和打火机
+Горелка, газ и зажигалка
+
+Offline maps downloaded
+Offline kaarten gedownload
+Çevrimdışı haritalar indirildi
+Offline-Karten geladen
+Mapas sin conexión descargados
+已下载离线地图
+Скачаны офлайн-карты
+
+Ski gloves and neck warmer
+Skihandschoenen en nekwarmer
+Kayak eldiveni ve boyunluk
+Skihandschuhe und Halswärmer
+Guantes de esquí y braga
+滑雪手套和脖套
+Лыжные перчатки и бафф
+
+Snorkel and mask
+Snorkel en duikbril
+Şnorkel ve maske
+Schnorchel und Maske
+Tubo y máscara
+呼吸管和面镜
+Трубка и маска
+
+Gym towel and lock
+Sporthanddoek en slot
+Spor havlusu ve kilit
+Sporthandtuch und Schloss
+Toalla y candado
+运动毛巾和锁
+Полотенце и замок
+
+Head torch
+Hoofdlamp
+Kafa lambası
+Stirnlampe
+Frontal
+头灯
+Налобный фонарь
+
+Pocket knife (checked luggage only)
+Zakmes (alleen in ruimbagage)
+Çakı (yalnız kayıtlı bagajda)
+Taschenmesser (nur im Aufgabegepäck)
+Navaja (solo en equipaje facturado)
+小刀（仅限托运）
+Нож (только в багаже)
+
+Festival ticket or wristband
+Festivalticket of polsbandje
+Festival bileti veya bilekliği
+Festivalticket oder Armband
+Entrada o pulsera del festival
+音乐节门票或手环
+Билет или браслет фестиваля
+
+Poncho
+Poncho
+Panço
+Poncho
+Poncho
+雨披
+Пончо
+
+Notebook and pen
+Notitieboek en pen
+Defter ve kalem
+Notizbuch und Stift
+Cuaderno y boli
+本子和笔
+Блокнот и ручка
+
+Nappies and wipes
+Luiers en doekjes
+Bebek bezi ve mendil
+Windeln und Feuchttücher
+Pañales y toallitas
+尿布和湿巾
+Подгузники и салфетки
+
+Baby food and bottles
+Babyvoeding en flesjes
+Mama ve biberon
+Babynahrung und Fläschchen
+Comida y biberones
+辅食和奶瓶
+Детское питание и бутылочки
+
+Pram or carrier
+Kinderwagen of draagzak
+Bebek arabası veya kanguru
+Kinderwagen oder Trage
+Carrito o mochila portabebés
+推车或背带
+Коляска или переноска
+
+Changing mat and spare baby clothes
+Verschoonmat en reservekleertjes
+Alt açma minderi ve yedek giysi
+Wickelunterlage und Ersatzkleidung
+Cambiador y ropa de repuesto
+尿布垫和备用衣服
+Пелёнка и запасная одежда
+
+Baby sunhat and sunscreen for kids
+Zonnehoedje en kinderzonnebrand
+Bebek şapkası ve çocuk güneş kremi
+Babysonnenhut und Kindersonnencreme
+Gorrito y protector infantil
+婴儿遮阳帽和儿童防晒
+Панамка и детский крем от солнца
+
+Reusable water bottle
+Herbruikbare waterfles
+Matara
+Wiederverwendbare Flasche
+Botella reutilizable
+随行水杯
+Многоразовая бутылка
+
+Snacks for the journey
+Snacks voor onderweg
+Yol için atıştırmalık
+Snacks für unterwegs
+Picoteo para el viaje
+路上的零食
+Перекус в дорогу
+
+Book or e-reader
+Boek of e-reader
+Kitap veya e-okuyucu
+Buch oder E-Reader
+Libro o lector
+书或电子书阅读器
+Книга или ридер
+
+Travel pillow
+Reiskussen
+Boyun yastığı
+Reisekissen
+Almohada de viaje
+旅行枕
+Дорожная подушка
+
+Umbrella
+Paraplu
+Şemsiye
+Regenschirm
+Paraguas
+雨伞
+Зонт
+
+Laundry bag
+Waszak
+Çamaşır torbası
+Wäschebeutel
+Bolsa de ropa sucia
+脏衣袋
+Мешок для белья
+
+Small padlock
+Klein hangslot
+Küçük asma kilit
+Kleines Schloss
+Candado pequeño
+小挂锁
+Маленький замок
+
+Foldable tote or shopping bag
+Opvouwbare tas
+Katlanır çanta
+Faltbare Tasche
+Bolsa plegable
+折叠购物袋
+Складная сумка
+
+Cards or a small game
+Speelkaarten of een klein spel
+İskambil veya küçük bir oyun
+Karten oder kleines Spiel
+Cartas o un juego pequeño
+纸牌或小游戏
+Карты или маленькая игра
+
+Gaffer tape and a few zip ties
+Ducttape en wat tiewraps
+Bant ve birkaç plastik kelepçe
+Gewebeband und Kabelbinder
+Cinta americana y bridas
+强力胶带和扎带
+Скотч и стяжки
+
+Trip of {n} nights
+Reis van {n} nacht|Reis van {n} nachten
+{n} gecelik gezi
+Reise mit {n} Nacht|Reise mit {n} Nächten
+Viaje de {n} noche|Viaje de {n} noches
+{n} 晚的行程
+Поездка на {n} ночь|Поездка на {n} ночи|Поездка на {n} ночей
+
+Trip of {n} night
+Reis van {n} nacht
+{n} gecelik gezi
+Reise mit {n} Nacht
+Viaje de {n} noche
+{n} 晚的行程
+Поездка на {n} ночь
+
+{n} night
+{n} nacht
+{n} gece
+{n} Nacht
+{n} noche
+{n} 晚
+{n} ночь
+
+Made a packing list
+Paklijst gemaakt
+Valiz listesi yapıldı
+Packliste erstellt
+Lista creada
+生成了行李清单
+Составлен список вещей
+
+Delete list
+Lijst verwijderen
+Listeyi sil
+Liste löschen
+Eliminar lista
+删除清单
+Удалить список
+
+Delete {x}
+{x} verwijderen
+{x} sil
+{x} löschen
+Eliminar {x}
+删除 {x}
+Удалить {x}
+
+All packed. Have a great trip! ✈️
+Alles ingepakt. Goede reis! ✈️
+Her şey hazır. İyi yolculuklar! ✈️
+Alles gepackt. Gute Reise! ✈️
+Todo listo. ¡Buen viaje! ✈️
+全部收拾好了，旅途愉快！✈️
+Всё собрано. Счастливого пути! ✈️
+
+Make a list first
+Maak eerst een lijst
+Önce bir liste yap
+Erstelle erst eine Liste
+Primero crea una lista
+请先生成清单
+Сначала составь список
+
+To buy for {x}
+Te kopen voor {x}
+{x} için alınacaklar
+Einkäufe für {x}
+Comprar para {x}
+为 {x} 采购
+Купить для: {x}
+
+List copied
+Lijst gekopieerd
+Liste kopyalandı
+Liste kopiert
+Lista copiada
+清单已复制
+Список скопирован
+
+Make a packing list in TropPack first.
+Maak eerst een paklijst in TropPack.
+Önce TropPack'te valiz listesi yap.
+Erstelle erst eine Packliste in TropPack.
+Primero crea una lista en TropPack.
+请先在 TropPack 生成清单。
+Сначала составь список в TropPack.
+
+Already on “{x1}”.
+Staat al op “{x1}”.
+“{x1}” listesinde zaten var.
+Schon auf „{x1}“.
+Ya está en “{x1}”.
+“{x1}”中已有。
+Уже есть в «{x1}».
+

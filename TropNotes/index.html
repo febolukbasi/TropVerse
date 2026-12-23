@@ -81,7 +81,7 @@
       <aside class="side">
         <div class="tv-row"><input class="tv-input" type="search" id="search" style="flex:1 1 100%" placeholder="Search notes…" aria-label="Search notes"><button class="tv-btn" type="button" id="todayBtn" title="Open today's daily note">📅 Today</button><button class="tv-btn tv-btn--primary" type="button" id="newBtn" title="New note (Alt+N)">＋ New</button></div>
         <div class="tv-row" style="gap:6px"><select class="tv-select" id="tpl" aria-label="New note from a template" style="flex:1"><option value="">＋ From a template…</option><option value="daily">📅 Daily note</option><option value="meeting">👥 Meeting notes</option><option value="todo">✅ To-do list</option><option value="idea">💡 Idea</option><option value="recipe">🍳 Recipe</option><option value="book">📚 Book notes</option></select><select class="tv-select" id="sort" aria-label="Sort notes" style="width:auto"><option value="updated">Recent</option><option value="created">Newest</option><option value="title">A–Z</option></select></div>
-        <div class="tags" id="tags"></div>
+        <div class="tags" id="tags" translate="no"></div>
         <ul class="nlist" id="list"></ul>
         <p class="tv-small" id="count"></p>
         <div class="tv-row">
@@ -103,7 +103,7 @@
         </div>
         <div class="ebody" id="ebody">
           <textarea class="src" id="src" spellcheck="true" aria-label="Note text (Markdown)" placeholder="# Title&#10;&#10;Start typing. The first line is the title.&#10;&#10;- [ ] a checkbox&#10;- **bold**, *italic*, `code`"></textarea>
-          <article class="prev" id="prev"></article>
+          <article class="prev" id="prev" translate="no"></article>
         </div>
       </section>
     </div>
