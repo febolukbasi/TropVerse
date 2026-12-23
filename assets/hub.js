@@ -137,14 +137,10 @@
     row.scrollLeft = x;
     if (hadId) { const again = [...row.children].find((b) => b.dataset.pick === hadId); if (again) again.focus({ preventScroll: true }); }
     const list = q ? inOrder.filter((s) => hay(s).includes(q)) : listFor(pick);
-    // searching always shows descriptions; "All" in the list is sorted into its categories
+    // searching always shows descriptions
     const v = q ? "list" : view(), grid = $("grid");
     grid.className = "hub-tools is-" + v;
-    if (v === "list" && !q && pick === "all") {
-      const mine = favs.map(TV.find).filter(Boolean);
-      grid.innerHTML = (mine.length ? group("★ Favourites", "var(--tv-warn)", mine) : "") +
-        TV.categories.map((c) => { const l = sites.filter((s) => s.cat === c && !mine.includes(s)); return l.length ? group(esc(c), hue(c), l) : ""; }).join("");
-    } else grid.innerHTML = group("", "", list, q);
+    grid.innerHTML = group("", "", list, q); // "All" is one list with no category headings, favourites first
     $("viewBtn").hidden = !!q;
     $("viewBtn").textContent = view() === "icons" ? "☰ Show as list" : "⊞ Show as icons";
     document.querySelectorAll("#orrery [data-pick]").forEach((b) => b.setAttribute("aria-pressed", !q && b.dataset.pick === pick && pick !== "all"));
