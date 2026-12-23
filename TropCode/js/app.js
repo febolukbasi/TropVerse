@@ -664,7 +664,7 @@ function playOracle(lang, item, card) {
   const st = { id: item.id };
   const q = item.q || (lang === "py" || lang === "js" ? "What does this print?" : "What is the output?");
   card.innerHTML = head(lang, "oracle", item) + `<div class="q">${esc(q)}</div><pre class="code">${hlCode(item.code, lang)}</pre>
-    <div class="opts">${item.opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
+    <div translate="no" class="opts">${item.opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
     <div class="actions"><button class="btn sm" data-hint>Hint: remove two</button><button class="btn sm ghost" data-skip>Skip</button><span class="sp"></span><span class="after"></span></div>
     <div class="fb hidden"></div>` + revealBlock(`<b>Answer:</b> <code>${esc(item.opts[item.ans])}</code><p style="margin:8px 0 0">${esc(item.why)}</p>`);
   const opts = $$(".opt", card);
@@ -687,7 +687,7 @@ function playOracle(lang, item, card) {
 function playBug(lang, item, card) {
   const st = { id: item.id };
   card.innerHTML = head(lang, "bugs", item) + `<div class="q">${esc(item.title)}: click the buggy line</div><div class="goal"><b>Goal:</b> ${esc(item.goal)}</div>
-    <div class="lines">${item.lines.map((l, i) => `<button class="ln" data-i="${i}"><span class="no">${i + 1}</span><span>${hlCode(l, lang) || " "}</span></button>`).join("")}</div>
+    <div translate="no" class="lines">${item.lines.map((l, i) => `<button class="ln" data-i="${i}"><span class="no">${i + 1}</span><span>${hlCode(l, lang) || " "}</span></button>`).join("")}</div>
     <div class="actions"><button class="btn sm" data-hint>Hint: narrow it down</button><button class="btn sm ghost" data-skip>Skip</button><span class="sp"></span><span class="after"></span></div>
     <div class="fb hidden"></div>` + revealBlock(`<b>Line ${item.bug + 1}</b> is the bug. Fix:<pre>${esc(item.fix.trim())}</pre><p style="margin:8px 0 0">${esc(item.why)}</p>`);
   const lines = $$(".ln", card);

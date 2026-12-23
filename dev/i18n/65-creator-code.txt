@@ -1,0 +1,2167 @@
+Stuck for a video?
+Geen video-idee?
+Video fikri yok mu?
+Keine Videoidee?
+¿Sin idea de vídeo?
+不知道拍什么？
+Нет идеи для видео?
+
+Shuffle one up.
+Husselen maar.
+Karıştır, bul.
+Einfach mischen.
+Saca una al azar.
+随机来一个。
+Перемешай.
+
+🔀 Shuffle
+🔀 Husselen
+🔀 Karıştır
+🔀 Mischen
+🔀 Otras
+🔀 换一批
+🔀 Перемешать
+
+Video ideas
+Video-ideeën
+Video fikirleri
+Videoideen
+Ideas de vídeo
+视频点子
+Идеи для видео
+
+Saved ideas
+Bewaarde ideeën
+Kayıtlı fikirler
+Gespeicherte Ideen
+Ideas guardadas
+已存点子
+Сохранённые идеи
+
+Nothing saved yet. Press Save on an idea to keep it here.
+Nog niets bewaard. Tik op Bewaren bij een idee.
+Henüz kayıt yok. Bir fikirde Kaydet'e bas.
+Noch nichts gespeichert. Bei einer Idee auf Speichern drücken.
+Nada guardado. Pulsa Guardar en una idea.
+还没有保存。点点子上的“保存”。
+Пока пусто. Нажми «Сохранить» у идеи.
+
+Save: {x}
+Bewaren: {x}
+Kaydet: {x}
+Speichern: {x}
+Guardar: {x}
+保存：{x}
+Сохранить: {x}
+
+Copy: {x}
+Kopiëren: {x}
+Kopyala: {x}
+Kopieren: {x}
+Copiar: {x}
+复制：{x}
+Копировать: {x}
+
+TropCreator sections
+TropCreator-onderdelen
+TropCreator bölümleri
+TropCreator-Bereiche
+Secciones de TropCreator
+TropCreator 分区
+Разделы TropCreator
+
+Ideas
+Ideeën
+Fikirler
+Ideen
+Ideas
+点子
+Идеи
+
+Studio
+Studio
+Stüdyo
+Studio
+Estudio
+工作室
+Студия
+
+Calendar
+Kalender
+Takvim
+Kalender
+Calendario
+日历
+Календарь
+
+Guide
+Gids
+Rehber
+Guide
+Guía
+指南
+Гид
+
+Already in your calendar
+Staat al in je kalender
+Zaten takviminde
+Schon im Kalender
+Ya está en tu calendario
+已在日历中
+Уже в календаре
+
+Added to the calendar
+Aan de kalender toegevoegd
+Takvime eklendi
+Zum Kalender hinzugefügt
+Añadido al calendario
+已加入日历
+Добавлено в календарь
+
+Removed from saved
+Uit bewaard gehaald
+Kayıtlılardan çıkarıldı
+Aus Gespeichertem entfernt
+Quitado de guardados
+已取消保存
+Убрано из сохранённых
+
+Deleted
+Verwijderd
+Silindi
+Gelöscht
+Eliminado
+已删除
+Удалено
+
+Couldn't copy. Select the text instead.
+Kopiëren mislukt. Selecteer de tekst.
+Kopyalanamadı. Metni seç.
+Kopieren fehlgeschlagen. Text markieren.
+No se pudo copiar. Selecciona el texto.
+复制失败，请选中文本。
+Не скопировалось. Выдели текст.
+
+Shape it
+Vorm het
+Şekillendir
+Form es,
+Dale forma
+打磨好
+Доведи до ума
+
+before you shoot it.
+voor je filmt.
+çekmeden önce.
+bevor du drehst.
+antes de grabar.
+再开拍。
+до съёмки.
+
+Test a title, preview a thumbnail at phone size and plan a script or a stream. Everything stays on your device.
+Test een titel, bekijk een thumbnail op telefoonformaat en plan een script of stream. Alles blijft op je apparaat.
+Başlık dene, küçük resmi telefon boyutunda gör, metin veya yayın planla. Her şey cihazında kalır.
+Titel testen, Thumbnail in Handygröße prüfen, Skript oder Stream planen. Alles bleibt lokal.
+Prueba un título, mira la miniatura en tamaño móvil y planifica un guion o directo. Todo queda en tu dispositivo.
+测试标题、按手机尺寸预览缩略图、规划脚本或直播，数据都在本设备。
+Проверь заголовок, превью в размере телефона, спланируй сценарий или стрим. Всё остаётся на устройстве.
+
+Titles & hooks
+Titels en openers
+Başlık ve kancalar
+Titel & Aufhänger
+Títulos y ganchos
+标题与开场
+Заголовки и зацепки
+
+Thumbnail
+Thumbnail
+Küçük resim
+Thumbnail
+Miniatura
+缩略图
+Превью-картинка
+
+Script & stream
+Script en stream
+Metin ve yayın
+Skript & Stream
+Guion y directo
+脚本与直播
+Сценарий и стрим
+
+Your title
+Je titel
+Başlığın
+Dein Titel
+Tu título
+你的标题
+Твой заголовок
+
+What is the video about?
+Waar gaat de video over?
+Video ne hakkında?
+Worum geht's im Video?
+¿De qué va el vídeo?
+视频讲什么？
+О чём видео?
+
+Title shapes
+Titelvormen
+Başlık kalıpları
+Titelmuster
+Fórmulas de título
+标题套路
+Шаблоны заголовков
+
+Opening lines
+Openingszinnen
+Açılış cümleleri
+Einstiegssätze
+Frases de inicio
+开场白
+Первые фразы
+
+Choose a picture
+Kies een afbeelding
+Görsel seç
+Bild wählen
+Elegir imagen
+选择图片
+Выбрать картинку
+
+The picture stays on your device. It is not uploaded.
+De afbeelding blijft op je apparaat en wordt niet geüpload.
+Görsel cihazında kalır, yüklenmez.
+Das Bild bleibt auf dem Gerät, kein Upload.
+La imagen no sale de tu dispositivo.
+图片只在本设备，不会上传。
+Картинка остаётся на устройстве, не загружается.
+
+What are you planning?
+Wat plan je?
+Ne planlıyorsun?
+Was planst du?
+¿Qué planeas?
+你在规划什么？
+Что планируешь?
+
+Working title
+Werktitel
+Geçici başlık
+Arbeitstitel
+Título provisional
+暂定标题
+Рабочее название
+
+Start time
+Starttijd
+Başlangıç saati
+Startzeit
+Hora de inicio
+开始时间
+Время начала
+
+Download
+Downloaden
+İndir
+Herunterladen
+Descargar
+下载
+Скачать
+
+Send to TropNotes
+Naar TropNotes
+TropNotes'a gönder
+An TropNotes senden
+Enviar a TropNotes
+发送到 TropNotes
+В TropNotes
+
+Preview
+Voorbeeld
+Önizleme
+Vorschau
+Vista previa
+预览
+Предпросмотр
+
+Know what
+Weet wat
+Sırada ne
+Wisse, was
+Sabe qué
+清楚知道
+Знай, что
+
+you post next.
+je hierna post.
+paylaşacağını bil.
+du als Nächstes postest.
+publicas ahora.
+下一个发什么。
+постить дальше.
+
+Plan videos and streams, move each one from idea to posted, and add the dates to your phone calendar.
+Plan video's en streams, schuif ze van idee naar geplaatst en zet de data in je telefoonagenda.
+Video ve yayın planla, fikirden paylaşıma ilerlet, tarihleri telefon takvimine ekle.
+Videos und Streams planen, von der Idee bis zum Post, Termine in den Handykalender.
+Planifica vídeos y directos, de idea a publicado, y añade las fechas al calendario del móvil.
+规划视频和直播，从点子到发布，并把日期加到手机日历。
+Планируй видео и стримы от идеи до публикации и добавляй даты в календарь телефона.
+
+Add something
+Iets toevoegen
+Bir şey ekle
+Etwas hinzufügen
+Añadir algo
+添加内容
+Добавить
+
+Where
+Waar
+Nerede
+Wo
+Dónde
+平台
+Где
+
+Notes
+Notities
+Notlar
+Notizen
+Notas
+备注
+Заметки
+
+Coming up
+Binnenkort
+Yaklaşan
+Demnächst
+Próximamente
+即将到来
+Скоро
+
+Show all
+Alles tonen
+Tümünü göster
+Alle zeigen
+Ver todo
+显示全部
+Показать всё
+
+Add to phone calendar (.ics)
+In telefoonagenda (.ics)
+Telefon takvimine ekle (.ics)
+In den Handykalender (.ics)
+Al calendario del móvil (.ics)
+添加到手机日历 (.ics)
+В календарь телефона (.ics)
+
+Stream times around the world
+Streamtijden wereldwijd
+Dünyada yayın saatleri
+Streamzeiten weltweit
+Horas de directo en el mundo
+全球直播时间
+Время стрима по миру
+
+Get paid
+Word betaald
+Hakkını
+Fair
+Cobra
+拿到
+Получай
+
+fairly.
+eerlijk.
+al.
+bezahlt werden.
+lo justo.
+应得的报酬。
+по-честному.
+
+How close am I?
+Hoe ver ben ik?
+Ne kadar kaldı?
+Wie nah bin ich?
+¿Cuánto me falta?
+我还差多少？
+Сколько осталось?
+
+Sponsorship price
+Sponsorprijs
+Sponsorluk ücreti
+Sponsoring-Preis
+Precio de patrocinio
+赞助报价
+Цена спонсорства
+
+Pitch email
+Pitchmail
+Teklif e-postası
+Pitch-E-Mail
+Correo de propuesta
+合作邮件
+Письмо бренду
+
+Open in email
+Openen in mail
+E-postada aç
+In E-Mail öffnen
+Abrir en el correo
+用邮件打开
+Открыть в почте
+
+Subscribers
+Abonnees
+Abone
+Abonnenten
+Suscriptores
+订阅者
+Подписчики
+
+Make better things,
+Maak betere dingen,
+Daha iyisini üret,
+Mach Besseres,
+Crea mejor,
+做出更好的作品，
+Делай лучше
+
+for longer.
+en houd het vol.
+uzun soluklu.
+und halte durch.
+y por más tiempo.
+并长久坚持。
+и дольше.
+
+Search the guide
+Zoek in de gids
+Rehberde ara
+Guide durchsuchen
+Buscar en la guía
+搜索指南
+Поиск по гиду
+
+Open all
+Alles openen
+Tümünü aç
+Alle öffnen
+Abrir todo
+全部展开
+Открыть всё
+
+Shuffle ideas
+Ideeën husselen
+Fikir karıştır
+Ideen mischen
+Mezclar ideas
+随机点子
+Перемешать идеи
+
+TropCode home
+TropCode start
+TropCode ana sayfa
+TropCode Start
+Inicio de TropCode
+TropCode 首页
+Главная TropCode
+
+Page Lab
+Paginalab
+Sayfa Lab
+Seiten-Labor
+Laboratorio web
+网页实验室
+Лаборатория страниц
+
+Review
+Herhalen
+Tekrar
+Wiederholen
+Repaso
+复习
+Повторение
+
+Friends
+Vrienden
+Arkadaşlar
+Freunde
+Amigos
+好友
+Друзья
+
+Badges
+Badges
+Rozetler
+Abzeichen
+Insignias
+徽章
+Значки
+
+Profile
+Profiel
+Profil
+Profil
+Perfil
+个人资料
+Профиль
+
+Help
+Hulp
+Yardım
+Hilfe
+Ayuda
+帮助
+Помощь
+
+Daily streak
+Dagreeks
+Günlük seri
+Tagesserie
+Racha diaria
+连续天数
+Серия дней
+
+Toggle sound
+Geluid aan/uit
+Sesi aç/kapat
+Ton an/aus
+Sonido sí/no
+开关声音
+Звук вкл/выкл
+
+Your profile
+Je profiel
+Profilin
+Dein Profil
+Tu perfil
+你的资料
+Твой профиль
+
+Loading TropCode…
+TropCode laden…
+TropCode yükleniyor…
+TropCode lädt…
+Cargando TropCode…
+正在加载 TropCode…
+Загружаем TropCode…
+
+TropCode · tiny coding games for every level
+TropCode · mini-codeerspellen voor elk niveau
+TropCode · her seviyeye mini kod oyunları
+TropCode · Mini-Coding-Spiele für jedes Level
+TropCode · minijuegos de código
+TropCode · 适合各水平的编程小游戏
+TropCode · мини-игры по коду
+
+Playing on this device
+Spelen op dit apparaat
+Bu cihazda oynuyorsun
+Spielt auf diesem Gerät
+Jugando en este dispositivo
+在本设备上玩
+Игра на этом устройстве
+
+Hey coder, ready to
+Hé coder, klaar om te
+Hey kodcu, hazır mısın
+Hey Coder, bereit zum
+Hola coder, ¿a punto para
+嘿，程序员，准备好
+Привет, кодер! Готов
+
+level up
+levelen
+seviye atlamaya
+Aufleveln
+subir de nivel
+升级了吗
+прокачаться
+
+Tiny games for Python, JavaScript, Java, C#, C++, HTML, CSS and SQL. Predict outputs, hunt bugs, fill gaps, order lines, race the clock and write real code, from first steps to expert tricks.
+Mini-spellen voor Python, JavaScript, Java, C#, C++, HTML, CSS en SQL. Voorspel output, jaag op bugs, vul gaten, orden regels, race tegen de klok en schrijf echte code.
+Python, JavaScript, Java, C#, C++, HTML, CSS ve SQL için mini oyunlar. Çıktı tahmini, hata avı, boşluk doldurma, satır sıralama, süreli yarış ve gerçek kod.
+Minispiele für Python, JavaScript, Java, C#, C++, HTML, CSS und SQL. Ausgaben raten, Bugs jagen, Lücken füllen, Zeilen ordnen, auf Zeit und echter Code.
+Minijuegos de Python, JavaScript, Java, C#, C++, HTML, CSS y SQL. Predice salidas, caza errores, rellena huecos, ordena líneas y escribe código real.
+Python、JavaScript、Java、C#、C++、HTML、CSS 和 SQL 小游戏：猜输出、抓虫、填空、排序、限时赛和写真代码，从入门到进阶。
+Мини-игры по Python, JavaScript, Java, C#, C++, HTML, CSS и SQL: угадывай вывод, лови баги, заполняй пропуски, расставляй строки и пиши настоящий код.
+
+Daily Trio · {n}/{n1}
+Dagtrio · {n}/{n1}
+Günlük üçlü · {n}/{n1}
+Tages-Trio · {n}/{n1}
+Trío diario · {n}/{n1}
+每日三题 · {n}/{n1}
+Трио дня · {n}/{n1}
+
+Continue {x}
+Verder met {x}
+{x} devam
+Weiter mit {x}
+Seguir con {x}
+继续 {x}
+Продолжить {x}
+
+Newcomer
+Nieuwkomer
+Yeni
+Neuling
+Novato
+新人
+Новичок
+
+of {n} solved
+van {n} opgelost
+{n} içinden çözülen
+von {n} gelöst
+de {n} resueltos
+/ {n} 已解
+из {n} решено
+
+of {n} badges
+van {n} badges
+{n} rozetten
+von {n} Abzeichen
+de {n} insignias
+/ {n} 徽章
+из {n} значков
+
+day streak
+dagen op rij
+günlük seri
+Tage in Folge
+días seguidos
+连续天数
+дней подряд
+
+{n}/{n1} solved
+{n}/{n1} opgelost
+{n}/{n1} çözüldü
+{n}/{n1} gelöst
+{n}/{n1} resueltos
+已解 {n}/{n1}
+Решено {n}/{n1}
+
+Choose a language
+Kies een taal
+Dil seç
+Sprache wählen
+Elige un lenguaje
+选择语言
+Выбери язык
+
+Each language has lessons, five or more mini-games and its own progress.
+Elke taal heeft lessen, minstens vijf mini-spellen en eigen voortgang.
+Her dilde ders, en az beş mini oyun ve ayrı ilerleme var.
+Jede Sprache hat Lektionen, mindestens fünf Minispiele und eigenen Fortschritt.
+Cada lenguaje tiene lecciones, cinco o más juegos y su propio progreso.
+每种语言都有课程、五个以上小游戏和独立进度。
+У каждого языка уроки, пять и больше игр и свой прогресс.
+
+Tip of the day
+Tip van de dag
+Günün ipucu
+Tipp des Tages
+Consejo del día
+每日提示
+Совет дня
+
+Saved on this device
+Op dit apparaat bewaard
+Bu cihazda kayıtlı
+Auf diesem Gerät gespeichert
+Guardado en este dispositivo
+保存在本设备
+Сохранено на устройстве
+
+Create your player
+Maak je speler
+Oyuncunu oluştur
+Spieler erstellen
+Crea tu jugador
+创建玩家
+Создай игрока
+
+Pick a player name. Progress is saved in this browser.
+Kies een spelersnaam. Voortgang blijft in deze browser.
+Oyuncu adı seç. İlerleme bu tarayıcıda kalır.
+Spielernamen wählen. Fortschritt bleibt im Browser.
+Elige un nombre. El progreso queda en este navegador.
+取个玩家名，进度保存在本浏览器。
+Выбери имя. Прогресс хранится в браузере.
+
+Player name
+Spelersnaam
+Oyuncu adı
+Spielername
+Nombre de jugador
+玩家名
+Имя игрока
+
+Optional PIN (4–8 digits)
+Optionele pincode (4–8 cijfers)
+İsteğe bağlı PIN (4–8 hane)
+Optionale PIN (4–8 Ziffern)
+PIN opcional (4–8 cifras)
+可选 PIN（4–8 位）
+PIN по желанию (4–8 цифр)
+
+Optional PIN
+Optionele pincode
+İsteğe bağlı PIN
+Optionale PIN
+PIN opcional
+可选 PIN
+PIN (необязательно)
+
+Start playing
+Beginnen
+Oynamaya başla
+Losspielen
+Empezar a jugar
+开始游戏
+Играть
+
+Readable, versatile and the most popular first language.
+Leesbaar, veelzijdig en de populairste eerste taal.
+Okunaklı, çok yönlü, en popüler ilk dil.
+Lesbar, vielseitig, beliebteste Einstiegssprache.
+Legible, versátil y el primer lenguaje más popular.
+易读、全能，最受欢迎的入门语言。
+Читаемый, универсальный, самый популярный первый язык.
+
+The language of the web, in every browser.
+De taal van het web, in elke browser.
+Web'in dili, her tarayıcıda.
+Die Sprache des Webs, in jedem Browser.
+El lenguaje de la web, en todo navegador.
+网页的语言，所有浏览器都支持。
+Язык веба, в каждом браузере.
+
+Strongly typed and everywhere: Android, servers, enterprise.
+Sterk getypeerd en overal: Android, servers, bedrijven.
+Güçlü tipli ve her yerde: Android, sunucu, kurumsal.
+Stark typisiert und überall: Android, Server, Enterprise.
+Tipado fuerte y en todas partes: Android, servidores, empresa.
+强类型、无处不在：安卓、服务器、企业。
+Строгая типизация и повсюду: Android, серверы, бизнес.
+
+Close to the metal: games, engines and performance-critical code.
+Dicht op de hardware: games, engines en snelle code.
+Donanıma yakın: oyun, motor, performans.
+Hardwarenah: Spiele, Engines, Performance.
+Cerca del metal: juegos, motores y rendimiento.
+贴近硬件：游戏、引擎和高性能代码。
+Близко к железу: игры, движки, скорость.
+
+The structure of every web page.
+De structuur van elke webpagina.
+Her web sayfasının yapısı.
+Das Gerüst jeder Webseite.
+La estructura de toda página.
+每个网页的结构。
+Структура любой страницы.
+
+How web pages look: colour, layout and responsiveness.
+Hoe webpagina's eruitzien: kleur, lay-out, responsief.
+Sayfaların görünümü: renk, yerleşim, uyum.
+Aussehen von Seiten: Farbe, Layout, responsiv.
+El aspecto: color, diseño y adaptabilidad.
+网页外观：颜色、布局和响应式。
+Как выглядят страницы: цвет, макет, адаптивность.
+
+Ask questions of data: the language of databases everywhere.
+Stel vragen aan data: de taal van databases.
+Veriye soru sor: veritabanı dili.
+Daten befragen: die Sprache der Datenbanken.
+Pregunta a los datos: el lenguaje de las bases.
+向数据提问：数据库通用语言。
+Запросы к данным: язык баз данных.
+
+Microsoft's modern language for apps, games (Unity) and the cloud.
+Microsofts moderne taal voor apps, games (Unity) en cloud.
+Microsoft'un uygulama, oyun (Unity) ve bulut dili.
+Microsofts moderne Sprache für Apps, Spiele (Unity), Cloud.
+El lenguaje moderno de Microsoft para apps, juegos (Unity) y nube.
+微软的现代语言：应用、游戏（Unity）和云。
+Современный язык Microsoft: приложения, игры (Unity), облако.
+
+A rough preview. Real cut-off points differ by device.
+Een ruwe indruk. Waar het afbreekt verschilt per apparaat.
+Kabaca önizleme. Kesilme yeri cihaza göre değişir.
+Grobe Vorschau. Wo gekürzt wird, hängt vom Gerät ab.
+Vista aproximada. El recorte varía según el dispositivo.
+大致预览，实际截断位置因设备而异。
+Примерный вид. Обрезка зависит от устройства.
+
+These are starting points. Only promise what the video really shows.
+Dit zijn startpunten. Beloof alleen wat de video echt laat zien.
+Bunlar başlangıç noktası. Sadece videoda gerçekten olanı vaat et.
+Nur Ausgangspunkte. Versprich nur, was das Video wirklich zeigt.
+Son puntos de partida. Promete solo lo que el vídeo muestra.
+仅供起步参考。只承诺视频里真有的内容。
+Это заготовки. Обещай только то, что есть в видео.
+
+Show in black and white (does the subject still stand out?)
+In zwart-wit tonen (valt het onderwerp nog op?)
+Siyah beyaz göster (konu hâlâ belli mi?)
+Schwarzweiß zeigen (sticht das Motiv noch hervor?)
+Ver en blanco y negro (¿aún destaca el sujeto?)
+黑白显示（主体还突出吗？）
+Показать ч/б (объект всё ещё виден?)
+
+One subject you can name in a second
+Eén onderwerp dat je in een seconde herkent
+Bir saniyede söylenebilen tek konu
+Ein Motiv, das man in einer Sekunde benennt
+Un solo tema que se nombra en un segundo
+一秒就能认出的单一主体
+Один объект, понятный за секунду
+
+At most a few big words, away from the bottom right corner
+Hooguit een paar grote woorden, niet rechtsonder
+En fazla birkaç büyük kelime, sağ alt köşeden uzak
+Höchstens wenige große Wörter, nicht unten rechts
+Pocas palabras grandes, lejos de la esquina inferior derecha
+最多几个大字，避开右下角
+Максимум пара крупных слов, не в правом нижнем углу
+
+A clear face or feeling, if there is a person
+Een duidelijk gezicht of gevoel, als er iemand op staat
+Kişi varsa net bir yüz veya duygu
+Klares Gesicht oder Gefühl, falls eine Person drauf ist
+Una cara o emoción clara, si hay persona
+如有人物，表情情绪要清晰
+Если есть человек, ясное лицо или эмоция
+
+It adds something the title doesn't say
+Het voegt iets toe dat niet in de titel staat
+Başlığın söylemediği bir şey ekliyor
+Sagt etwas, das der Titel nicht sagt
+Añade algo que el título no dice
+补充标题没说的信息
+Добавляет то, чего нет в заголовке
+
+It shows something that really happens in the video
+Het toont iets dat echt in de video gebeurt
+Videoda gerçekten olan bir şeyi gösteriyor
+Zeigt etwas, das im Video wirklich passiert
+Muestra algo que de verdad pasa en el vídeo
+展示视频里真实发生的事
+Показывает то, что правда есть в видео
+
+Draw one in
+Teken er een in
+Birini şurada çiz:
+Zeichne eins in
+Dibuja una en
+可在此绘制：
+Нарисуй в
+
+, or crop and resize in
+, of snijd en schaal in
+, ya da şurada kırp ve boyutlandır:
+, oder zuschneiden und skalieren in
+, o recorta y redimensiona en
+，或在此裁剪缩放：
+, или обрежь и измени размер в
+
+Home page
+Startpagina
+Ana sayfa
+Startseite
+Página de inicio
+首页
+Главная
+
+Your picture
+Je afbeelding
+Görselin
+Dein Bild
+Tu imagen
+你的图片
+Твоя картинка
+
+Suggested list
+Aanbevolen lijst
+Önerilen liste
+Vorschlagsliste
+Lista sugerida
+推荐列表
+Рекомендации
+
+Short, TikTok or Reel
+Short, TikTok of Reel
+Short, TikTok veya Reel
+Short, TikTok oder Reel
+Short, TikTok o Reel
+Short、TikTok 或 Reel
+Short, TikTok или Reel
+
+Stream run of show
+Draaiboek voor stream
+Yayın akışı
+Stream-Ablaufplan
+Escaleta del directo
+直播流程
+План стрима
+
+What should Claude look at?
+Waar moet Claude naar kijken?
+Claude neye baksın?
+Was soll Claude ansehen?
+¿Qué revisa Claude?
+让 Claude 看什么？
+Что показать Claude?
+
+A video title
+Een videotitel
+Video başlığı
+Ein Videotitel
+Un título de vídeo
+视频标题
+Заголовок видео
+
+My opening lines
+Mijn openingszinnen
+Açılış cümlelerim
+Meine Einstiegssätze
+Mis frases de inicio
+我的开场白
+Мои первые фразы
+
+A script or stream plan
+Een script of streamplan
+Metin veya yayın planı
+Skript oder Streamplan
+Guion o plan de directo
+脚本或直播计划
+Сценарий или план стрима
+
+Paste or type it
+Plak of typ het
+Yapıştır veya yaz
+Einfügen oder tippen
+Pega o escribe
+粘贴或输入
+Вставь или напиши
+
+This copies your text and opens your own Claude chat, so it uses your Claude usage. To use the least, pick Haiku in Claude's model menu before you send.
+Dit kopieert je tekst en opent je eigen Claude-chat, dus telt mee voor je verbruik. Kies Haiku om het minst te gebruiken.
+Metnini kopyalar ve kendi Claude sohbetini açar; senin kullanımından düşer. En az harcamak için göndermeden Haiku'yu seç.
+Kopiert deinen Text und öffnet deinen Claude-Chat, zählt also zu deiner Nutzung. Am sparsamsten: Haiku wählen.
+Copia tu texto y abre tu chat de Claude, así que usa tu cuota. Para gastar menos, elige Haiku antes de enviar.
+这会复制文字并打开你自己的 Claude 聊天，消耗你的用量。想省用量，发送前选 Haiku。
+Текст копируется и открывается твой чат Claude, расходуя твой лимит. Для экономии выбери Haiku перед отправкой.
+
+Request for Claude
+Vraag aan Claude
+Claude'a istek
+Anfrage an Claude
+Petición a Claude
+给 Claude 的请求
+Запрос к Claude
+
+See how close you are to each platform's rules, get a rough sponsorship price and write a pitch.
+Zie hoe ver je bent per platform, schat een sponsorprijs en schrijf een pitch.
+Her platformun şartlarına ne kadar yakın olduğunu gör, kabaca sponsorluk ücreti al ve teklif yaz.
+Sieh, wie nah du den Plattformregeln bist, schätze einen Sponsoringpreis und schreib einen Pitch.
+Mira cuánto te falta en cada plataforma, estima un precio y escribe una propuesta.
+查看离各平台门槛还差多少，估算赞助价并写合作邮件。
+Узнай, сколько осталось до требований площадок, прикинь цену и напиши письмо.
+
+Usual views per video (middle of your last 10)
+Gewone views per video (middelste van je laatste 10)
+Video başı tipik izlenme (son 10'un ortancası)
+Übliche Aufrufe je Video (Mitte der letzten 10)
+Vistas habituales por vídeo (mediana de los últimos 10)
+单条常见播放量（最近 10 条中位数）
+Обычные просмотры (медиана последних 10)
+
+For one 30 to 60 second mention in a video, in US dollars. These are rough ranges from
+Voor één vermelding van 30 tot 60 seconden, in US-dollars. Ruwe bandbreedtes van
+Videoda 30-60 saniyelik tek bahis için, ABD doları. Kaba aralıkların kaynağı:
+Für eine Erwähnung von 30 bis 60 Sekunden, in US-Dollar. Grobe Spannen aus
+Por una mención de 30 a 60 segundos, en dólares. Rangos aproximados de
+视频中一次 30 至 60 秒口播的价格（美元）。粗略区间来自
+За одно упоминание 30–60 секунд, в долларах США. Примерный диапазон из
+
+one industry blog
+een vakblog
+bir sektör blogu
+einem Branchenblog
+un blog del sector
+一篇行业博客
+одного отраслевого блога
+
+, not official or guaranteed. Ask more if they want to reuse your video in their ads, stop you working with rivals, or need it fast.
+, niet officieel of gegarandeerd. Vraag meer bij hergebruik in advertenties, exclusiviteit of haast.
+, resmi veya garantili değil. Videonu reklamda kullanacaklar, rakipleri yasaklayacaklar veya acele edeceklerse fazla iste.
+, weder offiziell noch garantiert. Verlange mehr bei Werbenutzung, Exklusivität oder Eile.
+, ni oficial ni garantizado. Pide más si reutilizan tu vídeo en anuncios, exigen exclusividad o hay prisa.
+，非官方也不保证。若对方要拿视频投广告、限制你接竞品或赶时间，可要价更高。
+, неофициально и без гарантий. Проси больше за использование в рекламе, эксклюзив или срочность.
+
+Channel link
+Kanaallink
+Kanal bağlantısı
+Kanal-Link
+Enlace del canal
+频道链接
+Ссылка на канал
+
+What you make
+Wat je maakt
+Ne üretiyorsun
+Was du machst
+Qué haces
+你做什么内容
+Что ты делаешь
+
+weekly cooking experiments
+wekelijkse kookexperimenten
+haftalık yemek deneyleri
+wöchentliche Kochexperimente
+experimentos de cocina semanales
+每周做菜实验
+еженедельные кулинарные опыты
+
+Brand
+Merk
+Marka
+Marke
+Marca
+品牌
+Бренд
+
+Your idea for them
+Je idee voor hen
+Onlar için fikrin
+Deine Idee für sie
+Tu idea para ellos
+给对方的创意
+Твоя идея для них
+
+Track what you earn and spend in
+Houd inkomsten en uitgaven bij in
+Kazanç ve giderini şurada takip et:
+Einnahmen und Ausgaben festhalten in
+Lleva ingresos y gastos en
+收支记录在
+Веди доходы и расходы в
+
+YouTube: fan funding (memberships, Super Chat)
+YouTube: fansteun (lidmaatschap, Super Chat)
+YouTube: hayran desteği (üyelik, Super Chat)
+YouTube: Fan-Funding (Mitgliedschaften, Super Chat)
+YouTube: apoyo de fans (membresías, Super Chat)
+YouTube：粉丝赞助（会员、Super Chat）
+YouTube: поддержка фанатов (спонсорство, Super Chat)
+
+YouTube: ad revenue
+YouTube: advertentie-inkomsten
+YouTube: reklam geliri
+YouTube: Werbeeinnahmen
+YouTube: ingresos por anuncios
+YouTube：广告收入
+YouTube: доход с рекламы
+
+Twitch Affiliate (to get paid out)
+Twitch Affiliate (voor uitbetaling)
+Twitch Affiliate (ödeme almak için)
+Twitch Affiliate (für Auszahlungen)
+Afiliado de Twitch (para cobrar)
+Twitch Affiliate（可提现）
+Twitch Affiliate (чтобы получать выплаты)
+
+Finance and investing
+Financiën en beleggen
+Finans ve yatırım
+Finanzen und Investieren
+Finanzas e inversión
+理财投资
+Финансы и инвестиции
+
+Software and tech
+Software en tech
+Yazılım ve teknoloji
+Software und Technik
+Software y tecnología
+软件科技
+Софт и технологии
+
+Business and marketing
+Business en marketing
+İş ve pazarlama
+Business und Marketing
+Negocios y marketing
+商业营销
+Бизнес и маркетинг
+
+Education
+Onderwijs
+Eğitim
+Bildung
+Educación
+教育
+Образование
+
+Health and fitness
+Gezondheid en fitness
+Sağlık ve fitness
+Gesundheit und Fitness
+Salud y fitness
+健康健身
+Здоровье и фитнес
+
+Beauty and fashion
+Beauty en mode
+Güzellik ve moda
+Beauty und Mode
+Belleza y moda
+美妆时尚
+Красота и мода
+
+Food and cooking
+Eten en koken
+Yemek
+Essen und Kochen
+Comida y cocina
+美食烹饪
+Еда и готовка
+
+Gaming
+Gaming
+Oyun
+Gaming
+Videojuegos
+游戏
+Игры
+
+Entertainment and vlogs
+Entertainment en vlogs
+Eğlence ve vlog
+Unterhaltung und Vlogs
+Entretenimiento y vlogs
+娱乐与 vlog
+Развлечения и влоги
+
+Public uploads, last 90 days
+Openbare uploads, laatste 90 dagen
+Herkese açık yükleme, son 90 gün
+Öffentliche Uploads, letzte 90 Tage
+Subidas públicas, últimos 90 días
+近 90 天公开上传
+Публичные загрузки за 90 дней
+
+Watch hours, last 12 months
+Kijkuren, laatste 12 maanden
+İzlenme saati, son 12 ay
+Wiedergabestunden, letzte 12 Monate
+Horas vistas, últimos 12 meses
+近 12 个月观看时长
+Часы просмотра за 12 месяцев
+
+Shorts views, last 90 days
+Shorts-views, laatste 90 dagen
+Shorts izlenmesi, son 90 gün
+Shorts-Aufrufe, letzte 90 Tage
+Vistas de Shorts, últimos 90 días
+近 90 天 Shorts 播放
+Просмотры Shorts за 90 дней
+
+You also need an eligible country, two-step verification and a linked AdSense account.
+Je hebt ook een toegelaten land, tweestapsverificatie en een gekoppeld AdSense-account nodig.
+Ayrıca uygun ülke, iki adımlı doğrulama ve bağlı AdSense hesabı gerekir.
+Außerdem nötig: zugelassenes Land, Zwei-Faktor-Anmeldung und verknüpftes AdSense.
+También necesitas un país admitido, verificación en dos pasos y AdSense vinculado.
+还需要所在国家/地区符合条件、两步验证并关联 AdSense。
+Ещё нужны подходящая страна, двухэтапная проверка и привязанный AdSense.
+
+Plus one of these:
+Plus een van deze:
+Artı şunlardan biri:
+Plus eins davon:
+Más uno de estos:
+另需满足其一：
+Плюс одно из:
+
+Read the code and predict the result.
+Lees de code en voorspel het resultaat.
+Kodu oku, sonucu tahmin et.
+Code lesen und Ergebnis vorhersagen.
+Lee el código y predice el resultado.
+读代码，猜结果。
+Прочитай код и угадай результат.
+
+One line is broken. Find it and see the fix.
+Eén regel klopt niet. Vind hem en zie de oplossing.
+Bir satır bozuk. Bul ve düzeltmeyi gör.
+Eine Zeile ist kaputt. Finde sie und sieh die Lösung.
+Una línea está mal. Encuéntrala y ve el arreglo.
+有一行出错了，找出它并看修正。
+Одна строка сломана. Найди и посмотри исправление.
+
+Type the missing piece so the code works.
+Typ het ontbrekende stuk zodat de code werkt.
+Eksik parçayı yaz, kod çalışsın.
+Tippe das fehlende Stück, damit der Code läuft.
+Escribe lo que falta para que funcione.
+填上缺的部分让代码跑起来。
+Впиши недостающее, чтобы код работал.
+
+Put the shuffled lines back in the right order.
+Zet de gehusselde regels in de goede volgorde.
+Karışık satırları doğru sıraya diz.
+Bring die gemischten Zeilen in Reihenfolge.
+Ordena las líneas mezcladas.
+把打乱的行排回正确顺序。
+Расставь перемешанные строки по порядку.
+
+Pair each term with its meaning against the clock.
+Koppel elk begrip aan de betekenis, tegen de klok.
+Süreye karşı terimleri anlamlarıyla eşleştir.
+Begriffe gegen die Uhr zuordnen.
+Empareja cada término con su significado a contrarreloj.
+限时把术语和含义配对。
+Соединяй термины со значениями на время.
+
+60 seconds of true or false. Beat your friends.
+60 seconden waar of niet waar. Versla je vrienden.
+60 saniye doğru-yanlış. Arkadaşlarını geç.
+60 Sekunden wahr oder falsch. Schlag deine Freunde.
+60 segundos de verdadero o falso. Gana a tus amigos.
+60 秒判断对错，打败好友。
+60 секунд «верно или нет». Обыграй друзей.
+
+Write real code and run tests in your browser.
+Schrijf echte code en test in je browser.
+Gerçek kod yaz, tarayıcıda test et.
+Echten Code schreiben und im Browser testen.
+Escribe código real y pruébalo en el navegador.
+写真代码，在浏览器里跑测试。
+Пиши настоящий код и запускай тесты в браузере.
+
+Short lessons with examples, plus a glossary.
+Korte lessen met voorbeelden en een woordenlijst.
+Örnekli kısa dersler ve sözlük.
+Kurze Lektionen mit Beispielen und Glossar.
+Lecciones cortas con ejemplos y glosario.
+带示例的短课和术语表。
+Короткие уроки с примерами и глоссарий.
+
+Explain my mistake
+Leg mijn fout uit
+Hatamı açıkla
+Meinen Fehler erklären
+Explica mi error
+讲解我的错误
+Объясни ошибку
+
+Hint: remove two
+Hint: twee weghalen
+İpucu: ikisini ele
+Tipp: zwei entfernen
+Pista: quitar dos
+提示：去掉两个
+Подсказка: убрать два
+
+Hint: narrow it down
+Hint: beperk het
+İpucu: daralt
+Tipp: eingrenzen
+Pista: acotar
+提示：缩小范围
+Подсказка: сузить
+
+Hint: place one line
+Hint: één regel plaatsen
+İpucu: bir satır yerleştir
+Tipp: eine Zeile setzen
+Pista: colocar una línea
+提示：放好一行
+Подсказка: поставить строку
+
+Reveal answer
+Antwoord tonen
+Cevabı göster
+Antwort zeigen
+Ver respuesta
+显示答案
+Показать ответ
+
+Answer:
+Antwoord:
+Cevap:
+Antwort:
+Respuesta:
+答案：
+Ответ:
+
+Correct order:
+Juiste volgorde:
+Doğru sıra:
+Richtige Reihenfolge:
+Orden correcto:
+正确顺序：
+Верный порядок:
+
+What does this print?
+Wat print dit?
+Bu ne yazdırır?
+Was gibt das aus?
+¿Qué imprime esto?
+这段会输出什么？
+Что это выведет?
+
+What is the output?
+Wat is de uitvoer?
+Çıktı ne?
+Was ist die Ausgabe?
+¿Cuál es la salida?
+输出是什么？
+Какой будет вывод?
+
+{x}: click the buggy line
+{x}: klik de foute regel aan
+{x}: hatalı satıra tıkla
+{x}: Fehlerzeile anklicken
+{x}: pulsa la línea con error
+{x}：点击出错的行
+{x}: нажми на строку с ошибкой
+
+Goal:
+Doel:
+Hedef:
+Ziel:
+Objetivo:
+目标：
+Цель:
+
+Missing code
+Ontbrekende code
+Eksik kod
+Fehlender Code
+Código que falta
+缺失代码
+Пропущенный код
+
+Your program (click a line to send it back)
+Je programma (klik om terug te zetten)
+Programın (geri göndermek için tıkla)
+Dein Programm (Klick legt zurück)
+Tu programa (pulsa para devolver)
+你的程序（点击行可退回）
+Твоя программа (нажми, чтобы вернуть)
+
+Shuffled lines (click to add)
+Gehusselde regels (klik om toe te voegen)
+Karışık satırlar (eklemek için tıkla)
+Gemischte Zeilen (Klick fügt hinzu)
+Líneas mezcladas (pulsa para añadir)
+打乱的行（点击添加）
+Перемешанные строки (нажми, чтобы добавить)
+
+Check
+Controleren
+Kontrol et
+Prüfen
+Comprobar
+检查
+Проверить
+
+Hint
+Hint
+İpucu
+Tipp
+Pista
+提示
+Подсказка
+
+Next puzzle →
+Volgende puzzel →
+Sonraki bulmaca →
+Nächstes Rätsel →
+Siguiente reto →
+下一题 →
+Дальше →
+
+Mark as read · +10 XP
+Als gelezen markeren · +10 XP
+Okundu say · +10 XP
+Als gelesen · +10 XP
+Marcar leído · +10 XP
+标为已读 · +10 XP
+Прочитано · +10 XP
+
+Run
+Uitvoeren
+Çalıştır
+Ausführen
+Ejecutar
+运行
+Запустить
+
+Start review
+Herhaling starten
+Tekrara başla
+Wiederholung starten
+Empezar repaso
+开始复习
+Начать повторение
+
+Keep reviewing
+Doorgaan met herhalen
+Tekrara devam
+Weiter wiederholen
+Seguir repasando
+继续复习
+Повторять дальше
+
+Clear output
+Uitvoer wissen
+Çıktıyı temizle
+Ausgabe leeren
+Borrar salida
+清空输出
+Очистить вывод
+
+Reset code
+Code herstellen
+Kodu sıfırla
+Code zurücksetzen
+Restaurar código
+重置代码
+Сбросить код
+
+▶ Run this example
+▶ Voorbeeld uitvoeren
+▶ Örneği çalıştır
+▶ Beispiel ausführen
+▶ Ejecutar ejemplo
+▶ 运行示例
+▶ Запустить пример
+
+Challenge a friend
+Vriend uitdagen
+Arkadaşına meydan oku
+Freund herausfordern
+Retar a un amigo
+挑战好友
+Бросить вызов другу
+
+Next lesson →
+Volgende les →
+Sonraki ders →
+Nächste Lektion →
+Siguiente lección →
+下一课 →
+Следующий урок →
+
+False
+Niet waar
+Yanlış
+Falsch
+Falso
+错
+Неверно
+
+True
+Waar
+Doğru
+Wahr
+Verdadero
+对
+Верно
+
+Challenges
+Uitdagingen
+Meydan okumalar
+Herausforderungen
+Retos
+挑战
+Задания
+
+Playground
+Speeltuin
+Deneme alanı
+Spielwiese
+Zona libre
+练习场
+Песочница
+
+Not finished
+Nog niet klaar
+Bitmedi
+Noch nicht fertig
+Sin terminar
+还没完成
+Не закончено
+
+Place every line first.
+Plaats eerst alle regels.
+Önce tüm satırları yerleştir.
+Erst alle Zeilen setzen.
+Coloca primero todas las líneas.
+请先放好每一行。
+Сначала расставь все строки.
+
+Pick a term first
+Kies eerst een begrip
+Önce bir terim seç
+Erst einen Begriff wählen
+Elige primero un término
+请先选术语
+Сначала выбери термин
+
+Choose from the left column.
+Kies uit de linkerkolom.
+Sol sütundan seç.
+Aus der linken Spalte wählen.
+Elige en la columna izquierda.
+从左列选择。
+Выбери в левой колонке.
+
+Reset all progress
+Alle voortgang wissen
+Tüm ilerlemeyi sıfırla
+Gesamten Fortschritt löschen
+Borrar todo el progreso
+重置全部进度
+Сбросить весь прогресс
+
+Save PIN
+Pincode bewaren
+PIN'i kaydet
+PIN speichern
+Guardar PIN
+保存 PIN
+Сохранить PIN
+
+Set a PIN
+Pincode instellen
+PIN belirle
+PIN festlegen
+Poner PIN
+设置 PIN
+Задать PIN
+
+Switch
+Wissel
+Geç
+Wechseln
+Cambiar
+切换
+Сменить
+
+Switch player
+Van speler wisselen
+Oyuncu değiştir
+Spieler wechseln
+Cambiar de jugador
+切换玩家
+Сменить игрока
+
+Someone else
+Iemand anders
+Başka biri
+Jemand anderes
+Otra persona
+其他人
+Другой игрок
+
+Add a player
+Speler toevoegen
+Oyuncu ekle
+Spieler hinzufügen
+Añadir jugador
+添加玩家
+Добавить игрока
+
+Copy save code
+Opslagcode kopiëren
+Kayıt kodunu kopyala
+Speichercode kopieren
+Copiar código de guardado
+复制存档码
+Копировать код сохранения
+
+Import save code
+Opslagcode importeren
+Kayıt kodu içe aktar
+Speichercode importieren
+Importar código
+导入存档码
+Импорт кода
+
+Unnamed player
+Naamloze speler
+İsimsiz oyuncu
+Unbenannter Spieler
+Jugador sin nombre
+未命名玩家
+Игрок без имени
+
+Pick a player name
+Kies een spelersnaam
+Oyuncu adı seç
+Spielernamen wählen
+Elige un nombre
+取个玩家名
+Выбери имя игрока
+
+Total XP
+Totaal XP
+Toplam XP
+XP gesamt
+XP total
+总 XP
+Всего XP
+
+Solved
+Opgelost
+Çözülen
+Gelöst
+Resueltos
+已解
+Решено
+
+Best combo
+Beste combo
+En iyi kombo
+Beste Serie
+Mejor combo
+最佳连击
+Лучшее комбо
+
+Lightning best
+Lightning-record
+Yıldırım rekoru
+Blitz-Rekord
+Récord relámpago
+闪电最高分
+Рекорд блица
+
+Day streak
+Dagreeks
+Günlük seri
+Tagesserie
+Racha diaria
+连续天数
+Серия дней
+
+Lessons read
+Gelezen lessen
+Okunan ders
+Gelesene Lektionen
+Lecciones leídas
+已读课程
+Прочитано уроков
+
+Progress syncs to your account.
+Voortgang wordt met je account gesynct.
+İlerleme hesabınla eşitlenir.
+Fortschritt wird mit dem Konto synchronisiert.
+El progreso se sincroniza con tu cuenta.
+进度同步到你的账号。
+Прогресс синхронизируется с аккаунтом.
+
+Progress is stored in this browser. Copy your save code to move it to another device.
+Voortgang staat in deze browser. Kopieer je opslagcode om te verhuizen.
+İlerleme bu tarayıcıda. Başka cihaza taşımak için kayıt kodunu kopyala.
+Fortschritt liegt im Browser. Zum Umziehen den Speichercode kopieren.
+El progreso está en este navegador. Copia tu código para moverlo.
+进度保存在本浏览器，复制存档码可迁移到其他设备。
+Прогресс в этом браузере. Скопируй код, чтобы перенести.
+
+Progress by language
+Voortgang per taal
+Dile göre ilerleme
+Fortschritt je Sprache
+Progreso por lenguaje
+各语言进度
+Прогресс по языкам
+
+By game
+Per spel
+Oyuna göre
+Je Spiel
+Por juego
+各游戏
+По играм
+
+Friends & leaderboard
+Vrienden en ranglijst
+Arkadaşlar ve sıralama
+Freunde & Rangliste
+Amigos y clasificación
+好友与排行榜
+Друзья и рейтинг
+
+Players on this device compete on one leaderboard. Add a player for each person, then switch between them.
+Spelers op dit apparaat delen één ranglijst. Maak per persoon een speler en wissel.
+Bu cihazdaki oyuncular tek sıralamada yarışır. Herkese bir oyuncu ekle ve aralarında geç.
+Spieler auf diesem Gerät teilen eine Rangliste. Je Person ein Spieler, dann wechseln.
+Los jugadores de este dispositivo comparten clasificación. Añade uno por persona.
+本设备的玩家共用一个排行榜。每人建一个玩家，轮流切换。
+Игроки на устройстве делят один рейтинг. Заведи игрока каждому и переключайся.
+
+You're playing
+Je speelt
+Şu an oynuyorsun:
+Du spielst
+Juegas
+你正在
+Ты играешь
+
+locally
+lokaal
+yerel olarak
+lokal
+en local
+本地游玩
+локально
+
+How accounts work
+Hoe accounts werken
+Hesaplar nasıl işler
+So funktionieren Konten
+Cómo funcionan las cuentas
+账号说明
+Как работают аккаунты
+
+Leaderboard
+Ranglijst
+Sıralama
+Rangliste
+Clasificación
+排行榜
+Рейтинг
+
+All-time XP
+XP ooit
+Tüm zamanlar XP
+XP insgesamt
+XP histórica
+累计 XP
+XP за всё время
+
+Player
+Speler
+Oyuncu
+Spieler
+Jugador
+玩家
+Игрок
+
+It's just you for now. Add a player for a sibling, classmate or friend.
+Alleen jij nog. Voeg een speler toe voor een broer, zus of vriend.
+Şimdilik yalnız sensin. Kardeş, sınıf arkadaşı veya dost için oyuncu ekle.
+Noch bist du allein. Füge Geschwister oder Freunde hinzu.
+Por ahora solo tú. Añade a un hermano, compañero o amigo.
+目前只有你。给兄弟姐妹、同学或朋友添加玩家吧。
+Пока только ты. Добавь брата, одноклассника или друга.
+
+Finish a Lightning Round in any language and press “Challenge a friend”. Challenges sent to you show up here.
+Speel een Lightning-ronde en tik op “Vriend uitdagen”. Ontvangen uitdagingen verschijnen hier.
+Bir Yıldırım Turu bitir ve “Arkadaşına meydan oku”ya bas. Gelenler burada görünür.
+Beende eine Blitzrunde und tippe auf „Freund herausfordern“. Eingehende erscheinen hier.
+Termina una ronda relámpago y pulsa “Retar a un amigo”. Los retos recibidos salen aquí.
+完成一局闪电战后点“挑战好友”。收到的挑战显示在这里。
+Пройди блиц и нажми «Бросить вызов другу». Вызовы тебе появятся здесь.
+
+Players on this device
+Spelers op dit apparaat
+Bu cihazdaki oyuncular
+Spieler auf diesem Gerät
+Jugadores en este dispositivo
+本设备玩家
+Игроки на устройстве
+
+Smart review
+Slim herhalen
+Akıllı tekrar
+Smarte Wiederholung
+Repaso inteligente
+智能复习
+Умное повторение
+
+Puzzles you miss come back after 1 day, then 3 days later, then 7. Get one right all three times and it's learned.
+Gemiste puzzels komen terug na 1 dag, dan 3, dan 7. Drie keer goed en je kent hem.
+Kaçırdıkların 1, sonra 3, sonra 7 gün sonra döner. Üçünde de bilirsen öğrenildi sayılır.
+Verpasste Rätsel kommen nach 1, 3 und 7 Tagen wieder. Dreimal richtig heißt gelernt.
+Los fallos vuelven tras 1 día, luego 3 y 7. Acierta las tres y queda aprendido.
+做错的题会在 1 天、3 天、7 天后再出现，三次都对就算掌握。
+Ошибки возвращаются через 1, 3 и 7 дней. Три верных раза — выучено.
+
+Nothing to review yet
+Nog niets te herhalen
+Henüz tekrar yok
+Noch nichts zu wiederholen
+Nada que repasar aún
+暂无可复习内容
+Повторять пока нечего
+
+When you miss a puzzle in any game, it shows up here the next day.
+Mis je een puzzel, dan staat hij hier de volgende dag.
+Bir bulmacayı kaçırırsan ertesi gün burada görünür.
+Verpasste Rätsel erscheinen am nächsten Tag hier.
+Si fallas un reto, aparece aquí al día siguiente.
+任何游戏里做错的题，第二天会出现在这里。
+Ошибёшься в задании — завтра оно появится здесь.
+
+Pick a game
+Kies een spel
+Oyun seç
+Spiel wählen
+Elige un juego
+选个游戏
+Выбери игру
+
+{n} waiting · {n1} learned
+{n} wachten · {n1} geleerd
+{n} bekliyor · {n1} öğrenildi
+{n} offen · {n1} gelernt
+{n} pendientes · {n1} aprendidos
+{n} 待复习 · {n1} 已掌握
+{n} ждут · {n1} выучено
+
+{n} of {n1} unlocked · each badge is worth +{n2} XP.
+{n} van {n1} behaald · elke badge is +{n2} XP.
+{n}/{n1} açıldı · her rozet +{n2} XP.
+{n} von {n1} freigeschaltet · jedes Abzeichen +{n2} XP.
+{n} de {n1} desbloqueadas · cada una +{n2} XP.
+已解锁 {n}/{n1} · 每个徽章 +{n2} XP。
+Открыто {n} из {n1} · каждый значок +{n2} XP.
+
+Solve your first exercise
+Los je eerste oefening op
+İlk alıştırmanı çöz
+Löse deine erste Aufgabe
+Resuelve tu primer ejercicio
+完成第一道练习
+Реши первое задание
+
+Solve {n} exercises
+Los {n} oefeningen op
+{n} alıştırma çöz
+Löse {n} Aufgaben
+Resuelve {n} ejercicios
+完成 {n} 道练习
+Реши {n} заданий
+
+Get {n} right in a row
+{n} op rij goed
+Üst üste {n} doğru
+{n} richtig in Folge
+{n} aciertos seguidos
+连续答对 {n} 题
+{n} верных подряд
+
+Solve {n} without hints or reveals
+Los er {n} op zonder hints of antwoorden
+İpucu ve cevapsız {n} tane çöz
+{n} ohne Tipps oder Lösung
+Resuelve {n} sin pistas ni respuestas
+不用提示和答案解出 {n} 题
+Реши {n} без подсказок и ответов
+
+Reveal {n} answers
+Toon {n} antwoorden
+{n} cevap göster
+{n} Antworten aufdecken
+Revela {n} respuestas
+查看 {n} 个答案
+Открой {n} ответов
+
+Solve {n} Output Oracle puzzles
+Los {n} Output Oracle-puzzels op
+{n} Output Oracle bulmacası çöz
+{n} Output-Oracle-Rätsel lösen
+Resuelve {n} de Output Oracle
+解出 {n} 道 Output Oracle 题
+Реши {n} заданий Output Oracle
+
+Squash {n} bugs
+Plet {n} bugs
+{n} hata ez
+{n} Bugs beseitigen
+Aplasta {n} errores
+消灭 {n} 个 bug
+Исправь {n} багов
+
+Fill {n} gaps
+Vul {n} gaten
+{n} boşluk doldur
+{n} Lücken füllen
+Rellena {n} huecos
+填 {n} 个空
+Заполни {n} пропусков
+
+Solve {n} Code Order puzzles
+Los {n} Code Order-puzzels op
+{n} Code Order bulmacası çöz
+{n} Code-Order-Rätsel lösen
+Resuelve {n} de Code Order
+解出 {n} 道 Code Order 题
+Реши {n} заданий Code Order
+
+Pass your first Code Lab
+Haal je eerste Code Lab
+İlk Code Lab'ini geç
+Bestehe dein erstes Code Lab
+Supera tu primer Code Lab
+通过第一个 Code Lab
+Пройди первый Code Lab
+
+Pass {n} Code Labs
+Haal {n} Code Labs
+{n} Code Lab geç
+{n} Code Labs bestehen
+Supera {n} Code Labs
+通过 {n} 个 Code Lab
+Пройди {n} Code Lab
+
+Pass an HTML lab and a CSS lab
+Haal een HTML-lab en een CSS-lab
+Bir HTML ve bir CSS lab geç
+Ein HTML- und ein CSS-Lab bestehen
+Supera un lab de HTML y uno de CSS
+通过一个 HTML 和一个 CSS 实验
+Пройди по одному лабу HTML и CSS
+
+Solve {n} Expert exercises
+Los {n} expertoefeningen op
+{n} uzman alıştırması çöz
+{n} Experten-Aufgaben lösen
+Resuelve {n} ejercicios expertos
+完成 {n} 道专家题
+Реши {n} заданий уровня «эксперт»
+
+Solve exercises in {n} languages
+Oefen in {n} talen
+{n} dilde alıştırma çöz
+Aufgaben in {n} Sprachen lösen
+Resuelve en {n} lenguajes
+用 {n} 种语言做题
+Решай на {n} языках
+
+Solve exercises in HTML, CSS and JavaScript
+Oefen in HTML, CSS en JavaScript
+HTML, CSS ve JavaScript'te çöz
+Aufgaben in HTML, CSS und JavaScript
+Resuelve en HTML, CSS y JavaScript
+完成 HTML、CSS、JavaScript 题
+Решай на HTML, CSS и JavaScript
+
+Solve exercises in Java, C# and C++
+Oefen in Java, C# en C++
+Java, C# ve C++'ta çöz
+Aufgaben in Java, C# und C++
+Resuelve en Java, C# y C++
+完成 Java、C#、C++ 题
+Решай на Java, C# и C++
+
+Solve every exercise in one language
+Los alles op in één taal
+Bir dildeki her alıştırmayı çöz
+Alle Aufgaben einer Sprache lösen
+Resuelve todo en un lenguaje
+做完一种语言的全部练习
+Реши всё в одном языке
+
+Finish a Term Match
+Speel een Term Match uit
+Bir Term Match bitir
+Ein Term Match beenden
+Termina un Term Match
+完成一局 Term Match
+Заверши Term Match
+
+Finish a Term Match in under {n} s with no mistakes
+Term Match binnen {n} s zonder fouten
+Term Match'i {n} sn altında hatasız bitir
+Term Match unter {n} s ohne Fehler
+Term Match en menos de {n} s sin fallos
+{n} 秒内零失误完成 Term Match
+Term Match быстрее {n} с без ошибок
+
+Score {n}+ in a Lightning Round
+Scoor {n}+ in een Lightning-ronde
+Yıldırım Turunda {n}+ puan
+{n}+ Punkte in der Blitzrunde
+{n}+ puntos en una ronda relámpago
+闪电战得分 {n}+
+Набери {n}+ в блице
+
+Play Lightning in {n} languages
+Speel Lightning in {n} talen
+{n} dilde Yıldırım oyna
+Blitz in {n} Sprachen spielen
+Juega relámpago en {n} lenguajes
+用 {n} 种语言玩闪电战
+Сыграй блиц на {n} языках
+
+Read {n} lessons
+Lees {n} lessen
+{n} ders oku
+{n} Lektionen lesen
+Lee {n} lecciones
+读 {n} 节课
+Прочитай {n} уроков
+
+Finish your first project
+Rond je eerste project af
+İlk projeni bitir
+Erstes Projekt abschließen
+Termina tu primer proyecto
+完成第一个项目
+Заверши первый проект
+
+Build all {n} JavaScript projects
+Bouw alle {n} JavaScript-projecten
+{n} JavaScript projesinin hepsini yap
+Alle {n} JavaScript-Projekte bauen
+Construye los {n} proyectos JavaScript
+完成全部 {n} 个 JavaScript 项目
+Собери все {n} проектов JavaScript
+
+Finish a Page Lab starter project
+Rond een Page Lab-starter af
+Bir Page Lab başlangıç projesi bitir
+Ein Page-Lab-Startprojekt beenden
+Termina un proyecto inicial de Page Lab
+完成一个网页实验室入门项目
+Заверши стартовый проект Page Lab
+
+Pass the health check on your own page
+Haal de gezondheidscheck op je eigen pagina
+Kendi sayfanda sağlık testini geç
+Gesundheitscheck auf eigener Seite bestehen
+Supera la revisión en tu propia página
+让自己的网页通过体检
+Пройди проверку своей страницы
+
+Pass a learning-map final
+Haal een eindtoets van een leerkaart
+Bir öğrenme haritası finalini geç
+Ein Lernkarten-Finale bestehen
+Supera un examen final del mapa
+通过一次学习地图终测
+Сдай финал карты обучения
+
+Pass finals in {n} languages
+Haal eindtoetsen in {n} talen
+{n} dilde final geç
+Finals in {n} Sprachen bestehen
+Aprueba finales en {n} lenguajes
+通过 {n} 种语言的终测
+Сдай финалы на {n} языках
+
+Remember a puzzle you once missed
+Onthoud een ooit gemiste puzzel
+Kaçırdığın bir bulmacayı hatırla
+Ein früher verpasstes Rätsel behalten
+Recuerda un reto que fallaste
+记住一道曾做错的题
+Вспомни задание, где ошибся
+
+Learn {n} puzzles for good in Smart review
+Leer {n} puzzels blijvend via Slim herhalen
+Akıllı tekrarda {n} bulmacayı kalıcı öğren
+{n} Rätsel dauerhaft lernen
+Aprende {n} retos del todo en el repaso
+在智能复习中掌握 {n} 题
+Выучи {n} заданий в повторении
+
+Complete a Daily Trio
+Voltooi een Dagtrio
+Bir Günlük üçlü tamamla
+Ein Tages-Trio schaffen
+Completa un trío diario
+完成一次每日三题
+Пройди трио дня
+
+Reach a {n}-day streak
+Haal een reeks van {n} dagen
+{n} günlük seriye ulaş
+{n}-Tage-Serie erreichen
+Racha de {n} días
+连续打卡 {n} 天
+Серия {n} дней
+
+Reach level {n}
+Bereik level {n}
+{n}. seviyeye ulaş
+Level {n} erreichen
+Llega al nivel {n}
+达到 {n} 级
+Достигни уровня {n}
+
+Add a friend
+Voeg een vriend toe
+Arkadaş ekle
+Einen Freund hinzufügen
+Añade un amigo
+添加一位好友
+Добавь друга
+
+Add {n} friends
+Voeg {n} vrienden toe
+{n} arkadaş ekle
+{n} Freunde hinzufügen
+Añade {n} amigos
+添加 {n} 位好友
+Добавь {n} друзей
+
+Win a friend challenge
+Win een vriendenduel
+Bir arkadaş meydan okumasını kazan
+Ein Freundesduell gewinnen
+Gana un reto a un amigo
+赢一次好友挑战
+Выиграй вызов у друга
+
+Run code {n} times
+Voer {n} keer code uit
+{n} kez kod çalıştır
+{n}-mal Code ausführen
+Ejecuta código {n} veces
+运行代码 {n} 次
+Запусти код {n} раз
+
+Solve something between midnight and {n} am
+Los iets op tussen middernacht en {n} uur
+Gece yarısıyla {n} arasında bir şey çöz
+Zwischen Mitternacht und {n} Uhr etwas lösen
+Resuelve algo entre medianoche y las {n}
+在零点到 {n} 点之间解一题
+Реши что-нибудь с полуночи до {n} утра
+
+Solve every exercise in TropCode
+Los elke oefening in TropCode op
+TropCode'daki her alıştırmayı çöz
+Jede Aufgabe in TropCode lösen
+Resuelve todo en TropCode
+做完 TropCode 全部练习
+Реши всё в TropCode
+
+Languages
+Talen
+Diller
+Sprachen
+Lenguajes
+语言
+Языки
+
+: progress is saved in this browser. To play with friends on their own devices, run TropCode inside Claude or connect Firebase (see the README).
+: voortgang blijft in deze browser. Voor spelen op eigen apparaten: open TropCode in Claude of koppel Firebase (zie README).
+: ilerleme bu tarayıcıda kalır. Kendi cihazlarında oynamak için TropCode'u Claude içinde aç veya Firebase bağla (README'ye bak).
+: Fortschritt bleibt im Browser. Für eigene Geräte TropCode in Claude öffnen oder Firebase verbinden (siehe README).
+: el progreso queda en este navegador. Para jugar en otros dispositivos, abre TropCode en Claude o conecta Firebase (ver README).
+：进度保存在本浏览器。要在各自设备上一起玩，请在 Claude 中运行 TropCode 或连接 Firebase（见 README）。
+: прогресс в этом браузере. Чтобы играть на разных устройствах, запусти TropCode в Claude или подключи Firebase (см. README).
