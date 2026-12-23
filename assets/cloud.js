@@ -23,12 +23,13 @@
     "tropchef.v1": "tropchef", "tropsave.v1": "tropmoney", "tropsplit.v1": "tropmoney", "troppack.v1": "troppack", "trally.v1": "tropmoney",
     "tropzone.v1": "tropzone", "tropunits.v1": "tropunits", "troptype.v1": "troptype", "troptrivia.v1": "tropgames", "tropsudoku.v1": "tropgames", "tropdaily.v1": "tropgames",
     "troppick.v1": "troppick", "tropmusic.v1": "tropmusic", "tropgeo.v1": "tropmeta", "tropchess.v1": "tropmeta", "tropbench.v1": "tropbench", "tropgames.v1": "tropgames", "tropcreator.v1": "tropcreator", "tropcreatorplan.v1": "tropcreator", "tropsecret.v1": "tropsecret",
-    "tropcss.v1": "tropcss", "px-em-rem-settings": "tralue", "tropcode:local": "tropcode",
+    "tropcss.v1": "tropcss", "px-em-rem-settings": "tralue", "tropcode:local": "tropcode", "tropcode.v1": "tropcode",
     "tropmandarin.v1": "tropyglot", "tropjapanese.v1": "tropyglot", "tropkorean.v1": "tropyglot", "tropkana.v1": "tropyglot", "troptones.v1": "tropyglot", "tg.data.guest": "tropyglot",
     "tropverse.profile": "", "tropverse.skin": "", "tropverse.favs": "", "tropverse.xp": "", "tropverse.battles": "", "tropverse.collections": "", "tropverse.chatseen": ""
   };
   const HERE = TV.site ? TV.site.id : "";
   const BY = { "tropgym.v1/workouts": "date", "tropgym.v1/weights": "date" }; // one per day, whatever the id
+  const HIGHEST = /^tropcode\.v1\/(xp|bestCombo|reveals|runs|mplays|reviewed|learned|(lbest|lplays)\/\w+)$/; // counters: two devices both changed them, so keep the higher one
 
   /* ---- small helpers ---- */
   const proto = Storage.prototype, rawSet = proto.setItem, rawDel = proto.removeItem;
@@ -94,6 +95,7 @@
   function merge(b, l, r, win, path) {
     if (eq(l, r)) return l;
     if (b !== undefined) { if (eq(l, b)) return r; if (eq(r, b)) return l; }
+    if (typeof l === "number" && typeof r === "number" && HIGHEST.test(path)) return Math.max(l, r);
     if (plain(l) && plain(r)) {
       const out = {};
       new Set([...Object.keys(l), ...Object.keys(r)]).forEach((k) => {

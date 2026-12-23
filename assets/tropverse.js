@@ -446,7 +446,7 @@
     var get = function (k) { var v = read(k, null); return isObj(v) ? v : {}; };
     var xp = len(get("tropgym.v1").workouts) * 10 + keys(get("tropcards.v1").history) * 10 + sum(get("troptrivia.v1").stats, function (s) { return s && s[0]; }) +
       sum(get("tropbench.v1").scores, len) * 5 + sum(get("tropsudoku.v1").bests, function (b) { return b && b.n; }) * 10 + len(get("troptype.v1").hist) * 5 +
-      keys(get("tropgeo.v1").learned) * 5 + keys(get("tropchess.v1").learned) * 5 + keys(get("tropmandarin.v1").log) * 10 + (+get("tropcode:local").xp || 0) / 3 + len(get("tropbudget.v1").tx) * 2;
+      keys(get("tropgeo.v1").learned) * 5 + keys(get("tropchess.v1").learned) * 5 + keys(get("tropmandarin.v1").log) * 10 + (+get("tropcode.v1").xp || 0) / 3 + len(get("tropbudget.v1").tx) * 2;
     return Math.min(600, Math.round(xp));
   }
   function getXp() {

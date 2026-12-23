@@ -40,7 +40,7 @@ const GAMES = {
   blanks: { name: "Fill the Gap", desc: "Type the missing piece so the code works.", xp: [0, 10, 20, 30] },
   order: { name: "Code Order", desc: "Put the shuffled lines back in the right order.", xp: [0, 15, 25, 35] },
   match: { name: "Term Match", desc: "Pair each term with its meaning against the clock." },
-  lightning: { name: "Lightning Round", desc: "60 seconds of true or false. Beat your friends." },
+  lightning: { name: "Lightning Round", desc: "60 seconds of true or false. Beat your best." },
   labs: { name: "Code Lab", desc: "Write real code and run tests in your browser.", xp: [0, 40, 70, 110] },
   learn: { name: "Learn", desc: "Short lessons with examples, plus a glossary." },
 };
@@ -125,6 +125,8 @@ function sanitize(raw) {
 }
 let switching = false, S = sanitize(null), BE = null, players = {}, combo = 0, saveTimer = null, writing = false, dirty = false;
 
+const onDevice = () => !BE || BE.kind === "local";
+const myName = () => (onDevice() && window.TropVerse ? TropVerse.profile().name.slice(0, 20) : "") || S.handle || "";
 const levelOf = xp => Math.floor((1 + Math.sqrt(1 + xp / 12.5)) / 2);
 const lvlStart = n => 50 * n * (n - 1);
 const titleOf = n => TITLES[Math.min(n - 1, TITLES.length - 1)];
@@ -225,6 +227,9 @@ function duelWins() {
   for (const p of Object.values(players)) for (const c of (Array.isArray(p.out) ? p.out : [])) if (c && c.to === BE?.me && okId(c.id) && S.ans[c.id] != null && num(S.ans[c.id]) > num(c.score)) w++;
   return w;
 }
+const SOCIAL = ["friend1", "friend5", "duel", "duelWin"]; // need friends, so they are hidden without them
+const shownBadge = id => !onDevice() || !SOCIAL.includes(id) || !!S.ach[id];
+const badgeCount = () => ACH.filter(a => shownBadge(a[0])).length;
 const ACH = [
   ["hello", "Hello, World", "Solve your first exercise", () => totalSolved() >= 1],
   ["ten", "Warming Up", "Solve 10 exercises", () => totalSolved() >= 10],
@@ -268,7 +273,7 @@ const ACH = [
   ["streak7", "Week Strong", "Reach a 7-day streak", () => S.streak >= 7],
   ["lvl5", "Climbing", "Reach level 5", () => levelOf(S.xp) >= 5],
   ["lvl10", "Summit", "Reach level 10", () => levelOf(S.xp) >= 10],
-  ["friend1", "Better Together", "Add a friend", () => S.friends.length >= 1 || (BE && BE.kind === "local" && Object.keys(players).length >= 1)],
+  ["friend1", "Better Together", "Add a friend", () => S.friends.length >= 1],
   ["friend5", "Social Coder", "Add 5 friends", () => S.friends.length >= 5],
   ["duel", "Gauntlet Thrown", "Challenge a friend", () => S.out.length >= 1],
   ["duelWin", "Champion", "Win a friend challenge", () => duelWins() >= 1],
@@ -413,7 +418,7 @@ function route() {
   } else {
     ctx = { daily: false };
     if (r.page === "pagelab") viewPathPage("js", r.sub, true); else
-    ({ review: viewReview, daily: viewDaily, friends: viewFriends, badges: viewBadges, profile: viewProfile, help: viewHelp }[r.page] || viewHome)();
+    ({ review: viewReview, daily: viewDaily, friends: onDevice() && BE ? viewProfile : viewFriends, badges: viewBadges, profile: viewProfile, help: viewHelp }[r.page] || viewHome)();
   }
   window.scrollTo(0, 0);
 }
@@ -425,7 +430,7 @@ function renderHeader() {
   $("#hLevel").textContent = `Lv ${lv} · ${S.xp - a}/${b - a} XP`;
   $("#hBar").style.width = ((S.xp - a) / (b - a) * 100).toFixed(1) + "%";
   $("#hStreak").textContent = streakNow();
-  const av = $("#hAv"); av.textContent = (S.handle || "?")[0]; av.style.background = COLORS[S.color % COLORS.length];
+  const av = $("#hAv"); av.setAttribute("translate", "no"); av.textContent = (myName() || "?")[0]; av.style.background = COLORS[S.color % COLORS.length];
   $("#soundBtn").innerHTML = S.sound ? SPK_ON : SPK_OFF;
 }
 $("#soundBtn").onclick = () => { S.sound = S.sound ? 0 : 1; save(); if (S.sound) beep("good"); };
@@ -464,10 +469,10 @@ function viewHome() {
   app.innerHTML = `
   <section class="hero"><div class="wrap">
     <div>
-      <h1>Hey ${esc(S.handle || "coder")}, ready to <em>level up</em>?</h1>
+      <h1>Hey ${esc(myName() || "coder")}, ready to <em>level up</em>?</h1>
       <p class="lead">Tiny games for Python, JavaScript, Java, C#, C++, HTML, CSS and SQL. Predict outputs, hunt bugs, fill gaps, order lines, race the clock and write real code, from first steps to expert tricks.</p>
       <div class="cta"><a class="btn pri" href="#daily">Daily Trio · ${dn}/3</a>${reviewDue().length ? `<a class="btn" href="#review">Review · ${reviewDue().length} due</a>` : ""}<a class="btn" href="#${S.lang}">Continue ${esc(LANGS[S.lang].name)}</a></div>
-      <div class="statrow"><div><b>${lv}</b><span>${esc(titleOf(lv))}</span></div><div><b>${totalSolved()}</b><span>of ${allCount()} solved</span></div><div><b>${Object.keys(S.ach).length}</b><span>of ${ACH.length} badges</span></div><div><b>${streakNow()}</b><span>day streak</span></div></div>
+      <div class="statrow"><div><b>${lv}</b><span>${esc(titleOf(lv))}</span></div><div><b>${totalSolved()}</b><span>of ${allCount()} solved</span></div><div><b>${Object.keys(S.ach).length}</b><span>of ${badgeCount()} badges</span></div><div><b>${streakNow()}</b><span>day streak</span></div></div>
     </div>
     <div class="loop" id="loop" aria-hidden="true"></div>
   </div></section>
@@ -881,7 +886,7 @@ function endLightning() {
   const verdict = R.ch ? (R.score > num(R.ch.score) ? `You beat ${esc(R.ch.fromName)}!` : R.score === num(R.ch.score) ? "A perfect tie!" : `${esc(R.ch.fromName)} wins this one.`) : (best ? "New personal best!" : "Time!");
   box.innerHTML = `<h2 style="font-size:27px">${verdict}</h2><div class="big" style="margin:10px 0">${R.score}</div>
     <p style="color:var(--mute)">${R.hits} right · ${R.misses.length} wrong · +${xp} XP</p>
-    <div class="actions" style="justify-content:center"><button class="btn pri" id="lagain">Play again</button>${!R.ch && rivals.length ? '<button class="btn" id="lchal">Challenge a friend</button>' : ""}${!R.ch && !rivals.length ? '<a class="btn" href="#friends">Add friends to challenge them</a>' : ""}</div>
+    <div class="actions" style="justify-content:center"><button class="btn pri" id="lagain">Play again</button>${!R.ch && rivals.length ? '<button class="btn" id="lchal">Challenge a friend</button>' : ""}${!R.ch && !rivals.length && !onDevice() ? '<a class="btn" href="#friends">Add friends to challenge them</a>' : ""}</div>
     <div id="lpick"></div>
     ${R.misses.length ? `<div class="review"><b>Review your misses</b>${R.misses.map(q => isWeb(lang) ? `<div>${esc(q.q)} → <b class="${q.t ? "pass" : "fail"}">${q.t ? "True" : "False"}</b>. ${esc(q.why)}</div>` : `<div><code>${esc(q.e)}</code> ${verb(lang)} <code>${esc(q.r)}</code> <span class="${q.t ? "pass" : "fail"}">(the claim ${esc(q.v)} was ${q.t ? "true" : "false"})</span></div>`).join("")}</div>` : ""}`;
   $("#lagain").onclick = () => viewLightning(lang);
@@ -1239,49 +1244,44 @@ function viewDaily() {
 }
 
 /* ---------- friends ---------- */
-const handleOf = id => { const p = id === BE?.me ? S : players[id]; const h = p && typeof p.handle === "string" ? p.handle.slice(0, 20) : ""; return h || "Player"; };
+const handleOf = id => { const p = id === BE?.me ? { handle: myName() } : players[id]; const h = p && typeof p.handle === "string" ? p.handle.slice(0, 20) : ""; return h || "Player"; };
 function avatar(p) { const c = COLORS[num(p && p.color) % COLORS.length] || COLORS[0]; const h = (p && typeof p.handle === "string" && p.handle) || "?"; return `<span class="av" style="background:${c}">${esc(h[0])}</span>`; }
-const friendIds = () => BE && BE.kind === "local" ? Object.keys(players) : S.friends.filter(id => players[id]);
+const friendIds = () => S.friends.filter(id => players[id]);
 let lbTab = "xp", findQ = "";
 function viewFriends() {
   if (!BE) { app.innerHTML = '<div class="wrap band"><p class="status">Loading…</p></div>'; return; }
-  const local = BE.kind === "local", me = BE.me, all = { ...players, [me]: S };
+  const me = BE.me, all = { ...players, [me]: S };
   const fids = friendIds();
   const wk = weekKey();
   const metric = { xp: ["All-time XP", p => num(p.xp)], week: ["This week", p => p.week && p.week.k === wk ? num(p.week.xp) : 0], solved: ["Solved", p => p.s && typeof p.s === "object" ? Object.keys(p.s).length : 0], langs: ["Languages", p => langsTouched(p)], light: ["Lightning best", p => lbestMax(p)], streak: ["Streak", p => streakNow(p)] };
   const [, mFn] = metric[lbTab];
   const rows = [me, ...fids].map(id => ({ id, p: all[id], v: mFn(all[id]) })).sort((a, b) => b.v - a.v);
-  const addedMe = local ? [] : Object.entries(players).filter(([id, p]) => Array.isArray(p.friends) && p.friends.includes(me) && !S.friends.includes(id)).map(([id]) => id);
-  const others = local ? [] : Object.keys(players).filter(id => !S.friends.includes(id));
+  const addedMe = Object.entries(players).filter(([id, p]) => Array.isArray(p.friends) && p.friends.includes(me) && !S.friends.includes(id)).map(([id]) => id);
+  const others = Object.keys(players).filter(id => !S.friends.includes(id));
   const inbox = [];
   for (const [pid, p] of Object.entries(players)) for (const c of (Array.isArray(p.out) ? p.out : [])) if (c && c.to === me && okId(c.id) && LANGS[c.lang || "py"]) inbox.push({ ...c, lang: c.lang || "py", from: pid });
   inbox.sort((a, b) => num(b.ts) - num(a.ts));
   const results = S.out.map(c => ({ ...c, theirs: players[c.to] && players[c.to].ans ? players[c.to].ans[c.id] : undefined }));
   app.innerHTML = `<section class="band"><div class="wrap">
-    <div class="sechead"><div><h2>Friends & leaderboard</h2><p>${local ? "Players on this device compete on one leaderboard. Add a player for each person, then switch between them." : "Add friends, compare progress and send Lightning challenges."}</p></div>${local ? '<button class="btn pri" id="addLocal">Add a player</button>' : ""}</div>
-    ${local ? `<div class="note" style="margin-bottom:14px">You're playing <b>locally</b>: progress is saved in this browser. To play with friends on their own devices, run TropCode inside Claude or connect Firebase (see the README). <a href="#help">How accounts work</a></div>` : ""}
+    <div class="sechead"><div><h2>Friends & leaderboard</h2><p>Add friends, compare progress and send Lightning challenges.</p></div></div>
     <div class="two">
       <div class="card">
         <h3 style="margin-bottom:10px">Leaderboard</h3>
         <div class="tabsm seg">${Object.entries(metric).map(([k, [n]]) => `<button data-lb="${k}" class="${k === lbTab ? "on" : ""}">${n}</button>`).join("")}</div>
         <table class="lb">${rows.map((r, i) => `<tr class="${r.id === me ? "mine" : ""}"><td class="rk ${i === 0 ? "g" : ""}">${i + 1}</td><td><div class="who">${avatar(r.p)}<div><b data-h="${esc(r.id)}"></b><small>Lv ${levelOf(num(r.p.xp))} · ${esc(titleOf(levelOf(num(r.p.xp))))}</small></div></div></td><td class="val">${r.v}</td></tr>`).join("")}</table>
-        ${fids.length ? "" : `<p class="note" style="margin-top:12px">It's just you for now. ${local ? "Add a player for a sibling, classmate or friend." : "Add friends on the right to see how you compare."}</p>`}
+        ${fids.length ? "" : `<p class="note" style="margin-top:12px">It's just you for now. Add friends on the right to see how you compare.</p>`}
       </div>
       <div style="display:grid;gap:16px">
         <div class="card"><h3 style="margin-bottom:10px">Challenges</h3><div id="chal"></div></div>
-        ${local ? `<div class="card"><h3 style="margin-bottom:10px">Players on this device</h3><div class="plist">${BE.list().map(p => `<div class="prow"><div class="who">${avatar(p)}<div><b>${esc(p.handle)}</b><small>Lv ${levelOf(p.xp)}${p.locked ? " · PIN" : ""}${p.id === me ? " · playing now" : ""}</small></div></div>${p.id === me ? "" : `<button class="btn sm" data-switch="${esc(p.id)}">Switch</button>`}</div>`).join("")}</div></div>` : ""}
         ${addedMe.length ? `<div class="card"><h3 style="margin-bottom:10px">Added you</h3><div class="plist">${addedMe.map(id => prow(id, "Add back")).join("")}</div></div>` : ""}
-        ${local ? "" : `<div class="card"><h3 style="margin-bottom:10px">My friends (${fids.length})</h3><div class="plist">${fids.length ? fids.map(id => prow(id, "Remove")).join("") : '<p class="status">No friends yet.</p>'}</div></div>
+        <div class="card"><h3 style="margin-bottom:10px">My friends (${fids.length})</h3><div class="plist">${fids.length ? fids.map(id => prow(id, "Remove")).join("") : '<p class="status">No friends yet.</p>'}</div></div>
         <div class="card"><h3 style="margin-bottom:10px">Find players</h3><input class="field" id="find" placeholder="Search by player name" value="${esc(findQ)}" aria-label="Search players"><div class="plist" id="findList" style="margin-top:10px"></div>
-        <p class="status" style="margin-top:10px">${BE.kind === "claude" ? "Friends need access to this page: share it from Claude, then they open it and create a player." : "Friends sign in on this site, then appear here."}</p></div>`}
+        <p class="status" style="margin-top:10px">${BE.kind === "claude" ? "Friends need access to this page: share it from Claude, then they open it and create a player." : "Friends sign in on this site, then appear here."}</p></div>
       </div>
     </div></div></section>`;
   $$("[data-h]").forEach(el => el.textContent = handleOf(el.dataset.h) + (el.dataset.h === me ? " (you)" : ""));
   $$("[data-lb]").forEach(b => b.onclick = () => { lbTab = b.dataset.lb; viewFriends(); });
-  if (local) {
-    $("#addLocal").onclick = () => onboard(true);
-    $$("[data-switch]").forEach(b => b.onclick = () => switchLocal(b.dataset.switch));
-  } else {
+  {
     const renderFind = () => {
       const q = findQ.trim().toLowerCase();
       const list = others.filter(id => !q || handleOf(id).toLowerCase().includes(q)).slice(0, 30);
@@ -1318,29 +1318,31 @@ function fillRows(root) {
 function viewBadges() {
   const n = Object.keys(S.ach).length;
   app.innerHTML = `<section class="band"><div class="wrap">
-    <div class="sechead"><div><h2>Badges</h2><p>${n} of ${ACH.length} unlocked · each badge is worth +25 XP.</p></div><div style="width:min(260px,100%)"><div class="pbar" style="height:10px"><i style="width:${n / ACH.length * 100}%"></i></div></div></div>
-    <div class="badges">${ACH.map(([id, name, desc], i) => `<div class="badge ${S.ach[id] ? "" : "locked"}">${badgeSvg(i, !S.ach[id])}<div><b>${esc(name)}</b><span>${esc(desc)}</span>${S.ach[id] ? `<span style="display:block;color:var(--ok)">Unlocked ${new Date(S.ach[id]).toLocaleDateString()}</span>` : ""}</div></div>`).join("")}</div>
+    <div class="sechead"><div><h2>Badges</h2><p>${n} of ${badgeCount()} unlocked · each badge is worth +25 XP.</p></div><div style="width:min(260px,100%)"><div class="pbar" style="height:10px"><i style="width:${n / badgeCount() * 100}%"></i></div></div></div>
+    <div class="badges">${ACH.map(([id, name, desc], i) => !shownBadge(id) ? "" : `<div class="badge ${S.ach[id] ? "" : "locked"}">${badgeSvg(i, !S.ach[id])}<div><b>${esc(name)}</b><span>${esc(desc)}</span>${S.ach[id] ? `<span style="display:block;color:var(--ok)">Unlocked ${new Date(S.ach[id]).toLocaleDateString()}</span>` : ""}</div></div>`).join("")}</div>
   </div></section>`;
 }
 
 /* ---------- profile ---------- */
 function viewProfile() {
   const lv = levelOf(S.xp);
-  const local = BE && BE.kind === "local";
+  const local = onDevice(), older = local && BE ? BE.old().filter(p => p.id !== S.from) : [];
+  const signedIn = !!lsGet("tropverse.auth");
   app.innerHTML = `<section class="band"><div class="wrap"><div class="two">
     <div class="card">
-      <div class="who" style="gap:16px;margin-bottom:16px">${avatar(S).replace('class="av"', 'class="av lg"')}<div><h2 id="pname" style="font-size:29px"></h2><div class="status">Level ${lv} · ${esc(titleOf(lv))} · ${esc(BE ? BE.label : "")}</div></div></div>
-      <label for="hand"><b>Player name</b></label>
-      <div style="display:flex;gap:8px;margin:6px 0 14px"><input class="field" id="hand" maxlength="20" placeholder="Pick a player name"><button class="btn pri" id="hsave">Save</button></div>
+      <div class="who" style="gap:16px;margin-bottom:16px">${avatar({ handle: myName(), color: S.color }).replace('class="av"', 'class="av lg" translate="no"')}<div><h2 id="pname" style="font-size:29px"${myName() ? ' translate="no"' : ""}></h2><div class="status">Level ${lv} · ${esc(titleOf(lv))} · ${esc(BE ? BE.label : "")}</div></div></div>
+      ${local ? "" : `<label for="hand"><b>Player name</b></label>
+      <div style="display:flex;gap:8px;margin:6px 0 14px"><input class="field" id="hand" maxlength="20" placeholder="Pick a player name"><button class="btn pri" id="hsave">Save</button></div>`}
       <b>Colour</b><div class="chips" style="margin:6px 0 18px">${COLORS.map((c, i) => `<button class="sw ${S.color === i ? "on" : ""}" style="background:${c}" data-c="${i}" aria-label="Colour ${i + 1}"></button>`).join("")}</div>
       <div class="kv"><div><b>${S.xp}</b><span>Total XP</span></div><div><b>${totalSolved()}</b><span>Solved</span></div><div><b>${S.bestCombo}</b><span>Best combo</span></div><div><b>${lbestMax(S)}</b><span>Lightning best</span></div><div><b>${streakNow()}</b><span>Day streak</span></div><div><b>${Object.keys(S.read).length}</b><span>Lessons read</span></div></div>
       <h3 style="margin:20px 0 10px">Account</h3>
       <div class="actions" style="margin-top:0">
-        ${local ? '<button class="btn" id="swp">Switch player</button><button class="btn" id="pin">' + (BE.hasPin(BE.me) ? "Change or remove PIN" : "Set a PIN") + '</button>' : ""}
+        ${local ? `<button class="btn" id="acct">${signedIn ? "TropVerse account" : "Sign in"}</button>` : ""}
+        ${older.length ? '<button class="btn" id="older">Older progress</button>' : ""}
         ${BE && BE.kind === "firebase" ? '<button class="btn" id="sout">Sign out</button>' : ""}
         <button class="btn" id="exp">Copy save code</button><button class="btn" id="imp">Import save code</button>
       </div>
-      <p class="status" style="margin-top:8px">${local ? "Progress is stored in this browser. Copy your save code to move it to another device." : BE && BE.kind === "claude" ? (BE.canWrite ? "Progress syncs to your Claude account, on any device." : "You can play, but this page is view-only for you, so progress stays on this device. Ask the owner to share it with you as a Contributor.") : "Progress syncs to your account."}</p>
+      <p class="status" style="margin-top:8px">${local ? (signedIn ? "Progress syncs to your account." : "Progress is saved on this device. Sign in to TropVerse to have it on all your devices.") : BE && BE.kind === "claude" ? (BE.canWrite ? "Progress syncs to your Claude account, on any device." : "You can play, but this page is view-only for you, so progress stays on this device. Ask the owner to share it with you as a Contributor.") : "Progress syncs to your account."}</p>
     </div>
     <div class="card"><h3 style="margin-bottom:12px">Progress by language</h3>
       ${LANG_IDS.map(l => { const t = totalIn(l), s = solvedLang(l); return `<div style="display:grid;grid-template-columns:110px minmax(0,1fr) 64px;gap:10px;align-items:center;margin-bottom:10px;font-size:15px"><span style="display:flex;gap:8px;align-items:center">${mono(l, 24)}${esc(LANGS[l].name)}</span><div class="pbar"><i style="width:${t ? s / t * 100 : 0}%;background:${LANGS[l].color}"></i></div><span style="text-align:right">${s}/${t}</span></div>`; }).join("")}
@@ -1349,31 +1351,30 @@ function viewProfile() {
       <button class="btn ghost" id="reset" style="margin-top:14px">Reset all progress</button>
     </div>
   </div></div></section>`;
-  $("#pname").textContent = S.handle || "Unnamed player";
-  const h = $("#hand"); h.value = S.handle;
-  const sv = () => { const v = h.value.trim().slice(0, 20); if (!v) return; S.handle = v; save(); toast("Saved", "You're now " + v + "."); viewProfile(); };
-  $("#hsave").onclick = sv; h.onkeydown = e => { if (e.key === "Enter") sv(); };
-  $$("[data-c]").forEach(b => b.onclick = () => { S.color = +b.dataset.c; save(); viewProfile(); });
-  if (local) {
-    $("#swp").onclick = () => pickLocal();
-    $("#pin").onclick = () => modal(`<h2>${BE.hasPin(BE.me) ? "Change PIN" : "Set a PIN"}</h2><p>A 4–8 digit PIN stops others on this device from playing as you. It's a lock for friends and siblings, not real security. Leave it empty to remove the PIN.</p><input class="field" id="np" inputmode="numeric" maxlength="8" placeholder="New PIN" type="password"><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn pri" id="sp">Save PIN</button></div>`, m => {
-      m.querySelector("#sp").onclick = async () => { const v = m.querySelector("#np").value.trim(); if (v && !/^\d{4,8}$/.test(v)) { toast("PIN", "Use 4 to 8 digits."); return; } await BE.setPin(BE.me, v); closeModal(); toast("Saved", v ? "PIN set." : "PIN removed."); viewProfile(); };
-    });
+  $("#pname").textContent = myName() || "Your progress";
+  const h = $("#hand");
+  if (h) {
+    h.value = S.handle;
+    const sv = () => { const v = h.value.trim().slice(0, 20); if (!v) return; S.handle = v; save(); toast("Saved", "You're now " + v + "."); viewProfile(); };
+    $("#hsave").onclick = sv; h.onkeydown = e => { if (e.key === "Enter") sv(); };
   }
+  $$("[data-c]").forEach(b => b.onclick = () => { S.color = +b.dataset.c; save(); viewProfile(); });
+  if ($("#acct")) $("#acct").onclick = () => TropVerse.openAccount();
+  if ($("#older")) $("#older").onclick = () => chooseOld(false);
   if ($("#sout")) $("#sout").onclick = async () => { await BE.signOut(); location.reload(); };
   $("#exp").onclick = async () => {
     const code = btoa(unescape(encodeURIComponent(JSON.stringify(S))));
     try { await navigator.clipboard.writeText(code); toast("Copied", "Paste the save code on another device with Import."); }
     catch (e) { modal(`<h2>Your save code</h2><p>Copy all of this text.</p><textarea class="field" readonly>${esc(code)}</textarea><div class="actions"><button class="btn pri" data-close>Done</button></div>`); }
   };
-  $("#imp").onclick = () => modal(`<h2>Import a save code</h2><p>This replaces the current player's progress (name and colour included).</p><textarea class="field" id="ic" placeholder="Paste the save code here"></textarea><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn pri" id="doImp">Import</button></div>`, m => {
+  $("#imp").onclick = () => modal(`<h2>Import a save code</h2><p>This replaces your progress here.</p><textarea class="field" id="ic" placeholder="Paste the save code here"></textarea><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn pri" id="doImp">Import</button></div>`, m => {
     m.querySelector("#doImp").onclick = () => {
-      try { const data = JSON.parse(decodeURIComponent(escape(atob(m.querySelector("#ic").value.trim())))); const keep = { friends: S.friends }; S = sanitize(Object.assign(data, keep)); save(); closeModal(); toast("Imported", "Welcome back, " + (S.handle || "coder") + "!"); route(); }
+      try { const data = JSON.parse(decodeURIComponent(escape(atob(m.querySelector("#ic").value.trim())))); const keep = { friends: S.friends }; S = sanitize(Object.assign(data, keep)); save(); closeModal(); toast("Imported", "Welcome back, " + (myName() || "coder") + "!"); route(); }
       catch (e) { toast("That didn't work", "The save code looks incomplete."); }
     };
   });
-  $("#reset").onclick = () => modal('<h2>Reset everything?</h2><p>This clears your XP, solved puzzles, badges and streak. Friends and your player name stay. This can\'t be undone.</p><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn danger" id="doReset">Reset progress</button></div>', m => {
-    m.querySelector("#doReset").onclick = () => { const keep = { handle: S.handle, color: S.color, friends: S.friends, sound: S.sound, created: S.created, lang: S.lang }; S = Object.assign(fresh(), keep); combo = 0; save(); closeModal(); toast("Fresh start", "All progress cleared."); route(); };
+  $("#reset").onclick = () => modal('<h2>Reset everything?</h2><p>This clears your XP, solved puzzles, badges and streak. This can\'t be undone.</p><div class="actions"><button class="btn" data-close>Cancel</button><span class="sp"></span><button class="btn danger" id="doReset">Reset progress</button></div>', m => {
+    m.querySelector("#doReset").onclick = () => { const keep = { handle: S.handle, color: S.color, friends: S.friends, sound: S.sound, created: S.created, lang: S.lang, from: S.from }; S = Object.assign(fresh(), keep); combo = 0; save(); closeModal(); toast("Fresh start", "All progress cleared."); route(); };
   });
 }
 
@@ -1390,17 +1391,15 @@ function viewHelp() {
     <p><b>Fill the Gap:</b> type the missing keyword or symbol and press <span class="kbd">Enter</span>. Three tries.</p>
     <p><b>Code Order:</b> click the shuffled lines to build the program in the right order. Click a placed line to send it back. Hints place one correct line for you.</p>
     <p><b>Term Match:</b> pair six terms with their meanings as fast as you can. Mistakes add three seconds.</p>
-    <p><b>Lightning Round:</b> 60 seconds of true-or-false cards. <span class="kbd">←</span>/<span class="kbd">F</span> is false, <span class="kbd">→</span>/<span class="kbd">J</span> is true. Challenge friends to beat your score on the same cards.</p>
+    <p><b>Lightning Round:</b> 60 seconds of true-or-false cards. <span class="kbd">←</span>/<span class="kbd">F</span> is false, <span class="kbd">→</span>/<span class="kbd">J</span> is true.</p>
     <p><b>Code Lab</b> (Python, JavaScript, HTML, CSS): write real code. Python runs through Pyodide and JavaScript in a sandboxed worker, both in your browser. HTML and CSS render in a live preview and each requirement is checked automatically. Each lab also has a free Playground.</p>
     <h3>XP, levels and badges</h3>
     <p>Correct answers give XP based on difficulty. Using a hint or a second try halves it; revealing first gives a quarter. Combos of correct answers add a bonus. Replaying solved puzzles gives 2 XP. Badges add 25 XP each, and the Daily Trio adds 50.</p>
-    <h3>Accounts and friends</h3>
-    <p><b>Inside Claude:</b> you sign in with your Claude account automatically and can add friends who have access to the page.</p>
-    <p><b>On your own website without setup:</b> progress is saved in the browser. Several people can share a device by adding players (optionally with a PIN), and they share a leaderboard and challenges. Use <b>Copy save code</b> on the Profile page to move progress between devices.</p>
-    <p><b>With Firebase configured:</b> players sign in with Google or email and password, and friends, leaderboards and challenges work across devices. The README explains the five-minute setup.</p>
+    <h3>Your progress</h3>
+    <p>Progress is saved on this device. Sign in with your TropVerse account and it's saved there too, so it follows you to your other devices. <b>Copy save code</b> on the Profile page makes an extra copy.</p>
     <h3>Privacy</h3>
     <p>A puzzle you miss comes back in <a href="#review">Smart review</a> after 1, 3 and 7 days.</p>
-    <p>TropCode stores only your player name, colour, progress and friend list. Code you write in the labs runs in your own browser and isn't sent anywhere.</p>
+    <p>TropCode stores only your progress and colour. Code you write in the labs runs in your own browser and isn't sent anywhere.</p>
   </div></div></section>`;
 }
 
@@ -1415,60 +1414,37 @@ function closeModal() { const m = $("#modal"); m.classList.add("hidden"); m.inne
 $("#modal").addEventListener("click", e => { if (e.target.id === "modal" && !$("#modal").dataset.lock) closeModal(); });
 addEventListener("keydown", e => { if (e.key === "Escape" && !$("#modal").classList.contains("hidden") && !$("#modal").dataset.lock) closeModal(); });
 
-async function onboard(extra) {
-  const local = BE.kind === "local";
-  let suggest = "";
-  if (!extra && BE.suggestName) suggest = await BE.suggestName();
-  if (!extra && !suggest && window.TropVerse && TropVerse.profile) suggest = TropVerse.profile().name.slice(0, 20); // your TropVerse name
-  modal(`<h2>${extra ? "Add a player" : "Create your player"}</h2>
-    <p>${extra ? "A new player starts fresh, with their own progress, on this device." : BE.kind === "claude" ? "You're signed in with Claude. Pick a name your friends will see on the leaderboard." : BE.kind === "firebase" ? "You're signed in. Pick a name your friends will see." : "Pick a player name. Progress is saved in this browser."}</p>
+async function onboard() {
+  const suggest = BE.suggestName ? await BE.suggestName() : "";
+  modal(`<h2>Create your player</h2>
+    <p>${BE.kind === "claude" ? "You're signed in with Claude. Pick a name your friends will see on the leaderboard." : "You're signed in. Pick a name your friends will see."}</p>
     <input class="field" id="obName" maxlength="20" placeholder="Player name" aria-label="Player name" style="margin:6px 0 12px">
-    <div class="chips" style="margin-bottom:14px">${COLORS.map((c, i) => `<button class="sw ${i === (extra ? 1 : S.color) ? "on" : ""}" style="background:${c}" data-oc="${i}" aria-label="Colour ${i + 1}"></button>`).join("")}</div>
-    ${local && extra ? '<input class="field" id="obPin" inputmode="numeric" maxlength="8" type="password" placeholder="Optional PIN (4–8 digits)" aria-label="Optional PIN" style="margin-bottom:14px">' : ""}
-    <div class="actions">${extra ? '<button class="btn" data-close>Cancel</button><span class="sp"></span>' : ""}<button class="btn pri" id="obGo" style="${extra ? "" : "width:100%;justify-content:center"}">Start playing</button></div>`, m => {
+    <div class="chips" style="margin-bottom:14px">${COLORS.map((c, i) => `<button class="sw ${i === S.color ? "on" : ""}" style="background:${c}" data-oc="${i}" aria-label="Colour ${i + 1}"></button>`).join("")}</div>
+    <div class="actions"><button class="btn pri" id="obGo" style="width:100%;justify-content:center">Start playing</button></div>`, m => {
     const n = m.querySelector("#obName"); n.value = suggest || "";
-    let color = extra ? 1 : S.color;
+    let color = S.color;
     $$("[data-oc]", m).forEach(b => b.onclick = () => { color = +b.dataset.oc; $$("[data-oc]", m).forEach(x => x.classList.toggle("on", x === b)); });
-    const go = async () => {
+    const go = () => {
       const v = n.value.trim().slice(0, 20); if (!v) { n.focus(); return; }
-      const pinEl = m.querySelector("#obPin"), pin = pinEl ? pinEl.value.trim() : "";
-      if (pin && !/^\d{4,8}$/.test(pin)) { toast("PIN", "Use 4 to 8 digits, or leave it empty."); return; }
-      if (local && (extra || !BE.me)) {
-        await flush();
-        const st = extra ? sanitize(null) : S;
-        st.handle = v; st.color = color;
-        const ph = pin ? await BE.hash(pin) : null;
-        switching = true; BE.create(st, ph);
-        S = sanitize(await BE.load()); switching = false; combo = 0; sessionStorage.setItem("tropcode:unlocked", BE.me);
-      } else { S.handle = v; S.color = color; if (local && pin) await BE.setPin(BE.me, pin); }
-      closeModal(); save(); toast("Welcome, " + v + "!", local ? "Your progress is saved in this browser." : "Your progress now syncs to your account."); route();
+      S.handle = v; S.color = color;
+      closeModal(); save(); toast("Welcome, " + v + "!", "Your progress now syncs to your account."); route();
     };
     m.querySelector("#obGo").onclick = go; n.onkeydown = e => { if (e.key === "Enter") go(); };
-  }, !extra);
+  }, true);
 }
-async function switchLocal(id) {
-  if (BE.hasPin(id) && sessionStorage.getItem("tropcode:unlocked") !== id) { askPin(id); return; }
-  await flush();
-  switching = true; BE.switchTo(id); S = sanitize(await BE.load()); switching = false; combo = 0;
-  sessionStorage.setItem("tropcode:unlocked", id);
-  closeModal(); renderHeader(); toast("Switched", "Now playing as " + (S.handle || "Player") + "."); route();
-}
-function askPin(id, startup) {
-  const p = BE.list().find(x => x.id === id);
-  modal(`<h2>Hi ${esc(p ? p.handle : "there")}</h2><p>Enter your PIN to continue.</p><input class="field" id="pinIn" inputmode="numeric" maxlength="8" type="password" placeholder="PIN"><div class="actions">${startup && BE.list().length > 1 ? '<button class="btn" id="other">Someone else</button>' : startup ? "" : '<button class="btn" data-close>Cancel</button>'}<span class="sp"></span><button class="btn pri" id="pinGo">Unlock</button></div>`, m => {
-    const go = async () => {
-      if (await BE.checkPin(id, m.querySelector("#pinIn").value.trim())) { sessionStorage.setItem("tropcode:unlocked", id); closeModal(); await switchLocal(id); }
-      else { toast("Wrong PIN", "Try again."); m.querySelector("#pinIn").value = ""; }
-    };
-    m.querySelector("#pinGo").onclick = go; m.querySelector("#pinIn").onkeydown = e => { if (e.key === "Enter") go(); };
-    const o = m.querySelector("#other"); if (o) o.onclick = () => pickLocal(true);
-  }, startup);
-}
-function pickLocal(startup) {
-  modal(`<h2>Who's playing?</h2><div class="plist" style="margin:10px 0">${BE.list().map(p => `<button class="prow" data-pick="${esc(p.id)}" style="text-align:left;cursor:pointer;color:inherit"><span class="who">${avatar(p)}<span><b>${esc(p.handle)}</b><small>Lv ${levelOf(p.xp)}${p.locked ? " · PIN" : ""}</small></span></span></button>`).join("")}</div><div class="actions"><button class="btn" id="newp">Add a player</button><span class="sp"></span>${startup ? "" : '<button class="btn ghost" data-close>Cancel</button>'}</div>`, m => {
-    $$("[data-pick]", m).forEach(b => b.onclick = () => { const id = b.dataset.pick; if (BE.hasPin(id) && sessionStorage.getItem("tropcode:unlocked") !== id) askPin(id, startup); else switchLocal(id); });
-    m.querySelector("#newp").onclick = () => onboard(true);
-  }, startup);
+/* There used to be several players on a device. If so, you pick whose progress is yours; the rest stays stored. */
+function chooseOld(first) {
+  const list = BE.old().filter(p => first || p.id !== S.from);
+  modal(`<h2>Whose progress is yours?</h2><p>TropCode now keeps one progress, saved with your TropVerse account. Nothing is deleted.</p>
+    <div class="plist" style="margin:10px 0">${list.map(p => `<button class="prow" data-pick="${esc(p.id)}" style="text-align:left;cursor:pointer;color:inherit"><span class="who">${avatar(p)}<span><b translate="no">${esc(p.handle)}</b><small>Level ${levelOf(p.xp)} · ${p.solved} solved</small></span></span></button>`).join("")}</div>
+    ${first ? "" : '<div class="actions"><span class="sp"></span><button class="btn ghost" data-close>Cancel</button></div>'}`, m => {
+    $$("[data-pick]", m).forEach(b => b.onclick = async () => {
+      clearTimeout(saveTimer); await flush();
+      if (!BE.adopt(b.dataset.pick)) { toast("Storage is full", "Your progress wasn't changed."); return; }
+      S = sanitize(await BE.load()); dirty = false; combo = 0;
+      closeModal(); renderHeader(); route();
+    });
+  }, first);
 }
 function firebaseLogin() {
   modal(`<h2>Sign in to TropCode</h2><p>Sign in to save progress to your account and play with friends on any device.</p>
@@ -1508,22 +1484,31 @@ async function useBackend(be, merge) {
   try { localStorage.removeItem("tropcode:pending"); } catch (e) {}
   setSync(be.label); renderHeader();
   subscribePlayers();
-  if (!S.handle) onboard(false); else save();
-  route();
+  if (be.kind !== "local") { if (!S.handle) onboard(); else save(); }
+  else if (!remote && (merge || pending)) save();
+  renderNav(); route();
+}
+/* Signed in on a device without a save yet: give your account a moment to bring it, before looking at old players. */
+async function accountFirst() {
+  if (!lsGet("tropverse.auth")) return;
+  const until = Date.now() + 8000, wait = ms => new Promise(r => setTimeout(r, ms));
+  while (!window.TropCloud && Date.now() < until) await wait(100);
+  if (window.TropCloud) await Promise.race([TropCloud.sync(), wait(Math.max(0, until - Date.now()))]);
 }
 async function startLocal() {
   const be = TropBackends.localBackend();
-  BE = be;
-  if (!be.me) { S = sanitize(lsGet("tropcode:pending")); setSync(be.label); renderHeader(); subscribePlayers(); route(); onboard(false); return; }
-  if (be.hasPin(be.me) && sessionStorage.getItem("tropcode:unlocked") !== be.me) {
-    S = sanitize(null); renderHeader(); route(); askPin(be.me, true);
-    subscribePlayers(); return;
-  }
+  if (!be.saved()) await accountFirst();
+  const old = be.saved() ? [] : be.old();
+  if (old.length === 1) be.adopt(old[0].id);
   await useBackend(be);
+  if (old.length > 1) chooseOld(true);
 }
+const renderNav = () => { $('#nav a[href="#friends"]').style.display = onDevice() ? "none" : ""; };
+document.addEventListener("tropverse:profile", renderHeader);
+document.addEventListener("tropverse:sync", () => { if (BE && BE.kind === "local") setSync(BE.label); });
 async function boot() {
   if (!BANK) { app.innerHTML = '<div class="wrap band"><p class="note">Couldn\'t load the exercises (js/bank.js). If you opened index.html directly, try serving the folder instead: see the README.</p></div>'; return; }
-  renderHeader(); route();
+  renderHeader(); renderNav(); route();
   const claudeBe = await TropBackends.claudeBackend().catch(() => null);
   if (claudeBe) { await useBackend(claudeBe); return; }
   if (CFG.firebase && CFG.firebase.apiKey) {

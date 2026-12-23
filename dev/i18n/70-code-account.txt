@@ -1,0 +1,87 @@
+60 seconds of true or false. Beat your best.
+60 seconden waar of niet waar. Verbeter je record.
+60 saniye doğru-yanlış. Rekorunu geç.
+60 Sekunden wahr oder falsch. Schlag deinen Rekord.
+60 segundos de verdadero o falso. Supera tu récord.
+60 秒判断对错，挑战你的最佳成绩。
+60 секунд «верно или нет». Побей свой рекорд.
+
+Older progress
+Oudere voortgang
+Eski ilerleme
+Älterer Fortschritt
+Progreso anterior
+旧进度
+Старый прогресс
+
+Progress is saved on this device. Sign in to TropVerse to have it on all your devices.
+Voortgang staat op dit apparaat. Log in bij TropVerse om hem op al je apparaten te hebben.
+İlerleme bu cihazda kayıtlı. Tüm cihazlarında olması için TropVerse'e giriş yap.
+Der Fortschritt ist auf diesem Gerät gespeichert. Melde dich bei TropVerse an, um ihn auf allen Geräten zu haben.
+El progreso está guardado en este dispositivo. Inicia sesión en TropVerse para tenerlo en todos.
+进度保存在本设备。登录 TropVerse，即可在所有设备上使用。
+Прогресс сохранён на этом устройстве. Войди в TropVerse, чтобы он был на всех устройствах.
+
+Saved to your account
+Bewaard in je account
+Hesabına kaydedildi
+In deinem Konto gespeichert
+Guardado en tu cuenta
+已保存到你的账号
+Сохранено в аккаунте
+
+Your progress
+Je voortgang
+İlerlemen
+Dein Fortschritt
+Tu progreso
+你的进度
+Твой прогресс
+
+Whose progress is yours?
+Welke voortgang is van jou?
+Hangi ilerleme senin?
+Welcher Fortschritt ist deiner?
+¿Cuál es tu progreso?
+哪一份是你的进度？
+Какой прогресс твой?
+
+TropCode now keeps one progress, saved with your TropVerse account. Nothing is deleted.
+TropCode bewaart nu één voortgang, bij je TropVerse-account. Er wordt niets gewist.
+TropCode artık tek bir ilerleme tutuyor, TropVerse hesabınla kaydediliyor. Hiçbir şey silinmiyor.
+TropCode führt jetzt nur noch einen Fortschritt, gespeichert mit deinem TropVerse-Konto. Nichts wird gelöscht.
+TropCode ahora guarda un solo progreso, con tu cuenta TropVerse. No se borra nada.
+TropCode 现在只保留一份进度，随你的 TropVerse 账号保存。不会删除任何内容。
+Теперь в TropCode один прогресс, он хранится в аккаунте TropVerse. Ничего не удаляется.
+
+Level {n} · {n1} solved
+Level {n} · {n1} opgelost
+Seviye {n} · {n1} çözüldü
+Level {n} · {n1} gelöst
+Nivel {n} · {n1} resueltos
+等级 {n} · 已解 {n1}
+Уровень {n} · решено {n1}
+
+This replaces your progress here.
+Dit vervangt je voortgang hier.
+Bu, buradaki ilerlemenin yerine geçer.
+Das ersetzt deinen Fortschritt hier.
+Esto reemplaza tu progreso aquí.
+这会替换你在这里的进度。
+Это заменит твой прогресс здесь.
+
+This clears your XP, solved puzzles, badges and streak. This can't be undone.
+Dit wist je XP, opgeloste puzzels, badges en reeks. Dit kan niet ongedaan worden gemaakt.
+Bu, XP'ni, çözdüğün bulmacaları, rozetlerini ve serini siler. Geri alınamaz.
+Das löscht XP, gelöste Rätsel, Abzeichen und deine Serie. Das lässt sich nicht rückgängig machen.
+Esto borra tu XP, ejercicios resueltos, insignias y racha. No se puede deshacer.
+这会清除你的经验值、已解题目、徽章和连续天数，且无法撤销。
+Это удалит опыт, решённые задачи, значки и серию. Отменить нельзя.
+
+Your progress wasn't changed.
+Je voortgang is niet veranderd.
+İlerlemen değişmedi.
+Dein Fortschritt wurde nicht geändert.
+Tu progreso no ha cambiado.
+你的进度没有改变。
+Твой прогресс не изменился.

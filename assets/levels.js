@@ -54,7 +54,7 @@
     ["chess5", "Tactician", "Learn 5 chess lessons in TropMeta", "tropmeta", 5, () => count(get("tropchess.v1").learned, Boolean)],
     ["cards7", "Good memory", "Study flashcards on 7 days", "tropcards", 7, () => keys(get("tropcards.v1").history)],
     ["lang7", "Polyglot", "Practise a language course on 7 days", "tropyglot", 7, () => most(["mandarin", "japanese", "korean"].map((l) => keys(get("trop" + l + ".v1").log)))],
-    ["code25", "Coder", "Solve 25 TropCode exercises", "tropcode", 25, () => keys(get("tropcode:local").s)],
+    ["code25", "Coder", "Solve 25 TropCode exercises", "tropcode", 25, () => keys(get("tropcode.v1").s)],
     ["beat3", "Beat maker", "Save 3 beats in TropMusic", "tropmusic", 3, () => len(get("tropmusic.v1").beats)],
     ["gym10", "Strong start", "Log 10 workouts", "tropgym", 10, () => len(get("tropgym.v1").workouts)],
     ["gym50", "Iron habit", "Log 50 workouts", "tropgym", 50, () => len(get("tropgym.v1").workouts)],

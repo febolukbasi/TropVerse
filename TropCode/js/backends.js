@@ -1,7 +1,7 @@
 /* TropCode storage backends.
    - claude:   when running as a Claude artifact (Claude accounts, shared database)
    - firebase: when TROP_CONFIG.firebase is set (Google / email sign-in, Firestore)
-   - local:    default; several players on one device, saved in localStorage
+   - local:    default; one save on this device, which assets/cloud.js also keeps in your TropVerse account
    Every backend exposes: kind, me, canWrite, label, load(), save(state), subscribe(cb). */
 (function () {
   "use strict";
@@ -10,46 +10,44 @@
   const rid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
   const clean = s => JSON.parse(JSON.stringify(s));
 
-  async function sha(text) {
-    try {
-      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode("tropcode:" + text));
-      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
-    } catch (e) { return "plain:" + text; }
-  }
+  /* ---------- this device, and your TropVerse account ----------
+     One save, in "tropcode.v1". Signed in to TropVerse, assets/cloud.js keeps it the same on all your devices.
+     "tropcode:local" holds the players from before (there were several per device). It is kept as a backup. */
+  const hasProgress = s => !!s && (s.xp > 0 || s.runs > 0 || (Array.isArray(s.friends) && s.friends.length > 0) ||
+    ["s", "r", "read", "path", "proj", "pages", "daily", "mbest", "lbest", "ach", "review"].some(k => s[k] && typeof s[k] === "object" && Object.keys(s[k]).length > 0));
 
-  /* ---------- local ---------- */
   function localBackend() {
-    const KEY = "tropcode:local";
-    let store = lsGet(KEY);
-    if (!store || typeof store !== "object" || !store.profiles) {
-      store = { current: null, profiles: {}, pins: {} };
-      const old = lsGet("tropcode:guest"); // progress from TropCode v1
-      if (old && typeof old === "object" && old.xp) { const id = rid(); store.profiles[id] = old; store.current = id; }
-      lsSet(KEY, store);
+    const KEY = "tropcode.v1", OLD = "tropcode:local", PREFS = "tropcode.prefs";
+    const oldStore = () => { const o = lsGet(OLD); return o && typeof o === "object" && o.profiles ? o : null; };
+    if (!oldStore() && !lsGet(KEY)) {
+      const v1 = lsGet("tropcode:guest"); // progress from TropCode v1
+      if (v1 && typeof v1 === "object" && v1.xp) lsSet(OLD, { current: "v1", profiles: { v1 }, pins: {} });
     }
-    const subs = new Set();
-    const others = () => { const o = {}; for (const [id, p] of Object.entries(store.profiles)) if (id !== store.current) o[id] = p; return o; };
-    const emit = () => subs.forEach(cb => cb(others()));
-    window.addEventListener("storage", e => { if (e.key === KEY) { store = lsGet(KEY) || store; emit(); } });
     return {
-      kind: "local", canWrite: true, label: "Saved on this device",
-      get me() { return store.current; },
-      async load() { return store.current ? store.profiles[store.current] || null : null; },
+      kind: "local", canWrite: true, me: "me",
+      get label() { return lsGet("tropverse.auth") ? "Saved to your account" : "Saved on this device"; },
+      saved() { return lsGet(KEY); },
+      async load() { return lsGet(KEY) || lsGet(PREFS); },
       async save(state) {
-        if (!store.current) return;
-        store.profiles[store.current] = clean(state);
-        if (!lsSet(KEY, store)) throw { code: "quota_exceeded" };
-        emit();
+        // nothing is stored as progress until there is some, so an empty start never competes with your account
+        const real = !!lsGet(KEY) || hasProgress(state);
+        if (!lsSet(real ? KEY : PREFS, clean(state))) throw { code: "quota_exceeded" };
       },
-      subscribe(cb) { subs.add(cb); cb(others()); },
-      list() { return Object.entries(store.profiles).map(([id, p]) => ({ id, handle: p.handle || "Player", color: p.color || 0, xp: p.xp || 0, locked: !!store.pins[id] })); },
-      create(state, pinHash) { const id = rid(); store.profiles[id] = clean(state); if (pinHash) store.pins[id] = pinHash; store.current = id; lsSet(KEY, store); emit(); return id; },
-      switchTo(id) { if (store.profiles[id]) { store.current = id; lsSet(KEY, store); emit(); } },
-      remove(id) { delete store.profiles[id]; delete store.pins[id]; if (store.current === id) store.current = Object.keys(store.profiles)[0] || null; lsSet(KEY, store); emit(); },
-      hasPin(id) { return !!store.pins[id]; },
-      async checkPin(id, pin) { return !store.pins[id] || store.pins[id] === await sha(pin); },
-      async setPin(id, pin) { if (pin) store.pins[id] = await sha(pin); else delete store.pins[id]; lsSet(KEY, store); },
-      hash: sha,
+      subscribe(cb) { cb({}); },
+      /* the players from before who have something to keep, the last one to play first */
+      old() {
+        const o = oldStore(); if (!o) return [];
+        return Object.entries(o.profiles).filter(([, p]) => hasProgress(p))
+          .sort(([a], [b]) => (b === o.current) - (a === o.current))
+          .map(([id, p]) => ({ id, handle: p.handle || "Player", color: p.color || 0, xp: p.xp || 0, solved: Object.keys(p.s || {}).length }));
+      },
+      /* make one of them your progress; what you had is added to the backup first */
+      adopt(id) {
+        const o = oldStore(), p = o && o.profiles[id]; if (!p) return false;
+        const now = lsGet(KEY);
+        if (hasProgress(now)) { o.profiles[rid()] = now; if (!lsSet(OLD, o)) return false; }
+        return lsSet(KEY, Object.assign(clean(p), { from: id }));
+      },
     };
   }
 
