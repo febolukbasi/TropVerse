@@ -37,13 +37,19 @@ assert.strictEqual(C.enigma(cipher, manual), "FEINDLIQEINFANTERIEKOLONNEBEOBAQTE
 assert.strictEqual(C.enigma(C.enigma(text, manual), manual), text.replace(/[^A-Z]/g, ""));
 // detective cases: each has one culprit, real proof clues, a reason against every other suspect, and codes that decode
 const CASES = require("../../TropSecret/cases.js");
-const read = { "Morse code": C.fromMorse, "NATO alphabet": C.fromNato, Binary: C.fromBinary, "Caesar shift": (s) => C.caesar(s, -4), "Vigenère": (s) => C.vigenere(s, "ORLAU", true), "Rail fence": (s) => C.rail(s, 3, true), Enigma: (s) => C.enigma(s, { rotors: ["II", "IV", "I"], start: "FOX", reflector: "B" }), "Flag semaphore": (s) => s };
+const read = {
+  "Morse code": C.fromMorse, "NATO alphabet": C.fromNato, Binary: C.fromBinary, Atbash: C.atbash, Braille: C.fromBraille, "Flag semaphore": (s) => s,
+  "Caesar shift": (s, k) => C.caesar(s, -(k || 4)), "Vigenère": (s, k) => C.vigenere(s, k || "ORLAU", true), "Rail fence": (s, k) => C.rail(s, k || 3, true),
+  Enigma: (s, k) => C.enigma(s, Object.assign({ reflector: "B" }, k || { rotors: ["II", "IV", "I"], start: "FOX" })),
+  "Roman numerals": (s) => s.split(" · ").map(C.fromRoman).join(" "),
+};
+assert.strictEqual(new Set(CASES.map((k) => k.id)).size, CASES.length);
 for (const k of CASES) {
   const ids = k.clues.map((c) => c.id);
   assert.strictEqual(new Set(ids).size, ids.length, k.id);
   assert.ok(k.suspects.some((s) => s.id === k.culprit), k.id);
   k.proof.forEach((p) => assert.ok(ids.includes(p), k.id + " " + p));
   k.suspects.forEach((s) => assert.strictEqual(!!s.wrong, s.id !== k.culprit, k.id + " " + s.id));
-  k.clues.filter((c) => c.code).forEach((c) => assert.strictEqual(read[c.code.kind](c.code.show), c.code.plain, k.id + " " + c.id));
+  k.clues.filter((c) => c.code).forEach((c) => assert.strictEqual(read[c.code.kind](c.code.show, c.code.key), c.code.plain, k.id + " " + c.id));
 }
 if (require.main === module) console.log("codes.js: all checks pass");

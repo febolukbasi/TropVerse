@@ -7,6 +7,8 @@
   // a coded clue: what is shown, what it says, and how to work it out
   const coded = (kind, plain, show, lesson, hint) => ({ kind, plain, show, lesson, hint });
 
+  const MORE = typeof module !== "undefined" && module.exports ? require("./cases-more.js") : window.MORE_CASES || [];
+  const STORIES = { glass: { name: "The Glass Key", blurb: "One long case in five chapters. Very hard." } };
   const CASES = [
     { id: "trophy", name: "The missing cup", level: "Easy", mins: 5,
       intro: "Prize night at Saltmarsh Sailing Club. Some time after seven the silver cup vanished from the cabinet in the back corridor. It had been dry all day until the rain started at quarter past seven. Only the dinner guests and the caterer were in the building. Who took it?",
@@ -103,6 +105,8 @@
       ending: "Kestrel said the call came from the gym, but it came from extension 204: the phone in the archive room. Kestrel used Heron's lost card, copied the Lantern file while chatting to Finch to build an alibi, radioed the handler and booked the first ferry. Agents were waiting on the quay." },
   ];
 
+  CASES.push(...MORE);
+
   if (typeof module !== "undefined" && module.exports) { module.exports = CASES; return; }
 
   /* ---- playing a case ---- */
@@ -121,17 +125,17 @@
   function play(box, k) {
     const codes = k.clues.filter((c) => c.code);
     let cracked = done()["c:" + k.id] ? codes.map((c) => c.id) : session(k.id);
-    box.append(card(`<p style="margin:0">${k.intro}</p>${done()["c:" + k.id] ? '<p style="margin:10px 0 0"><b class="ts-ok">✓ You have solved this case.</b></p>' : ""}`));
+    box.append(card(`<p style="margin:0" translate="no">${k.intro}</p>${done()["c:" + k.id] ? '<p style="margin:10px 0 0"><b class="ts-ok">✓ You have solved this case.</b></p>' : ""}`));
 
     box.append(el("h3", "ts-h", "Evidence"));
     k.clues.forEach((clue) => {
-      const c = card(`<h3>${clue.title}</h3>${clue.text ? `<p>${clue.text}</p>` : ""}`, "ts-clue");
+      const c = card(`<div translate="no"><h3>${clue.title}</h3>${clue.text ? `<p>${clue.text}</p>` : ""}</div>`, "ts-clue");
       c.dataset.clue = clue.id;
       if (clue.code) {
         const x = clue.code;
-        c.insertAdjacentHTML("beforeend", x.kind === "Flag semaphore" ? semaphorePics(x.show) : `<p class="ts-mono ts-secret ts-coded">${esc(x.show)}</p>`);
+        c.insertAdjacentHTML("beforeend", x.kind === "Flag semaphore" ? semaphorePics(x.show) : x.kind === "Braille" ? `<div class="ts-cells ts-coded" role="img" aria-label="Braille cells">${[...x.show].map((ch) => (ch === " " ? "<i></i>" : TS.cellSvg(ch))).join("")}</div>` : `<p class="ts-mono ts-secret ts-coded">${esc(x.show)}</p>`);
         c.insertAdjacentHTML("beforeend", `<p class="tv-small">Coded with ${x.kind}. <a href="#school/${x.lesson}">Open that lesson</a>, then come back.</p>`);
-        const solved = () => `<p class="ts-ok"><b>✓ It says: ${x.plain}</b></p>`;
+        const solved = () => `<p class="ts-ok"><b>✓ <span>It says:</span> <span translate="no">${x.plain}</span></b></p>`;
         if (cracked.includes(clue.id)) c.insertAdjacentHTML("beforeend", solved());
         else {
           const f = el("form", "ts-type");
@@ -139,7 +143,7 @@
           const say = el("p", "tv-small"); say.setAttribute("role", "status");
           f.addEventListener("submit", (e) => {
             e.preventDefault();
-            if (bare(f.firstChild.value) !== bare(x.plain)) { say.innerHTML = '<b class="ts-no">Not yet.</b> Check it letter by letter.'; return; }
+            if (bare(f.firstChild.value) !== bare(x.plain) && !(x.alt || []).includes(bare(f.firstChild.value))) { say.innerHTML = '<b class="ts-no">Not yet.</b> Check it letter by letter.'; return; }
             cracked = [...cracked, clue.id]; session(k.id, cracked);
             f.remove(); say.remove(); c.querySelector("[data-hint]").remove();
             c.insertAdjacentHTML("beforeend", solved());
@@ -153,9 +157,10 @@
       box.append(c);
     });
 
-    box.append(el("h3", "ts-h", "Suspects"));
+    box.append(el("h3", "ts-h", k.question === "Where should the police wait?" ? "Places" : "Suspects"));
     k.suspects.forEach((s) => {
       const c = card(`<h3>${s.name}</h3><p class="tv-small">${s.role}</p><p>“${s.says}”</p>`, "ts-suspect");
+      c.setAttribute("translate", "no");
       s.ask.forEach(([q, a]) => {
         const d = el("details", "ts-ask");
         d.innerHTML = `<summary>${q}</summary><p>“${a}”</p>`;
@@ -168,11 +173,11 @@
     box.append(acc);
     function paintAccuse() {
       const left = codes.filter((c) => !cracked.includes(c.id)).length;
-      acc.innerHTML = "<h3>Make your accusation</h3>";
+      acc.innerHTML = k.choose ? "<h3>Make your call</h3>" : "<h3>Make your accusation</h3>";
       if (left) return void acc.insertAdjacentHTML("beforeend", `<p style="margin:0">Decode all the coded evidence first: ${left} still to go.</p>`);
       const f = el("form");
-      f.innerHTML = `<label>Who did it?<select class="tv-input" data-who><option value="">Choose a suspect</option>${k.suspects.map((s) => `<option value="${s.id}">${s.name}</option>`).join("")}</select></label>
-        <label>Which piece of evidence catches them out?<select class="tv-input" data-proof><option value="">Choose the evidence</option>${k.clues.map((c) => `<option value="${c.id}">${c.title}</option>`).join("")}</select></label>
+      f.innerHTML = `<label><span>${k.question || "Who did it?"}</span><select class="tv-input" data-who><option value="">${k.choose || "Choose a suspect"}</option>${k.suspects.map((s) => `<option value="${s.id}" translate="no">${s.name}</option>`).join("")}</select></label>
+        <label><span>${k.choose ? "Which piece of evidence tells you?" : "Which piece of evidence catches them out?"}</span><select class="tv-input" data-proof><option value="">Choose the evidence</option>${k.clues.map((c) => `<option value="${c.id}" translate="no">${c.title}</option>`).join("")}</select></label>
         <button class="tv-btn tv-btn--primary">Accuse</button>`;
       const say = el("div"); say.setAttribute("role", "status");
       f.addEventListener("change", () => { say.textContent = ""; });
@@ -181,9 +186,9 @@
         const who = f.querySelector("[data-who]").value, proof = f.querySelector("[data-proof]").value;
         const s = k.suspects.find((x) => x.id === who);
         if (!s || !proof) { say.innerHTML = '<p class="ts-no">Choose a suspect and a piece of evidence.</p>'; return; }
-        if (who !== k.culprit) { say.innerHTML = `<p><b class="ts-no">Wrong person.</b> ${s.wrong}</p>`; return; }
-        if (!k.proof.includes(proof)) { say.innerHTML = `<p><b class="ts-no">You may be right, but that doesn't prove it.</b> Which clue shows that ${s.name} didn't tell the truth?</p>`; return; }
-        say.innerHTML = `<p><b class="ts-ok">✓ Case closed.</b> ${k.ending}</p><p><a class="tv-btn tv-btn--primary" href="#">Back to TropSecret</a></p>`;
+        if (who !== k.culprit) { say.innerHTML = `<p><b class="ts-no">${k.wrongLead || "Wrong person."}</b> <span translate="no">${s.wrong}</span></p>`; return; }
+        if (!k.proof.includes(proof)) { say.innerHTML = `<p><b class="ts-no">You may be right, but that doesn't prove it.</b> <span>Which clue settles it?</span></p>`; return; }
+        say.innerHTML = `<p><b class="ts-ok">✓ Case closed.</b> <span translate="no">${k.ending}</span></p><p>${next(k) ? `<a class="tv-btn tv-btn--primary" href="#cases/${next(k).id}">Next chapter →</a>` : `<a class="tv-btn tv-btn--primary" href="#">Back to TropSecret</a>`}</p>`;
         f.querySelectorAll("select, button").forEach((x) => { x.disabled = true; });
         complete("c:" + k.id, "Solved: " + k.name);
       });
@@ -192,21 +197,44 @@
     paintAccuse();
   }
 
+  const ORDER = ["Easy", "Medium", "Hard", "Very hard"];
+  const chapters = (story) => CASES.filter((k) => k.story === story).sort((a, b) => a.chapter - b.chapter);
+  const next = (k) => k.story && chapters(k.story)[k.chapter];
+  const locked = (k) => k.chapter > 1 && !done()["c:" + chapters(k.story)[k.chapter - 2].id] && !done()["c:" + k.id];
+  const tile = (href, name, sub, extra) => {
+    const li = el("li"), a = el("a", "tv-card tv-card--pad tv-card--link", `<h3 translate="no">${name}</h3><p>${sub}</p>${extra}`);
+    a.href = href; li.append(a); return li;
+  };
+
+  function storyPage(box, id) {
+    const d = done(), list = chapters(id);
+    box.append(card(`<p style="margin:0">Solve the chapters in order. Each one opens the next.</p>`));
+    const ul = el("ul", "ts-grid");
+    list.forEach((k) => ul.append(tile("#cases/" + k.id, `${k.chapter}. ${k.name}`, `<span>Chapter ${k.chapter}</span>`, d["c:" + k.id] ? "<b>✓ Solved</b>" : locked(k) ? '<small class="tv-small">🔒 <span>Locked</span></small>' : "")));
+    box.append(ul);
+  }
+
   TS.add({
     id: "cases",
     home(v) {
       const d = done(), n = CASES.filter((k) => d["c:" + k.id]).length;
       v.append(el("h2", "ts-h", "Detective cases"), el("p", "tv-small ts-tally", `${n} of ${CASES.length} cases solved`));
       const ul = el("ul", "ts-grid");
-      CASES.forEach((k) => {
-        const li = el("li"), a = el("a", "tv-card tv-card--pad tv-card--link", `<h3>${k.name}</h3><p>${k.level} · about ${k.mins} minutes</p>${d["c:" + k.id] ? "<b>✓ Solved</b>" : ""}`);
-        a.href = "#cases/" + k.id; li.append(a); ul.append(li);
+      CASES.filter((k) => !k.story).sort((a, b) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level)).forEach((k) => ul.append(tile("#cases/" + k.id, k.name, `<span>${k.level}</span> · <span>about ${k.mins} minutes</span>`, d["c:" + k.id] ? "<b>✓ Solved</b>" : "")));
+      Object.entries(STORIES).forEach(([id, s]) => {
+        const list = chapters(id), m = list.filter((k) => d["c:" + k.id]).length;
+        if (list.length) ul.append(tile("#cases/" + id, s.name, s.blurb, `<b>${m} of ${list.length} chapters solved</b>`));
       });
       v.append(ul);
     },
     page(id) {
+      if (STORIES[id]) return { title: STORIES[id].name, kicker: "Detective case · Very hard", render: (box) => storyPage(box, id) };
       const k = CASES.find((x) => x.id === id);
-      return k && { title: k.name, kicker: `Detective case · ${k.level}`, render: (box) => play(box, k) };
+      return k && { title: k.name, kicker: k.story ? `${STORIES[k.story].name} · Chapter ${k.chapter}` : `Detective case · ${k.level}`, render: (box) => {
+        if (k.story) box.append(el("p", "", `<a href="#cases/${k.story}">All chapters</a>`));
+        if (locked(k)) box.append(card('<p style="margin:0">Solve the chapter before this one first.</p>'));
+        else play(box, k);
+      } };
     },
   });
 })();
