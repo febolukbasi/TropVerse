@@ -26,7 +26,7 @@ front) and make your own collections with ＋.
 
 **TropTricks.** A cool skill in about ten minutes: magic tricks, card handling, knots and memory stunts, with practice mode and a “show someone today” pick. `node dev/troptricks/check.js` checks the maths behind the methods.
 
-**TropSecret.** Spy school: Morse, binary, NATO, Greek, braille, semaphore, Roman numerals and ciphers up to Enigma, with practice and agent ranks. `node dev/tropsecret/check.js` checks every code both ways and against published test messages.
+**TropSecret.** Spy school: Morse, binary, NATO, Greek, braille, semaphore, Roman numerals and ciphers up to Enigma, with practice and agent ranks. `node dev/tropsecret/check.js` checks every code both ways and against published test messages. Secret messages (`messages.js`) lock notes with AES-256 in the browser or hide them inside pictures; the key is never in the link.
 
 ## Put it online (one repo)
 
