@@ -128,12 +128,12 @@
   $("codeTable").innerHTML = CODES.map(([c, n, d]) => `<tr><td>${c}</td><td>${n}</td><td>${d}</td></tr>`).join("");
   function renderMeta() {
     const q = ($("metaQ").value || "").toLowerCase(), r = $("metaR").value;
-    const list = META.filter(([c, reg, side, cl]) => (!r || reg === r) && (!q || (c + " " + cl.join(" ") + (side === "L" ? " left" : " right")).toLowerCase().includes(q)));
+    const list = META.filter(([c, reg, side, cl]) => (!r || reg === r) && (!q || [c, ...cl, side === "L" ? "left" : "right"].map((x) => x + " " + TV.t(x)).join(" ").toLowerCase().includes(q)));
     $("metaList").innerHTML = list.map(([c, reg, side, cl]) => `<div class="metac"><span class="tag">${reg} · ${side === "L" ? "⬅ drives left" : "drives right ➡"}</span><b>${esc(c)}</b><ul>${cl.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("") || `<p class="tv-small">No country matches.</p>`;
   }
   $("metaQ").addEventListener("input", renderMeta); $("metaR").addEventListener("change", renderMeta); renderMeta();
   $("alikeList").innerHTML = ALIKE.map(([t, d]) => `<div class="alike"><b>${t}</b><p>${d}</p></div>`).join("");
-  $("covList").innerHTML = Object.entries(COV).map(([k, v]) => `<p class="cov"><b>${k}</b> ${v}</p>`).join("") + `<p class="cov"><b>No coverage</b> ${NOCOV.join(", ")} (at most a few tourist spots)</p>`;
+  $("covList").innerHTML = Object.entries(COV).map(([k, v]) => `<p class="cov"><b>${k}</b> ${v}</p>`).join("") + `<p class="cov"><b>No coverage</b> ${NOCOV.join(", ")} <span>(at most a few tourist spots)</span></p>`;
   const COVALL = Object.values(COV).join(", ").split(", ");
 
 

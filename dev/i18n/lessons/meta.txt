@@ -1144,6 +1144,3046 @@ Añadir el mazo «Táctica y finales»
 添加“战术与残局要点”卡组
 Добавить колоду «Тактика и идеи эндшпиля»
 
+1. A routine for every round
+1. Een routine voor elke ronde
+1. Her tur için bir rutin
+1. Eine Routine für jede Runde
+1. Una rutina para cada ronda
+1. 每局的固定流程
+1. Порядок действий в каждом раунде
+
+2. Scripts and special letters
+2. Schriften en speciale letters
+2. Yazı sistemleri ve özel harfler
+2. Schriften und Sonderbuchstaben
+2. Escrituras y letras especiales
+2. 文字与特殊字母
+2. Письменности и особые буквы
+
+3. Driving side
+3. Links of rechts rijden
+3. Trafik yönü
+3. Fahrtrichtung
+3. Sentido de circulación
+3. 行驶方向
+3. Сторона движения
+
+4. Roads, lines and signs
+4. Wegen, strepen en borden
+4. Yollar, çizgiler ve tabelalar
+4. Straßen, Linien und Schilder
+4. Carreteras, líneas y señales
+4. 道路、标线和路标
+4. Дороги, разметка и знаки
+
+5. Licence plates
+5. Kentekenplaten
+5. Plakalar
+5. Kennzeichen
+5. Matrículas
+5. 车牌
+5. Номерные знаки
+
+6. Phone codes and domains
+6. Landcodes en domeinen
+6. Telefon kodları ve alan adları
+6. Vorwahlen und Domains
+6. Prefijos y dominios
+6. 电话区号和域名
+6. Телефонные коды и домены
+
+7. Sun, soil and plants
+7. Zon, bodem en planten
+7. Güneş, toprak ve bitkiler
+7. Sonne, Boden und Pflanzen
+7. Sol, suelo y plantas
+7. 太阳、土壤和植物
+7. Солнце, почва и растения
+
+7b. Country-by-country meta
+7b. Meta per land
+7b. Ülke ülke meta
+7b. Länder-Meta
+7b. Meta país por país
+7b. 各国特征
+7b. Мета по странам
+
+7c. Look-alike countries
+7c. Landen die op elkaar lijken
+7c. Birbirine benzeyen ülkeler
+7c. Verwechselbare Länder
+7c. Países parecidos
+7c. 容易混淆的国家
+7c. Похожие страны
+
+7d. Where is there coverage?
+7d. Waar is er dekking?
+7d. Kapsama nerede var?
+7d. Wo gibt es Abdeckung?
+7d. ¿Dónde hay cobertura?
+7d. 哪里有街景？
+7d. Где есть покрытие?
+
+8. Placing the pin
+8. De pin plaatsen
+8. İğneyi yerleştirme
+8. Den Pin setzen
+8. Colocar el marcador
+8. 放置图钉
+8. Как ставить метку
+
+9. A practice plan
+9. Een oefenplan
+9. Çalışma planı
+9. Ein Übungsplan
+9. Un plan de práctica
+9. 练习计划
+9. План тренировок
+
+10. Drills
+10. Oefeningen
+10. Alıştırmalar
+10. Übungen
+10. Ejercicios
+10. 训练
+10. Упражнения
+
+Good players don't guess, they check the same things in the same order every round. Use this until it's automatic.
+Goede spelers gokken niet; ze controleren elke ronde dezelfde dingen in dezelfde volgorde. Gebruik dit tot het vanzelf gaat.
+İyi oyuncular tahmin yürütmez; her turda aynı şeylere aynı sırayla bakar. Otomatikleşene kadar bunu uygula.
+Gute Spieler raten nicht, sie prüfen jede Runde dieselben Dinge in derselben Reihenfolge. Nutze das, bis es automatisch geht.
+Los buenos jugadores no adivinan: revisan lo mismo en el mismo orden en cada ronda. Úsalo hasta que salga solo.
+高手不靠瞎猜，他们每局都按同样顺序检查同样的东西。照着练，直到形成本能。
+Хорошие игроки не гадают: каждый раунд они проверяют одно и то же в одном порядке. Пользуйся этим, пока не станет привычкой.
+
+<1>Look around before you move.</1> Turn 360° first. Most rounds can be narrowed down from the start without walking.
+<1>Kijk rond voordat je beweegt.</1> Draai eerst 360°. De meeste rondes kun je al vanaf de start inperken zonder te lopen.
+<1>Hareket etmeden önce etrafa bak.</1> Önce 360° dön. Turların çoğu yürümeden, başlangıç noktasından daraltılabilir.
+<1>Erst umsehen, dann bewegen.</1> Dreh dich zuerst um 360°. Die meisten Runden lassen sich schon vom Start aus eingrenzen.
+<1>Mira alrededor antes de moverte.</1> Gira primero 360°. La mayoría de rondas se pueden acotar desde la salida sin caminar.
+<1>先看看四周再走动。</1>先转一圈。大多数题目不用移动就能缩小范围。
+<1>Осмотрись, прежде чем идти.</1> Сначала повернись на 360°. Большинство раундов можно сузить прямо со старта.
+
+<1>Which side do cars drive on?</1> Parked cars, road signs facing you, and the side of the road the camera car is on. That rules out about a third of the world at once (lesson 3).
+<1>Aan welke kant rijden de auto's?</1> Geparkeerde auto's, borden die naar je toe staan en de kant van de weg waarop de camera-auto rijdt. Dat sluit in één klap ongeveer een derde van de wereld uit (les 3).
+<1>Arabalar hangi taraftan gidiyor?</1> Park etmiş arabalar, sana dönük tabelalar ve kamera aracının yolun hangi tarafında olduğu. Bu, dünyanın yaklaşık üçte birini bir anda eler (ders 3).
+<1>Auf welcher Seite wird gefahren?</1> Parkende Autos, dir zugewandte Schilder und die Fahrbahnseite des Kamerawagens. Das schließt auf einen Schlag etwa ein Drittel der Welt aus (Lektion 3).
+<1>¿Por qué lado circulan los coches?</1> Coches aparcados, señales que miran hacia ti y el lado por el que va el coche de la cámara. Eso descarta de golpe un tercio del mundo (lección 3).
+<1>车辆靠哪边行驶？</1>看停着的车、面向你的路标，以及街景车走在哪一侧。一下就能排除约三分之一的世界（第 3 课）。
+<1>По какой стороне ездят?</1> Припаркованные машины, знаки лицом к тебе и сторона, по которой едет машина с камерой. Это сразу отсекает примерно треть мира (урок 3).
+
+<1>Read every bit of text.</1> Signs, shops, posters, number plates. The script and special letters often give the country straight away (lesson 2).
+<1>Lees elk stukje tekst.</1> Borden, winkels, posters, kentekens. Het schrift en speciale letters verraden vaak meteen het land (les 2).
+<1>Her yazıyı oku.</1> Tabelalar, dükkânlar, afişler, plakalar. Yazı sistemi ve özel harfler çoğu kez ülkeyi hemen ele verir (ders 2).
+<1>Lies jeden Text.</1> Schilder, Läden, Plakate, Kennzeichen. Schrift und Sonderbuchstaben verraten das Land oft sofort (Lektion 2).
+<1>Lee todo el texto.</1> Señales, tiendas, carteles, matrículas. La escritura y las letras especiales a menudo delatan el país al instante (lección 2).
+<1>读每一处文字。</1>路牌、店铺、海报、车牌。文字和特殊字母常常直接告诉你国家（第 2 课）。
+<1>Читай любой текст.</1> Указатели, магазины, афиши, номера. Письменность и особые буквы часто сразу выдают страну (урок 2).
+
+<1>Check the road.</1> Line colours (yellow centre lines point to the Americas), road edges, signs and poles (lesson 4).
+<1>Bekijk de weg.</1> Kleur van de strepen (gele middenstrepen wijzen op Amerika), wegranden, borden en palen (les 4).
+<1>Yola bak.</1> Çizgi renkleri (sarı orta çizgiler Amerika kıtasını gösterir), yol kenarları, tabelalar ve direkler (ders 4).
+<1>Prüfe die Straße.</1> Linienfarben (gelbe Mittellinien deuten auf Amerika), Fahrbahnränder, Schilder und Masten (Lektion 4).
+<1>Fíjate en la carretera.</1> Color de las líneas (las centrales amarillas apuntan a América), arcenes, señales y postes (lección 4).
+<1>观察道路。</1>标线颜色（黄色中线多指向美洲）、路缘、路标和电线杆（第 4 课）。
+<1>Смотри на дорогу.</1> Цвет разметки (жёлтая осевая указывает на Америку), обочины, знаки и столбы (урок 4).
+
+<1>Look at the sky and the land.</1> Where's the sun? Red soil, palm trees, snow, mountains? (lesson 7)
+<1>Kijk naar de lucht en het landschap.</1> Waar staat de zon? Rode aarde, palmbomen, sneeuw, bergen? (les 7)
+<1>Gökyüzüne ve araziye bak.</1> Güneş nerede? Kırmızı toprak, palmiyeler, kar, dağlar? (ders 7)
+<1>Sieh dir Himmel und Landschaft an.</1> Wo steht die Sonne? Rote Erde, Palmen, Schnee, Berge? (Lektion 7)
+<1>Mira el cielo y el terreno.</1> ¿Dónde está el sol? ¿Tierra roja, palmeras, nieve, montañas? (lección 7)
+<1>看天看地。</1>太阳在哪边？红土、棕榈树、雪、山？（第 7 课）
+<1>Смотри на небо и землю.</1> Где солнце? Красная почва, пальмы, снег, горы? (урок 7)
+
+<1>Hunt for numbers.</1> Phone numbers and website endings on shops and vans are gold (lesson 6).
+<1>Jaag op nummers.</1> Telefoonnummers en website-eindes op winkels en busjes zijn goud waard (les 6).
+<1>Numara avına çık.</1> Dükkân ve minibüslerdeki telefon numaraları ve site uzantıları altın değerindedir (ders 6).
+<1>Jage nach Nummern.</1> Telefonnummern und Web-Endungen an Läden und Lieferwagen sind Gold wert (Lektion 6).
+<1>Busca números.</1> Los teléfonos y las terminaciones web en tiendas y furgonetas valen oro (lección 6).
+<1>寻找号码。</1>店铺和货车上的电话号码和网址后缀非常宝贵（第 6 课）。
+<1>Охоться за цифрами.</1> Телефоны и окончания сайтов на магазинах и фургонах – на вес золота (урок 6).
+
+<1>Narrow down, then go to the map.</1> Decide on a country first, then a region. Big cities, coasts, rivers and mountains help you place the pin.
+<1>Perk in en ga dan naar de kaart.</1> Kies eerst een land, dan een regio. Grote steden, kusten, rivieren en bergen helpen je de pin te zetten.
+<1>Daralt, sonra haritaya geç.</1> Önce ülkeyi, sonra bölgeyi seç. Büyük şehirler, kıyılar, nehirler ve dağlar iğneyi koymana yardım eder.
+<1>Eingrenzen, dann zur Karte.</1> Erst das Land wählen, dann die Region. Großstädte, Küsten, Flüsse und Berge helfen beim Pin.
+<1>Acota y luego ve al mapa.</1> Decide primero el país y después la región. Ciudades grandes, costas, ríos y montañas ayudan a colocar el marcador.
+<1>先缩小范围，再看地图。</1>先定国家，再定地区。大城市、海岸、河流和山脉能帮你放图钉。
+<1>Сузь круг, потом открывай карту.</1> Сначала страна, потом регион. Крупные города, побережья, реки и горы помогут поставить метку.
+
+<1>Mind the clock.</1> When you're unsure, place your pin in the middle of the likely area. A safe guess beats a wild one.
+<1>Let op de klok.</1> Twijfel je, zet de pin dan midden in het waarschijnlijke gebied. Een veilige gok is beter dan een wilde.
+<1>Saate dikkat.</1> Emin değilsen iğneyi olası bölgenin ortasına koy. Güvenli tahmin, rastgele tahminden iyidir.
+<1>Achte auf die Uhr.</1> Bist du unsicher, setz den Pin in die Mitte des wahrscheinlichen Gebiets. Ein sicherer Tipp schlägt einen wilden.
+<1>Vigila el reloj.</1> Si dudas, pon el marcador en el centro de la zona probable. Una apuesta segura gana a una alocada.
+<1>注意时间。</1>拿不准时，把图钉放在可能区域的中间。稳妥的猜测胜过乱猜。
+<1>Следи за временем.</1> Если не уверен, ставь метку в середину вероятной области. Осторожная догадка лучше дикой.
+
+The fastest clue there is. You don't need to read the language, just recognise it.
+De snelste aanwijzing die er is. Je hoeft de taal niet te lezen, alleen te herkennen.
+En hızlı ipucu budur. Dili okuman gerekmez, tanıman yeter.
+Der schnellste Hinweis überhaupt. Du musst die Sprache nicht lesen, nur erkennen.
+La pista más rápida que existe. No necesitas leer el idioma, solo reconocerlo.
+这是最快的线索。不用看懂语言，认得出来就行。
+Самая быстрая подсказка. Читать на языке не нужно, достаточно его узнавать.
+
+Non-Latin scripts
+Niet-Latijnse schriften
+Latin dışı yazılar
+Nichtlateinische Schriften
+Escrituras no latinas
+非拉丁文字
+Нелатинские письменности
+
+Greek: Greece, Cyprus
+Grieks: Griekenland, Cyprus
+Yunan alfabesi: Yunanistan, Kıbrıs
+Griechisch: Griechenland, Zypern
+Griego: Grecia, Chipre
+希腊文：希腊、塞浦路斯
+Греческий: Греция, Кипр
+
+Hebrew: Israel
+Hebreeuws: Israël
+İbranice: İsrail
+Hebräisch: Israel
+Hebreo: Israel
+希伯来文：以色列
+Иврит: Израиль
+
+Arabic: Middle East, North Africa
+Arabisch: Midden-Oosten, Noord-Afrika
+Arapça: Orta Doğu, Kuzey Afrika
+Arabisch: Nahost, Nordafrika
+Árabe: Oriente Medio, norte de África
+阿拉伯文：中东、北非
+Арабский: Ближний Восток, Северная Африка
+
+Thai: Thailand (loops on the letters)
+Thai: Thailand (lusjes aan de letters)
+Tay alfabesi: Tayland (harflerde halkalar)
+Thai: Thailand (Schleifen an den Buchstaben)
+Tailandés: Tailandia (bucles en las letras)
+泰文：泰国（字母带小圈）
+Тайский: Таиланд (петельки на буквах)
+
+Khmer: Cambodia
+Khmer: Cambodja
+Kmer: Kamboçya
+Khmer: Kambodscha
+Jemer: Camboya
+高棉文：柬埔寨
+Кхмерский: Камбоджа
+
+Lao: Laos (rounder than Thai)
+Lao: Laos (ronder dan Thai)
+Lao: Laos (Tay'dan daha yuvarlak)
+Laotisch: Laos (runder als Thai)
+Lao: Laos (más redondo que el tailandés)
+老挝文：老挝（比泰文圆）
+Лаосский: Лаос (круглее тайского)
+
+Hangul: South Korea (circles and lines)
+Hangul: Zuid-Korea (cirkels en strepen)
+Hangul: Güney Kore (daireler ve çizgiler)
+Hangeul: Südkorea (Kreise und Striche)
+Hangul: Corea del Sur (círculos y líneas)
+韩文：韩国（圆圈和直线）
+Хангыль: Южная Корея (кружки и черточки)
+
+Japanese: kana mixed with kanji
+Japans: kana gemengd met kanji
+Japonca: kanji ile karışık kana
+Japanisch: Kana mit Kanji gemischt
+Japonés: kana mezclados con kanji
+日文：假名与汉字混合
+Японский: кана вперемешку с кандзи
+
+Traditional Chinese characters, no kana: Taiwan, Hong Kong, Macau
+Traditionele Chinese tekens, geen kana: Taiwan, Hongkong, Macau
+Geleneksel Çince karakterler, kana yok: Tayvan, Hong Kong, Makao
+Traditionelle chinesische Zeichen, keine Kana: Taiwan, Hongkong, Macau
+Caracteres chinos tradicionales, sin kana: Taiwán, Hong Kong, Macao
+繁体汉字、没有假名：台湾、香港、澳门
+Традиционные китайские иероглифы без каны: Тайвань, Гонконг, Макао
+
+Devanagari (line on top): India, Nepal
+Devanagari (streep bovenlangs): India, Nepal
+Devanagari (üstte çizgi): Hindistan, Nepal
+Devanagari (Strich oben): Indien, Nepal
+Devanagari (línea arriba): India, Nepal
+天城文（顶部有横线）：印度、尼泊尔
+Деванагари (черта сверху): Индия, Непал
+
+Bengali: Bangladesh, eastern India
+Bengaals: Bangladesh, Oost-India
+Bengalce: Bangladeş, Doğu Hindistan
+Bengalisch: Bangladesch, Ostindien
+Bengalí: Bangladés, este de la India
+孟加拉文：孟加拉国、印度东部
+Бенгальский: Бангладеш, восток Индии
+
+Sinhala (very round): Sri Lanka
+Singalees (heel rond): Sri Lanka
+Seylanca (çok yuvarlak): Sri Lanka
+Singhalesisch (sehr rund): Sri Lanka
+Cingalés (muy redondo): Sri Lanka
+僧伽罗文（非常圆）：斯里兰卡
+Сингальский (очень круглый): Шри-Ланка
+
+Tamil: southern India, Sri Lanka
+Tamil: Zuid-India, Sri Lanka
+Tamilce: Güney Hindistan, Sri Lanka
+Tamil: Südindien, Sri Lanka
+Tamil: sur de la India, Sri Lanka
+泰米尔文：印度南部、斯里兰卡
+Тамильский: юг Индии, Шри-Ланка
+
+Georgian: Georgia
+Georgisch: Georgië
+Gürcüce: Gürcistan
+Georgisch: Georgien
+Georgiano: Georgia
+格鲁吉亚文：格鲁吉亚
+Грузинский: Грузия
+
+Cyrillic: see below
+Cyrillisch: zie hieronder
+Kiril: aşağıya bak
+Kyrillisch: siehe unten
+Cirílico: ver abajo
+西里尔字母：见下文
+Кириллица: см. ниже
+
+Cyrillic: which country?
+Cyrillisch: welk land?
+Kiril: hangi ülke?
+Kyrillisch: Welches Land?
+Cirílico: ¿qué país?
+西里尔字母：哪个国家？
+Кириллица: какая страна?
+
+Ukrainian (no ы, э)
+Oekraïens (geen ы, э)
+Ukraynaca (ы, э yok)
+Ukrainisch (kein ы, э)
+Ucraniano (sin ы, э)
+乌克兰语（没有 ы、э）
+Украинский (нет ы, э)
+
+ъ used a lot, no ы or э
+ъ komt veel voor, geen ы of э
+ъ çok kullanılır, ы ve э yok
+viel ъ, kein ы oder э
+mucho ъ, sin ы ni э
+大量使用 ъ，没有 ы 和 э
+много ъ, нет ы и э
+
+Bulgarian
+Bulgaars
+Bulgarca
+Bulgarisch
+Búlgaro
+保加利亚语
+Болгарский
+
+Serbian
+Servisch
+Sırpça
+Serbisch
+Serbio
+塞尔维亚语
+Сербский
+
+North Macedonian
+Noord-Macedonisch
+Kuzey Makedonca
+Nordmazedonisch
+Macedonio
+北马其顿语
+Македонский
+
+Kazakh
+Kazachs
+Kazakça
+Kasachisch
+Kazajo
+哈萨克语
+Казахский
+
+ң ө ү (no ә)
+ң ө ү (geen ә)
+ң ө ү (ә yok)
+ң ө ү (kein ә)
+ң ө ү (sin ә)
+ң ө ү（没有 ә）
+ң ө ү (нет ә)
+
+Kyrgyz
+Kirgizisch
+Kırgızca
+Kirgisisch
+Kirguís
+吉尔吉斯语
+Киргизский
+
+ө ү with long words
+ө ү met lange woorden
+ө ү ve uzun kelimeler
+ө ү mit langen Wörtern
+ө ү con palabras largas
+ө ү，单词很长
+ө ү и длинные слова
+
+Mongolian
+Mongools
+Moğolca
+Mongolisch
+Mongol
+蒙古语
+Монгольский
+
+Latin letters that give it away
+Latijnse letters die het verraden
+Ele veren Latin harfleri
+Verräterische lateinische Buchstaben
+Letras latinas que delatan
+泄露线索的拉丁字母
+Латинские буквы-подсказки
+
+Polish
+Pools
+Lehçe
+Polnisch
+Polaco
+波兰语
+Польский
+
+Czech
+Tsjechisch
+Çekçe
+Tschechisch
+Checo
+捷克语
+Чешский
+
+Slovak
+Slowaaks
+Slovakça
+Slowakisch
+Eslovaco
+斯洛伐克语
+Словацкий
+
+Hungarian
+Hongaars
+Macarca
+Ungarisch
+Húngaro
+匈牙利语
+Венгерский
+
+Romanian
+Roemeens
+Rumence
+Rumänisch
+Rumano
+罗马尼亚语
+Румынский
+
+Icelandic (ð also Faroese)
+IJslands (ð ook Faeröers)
+İzlandaca (ð Faroece'de de var)
+Isländisch (ð auch Färöisch)
+Islandés (ð también en feroés)
+冰岛语（ð 法罗语也有）
+Исландский (ð есть и в фарерском)
+
+Danish or Norwegian
+Deens of Noors
+Danca veya Norveççe
+Dänisch oder Norwegisch
+Danés o noruego
+丹麦语或挪威语
+Датский или норвежский
+
+å ä ö (no æ ø)
+å ä ö (geen æ ø)
+å ä ö (æ ø yok)
+å ä ö (kein æ ø)
+å ä ö (sin æ ø)
+å ä ö（没有 æ ø）
+å ä ö (нет æ ø)
+
+Swedish or Finnish
+Zweeds of Fins
+İsveççe veya Fince
+Schwedisch oder Finnisch
+Sueco o finés
+瑞典语或芬兰语
+Шведский или финский
+
+Estonian
+Ests
+Estonca
+Estnisch
+Estonio
+爱沙尼亚语
+Эстонский
+
+Latvian
+Lets
+Letonca
+Lettisch
+Letón
+拉脱维亚语
+Латышский
+
+Lithuanian
+Litouws
+Litvanca
+Litauisch
+Lituano
+立陶宛语
+Литовский
+
+Portuguese (Portugal, Brazil)
+Portugees (Portugal, Brazilië)
+Portekizce (Portekiz, Brezilya)
+Portugiesisch (Portugal, Brasilien)
+Portugués (Portugal, Brasil)
+葡萄牙语（葡萄牙、巴西）
+Португальский (Португалия, Бразилия)
+
+Albanian
+Albanees
+Arnavutça
+Albanisch
+Albanés
+阿尔巴尼亚语
+Албанский
+
+Maltese
+Maltees
+Maltaca
+Maltesisch
+Maltés
+马耳他语
+Мальтийский
+
+Croatian, Bosnian, Serbian (Latin)
+Kroatisch, Bosnisch, Servisch (Latijns)
+Hırvatça, Boşnakça, Sırpça (Latin)
+Kroatisch, Bosnisch, Serbisch (lateinisch)
+Croata, bosnio, serbio (latino)
+克罗地亚语、波斯尼亚语、塞尔维亚语（拉丁字母）
+Хорватский, боснийский, сербский (латиница)
+
+č š ž (no ć, đ)
+č š ž (geen ć, đ)
+č š ž (ć, đ yok)
+č š ž (kein ć, đ)
+č š ž (sin ć, đ)
+č š ž（没有 ć、đ）
+č š ž (нет ć, đ)
+
+Slovenian
+Sloveens
+Slovence
+Slowenisch
+Esloveno
+斯洛文尼亚语
+Словенский
+
+Welsh
+Welsh
+Galce
+Walisisch
+Galés
+威尔士语
+Валлийский
+
+The word for “street”
+Het woord voor ‘straat’
+“Sokak” kelimesi
+Das Wort für „Straße“
+La palabra para «calle»
+“街道”怎么说
+Как будет «улица»
+
+Netherlands, Belgium (Flanders)
+Nederland, België (Vlaanderen)
+Hollanda, Belçika (Flandre)
+Niederlande, Belgien (Flandern)
+Países Bajos, Bélgica (Flandes)
+荷兰、比利时（弗拉芒区）
+Нидерланды, Бельгия (Фландрия)
+
+Germany, Austria
+Duitsland, Oostenrijk
+Almanya, Avusturya
+Deutschland, Österreich
+Alemania, Austria
+德国、奥地利
+Германия, Австрия
+
+France, Belgium (Wallonia)
+Frankrijk, België (Wallonië)
+Fransa, Belçika (Valonya)
+Frankreich, Belgien (Wallonie)
+Francia, Bélgica (Valonia)
+法国、比利时（瓦隆区）
+Франция, Бельгия (Валлония)
+
+Spain, Latin America
+Spanje, Latijns-Amerika
+İspanya, Latin Amerika
+Spanien, Lateinamerika
+España, Latinoamérica
+西班牙、拉丁美洲
+Испания, Латинская Америка
+
+Portugal, Brazil
+Portugal, Brazilië
+Portekiz, Brezilya
+Portugal, Brasilien
+Portugal, Brasil
+葡萄牙、巴西
+Португалия, Бразилия
+
+Poland (also Croatia, Slovakia…)
+Polen (ook Kroatië, Slowakije…)
+Polonya (ayrıca Hırvatistan, Slovakya…)
+Polen (auch Kroatien, Slowakei…)
+Polonia (también Croacia, Eslovaquia…)
+波兰（克罗地亚、斯洛伐克等也用）
+Польша (также Хорватия, Словакия…)
+
+Indonesia, Malaysia
+Indonesië, Maleisië
+Endonezya, Malezya
+Indonesien, Malaysia
+Indonesia, Malasia
+印度尼西亚、马来西亚
+Индонезия, Малайзия
+
+Practise these with the <1>letter drill</1> below, or add the deck to TropCards.
+Oefen ze met de <1>letteroefening</1> hieronder, of voeg het deck toe aan TropCards.
+Aşağıdaki <1>harf alıştırmasıyla</1> çalış ya da desteyi TropCards'a ekle.
+Übe sie mit der <1>Buchstabenübung</1> unten oder füge den Stapel zu TropCards hinzu.
+Practícalas con el <1>ejercicio de letras</1> de abajo o añade el mazo a TropCards.
+用下面的<1>字母训练</1>练习，或把卡组添加到 TropCards。
+Тренируйся в <1>упражнении с буквами</1> ниже или добавь колоду в TropCards.
+
+3. Which side of the road?
+3. Aan welke kant van de weg?
+3. Yolun hangi tarafı?
+3. Auf welcher Straßenseite?
+3. ¿Por qué lado de la carretera?
+3. 靠道路哪一侧？
+3. По какой стороне дороги?
+
+Most of the world drives on the right. Learn the left-driving countries and you can rule out huge areas in one second.
+Het grootste deel van de wereld rijdt rechts. Leer de landen waar men links rijdt en je sluit in één seconde enorme gebieden uit.
+Dünyanın çoğu sağdan gider. Soldan giden ülkeleri öğrenirsen dev alanları bir saniyede elersin.
+Der größte Teil der Welt fährt rechts. Lerne die Linksverkehr-Länder, und du schließt in einer Sekunde riesige Gebiete aus.
+Casi todo el mundo circula por la derecha. Aprende los países que van por la izquierda y descartarás zonas enormes en un segundo.
+世界大部分靠右行驶。记住靠左的国家，一秒就能排除大片区域。
+Большая часть мира ездит по правой стороне. Выучи левосторонние страны – и за секунду отсечёшь огромные территории.
+
+⬅ Europe
+⬅ Europa
+⬅ Avrupa
+⬅ Europa
+⬅ Europa
+⬅ 欧洲
+⬅ Европа
+
+United Kingdom, Ireland, Isle of Man, Jersey, Malta, Cyprus
+Verenigd Koninkrijk, Ierland, Man, Jersey, Malta, Cyprus
+Birleşik Krallık, İrlanda, Man Adası, Jersey, Malta, Kıbrıs
+Vereinigtes Königreich, Irland, Isle of Man, Jersey, Malta, Zypern
+Reino Unido, Irlanda, Isla de Man, Jersey, Malta, Chipre
+英国、爱尔兰、马恩岛、泽西岛、马耳他、塞浦路斯
+Великобритания, Ирландия, остров Мэн, Джерси, Мальта, Кипр
+
+⬅ Africa
+⬅ Afrika
+⬅ Afrika
+⬅ Afrika
+⬅ África
+⬅ 非洲
+⬅ Африка
+
+South Africa, Lesotho, Eswatini, Botswana, Namibia, Kenya, Uganda, Tanzania, Mozambique, Zambia, Zimbabwe
+Zuid-Afrika, Lesotho, Eswatini, Botswana, Namibië, Kenia, Oeganda, Tanzania, Mozambique, Zambia, Zimbabwe
+Güney Afrika, Lesotho, Esvatini, Botsvana, Namibya, Kenya, Uganda, Tanzanya, Mozambik, Zambiya, Zimbabve
+Südafrika, Lesotho, Eswatini, Botswana, Namibia, Kenia, Uganda, Tansania, Mosambik, Sambia, Simbabwe
+Sudáfrica, Lesoto, Esuatini, Botsuana, Namibia, Kenia, Uganda, Tanzania, Mozambique, Zambia, Zimbabue
+南非、莱索托、斯威士兰、博茨瓦纳、纳米比亚、肯尼亚、乌干达、坦桑尼亚、莫桑比克、赞比亚、津巴布韦
+ЮАР, Лесото, Эсватини, Ботсвана, Намибия, Кения, Уганда, Танзания, Мозамбик, Замбия, Зимбабве
+
+⬅ Asia
+⬅ Azië
+⬅ Asya
+⬅ Asien
+⬅ Asia
+⬅ 亚洲
+⬅ Азия
+
+Japan, Thailand, Malaysia, Singapore, Indonesia, India, Sri Lanka, Bangladesh, Bhutan, Nepal, Hong Kong, Macau
+Japan, Thailand, Maleisië, Singapore, Indonesië, India, Sri Lanka, Bangladesh, Bhutan, Nepal, Hongkong, Macau
+Japonya, Tayland, Malezya, Singapur, Endonezya, Hindistan, Sri Lanka, Bangladeş, Butan, Nepal, Hong Kong, Makao
+Japan, Thailand, Malaysia, Singapur, Indonesien, Indien, Sri Lanka, Bangladesch, Bhutan, Nepal, Hongkong, Macau
+Japón, Tailandia, Malasia, Singapur, Indonesia, India, Sri Lanka, Bangladés, Bután, Nepal, Hong Kong, Macao
+日本、泰国、马来西亚、新加坡、印度尼西亚、印度、斯里兰卡、孟加拉国、不丹、尼泊尔、香港、澳门
+Япония, Таиланд, Малайзия, Сингапур, Индонезия, Индия, Шри-Ланка, Бангладеш, Бутан, Непал, Гонконг, Макао
+
+⬅ Oceania
+⬅ Oceanië
+⬅ Okyanusya
+⬅ Ozeanien
+⬅ Oceanía
+⬅ 大洋洲
+⬅ Океания
+
+Australia, New Zealand, Christmas Island
+Australië, Nieuw-Zeeland, Christmaseiland
+Avustralya, Yeni Zelanda, Christmas Adası
+Australien, Neuseeland, Weihnachtsinsel
+Australia, Nueva Zelanda, Isla de Navidad
+澳大利亚、新西兰、圣诞岛
+Австралия, Новая Зеландия, остров Рождества
+
+⬅ Americas
+⬅ Amerika
+⬅ Amerika
+⬅ Amerika
+⬅ América
+⬅ 美洲
+⬅ Америка
+
+Almost all drive on the right. Exceptions are small Caribbean islands like the US Virgin Islands.
+Bijna allemaal rechts. Uitzonderingen zijn kleine Caribische eilanden zoals de Amerikaanse Maagdeneilanden.
+Neredeyse hepsi sağdan gider. İstisnalar ABD Virjin Adaları gibi küçük Karayip adalarıdır.
+Fast alle fahren rechts. Ausnahmen sind kleine Karibikinseln wie die Amerikanischen Jungferninseln.
+Casi todos circulan por la derecha. Las excepciones son pequeñas islas del Caribe como las Islas Vírgenes de EE. UU.
+几乎全部靠右。例外是美属维尔京群岛等加勒比小岛。
+Почти все ездят справа. Исключения – небольшие карибские острова, например Американские Виргинские.
+
+<1>How to tell:</1> look at which side parked cars face, which side road signs are on, and where the road's centre line is compared to the camera car. In left-driving countries the steering wheel of cars is on the right.
+<1>Zo zie je het:</1> kijk welke kant geparkeerde auto's op staan, aan welke kant de borden staan en waar de middenstreep ligt ten opzichte van de camera-auto. In links rijdende landen zit het stuur rechts.
+<1>Nasıl anlaşılır:</1> park etmiş arabaların hangi yöne baktığına, tabelaların hangi tarafta olduğuna ve orta çizginin kamera aracına göre yerine bak. Soldan trafikli ülkelerde direksiyon sağdadır.
+<1>So erkennst du es:</1> Achte darauf, wie parkende Autos stehen, auf welcher Seite die Schilder sind und wo die Mittellinie relativ zum Kamerawagen liegt. Bei Linksverkehr sitzt das Lenkrad rechts.
+<1>Cómo saberlo:</1> mira hacia dónde apuntan los coches aparcados, en qué lado están las señales y dónde queda la línea central respecto al coche de la cámara. Donde se circula por la izquierda, el volante va a la derecha.
+<1>判断方法：</1>看停着的车朝向哪边、路标在哪一侧、中线相对街景车在哪里。靠左行驶的国家，方向盘在右边。
+<1>Как понять:</1> смотри, куда обращены припаркованные машины, с какой стороны знаки и где осевая относительно машины с камерой. В левосторонних странах руль справа.
+
+Road markings and signs follow national rules, so they're very reliable.
+Wegmarkeringen en borden volgen nationale regels, dus ze zijn heel betrouwbaar.
+Yol çizgileri ve tabelalar ulusal kurallara uyar; bu yüzden çok güvenilirdir.
+Markierungen und Schilder folgen nationalen Regeln und sind daher sehr verlässlich.
+Las marcas viales y señales siguen normas nacionales, así que son muy fiables.
+道路标线和路标遵循各国规定，所以非常可靠。
+Разметка и знаки следуют национальным правилам, поэтому им можно доверять.
+
+<1>Yellow centre lines</1> are normal in the USA, Canada, Mexico and most of South America. In Europe they're rare: Norway and Finland are the well-known exceptions, so a yellow centre line in a Nordic-looking place points to one of those two.
+<1>Gele middenstrepen</1> zijn normaal in de VS, Canada, Mexico en het grootste deel van Zuid-Amerika. In Europa zijn ze zeldzaam: Noorwegen en Finland zijn de bekende uitzonderingen, dus een gele middenstreep op een Scandinavisch ogende plek wijst op een van die twee.
+<1>Sarı orta çizgiler</1> ABD, Kanada, Meksika ve Güney Amerika'nın çoğunda olağandır. Avrupa'da nadirdir: bilinen istisnalar Norveç ve Finlandiya'dır; İskandinav görünümlü bir yerde sarı orta çizgi bu ikisinden birini gösterir.
+<1>Gelbe Mittellinien</1> sind in den USA, Kanada, Mexiko und fast ganz Südamerika normal. In Europa sind sie selten: Norwegen und Finnland sind die bekannten Ausnahmen, also deutet Gelb in skandinavisch wirkender Gegend auf eines der beiden.
+Las <1>líneas centrales amarillas</1> son normales en EE. UU., Canadá, México y casi toda Sudamérica. En Europa son raras: Noruega y Finlandia son las excepciones conocidas, así que una línea amarilla en un paisaje nórdico apunta a uno de esos dos.
+<1>黄色中线</1>在美国、加拿大、墨西哥和南美大部分地区很常见。欧洲很少见：著名的例外是挪威和芬兰，所以北欧风景里出现黄色中线，多半是这两国之一。
+<1>Жёлтая осевая</1> обычна в США, Канаде, Мексике и почти всей Южной Америке. В Европе она редкость: известные исключения – Норвегия и Финляндия, так что в скандинавском пейзаже она указывает на одну из них.
+
+<1>White centre lines</1> are the standard in almost all of Europe, Russia, Africa, Asia and Oceania.
+<1>Witte middenstrepen</1> zijn de norm in bijna heel Europa, Rusland, Afrika, Azië en Oceanië.
+<1>Beyaz orta çizgiler</1> neredeyse tüm Avrupa, Rusya, Afrika, Asya ve Okyanusya'da standarttır.
+<1>Weiße Mittellinien</1> sind in fast ganz Europa, Russland, Afrika, Asien und Ozeanien Standard.
+Las <1>líneas centrales blancas</1> son la norma en casi toda Europa, Rusia, África, Asia y Oceanía.
+<1>白色中线</1>是几乎整个欧洲、俄罗斯、非洲、亚洲和大洋洲的标准。
+<1>Белая осевая</1> – норма почти по всей Европе, России, Африке, Азии и Океании.
+
+<1>Yellow edge lines</1> on the side of the road are common in South Africa and nearby countries.
+<1>Gele kantstrepen</1> langs de weg komen veel voor in Zuid-Afrika en omliggende landen.
+Yol kenarındaki <1>sarı kenar çizgileri</1> Güney Afrika ve komşu ülkelerde yaygındır.
+<1>Gelbe Randlinien</1> sind in Südafrika und den Nachbarländern häufig.
+Las <1>líneas amarillas en el borde</1> son comunes en Sudáfrica y países vecinos.
+路边的<1>黄色边线</1>在南非及周边国家很常见。
+<1>Жёлтые краевые линии</1> часты в ЮАР и соседних странах.
+
+<1>Warning signs:</1> in Europe (and much of Africa) they're red-bordered triangles. Yellow diamonds are used in the Americas, Australia, New Zealand and much of East and Southeast Asia (Japan, Malaysia, Thailand, Indonesia…).
+<1>Waarschuwingsborden:</1> in Europa (en veel van Afrika) zijn het driehoeken met rode rand. Gele ruiten vind je in Amerika, Australië, Nieuw-Zeeland en een groot deel van Oost- en Zuidoost-Azië (Japan, Maleisië, Thailand, Indonesië…).
+<1>Uyarı levhaları:</1> Avrupa'da (ve Afrika'nın çoğunda) kırmızı çerçeveli üçgenlerdir. Sarı eşkenar dörtgenler Amerika kıtasında, Avustralya, Yeni Zelanda ve Doğu ve Güneydoğu Asya'nın büyük kısmında (Japonya, Malezya, Tayland, Endonezya…) kullanılır.
+<1>Warnschilder:</1> In Europa (und großen Teilen Afrikas) sind es rot umrandete Dreiecke. Gelbe Rauten gibt es in Amerika, Australien, Neuseeland und weiten Teilen Ost- und Südostasiens (Japan, Malaysia, Thailand, Indonesien…).
+<1>Señales de peligro:</1> en Europa (y gran parte de África) son triángulos con borde rojo. Los rombos amarillos se usan en América, Australia, Nueva Zelanda y buena parte de Asia oriental y sudoriental (Japón, Malasia, Tailandia, Indonesia…).
+<1>警告标志：</1>欧洲（和非洲许多地方）是红边三角形。黄色菱形用于美洲、澳大利亚、新西兰以及东亚和东南亚大部分地区（日本、马来西亚、泰国、印尼等）。
+<1>Предупреждающие знаки:</1> в Европе (и большей части Африки) это треугольники с красной каймой. Жёлтые ромбы – в Америке, Австралии, Новой Зеландии и многих странах Восточной и Юго-Восточной Азии (Япония, Малайзия, Таиланд, Индонезия…).
+
+<1>Stop signs</1> say STOP in most countries, but watch for local versions: PARE (Brazil and much of South America), ALTO (Mexico and Central America), ARRÊT (Quebec), СТОП (Bulgaria), 止まれ (Japan) and 정지 (South Korea).
+<1>Stopborden</1> zeggen in de meeste landen STOP, maar let op lokale varianten: PARE (Brazilië en veel van Zuid-Amerika), ALTO (Mexico en Midden-Amerika), ARRÊT (Quebec), СТОП (Bulgarije), 止まれ (Japan) en 정지 (Zuid-Korea).
+<1>Dur levhalarında</1> çoğu ülkede STOP yazar ama yerel biçimlere dikkat: PARE (Brezilya ve Güney Amerika'nın çoğu), ALTO (Meksika ve Orta Amerika), ARRÊT (Quebec), СТОП (Bulgaristan), 止まれ (Japonya) ve 정지 (Güney Kore).
+<1>Stoppschilder</1> sagen meist STOP, aber achte auf lokale Varianten: PARE (Brasilien und viel Südamerika), ALTO (Mexiko und Mittelamerika), ARRÊT (Québec), СТОП (Bulgarien), 止まれ (Japan) und 정지 (Südkorea).
+Las <1>señales de stop</1> dicen STOP en casi todos los países, pero ojo con las variantes: PARE (Brasil y gran parte de Sudamérica), ALTO (México y Centroamérica), ARRÊT (Quebec), СТОП (Bulgaria), 止まれ (Japón) y 정지 (Corea del Sur).
+<1>停车标志</1>多数国家写 STOP，但注意当地版本：PARE（巴西及南美多地）、ALTO（墨西哥和中美洲）、ARRÊT（魁北克）、СТОП（保加利亚）、止まれ（日本）和 정지（韩国）。
+На <1>знаках «стоп»</1> чаще всего STOP, но бывают местные варианты: PARE (Бразилия и многое в Южной Америке), ALTO (Мексика и Центральная Америка), ARRÊT (Квебек), СТОП (Болгария), 止まれ (Япония) и 정지 (Южная Корея).
+
+<1>Bollards and poles</1> (the little posts on the roadside) have a different design in almost every European country. They're worth learning once you know the basics; the community sites <2>Plonk It</2> and <3>GeoHints</3> have pictures of each one.
+<1>Paaltjes en palen</1> (langs de berm) zien er in bijna elk Europees land anders uit. Ze zijn de moeite waard als je de basis kent; de community-sites <2>Plonk It</2> en <3>GeoHints</3> hebben van elk een foto.
+<1>Yol babaları ve direkler</1> (yol kenarındaki küçük dikmeler) hemen her Avrupa ülkesinde farklı tasarlanmıştır. Temelleri öğrendikten sonra öğrenmeye değer; topluluk siteleri <2>Plonk It</2> ve <3>GeoHints</3>'te her birinin fotoğrafı var.
+<1>Leitpfosten und Masten</1> (die kleinen Pfosten am Rand) sehen in fast jedem europäischen Land anders aus. Sie lohnen sich, wenn die Basics sitzen; die Community-Seiten <2>Plonk It</2> und <3>GeoHints</3> haben Bilder von allen.
+Los <1>hitos y postes</1> (los postecitos del arcén) tienen un diseño distinto en casi cada país europeo. Vale la pena aprenderlos cuando domines lo básico; las webs <2>Plonk It</2> y <3>GeoHints</3> tienen fotos de todos.
+<1>路桩和电线杆</1>（路边的小立柱）几乎每个欧洲国家都不一样。掌握基础后值得记；社区网站 <2>Plonk It</2> 和 <3>GeoHints</3> 有每一种的照片。
+<1>Столбики и опоры</1> (вдоль обочины) почти в каждой европейской стране свои. Учить их стоит после основ; на сайтах <2>Plonk It</2> и <3>GeoHints</3> есть фото каждого.
+
+Even a blurred plate shows its colour and shape – and colour is often enough.
+Zelfs een wazig kenteken toont kleur en vorm – en de kleur is vaak al genoeg.
+Bulanık bir plaka bile rengini ve şeklini gösterir – renk çoğu kez yeter.
+Auch ein verpixeltes Kennzeichen zeigt Farbe und Form – oft reicht die Farbe.
+Incluso una matrícula borrosa muestra color y forma, y a menudo el color basta.
+即使车牌被模糊，颜色和形状仍可见，而颜色往往就够了。
+Даже размытый номер показывает цвет и форму, и цвета часто достаточно.
+
+Yellow plates
+Gele platen
+Sarı plakalar
+Gelbe Kennzeichen
+Matrículas amarillas
+黄色车牌
+Жёлтые номера
+
+<1>Yellow front and back:</1> the Netherlands, Luxembourg, Israel and <2>Colombia</2> (Colombia's are short, American-size rectangles; the Dutch and Luxembourg ones are long EU plates).
+<1>Voor en achter geel:</1> Nederland, Luxemburg, Israël en <2>Colombia</2> (de Colombiaanse zijn korte rechthoeken van Amerikaans formaat; de Nederlandse en Luxemburgse zijn lange EU-platen).
+<1>Ön ve arka sarı:</1> Hollanda, Lüksemburg, İsrail ve <2>Kolombiya</2> (Kolombiya'nınkiler kısa, Amerikan boyutunda; Hollanda ve Lüksemburg'unkiler uzun AB plakalarıdır).
+<1>Vorne und hinten gelb:</1> Niederlande, Luxemburg, Israel und <2>Kolumbien</2> (Kolumbiens sind kurz im US-Format; die niederländischen und luxemburgischen sind lange EU-Schilder).
+<1>Amarillas delante y detrás:</1> Países Bajos, Luxemburgo, Israel y <2>Colombia</2> (las colombianas son cortas, de tamaño americano; las neerlandesas y luxemburguesas, largas de la UE).
+<1>前后都是黄色：</1>荷兰、卢森堡、以色列和<2>哥伦比亚</2>（哥伦比亚是美式短牌，荷兰和卢森堡是欧盟长牌）。
+<1>Жёлтые спереди и сзади:</1> Нидерланды, Люксембург, Израиль и <2>Колумбия</2> (у Колумбии короткие, американского формата; у Нидерландов и Люксембурга длинные европейские).
+
+<1>White front, yellow back:</1> United Kingdom, Cyprus, Hong Kong, Kenya and Botswana. Look at the back of a car before you decide.
+<1>Wit voor, geel achter:</1> Verenigd Koninkrijk, Cyprus, Hongkong, Kenia en Botswana. Kijk naar de achterkant van een auto voor je beslist.
+<1>Önde beyaz, arkada sarı:</1> Birleşik Krallık, Kıbrıs, Hong Kong, Kenya ve Botsvana. Karar vermeden önce arabanın arkasına bak.
+<1>Vorne weiß, hinten gelb:</1> Vereinigtes Königreich, Zypern, Hongkong, Kenia und Botswana. Schau dir erst das Heck an, bevor du entscheidest.
+<1>Blanca delante, amarilla detrás:</1> Reino Unido, Chipre, Hong Kong, Kenia y Botsuana. Mira la parte trasera antes de decidir.
+<1>前白后黄：</1>英国、塞浦路斯、香港、肯尼亚和博茨瓦纳。下结论前看看车尾。
+<1>Белый спереди, жёлтый сзади:</1> Великобритания, Кипр, Гонконг, Кения и Ботсвана. Прежде чем решать, взгляни на зад машины.
+
+<1>Yellow means commercial</1> in India (white = private) and for taxis in many countries, so one yellow car isn't proof.
+<1>Geel betekent bedrijfsvoertuig</1> in India (wit = privé) en taxi in veel landen, dus één gele auto is geen bewijs.
+Hindistan'da <1>sarı ticari araç demektir</1> (beyaz = özel), birçok ülkede de taksi; tek sarı araba kanıt sayılmaz.
+<1>Gelb heißt in Indien gewerblich</1> (weiß = privat) und in vielen Ländern Taxi, ein gelbes Auto beweist also nichts.
+<1>Amarillo significa comercial</1> en la India (blanco = particular) y taxi en muchos países, así que un solo coche amarillo no prueba nada.
+在印度<1>黄牌代表营运车辆</1>（白色为私家车），许多国家的出租车也用黄色，所以一辆黄牌车说明不了问题。
+<1>Жёлтый – коммерческий</1> в Индии (белый – частный) и такси во многих странах, так что одна жёлтая машина ничего не доказывает.
+
+Black plates
+Zwarte platen
+Siyah plakalar
+Schwarze Kennzeichen
+Matrículas negras
+黑色车牌
+Чёрные номера
+
+<1>Black with white letters:</1> Malaysia, Indonesia (many newer ones are white), Macau, and many cars in Singapore. Vietnam's private plates are white.
+<1>Zwart met witte letters:</1> Maleisië, Indonesië (veel nieuwere zijn wit), Macau en veel auto's in Singapore. Privéplaten in Vietnam zijn wit.
+<1>Siyah üzerine beyaz harf:</1> Malezya, Endonezya (yenilerin çoğu beyaz), Makao ve Singapur'daki birçok araba. Vietnam'da özel plakalar beyazdır.
+<1>Schwarz mit weißer Schrift:</1> Malaysia, Indonesien (viele neuere sind weiß), Macau und viele Autos in Singapur. Private Schilder in Vietnam sind weiß.
+<1>Negras con letras blancas:</1> Malasia, Indonesia (muchas nuevas son blancas), Macao y muchos coches en Singapur. Las particulares de Vietnam son blancas.
+<1>黑底白字：</1>马来西亚、印度尼西亚（许多新牌为白色）、澳门以及新加坡的不少车。越南私家车牌是白色。
+<1>Чёрные с белыми буквами:</1> Малайзия, Индонезия (многие новые – белые), Макао и многие машины в Сингапуре. Частные номера во Вьетнаме белые.
+
+Plate details in Europe
+Kentekendetails in Europa
+Avrupa'da plaka ayrıntıları
+Kennzeichen-Details in Europa
+Detalles de matrículas en Europa
+欧洲车牌细节
+Детали номеров в Европе
+
+<1>Blue strip on the left:</1> an EU country (Turkey and Ukraine have a similar strip with “TR” or their flag).
+<1>Blauwe strook links:</1> een EU-land (Turkije en Oekraïne hebben een vergelijkbare strook met ‘TR’ of hun vlag).
+<1>Solda mavi şerit:</1> bir AB ülkesi (Türkiye ve Ukrayna'da “TR” ya da bayrak içeren benzer bir şerit var).
+<1>Blauer Streifen links:</1> ein EU-Land (die Türkei und die Ukraine haben einen ähnlichen Streifen mit „TR“ bzw. Flagge).
+<1>Franja azul a la izquierda:</1> un país de la UE (Turquía y Ucrania tienen una similar con «TR» o su bandera).
+<1>左侧蓝条：</1>欧盟国家（土耳其和乌克兰有类似的条带，印着“TR”或国旗）。
+<1>Синяя полоса слева:</1> страна ЕС (у Турции и Украины похожая полоса с «TR» или флагом).
+
+<1>Blue strips on both ends:</1> Italy and France (France's right strip shows a region logo and department number).
+<1>Blauwe stroken aan beide kanten:</1> Italië en Frankrijk (de rechterstrook in Frankrijk toont een regiologo en departementsnummer).
+<1>İki uçta mavi şerit:</1> İtalya ve Fransa (Fransa'nın sağ şeridinde bölge logosu ve il numarası bulunur).
+<1>Blaue Streifen an beiden Enden:</1> Italien und Frankreich (rechts zeigt Frankreich Regionslogo und Departementnummer).
+<1>Franjas azules a ambos lados:</1> Italia y Francia (la derecha francesa lleva un logo regional y el número de departamento).
+<1>两端蓝条：</1>意大利和法国（法国右侧条带有大区标志和省号）。
+<1>Синие полосы с обоих концов:</1> Италия и Франция (справа у Франции логотип региона и номер департамента).
+
+<1>Yellow strip on the right:</1> Portugal (on most plates before 2020).
+<1>Gele strook rechts:</1> Portugal (op de meeste platen van vóór 2020).
+<1>Sağda sarı şerit:</1> Portekiz (2020 öncesi plakaların çoğunda).
+<1>Gelber Streifen rechts:</1> Portugal (auf den meisten Schildern vor 2020).
+<1>Franja amarilla a la derecha:</1> Portugal (en la mayoría de matrículas anteriores a 2020).
+<1>右侧黄条：</1>葡萄牙（2020 年前的多数车牌）。
+<1>Жёлтая полоса справа:</1> Португалия (на большинстве номеров до 2020 года).
+
+<1>Red letters on white:</1> Belgium. <2>White with a thin red border:</2> Denmark.
+<1>Rode letters op wit:</1> België. <2>Wit met dunne rode rand:</2> Denemarken.
+<1>Beyaz üzerine kırmızı harf:</1> Belçika. <2>İnce kırmızı çerçeveli beyaz:</2> Danimarka.
+<1>Rote Schrift auf Weiß:</1> Belgien. <2>Weiß mit dünnem rotem Rand:</2> Dänemark.
+<1>Letras rojas sobre blanco:</1> Bélgica. <2>Blanca con borde rojo fino:</2> Dinamarca.
+<1>白底红字：</1>比利时。<2>白色带细红框：</2>丹麦。
+<1>Красные буквы на белом:</1> Бельгия. <2>Белый с тонкой красной рамкой:</2> Дания.
+
+<1>Red-white-red bands top and bottom:</1> Austria. <2>A small coat of arms on the right:</2> Switzerland (a canton badge) and Russia (flag in the corner, region number on the right).
+<1>Rood-wit-rode banden boven en onder:</1> Oostenrijk. <2>Een klein wapen rechts:</2> Zwitserland (kantonwapen) en Rusland (vlag in de hoek, regionummer rechts).
+<1>Üstte ve altta kırmızı-beyaz-kırmızı bant:</1> Avusturya. <2>Sağda küçük arma:</2> İsviçre (kanton arması) ve Rusya (köşede bayrak, sağda bölge numarası).
+<1>Rot-weiß-rote Bänder oben und unten:</1> Österreich. <2>Kleines Wappen rechts:</2> Schweiz (Kantonswappen) und Russland (Flagge in der Ecke, Regionsnummer rechts).
+<1>Bandas rojo-blanco-rojo arriba y abajo:</1> Austria. <2>Escudito a la derecha:</2> Suiza (escudo cantonal) y Rusia (bandera en la esquina, número de región a la derecha).
+<1>上下红白红条纹：</1>奥地利。<2>右侧小徽章：</2>瑞士（州徽）和俄罗斯（角落有国旗，右侧是地区号）。
+<1>Красно-бело-красные полосы сверху и снизу:</1> Австрия. <2>Маленький герб справа:</2> Швейцария (герб кантона) и Россия (флаг в углу, код региона справа).
+
+Rest of the world
+Rest van de wereld
+Dünyanın geri kalanı
+Rest der Welt
+Resto del mundo
+世界其他地区
+Остальной мир
+
+<1>Mercosur plates</1> (white with a blue band on top): Brazil, Argentina, Uruguay and Paraguay. Older Brazilian plates are grey; older Argentine ones black.
+<1>Mercosur-platen</1> (wit met blauwe band bovenaan): Brazilië, Argentinië, Uruguay en Paraguay. Oudere Braziliaanse platen zijn grijs, oudere Argentijnse zwart.
+<1>Mercosur plakaları</1> (üstte mavi bantlı beyaz): Brezilya, Arjantin, Uruguay ve Paraguay. Eski Brezilya plakaları gri, eski Arjantin plakaları siyahtır.
+<1>Mercosur-Kennzeichen</1> (weiß mit blauem Band oben): Brasilien, Argentinien, Uruguay und Paraguay. Alte brasilianische sind grau, alte argentinische schwarz.
+<1>Matrículas Mercosur</1> (blancas con banda azul arriba): Brasil, Argentina, Uruguay y Paraguay. Las antiguas de Brasil son grises; las de Argentina, negras.
+<1>南共市车牌</1>（白色、顶部蓝条）：巴西、阿根廷、乌拉圭和巴拉圭。巴西旧牌为灰色，阿根廷旧牌为黑色。
+<1>Номера Меркосур</1> (белые с синей полосой сверху): Бразилия, Аргентина, Уругвай и Парагвай. Старые бразильские – серые, аргентинские – чёрные.
+
+<1>Peru:</1> white with a blue band saying “PERÚ”. <2>Chile:</2> plain white with black letters.
+<1>Peru:</1> wit met een blauwe band ‘PERÚ’. <2>Chili:</2> effen wit met zwarte letters.
+<1>Peru:</1> “PERÚ” yazılı mavi bantlı beyaz. <2>Şili:</2> siyah harfli düz beyaz.
+<1>Peru:</1> weiß mit blauem Band „PERÚ“. <2>Chile:</2> schlicht weiß mit schwarzer Schrift.
+<1>Perú:</1> blanca con banda azul que dice «PERÚ». <2>Chile:</2> blanca lisa con letras negras.
+<1>秘鲁：</1>白色，蓝条上写着“PERÚ”。<2>智利：</2>纯白底黑字。
+<1>Перу:</1> белые с синей полосой «PERÚ». <2>Чили:</2> простые белые с чёрными буквами.
+
+<1>USA, Canada, Mexico, Australia:</1> colours change by state or province – the short plate shape says “North America or Oceania”, not the exact place. <2>South Africa</2> also varies by province, but its plates are long like European ones.
+<1>VS, Canada, Mexico, Australië:</1> de kleuren verschillen per staat of provincie – de korte vorm zegt ‘Noord-Amerika of Oceanië’, niet de precieze plek. Ook in <2>Zuid-Afrika</2> verschilt het per provincie, maar de platen zijn lang zoals in Europa.
+<1>ABD, Kanada, Meksika, Avustralya:</1> renkler eyalete ya da bölgeye göre değişir – kısa plaka şekli tam yeri değil “Kuzey Amerika ya da Okyanusya”yı söyler. <2>Güney Afrika</2>'da da eyalete göre değişir ama plakalar Avrupa'daki gibi uzundur.
+<1>USA, Kanada, Mexiko, Australien:</1> Farben wechseln je Bundesstaat oder Provinz – das kurze Format heißt „Nordamerika oder Ozeanien“, nicht der genaue Ort. <2>Südafrika</2> variiert auch je Provinz, hat aber lange Schilder wie in Europa.
+<1>EE. UU., Canadá, México, Australia:</1> los colores cambian según el estado o provincia; el formato corto dice «Norteamérica u Oceanía», no el lugar exacto. <2>Sudáfrica</2> también varía por provincia, pero sus matrículas son largas como las europeas.
+<1>美国、加拿大、墨西哥、澳大利亚：</1>颜色随州或省变化，短牌形状只说明“北美或大洋洲”，不代表具体地点。<2>南非</2>也因省而异，但车牌像欧洲一样是长的。
+<1>США, Канада, Мексика, Австралия:</1> цвета меняются по штатам и провинциям; короткий формат говорит лишь «Северная Америка или Океания». В <2>ЮАР</2> тоже зависит от провинции, но номера длинные, как в Европе.
+
+<1>Japan:</1> small white plates; yellow plates are tiny “kei” cars, green are commercial.
+<1>Japan:</1> kleine witte platen; geel zijn de kleine ‘kei’-auto's, groen is bedrijfsmatig.
+<1>Japonya:</1> küçük beyaz plakalar; sarılar minik “kei” arabalar, yeşiller ticari.
+<1>Japan:</1> kleine weiße Schilder; gelb sind winzige „Kei“-Autos, grün gewerblich.
+<1>Japón:</1> matrículas blancas pequeñas; las amarillas son los diminutos «kei» y las verdes, comerciales.
+<1>日本：</1>小型白牌；黄牌是迷你“轻型车”，绿牌是营运车。
+<1>Япония:</1> маленькие белые номера; жёлтые – у крошечных «кей-каров», зелёные – коммерческие.
+
+6. Phone codes and website endings
+6. Landcodes en website-eindes
+6. Telefon kodları ve site uzantıları
+6. Vorwahlen und Web-Endungen
+6. Prefijos y terminaciones web
+6. 电话区号和网址后缀
+6. Телефонные коды и домены сайтов
+
+Shop signs, vans and billboards often show a phone number or website. These give you the exact country.
+Winkelborden, busjes en reclameborden tonen vaak een telefoonnummer of website. Die geven je het exacte land.
+Dükkân tabelaları, minibüsler ve reklam panoları çoğu kez telefon numarası ya da site gösterir. Bunlar tam ülkeyi verir.
+Ladenschilder, Lieferwagen und Werbetafeln zeigen oft Telefonnummer oder Website. Die verraten das genaue Land.
+Los rótulos, furgonetas y vallas suelen mostrar un teléfono o una web. Te dan el país exacto.
+店招、货车和广告牌上常有电话号码或网址，能告诉你确切的国家。
+На вывесках, фургонах и щитах часто есть телефон или сайт. Они называют точную страну.
+
+Code
+Code
+Kod
+Vorwahl
+Prefijo
+区号
+Код
+
+Country
+Land
+Ülke
+Land
+País
+国家
+Страна
+
+Website
+Website
+Site
+Website
+Web
+网址
+Сайт
+
+Russia, Kazakhstan
+Rusland, Kazachstan
+Rusya, Kazakistan
+Russland, Kasachstan
+Rusia, Kazajistán
+俄罗斯、哈萨克斯坦
+Россия, Казахстан
+
+USA, Canada
+VS, Canada
+ABD, Kanada
+USA, Kanada
+EE. UU., Canadá
+美国、加拿大
+США, Канада
+
+Tip: phone numbers on signs are often written without the country code. The length and grouping of local numbers is a clue too, but the website ending is usually easier.
+Tip: telefoonnummers op borden staan vaak zonder landcode. Lengte en groepering van lokale nummers is ook een aanwijzing, maar de website-extensie is meestal makkelijker.
+İpucu: tabelalardaki numaralar çoğu kez ülke kodu olmadan yazılır. Yerel numaraların uzunluğu ve gruplanışı da ipucudur ama site uzantısı genelde daha kolaydır.
+Tipp: Auf Schildern fehlt oft die Ländervorwahl. Länge und Gruppierung lokaler Nummern helfen auch, aber die Web-Endung ist meist einfacher.
+Consejo: en los rótulos a menudo falta el prefijo del país. La longitud y agrupación de los números locales también orienta, pero la terminación web suele ser más fácil.
+提示：招牌上的电话常不带国家区号。本地号码的长度和分组也是线索，但网址后缀通常更容易。
+Совет: телефоны на вывесках часто без кода страны. Длина и группировка номера тоже подсказка, но домен обычно проще.
+
+When there's no text, the landscape still talks. Learn to read the big picture first, then the plants.
+Is er geen tekst, dan spreekt het landschap. Leer eerst het grote plaatje lezen, dan de planten.
+Yazı yoksa arazi konuşur. Önce genel görünümü okumayı öğren, sonra bitkileri.
+Ohne Text spricht die Landschaft. Lies zuerst das große Ganze, dann die Pflanzen.
+Cuando no hay texto, el paisaje habla. Aprende a leer primero el conjunto y luego las plantas.
+没有文字时，风景也会说话。先学看整体，再看植物。
+Когда нет надписей, говорит пейзаж. Учись читать сначала общую картину, потом растения.
+
+<1>The sun:</1> outside the tropics the midday sun is in the <2>south</2> in the northern hemisphere and the <3>north</3> in the southern hemisphere. Near the equator it's high and shadows are short.
+<1>De zon:</1> buiten de tropen staat de middagzon op het noordelijk halfrond in het <2>zuiden</2> en op het zuidelijk halfrond in het <3>noorden</3>. Bij de evenaar staat ze hoog en zijn de schaduwen kort.
+<1>Güneş:</1> tropiklerin dışında öğle güneşi kuzey yarımkürede <2>güneyde</2>, güney yarımkürede <3>kuzeydedir</3>. Ekvatora yakın yerlerde tepededir ve gölgeler kısadır.
+<1>Die Sonne:</1> Außerhalb der Tropen steht die Mittagssonne auf der Nordhalbkugel im <2>Süden</2> und auf der Südhalbkugel im <3>Norden</3>. Nahe dem Äquator steht sie hoch, die Schatten sind kurz.
+<1>El sol:</1> fuera de los trópicos, el sol de mediodía está al <2>sur</2> en el hemisferio norte y al <3>norte</3> en el hemisferio sur. Cerca del ecuador está alto y las sombras son cortas.
+<1>太阳：</1>热带以外，正午太阳在北半球位于<2>南方</2>，在南半球位于<3>北方</3>。靠近赤道时太阳很高，影子很短。
+<1>Солнце:</1> вне тропиков в полдень оно в Северном полушарии на <2>юге</2>, а в Южном – на <3>севере</3>. У экватора оно высоко, и тени короткие.
+
+<1>Soil colour:</1> deep <2>red soil</2> – Brazil, much of Africa (Kenya, Uganda, Madagascar), parts of Australia and Southeast Asia. <3>Black volcanic soil</3> – Iceland, Guatemala, Indonesia's volcano islands.
+<1>Kleur van de bodem:</1> diep<2>rode aarde</2> – Brazilië, veel van Afrika (Kenia, Oeganda, Madagaskar), delen van Australië en Zuidoost-Azië. <3>Zwarte vulkaanbodem</3> – IJsland, Guatemala, de vulkaaneilanden van Indonesië.
+<1>Toprak rengi:</1> koyu <2>kırmızı toprak</2> – Brezilya, Afrika'nın çoğu (Kenya, Uganda, Madagaskar), Avustralya ve Güneydoğu Asya'nın bazı yerleri. <3>Siyah volkanik toprak</3> – İzlanda, Guatemala, Endonezya'nın volkan adaları.
+<1>Bodenfarbe:</1> tief<2>rote Erde</2> – Brasilien, große Teile Afrikas (Kenia, Uganda, Madagaskar), Teile Australiens und Südostasiens. <3>Schwarzer Vulkanboden</3> – Island, Guatemala, Indonesiens Vulkaninseln.
+<1>Color del suelo:</1> <2>tierra roja</2> intensa: Brasil, gran parte de África (Kenia, Uganda, Madagascar), zonas de Australia y el Sudeste Asiático. <3>Suelo volcánico negro</3>: Islandia, Guatemala, las islas volcánicas de Indonesia.
+<1>土壤颜色：</1>深<2>红土</2>：巴西、非洲许多地区（肯尼亚、乌干达、马达加斯加）、澳大利亚和东南亚部分地区。<3>黑色火山土</3>：冰岛、危地马拉、印尼的火山岛。
+<1>Цвет почвы:</1> насыщенная <2>красная земля</2> – Бразилия, большая часть Африки (Кения, Уганда, Мадагаскар), части Австралии и Юго-Восточной Азии. <3>Чёрная вулканическая почва</3> – Исландия, Гватемала, вулканические острова Индонезии.
+
+Landscapes
+Landschappen
+Manzaralar
+Landschaften
+Paisajes
+地貌
+Пейзажи
+
+You see…
+Je ziet…
+Gördüğün…
+Du siehst …
+Ves…
+你看到……
+Ты видишь…
+
+Think…
+Denk aan…
+Düşün…
+Denk an …
+Piensa en…
+想到……
+Думай о…
+
+Birch and pine forests, lakes, red wooden houses
+Berken- en dennenbossen, meren, rode houten huizen
+Huş ve çam ormanları, göller, kırmızı ahşap evler
+Birken- und Kiefernwälder, Seen, rote Holzhäuser
+Bosques de abedules y pinos, lagos, casas de madera rojas
+桦树和松树林、湖泊、红色木屋
+Берёзовые и сосновые леса, озёра, красные деревянные дома
+
+Sweden, Finland, Norway, the Baltics, Russia
+Zweden, Finland, Noorwegen, de Baltische staten, Rusland
+İsveç, Finlandiya, Norveç, Baltık ülkeleri, Rusya
+Schweden, Finnland, Norwegen, Baltikum, Russland
+Suecia, Finlandia, Noruega, los países bálticos, Rusia
+瑞典、芬兰、挪威、波罗的海国家、俄罗斯
+Швеция, Финляндия, Норвегия, страны Балтии, Россия
+
+Dry hills, olive trees, tall thin cypresses
+Droge heuvels, olijfbomen, hoge smalle cipressen
+Kuru tepeler, zeytin ağaçları, uzun ince serviler
+Trockene Hügel, Olivenbäume, hohe schlanke Zypressen
+Colinas secas, olivos, cipreses altos y finos
+干燥丘陵、橄榄树、细高的柏树
+Сухие холмы, оливы, высокие тонкие кипарисы
+
+Mediterranean: Spain, Portugal, Italy, Greece, Croatia, Albania, Turkey
+Mediterraan: Spanje, Portugal, Italië, Griekenland, Kroatië, Albanië, Turkije
+Akdeniz: İspanya, Portekiz, İtalya, Yunanistan, Hırvatistan, Arnavutluk, Türkiye
+Mittelmeerraum: Spanien, Portugal, Italien, Griechenland, Kroatien, Albanien, Türkei
+Mediterráneo: España, Portugal, Italia, Grecia, Croacia, Albania, Turquía
+地中海地区：西班牙、葡萄牙、意大利、希腊、克罗地亚、阿尔巴尼亚、土耳其
+Средиземноморье: Испания, Португалия, Италия, Греция, Хорватия, Албания, Турция
+
+Tall eucalyptus with peeling bark
+Hoge eucalyptus met afbladderende schors
+Kabuğu soyulan uzun okaliptüsler
+Hohe Eukalypten mit abblätternder Rinde
+Eucaliptos altos con corteza que se desprende
+树皮剥落的高大桉树
+Высокие эвкалипты с отслаивающейся корой
+
+Australia – but also planted all over Brazil, Uruguay, Portugal, Spain and South Africa
+Australië – maar ook overal aangeplant in Brazilië, Uruguay, Portugal, Spanje en Zuid-Afrika
+Avustralya – ama Brezilya, Uruguay, Portekiz, İspanya ve Güney Afrika'da da yaygın dikilmiştir
+Australien – aber auch überall in Brasilien, Uruguay, Portugal, Spanien und Südafrika angepflanzt
+Australia, pero también plantados por todo Brasil, Uruguay, Portugal, España y Sudáfrica
+澳大利亚，但巴西、乌拉圭、葡萄牙、西班牙和南非也广泛种植
+Австралия – но их также массово сажают в Бразилии, Уругвае, Португалии, Испании и ЮАР
+
+Rice paddies and very green hills
+Rijstvelden en heel groene heuvels
+Pirinç tarlaları ve yemyeşil tepeler
+Reisfelder und sehr grüne Hügel
+Arrozales y colinas muy verdes
+稻田和青翠的山丘
+Рисовые поля и очень зелёные холмы
+
+Southeast Asia (Thailand, Indonesia, Philippines, Vietnam), Bangladesh, Sri Lanka
+Zuidoost-Azië (Thailand, Indonesië, Filipijnen, Vietnam), Bangladesh, Sri Lanka
+Güneydoğu Asya (Tayland, Endonezya, Filipinler, Vietnam), Bangladeş, Sri Lanka
+Südostasien (Thailand, Indonesien, Philippinen, Vietnam), Bangladesch, Sri Lanka
+Sudeste Asiático (Tailandia, Indonesia, Filipinas, Vietnam), Bangladés, Sri Lanka
+东南亚（泰国、印尼、菲律宾、越南）、孟加拉国、斯里兰卡
+Юго-Восточная Азия (Таиланд, Индонезия, Филиппины, Вьетнам), Бангладеш, Шри-Ланка
+
+Endless rows of oil palms
+Eindeloze rijen oliepalmen
+Uçsuz bucaksız yağ palmiyesi sıraları
+Endlose Reihen von Ölpalmen
+Filas interminables de palmas aceiteras
+一望无际的油棕林
+Бесконечные ряды масличных пальм
+
+Malaysia and Indonesia (also Colombia, Ecuador, Thailand)
+Maleisië en Indonesië (ook Colombia, Ecuador, Thailand)
+Malezya ve Endonezya (ayrıca Kolombiya, Ekvador, Tayland)
+Malaysia und Indonesien (auch Kolumbien, Ecuador, Thailand)
+Malasia e Indonesia (también Colombia, Ecuador, Tailandia)
+马来西亚和印尼（还有哥伦比亚、厄瓜多尔、泰国）
+Малайзия и Индонезия (также Колумбия, Эквадор, Таиланд)
+
+Neat tea bushes on steep slopes
+Keurige theestruiken op steile hellingen
+Dik yamaçlarda düzenli çay çalıları
+Ordentliche Teesträucher an steilen Hängen
+Arbustos de té ordenados en laderas empinadas
+陡坡上整齐的茶丛
+Аккуратные чайные кусты на крутых склонах
+
+Sri Lanka, India (Kerala, Darjeeling), Kenya, Rwanda
+Sri Lanka, India (Kerala, Darjeeling), Kenia, Rwanda
+Sri Lanka, Hindistan (Kerala, Darjeeling), Kenya, Ruanda
+Sri Lanka, Indien (Kerala, Darjeeling), Kenia, Ruanda
+Sri Lanka, India (Kerala, Darjeeling), Kenia, Ruanda
+斯里兰卡、印度（喀拉拉邦、大吉岭）、肯尼亚、卢旺达
+Шри-Ланка, Индия (Керала, Дарджилинг), Кения, Руанда
+
+Baobab trees
+Baobabs
+Baobab ağaçları
+Affenbrotbäume
+Baobabs
+猴面包树
+Баобабы
+
+Senegal, Madagascar, southern Africa (Botswana, South Africa's far north)
+Senegal, Madagaskar, zuidelijk Afrika (Botswana, het uiterste noorden van Zuid-Afrika)
+Senegal, Madagaskar, Güney Afrika bölgesi (Botsvana, Güney Afrika'nın en kuzeyi)
+Senegal, Madagaskar, südliches Afrika (Botswana, der äußerste Norden Südafrikas)
+Senegal, Madagascar, sur de África (Botsuana, el extremo norte de Sudáfrica)
+塞内加尔、马达加斯加、非洲南部（博茨瓦纳、南非最北部）
+Сенегал, Мадагаскар, юг Африки (Ботсвана, крайний север ЮАР)
+
+Tall cactus and agave
+Hoge cactussen en agaves
+Uzun kaktüsler ve agavlar
+Hohe Kakteen und Agaven
+Cactus altos y agaves
+高大的仙人掌和龙舌兰
+Высокие кактусы и агавы
+
+Mexico and the US southwest; prickly pear also in Chile, the Mediterranean and South Africa
+Mexico en het zuidwesten van de VS; vijgcactussen ook in Chili, het Middellandse Zeegebied en Zuid-Afrika
+Meksika ve ABD'nin güneybatısı; dikenli incir Şili, Akdeniz ve Güney Afrika'da da görülür
+Mexiko und der Südwesten der USA; Feigenkakteen auch in Chile, am Mittelmeer und in Südafrika
+México y el suroeste de EE. UU.; las chumberas también en Chile, el Mediterráneo y Sudáfrica
+墨西哥和美国西南部；仙人掌果树在智利、地中海和南非也有
+Мексика и юго-запад США; опунция есть и в Чили, Средиземноморье и ЮАР
+
+Treeless, grassy steppe with gers or herds
+Boomloze grassteppe met gers of kuddes
+Ağaçsız otlu bozkır, çadırlar ya da sürüler
+Baumlose Grassteppe mit Jurten oder Herden
+Estepa sin árboles con yurtas o rebaños
+有蒙古包或畜群的无树草原
+Безлесная степь с юртами или стадами
+
+Mongolia, Kyrgyzstan, Patagonia (Argentina, Chile)
+Mongolië, Kirgizië, Patagonië (Argentinië, Chili)
+Moğolistan, Kırgızistan, Patagonya (Arjantin, Şili)
+Mongolei, Kirgisistan, Patagonien (Argentinien, Chile)
+Mongolia, Kirguistán, Patagonia (Argentina, Chile)
+蒙古、吉尔吉斯斯坦、巴塔哥尼亚（阿根廷、智利）
+Монголия, Киргизия, Патагония (Аргентина, Чили)
+
+Moss, lava fields, no trees at all
+Mos, lavavelden, helemaal geen bomen
+Yosun, lav tarlaları, hiç ağaç yok
+Moos, Lavafelder, gar keine Bäume
+Musgo, campos de lava, ningún árbol
+苔藓、熔岩原、完全没有树
+Мох, лавовые поля, ни одного дерева
+
+Iceland (also Faroe Islands and Greenland)
+IJsland (ook Faeröer en Groenland)
+İzlanda (ayrıca Faroe Adaları ve Grönland)
+Island (auch Färöer und Grönland)
+Islandia (también Islas Feroe y Groenlandia)
+冰岛（法罗群岛和格陵兰也有）
+Исландия (также Фареры и Гренландия)
+
+High, dry plateau over 3,500 m, little grass
+Hoge, droge hoogvlakte boven 3500 m, weinig gras
+3.500 m üstünde yüksek, kuru plato, az ot
+Hohe, trockene Hochebene über 3.500 m, wenig Gras
+Altiplano alto y seco a más de 3500 m, poca hierba
+海拔 3500 米以上的干燥高原，草很少
+Высокое сухое плато выше 3500 м, мало травы
+
+Bolivia and southern Peru (the Altiplano)
+Bolivia en Zuid-Peru (de Altiplano)
+Bolivya ve güney Peru (Altiplano)
+Bolivien und Südperu (Altiplano)
+Bolivia y sur de Perú (el Altiplano)
+玻利维亚和秘鲁南部（阿尔蒂普拉诺高原）
+Боливия и юг Перу (Альтиплано)
+
+Flat farmland to the horizon
+Vlakke akkers tot aan de horizon
+Ufka kadar düz tarlalar
+Flaches Ackerland bis zum Horizont
+Campos de cultivo llanos hasta el horizonte
+一直延伸到地平线的平坦农田
+Ровные поля до горизонта
+
+US Midwest, Canadian prairies, Argentina's Pampas, Ukraine, Russia
+Midwesten van de VS, Canadese prairies, Argentijnse Pampa's, Oekraïne, Rusland
+ABD Orta Batısı, Kanada çayırları, Arjantin Pampaları, Ukrayna, Rusya
+US-Mittlerer Westen, kanadische Prärie, argentinische Pampa, Ukraine, Russland
+Medio Oeste de EE. UU., praderas canadienses, Pampa argentina, Ucrania, Rusia
+美国中西部、加拿大大草原、阿根廷潘帕斯、乌克兰、俄罗斯
+Средний Запад США, канадские прерии, аргентинская пампа, Украина, Россия
+
+Plants are best combined with one more clue: a palm tree alone can be anywhere from Spain to Florida.
+Planten kun je het best met nog een aanwijzing combineren: een palmboom alleen kan overal staan van Spanje tot Florida.
+Bitkileri bir ipucuyla daha birleştirmek en iyisidir: tek başına palmiye İspanya'dan Florida'ya her yerde olabilir.
+Pflanzen kombinierst du am besten mit einem weiteren Hinweis: Eine Palme allein kann überall zwischen Spanien und Florida stehen.
+Las plantas conviene combinarlas con otra pista: una palmera sola puede estar desde España hasta Florida.
+植物最好结合另一条线索：单看一棵棕榈树，从西班牙到佛罗里达都有可能。
+Растения лучше сочетать ещё с одной подсказкой: одна пальма может быть где угодно от Испании до Флориды.
+
+The small, learnable clues for each country: road lines, plates, language quirks and the overall “look”. Type to filter.
+De kleine, leerbare aanwijzingen per land: strepen, kentekens, taaleigenaardigheden en de algemene ‘sfeer’. Typ om te filteren.
+Her ülke için öğrenilebilir küçük ipuçları: yol çizgileri, plakalar, dil özellikleri ve genel “hava”. Süzmek için yaz.
+Die kleinen, lernbaren Hinweise je Land: Fahrbahnlinien, Kennzeichen, Sprachmarotten und der Gesamteindruck. Zum Filtern tippen.
+Las pequeñas pistas de cada país: líneas, matrículas, rarezas del idioma y el aspecto general. Escribe para filtrar.
+每个国家可记的小线索：道路标线、车牌、语言特点和整体“观感”。输入即可筛选。
+Мелкие запоминающиеся признаки каждой страны: разметка, номера, особенности языка и общий вид. Печатай для фильтра.
+
+Search a country or a clue (e.g. yellow, Cyrillic, left)
+Zoek een land of aanwijzing (bijv. geel, Cyrillisch, links)
+Ülke ya da ipucu ara (ör. sarı, Kiril, sol)
+Land oder Hinweis suchen (z. B. gelb, kyrillisch, links)
+Busca un país o una pista (p. ej. amarillo, cirílico, izquierda)
+搜索国家或线索（如：黄色、西里尔、靠左）
+Найди страну или признак (напр. жёлтый, кириллица, левостороннее)
+
+Filter countries
+Landen filteren
+Ülkeleri süz
+Länder filtern
+Filtrar países
+筛选国家
+Фильтр стран
+
+Region
+Regio
+Bölge
+Region
+Región
+地区
+Регион
+
+All regions
+Alle regio's
+Tüm bölgeler
+Alle Regionen
+Todas las regiones
+所有地区
+Все регионы
+
+Europe
+Europa
+Avrupa
+Europa
+Europa
+欧洲
+Европа
+
+Americas
+Amerika
+Amerika
+Amerika
+América
+美洲
+Америка
+
+Asia
+Azië
+Asya
+Asien
+Asia
+亚洲
+Азия
+
+Africa
+Afrika
+Afrika
+Afrika
+África
+非洲
+Африка
+
+Oceania
+Oceanië
+Okyanusya
+Ozeanien
+Oceanía
+大洋洲
+Океания
+
+Europe · drives right ➡
+Europa · rijdt rechts ➡
+Avrupa · sağdan trafik ➡
+Europa · Rechtsverkehr ➡
+Europa · por la derecha ➡
+欧洲 · 靠右行驶 ➡
+Европа · правостороннее ➡
+
+Yellow plates front and back, long EU style
+Gele platen voor en achter, lange EU-stijl
+Önde ve arkada sarı plaka, uzun AB tipi
+Gelbe Kennzeichen vorn und hinten, lang im EU-Format
+Matrículas amarillas delante y detrás, formato largo de la UE
+前后黄色车牌，欧盟长牌
+Жёлтые номера спереди и сзади, длинные европейские
+
+Red-brick or red asphalt cycle paths everywhere
+Overal fietspaden van rode klinkers of rood asfalt
+Her yerde kırmızı tuğla ya da kırmızı asfalt bisiklet yolları
+Überall rote Radwege aus Klinker oder Asphalt
+Carriles bici de ladrillo o asfalto rojo por todas partes
+到处是红砖或红沥青自行车道
+Повсюду красные велодорожки из кирпича или асфальта
+
+Totally flat, canals, “straat / weg / laan”
+Volledig vlak, grachten, ‘straat / weg / laan’
+Dümdüz, kanallar, “straat / weg / laan”
+Völlig flach, Kanäle, „straat / weg / laan“
+Totalmente llano, canales, «straat / weg / laan»
+一马平川、运河、“straat / weg / laan”
+Абсолютно плоско, каналы, «straat / weg / laan»
+
+Plates: red letters on white
+Platen: rode letters op wit
+Plakalar: beyaz üzerine kırmızı harf
+Kennzeichen: rote Schrift auf Weiß
+Matrículas: letras rojas sobre blanco
+车牌：白底红字
+Номера: красные буквы на белом
+
+Many old concrete roads with seams
+Veel oude betonwegen met naden
+Derzli eski beton yollar çok
+Viele alte Betonstraßen mit Fugen
+Muchas carreteras viejas de hormigón con juntas
+很多带接缝的老水泥路
+Много старых бетонных дорог со швами
+
+Dutch in the north, French in the south – often both
+Nederlands in het noorden, Frans in het zuiden – vaak allebei
+Kuzeyde Felemenkçe, güneyde Fransızca – çoğu kez ikisi birden
+Niederländisch im Norden, Französisch im Süden – oft beides
+Neerlandés al norte, francés al sur; a menudo ambos
+北部荷兰语、南部法语，常常两者并列
+Нидерландский на севере, французский на юге – часто оба
+
+Yellow plates like the Netherlands, but hilly and wooded
+Gele platen zoals in Nederland, maar heuvelachtig en bosrijk
+Hollanda gibi sarı plakalar ama tepelik ve ormanlık
+Gelbe Kennzeichen wie in den Niederlanden, aber hügelig und bewaldet
+Matrículas amarillas como en Países Bajos, pero con colinas y bosques
+和荷兰一样的黄牌，但多丘陵和树林
+Жёлтые номера, как в Нидерландах, но холмы и леса
+
+French street names, German-looking villages
+Franse straatnamen, Duits ogende dorpen
+Fransızca sokak adları, Alman görünümlü köyler
+Französische Straßennamen, deutsch wirkende Dörfer
+Nombres de calles en francés, pueblos de aspecto alemán
+法语街名、德国风格的村庄
+Французские названия улиц, немецкие на вид деревни
+
+Much of it is old, blurry 2008–2010 coverage (newer imagery since 2023)
+Veel ervan is oude, wazige dekking uit 2008–2010 (nieuwer beeld sinds 2023)
+Çoğu 2008–2010'dan eski, bulanık görüntü (2023'ten beri yenileri var)
+Vieles ist alte, unscharfe Abdeckung von 2008–2010 (neuere Bilder seit 2023)
+Gran parte es cobertura antigua y borrosa de 2008–2010 (imágenes nuevas desde 2023)
+不少是 2008–2010 年的老旧模糊街景（2023 年起有新影像）
+Во многом старые размытые съёмки 2008–2010 (новые – с 2023)
+
+“Straße”, yellow town-name signs
+‘Straße’, gele plaatsnaamborden
+“Straße”, sarı yerleşim tabelaları
+„Straße“, gelbe Ortsschilder
+«Straße», carteles amarillos de población
+“Straße”、黄色地名牌
+«Straße», жёлтые указатели населённых пунктов
+
+Plates: EU strip, round stickers in the middle
+Platen: EU-strook, ronde stickers in het midden
+Plakalar: AB şeridi, ortada yuvarlak etiketler
+Kennzeichen: EU-Streifen, runde Plaketten in der Mitte
+Matrículas: franja UE, pegatinas redondas en el centro
+车牌：欧盟蓝条，中间有圆形贴标
+Номера: полоса ЕС, круглые наклейки посередине
+
+Plates with red-white-red bands top and bottom
+Platen met rood-wit-rode banden boven en onder
+Üstte ve altta kırmızı-beyaz-kırmızı bantlı plakalar
+Kennzeichen mit rot-weiß-roten Bändern oben und unten
+Matrículas con bandas rojo-blanco-rojo arriba y abajo
+上下带红白红条纹的车牌
+Номера с красно-бело-красными полосами сверху и снизу
+
+Alps, “Straße”, onion-domed churches
+Alpen, ‘Straße’, kerken met uivormige torens
+Alpler, “Straße”, soğan kubbeli kiliseler
+Alpen, „Straße“, Zwiebeltürme
+Alpes, «Straße», iglesias con cúpulas de cebolla
+阿尔卑斯山、“Straße”、洋葱顶教堂
+Альпы, «Straße», церкви с луковичными куполами
+
+Plates: white with a canton coat of arms
+Platen: wit met een kantonwapen
+Plakalar: kanton armalı beyaz
+Kennzeichen: weiß mit Kantonswappen
+Matrículas: blancas con escudo cantonal
+车牌：白色带州徽
+Номера: белые с гербом кантона
+
+German, French or Italian – sometimes all three
+Duits, Frans of Italiaans – soms alle drie
+Almanca, Fransızca ya da İtalyanca – bazen üçü birden
+Deutsch, Französisch oder Italienisch – manchmal alle drei
+Alemán, francés o italiano; a veces los tres
+德语、法语或意大利语，有时三种都有
+Немецкий, французский или итальянский – иногда все три
+
+Plates with blue strips on both ends (department number on the right)
+Platen met blauwe stroken aan beide kanten (departementsnummer rechts)
+İki uçta mavi şeritli plakalar (sağda il numarası)
+Kennzeichen mit blauen Streifen an beiden Enden (Departementnummer rechts)
+Matrículas con franjas azules a ambos lados (número de departamento a la derecha)
+两端蓝条车牌（右侧是省号）
+Номера с синими полосами по краям (номер департамента справа)
+
+“rue”, “route”, long straight tree-lined roads
+‘rue’, ‘route’, lange rechte lanen met bomen
+“rue”, “route”, ağaçlı uzun düz yollar
+„rue“, „route“, lange gerade Alleen
+«rue», «route», largas rectas con árboles
+“rue”、“route”、笔直的林荫长路
+«rue», «route», длинные прямые дороги с деревьями
+
+Plates with blue strips on both ends
+Platen met blauwe stroken aan beide kanten
+İki uçta mavi şeritli plakalar
+Kennzeichen mit blauen Streifen an beiden Enden
+Matrículas con franjas azules a ambos lados
+两端蓝条车牌
+Номера с синими полосами с обеих сторон
+
+“via”, cypress trees, terracotta roofs
+‘via’, cipressen, terracotta daken
+“via”, serviler, kiremit rengi çatılar
+„via“, Zypressen, Terrakottadächer
+«via», cipreses, tejados de terracota
+“via”、柏树、红陶屋顶
+«via», кипарисы, терракотовые крыши
+
+Plates: 4 digits then 3 letters (1234 BCD)
+Platen: 4 cijfers en dan 3 letters (1234 BCD)
+Plakalar: 4 rakam sonra 3 harf (1234 BCD)
+Kennzeichen: 4 Ziffern, dann 3 Buchstaben (1234 BCD)
+Matrículas: 4 cifras y 3 letras (1234 BCD)
+车牌：4 个数字加 3 个字母（1234 BCD）
+Номера: 4 цифры, затем 3 буквы (1234 BCD)
+
+“calle”, Catalan “carrer” in Catalonia
+‘calle’, Catalaans ‘carrer’ in Catalonië
+“calle”, Katalonya'da Katalanca “carrer”
+„calle“, in Katalonien katalanisch „carrer“
+«calle», y «carrer» en Cataluña
+“calle”，加泰罗尼亚地区用“carrer”
+«calle», в Каталонии по-каталански «carrer»
+
+Dry, dusty plateau in the interior
+Droge, stoffige hoogvlakte in het binnenland
+İç kesimde kuru, tozlu plato
+Trockene, staubige Hochebene im Inland
+Meseta seca y polvorienta en el interior
+内陆干燥多尘的高原
+Сухое пыльное плато внутри страны
+
+Yellow strip on the right of most plates
+Gele strook rechts op de meeste platen
+Çoğu plakada sağda sarı şerit
+Gelber Streifen rechts auf den meisten Kennzeichen
+Franja amarilla a la derecha en la mayoría de matrículas
+多数车牌右侧有黄条
+Жёлтая полоса справа на большинстве номеров
+
+“rua”, tiled house fronts, ã and õ
+‘rua’, betegelde gevels, ã en õ
+“rua”, çinili ev cepheleri, ã ve õ
+„rua“, geflieste Fassaden, ã und õ
+«rua», fachadas de azulejos, ã y õ
+“rua”、贴瓷砖的房屋立面、ã 和 õ
+«rua», фасады в плитке, ã и õ
+
+Eucalyptus forests
+Eucalyptusbossen
+Okaliptüs ormanları
+Eukalyptuswälder
+Bosques de eucaliptos
+桉树林
+Эвкалиптовые леса
+
+Europe · ⬅ drives left
+Europa · ⬅ rijdt links
+Avrupa · ⬅ soldan trafik
+Europa · ⬅ Linksverkehr
+Europa · ⬅ por la izquierda
+欧洲 · ⬅ 靠左行驶
+Европа · ⬅ левостороннее
+
+White front plate, yellow rear plate
+Witte plaat voor, gele achter
+Önde beyaz, arkada sarı plaka
+Weißes Kennzeichen vorn, gelbes hinten
+Matrícula blanca delante, amarilla detrás
+前白后黄车牌
+Белый номер спереди, жёлтый сзади
+
+Drives left, hedgerows, double yellow lines
+Links rijden, heggen, dubbele gele lijnen
+Soldan trafik, çit bitkileri, çift sarı çizgi
+Linksverkehr, Hecken, doppelte gelbe Linien
+Por la izquierda, setos, dobles líneas amarillas
+靠左行驶、树篱、双黄线
+Левостороннее движение, живые изгороди, двойные жёлтые линии
+
+Give way markings: white triangles
+Voorrangsmarkering: witte driehoeken
+Yol ver işaretleri: beyaz üçgenler
+Vorfahrtmarkierung: weiße Dreiecke
+Marcas de ceda el paso: triángulos blancos
+让行标线：白色三角
+Разметка «уступи дорогу»: белые треугольники
+
+Plates start with the year and a county code (e.g. 191-D-…)
+Platen beginnen met het jaar en een countycode (bijv. 191-D-…)
+Plakalar yıl ve ilçe koduyla başlar (ör. 191-D-…)
+Kennzeichen beginnen mit Jahr und Countycode (z. B. 191-D-…)
+Las matrículas empiezan por el año y un código de condado (p. ej. 191-D-…)
+车牌以年份和郡代码开头（如 191-D-…）
+Номера начинаются с года и кода графства (напр. 191-D-…)
+
+Bilingual Irish/English signs
+Tweetalige borden Iers/Engels
+İrlandaca/İngilizce iki dilli tabelalar
+Zweisprachige Schilder Irisch/Englisch
+Señales bilingües en irlandés e inglés
+爱尔兰语/英语双语路牌
+Двуязычные указатели: ирландский и английский
+
+Yellow broken lines at the road edge
+Gele onderbroken lijnen aan de wegrand
+Yol kenarında sarı kesik çizgiler
+Gelbe unterbrochene Linien am Fahrbahnrand
+Líneas amarillas discontinuas en el borde
+路缘黄色虚线
+Жёлтые прерывистые линии по краю
+
+White plates with a thin red border
+Witte platen met dunne rode rand
+İnce kırmızı çerçeveli beyaz plakalar
+Weiße Kennzeichen mit dünnem rotem Rand
+Matrículas blancas con borde rojo fino
+细红框白色车牌
+Белые номера с тонкой красной рамкой
+
+“vej / gade”, æ ø å, flat farmland
+‘vej / gade’, æ ø å, vlak akkerland
+“vej / gade”, æ ø å, düz tarım arazisi
+„vej / gade“, æ ø å, flaches Ackerland
+«vej / gade», æ ø å, campos llanos
+“vej / gade”、æ ø å、平坦农田
+«vej / gade», æ ø å, плоские поля
+
+Yellow centre lines (Sweden uses white)
+Gele middenstrepen (Zweden gebruikt wit)
+Sarı orta çizgiler (İsveç beyaz kullanır)
+Gelbe Mittellinien (Schweden nutzt Weiß)
+Líneas centrales amarillas (Suecia las usa blancas)
+黄色中线（瑞典用白色）
+Жёлтая осевая (в Швеции белая)
+
+Fjords, steep mountains, “vei / gate”
+Fjorden, steile bergen, ‘vei / gate’
+Fiyortlar, sarp dağlar, “vei / gate”
+Fjorde, steile Berge, „vei / gate“
+Fiordos, montañas escarpadas, «vei / gate»
+峡湾、陡峭山峰、“vei / gate”
+Фьорды, крутые горы, «vei / gate»
+
+White road lines, red wooden houses
+Witte wegstrepen, rode houten huizen
+Beyaz yol çizgileri, kırmızı ahşap evler
+Weiße Fahrbahnlinien, rote Holzhäuser
+Líneas blancas, casas de madera rojas
+白色路面标线、红色木屋
+Белая разметка, красные деревянные дома
+
+“gatan / vägen”, å ä ö
+‘gatan / vägen’, å ä ö
+“gatan / vägen”, å ä ö
+„gatan / vägen“, å ä ö
+«gatan / vägen», å ä ö
+“gatan / vägen”、å ä ö
+«gatan / vägen», å ä ö
+
+Birch and pine forests
+Berken- en dennenbossen
+Huş ve çam ormanları
+Birken- und Kiefernwälder
+Bosques de abedules y pinos
+桦树和松树林
+Берёзовые и сосновые леса
+
+Yellow centre lines
+Gele middenstrepen
+Sarı orta çizgiler
+Gelbe Mittellinien
+Líneas centrales amarillas
+黄色中线
+Жёлтая осевая
+
+Double vowels and long words (“Haapajärvi”, “Kuusamo”), “katu / tie”, ä ö
+Dubbele klinkers en lange woorden (‘Haapajärvi’, ‘Kuusamo’), ‘katu / tie’, ä ö
+Çift ünlüler ve uzun kelimeler (“Haapajärvi”, “Kuusamo”), “katu / tie”, ä ö
+Doppelvokale und lange Wörter („Haapajärvi“, „Kuusamo“), „katu / tie“, ä ö
+Vocales dobles y palabras largas («Haapajärvi», «Kuusamo»), «katu / tie», ä ö
+双元音和长单词（“Haapajärvi”、“Kuusamo”）、“katu / tie”、ä ö
+Двойные гласные и длинные слова («Haapajärvi», «Kuusamo»), «katu / tie», ä ö
+
+Lakes and forests everywhere
+Overal meren en bossen
+Her yerde göl ve orman
+Überall Seen und Wälder
+Lagos y bosques por todas partes
+到处是湖泊和森林
+Повсюду озёра и леса
+
+No trees, moss and lava fields
+Geen bomen, mos en lavavelden
+Ağaç yok, yosun ve lav tarlaları
+Keine Bäume, Moos und Lavafelder
+Sin árboles, musgo y campos de lava
+没有树，只有苔藓和熔岩原
+Нет деревьев, мох и лавовые поля
+
+ð and þ in place names
+ð en þ in plaatsnamen
+Yer adlarında ð ve þ
+ð und þ in Ortsnamen
+ð y þ en los topónimos
+地名中的 ð 和 þ
+ð и þ в названиях
+
+Letters ł ą ę ś ź ż
+Letters ł ą ę ś ź ż
+ł ą ę ś ź ż harfleri
+Buchstaben ł ą ę ś ź ż
+Letras ł ą ę ś ź ż
+字母 ł ą ę ś ź ż
+Буквы ł ą ę ś ź ż
+
+“ulica (ul.)”, flat land with birch
+‘ulica (ul.)’, vlak land met berken
+“ulica (ul.)”, huşlu düz arazi
+„ulica (ul.)“, flaches Land mit Birken
+«ulica (ul.)», terreno llano con abedules
+“ulica (ul.)”、长着桦树的平原
+«ulica (ul.)», равнина с берёзами
+
+Letters ř ů ě
+Letters ř ů ě
+ř ů ě harfleri
+Buchstaben ř ů ě
+Letras ř ů ě
+字母 ř ů ě
+Буквы ř ů ě
+
+“ulice”, rolling hills
+‘ulice’, glooiende heuvels
+“ulice”, dalgalı tepeler
+„ulice“, sanfte Hügel
+«ulice», colinas onduladas
+“ulice”、起伏的丘陵
+«ulice», пологие холмы
+
+Letters ő ű, very long words
+Letters ő ű, heel lange woorden
+ő ű harfleri, çok uzun kelimeler
+Buchstaben ő ű, sehr lange Wörter
+Letras ő ű, palabras muy largas
+字母 ő ű、很长的单词
+Буквы ő ű, очень длинные слова
+
+“utca”, flat plains
+‘utca’, vlakke laagvlakte
+“utca”, düz ovalar
+„utca“, flache Ebenen
+«utca», llanuras
+“utca”、平坦平原
+«utca», плоские равнины
+
+Letters ș ț ă î â
+Letters ș ț ă î â
+ș ț ă î â harfleri
+Buchstaben ș ț ă î â
+Letras ș ț ă î â
+字母 ș ț ă î â
+Буквы ș ț ă î â
+
+“strada”, horse carts in villages, Carpathian mountains
+‘strada’, paard-en-wagen in dorpen, de Karpaten
+“strada”, köylerde at arabaları, Karpat Dağları
+„strada“, Pferdekarren in Dörfern, Karpaten
+«strada», carros de caballos en los pueblos, los Cárpatos
+“strada”、村里的马车、喀尔巴阡山
+«strada», конные повозки в деревнях, Карпаты
+
+Cyrillic with lots of ъ (no ы or э)
+Cyrillisch met veel ъ (geen ы of э)
+Bol ъ'lı Kiril (ы ve э yok)
+Kyrillisch mit viel ъ (kein ы oder э)
+Cirílico con mucho ъ (sin ы ni э)
+大量 ъ 的西里尔字母（没有 ы 和 э）
+Кириллица с частым ъ (без ы и э)
+
+Plates with EU strip but Cyrillic signs
+Platen met EU-strook maar Cyrillische borden
+AB şeritli plakalar ama Kiril tabelalar
+Kennzeichen mit EU-Streifen, aber kyrillische Schilder
+Matrículas con franja UE pero carteles en cirílico
+车牌带欧盟蓝条，路牌却是西里尔字母
+Номера с полосой ЕС, а вывески на кириллице
+
+Cyrillic and Latin mixed, ј љ њ ћ ђ
+Cyrillisch en Latijns door elkaar, ј љ њ ћ ђ
+Kiril ve Latin karışık, ј љ њ ћ ђ
+Kyrillisch und Latein gemischt, ј љ њ ћ ђ
+Cirílico y latino mezclados, ј љ њ ћ ђ
+西里尔与拉丁字母混用，ј љ њ ћ ђ
+Кириллица и латиница вперемешку, ј љ њ ћ ђ
+
+“ulica”, hilly farmland
+‘ulica’, heuvelachtig akkerland
+“ulica”, tepelik tarım arazisi
+„ulica“, hügeliges Ackerland
+«ulica», campos con colinas
+“ulica”、丘陵农田
+«ulica», холмистые поля
+
+Dry hills, olive groves, white chapels
+Droge heuvels, olijfgaarden, witte kapellen
+Kuru tepeler, zeytinlikler, beyaz şapeller
+Trockene Hügel, Olivenhaine, weiße Kapellen
+Colinas secas, olivares, capillas blancas
+干燥丘陵、橄榄园、白色小教堂
+Сухие холмы, оливковые рощи, белые часовни
+
+Plate strip says “TR”
+Op de plaatstrook staat ‘TR’
+Plaka şeridinde “TR” yazar
+Auf dem Kennzeichenstreifen steht „TR“
+La franja de la matrícula dice «TR»
+车牌条带上有“TR”
+На полосе номера «TR»
+
+Letters ğ ş ı İ, “sokak / cadde”
+Letters ğ ş ı İ, ‘sokak / cadde’
+ğ ş ı İ harfleri, “sokak / cadde”
+Buchstaben ğ ş ı İ, „sokak / cadde“
+Letras ğ ş ı İ, «sokak / cadde»
+字母 ğ ş ı İ、“sokak / cadde”
+Буквы ğ ş ı İ, «sokak / cadde»
+
+Mosques with thin minarets
+Moskeeën met slanke minaretten
+İnce minareli camiler
+Moscheen mit schlanken Minaretten
+Mezquitas con minaretes finos
+细高宣礼塔的清真寺
+Мечети с тонкими минаретами
+
+Cyrillic with і ї є ґ (no ы, э)
+Cyrillisch met і ї є ґ (geen ы, э)
+і ї є ґ'li Kiril (ы, э yok)
+Kyrillisch mit і ї є ґ (kein ы, э)
+Cirílico con і ї є ґ (sin ы, э)
+带 і ї є ґ 的西里尔字母（没有 ы、э）
+Кириллица с і ї є ґ (без ы, э)
+
+Flat farmland, blue-yellow plate flag
+Vlak akkerland, blauw-gele vlag op de plaat
+Düz tarım arazisi, plakada mavi-sarı bayrak
+Flaches Ackerland, blau-gelbe Flagge am Kennzeichen
+Campos llanos, bandera azul y amarilla en la matrícula
+平坦农田、车牌上蓝黄国旗
+Плоские поля, сине-жёлтый флаг на номере
+
+Cyrillic with ы and э
+Cyrillisch met ы en э
+ы ve э'li Kiril
+Kyrillisch mit ы und э
+Cirílico con ы y э
+带 ы 和 э 的西里尔字母
+Кириллица с ы и э
+
+Plates with a little flag and region number
+Platen met een vlaggetje en regionummer
+Küçük bayrak ve bölge numaralı plakalar
+Kennzeichen mit kleiner Flagge und Regionsnummer
+Matrículas con banderita y número de región
+带小国旗和地区号的车牌
+Номера с флажком и кодом региона
+
+Birch forests, huge distances
+Berkenbossen, enorme afstanden
+Huş ormanları, devasa mesafeler
+Birkenwälder, riesige Entfernungen
+Bosques de abedules, distancias enormes
+桦树林、距离极远
+Берёзовые леса, огромные расстояния
+
+Estonia / Latvia / Lithuania
+Estland / Letland / Litouwen
+Estonya / Letonya / Litvanya
+Estland / Lettland / Litauen
+Estonia / Letonia / Lituania
+爱沙尼亚 / 拉脱维亚 / 立陶宛
+Эстония / Латвия / Литва
+
+Estonian õ ä ö ü · Latvian ā ē ī ū ķ ļ ņ · Lithuanian ė į ų ū
+Ests õ ä ö ü · Lets ā ē ī ū ķ ļ ņ · Litouws ė į ų ū
+Estonca õ ä ö ü · Letonca ā ē ī ū ķ ļ ņ · Litvanca ė į ų ū
+Estnisch õ ä ö ü · Lettisch ā ē ī ū ķ ļ ņ · Litauisch ė į ų ū
+Estonio õ ä ö ü · letón ā ē ī ū ķ ļ ņ · lituano ė į ų ū
+爱沙尼亚语 õ ä ö ü · 拉脱维亚语 ā ē ī ū ķ ļ ņ · 立陶宛语 ė į ų ū
+Эстонский õ ä ö ü · латышский ā ē ī ū ķ ļ ņ · литовский ė į ų ū
+
+Flat, forests, wooden houses
+Vlak, bossen, houten huizen
+Düzlük, ormanlar, ahşap evler
+Flach, Wälder, Holzhäuser
+Llano, bosques, casas de madera
+平原、森林、木屋
+Равнины, леса, деревянные дома
+
+Americas · drives right ➡
+Amerika · rijdt rechts ➡
+Amerika · sağdan trafik ➡
+Amerika · Rechtsverkehr ➡
+América · por la derecha ➡
+美洲 · 靠右行驶 ➡
+Америка · правостороннее ➡
+
+Yellow centre lines, white edge lines
+Gele middenstrepen, witte kantstrepen
+Sarı orta, beyaz kenar çizgileri
+Gelbe Mittellinien, weiße Randlinien
+Líneas centrales amarillas, bordes blancos
+黄色中线、白色边线
+Жёлтая осевая, белые краевые линии
+
+Plates vary by state, some states have no front plate
+Platen verschillen per staat; sommige staten hebben geen voorplaat
+Plakalar eyalete göre değişir; bazı eyaletlerde ön plaka yok
+Kennzeichen je Bundesstaat verschieden, manche ohne Frontschild
+Las matrículas varían por estado; algunos no llevan delantera
+各州车牌不同，有些州没有前牌
+Номера различаются по штатам, в некоторых нет переднего
+
+Wide roads, big pickups, wooden utility poles
+Brede wegen, grote pick-ups, houten elektriciteitspalen
+Geniş yollar, büyük pikaplar, ahşap elektrik direkleri
+Breite Straßen, große Pick-ups, hölzerne Strommasten
+Calles anchas, camionetas grandes, postes de madera
+宽阔道路、大型皮卡、木制电线杆
+Широкие дороги, большие пикапы, деревянные столбы
+
+Yellow centre lines like the US
+Gele middenstrepen zoals in de VS
+ABD'deki gibi sarı orta çizgiler
+Gelbe Mittellinien wie in den USA
+Líneas centrales amarillas como en EE. UU.
+和美国一样的黄色中线
+Жёлтая осевая, как в США
+
+Bilingual or French signs in Quebec and New Brunswick
+Tweetalige of Franse borden in Quebec en New Brunswick
+Quebec ve New Brunswick'te iki dilli ya da Fransızca tabelalar
+Zweisprachige oder französische Schilder in Québec und New Brunswick
+Señales bilingües o en francés en Quebec y Nuevo Brunswick
+魁北克和新不伦瑞克有双语或法语路牌
+Двуязычные или французские знаки в Квебеке и Нью-Брансуике
+
+Kilometres instead of miles
+Kilometers in plaats van mijlen
+Mil yerine kilometre
+Kilometer statt Meilen
+Kilómetros en vez de millas
+用公里而非英里
+Километры вместо миль
+
+OXXO shops and speed bumps (“topes”)
+OXXO-winkels en verkeersdrempels (‘topes’)
+OXXO marketleri ve hız kesiciler (“topes”)
+OXXO-Läden und Bodenschwellen („topes“)
+Tiendas OXXO y badenes («topes»)
+OXXO 便利店和减速带（“topes”）
+Магазины OXXO и «лежачие полицейские» («topes»)
+
+Plates differ by state
+Platen verschillen per staat
+Plakalar eyalete göre farklı
+Kennzeichen je Bundesstaat verschieden
+Las matrículas cambian según el estado
+各州车牌不同
+Номера различаются по штатам
+
+Cactus and agave in the north
+Cactussen en agaves in het noorden
+Kuzeyde kaktüs ve agav
+Kakteen und Agaven im Norden
+Cactus y agaves en el norte
+北部有仙人掌和龙舌兰
+Кактусы и агавы на севере
+
+Volcanoes and steep green hills
+Vulkanen en steile groene heuvels
+Yanardağlar ve dik yeşil tepeler
+Vulkane und steile grüne Hügel
+Volcanes y colinas verdes empinadas
+火山和陡峭的青山
+Вулканы и крутые зелёные холмы
+
+Spanish, colourful “chicken buses”
+Spaans, kleurrijke ‘chicken buses’
+İspanyolca, rengârenk “tavuk otobüsleri”
+Spanisch, bunte „Chicken Buses“
+Español, coloridos «chicken buses»
+西班牙语、色彩鲜艳的“鸡车”
+Испанский, разноцветные «куриные автобусы»
+
+Yellow plates front and back
+Gele platen voor en achter
+Önde ve arkada sarı plaka
+Gelbe Kennzeichen vorn und hinten
+Matrículas amarillas delante y detrás
+前后黄色车牌
+Жёлтые номера спереди и сзади
+
+Very green, steep Andes, lots of motorbikes
+Heel groen, steile Andes, veel motoren
+Yemyeşil, dik And Dağları, bol motosiklet
+Sehr grün, steile Anden, viele Motorräder
+Muy verde, Andes empinados, muchas motos
+非常青翠、陡峭的安第斯山、很多摩托车
+Очень зелено, крутые Анды, много мотоциклов
+
+Andes with volcanoes; Spanish
+Andes met vulkanen; Spaans
+Yanardağlı And Dağları; İspanyolca
+Anden mit Vulkanen; Spanisch
+Andes con volcanes; español
+有火山的安第斯山；西班牙语
+Анды с вулканами; испанский
+
+Right on the equator: the sun is almost straight overhead
+Precies op de evenaar: de zon staat bijna recht boven je
+Tam ekvatorda: güneş neredeyse tepede
+Direkt am Äquator: Die Sonne steht fast senkrecht
+Justo en el ecuador: el sol está casi en vertical
+正好在赤道：太阳几乎直射头顶
+Прямо на экваторе: солнце почти над головой
+
+Plates: white with a blue “PERÚ” band
+Platen: wit met blauwe ‘PERÚ’-band
+Plakalar: mavi “PERÚ” bantlı beyaz
+Kennzeichen: weiß mit blauem „PERÚ“-Band
+Matrículas: blancas con banda azul «PERÚ»
+车牌：白色带蓝色“PERÚ”条
+Номера: белые с синей полосой «PERÚ»
+
+Dry desert coast, Andes inland
+Droge woestijnkust, Andes in het binnenland
+Kurak çöl kıyısı, içeride And Dağları
+Trockene Wüstenküste, Anden im Inland
+Costa desértica, Andes en el interior
+干燥的沙漠海岸，内陆是安第斯山
+Сухое пустынное побережье, Анды в глубине
+
+Many three-wheeled mototaxis
+Veel driewielige mototaxi's
+Bol üç tekerlekli motor taksi
+Viele dreirädrige Mototaxis
+Muchos mototaxis de tres ruedas
+很多三轮摩的
+Много трёхколёсных мототакси
+
+High, dry Altiplano with almost no trees
+Hoge, droge Altiplano met bijna geen bomen
+Neredeyse ağaçsız, yüksek ve kuru Altiplano
+Hoher, trockener Altiplano fast ohne Bäume
+Altiplano alto y seco casi sin árboles
+高而干燥、几乎没有树的阿尔蒂普拉诺
+Высокое сухое Альтиплано почти без деревьев
+
+Spanish, adobe houses
+Spaans, adobehuizen
+İspanyolca, kerpiç evler
+Spanisch, Lehmhäuser
+Español, casas de adobe
+西班牙语、土坯房
+Испанский, саманные дома
+
+Plain white plates
+Effen witte platen
+Düz beyaz plakalar
+Schlichte weiße Kennzeichen
+Matrículas blancas lisas
+纯白车牌
+Простые белые номера
+
+Long and thin: desert north, green south, Andes always to the east
+Lang en smal: woestijn in het noorden, groen in het zuiden, Andes altijd in het oosten
+Uzun ve ince: kuzeyde çöl, güneyde yeşillik, And Dağları hep doğuda
+Lang und schmal: Wüste im Norden, Grün im Süden, Anden immer im Osten
+Largo y estrecho: desierto al norte, verde al sur, los Andes siempre al este
+狭长国土：北部沙漠、南部绿地，安第斯山总在东边
+Длинная узкая страна: пустыня на севере, зелень на юге, Анды всегда на востоке
+
+Mercosur plates or old black ones
+Mercosur-platen of oude zwarte
+Mercosur plakaları ya da eski siyahlar
+Mercosur-Kennzeichen oder alte schwarze
+Matrículas Mercosur o las antiguas negras
+南共市车牌或旧式黑牌
+Номера Меркосур или старые чёрные
+
+“Ruta”, flat Pampas, Patagonian steppe in the south
+‘Ruta’, vlakke Pampa's, Patagonische steppe in het zuiden
+“Ruta”, düz Pampalar, güneyde Patagonya bozkırı
+„Ruta“, flache Pampa, im Süden patagonische Steppe
+«Ruta», Pampa llana, estepa patagónica al sur
+“Ruta”、平坦的潘帕斯、南部巴塔哥尼亚草原
+«Ruta», плоская пампа, на юге патагонская степь
+
+Mercosur plates, gently rolling grassland
+Mercosur-platen, zacht glooiend grasland
+Mercosur plakaları, hafif dalgalı çayırlar
+Mercosur-Kennzeichen, sanft welliges Grasland
+Matrículas Mercosur, praderas suavemente onduladas
+南共市车牌、起伏平缓的草原
+Номера Меркосур, пологие луга
+
+Eucalyptus everywhere
+Overal eucalyptus
+Her yerde okaliptüs
+Überall Eukalyptus
+Eucaliptos por todas partes
+到处是桉树
+Повсюду эвкалипты
+
+Portuguese (“rua”, ã, ç), Mercosur or grey plates
+Portugees (‘rua’, ã, ç), Mercosur- of grijze platen
+Portekizce (“rua”, ã, ç), Mercosur ya da gri plakalar
+Portugiesisch („rua“, ã, ç), Mercosur- oder graue Kennzeichen
+Portugués («rua», ã, ç), matrículas Mercosur o grises
+葡萄牙语（“rua”、ã、ç），南共市牌或灰牌
+Португальский («rua», ã, ç), номера Меркосур или серые
+
+Red soil, eucalyptus and sugar cane
+Rode aarde, eucalyptus en suikerriet
+Kırmızı toprak, okaliptüs ve şeker kamışı
+Rote Erde, Eukalyptus und Zuckerrohr
+Tierra roja, eucaliptos y caña de azúcar
+红土、桉树和甘蔗
+Красная земля, эвкалипты и сахарный тростник
+
+Asia · ⬅ drives left
+Azië · ⬅ rijdt links
+Asya · ⬅ soldan trafik
+Asien · ⬅ Linksverkehr
+Asia · ⬅ por la izquierda
+亚洲 · ⬅ 靠左行驶
+Азия · ⬅ левостороннее
+
+Small white plates (yellow kei cars, green commercial)
+Kleine witte platen (geel: kei-auto's, groen: bedrijfsmatig)
+Küçük beyaz plakalar (sarı: kei araba, yeşil: ticari)
+Kleine weiße Kennzeichen (gelb: Kei-Autos, grün: gewerblich)
+Matrículas blancas pequeñas (amarillas: kei; verdes: comerciales)
+小型白牌（黄色为轻型车，绿色为营运车）
+Маленькие белые номера (жёлтые – кей-кары, зелёные – коммерческие)
+
+Vending machines, dense power lines, kana signs
+Drankautomaten, veel stroomkabels, borden in kana
+Otomatlar, yoğun elektrik telleri, kana tabelalar
+Getränkeautomaten, dichte Stromleitungen, Kana-Schilder
+Máquinas expendedoras, marañas de cables, carteles en kana
+自动售货机、密集电线、假名招牌
+Торговые автоматы, густые провода, вывески на кане
+
+Asia · drives right ➡
+Azië · rijdt rechts ➡
+Asya · sağdan trafik ➡
+Asien · Rechtsverkehr ➡
+Asia · por la derecha ➡
+亚洲 · 靠右行驶 ➡
+Азия · правостороннее ➡
+
+Hangul (circles and squares in syllable blocks)
+Hangul (cirkels en vierkanten in lettergrepen)
+Hangul (hece bloklarında daire ve kareler)
+Hangeul (Kreise und Quadrate in Silbenblöcken)
+Hangul (círculos y cuadrados en bloques silábicos)
+韩文（音节块中的圆和方）
+Хангыль (кружки и квадраты в слогах)
+
+Apartment towers, green mountains
+Flatgebouwen, groene bergen
+Apartman kuleleri, yeşil dağlar
+Wohntürme, grüne Berge
+Torres de pisos, montañas verdes
+高层公寓、青山
+Высотки, зелёные горы
+
+Traditional Chinese characters
+Traditionele Chinese tekens
+Geleneksel Çince karakterler
+Traditionelle chinesische Zeichen
+Caracteres chinos tradicionales
+繁体汉字
+Традиционные китайские иероглифы
+
+Scooters everywhere, tropical green hills
+Overal scooters, tropisch groene heuvels
+Her yerde scooter, tropik yeşil tepeler
+Überall Roller, tropisch grüne Hügel
+Motos por todas partes, colinas tropicales verdes
+到处是踏板车、热带青山
+Повсюду скутеры, тропические зелёные холмы
+
+White front, yellow rear plates
+Witte plaat voor, gele achter
+Önde beyaz, arkada sarı plaka
+Weiß vorn, gelb hinten
+Blanca delante, amarilla detrás
+前白后黄车牌
+Белый номер спереди, жёлтый сзади
+
+Traditional Chinese with English, dense high-rises
+Traditioneel Chinees met Engels, dicht opeen staande hoogbouw
+İngilizceli geleneksel Çince, sık gökdelenler
+Traditionelles Chinesisch mit Englisch, dichte Hochhäuser
+Chino tradicional con inglés, rascacielos apiñados
+繁体中文加英文、密集高楼
+Традиционный китайский с английским, плотные высотки
+
+Black plates with white letters
+Zwarte platen met witte letters
+Beyaz harfli siyah plakalar
+Schwarze Kennzeichen mit weißer Schrift
+Matrículas negras con letras blancas
+黑底白字车牌
+Чёрные номера с белыми буквами
+
+Portuguese street names (Rua, Avenida, Travessa) next to Chinese – it's Portuguese, not Spanish
+Portugese straatnamen (Rua, Avenida, Travessa) naast Chinees – het is Portugees, geen Spaans
+Çincenin yanında Portekizce sokak adları (Rua, Avenida, Travessa) – İspanyolca değil, Portekizce
+Portugiesische Straßennamen (Rua, Avenida, Travessa) neben Chinesisch – Portugiesisch, nicht Spanisch
+Nombres de calle en portugués (Rua, Avenida, Travessa) junto al chino: es portugués, no español
+中文旁是葡萄牙语街名（Rua、Avenida、Travessa），是葡语不是西语
+Португальские названия улиц (Rua, Avenida, Travessa) рядом с китайскими – это португальский, не испанский
+
+Thai script, white plates with Thai writing
+Thais schrift, witte platen met Thaise tekst
+Tay yazısı, Tayca yazılı beyaz plakalar
+Thai-Schrift, weiße Kennzeichen mit Thai-Zeichen
+Escritura tailandesa, matrículas blancas con texto tailandés
+泰文、带泰文的白色车牌
+Тайское письмо, белые номера с тайскими буквами
+
+Golden temples, “Soi” side streets
+Gouden tempels, ‘Soi’-zijstraten
+Altın tapınaklar, “Soi” yan sokaklar
+Goldene Tempel, „Soi“-Seitenstraßen
+Templos dorados, callejones «Soi»
+金色寺庙、“Soi”小巷
+Золотые храмы, переулки «Soi»
+
+“Jalan”, oil palm plantations, English mixed in
+‘Jalan’, oliepalmplantages, Engels erdoorheen
+“Jalan”, yağ palmiyesi tarlaları, araya karışan İngilizce
+„Jalan“, Ölpalmenplantagen, Englisch dazwischen
+«Jalan», plantaciones de palma, inglés mezclado
+“Jalan”、油棕种植园、夹杂英语
+«Jalan», плантации пальм, вкрапления английского
+
+Black plates, or white front/yellow rear
+Zwarte platen, of wit voor/geel achter
+Siyah plakalar ya da önde beyaz/arkada sarı
+Schwarze Kennzeichen oder weiß vorn/gelb hinten
+Matrículas negras, o blanca delante/amarilla detrás
+黑牌，或前白后黄
+Чёрные номера или белый спереди/жёлтый сзади
+
+Very tidy, high-rise public housing
+Heel netjes, hoge sociale woningbouw
+Çok düzenli, yüksek toplu konutlar
+Sehr gepflegt, hohe Wohnblocks des sozialen Wohnungsbaus
+Muy ordenado, bloques altos de vivienda pública
+非常整洁、高层组屋
+Очень чисто, высокие дома соцжилья
+
+Drives LEFT; black plates (newer ones white)
+Links rijden; zwarte platen (nieuwere wit)
+SOLDAN trafik; siyah plakalar (yenileri beyaz)
+LINKSverkehr; schwarze Kennzeichen (neuere weiß)
+Por la IZQUIERDA; matrículas negras (las nuevas, blancas)
+靠左行驶；黑牌（新牌为白色）
+ЛЕВОстороннее; чёрные номера (новые белые)
+
+“Jalan / Jl.”, “Gang” for alleys, mosques, rice paddies
+‘Jalan / Jl.’, ‘Gang’ voor steegjes, moskeeën, rijstvelden
+“Jalan / Jl.”, ara sokak için “Gang”, camiler, pirinç tarlaları
+„Jalan / Jl.“, „Gang“ für Gassen, Moscheen, Reisfelder
+«Jalan / Jl.», «Gang» para callejones, mezquitas, arrozales
+“Jalan / Jl.”、小巷叫“Gang”、清真寺、稻田
+«Jalan / Jl.», переулки «Gang», мечети, рисовые поля
+
+Drives RIGHT, unlike Indonesia
+Rechts rijden, anders dan Indonesië
+Endonezya'nın aksine SAĞDAN trafik
+RECHTSverkehr, anders als Indonesien
+Por la DERECHA, a diferencia de Indonesia
+靠右行驶，与印尼不同
+ПРАВОстороннее, в отличие от Индонезии
+
+Jeepneys and motorbike tricycles
+Jeepneys en motortricycles
+Jeepney'ler ve motorlu üç tekerlekliler
+Jeepneys und Motorrad-Trikes
+Jeepneys y triciclos a motor
+吉普尼和摩托三轮车
+Джипни и мотоциклы с коляской
+
+Spanish-sounding names and churches everywhere; “Barangay” signs
+Overal Spaans klinkende namen en kerken; ‘Barangay’-borden
+Her yerde İspanyolca tınlayan adlar ve kiliseler; “Barangay” tabelaları
+Spanisch klingende Namen und Kirchen überall; „Barangay“-Schilder
+Nombres que suenan a español e iglesias por todas partes; carteles «Barangay»
+到处是西班牙风格的名字和教堂；“Barangay”路牌
+Повсюду испанские по звучанию названия и церкви; знаки «Barangay»
+
+Khmer script (curly, with hooks on top)
+Khmerschrift (krullerig, met haakjes bovenop)
+Kmer yazısı (kıvrımlı, üstte kancalar)
+Khmer-Schrift (verschnörkelt, mit Haken oben)
+Escritura jemer (rizada, con ganchos arriba)
+高棉文（弯曲，顶部带钩）
+Кхмерское письмо (завитки с крючками сверху)
+
+Flat rice fields, red dirt roads
+Vlakke rijstvelden, rode zandwegen
+Düz pirinç tarlaları, kırmızı toprak yollar
+Flache Reisfelder, rote Erdpisten
+Arrozales llanos, caminos de tierra roja
+平坦稻田、红土路
+Плоские рисовые поля, красные грунтовки
+
+Lao script (rounder than Thai, fewer loops)
+Laotiaans schrift (ronder dan Thai, minder lusjes)
+Lao yazısı (Tay'dan daha yuvarlak, daha az halka)
+Laotische Schrift (runder als Thai, weniger Schleifen)
+Escritura lao (más redonda que la tailandesa, menos bucles)
+老挝文（比泰文圆，圈更少）
+Лаосское письмо (круглее тайского, меньше петель)
+
+Hilly, few cars
+Heuvelachtig, weinig auto's
+Tepelik, az araba
+Hügelig, wenige Autos
+Con colinas, pocos coches
+多丘陵、车少
+Холмисто, мало машин
+
+Latin letters with many accents (ư ơ ă ê đ)
+Latijnse letters met veel accenten (ư ơ ă ê đ)
+Bol işaretli Latin harfleri (ư ơ ă ê đ)
+Lateinische Buchstaben mit vielen Akzenten (ư ơ ă ê đ)
+Letras latinas con muchos acentos (ư ơ ă ê đ)
+带很多声调符号的拉丁字母（ư ơ ă ê đ）
+Латиница с множеством значков (ư ơ ă ê đ)
+
+Scooters everywhere, narrow tube houses
+Overal scooters, smalle ‘kokerhuizen’
+Her yerde scooter, dar tüp evler
+Überall Roller, schmale Röhrenhäuser
+Motos por todas partes, casas estrechas tipo tubo
+到处是摩托、狭长的“管状屋”
+Повсюду скутеры, узкие дома-«трубы»
+
+Plates: white private, yellow commercial
+Platen: wit privé, geel bedrijfsmatig
+Plakalar: beyaz özel, sarı ticari
+Kennzeichen: weiß privat, gelb gewerblich
+Matrículas: blancas particulares, amarillas comerciales
+车牌：白色私用，黄色营运
+Номера: белые частные, жёлтые коммерческие
+
+Hindi or regional scripts, auto-rickshaws, cows on roads
+Hindi of regionale schriften, autoriksja's, koeien op de weg
+Hintçe ya da yerel yazılar, oto rikşalar, yolda inekler
+Hindi oder Regionalschriften, Autorikschas, Kühe auf der Straße
+Hindi o escrituras regionales, autorickshaws, vacas en la calle
+印地文或地方文字、嘟嘟车、路上的牛
+Хинди или местные письменности, моторикши, коровы на дороге
+
+Sinhala script (very round) and Tamil
+Singalees schrift (heel rond) en Tamil
+Seylan yazısı (çok yuvarlak) ve Tamilce
+Singhalesische Schrift (sehr rund) und Tamil
+Escritura cingalesa (muy redonda) y tamil
+僧伽罗文（很圆）和泰米尔文
+Сингальское письмо (очень круглое) и тамильское
+
+Tea hills and palms
+Theeheuvels en palmen
+Çay tepeleri ve palmiyeler
+Teehügel und Palmen
+Colinas de té y palmeras
+茶山和棕榈树
+Чайные холмы и пальмы
+
+Bengali script (letters hang from a top line)
+Bengaals schrift (letters hangen aan een bovenlijn)
+Bengal yazısı (harfler üst çizgiden sarkar)
+Bengalische Schrift (Buchstaben hängen an einer Linie)
+Escritura bengalí (las letras cuelgan de una línea)
+孟加拉文（字母挂在顶线上）
+Бенгальское письмо (буквы «висят» на верхней черте)
+
+Flat, wet, cycle rickshaws
+Vlak, nat, fietsriksja's
+Düz, sulak, bisiklet rikşaları
+Flach, nass, Fahrradrikschas
+Llano, húmedo, bicitaxis
+平坦、潮湿、人力三轮车
+Равнина, сырость, велорикши
+
+Dzongkha script, mountain roads
+Dzongkha-schrift, bergwegen
+Dzongka yazısı, dağ yolları
+Dzongkha-Schrift, Bergstraßen
+Escritura dzongkha, carreteras de montaña
+宗喀文、山路
+Письмо дзонг-кэ, горные дороги
+
+Traditional painted buildings
+Traditioneel beschilderde gebouwen
+Geleneksel boyalı binalar
+Traditionell bemalte Gebäude
+Edificios pintados al estilo tradicional
+传统彩绘建筑
+Традиционно расписанные здания
+
+Cyrillic with ө and ү
+Cyrillisch met ө en ү
+ө ve ү'li Kiril
+Kyrillisch mit ө und ү
+Cirílico con ө y ү
+带 ө 和 ү 的西里尔字母
+Кириллица с ө и ү
+
+Treeless steppe, white gers
+Boomloze steppe, witte gers
+Ağaçsız bozkır, beyaz çadırlar
+Baumlose Steppe, weiße Jurten
+Estepa sin árboles, yurtas blancas
+无树草原、白色蒙古包
+Безлесная степь, белые юрты
+
+Cyrillic, huge mountains
+Cyrillisch, enorme bergen
+Kiril, devasa dağlar
+Kyrillisch, riesige Berge
+Cirílico, montañas enormes
+西里尔字母、高耸群山
+Кириллица, огромные горы
+
+Yurts and herds in summer pastures
+Joerten en kuddes op zomerweiden
+Yaylalarda çadırlar ve sürüler
+Jurten und Herden auf Sommerweiden
+Yurtas y rebaños en pastos de verano
+夏季牧场上的毡房和畜群
+Юрты и стада на летних пастбищах
+
+Yellow plates, Hebrew script (right to left, square letters)
+Gele platen, Hebreeuws schrift (van rechts naar links, vierkante letters)
+Sarı plakalar, İbrani yazısı (sağdan sola, köşeli harfler)
+Gelbe Kennzeichen, hebräische Schrift (rechts nach links, eckig)
+Matrículas amarillas, escritura hebrea (de derecha a izquierda, letras cuadradas)
+黄色车牌、希伯来文（从右到左、方形字母）
+Жёлтые номера, иврит (справа налево, квадратные буквы)
+
+Dry hills, stone buildings
+Droge heuvels, stenen gebouwen
+Kuru tepeler, taş binalar
+Trockene Hügel, Steinhäuser
+Colinas secas, edificios de piedra
+干燥丘陵、石头建筑
+Сухие холмы, каменные дома
+
+Arabic script, desert and limestone towns
+Arabisch schrift, woestijn- en kalksteensteden
+Arap yazısı, çöl ve kireç taşı kasabaları
+Arabische Schrift, Wüsten- und Kalksteinorte
+Escritura árabe, pueblos de desierto y caliza
+阿拉伯文、沙漠与石灰岩城镇
+Арабское письмо, пустыня и известняковые города
+
+Arabic + English signs, desert, wide motorways
+Arabische en Engelse borden, woestijn, brede snelwegen
+Arapça + İngilizce tabelalar, çöl, geniş otoyollar
+Arabische und englische Schilder, Wüste, breite Autobahnen
+Carteles en árabe e inglés, desierto, autopistas anchas
+阿英双语路牌、沙漠、宽阔高速
+Знаки на арабском и английском, пустыня, широкие шоссе
+
+Africa · ⬅ drives left
+Afrika · ⬅ rijdt links
+Afrika · ⬅ soldan trafik
+Afrika · ⬅ Linksverkehr
+África · ⬅ por la izquierda
+非洲 · ⬅ 靠左行驶
+Африка · ⬅ левостороннее
+
+Drives left, plates vary by province
+Links rijden, platen verschillen per provincie
+Soldan trafik, plakalar eyalete göre değişir
+Linksverkehr, Kennzeichen je Provinz
+Por la izquierda, matrículas distintas por provincia
+靠左行驶，各省车牌不同
+Левостороннее движение, номера различаются по провинциям
+
+Wide roads with yellow edge lines, dry grassland
+Brede wegen met gele kantstrepen, droog grasland
+Sarı kenar çizgili geniş yollar, kuru çayır
+Breite Straßen mit gelben Randlinien, trockenes Grasland
+Carreteras anchas con bordes amarillos, pastizal seco
+带黄色边线的宽路、干草原
+Широкие дороги с жёлтыми краями, сухие луга
+
+Red soil, matatu minibuses
+Rode aarde, matatu-minibusjes
+Kırmızı toprak, matatu minibüsleri
+Rote Erde, Matatu-Kleinbusse
+Tierra roja, minibuses matatu
+红土、matatu 小巴
+Красная земля, маршрутки матату
+
+Very green, red soil, boda-boda motorbikes
+Heel groen, rode aarde, boda-boda-motoren
+Yemyeşil, kırmızı toprak, boda-boda motorları
+Sehr grün, rote Erde, Boda-Boda-Motorräder
+Muy verde, tierra roja, mototaxis boda-boda
+非常青翠、红土、boda-boda 摩的
+Очень зелено, красная земля, мототакси «бода-бода»
+
+Africa · drives right ➡
+Afrika · rijdt rechts ➡
+Afrika · sağdan trafik ➡
+Afrika · Rechtsverkehr ➡
+África · por la derecha ➡
+非洲 · 靠右行驶 ➡
+Африка · правостороннее ➡
+
+Drives RIGHT (unlike Kenya and Uganda)
+Rechts rijden (anders dan Kenia en Oeganda)
+SAĞDAN trafik (Kenya ve Uganda'nın aksine)
+RECHTSverkehr (anders als Kenia und Uganda)
+Por la DERECHA (a diferencia de Kenia y Uganda)
+靠右行驶（与肯尼亚、乌干达不同）
+ПРАВОстороннее (в отличие от Кении и Уганды)
+
+Steep green hills, terraced farms
+Steile groene heuvels, terrasakkers
+Dik yeşil tepeler, teraslı tarlalar
+Steile grüne Hügel, Terrassenfelder
+Colinas verdes empinadas, cultivos en terrazas
+陡峭青山、梯田
+Крутые зелёные холмы, террасные поля
+
+Flat, dry savanna
+Vlakke, droge savanne
+Düz, kurak savan
+Flache, trockene Savanne
+Sabana llana y seca
+平坦干燥的稀树草原
+Плоская сухая саванна
+
+High mountains, few trees, round stone huts
+Hoge bergen, weinig bomen, ronde stenen hutten
+Yüksek dağlar, az ağaç, yuvarlak taş kulübeler
+Hohe Berge, wenige Bäume, runde Steinhütten
+Montañas altas, pocos árboles, chozas redondas de piedra
+高山、树少、圆形石屋
+Высокие горы, мало деревьев, круглые каменные хижины
+
+Green hills, sugar cane, drives left
+Groene heuvels, suikerriet, links rijden
+Yeşil tepeler, şeker kamışı, soldan trafik
+Grüne Hügel, Zuckerrohr, Linksverkehr
+Colinas verdes, caña de azúcar, por la izquierda
+青山、甘蔗、靠左行驶
+Зелёные холмы, сахарный тростник, левостороннее движение
+
+Red soil, busy roadside markets
+Rode aarde, drukke markten langs de weg
+Kırmızı toprak, kalabalık yol kenarı pazarları
+Rote Erde, belebte Straßenmärkte
+Tierra roja, mercados concurridos al borde del camino
+红土、热闹的路边市场
+Красная земля, оживлённые придорожные рынки
+
+Yellow minibuses and keke tricycles in cities
+Gele minibusjes en keke-driewielers in steden
+Şehirlerde sarı minibüsler ve üç tekerlekli “keke”ler
+Gelbe Kleinbusse und Keke-Dreiräder in Städten
+Minibuses amarillos y triciclos keke en las ciudades
+城市里的黄色小巴和 keke 三轮车
+Жёлтые маршрутки и трёхколёсные «кеке» в городах
+
+Drives right, red soil, English signs
+Rechts rijden, rode aarde, Engelse borden
+Sağdan trafik, kırmızı toprak, İngilizce tabelalar
+Rechtsverkehr, rote Erde, englische Schilder
+Por la derecha, tierra roja, carteles en inglés
+靠右行驶、红土、英语路牌
+Правостороннее, красная земля, английские знаки
+
+French signs, baobab trees, sandy roadsides
+Franse borden, baobabs, zanderige bermen
+Fransızca tabelalar, baobablar, kumlu yol kenarları
+Französische Schilder, Affenbrotbäume, sandige Ränder
+Carteles en francés, baobabs, arcenes de arena
+法语路牌、猴面包树、沙质路肩
+Французские знаки, баобабы, песчаные обочины
+
+Arabic + French, white houses with blue doors, olive groves
+Arabisch en Frans, witte huizen met blauwe deuren, olijfgaarden
+Arapça + Fransızca, mavi kapılı beyaz evler, zeytinlikler
+Arabisch und Französisch, weiße Häuser mit blauen Türen, Olivenhaine
+Árabe y francés, casas blancas con puertas azules, olivares
+阿拉伯语加法语、蓝门白屋、橄榄园
+Арабский и французский, белые дома с синими дверями, оливковые рощи
+
+French/Malagasy, red soil, rice paddies
+Frans/Malagassisch, rode aarde, rijstvelden
+Fransızca/Malgaşça, kırmızı toprak, pirinç tarlaları
+Französisch/Malagasy, rote Erde, Reisfelder
+Francés/malgache, tierra roja, arrozales
+法语/马尔加什语、红土、稻田
+Французский/малагасийский, красная земля, рисовые поля
+
+Oceania · ⬅ drives left
+Oceanië · ⬅ rijdt links
+Okyanusya · ⬅ soldan trafik
+Ozeanien · ⬅ Linksverkehr
+Oceanía · ⬅ por la izquierda
+大洋洲 · ⬅ 靠左行驶
+Океания · ⬅ левостороннее
+
+Eucalyptus, red soil inland
+Eucalyptus, rode aarde in het binnenland
+Okaliptüs, iç kesimde kırmızı toprak
+Eukalyptus, rote Erde im Inland
+Eucaliptos, tierra roja en el interior
+桉树、内陆红土
+Эвкалипты, красная земля в глубине
+
+Yellow diamond warning signs
+Gele ruitvormige waarschuwingsborden
+Sarı baklava biçimli uyarı levhaları
+Gelbe rautenförmige Warnschilder
+Señales de peligro en rombo amarillo
+黄色菱形警告牌
+Жёлтые ромбовидные знаки
+
+Very green sheep country, ferns
+Heel groen schapenland, varens
+Yemyeşil koyun otlakları, eğrelti otları
+Sehr grünes Schafland, Farne
+Praderas muy verdes con ovejas, helechos
+翠绿的牧羊地、蕨类
+Очень зелёные овечьи пастбища, папоротники
+
+Maori place names (wh-, ng-, lots of vowels)
+Maori plaatsnamen (wh-, ng-, veel klinkers)
+Maori yer adları (wh-, ng-, bol ünlü)
+Maori-Ortsnamen (wh-, ng-, viele Vokale)
+Topónimos maoríes (wh-, ng-, muchas vocales)
+毛利语地名（wh-、ng-，元音多）
+Топонимы маори (wh-, ng-, много гласных)
+
+Most lost points come from mixing up neighbours that look the same. These are the classic pairs and how to tell them apart.
+De meeste punten gaan verloren door buurlanden te verwisselen die op elkaar lijken. Dit zijn de klassieke paren en zo houd je ze uit elkaar.
+Puanların çoğu birbirine benzeyen komşuları karıştırmaktan gider. Bunlar klasik çiftler ve ayırt etme yolları.
+Die meisten Punkte gehen durch verwechselte, ähnliche Nachbarn verloren. Hier die klassischen Paare und wie man sie unterscheidet.
+La mayoría de puntos se pierden al confundir vecinos parecidos. Estas son las parejas clásicas y cómo distinguirlas.
+丢分大多是因为把相似的邻国弄混。下面是经典组合和区分方法。
+Больше всего очков теряют, путая похожих соседей. Вот классические пары и как их различать.
+
+Philippines vs Indonesia
+Filipijnen vs. Indonesië
+Filipinler – Endonezya
+Philippinen vs. Indonesien
+Filipinas frente a Indonesia
+菲律宾与印尼
+Филиппины и Индонезия
+
+Both tropical islands with mosques/churches and rice. The <1>Philippines drives on the right</1>, has jeepneys and tricycles, English signs and Spanish-sounding names (it was a Spanish colony). <2>Indonesia drives on the left</2>, writes in Indonesian (“Jalan”, “Gang”) and has mostly mosques.
+Allebei tropische eilanden met moskeeën/kerken en rijst. De <1>Filipijnen rijden rechts</1>, hebben jeepneys en tricycles, Engelse borden en Spaans klinkende namen (het was een Spaanse kolonie). <2>Indonesië rijdt links</2>, schrijft Indonesisch (‘Jalan’, ‘Gang’) en heeft vooral moskeeën.
+İkisi de cami/kilise ve pirinçli tropik adalar. <1>Filipinler sağdan gider</1>, jeepney ve üç tekerlekliler, İngilizce tabelalar ve İspanyolca tınlayan adlar vardır (İspanyol sömürgesiydi). <2>Endonezya soldan gider</2>, Endonezce yazar (“Jalan”, “Gang”) ve çoğunlukla camiler vardır.
+Beides Tropeninseln mit Moscheen/Kirchen und Reis. Die <1>Philippinen fahren rechts</1>, haben Jeepneys und Trikes, englische Schilder und spanisch klingende Namen (ehemals spanische Kolonie). <2>Indonesien fährt links</2>, schreibt Indonesisch („Jalan“, „Gang“) und hat vor allem Moscheen.
+Ambos son islas tropicales con mezquitas o iglesias y arroz. <1>Filipinas circula por la derecha</1>, tiene jeepneys y triciclos, carteles en inglés y nombres que suenan a español (fue colonia española). <2>Indonesia circula por la izquierda</2>, escribe en indonesio («Jalan», «Gang») y tiene sobre todo mezquitas.
+两者都是有清真寺或教堂、种水稻的热带岛国。<1>菲律宾靠右行驶</1>，有吉普尼和三轮车、英语路牌和西班牙风格地名（曾是西班牙殖民地）。<2>印尼靠左行驶</2>，用印尼语（“Jalan”“Gang”），以清真寺为主。
+Обе – тропические острова с мечетями или церквями и рисом. <1>На Филиппинах правостороннее движение</1>, джипни и трициклы, английские знаки и испанские по звучанию названия (бывшая колония Испании). <2>В Индонезии левостороннее</2>, пишут по-индонезийски («Jalan», «Gang»), в основном мечети.
+
+Hong Kong vs Macau
+Hongkong vs. Macau
+Hong Kong – Makao
+Hongkong vs. Macau
+Hong Kong frente a Macao
+香港与澳门
+Гонконг и Макао
+
+Both drive left with Chinese signs. <1>Macau</1> has black plates and <2>Portuguese</2> street names (Rua, Avenida, Travessa). <3>Hong Kong</3> has white-front/yellow-rear plates and English.
+Allebei links rijden met Chinese borden. <1>Macau</1> heeft zwarte platen en <2>Portugese</2> straatnamen (Rua, Avenida, Travessa). <3>Hongkong</3> heeft wit-voor/geel-achter-platen en Engels.
+İkisi de soldan gider ve Çince tabelalıdır. <1>Makao</1>'da siyah plakalar ve <2>Portekizce</2> sokak adları (Rua, Avenida, Travessa) vardır. <3>Hong Kong</3>'da önde beyaz/arkada sarı plakalar ve İngilizce vardır.
+Beide fahren links mit chinesischen Schildern. <1>Macau</1> hat schwarze Kennzeichen und <2>portugiesische</2> Straßennamen (Rua, Avenida, Travessa). <3>Hongkong</3> hat vorn weiße/hinten gelbe Schilder und Englisch.
+Ambos circulan por la izquierda con carteles en chino. <1>Macao</1> tiene matrículas negras y calles en <2>portugués</2> (Rua, Avenida, Travessa). <3>Hong Kong</3> tiene matrículas blancas delante y amarillas detrás, y usa el inglés.
+两地都靠左行驶、有中文路牌。<1>澳门</1>是黑车牌和<2>葡萄牙语</2>街名（Rua、Avenida、Travessa）。<3>香港</3>是前白后黄车牌，配英文。
+Оба левосторонние, с китайскими вывесками. <1>В Макао</1> чёрные номера и <2>португальские</2> названия улиц (Rua, Avenida, Travessa). <3>В Гонконге</3> белый номер спереди, жёлтый сзади и английский.
+
+Malaysia vs Indonesia
+Maleisië vs. Indonesië
+Malezya – Endonezya
+Malaysia vs. Indonesien
+Malasia frente a Indonesia
+马来西亚与印尼
+Малайзия и Индонезия
+
+Both drive left and say “Jalan”. Malaysia has black plates, more English and many oil palm estates; Indonesia uses “Jl.” and “Gang”, and plates are black or new white ones.
+Allebei links rijden en ‘Jalan’. Maleisië heeft zwarte platen, meer Engels en veel oliepalmplantages; Indonesië gebruikt ‘Jl.’ en ‘Gang’, en de platen zijn zwart of nieuw wit.
+İkisi de soldan gider ve “Jalan” der. Malezya'da siyah plakalar, daha çok İngilizce ve bol yağ palmiyesi vardır; Endonezya “Jl.” ve “Gang” kullanır, plakalar siyah ya da yeni beyazdır.
+Beide fahren links und sagen „Jalan“. Malaysia hat schwarze Schilder, mehr Englisch und viele Ölpalmenplantagen; Indonesien nutzt „Jl.“ und „Gang“, Schilder schwarz oder neu weiß.
+Ambos circulan por la izquierda y dicen «Jalan». Malasia tiene matrículas negras, más inglés y muchas plantaciones de palma; Indonesia usa «Jl.» y «Gang», con matrículas negras o las nuevas blancas.
+两国都靠左行驶、都用“Jalan”。马来西亚黑车牌、英语更多、油棕园多；印尼用“Jl.”和“Gang”，车牌为黑色或新的白色。
+Обе левосторонние и пишут «Jalan». В Малайзии чёрные номера, больше английского и много пальмовых плантаций; в Индонезии «Jl.» и «Gang», номера чёрные или новые белые.
+
+Portugal vs Spain vs Brazil
+Portugal vs. Spanje vs. Brazilië
+Portekiz – İspanya – Brezilya
+Portugal vs. Spanien vs. Brasilien
+Portugal, España y Brasil
+葡萄牙、西班牙与巴西
+Португалия, Испания и Бразилия
+
+Portugal: ã/õ, “rua”, yellow strip on plates. Spain: ñ, “calle”, 4 digits + 3 letters. Brazil: Portuguese too, but red soil and Mercosur plates.
+Portugal: ã/õ, ‘rua’, gele strook op de platen. Spanje: ñ, ‘calle’, 4 cijfers + 3 letters. Brazilië: ook Portugees, maar rode aarde en Mercosur-platen.
+Portekiz: ã/õ, “rua”, plakada sarı şerit. İspanya: ñ, “calle”, 4 rakam + 3 harf. Brezilya: yine Portekizce ama kırmızı toprak ve Mercosur plakaları.
+Portugal: ã/õ, „rua“, gelber Streifen am Kennzeichen. Spanien: ñ, „calle“, 4 Ziffern + 3 Buchstaben. Brasilien: auch Portugiesisch, aber rote Erde und Mercosur-Schilder.
+Portugal: ã/õ, «rua», franja amarilla en la matrícula. España: ñ, «calle», 4 cifras + 3 letras. Brasil: también portugués, pero tierra roja y matrículas Mercosur.
+葡萄牙：ã/õ、“rua”、车牌黄条。西班牙：ñ、“calle”、4 数字加 3 字母。巴西：也说葡语，但有红土和南共市车牌。
+Португалия: ã/õ, «rua», жёлтая полоса на номере. Испания: ñ, «calle», 4 цифры + 3 буквы. Бразилия: тоже португальский, но красная земля и номера Меркосур.
+
+Norway vs Sweden vs Finland
+Noorwegen vs. Zweden vs. Finland
+Norveç – İsveç – Finlandiya
+Norwegen vs. Schweden vs. Finnland
+Noruega, Suecia y Finlandia
+挪威、瑞典与芬兰
+Норвегия, Швеция и Финляндия
+
+Norway and Finland: yellow centre lines. Sweden: white. Finnish has lots of double vowels (“Kuusamo”, “Haapajärvi”) and “katu / tie”; Norwegian has ø and “vei”.
+Noorwegen en Finland: gele middenstrepen. Zweden: wit. Fins heeft veel dubbele klinkers (‘Kuusamo’, ‘Haapajärvi’) en ‘katu / tie’; Noors heeft ø en ‘vei’.
+Norveç ve Finlandiya: sarı orta çizgi. İsveç: beyaz. Fincede bol çift ünlü (“Kuusamo”, “Haapajärvi”) ve “katu / tie” var; Norveççede ø ve “vei”.
+Norwegen und Finnland: gelbe Mittellinien. Schweden: weiß. Finnisch hat viele Doppelvokale („Kuusamo“, „Haapajärvi“) und „katu / tie“; Norwegisch hat ø und „vei“.
+Noruega y Finlandia: líneas centrales amarillas. Suecia: blancas. El finés tiene muchas vocales dobles («Kuusamo», «Haapajärvi») y «katu / tie»; el noruego tiene ø y «vei».
+挪威和芬兰：黄色中线。瑞典：白色。芬兰语多双元音（“Kuusamo”“Haapajärvi”）和“katu / tie”；挪威语有 ø 和“vei”。
+Норвегия и Финляндия: жёлтая осевая. Швеция: белая. В финском много двойных гласных («Kuusamo», «Haapajärvi») и «katu / tie»; в норвежском – ø и «vei».
+
+Russia vs Ukraine vs Bulgaria
+Rusland vs. Oekraïne vs. Bulgarije
+Rusya – Ukrayna – Bulgaristan
+Russland vs. Ukraine vs. Bulgarien
+Rusia, Ucrania y Bulgaria
+俄罗斯、乌克兰与保加利亚
+Россия, Украина и Болгария
+
+Russian has ы and э. Ukrainian has і, ї, є. Bulgarian uses lots of ъ and has EU plates.
+Russisch heeft ы en э. Oekraïens heeft і, ї, є. Bulgaars gebruikt veel ъ en heeft EU-platen.
+Rusçada ы ve э var. Ukraynacada і, ї, є. Bulgarca bol ъ kullanır ve AB plakaları vardır.
+Russisch hat ы und э. Ukrainisch hat і, ї, є. Bulgarisch nutzt viel ъ und hat EU-Kennzeichen.
+El ruso tiene ы y э. El ucraniano, і, ї, є. El búlgaro usa mucho ъ y tiene matrículas de la UE.
+俄语有 ы 和 э。乌克兰语有 і、ї、є。保加利亚语大量使用 ъ，用欧盟车牌。
+В русском есть ы и э, в украинском – і, ї, є. В болгарском много ъ, а номера европейские.
+
+Colombia vs Ecuador vs Peru
+Colombia vs. Ecuador vs. Peru
+Kolombiya – Ekvador – Peru
+Kolumbien vs. Ecuador vs. Peru
+Colombia, Ecuador y Perú
+哥伦比亚、厄瓜多尔与秘鲁
+Колумбия, Эквадор и Перу
+
+Colombia: yellow plates and steep, very green hills. Peru: blue “PERÚ” band on plates and dry coastal desert. Ecuador: volcanoes, and the sun stands almost straight overhead.
+Colombia: gele platen en steile, heel groene heuvels. Peru: blauwe ‘PERÚ’-band op de platen en droge woestijnkust. Ecuador: vulkanen, en de zon staat bijna recht boven je.
+Kolombiya: sarı plakalar ve dik, yemyeşil tepeler. Peru: plakada mavi “PERÚ” bandı ve kurak çöl kıyısı. Ekvador: yanardağlar ve neredeyse tepede duran güneş.
+Kolumbien: gelbe Schilder und steile, sehr grüne Hügel. Peru: blaues „PERÚ“-Band und trockene Wüstenküste. Ecuador: Vulkane, und die Sonne steht fast senkrecht.
+Colombia: matrículas amarillas y colinas empinadas muy verdes. Perú: banda azul «PERÚ» y costa desértica. Ecuador: volcanes y el sol casi en vertical.
+哥伦比亚：黄车牌、陡峭青山。秘鲁：车牌带蓝色“PERÚ”条、干旱沙漠海岸。厄瓜多尔：火山，太阳几乎直射头顶。
+Колумбия: жёлтые номера и крутые очень зелёные холмы. Перу: синяя полоса «PERÚ» и пустынное побережье. Эквадор: вулканы, а солнце почти над головой.
+
+Kenya vs Uganda vs Rwanda
+Kenia vs. Oeganda vs. Rwanda
+Kenya – Uganda – Ruanda
+Kenia vs. Uganda vs. Ruanda
+Kenia, Uganda y Ruanda
+肯尼亚、乌干达与卢旺达
+Кения, Уганда и Руанда
+
+Kenya and Uganda drive on the left; Rwanda drives on the right. Kenya's plates are yellow at the back.
+Kenia en Oeganda rijden links; Rwanda rijdt rechts. De Keniaanse platen zijn achter geel.
+Kenya ve Uganda soldan, Ruanda sağdan gider. Kenya plakaları arkada sarıdır.
+Kenia und Uganda fahren links, Ruanda rechts. Kenias Kennzeichen sind hinten gelb.
+Kenia y Uganda circulan por la izquierda; Ruanda, por la derecha. Las matrículas de Kenia son amarillas detrás.
+肯尼亚和乌干达靠左，卢旺达靠右。肯尼亚的后车牌是黄色。
+В Кении и Уганде левостороннее движение, в Руанде – правостороннее. У Кении задний номер жёлтый.
+
+Argentina vs Uruguay
+Argentinië vs. Uruguay
+Arjantin – Uruguay
+Argentinien vs. Uruguay
+Argentina frente a Uruguay
+阿根廷与乌拉圭
+Аргентина и Уругвай
+
+Both have Mercosur plates and flat grassland. Uruguay is smaller, greener and full of eucalyptus; Argentina says “Ruta”, and the far south is dry Patagonian steppe.
+Allebei Mercosur-platen en vlak grasland. Uruguay is kleiner, groener en vol eucalyptus; Argentinië schrijft ‘Ruta’, en het verre zuiden is droge Patagonische steppe.
+İkisinde de Mercosur plakaları ve düz çayır var. Uruguay daha küçük, daha yeşil ve okaliptüs dolu; Arjantin “Ruta” der, en güneyi kurak Patagonya bozkırıdır.
+Beide haben Mercosur-Schilder und flaches Grasland. Uruguay ist kleiner, grüner und voller Eukalyptus; Argentinien sagt „Ruta“, der tiefe Süden ist trockene patagonische Steppe.
+Ambos tienen matrículas Mercosur y praderas llanas. Uruguay es más pequeño, verde y lleno de eucaliptos; Argentina dice «Ruta» y el extremo sur es estepa patagónica seca.
+两国都用南共市车牌、多平坦草原。乌拉圭更小更绿、桉树遍地；阿根廷用“Ruta”，最南部是干燥的巴塔哥尼亚草原。
+У обеих номера Меркосур и плоские луга. Уругвай меньше, зеленее и весь в эвкалиптах; в Аргентине пишут «Ruta», а на крайнем юге сухая патагонская степь.
+
+Netherlands vs Belgium
+Nederland vs. België
+Hollanda – Belçika
+Niederlande vs. Belgien
+Países Bajos frente a Bélgica
+荷兰与比利时
+Нидерланды и Бельгия
+
+Both flat. Dutch plates are yellow; Belgian plates are white with red letters, and many Belgian roads are concrete.
+Allebei vlak. Nederlandse platen zijn geel; Belgische wit met rode letters, en veel Belgische wegen zijn van beton.
+İkisi de düz. Hollanda plakaları sarı; Belçika'nınkiler kırmızı harfli beyaz ve Belçika yollarının çoğu betondur.
+Beide flach. Niederländische Schilder sind gelb, belgische weiß mit roter Schrift, und viele belgische Straßen sind aus Beton.
+Ambos llanos. Las matrículas neerlandesas son amarillas; las belgas, blancas con letras rojas, y muchas carreteras belgas son de hormigón.
+两国都很平坦。荷兰车牌黄色；比利时白底红字，且很多路是水泥路。
+Обе равнинные. Нидерландские номера жёлтые, бельгийские белые с красными буквами, и многие дороги там бетонные.
+
+7d. Where is there Street View at all?
+7d. Waar is er überhaupt Street View?
+7d. Street View nerede var ki?
+7d. Wo gibt es überhaupt Street View?
+7d. ¿Dónde hay Street View?
+7d. 哪里到底有街景？
+7d. Где вообще есть Street View?
+
+GeoGuessr's official maps only use places Google has driven. If a country isn't on this list, don't guess it – however much the landscape fits. (Huge countries like China, Egypt, Saudi Arabia and most of Central Africa have no car coverage.)
+De officiële GeoGuessr-kaarten gebruiken alleen plekken waar Google heeft gereden. Staat een land niet in deze lijst, gok het dan niet – hoe goed het landschap ook past. (Grote landen als China, Egypte, Saudi-Arabië en het grootste deel van Centraal-Afrika hebben geen autodekking.)
+GeoGuessr'ın resmi haritaları yalnızca Google'ın araçla geçtiği yerleri kullanır. Bir ülke bu listede yoksa, manzara ne kadar uysa da onu tahmin etme. (Çin, Mısır, Suudi Arabistan ve Orta Afrika'nın çoğu gibi dev ülkelerde araç kapsaması yok.)
+Die offiziellen GeoGuessr-Karten nutzen nur Orte, die Google befahren hat. Steht ein Land nicht auf der Liste, rate es nicht – egal wie gut die Landschaft passt. (Riesige Länder wie China, Ägypten, Saudi-Arabien und fast ganz Zentralafrika haben keine Auto-Abdeckung.)
+Los mapas oficiales de GeoGuessr solo usan lugares por los que Google ha pasado en coche. Si un país no está en la lista, no lo elijas, por mucho que encaje el paisaje. (Países enormes como China, Egipto, Arabia Saudí y casi toda África Central no tienen cobertura.)
+GeoGuessr 官方地图只用 Google 开车拍过的地方。国家不在此名单就别猜，风景再像也一样。（中国、埃及、沙特和中部非洲大部分等大片地区没有车拍街景。）
+Официальные карты GeoGuessr берут только места, где проехала машина Google. Если страны нет в списке, не выбирай её, как бы ни подходил пейзаж. (В огромных странах вроде Китая, Египта, Саудовской Аравии и почти всей Центральной Африки съёмки с машины нет.)
+
+Based on the official-coverage list on geohints.com. Google keeps adding countries – in mid-2025 it confirmed coverage in Kuwait and Georgia – so new countries can appear. Parts of Germany and Austria still show old, blurry coverage from 2008–2010, though Google has re-driven parts of Germany since 2023.
+Gebaseerd op de lijst van officiële dekking op geohints.com. Google voegt steeds landen toe – midden 2025 bevestigde het dekking in Koeweit en Georgië – dus er kunnen nieuwe landen opduiken. Delen van Duitsland en Oostenrijk hebben nog oude, wazige beelden uit 2008–2010, al heeft Google sinds 2023 delen van Duitsland opnieuw gereden.
+geohints.com'daki resmi kapsama listesine dayanır. Google ülke eklemeyi sürdürüyor – 2025 ortasında Kuveyt ve Gürcistan'da kapsamayı doğruladı – yani yeni ülkeler çıkabilir. Almanya ve Avusturya'nın bazı yerlerinde hâlâ 2008–2010'dan eski, bulanık görüntüler var; ancak Google 2023'ten beri Almanya'nın bir kısmını yeniden çekti.
+Basiert auf der Liste offizieller Abdeckung bei geohints.com. Google fügt laufend Länder hinzu – Mitte 2025 bestätigte es Abdeckung in Kuwait und Georgien –, neue können also auftauchen. Teile Deutschlands und Österreichs zeigen noch alte, unscharfe Bilder von 2008–2010, obwohl Google seit 2023 Teile Deutschlands neu befahren hat.
+Basado en la lista de cobertura oficial de geohints.com. Google sigue añadiendo países (a mediados de 2025 confirmó cobertura en Kuwait y Georgia), así que pueden aparecer nuevos. Partes de Alemania y Austria aún muestran imágenes antiguas y borrosas de 2008–2010, aunque desde 2023 Google ha vuelto a recorrer partes de Alemania.
+依据 geohints.com 的官方覆盖名单。Google 一直在增加国家（2025 年年中确认了科威特和格鲁吉亚的覆盖），所以可能出现新国家。德国和奥地利部分地区仍是 2008–2010 年的老旧模糊影像，不过 Google 自 2023 年起重新拍摄了德国部分地区。
+По списку официального покрытия на geohints.com. Google добавляет страны – в середине 2025 года подтвердил съёмку в Кувейте и Грузии, – так что могут появиться новые. В части Германии и Австрии ещё старые размытые кадры 2008–2010, хотя с 2023 года Google переснял часть Германии.
+
+Points depend on distance, so a good pin matters as much as the right country.
+Punten hangen af van de afstand, dus een goede pin telt net zo zwaar als het juiste land.
+Puan mesafeye bağlıdır; iyi bir iğne, doğru ülke kadar önemlidir.
+Punkte hängen von der Entfernung ab, ein guter Pin zählt so viel wie das richtige Land.
+Los puntos dependen de la distancia: un buen marcador importa tanto como acertar el país.
+得分取决于距离，所以图钉放得好和猜对国家一样重要。
+Очки зависят от расстояния, так что точная метка не менее важна, чем верная страна.
+
+<1>Unsure between two regions?</1> Pin between them, towards the more likely one.
+<1>Twijfel je tussen twee regio's?</1> Zet de pin ertussen, iets richting de waarschijnlijkste.
+<1>İki bölge arasında mı kaldın?</1> İğneyi ikisinin arasına, daha olası olana yakın koy.
+<1>Zwischen zwei Regionen unsicher?</1> Setz den Pin dazwischen, näher an der wahrscheinlicheren.
+<1>¿Dudas entre dos regiones?</1> Marca entre ambas, hacia la más probable.
+<1>两个地区拿不准？</1>把图钉放在两者之间，偏向可能性大的一边。
+<1>Сомневаешься между двумя регионами?</1> Ставь метку между ними, ближе к вероятному.
+
+<1>Big countries</1> (USA, Russia, Brazil, Canada, Australia): think about climate and landscape to pick a region before guessing the middle.
+<1>Grote landen</1> (VS, Rusland, Brazilië, Canada, Australië): denk aan klimaat en landschap om een regio te kiezen voor je in het midden gokt.
+<1>Büyük ülkeler</1> (ABD, Rusya, Brezilya, Kanada, Avustralya): ortaya tahmin atmadan önce iklim ve manzaraya bakıp bölge seç.
+<1>Große Länder</1> (USA, Russland, Brasilien, Kanada, Australien): Wähle nach Klima und Landschaft eine Region, bevor du in die Mitte tippst.
+<1>Países grandes</1> (EE. UU., Rusia, Brasil, Canadá, Australia): usa el clima y el paisaje para elegir región antes de apostar al centro.
+<1>大国</1>（美国、俄罗斯、巴西、加拿大、澳大利亚）：先根据气候和风景选地区，再考虑放中间。
+<1>Большие страны</1> (США, Россия, Бразилия, Канада, Австралия): по климату и пейзажу выбери регион, прежде чем тыкать в центр.
+
+<1>Where do people live?</1> Coverage follows roads and towns. In Australia, Canada and Russia most people live in a narrow band, so pin there.
+<1>Waar wonen mensen?</1> De dekking volgt wegen en plaatsen. In Australië, Canada en Rusland woont bijna iedereen in een smalle band, dus pin daar.
+<1>İnsanlar nerede yaşıyor?</1> Kapsama yolları ve yerleşimleri izler. Avustralya, Kanada ve Rusya'da nüfusun çoğu dar bir şeritte yaşar; iğneyi oraya koy.
+<1>Wo leben die Menschen?</1> Die Abdeckung folgt Straßen und Orten. In Australien, Kanada und Russland leben die meisten in einem schmalen Streifen – dort pinnen.
+<1>¿Dónde vive la gente?</1> La cobertura sigue carreteras y pueblos. En Australia, Canadá y Rusia la mayoría vive en una franja estrecha: marca ahí.
+<1>人们住在哪里？</1>街景沿着道路和城镇分布。澳大利亚、加拿大和俄罗斯大多数人住在狭窄地带，就放那里。
+<1>Где живут люди?</1> Съёмка идёт по дорогам и городам. В Австралии, Канаде и России большинство живёт в узкой полосе – ставь туда.
+
+<1>Read signs pointing to towns</1> with distances, then find those towns on the map.
+<1>Lees borden die naar plaatsen wijzen</1> met afstanden, en zoek die plaatsen op de kaart.
+Mesafeli <1>yön tabelalarını oku</1>, sonra o yerleri haritada bul.
+<1>Lies Wegweiser</1> mit Entfernungen und suche diese Orte auf der Karte.
+<1>Lee las señales que apuntan a pueblos</1> con distancias y búscalos en el mapa.
+<1>看指向城镇的路牌</1>和距离，再在地图上找这些地方。
+<1>Читай указатели на населённые пункты</1> с расстояниями и найди их на карте.
+
+<1>Use the coastline:</1> if you see the sea, you can pin right on the coast of your chosen region.
+<1>Gebruik de kustlijn:</1> zie je de zee, dan kun je de pin precies op de kust van je gekozen regio zetten.
+<1>Kıyı çizgisini kullan:</1> deniz görünüyorsa iğneyi seçtiğin bölgenin tam kıyısına koyabilirsin.
+<1>Nutze die Küste:</1> Siehst du das Meer, pinne direkt an die Küste deiner Region.
+<1>Usa la costa:</1> si ves el mar, marca en la misma costa de la región elegida.
+<1>利用海岸线：</1>看得到海，就把图钉直接放在所选地区的海岸上。
+<1>Используй береговую линию:</1> если видно море, ставь метку прямо на побережье выбранного региона.
+
+9. A practice plan that works
+9. Een oefenplan dat werkt
+9. İşe yarayan bir çalışma planı
+9. Ein Übungsplan, der funktioniert
+9. Un plan de práctica que funciona
+9. 行之有效的练习计划
+9. План тренировок, который работает
+
+Fifteen focused minutes a day beats a three-hour binge once a week.
+Elke dag vijftien minuten gericht oefenen werkt beter dan één keer per week drie uur.
+Her gün on beş dakika odaklı çalışma, haftada bir üç saatlik maratondan iyidir.
+Täglich fünfzehn konzentrierte Minuten schlagen einmal pro Woche drei Stunden.
+Quince minutos concentrados al día rinden más que tres horas una vez por semana.
+每天专注 15 分钟，胜过每周突击 3 小时。
+Пятнадцать сосредоточенных минут в день лучше трёхчасового марафона раз в неделю.
+
+<1>Daily warm-up (5 min):</1> the drills below, or your GeoGuessr decks in TropCards.
+<1>Dagelijkse opwarming (5 min):</1> de oefeningen hieronder of je GeoGuessr-decks in TropCards.
+<1>Günlük ısınma (5 dk):</1> aşağıdaki alıştırmalar ya da TropCards'taki GeoGuessr destelerin.
+<1>Tägliches Aufwärmen (5 Min.):</1> die Übungen unten oder deine GeoGuessr-Stapel in TropCards.
+<1>Calentamiento diario (5 min):</1> los ejercicios de abajo o tus mazos de GeoGuessr en TropCards.
+<1>每日热身（5 分钟）：</1>下面的训练，或 TropCards 里的 GeoGuessr 卡组。
+<1>Ежедневная разминка (5 мин):</1> упражнения ниже или колоды GeoGuessr в TropCards.
+
+<1>One region per week.</1> For example: Week 1 Scandinavia, Week 2 Eastern Europe, Week 3 South America. Learn its scripts, plates, lines and landscapes, then play maps of just that region.
+<1>Eén regio per week.</1> Bijvoorbeeld: week 1 Scandinavië, week 2 Oost-Europa, week 3 Zuid-Amerika. Leer de schriften, platen, strepen en landschappen en speel dan alleen kaarten van die regio.
+<1>Haftada bir bölge.</1> Örneğin: 1. hafta İskandinavya, 2. hafta Doğu Avrupa, 3. hafta Güney Amerika. Yazılarını, plakalarını, çizgilerini ve manzaralarını öğren, sonra yalnızca o bölgenin haritalarını oyna.
+<1>Eine Region pro Woche.</1> Zum Beispiel: Woche 1 Skandinavien, Woche 2 Osteuropa, Woche 3 Südamerika. Lerne Schriften, Kennzeichen, Linien und Landschaften und spiele dann nur Karten dieser Region.
+<1>Una región por semana.</1> Por ejemplo: semana 1 Escandinavia, semana 2 Europa del Este, semana 3 Sudamérica. Aprende sus escrituras, matrículas, líneas y paisajes, y juega solo mapas de esa región.
+<1>每周一个地区。</1>比如：第 1 周北欧，第 2 周东欧，第 3 周南美。学会当地文字、车牌、标线和风景，然后只玩该地区的地图。
+<1>Один регион в неделю.</1> Например: 1-я неделя – Скандинавия, 2-я – Восточная Европа, 3-я – Южная Америка. Выучи письменности, номера, разметку и пейзажи и играй только карты этого региона.
+
+<1>Review your mistakes.</1> After a game, look at the rounds you got wrong: what clue did you miss? Write it in a TropCards card.
+<1>Bekijk je fouten.</1> Kijk na een spel naar de gemiste rondes: welke aanwijzing zag je over het hoofd? Zet die op een TropCards-kaart.
+<1>Hatalarını incele.</1> Oyundan sonra yanlış bildiğin turlara bak: hangi ipucunu kaçırdın? Bir TropCards kartına yaz.
+<1>Analysiere deine Fehler.</1> Sieh dir nach dem Spiel die verpatzten Runden an: Welchen Hinweis hast du übersehen? Schreib ihn auf eine TropCards-Karte.
+<1>Repasa tus errores.</1> Tras la partida, mira las rondas falladas: ¿qué pista se te escapó? Apúntala en una tarjeta de TropCards.
+<1>复盘错题。</1>赛后看看猜错的回合：漏掉了什么线索？写成一张 TropCards 卡片。
+<1>Разбирай ошибки.</1> После игры посмотри проваленные раунды: какую подсказку ты упустил? Запиши её на карточку TropCards.
+
+<1>Play country streaks</1> to sharpen country guessing without worrying about the exact pin.
+<1>Speel landenreeksen</1> om het raden van landen te scherpen zonder je druk te maken om de exacte pin.
+Tam iğneyi dert etmeden ülke tahminini keskinleştirmek için <1>ülke serisi oyna</1>.
+<1>Spiel Country Streaks</1>, um das Länderraten zu schärfen, ohne auf den exakten Pin zu achten.
+<1>Juega rachas de países</1> para afinar el acierto sin preocuparte del punto exacto.
+<1>玩“国家连胜”</1>，专练猜国家，不用纠结精确位置。
+<1>Играй серии по странам</1>, чтобы оттачивать угадывание, не заботясь о точной метке.
+
+<1>Then add a time limit</1> once you're accurate, to train fast recognition.
+<1>Voeg daarna een tijdslimiet toe</1> zodra je nauwkeurig bent, om snel herkennen te trainen.
+<1>Sonra süre sınırı ekle</1>; isabetli olunca hızlı tanımayı çalış.
+<1>Dann mit Zeitlimit,</1> sobald du treffsicher bist, um schnelles Erkennen zu trainieren.
+<1>Luego añade un límite de tiempo</1> cuando ya aciertes, para entrenar el reconocimiento rápido.
+<1>然后加上时间限制</1>，准确度上来后练快速识别。
+<1>Потом добавь лимит времени</1>, когда станешь точен, чтобы тренировать быстрое узнавание.
+
+Quick-fire practice. Your best streak is saved.
+Snelle oefenvragen. Je beste reeks wordt bewaard.
+Hızlı alıştırma. En iyi serin kaydedilir.
+Schnellfeuer-Übung. Deine beste Serie wird gespeichert.
+Práctica relámpago. Se guarda tu mejor racha.
+快速练习。最佳连胜会被保存。
+Быстрая тренировка. Лучшая серия сохраняется.
+
+Letters → country
+Letters → land
+Harfler → ülke
+Buchstaben → Land
+Letras → país
+字母 → 国家
+Буквы → страна
+
+Left or right?
+Links of rechts?
+Sol mu sağ mı?
+Links oder rechts?
+¿Izquierda o derecha?
+靠左还是靠右？
+Слева или справа?
+
+Phone code → country
+Landcode → land
+Telefon kodu → ülke
+Vorwahl → Land
+Prefijo → país
+区号 → 国家
+Код → страна
+
+Street word → country
+Straatwoord → land
+Sokak kelimesi → ülke
+Straßenwort → Land
+Palabra de calle → país
+街道用词 → 国家
+Слово «улица» → страна
+
+Plate → country
+Plaat → land
+Plaka → ülke
+Kennzeichen → Land
+Matrícula → país
+车牌 → 国家
+Номер → страна
+
+Clue → country
+Aanwijzing → land
+İpucu → ülke
+Hinweis → Land
+Pista → país
+线索 → 国家
+Признак → страна
+
+Look-alikes
+Dubbelgangers
+Benzer ülkeler
+Verwechslungsgefahr
+Parecidos
+相似国家
+Двойники
+
+Coverage or not?
+Dekking of niet?
+Kapsama var mı?
+Abdeckung oder nicht?
+¿Hay cobertura o no?
+有没有街景？
+Есть покрытие?
+
+🎲 Mixed
+🎲 Gemengd
+🎲 Karışık
+🎲 Gemischt
+🎲 Mezcla
+🎲 混合
+🎲 Вперемешку
+
+Add “letters & scripts” deck to TropCards
+Deck ‘letters en schriften’ aan TropCards toevoegen
+“Harfler ve yazılar” destesini TropCards'a ekle
+Stapel „Buchstaben & Schriften“ zu TropCards hinzufügen
+Añadir el mazo «letras y escrituras» a TropCards
+将“字母与文字”卡组添加到 TropCards
+Добавить колоду «буквы и письменности» в TropCards
+
+Add “phone codes & domains” deck
+Deck ‘landcodes en domeinen’ toevoegen
+“Telefon kodları ve alan adları” destesini ekle
+Stapel „Vorwahlen & Domains“ hinzufügen
+Añadir el mazo «prefijos y dominios»
+添加“区号与域名”卡组
+Добавить колоду «коды и домены»
+
+Add “drive on the left” deck
+Deck ‘links rijden’ toevoegen
+“Soldan trafik” destesini ekle
+Stapel „Linksverkehr“ hinzufügen
+Añadir el mazo «por la izquierda»
+添加“靠左行驶”卡组
+Добавить колоду «левостороннее движение»
+
 Italy
 Italië
 İtalya
@@ -1776,6 +4816,454 @@ Madagascar
 马达加斯加
 Мадагаскар
 
+streak {n} · best {n1}
+reeks {n} · beste {n1}
+seri {n} · en iyi {n1}
+Serie {n} · Rekord {n1}
+racha {n} · récord {n1}
+连胜 {n} · 最佳 {n1}
+серия {n} · рекорд {n1}
+
+<1>Europe</1> Albania, Andorra, Austria, Belgium, Bulgaria, Croatia, Czech Republic, Denmark, Estonia, Faroe Islands, Finland, France, Germany, Gibraltar, Greece, Hungary, Iceland, Ireland, Isle of Man, Italy, Jersey, Latvia, Lithuania, Luxembourg, Malta, Monaco, Montenegro, Netherlands, North Macedonia, Norway, Poland, Portugal, Romania, Russia, San Marino, Serbia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, Ukraine, United Kingdom
+<1>Europa</1> Albanië, Andorra, Oostenrijk, België, Bulgarije, Kroatië, Tsjechië, Denemarken, Estland, Faeröer, Finland, Frankrijk, Duitsland, Gibraltar, Griekenland, Hongarije, IJsland, Ierland, Isle of Man, Italië, Jersey, Letland, Litouwen, Luxemburg, Malta, Monaco, Montenegro, Nederland, Noord-Macedonië, Noorwegen, Polen, Portugal, Roemenië, Rusland, San Marino, Servië, Slowakije, Slovenië, Spanje, Zweden, Zwitserland, Turkije, Oekraïne, Verenigd Koninkrijk
+<1>Avrupa</1> Arnavutluk, Andorra, Avusturya, Belçika, Bulgaristan, Hırvatistan, Çekya, Danimarka, Estonya, Faroe Adaları, Finlandiya, Fransa, Almanya, Cebelitarık, Yunanistan, Macaristan, İzlanda, İrlanda, Man Adası, İtalya, Jersey, Letonya, Litvanya, Lüksemburg, Malta, Monako, Karadağ, Hollanda, Kuzey Makedonya, Norveç, Polonya, Portekiz, Romanya, Rusya, San Marino, Sırbistan, Slovakya, Slovenya, İspanya, İsveç, İsviçre, Türkiye, Ukrayna, Birleşik Krallık
+<1>Europa</1> Albanien, Andorra, Österreich, Belgien, Bulgarien, Kroatien, Tschechien, Dänemark, Estland, Färöer, Finnland, Frankreich, Deutschland, Gibraltar, Griechenland, Ungarn, Island, Irland, Isle of Man, Italien, Jersey, Lettland, Litauen, Luxemburg, Malta, Monaco, Montenegro, Niederlande, Nordmazedonien, Norwegen, Polen, Portugal, Rumänien, Russland, San Marino, Serbien, Slowakei, Slowenien, Spanien, Schweden, Schweiz, Türkei, Ukraine, Vereinigtes Königreich
+<1>Europa</1> Albania, Andorra, Austria, Bélgica, Bulgaria, Croacia, Chequia, Dinamarca, Estonia, Islas Feroe, Finlandia, Francia, Alemania, Gibraltar, Grecia, Hungría, Islandia, Irlanda, Isla de Man, Italia, Jersey, Letonia, Lituania, Luxemburgo, Malta, Mónaco, Montenegro, Países Bajos, Macedonia del Norte, Noruega, Polonia, Portugal, Rumanía, Rusia, San Marino, Serbia, Eslovaquia, Eslovenia, España, Suecia, Suiza, Turquía, Ucrania, Reino Unido
+<1>欧洲</1> 阿尔巴尼亚、安道尔、奥地利、比利时、保加利亚、克罗地亚、捷克、丹麦、爱沙尼亚、法罗群岛、芬兰、法国、德国、直布罗陀、希腊、匈牙利、冰岛、爱尔兰、马恩岛、意大利、泽西岛、拉脱维亚、立陶宛、卢森堡、马耳他、摩纳哥、黑山、荷兰、北马其顿、挪威、波兰、葡萄牙、罗马尼亚、俄罗斯、圣马力诺、塞尔维亚、斯洛伐克、斯洛文尼亚、西班牙、瑞典、瑞士、土耳其、乌克兰、英国
+<1>Европа</1> Албания, Андорра, Австрия, Бельгия, Болгария, Хорватия, Чехия, Дания, Эстония, Фарерские о-ва, Финляндия, Франция, Германия, Гибралтар, Греция, Венгрия, Исландия, Ирландия, о-в Мэн, Италия, Джерси, Латвия, Литва, Люксембург, Мальта, Монако, Черногория, Нидерланды, Северная Македония, Норвегия, Польша, Португалия, Румыния, Россия, Сан-Марино, Сербия, Словакия, Словения, Испания, Швеция, Швейцария, Турция, Украина, Великобритания
+
+<1>Asia</1> Bangladesh, Bhutan, Cambodia, Christmas Island, Hong Kong, India, Indonesia, Israel, Japan, Jordan, Kyrgyzstan, Laos, Macau, Malaysia, Mongolia, Philippines, Qatar, Singapore, South Korea, Sri Lanka, Taiwan, Thailand, United Arab Emirates, Vietnam
+<1>Azië</1> Bangladesh, Bhutan, Cambodja, Christmaseiland, Hongkong SAR van China, India, Indonesië, Israël, Japan, Jordanië, Kirgizië, Laos, Macau SAR van China, Maleisië, Mongolië, Filipijnen, Qatar, Singapore, Zuid-Korea, Sri Lanka, Taiwan, Thailand, Verenigde Arabische Emiraten, Vietnam
+<1>Asya</1> Bangladeş, Butan, Kamboçya, Christmas Adası, Çin Hong Kong ÖİB, Hindistan, Endonezya, İsrail, Japonya, Ürdün, Kırgızistan, Laos, Çin Makao ÖİB, Malezya, Moğolistan, Filipinler, Katar, Singapur, Güney Kore, Sri Lanka, Tayvan, Tayland, Birleşik Arap Emirlikleri, Vietnam
+<1>Asien</1> Bangladesch, Bhutan, Kambodscha, Weihnachtsinsel, Sonderverwaltungsregion Hongkong, Indien, Indonesien, Israel, Japan, Jordanien, Kirgisistan, Laos, Sonderverwaltungsregion Macau, Malaysia, Mongolei, Philippinen, Katar, Singapur, Südkorea, Sri Lanka, Taiwan, Thailand, Vereinigte Arabische Emirate, Vietnam
+<1>Asia</1> Bangladés, Bután, Camboya, Isla de Navidad, RAE de Hong Kong (China), India, Indonesia, Israel, Japón, Jordania, Kirguistán, Laos, RAE de Macao (China), Malasia, Mongolia, Filipinas, Catar, Singapur, Corea del Sur, Sri Lanka, Taiwán, Tailandia, Emiratos Árabes Unidos, Vietnam
+<1>亚洲</1> 孟加拉国、不丹、柬埔寨、圣诞岛、中国香港特别行政区、印度、印度尼西亚、以色列、日本、约旦、吉尔吉斯斯坦、老挝、中国澳门特别行政区、马来西亚、蒙古、菲律宾、卡塔尔、新加坡、韩国、斯里兰卡、台湾、泰国、阿拉伯联合酋长国、越南
+<1>Азия</1> Бангладеш, Бутан, Камбоджа, о-в Рождества, Гонконг (САР), Индия, Индонезия, Израиль, Япония, Иордания, Киргизия, Лаос, Макао (САР), Малайзия, Монголия, Филиппины, Катар, Сингапур, Республика Корея, Шри-Ланка, Тайвань, Таиланд, ОАЭ, Вьетнам
+
+<1>Africa</1> Botswana, Eswatini, Ghana, Kenya, Lesotho, Madagascar, Nigeria, Rwanda, Senegal, South Africa, Tunisia, Uganda
+<1>Afrika</1> Botswana, Eswatini, Ghana, Kenia, Lesotho, Madagaskar, Nigeria, Rwanda, Senegal, Zuid-Afrika, Tunesië, Oeganda
+<1>Afrika</1> Botsvana, Esvatini, Gana, Kenya, Lesotho, Madagaskar, Nijerya, Ruanda, Senegal, Güney Afrika, Tunus, Uganda
+<1>Afrika</1> Botsuana, Eswatini, Ghana, Kenia, Lesotho, Madagaskar, Nigeria, Ruanda, Senegal, Südafrika, Tunesien, Uganda
+<1>África</1> Botsuana, Esuatini, Ghana, Kenia, Lesoto, Madagascar, Nigeria, Ruanda, Senegal, Sudáfrica, Túnez, Uganda
+<1>非洲</1> 博茨瓦纳、斯威士兰、加纳、肯尼亚、莱索托、马达加斯加、尼日利亚、卢旺达、塞内加尔、南非、突尼斯、乌干达
+<1>Африка</1> Ботсвана, Эсватини, Гана, Кения, Лесото, Мадагаскар, Нигерия, Руанда, Сенегал, Южно-Африканская Республика, Тунис, Уганда
+
+<1>Americas</1> Argentina, Bolivia, Brazil, Canada, Chile, Colombia, Curaçao, Dominican Republic, Ecuador, Greenland, Guatemala, Mexico, Peru, Puerto Rico, United States, US Virgin Islands, Uruguay
+<1>Amerika</1> Argentinië, Bolivia, Brazilië, Canada, Chili, Colombia, Curaçao, Dominicaanse Republiek, Ecuador, Groenland, Guatemala, Mexico, Peru, Puerto Rico, Verenigde Staten, Amerikaanse Maagdeneilanden, Uruguay
+<1>Amerika</1> Arjantin, Bolivya, Brezilya, Kanada, Şili, Kolombiya, Curaçao, Dominik Cumhuriyeti, Ekvador, Grönland, Guatemala, Meksika, Peru, Porto Riko, Amerika Birleşik Devletleri, ABD Virjin Adaları, Uruguay
+<1>Amerika</1> Argentinien, Bolivien, Brasilien, Kanada, Chile, Kolumbien, Curaçao, Dominikanische Republik, Ecuador, Grönland, Guatemala, Mexiko, Peru, Puerto Rico, Vereinigte Staaten, Amerikanische Jungferninseln, Uruguay
+<1>América</1> Argentina, Bolivia, Brasil, Canadá, Chile, Colombia, Curazao, República Dominicana, Ecuador, Groenlandia, Guatemala, México, Perú, Puerto Rico, Estados Unidos, Islas Vírgenes de EE. UU., Uruguay
+<1>美洲</1> 阿根廷、玻利维亚、巴西、加拿大、智利、哥伦比亚、库拉索、多米尼加共和国、厄瓜多尔、格陵兰、危地马拉、墨西哥、秘鲁、波多黎各、美国、美属维尔京群岛、乌拉圭
+<1>Америка</1> Аргентина, Боливия, Бразилия, Канада, Чили, Колумбия, Кюрасао, Доминиканская Республика, Эквадор, Гренландия, Гватемала, Мексика, Перу, Пуэрто-Рико, Соединенные Штаты, Виргинские о-ва (США), Уругвай
+
+<1>Oceania</1> American Samoa, Australia, Guam, New Zealand, Northern Mariana Islands
+<1>Oceanië</1> Amerikaans-Samoa, Australië, Guam, Nieuw-Zeeland, Noordelijke Marianen
+<1>Okyanusya</1> Amerikan Samoası, Avustralya, Guam, Yeni Zelanda, Kuzey Mariana Adaları
+<1>Ozeanien</1> Amerikanisch-Samoa, Australien, Guam, Neuseeland, Nördliche Marianen
+<1>Oceanía</1> Samoa Americana, Australia, Guam, Nueva Zelanda, Islas Marianas del Norte
+<1>大洋洲</1> 美属萨摩亚、澳大利亚、关岛、新西兰、北马里亚纳群岛
+<1>Океания</1> Американское Самоа, Австралия, Гуам, Новая Зеландия, Северные Марианские о-ва
+
+<1>No coverage</1> China, Egypt, Saudi Arabia, Iran, Pakistan, Afghanistan, Algeria, Morocco, Ethiopia, Venezuela, Paraguay, Belarus, North Korea, Democratic Republic of the Congo, Angola, Sudan <2>(at most a few tourist spots)</2>
+<1>Geen dekking</1> China, Egypte, Saoedi-Arabië, Iran, Pakistan, Afghanistan, Algerije, Marokko, Ethiopië, Venezuela, Paraguay, Belarus, Noord-Korea, Congo-Kinshasa, Angola, Soedan <2>(hooguit een paar toeristische plekken)</2>
+<1>Kapsama yok</1> Çin, Mısır, Suudi Arabistan, İran, Pakistan, Afganistan, Cezayir, Fas, Etiyopya, Venezuela, Paraguay, Belarus, Kuzey Kore, Kongo - Kinşasa, Angola, Sudan <2>(en fazla birkaç turistik nokta)</2>
+<1>Keine Abdeckung</1> China, Ägypten, Saudi-Arabien, Iran, Pakistan, Afghanistan, Algerien, Marokko, Äthiopien, Venezuela, Paraguay, Belarus, Nordkorea, Kongo-Kinshasa, Angola, Sudan <2>(höchstens ein paar Touristenorte)</2>
+<1>Sin cobertura</1> China, Egipto, Arabia Saudí, Irán, Pakistán, Afganistán, Argelia, Marruecos, Etiopía, Venezuela, Paraguay, Bielorrusia, Corea del Norte, República Democrática del Congo, Angola, Sudán <2>(como mucho algunos sitios turísticos)</2>
+<1>无街景</1> 中国、埃及、沙特阿拉伯、伊朗、巴基斯坦、阿富汗、阿尔及利亚、摩洛哥、埃塞俄比亚、委内瑞拉、巴拉圭、白俄罗斯、朝鲜、刚果（金）、安哥拉、苏丹 <2>（最多几个景点）</2>
+<1>Нет покрытия</1> Китай, Египет, Саудовская Аравия, Иран, Пакистан, Афганистан, Алжир, Марокко, Эфиопия, Венесуэла, Парагвай, Беларусь, КНДР, Конго - Киншаса, Ангола, Судан <2>(разве что пара туристических мест)</2>
+
+Andorra
+Andorra
+Andorra
+Andorra
+Andorra
+安道尔
+Андорра
+
+Afghanistan
+Afghanistan
+Afganistan
+Afghanistan
+Afganistán
+阿富汗
+Афганистан
+
+Albania
+Albanië
+Arnavutluk
+Albanien
+Albania
+阿尔巴尼亚
+Албания
+
+Curaçao
+Curaçao
+Curaçao
+Curaçao
+Curazao
+库拉索
+Кюрасао
+
+Angola
+Angola
+Angola
+Angola
+Angola
+安哥拉
+Ангола
+
+American Samoa
+Amerikaans-Samoa
+Amerikan Samoası
+Amerikanisch-Samoa
+Samoa Americana
+美属萨摩亚
+Американское Самоа
+
+Belarus
+Belarus
+Belarus
+Belarus
+Bielorrusia
+白俄罗斯
+Беларусь
+
+China
+China
+Çin
+China
+China
+中国
+Китай
+
+Christmas Island
+Christmaseiland
+Christmas Adası
+Weihnachtsinsel
+Isla de Navidad
+圣诞岛
+о-в Рождества
+
+Cyprus
+Cyprus
+Kıbrıs
+Zypern
+Chipre
+塞浦路斯
+Кипр
+
+Dominican Republic
+Dominicaanse Republiek
+Dominik Cumhuriyeti
+Dominikanische Republik
+República Dominicana
+多米尼加共和国
+Доминиканская Республика
+
+Algeria
+Algerije
+Cezayir
+Algerien
+Argelia
+阿尔及利亚
+Алжир
+
+Egypt
+Egypte
+Mısır
+Ägypten
+Egipto
+埃及
+Египет
+
+Ethiopia
+Ethiopië
+Etiyopya
+Äthiopien
+Etiopía
+埃塞俄比亚
+Эфиопия
+
+Faroe Islands
+Faeröer
+Faroe Adaları
+Färöer
+Islas Feroe
+法罗群岛
+Фарерские о-ва
+
+Georgia
+Georgië
+Gürcistan
+Georgien
+Georgia
+格鲁吉亚
+Грузия
+
+Gibraltar
+Gibraltar
+Cebelitarık
+Gibraltar
+Gibraltar
+直布罗陀
+Гибралтар
+
+Greenland
+Groenland
+Grönland
+Grönland
+Groenlandia
+格陵兰
+Гренландия
+
+Guam
+Guam
+Guam
+Guam
+Guam
+关岛
+Гуам
+
+Croatia
+Kroatië
+Hırvatistan
+Kroatien
+Croacia
+克罗地亚
+Хорватия
+
+Isle of Man
+Isle of Man
+Man Adası
+Isle of Man
+Isla de Man
+马恩岛
+о-в Мэн
+
+Iran
+Iran
+İran
+Iran
+Irán
+伊朗
+Иран
+
+Jersey
+Jersey
+Jersey
+Jersey
+Jersey
+泽西岛
+Джерси
+
+North Korea
+Noord-Korea
+Kuzey Kore
+Nordkorea
+Corea del Norte
+朝鲜
+КНДР
+
+Kazakhstan
+Kazachstan
+Kazakistan
+Kasachstan
+Kazajistán
+哈萨克斯坦
+Казахстан
+
+Morocco
+Marokko
+Fas
+Marokko
+Marruecos
+摩洛哥
+Марокко
+
+Monaco
+Monaco
+Monako
+Monaco
+Mónaco
+摩纳哥
+Монако
+
+Montenegro
+Montenegro
+Karadağ
+Montenegro
+Montenegro
+黑山
+Черногория
+
+North Macedonia
+Noord-Macedonië
+Kuzey Makedonya
+Nordmazedonien
+Macedonia del Norte
+北马其顿
+Северная Македония
+
+Northern Mariana Islands
+Noordelijke Marianen
+Kuzey Mariana Adaları
+Nördliche Marianen
+Islas Marianas del Norte
+北马里亚纳群岛
+Северные Марианские о-ва
+
+Malta
+Malta
+Malta
+Malta
+Malta
+马耳他
+Мальта
+
+Mozambique
+Mozambique
+Mozambik
+Mosambik
+Mozambique
+莫桑比克
+Мозамбик
+
+Namibia
+Namibië
+Namibya
+Namibia
+Namibia
+纳米比亚
+Намибия
+
+Nepal
+Nepal
+Nepal
+Nepal
+Nepal
+尼泊尔
+Непал
+
+Pakistan
+Pakistan
+Pakistan
+Pakistan
+Pakistán
+巴基斯坦
+Пакистан
+
+Puerto Rico
+Puerto Rico
+Porto Riko
+Puerto Rico
+Puerto Rico
+波多黎各
+Пуэрто-Рико
+
+Paraguay
+Paraguay
+Paraguay
+Paraguay
+Paraguay
+巴拉圭
+Парагвай
+
+Qatar
+Qatar
+Katar
+Katar
+Catar
+卡塔尔
+Катар
+
+Zimbabwe
+Zimbabwe
+Zimbabve
+Simbabwe
+Zimbabue
+津巴布韦
+Зимбабве
+
+Saudi Arabia
+Saoedi-Arabië
+Suudi Arabistan
+Saudi-Arabien
+Arabia Saudí
+沙特阿拉伯
+Саудовская Аравия
+
+Sudan
+Soedan
+Sudan
+Sudan
+Sudán
+苏丹
+Судан
+
+Slovenia
+Slovenië
+Slovenya
+Slowenien
+Eslovenia
+斯洛文尼亚
+Словения
+
+Slovakia
+Slowakije
+Slovakya
+Slowakei
+Eslovaquia
+斯洛伐克
+Словакия
+
+San Marino
+San Marino
+San Marino
+San Marino
+San Marino
+圣马力诺
+Сан-Марино
+
+Tanzania
+Tanzania
+Tanzanya
+Tansania
+Tanzania
+坦桑尼亚
+Танзания
+
+Venezuela
+Venezuela
+Venezuela
+Venezuela
+Venezuela
+委内瑞拉
+Венесуэла
+
+Samoa
+Samoa
+Samoa
+Samoa
+Samoa
+萨摩亚
+Самоа
+
+Zambia
+Zambia
+Zambiya
+Sambia
+Zambia
+赞比亚
+Замбия
+
+US Virgin Islands
+Amerikaanse Maagdeneilanden
+ABD Virjin Adaları
+Amerikanische Jungferninseln
+Islas Vírgenes de EE. UU.
+美属维尔京群岛
+Виргинские о-ва (США)
+
 Black to play – find the best move
 Zwart aan zet – vind de beste zet
 Siyah oynar – en iyi hamleyi bul
@@ -2367,3 +5855,339 @@ Schach-Guide · TropMeta
 Guía de ajedrez · TropMeta
 国际象棋指南 · TropMeta
 Гид по шахматам · TropMeta
+
+Yellow, front and back, long EU plate
+Geel, voor en achter, lange EU-plaat
+Sarı, önde ve arkada, uzun AB plakası
+Gelb, vorn und hinten, langes EU-Schild
+Amarilla delante y detrás, matrícula larga de la UE
+前后黄色，欧盟长牌
+Жёлтые спереди и сзади, длинный европейский
+
+Yellow, front and back, short American-size plate
+Geel, voor en achter, korte plaat van Amerikaans formaat
+Sarı, önde ve arkada, kısa Amerikan boyu plaka
+Gelb, vorn und hinten, kurzes US-Format
+Amarilla delante y detrás, corta de tamaño americano
+前后黄色，美式短牌
+Жёлтые спереди и сзади, короткий американский формат
+
+White front, yellow rear, drives left in Europe
+Wit voor, geel achter, links rijden in Europa
+Önde beyaz, arkada sarı, Avrupa'da soldan trafik
+Vorn weiß, hinten gelb, Linksverkehr in Europa
+Blanca delante, amarilla detrás, por la izquierda en Europa
+前白后黄，欧洲靠左行驶
+Белый спереди, жёлтый сзади, левостороннее в Европе
+
+Red letters on a white plate
+Rode letters op een witte plaat
+Beyaz plakada kırmızı harfler
+Rote Schrift auf weißem Schild
+Letras rojas en matrícula blanca
+白牌红字
+Красные буквы на белом номере
+
+White plate with a thin red border
+Witte plaat met dunne rode rand
+İnce kırmızı çerçeveli beyaz plaka
+Weißes Schild mit dünnem rotem Rand
+Matrícula blanca con borde rojo fino
+细红框白色车牌
+Белый номер с тонкой красной рамкой
+
+Yellow strip on the right of an EU plate
+Gele strook rechts op een EU-plaat
+AB plakasının sağında sarı şerit
+Gelber Streifen rechts am EU-Schild
+Franja amarilla a la derecha de una matrícula UE
+欧盟车牌右侧黄条
+Жёлтая полоса справа на номере ЕС
+
+Blue strips on both ends of the plate
+Blauwe stroken aan beide kanten van de plaat
+Plakanın iki ucunda mavi şerit
+Blaue Streifen an beiden Enden
+Franjas azules a ambos lados de la matrícula
+车牌两端蓝条
+Синие полосы по обоим краям номера
+
+Red-white-red bands on the plate
+Rood-wit-rode banden op de plaat
+Plakada kırmızı-beyaz-kırmızı bantlar
+Rot-weiß-rote Bänder am Schild
+Bandas rojo-blanco-rojo en la matrícula
+车牌上的红白红条纹
+Красно-бело-красные полосы на номере
+
+Black plate, Portuguese street names
+Zwarte plaat, Portugese straatnamen
+Siyah plaka, Portekizce sokak adları
+Schwarzes Schild, portugiesische Straßennamen
+Matrícula negra, calles en portugués
+黑牌、葡萄牙语街名
+Чёрный номер, португальские названия улиц
+
+Black plate, “Jalan”, lots of English
+Zwarte plaat, ‘Jalan’, veel Engels
+Siyah plaka, “Jalan”, bol İngilizce
+Schwarzes Schild, „Jalan“, viel Englisch
+Matrícula negra, «Jalan», mucho inglés
+黑牌、“Jalan”、大量英语
+Чёрный номер, «Jalan», много английского
+
+White plate with a blue “PERÚ” band
+Witte plaat met blauwe ‘PERÚ’-band
+Mavi “PERÚ” bantlı beyaz plaka
+Weißes Schild mit blauem „PERÚ“-Band
+Matrícula blanca con banda azul «PERÚ»
+带蓝色“PERÚ”条的白牌
+Белый номер с синей полосой «PERÚ»
+
+White front, yellow rear, red soil in East Africa
+Wit voor, geel achter, rode aarde in Oost-Afrika
+Önde beyaz, arkada sarı, Doğu Afrika'da kırmızı toprak
+Vorn weiß, hinten gelb, rote Erde in Ostafrika
+Blanca delante, amarilla detrás, tierra roja en África Oriental
+前白后黄、东非红土
+Белый спереди, жёлтый сзади, красная земля в Восточной Африке
+
+Yellow plates with Hebrew signs
+Gele platen met Hebreeuwse borden
+İbranice tabelalı sarı plakalar
+Gelbe Schilder und hebräische Beschriftung
+Matrículas amarillas y carteles en hebreo
+黄牌、希伯来文路牌
+Жёлтые номера и вывески на иврите
+
+Blue band on top (Mercosur), Portuguese signs
+Blauwe band bovenaan (Mercosur), Portugese borden
+Üstte mavi bant (Mercosur), Portekizce tabelalar
+Blaues Band oben (Mercosur), portugiesische Schilder
+Banda azul arriba (Mercosur), carteles en portugués
+顶部蓝条（南共市）、葡语路牌
+Синяя полоса сверху (Меркосур), вывески на португальском
+
+Tiny yellow plate on a tiny car
+Piepklein geel plaatje op een piepkleine auto
+Minik arabada minik sarı plaka
+Winziges gelbes Schild an winzigem Auto
+Matrícula amarilla diminuta en un coche diminuto
+小车上的小黄牌
+Крошечный жёлтый номер на крошечной машине
+
+Drives on the right, jeepneys, churches
+Rechts rijden, jeepneys, kerken
+Sağdan trafik, jeepney'ler, kiliseler
+Rechtsverkehr, Jeepneys, Kirchen
+Por la derecha, jeepneys, iglesias
+靠右行驶、吉普尼、教堂
+Правостороннее, джипни, церкви
+
+Drives on the left, “Jalan / Gang”, mosques
+Links rijden, ‘Jalan / Gang’, moskeeën
+Soldan trafik, “Jalan / Gang”, camiler
+Linksverkehr, „Jalan / Gang“, Moscheen
+Por la izquierda, «Jalan / Gang», mezquitas
+靠左行驶、“Jalan / Gang”、清真寺
+Левостороннее, «Jalan / Gang», мечети
+
+Black plates, Portuguese street names
+Zwarte platen, Portugese straatnamen
+Siyah plakalar, Portekizce sokak adları
+Schwarze Schilder, portugiesische Straßennamen
+Matrículas negras, calles en portugués
+黑牌、葡萄牙语街名
+Чёрные номера, португальские названия улиц
+
+White front/yellow rear plates, English and Chinese
+Wit voor/geel achter, Engels en Chinees
+Önde beyaz/arkada sarı plaka, İngilizce ve Çince
+Vorn weiß/hinten gelb, Englisch und Chinesisch
+Blanca delante/amarilla detrás, inglés y chino
+前白后黄车牌、中英文
+Белый спереди/жёлтый сзади, английский и китайский
+
+Yellow centre lines, “vei”, fjords
+Gele middenstrepen, ‘vei’, fjorden
+Sarı orta çizgiler, “vei”, fiyortlar
+Gelbe Mittellinien, „vei“, Fjorde
+Líneas centrales amarillas, «vei», fiordos
+黄色中线、“vei”、峡湾
+Жёлтая осевая, «vei», фьорды
+
+White centre lines, red houses, “vägen”
+Witte middenstrepen, rode huizen, ‘vägen’
+Beyaz orta çizgiler, kırmızı evler, “vägen”
+Weiße Mittellinien, rote Häuser, „vägen“
+Líneas centrales blancas, casas rojas, «vägen»
+白色中线、红房子、“vägen”
+Белая осевая, красные дома, «vägen»
+
+Cyrillic with і, ї and є
+Cyrillisch met і, ї en є
+і, ї ve є'li Kiril
+Kyrillisch mit і, ї und є
+Cirílico con і, ї y є
+带 і、ї、є 的西里尔字母
+Кириллица с і, ї и є
+
+Drives right, steep green hills in East Africa
+Rechts rijden, steile groene heuvels in Oost-Afrika
+Sağdan trafik, Doğu Afrika'da dik yeşil tepeler
+Rechtsverkehr, steile grüne Hügel in Ostafrika
+Por la derecha, colinas verdes empinadas en África Oriental
+靠右行驶、东非陡峭青山
+Правостороннее, крутые зелёные холмы в Восточной Африке
+
+Yellow plates, Dutch signs
+Gele platen, Nederlandse borden
+Sarı plakalar, Felemenkçe tabelalar
+Gelbe Schilder, niederländische Beschriftung
+Matrículas amarillas, carteles en neerlandés
+黄牌、荷兰语路牌
+Жёлтые номера, вывески на нидерландском
+
+Red letters on white plates, concrete roads
+Rode letters op witte platen, betonwegen
+Beyaz plakada kırmızı harf, beton yollar
+Rote Schrift auf weißen Schildern, Betonstraßen
+Letras rojas en matrículas blancas, carreteras de hormigón
+白牌红字、水泥路
+Красные буквы на белых номерах, бетонные дороги
+
+Yellow plates, steep Andes
+Gele platen, steile Andes
+Sarı plakalar, dik And Dağları
+Gelbe Schilder, steile Anden
+Matrículas amarillas, Andes empinados
+黄牌、陡峭的安第斯山
+Жёлтые номера, крутые Анды
+
+Official Street View in {x}?
+Officiële Street View in {x}?
+{x} için resmi Street View var mı?
+Offizielles Street View in {x}?
+¿Street View oficial en {x}?
+{x}有官方街景吗？
+Есть ли официальный Street View: {x}?
+
+✅ Yes
+✅ Ja
+✅ Evet
+✅ Ja
+✅ Sí
+✅ 有
+✅ Да
+
+❌ No
+❌ Nee
+❌ Hayır
+❌ Nein
+❌ No
+❌ 没有
+❌ Нет
+
+“{x}” on a street sign
+‘{x}’ op een straatnaambord
+Sokak tabelasında “{x}”
+„{x}“ auf einem Straßenschild
+«{x}» en una placa de calle
+街牌上写着“{x}”
+«{x}» на уличной табличке
+
+⬅ Left
+⬅ Links
+⬅ Sol
+⬅ Links
+⬅ Izquierda
+⬅ 靠左
+⬅ Слева
+
+Right ➡
+Rechts ➡
+Sağ ➡
+Rechts ➡
+Derecha ➡
+靠右 ➡
+Справа ➡
+
+streak {n}
+reeks {n}
+seri {n}
+Serie {n}
+racha {n}
+连胜 {n}
+серия {n}
+
+{n}% right of {n1}
+{n}% goed van {n1}
+{n1} soruda %{n} doğru
+{n} % richtig von {n1}
+{n}% de aciertos de {n1}
+{n1} 题中正确 {n}%
+{n}% верных из {n1}
+
+No country matches.
+Geen land gevonden.
+Eşleşen ülke yok.
+Kein Land passt.
+Ningún país coincide.
+没有匹配的国家。
+Страны не найдены.
+
+(at most a few tourist spots)
+(hooguit een paar toeristische plekken)
+(en fazla birkaç turistik nokta)
+(höchstens ein paar Touristenorte)
+(como mucho algunos sitios turísticos)
+（最多几个景点）
+(разве что пара туристических мест)
+
+GeoGuessr guide · TropMeta
+GeoGuessr-gids · TropMeta
+GeoGuessr rehberi · TropMeta
+GeoGuessr-Guide · TropMeta
+Guía de GeoGuessr · TropMeta
+GeoGuessr 指南 · TropMeta
+Гид по GeoGuessr · TropMeta
+
+TropMeta · GeoGuessr guide
+TropMeta · GeoGuessr-gids
+TropMeta · GeoGuessr rehberi
+TropMeta · GeoGuessr-Guide
+TropMeta · Guía de GeoGuessr
+TropMeta · GeoGuessr 指南
+TropMeta · гид по GeoGuessr
+
+From “somewhere in Europe” <1>to the right country.</1>
+Van ‘ergens in Europa’ <1>naar het juiste land.</1>
+“Avrupa'da bir yer”den <1>doğru ülkeye.</1>
+Von „irgendwo in Europa“ <1>zum richtigen Land.</1>
+De «algún lugar de Europa» <1>al país correcto.</1>
+从“欧洲某处” <1>到准确的国家。</1>
+От «где-то в Европе» <1>к нужной стране.</1>
+
+A practical GeoGuessr course: a routine for every round, how to read scripts and special letters, driving sides, road lines, plates, phone codes, the sun and landscapes, plus drills and flashcards. Tick off each lesson as you learn it.
+Een praktische GeoGuessr-cursus: een routine voor elke ronde, schriften en speciale letters lezen, links of rechts rijden, wegstrepen, kentekens, landcodes, zon en landschap, plus oefeningen en flashcards. Vink elke les af als je hem kent.
+Uygulamalı bir GeoGuessr kursu: her tur için bir rutin, yazıları ve özel harfleri okuma, trafik yönü, yol çizgileri, plakalar, telefon kodları, güneş ve manzaralar, artı alıştırmalar ve bilgi kartları. Öğrendikçe her dersi işaretle.
+Ein praktischer GeoGuessr-Kurs: eine Routine für jede Runde, Schriften und Sonderbuchstaben lesen, Fahrtrichtung, Fahrbahnlinien, Kennzeichen, Vorwahlen, Sonne und Landschaften, dazu Übungen und Lernkarten. Hake jede gelernte Lektion ab.
+Un curso práctico de GeoGuessr: una rutina para cada ronda, cómo leer escrituras y letras especiales, sentido de circulación, líneas, matrículas, prefijos, el sol y los paisajes, además de ejercicios y tarjetas. Marca cada lección cuando la aprendas.
+实用的 GeoGuessr 课程：每局固定流程、辨认文字和特殊字母、行驶方向、道路标线、车牌、电话区号、太阳与风景，还有训练和记忆卡。学完一课就打勾。
+Практический курс по GeoGuessr: порядок действий в раунде, письменности и особые буквы, сторона движения, разметка, номера, телефонные коды, солнце и пейзажи, плюс упражнения и карточки. Отмечай пройденные уроки.
+
+left
+links
+sol
+links
+izquierda
+左
+левостороннее
+
+right
+rechts
+sağ
+rechts
+derecha
+右
+правостороннее
