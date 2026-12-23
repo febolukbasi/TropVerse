@@ -30,7 +30,7 @@
     const mon = new Date(); mon.setHours(12); mon.setDate(mon.getDate() - ((mon.getDay() + 6) % 7));
     const boss = (s.boss || {})[key(mon)] || {}, n = done(today);
     const card = (href, icon, name, blurb, note) => `<a class="g-card" href="${href}"><span class="ic">${svg(ICONS[icon])}</span><span><b>${name}</b><span class="t">${blurb}</span></span><span class="sc">${note}</span></a>`;
-    $("daily").innerHTML = `<h2 class="g-h">Daily</h2><div class="g-grid">${card("daily/", "daily", "Daily challenges", run ? `${run} day${run === 1 ? "" : "s"} in a row` : "Three a day make a streak", n ? `${n} done` : "new") +
+    $("daily").innerHTML = `<h2 class="g-h">Daily</h2><div class="g-grid">${card("daily/", "daily", "Daily challenges", run ? `${run} day${run === 1 ? "" : "s"} in a row` : "Three a day make a streak", n ? `${n} done` : "") +
       card("daily/#boss", "boss", "Boss of the week", "Trivia, chess, map and reaction", boss.w ? "✓" : "") +
       card("sudoku/#daily", "tropsudoku", "Daily sudoku", "The same puzzle for everyone", (J("tropsudoku.v1").dailyLog || {})[today] ? "✓" : "") +
       card("trivia/#daily", "troptrivia", "Daily trivia", "Ten questions", J("troptrivia.v1").dailyDone === today ? "✓" : "")}</div>`;
