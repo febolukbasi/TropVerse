@@ -42,6 +42,8 @@
     .saved .tv-row { flex: none; flex-wrap: nowrap; gap: 6px; }
     @media (max-width: 560px) {
       .top .tv-btn--lg { width: 100%; }
+      #sets { display: flex; width: 100%; }
+      #sets > * { flex: auto; height: 38px; padding: 0 6px; white-space: nowrap; }
       .saved li { flex-wrap: wrap; }
       .saved .txt { flex-basis: 100%; }
     }
@@ -56,13 +58,19 @@
     <div class="tv-container">
       <div class="tv-tool-kicker"><span class="tv-tile" aria-hidden="true"><svg class="tv-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21.500h4"/><path d="M12 2.500a7 7 0 0 0-4 12.700c.700.500 1 1.200 1 2h6c0-.800.300-1.500 1-2a7 7 0 0 0-4-12.700z"/><path d="M10.500 7l4 2.800-4 2.800z" fill="currentColor" stroke="none"/></svg></span><span class="tv-eyebrow">TropCreator · Skills</span></div>
       <h1 class="tv-h1">Stuck for a video? <span class="tv-accent">Shuffle one up.</span></h1>
-      <p class="tv-lead">Six YouTube ideas at a time, each with a hook and a twist. Save the ones you like.</p>
+      <p class="tv-lead">Six video ideas at a time, each with a hook and a twist. Save the ones you like.</p>
     </div>
   </header>
 
   <main class="tv-container tv-tool-main">
     <div class="top">
       <button class="tv-btn tv-btn--primary tv-btn--lg" type="button" id="shuffle">🔀 Shuffle</button>
+      <div class="tv-segmented" id="sets" role="group" aria-label="Idea set">
+        <button type="button" data-set="videos" aria-pressed="true">Videos</button>
+        <button type="button" data-set="shorts" aria-pressed="false">Shorts · TikTok</button>
+        <button type="button" data-set="live" aria-pressed="false">Live</button>
+        <button type="button" data-set="series" aria-pressed="false">Series</button>
+      </div>
     </div>
     <ul class="ideas" id="ideas" aria-label="Video ideas"></ul>
     <noscript><p>TropCreator needs JavaScript.</p></noscript>

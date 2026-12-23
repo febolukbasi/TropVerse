@@ -22,7 +22,7 @@ front) and make your own collections with ＋.
 
 **Bold** = new.
 
-**TropCreator.** For YouTubers and streamers: video ideas (424 built in, six mixed ones per shuffle, `TropCreator/ideas.js`), a studio for titles, thumbnails, scripts and streams, a content calendar, money tools and a guide with sources. Platform rules in the guide and `money/app.js` were checked on 22 December 2026.
+**TropCreator.** For YouTubers and streamers: video ideas (800 built in across videos, Shorts and TikTok, live streams and series; six mixed ones per shuffle, `TropCreator/ideas.js`), a studio for titles, thumbnails, scripts and streams, a content calendar, money tools and a guide with sources. Platform rules in the guide and `money/app.js` were checked on 22 December 2026.
 
 **TropSecret.** Spy school: Morse, binary, NATO, Greek, braille, semaphore, Roman numerals and ciphers up to Enigma, with practice and agent ranks. `node dev/tropsecret/check.js` checks every code both ways and against published test messages. Secret messages (`messages.js`) lock notes with AES-256 in the browser or hide them inside pictures; the key is never in the link. Field survival (`survival.js`) is seven short lessons with their sources, checked 23 December 2026. Four detective cases (`cases.js`) use the codes as clues; the check script decodes every one.
 

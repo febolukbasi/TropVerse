@@ -1,4 +1,5 @@
 /* TropCreator: six video ideas at a time.
+   Four sets: normal videos (the default), Shorts and TikTok, live streams, series.
    localStorage: "tropcreator.v1" = saved ideas (synced with the account),
                  "tropcreator.deck" = what has been shown here (stays on this device). */
 (() => {
@@ -32,7 +33,9 @@
 
   /* ---- the deck: no idea repeats until all of them have been shown, and each shuffle mixes categories ---- */
   // Only the titles already shown are kept; this also drops the old settings an earlier version stored.
-  let deck = { seen: list((TV.load(DECK, {}) || {}).seen) };
+  const stored = TV.load(DECK, {}) || {};
+  const SETS = ["videos", "shorts", "live", "series"];
+  let deck = { seen: list(stored.seen), set: SETS.includes(stored.set) ? stored.set : "videos" };
   const keep = () => TV.save(DECK, deck);
   function rand(n) {
     const max = Math.floor(0x100000000 / n) * n, b = new Uint32Array(1);
@@ -58,11 +61,13 @@
   }
   function draw() {
     const seen = new Set(deck.seen), used = new Set();
-    const picked = take(BUILTIN.filter((x) => !seen.has(x.title)), N, used);
+    const pool = BUILTIN.filter((x) => x.set === deck.set);
+    const picked = take(pool.filter((x) => !seen.has(x.title)), N, used);
     if (picked.length < N) { // every idea has been shown: finish the round, then start a new one
       const now = new Set(picked.map((x) => x.title));
-      deck.seen = [];
-      picked.push(...take(BUILTIN.filter((x) => !now.has(x.title)), N - picked.length, used));
+      const mine = new Set(pool.map((x) => x.title)); // only this set starts again
+      deck.seen = deck.seen.filter((t) => !mine.has(t));
+      picked.push(...take(pool.filter((x) => !now.has(x.title)), N - picked.length, used));
     }
     deck.seen.push(...picked.map((x) => x.title));
     return picked;
@@ -97,7 +102,9 @@
       save.dataset.i = copy.dataset.i = i;
       copy.setAttribute("aria-label", "Copy: " + x.title);
       row.append(save, copy);
-      li.append(el("h2", "", x.title), el("p", "", x.hook), el("p", "twist", x.twist), row);
+      const text = [el("h2", "", x.title), el("p", "", x.hook), el("p", "twist", x.twist)];
+      text.forEach((e) => e.setAttribute("translate", "no")); // ideas stay in English
+      li.append(...text, row);
       return li;
     }));
     paintSaveButtons();
@@ -108,6 +115,7 @@
     $("saved").replaceChildren(...saved.slice().reverse().map((x) => {
       const li = el("li");
       const txt = el("div", "txt");
+      txt.setAttribute("translate", "no");
       txt.append(el("b", "", x.title), el("span", "", x.hook + " " + x.twist));
       const row = el("div", "tv-row");
       const plan = button("Plan", "plan"), copy = button("Copy", "copy", "tv-btn--ghost"), del = button("Delete", "delete", "tv-btn--danger");
@@ -148,7 +156,9 @@
   function addToPlan(x) {
     const items = list((TV.load("tropcreatorplan.v1", {}) || {}).items);
     if (items.some((i) => i && i.title === x.title)) return TV.toast("Already in your calendar");
-    items.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), title: x.title, platform: "YouTube", date: "", time: "", status: "Idea", notes: (x.hook + " " + x.twist).slice(0, 500), t: Date.now() });
+    const set = (BUILTIN.find((i) => i.title === x.title) || {}).set;
+    const platform = set === "shorts" ? "Shorts" : set === "live" ? "Twitch" : "YouTube";
+    items.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), title: x.title, platform, date: "", time: "", status: "Idea", notes: (x.hook + " " + x.twist).slice(0, 500), t: Date.now() });
     TV.save("tropcreatorplan.v1", { items });
     TV.toast("Added to the calendar");
   }
@@ -172,10 +182,22 @@
 
   $("shuffle").addEventListener("click", () => show(draw(), true));
 
+  // Switching sets brings back the six you were looking at, so nothing is used up by peeking.
+  const shown = {};
+  const paintSets = () => $("sets").querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.set === deck.set));
+  $("sets").addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b || b.dataset.set === deck.set) return;
+    shown[deck.set] = current;
+    deck.set = b.dataset.set;
+    paintSets();
+    show(shown[deck.set] || draw(), true);
+  });
+
   /* ---- start ---- */
   const resync = () => { renderSaved(); paintSaveButtons(); };
   document.addEventListener("tropverse:synced", resync);
   window.addEventListener("storage", (e) => { if (e.key === KEY) resync(); });
   renderSaved();
+  paintSets();
   show(draw(), true);
 })();

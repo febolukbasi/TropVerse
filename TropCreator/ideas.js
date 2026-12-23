@@ -1,4 +1,5 @@
 /* TropCreator: the built-in video ideas. One per line:  title|one-sentence hook|the twist or ending
+   A line "= name" starts a set (shorts, live, series); everything above the first one is the normal videos.
    Add as many as you like under any heading. Keep every title different, and keep ideas safe and legal to film. */
 window.TROP_IDEAS = `
 # Mysteries
@@ -456,8 +457,443 @@ Shared Playlist Dinner|Each guest brings one song and the story behind it.|Whose
 The Gratitude Receipt|I wrote itemised bills for everything friends have done for me and tried to repay one.|Can a lift to the airport be repaid with soup?
 Old Photos, New Stories|Friends invent captions for family photos before the owner reveals the truth.|What if the made-up version is better?
 The Two Truths Street Tour|I guide friends round my area and one fact in three is invented.|Can they catch the lie before the end of the road?
+= shorts
+
+# Quick experiments
+The Grape That Won't Sink Twice|I drop one grape into fizzy water and time its ride up and down.|How many trips will it make before the bubbles give up?
+Pepper Runs Away|One drop of washing-up liquid sends a bowl of pepper fleeing to the edges.|Can I steer the pepper into a shape before it escapes?
+Walking Water Rainbow|Paper towels carry coloured water from glass to glass while the clock spins.|Which colour arrives last, and does my guess survive the timelapse?
+The Card That Holds the Water|A full glass, one playing card and my head underneath a very brave camera angle.|Do I trust it over my own head, or over a friend's shoes?
+Raisin Elevator|Raisins in lemonade ride up and fall down like tiny lifts.|I bet on one raisin and my friend bets on another: whose works harder?
+Ice on a String|I lift an ice cube with a thread and a pinch of salt, no knots allowed.|Can I raise a whole row of cubes before the first one drops?
+The Unpoppable Bag|Sharp pencils go straight through a bag of water.|The bag is held over my own homework: how many pencils do I dare?
+Coin Drop Lineup|I guess how many coins fit in a full glass before one drop spills.|Is the real number anywhere near the guess I shouted at the start?
+The Leaning Fork Trick|Two forks and a toothpick balance on the very rim of a glass.|How far out can the weight hang before the whole thing drops?
+Magnet Cereal Hunt|A strong magnet goes fishing for iron in a bowl of crushed cereal.|Will this breakfast give up enough to see on camera?
+The Egg That Stands|I try to stand an egg on its end on an ordinary table.|No salt under it: how many takes before the first one stays up?
+Black Ink, Hidden Colours|A dot of black felt pen on wet paper splits into colours I did not put there.|Can viewers match each result back to the pen it came from?
+The Straw and the Potato|A drinking straw goes through a raw potato in one stroke.|My first ten straws fold: what is different about the one that works?
+Upside-Down Sieve|A jar covered with mesh is flipped, and I hold my breath.|Will the water stay put long enough for me to finish the sentence?
+# Food in a minute
+One-Mug Breakfast Race|I build a whole breakfast in a single mug while the kettle boils.|If the kettle clicks before I plate it, I eat it unfinished.
+Toast Art Portrait|I scrape a friend's face into burnt toast with a butter knife.|Will they recognise themselves before they smell it?
+The Perfect Peel|One orange, one continuous strip of peel, one take.|What shape can the whole peel make when I lay it back down?
+Lunch Sorted by Colour|Every item in the box has to move from red to purple in order.|What on earth do I use for blue?
+The Droopy Slice Test|I hold a fresh pizza slice five ways to show which one keeps the toppings on.|Which grip lets my dinner slide off first?
+Pancake Letters|I pour batter backwards so the word reads correctly after the flip.|One flip decides whether it says hello or nonsense.
+Supermarket Own Brand Face-Off|Two identical-looking biscuits, one blindfold, ten seconds.|Can I still defend my favourite after I see the price?
+The Ten Layer Sandwich Bite|I stack ten layers and show the only way to fit it in my mouth.|What falls out first, and can I catch it?
+Frozen Grape Surprise|I freeze five fruits and rank them straight from the freezer.|Which one turns into something I would actually buy?
+Butter From a Jar|I shake cream in a jar to the beat of one song.|Will my arms last until it splits?
+The Onion Without Tears Test|Four popular tricks, four onions, one very honest face.|Does any of them work on me, or do I cry at all four?
+Grandma Rates My Cooking in One Word|I serve one bite and she is allowed exactly one word.|What do I cook next if the word is "interesting"?
+The Snack From the Wrong Aisle|I read a packet in a language I don't know and guess sweet or salty.|The first bite comes before the translation.
+Rice Shaped Like Things|Cups, bowls and spoons become moulds for a plate landscape.|Can a friend guess the scene before I pour the sauce river?
+# Mini stories
+The Sock's Journey Home|One lost sock travels across the flat in stop motion to find the other.|The other sock has moved on: how does he take it?
+A Day in a Lift Button's Life|The ground floor button narrates its overworked morning.|What happens when someone presses it twelve times in anger?
+The Plant That Watches Me|Each clip from the plant's point of view shows one more broken promise to water it.|Does it survive to the last frame?
+The Last Biscuit Western|Two flatmates, one biscuit, a slow stare and a kettle whistle.|The dog is not part of the standoff until it is.
+My Alarm's Side of the Story|The alarm clock explains why it rang six times.|The final snooze costs something: what did I miss?
+The Umbrella That Waited|An umbrella left at the door watches its owner walk out into rain.|Will a stranger in the story take it, or return it?
+Letter Never Sent|I film only hands writing a note, crossing out, and starting again.|The last line is shown for one second: is it enough to know who it's for?
+The Shoes Leave First|My shoes walk to the door by themselves every time I mention work.|What do I have to promise to get them back?
+One Chair, Ten Visitors|A single chair on the pavement outside my door, with permission filming only hands and feet.|Who sits, who walks past, and who fixes its wobble?
+The Fridge Light Theory|The vegetables hold a meeting about what happens when the door shuts.|The one who knows the truth is the oldest cucumber: will they listen?
+The Pencil's Retirement|A stub of pencil remembers the biggest thing it ever wrote.|What should its final line be, and who gets to write it?
+Parallel Mornings|Split screen: the version of me who got up on time and the one who didn't.|At what moment do both of us end up in the same place?
+The Ticket Stub Flashback|An old ticket from a coat pocket rewinds one evening in quick cuts.|One detail in my memory is wrong: can viewers spot which?
+# Comedy sketches
+When the Self Checkout Takes It Personally|I play both the shopper and a very offended till.|What does it take to get it to forgive one banana?
+How Different People Close a Door|Six flatmates, one door, one actor.|Which one are you, and which one should be banned?
+The Group Chat In Real Life|I act out a plan to meet up as if everyone were in the same room.|Does anyone ever name a date?
+Professional Excuse Consultant|A serious expert rates my reasons for being late.|The best excuse happens to be true: will they accept it?
+Cat Food Critic|A food critic reviews the cat's dinner from the cat's chair.|The real critic walks in halfway through the verdict.
+Loading Screen in Real Life|Every time I enter a room I freeze and read a helpful tip.|What tip appears when I walk into the wrong house meeting?
+Parents Discovering a New Word|One new slang word, used with total confidence in every wrong way.|How fast do I regret teaching it?
+The Movie Villain Returns a Jumper|A dramatic mastermind queues at a returns desk.|No receipt: does the evil monologue work?
+Terms and Conditions Wedding|Two people exchange vows read like a phone contract.|Who finds the hidden clause first?
+My Step Counter Is Lying|I defend a suspicious ten thousand steps in a tiny courtroom.|The evidence is a very energetic dog toy.
+The Friend Who Says Five Minutes Away|A nature documentary follows someone still in pyjamas.|What disturbs the creature enough to finally leave?
+Haunted House Estate Agent|I sell a flat while ignoring every obvious ghost.|Can I close the deal before the chair moves again?
+The World's Most Polite Argument|Two people fight about the thermostat using only compliments.|Who cracks and says what they really mean?
+# Skill in seconds
+The Pen Spin Diary|Day one, day three, day seven: one pen, one trick.|Will my fingers manage it on the final day, on camera, first try?
+One-Hand Shirt Fold|I learn the flip-fold that looks like a magic trick.|Can I beat my friend folding the normal way?
+Draw a Circle Freehand|I chase the perfect circle with a compass as the judge.|What is the closest I can get in twenty attempts?
+The Tablecloth Test With Plastic|I learn to pull a cloth from under plastic cups without moving them.|How full can the cups be before I refuse?
+Whistle With Two Fingers|A week of hissing noises and one hopeful morning.|Does a real whistle arrive before the neighbours complain?
+Mirror Writing Speed Run|I write my name backwards faster every day.|Can a stranger read it in the mirror first time?
+The Coin Roll Across Knuckles|A magician's flourish, filmed from my first clumsy drop.|How many drops until one clean pass?
+Yo-Yo From Zero|Each clip ends at the moment the string tangles.|Will the yo-yo ever come back to my hand twice in a row?
+Solve It Behind My Back|I learn a simple tangle puzzle and try it without looking.|Is it faster blind once my hands remember?
+Say the Alphabet Backwards|I drill it until it sounds natural, then get asked at random moments.|Can I still do it when someone wakes me up?
+One-Line Animal Drawings|I draw animals without lifting the pen while a friend guesses.|Which animal breaks the friendship?
+The Paper Frog Jump-Off|I fold frogs from different papers and flick them down a table.|Does the fanciest paper jump the worst?
+# Street and everyday
+The Oldest Thing in My Pocket|I ask willing strangers to show the oldest thing they are carrying.|What if the oldest one has a story they want to tell twice?
+One Word for This City|Willing passers-by get one word, and the words build a sentence.|Will the sentence make any sense at all?
+The Door Colour Collection|Every front door colour on one long walk, cut to the beat, house numbers hidden.|Which colour is the rarest, and do viewers guess it?
+Same Spot, Every Hour|One public corner filmed from the same mark from morning to night.|What regular will the edit reveal that I never noticed?
+The Bus Stop Poll|A willing stranger settles a silly argument before their bus arrives.|Do they pick my side with ten seconds left?
+Signs That Sound Like Advice|I collect real street signs and read them as life coaching.|Which one should I actually obey today?
+Guess the Sound Outside|Five everyday noises recorded on one walk, answers shown after.|Which one fools almost everyone?
+The Kindest Note Drop|I leave a friendly note inside my own library returns and film only the writing.|What would I want to find if I were the next reader?
+Bench Reviews|I sit on every bench on one street and score each in three seconds.|Does the ugliest bench win on comfort?
+The Manhole Cover Gallery|Street ironwork filmed from above like museum pieces.|Can I find one with a date older than my grandparents?
+# Nature close up
+Snail Versus Leaf|A snail meets a leaf and I wait with a timelapse.|Will it eat through, go round or change its mind?
+A Puddle's Tiny Sky|I film the whole world upside down in one puddle.|Who is the first person to ruin the reflection, and is it me?
+The Flower That Closes at Night|One bloom, one evening, one timelapse.|Will it shut before my battery dies?
+Ant Traffic Jam|A crumb appears and a line forms in minutes.|Can they move something ten times their size?
+Dandelion Clock in Slow Motion|One puff, hundreds of seeds, filmed as slowly as my phone allows.|Can I follow a single seed until it lands?
+Rain on a Spider Web|Macro shots of droplets hanging like beads after a shower.|Does the web survive the next gust?
+The Bark Alphabet|I hunt for letter shapes in tree bark and spell a word.|Which letter refuses to appear?
+Celery Drinks the Colour|A leafy stick stands in dyed water while the clock runs.|How long before the colour shows at the very top?
+The Ladybird Commute|I follow one ladybird along a fence rail with a macro lens.|What is at the end of the journey that was worth it?
+Shadow Creep|A chalk outline on the pavement shows a shadow moving through one lunch break.|How far will it have escaped when I come back?
+
+# Guess before the reveal
+What Is This Close Up|Extreme macro of a household thing, three clues, then the pull back.|Can anyone name it at the first clue?
+Heavier Than It Looks|I hold two objects and you pick the heavier one before the scale does.|Which pair will fool my own hands too?
+How Many in the Jar|I fill a jar with something odd and count it out in a blur.|Will my own guess be the worst one?
+Old or New|Two photos of the same street corner, one taken decades apart, which detail gives it away?|Can you spot the change before the label appears?
+Which Cup Has the Coin|Three cups, one slow shuffle and a camera that never cuts.|Did you watch my left hand or my right?
+Guess the Tool From the Noise|A workshop sound plays in the dark before the lights come on.|Which tool sounds nothing like its job?
+The Price of This in 1990|I find an old catalogue page and cover the price tags.|Which item got cheaper, if any did?
+Real Fruit or Soap|I cut into two identical-looking objects on a board clearly set for props.|Which would you have picked up at a shop?
+Spot the Changed Thing|I jump-cut around my room and move one object each time.|Nobody gets the last one: or do they?
+Left Hand or Right Hand Drew It|Two drawings, one from each hand, shown side by side.|Is my bad hand secretly the better artist?
+# Before and after
+The One-Minute Drawer|A chaotic drawer becomes a grid in one timelapse.|What is the object I cannot justify keeping?
+Rust Off One Spoon|A tired old spoon gets cleaned in stages with kitchen items.|What is stamped underneath once it shines?
+Muddy Boots Restoration|One pair, one brush and a satisfying split screen.|Will they pass for new in the final frame?
+Reviving Dry Markers|I try to bring a box of dry felt pens back to life.|How many survive, and which colour wins?
+Jumper Pill Rescue|A bobbly jumper gets shaved half and half.|Is the difference big enough to shock the owner?
+Window Art From Dust|I draw a picture in the dirt on my own car's back window.|How long before rain signs off the artwork?
+The Page Flip Animation|A dull notebook corner becomes a tiny running figure.|Does my runner make the jump on page fifty?
+From Box to Robot|One delivery box becomes a costume in fast cuts.|Will it fit through the door?
+# Words and language
+A Word With No English Twin|I act out a word from another language and show it after.|Did the acting get anywhere near the meaning?
+Animal Noises Around the World|I compare how different languages write a rooster's call.|Which one sounds most like the actual bird?
+The Tongue Twister Ladder|Each line gets harder and the clip ends on my first slip.|How far can I get at double speed?
+Say It Like the Locals|I practise one place name that visitors always get wrong.|Will someone from there give me a pass?
+Idioms Acted Literally|I perform a saying exactly as written, then give the meaning.|Which idiom is impossible to do safely without a prop?
+Five-Second Etymology|One everyday word, one surprising history, checked in a dictionary on screen.|Would you have guessed where it came from?
+
+# Tiny builds
+Matchbox Furniture Set|A chair, a table and a bed, each small enough to live in a matchbox.|Will a coin count as a dinner plate?
+The Thimble Garden|I plant moss and pebbles in something that fits on a fingertip.|How do you water a garden smaller than a drop?
+One-Sheet Phone Stand|A single piece of card, no glue, one phone.|Does it hold through a whole video call?
+Peg Catapult Build|Clothes pegs and lolly sticks launch a soft pom-pom at a paper castle.|How many shots before the castle falls?
+Paperclip Sculpture Speed Run|One clip, one minute, one recognisable animal.|What will viewers say it is before I tell them?
+The Tiny Door Installation|I add a miniature door to my own skirting board.|Who in the house notices first?
+LEGO-Free Brick Bridge|Sugar cubes become an arch with no glue at all.|Does it stand when the support comes out?
+# Sound and satisfaction
+The Perfect Crunch Ranking|Five foods, one microphone, one bite each.|Which crunch beats the one everyone expects?
+Glass Bottle Scale|I tune bottles with water until they play a simple tune.|How close can my ear get before I check with a tuner?
+Kinetic Sand Versus Real Sand|The same shapes cut side by side with the sound up.|Can you tell which is which with your eyes shut?
+Sharpening a Pencil to One Curl|I try for the longest unbroken shaving.|Will it reach across the desk?
+The Zip, Click, Snap Beat|Household fasteners cut into one short rhythm.|Which sound carries the whole track?
+Pouring Sounds Quiz|Hot water and cold water poured into the same mug, pictures hidden.|Can you really hear the temperature?
+
+= live
+
+# Chat decides
+Chat Builds My Dinner|Every ten minutes the chat votes one ingredient from my own cupboard into the pan.|I eat what we make: what is the worst vote I will have to honour?
+The Room Rearrange Vote|Viewers move my furniture one poll at a time.|I sleep in whatever layout wins tonight.
+Chat Draws With My Hand|Comments give one direction each and I follow exactly.|Will the drawing look like anything by the hour mark?
+The Outfit Committee|Chat dresses me piece by piece from my wardrobe for an ordinary errand I film from the hallway.|Can I wear the final result to dinner without explaining?
+Democracy Story Time|I improvise a story and every plot turn goes to a poll.|What if the chat votes to remove the hero in the first ten minutes?
+The One-Coin Economy|Chat spends a tiny imaginary budget running my pretend shop with real objects from home.|Will we go bankrupt on the decorative lemon?
+Name Every Object Ceremony|We give names and biographies to everything on my desk.|Which object gets a rivalry, and does it last the stream?
+The Playlist Courtroom|Viewers argue for songs and I judge with a wooden spoon.|Can anyone change my verdict on the song I already hate?
+Chat Is My Alarm Clock|I plan my whole tomorrow live, hour by hour, by vote.|I report back next stream: which choice will I refuse to repeat?
+The Map Dart Itinerary|Chat picks squares on a local map and we plan a day out in each.|Which square will have nothing but a car park, and can we save it?
+Viewer Recipe Roulette|I spin between recipes viewers typed and cook the one that lands.|What if it needs a pan I don't own?
+The Tiny Town Council|We build a paper town and chat votes on every new law.|What happens to the mayor after the bin tax?
+# Marathons and challenges
+Until the Puzzle Is Done|A huge jigsaw, a timer and nothing else.|What if one piece is missing and I only learn it at hour five?
+A Thousand Paper Cranes Night One|I fold cranes and add one for every good answer to a question of the night.|How many can my hands manage before the folds go wrong?
+The Domino Room|I set up dominoes all stream and chat decides when I push.|One sneeze could end it early: do I rebuild?
+The Unbroken Rally Stream|A balloon must not touch the floor while I hold a conversation.|What is the longest we can keep it up with chat distracting me?
+Every Pokey Task on My List|I clear the small jobs I have avoided for months, live, with a visible counter.|Which job turns out to take two minutes after a year of dread?
+The Dictionary Page Sprint|I try to use every word on one random dictionary page in conversation.|Which word defeats me until the very end?
+Card Castle Vigil|I build as high as I can and each new floor gets a title from chat.|The window is closed and the cat is not: how long do we have?
+The Hundred Sketches Run|A hundred tiny drawings from viewer prompts, one minute each.|Does drawing number ninety look better than number one, or just more tired?
+Sort the Button Tin|I sort an inherited tin of buttons and chat invents their coats.|Is there one button that does not belong to anything on Earth?
+The Endless Scarf|Every new viewer question adds rows to a very long scarf.|How long is it when my yarn runs out?
+The Solo Board Game League|I play every seat in a board game with four personalities chat invented.|Which personality cheats, and do I let it?
+Step Goal Walk Around the Kitchen|I walk a whole distance indoors while tracing a famous route on a map.|How far along the route can we get before my legs vote no?
+# Co-working and quiet
+The Study Hall With a Bell|Twenty-five quiet minutes, then everyone reports one thing they finished.|Will my own report be honest when I only reorganised pens?
+Rainy Window Desk|A camera on my window and my work, with soft sound only.|What do regulars notice outside before I do?
+The Mending Circle|I mend clothes and viewers mend theirs alongside.|Which of us has been putting off the oldest hole?
+Silent Library Stream|No talking, just a shared reading hour and a page count at the end.|Can a chat stay quiet long enough to finish a chapter?
+Slow Sunday Letters|I write real letters on camera with addresses hidden and viewers write their own.|Who will I finally write to after years of meaning to?
+The Seedling Watch|Planting trays, labels and gentle chat about what we hope will come up.|We check back in two weeks: what if only the weeds arrive?
+Inbox Down to Zero Together|Everyone clears their own inbox while I narrate only the sender types in mine.|Which ancient message will make me stop the timer?
+The Tidy One Drawer Hour|Each viewer picks a drawer and we all start at once.|What is the strangest thing found, mine or theirs?
+Candlelight Sketch Club|I draw one still life for an hour while viewers draw theirs.|How different can the same apple look across fifty people?
+# Games with viewers
+Twenty Questions Against the Hive|I hide an object in a box and the whole chat gets twenty questions.|What happens if they guess it on question three and we need a harder box?
+Chat Versus Me at Chess|Viewers vote each move while I play alone against them.|Will the majority blunder the queen, or will I?
+The Liar's Show and Tell|I show three objects with three stories and one is invented.|Can the chat catch me when my best liar face is on?
+Hot and Cold Treasure Hunt|A friend hides something in my home and only chat knows where.|How badly can chat mislead me before I stop trusting them?
+Pictionary With Household Junk|I build clues from objects instead of drawing them.|Which answer is impossible to make from a colander?
+Alphabet Story Relay|Each comment must start with the next letter and I read it dramatically.|Who gets stuck with X, and do we allow cheating?
+The Price Guess Ladder|I show receipts with totals covered and viewers climb or fall.|Will one viewer beat everybody on the price of a lightbulb?
+Bingo of My Habits|Viewers make bingo cards of things I always say.|Can I get through the stream without finishing someone's row?
+The Impostor Narrator|A friend and I describe the same hidden picture and one of us never saw it.|Whose description do viewers trust?
+Emoji Film Night|Chat tells film plots in emoji and I must act each one out.|Which plot defeats both my acting and my memory?
+The Trivia Ladder of Chat Questions|Viewers write the questions and I answer against a clock.|What forfeit will I regret when the first one stumps me?
+Guess My Doodle Backwards|I draw starting from the smallest detail.|How late can a guess come and still count?
+# Live experiments
+Which Freezes First, Live|Cups of different liquids go in the freezer and chat places bets.|We check every fifteen minutes: whose sure thing stays liquid?
+Boats of Foil Night|Chat designs foil boats and I load them with coins in the sink.|Which shape carries the most before it goes under?
+Ice Rescue Mission|Small toys frozen in a block and only chat's kitchen methods to free them.|Which suggestion is fastest, and which makes a flood?
+Kitchen Windmill Trials|I test pinwheel blade shapes from chat in front of a desk fan.|Which design can lift a paper clip on a thread?
+Parachute Drop Trials|Bin-bag parachutes carry a clothes peg from the stairs.|Which shape lands softest, and will chat accept the data?
+The Cup Phone Network|Chat designs a string telephone system that crosses my whole home.|Can a message survive two corners and a doorway?
+Marble Track, One Rule at a Time|A track grows across the room and each rule adds an obstacle.|Will the marble ever reach the cup on the far side?
+The Tower of Biscuits Trial|Different biscuits face the same dunk test with a stopwatch.|Does my favourite collapse first in front of everyone?
+# Make and cook along
+Bread From Zero Together|Viewers start dough with me and we show ours at each stage.|Whose loaf rises, and what will mine do while I am busy talking?
+The Dumpling Assembly Line|Cook along folding dumplings and judging each other's pleats.|Can my hundredth dumpling stay closed in the pan?
+Pasta With a Bottle|No machine, just flour, eggs and a clean bottle as a rolling pin.|Is it thin enough before my arms give in?
+The One-Pot Cupboard Clear|Everyone cooks from what they already have and names the dish after.|Which combination sounds awful and gets a second request?
+Clay Creature Workshop|We all sculpt one animal that does not exist.|If mine collapses before the reveal, does it get a memorial?
+Friendship Bracelet Exchange|I teach one knot pattern while chat works along.|Which colours will the chat force on my own wrist?
+The Cake Decorating Duel|My friend and I decorate identical cakes from viewer themes.|Who wins when the theme is "disappointed otter"?
+Origami Without Diagrams|I describe each fold by voice only and show the result at the end.|How many different animals will we get from the same words?
+# Art and music live
+Song From Chat Words|Viewers give ten words and I must write a chorus before the hour ends.|Which word ruins the rhyme, and do I keep it anyway?
+Portraits of Chat Usernames|I paint what each username looks like in my head.|What if someone's name deserves a second attempt?
+The Loop Pedal Town|I build a song from sounds viewers ask me to make with my mouth.|Can the loop survive one bad beat?
+Speed Painting the Weather|I paint the sky outside as it changes during the stream.|Which version of the sky will I keep when it turns at sunset?
+The Request Line in Three Styles|One tune played sad, silly and heroic on whatever I own.|Which style makes a nursery rhyme sound like a film ending?
+The Giant Scroll Drawing|One roll of paper across the floor gains a new scene each poll.|Will the two ends of the story ever meet?
+Lyrics Against the Clock|Viewers bet I cannot finish a verse about their pet in five minutes.|How many pets will I offend?
+Collage From Junk Mail|I make a poster from today's post with names and addresses cut away.|Can a pizza leaflet become something worth hanging?
+# Out and about
+The Market Haggle Walk|With stallholders' permission I stream a market visit with a tiny budget set by chat.|What is the best thing I can bring home for the last coin?
+Follow the Comments Walk|On a public route, chat picks left or right at each corner I approve as safe.|Where do we end up after an hour of votes?
+The Allotment Hour|I dig, weed and plant live with a gardener who agreed to teach me.|Which "weed" will I pull that I was supposed to keep?
+Birdwatch From One Bench|A long quiet stream counting every bird that visits.|Will anything rarer than a pigeon show up before we leave?
+The Charity Shop Safari|With the shop's permission we hunt for the oddest item together.|Do we buy it, and who has to live with it?
+Stargazing Call-In|Cloud or clear, viewers report their sky while I show mine.|What happens to the show if every sky is grey?
+# Talk and community
+Ask My Grandparent Anything Gentle|A relative who agreed answers questions chat sends, filtered by me.|Which question gets a story nobody in the family has heard?
+The Small Win Ceremony|Viewers send small victories and each gets a homemade medal.|Can I craft medals faster than the wins arrive?
+The Advice Panel of Pets|I give serious advice on silly problems with a pet as co-host.|Will the co-host stay awake for a single question?
+Teach Me Your Thing|A viewer teaches me their skill by voice for twenty minutes.|Can I pass their test at the end?
+The Words From Home Night|Viewers share a word their family uses that nobody else does.|Which invented word will the chat adopt?
+The Recommendation Swap|Everyone trades one book, song or snack with a one-line reason.|Which do I try before the next stream, and will I be honest?
+The Regulars' Time Capsule|Chat writes predictions for the channel that I seal on camera.|We open it in a year: who will still be here to read theirs?
+
+# Viewer-made
+The Meme Museum Night|Viewers send their own harmless memes and I write gallery labels live.|Which one earns the centre wall?
+Chat Writes My Rules|The stream has one new rule every twenty minutes until it becomes unplayable.|Which rule breaks me first?
+Build My Character Live|Chat designs a game hero one trait at a time and I must play them as written.|What if the winning trait is terrified of doors?
+The Pet Name Committee|A viewer brings a name dilemma for a new pet, toy or bike.|Can a committee of strangers agree on anything?
+Fan Art Critique Swap|I critique fairly, then viewers critique my own attempt at the same prompt.|Can I take it as well as I give it?
+The Invented Sport Referee|Chat writes rules for a tabletop game and I referee two friends.|Which rule causes the first official protest?
+Story Behind the Object|Viewers hold up an object on voice and tell its history.|Which tiny thing gets the longest silence?
+The Challenge Jar Draw|Regulars fill a jar with small safe dares and I draw on camera.|Which slip will I try to negotiate?
+# Seasonal and special
+Longest Night Lantern Making|We make paper lanterns together on the darkest evening.|Will mine still be standing at midnight?
+The First Day of Spring Clean|One room, one stream and a vote on every keep or go.|What will chat refuse to let me throw away?
+Heatwave Ice Lab|We test homemade ice lollies while counting how fast they melt on camera.|Which recipe survives long enough to be eaten?
+The Year in Review Potluck|Everyone brings a snack and one story from the year.|Which story do we agree to retell next year?
+Gift Wrapping Disaster Hour|Awkward shapes, limited paper and a countdown.|Can a bicycle wheel look like a surprise?
+Pumpkin Surgery Live|Chat sketches faces and I carve the most voted one.|Will the design survive the first cut?
+The Snow Day Indoor Games|If it snows we build indoor games, and if not we fake a blizzard with paper.|Which version of the day will chat prefer?
+Birthday of the Channel Bake|I bake a cake with a layer chosen by longtime viewers.|What happens if they pick two flavours that fight?
+# Honest and behind the scenes
+Edit With Me and Argue|I cut a video live and viewers vote on every removed joke.|Will the version they choose be better than mine?
+Thumbnail Surgery Night|Viewers judge my old thumbnails and we redraw the weakest one by hand.|Which old favourite gets voted worst?
+The Failed Ideas Funeral|I read the video ideas I never made and chat may revive one.|What do I owe them if the revived one is the hardest?
+Desk Tour Under Oath|I explain every item on my desk and why it survives.|Which item has no defence?
+Setting Up the Next Shoot|I plan, measure and rehearse a future video with viewers as crew.|Whose suggestion saves the shot?
+The Blooper Vault Opening|I watch my own unused footage for the first time on stream.|What did past me say when the camera was still rolling?
+Gear Swap Survival|I stream for an hour with only the oldest equipment I own.|Will anyone notice the difference before I tell them?
+Script Table Read|Viewers take parts in my draft sketch on voice.|Which line gets the laugh I did not plan?
+# Body and movement
+Stretch Along With a Coach|A qualified coach leads and I am the worst student on purpose and by nature.|How far can I reach now, and next month?
+Dance Step of the Day|One simple routine learned live, then performed once without stopping.|Which step will I quietly skip?
+The Balance Challenge Hour|Safe balance games on a soft floor with a running leaderboard.|Can chat invent one I can actually win?
+Slow Walk and Talk|A gentle public-park walk answering questions with no one else filmed.|Which question will keep us talking past the gate?
+
+# Puzzles and mysteries live
+The Sealed Box Stream|A friend packed a box with clues and I open one envelope per goal.|Will we solve it before the last envelope gives it away?
+Code Breaking With the Chat|Viewers send ciphers and I solve them on a whiteboard.|Which one beats all of us together?
+Jigsaw With No Picture|The box lid is hidden and chat guesses the image as it grows.|Who calls it first, and how wrong is the early favourite?
+Lateral Thinking Night|I read a strange situation and chat may only ask yes or no.|Which riddle has us stuck past the hour?
+The Object Identification Desk|Viewers describe mystery items from their own homes and we investigate.|Will any stay unidentified?
+Map Guessing From Words|I describe a famous place without names while chat pins it.|Which landmark sounds like nothing at all in plain words?
+The Logic Grid Courtroom|We solve a who-borrowed-what puzzle drawn large on paper.|Where did we go wrong when two suspects both fit?
+Old Photo Dating Panel|Public archive photos, and chat works out the decade from details.|Which clue fools the most people?
+# Kindness and causes
+Charity Goal Haircut Promise|A supporter goal for a registered charity unlocks a silly style chat picked from safe options.|Which style will I be wearing to work?
+The Postcard Factory|We make cards together for a care home that has asked to receive them.|What can we write that will make a stranger smile?
+Declutter for Donation Live|I fill boxes for a charity shop while chat hears each item's story.|Which thing do viewers beg me to keep?
+Knit a Square Night|Everyone makes one square for a shared blanket going to a local group.|Will we have enough for one bed?
+The Compliment Phone Tree|Viewers send a kind line to someone they know and report only how it felt.|Who has the courage to message the person they have been avoiding?
+
+= series
+
+# Builds over weeks
+The Cabin in Cardboard|Each episode adds one room to a full-size cardboard house in my garage.|The finale is a night inside: will the roof agree?
+Pond From a Washing Tub|Over a season I turn a tub into a tiny wildlife pond.|Who moves in first, and what if nobody does?
+The Bike Nobody Wanted|A free rusty bicycle gets one part fixed per episode.|The last episode is a ride: will the brakes pass a proper shop check?
+My Desk From Offcuts|I collect leftover wood from willing workshops and build a desk.|What shape will it have to be if nothing matches?
+The Arcade Cabinet Diary|A plywood arcade machine grows from sketch to playable.|Which part nearly ends the series?
+Dollhouse of My Childhood Home|I rebuild the house I grew up in at tiny scale from memory.|Then I compare it with old photos: how wrong was I about the kitchen?
+The Miniature Railway Room|A model town grows around one loop of track.|Viewers name the residents: what happens to them in the flood episode?
+The Camper Box|I turn a storage box into a portable picnic kitchen, one feature per week.|The final test is a full meal in a field: what will I have forgotten?
+The Quilt of Old Shirts|Every square comes from a shirt with a story.|Which shirt is hardest to cut?
+The Greenhouse From Bottles|Plastic bottles saved by neighbours slowly become a greenhouse.|Will we collect enough before planting season?
+# Learning from zero
+Thirty Lessons on the Ukulele|I learn from scratch and end every episode with the same song.|Will a stranger recognise it by the finale?
+From Burnt to Bakery|I attempt one classic loaf each week until a real baker judges it.|What if the verdict is that week one was better?
+The Unicycle Diaries|One patch of pavement, one wheel, many episodes.|Can I cross a car-free car park before the season ends?
+Sign Language Table for Two|A friend and I learn with a qualified teacher and hold one longer chat each episode.|Can we order a whole meal without speaking?
+Learning to Draw My Family|The same portraits redone monthly.|Which relative asks me to stop, and which asks for a copy?
+The Sewing Machine and Me|Inherited machine, no experience, one garment per episode.|The finale is wearing my work to a real occasion: do I dare?
+Chess From Beginner to Club Night|I study for weeks and then visit a local club.|Will I win a single game, and against whom?
+My First Vegetable Patch|A year of episodes from bare soil to dinner.|What if the only thing that grows is something I did not plant?
+The Puzzle Box Workshop|I learn to build wooden puzzle boxes, one new mechanism per episode.|Can a friend open the final box without a single hint?
+Cooking My Way Round a Region|Each episode a home cook who agreed teaches me one dish from where they grew up.|Can I serve all of them at one final table without offending anyone?
+The Voice Acting Ladder|I practise one new voice each episode with the same short script.|In the finale I play every part: can listeners tell it's one person?
+Swim Lessons as an Adult|With an instructor, I document nerves and progress honestly.|Will I put my face under water by episode three?
+# Local investigations
+The Lost Property Office Tour|With permission, each episode follows one place that collects forgotten things.|What is the strangest item still waiting for its owner?
+The Field Name Files|Old maps give fields names, and each episode hunts for the reason behind one.|What stands there now, and does anyone still use the name?
+The Lost Cinema Trail|I track down where old cinemas stood using archives and willing memories.|Is anything left of the screen wall?
+The Footpath Collector|Each episode walks one signed local path I have never tried.|Which one will I take people back to, and which one ends in nettles?
+Who Ran This Shop|I follow one address back through decades of businesses.|Can I find anyone who remembers the very first one?
+The Bus Route Biography|One route, every stop, one story each.|Which stop has nothing, and what will I do there?
+The Allotment Gossip Files|Gardeners who agree share tips that contradict each other, and I test them side by side.|Whose method will lose in front of the whole plot?
+Shopfronts Before They Change|I film old shop interiors with their owners, one family business per episode.|What does each owner hope will still be there in ten years?
+The Town Clock Mystery|Public clocks that disagree become a long hunt for who sets them.|Who keeps the time, and will they let me watch?
+Trees With Stories|One notable tree per episode, with the people who care for it.|How old is the oldest, and can anyone prove it?
+# Food series
+The A to Z Pantry|One ingredient per letter, one episode per dish.|What will Q cost me, and will anyone eat X?
+The Cookbook Page Lottery|A die picks one page from a charity shop cookbook each episode.|What happens when it lands on the chapter I have always avoided?
+Decade by Decade Dinners|Each episode is a dinner from a different decade.|Which decade's party food will my friends refuse?
+The Sourdough Dynasty|One starter is split among friends and tracked across episodes.|Whose descendant thrives, and whose is quietly replaced?
+One Potato Season|I grow potatoes in bags and cook each harvest a new way.|What if the whole crop is the size of marbles?
+The Lunch Exchange League|Coworkers or classmates who agree swap lunches and score them.|Who tops the table, and who keeps bringing the same sandwich?
+Herbs on the Sill|I grow six herbs from seed and build one meal around each harvest.|Which pot will never give me enough for a single dinner?
+Markets of My Country|One market per episode with a fixed small budget.|Which town gives the most for the money?
+The Chip Shop Championship|I rate local chip shops by the same five tests.|How do I tell my own regular place it came fourth?
+Dumplings of the World at Home|A different dumpling each episode, learned from written recipes and tasters who grew up with it.|Will my folding pass their inspection even once?
+# Games and tournaments
+The Kitchen Olympics League|Friends compete in a new household event each episode with a running table.|Who is so far behind that only the secret final can save them?
+The Family Chess Saga|A tournament across generations with one game per episode.|What happens if the youngest meets the grandparent in the final?
+One Save File, Many Hands|A different friend plays each episode of the same game.|Who will delete the thing everyone else built?
+The Cardboard Campaign|A homemade tabletop adventure with a map that grows each week.|Which character will not survive, and will their player forgive me?
+The Backlog Trials|One unplayed game per episode gets a single evening to earn its place.|Which one steals the whole month from the series?
+The Bottle Cap Racing Season|A chalk circuit, painted caps and a championship table that carries over.|Will the cap I spent longest decorating ever finish on the podium?
+The Ghost Ship Board Game|I design a game across episodes and playtest it with different groups.|Will the final version be fun, or just long?
+The Rival Gardeners Game|Two friends build matching farm-game worlds and compare each week.|Whose farm will look like a home and whose like a warehouse?
+Arcade Road Trip|One old cabinet per episode wherever one still runs.|Will I ever get my initials on a single high score table?
+The Mini Golf Architect|Each episode adds a new homemade hole to a course through the house.|Can anyone finish all of them in one round?
+# Seasons and nature
+The Same Tree for a Year|One tree filmed from the same spot every week.|What will happen to it that I could never have planned for?
+The Window Box Year|One box outside my window, replanted with the seasons and logged each week.|Which insect finds it first, and which plant gives up?
+Pressing the Year|I press plants from my own garden each month into one book.|Which month gives me nothing but grass?
+The Beach That Changes|The same stretch of shore after every big tide or storm.|What will the sea bring, and what will it take back?
+Compost Chronicles|A clear-sided bin shows scraps turning to soil.|What refuses to rot after all these weeks?
+Moon Notebook|I sketch the moon on every clear night for a cycle.|How many nights will the clouds steal?
+The Wild Corner Experiment|I leave one patch of ground alone and report what arrives.|Will neighbours call it nature or neglect?
+Folk Sayings on Trial|Each episode I log one old weather saying against what actually happens.|Which saying beats chance, if any of them does?
+# People and community
+The Hundred Favour Ledger|Each episode I do one agreed favour and record what it teaches me.|Will anyone insist on returning one I never expected?
+Jobs I Never Understood|A willing worker shows me their job for a day, one job per episode.|Which one will I be hopeless at within ten minutes?
+The Neighbour Recipe Book|One neighbour, one dish, one page per episode, ending in a printed book.|What if two neighbours claim the same recipe?
+Grandparents Teach the Internet|Older volunteers teach a skill and pick the next guest.|Where will the chain of guests end up?
+The Repair Café Season|I volunteer and film objects and stories with owners' permission.|Which broken thing means far more than it is worth?
+Pen Pals Across the Map|I write to adult volunteers in different places and share replies they allow.|Who keeps writing after the series ends?
+The Local Team Nobody Watches|I follow a small amateur side for a season with their permission.|What do I do as a fan if they never win?
+The Choir I Joined By Accident|I join a community choir and document the road to one concert.|Will I be moved to the front row or gently hidden at the back?
+# Fiction and storytelling
+The Lighthouse Keeper's Log|A found-diary series where each episode is one entry filmed in my flat.|Viewers vote whether the keeper opens the door: what is behind it?
+The Office After Midnight|Desk objects run their own workplace drama.|Who took the last staple, and will the season reveal it?
+Letters From a Town That Isn't There|A fictional town is built from postcards, maps and voicemails.|Can viewers solve where it went before I write the ending?
+The Detective in My Kitchen|One small invented crime per episode with clues hidden on screen.|What if a viewer's theory is better than my solution?
+Puppet Parliament|Sock ministers debate real household rules.|Which law passes that I then have to live under?
+The Time Traveller's Flatmate|A visitor from 1923 learns one modern object per episode.|What will finally convince them to stay or go?
+The Map in the Floorboards|A treasure story told across clues I planted in my own town's public places.|Will a viewer reach the end before the last episode airs?
+The Narrator Who Disagrees|My life is narrated by someone who wants a different plot.|Who controls the ending of the season?
+# Money, habits and projects
+The Ten Coin Stall|I start with a little and sell handmade things at a permitted stall, episode by episode.|What will actually sell, and what will I be taking home forever?
+Declutter by Auction|Each episode I sell or give away one box from the loft.|Which item will I fail to part with on camera?
+The Comfort Zone Calendar|One thing that scares me a little, safely, in each short episode.|Which one turns out to be nothing at all?
+The Morning Routine Trials|I test one popular habit per episode with the same simple measures.|Which one survives after the cameras stop?
+The Wardrobe of Thirty|Thirty items only, with an episode each time something breaks the plan.|What occasion will defeat the whole system?
+The Zine Press|I publish a tiny printed magazine, one issue per episode, with reader submissions.|Will anyone send in enough for issue three?
+The Free Stuff Furnishing|I furnish one corner entirely with things offered for free, collected safely.|Will the finished corner look designed or desperate?
+The Fix-My-Phone-Habit Season|I log screen time weekly and try one change each episode.|What will I do with the hours, if I find any?
+# Travel series
+Every Station on the Line|One episode per station with an hour to find something worth showing.|Which station will beat me?
+The Coastline in Day Trips|I walk my nearest coast in pieces, only on marked paths.|How far will a whole season get me?
+Twin Towns|I visit my town's twin town, or its official links, and compare daily life.|What do they have that we should copy?
+The Island Hop Diary|Small public ferries to small places, one per episode.|What happens to the plan when a sailing is cancelled?
+Libraries I Have Loved|One library per episode, filmed with permission.|Which will lend me the strangest thing?
+The Highest Point Project|The highest public spot in each nearby area, however humble.|Which summit will turn out to be a roundabout?
+The Café Passport|One independent café per episode and a stamp I carve myself.|Who will agree to use my stamp?
+Sleeper Trains and Early Starts|Overnight journeys where each episode ends at sunrise.|Which arrival will be worth the lost sleep?
+Border Breakfasts|Legal crossings between neighbouring places, comparing the first meal on each side.|Does breakfast really change at the line?
+The Museum Back Room|With a willing small museum, each episode shows one object not on display.|Why is it in storage, and would viewers bring it out?
+
+# Art series
+One Face, Twelve Styles|Each episode redraws the same willing friend in a different art tradition I have studied.|Which portrait will they actually hang up?
+The Sketchbook Swap|Two artists trade one book back and forth, adding a page per episode.|What will happen to my favourite drawing in their hands?
+Murals on Borrowed Walls|I paint small walls with written permission, one per episode.|Which owner gives the strangest brief?
+The Stop-Motion Village|A tiny village gains one resident and one short story each episode.|Which character will the viewers refuse to let me retire?
+Sculpture From One Tree's Leftovers|A fallen branch, collected with permission, becomes many small objects.|How much can one branch give before it is sawdust?
+The Colour Year|One colour per month in food, clothes and art.|Which month will I be desperate to leave?
+# Science series
+Myths From the School Playground|Each episode tests one thing we all believed, safely.|Which one turns out to have a grain of truth?
+The Slow Experiments Shelf|Jars and trays started in episode one and checked all season.|Which will surprise me, and which will do absolutely nothing?
+Build Every Simple Machine|Lever, pulley, ramp and friends, each moving something heavier than the last.|Can the final combination lift me off a stool safely?
+Sound Around the House|Each episode investigates one mystery noise or echo with simple recordings.|Which one stays unexplained?
+The Kitchen Scale Universe|I weigh and compare one surprising everyday quantity per episode.|What is heavier than I have believed all my life?
+Stars From My Doorstep|One naked-eye sky target per episode with a hand-drawn chart.|Which one will I never manage to find?
+# Challenge seasons
+The Skill Auction Season|Viewers vote which of five skills I practise next and for how long.|What happens if they keep voting for the one I dread?
+Beat My Past Self|Each episode replays an old personal record from a game, puzzle or run.|Which record will past me keep forever?
+The No-Buy Season|Every video must be made with what is already in the house.|Which idea will force the cleverest workaround?
+The Alphabet Skills Run|One new small skill per letter, one short episode each.|What can I possibly learn for X?
+The Friend Trade Season|A friend and I swap hobbies and report back each episode.|Who will keep the other's hobby at the end?
+The Die Decides Month|A six-sided die picks each day's safe task from a list viewers wrote.|Which number will I start to fear?
+# Interview series
+Last of Their Trade|Each episode visits someone doing a craft few people still do.|Is anyone learning it after them?
+One Question for Night Workers|With consent, I meet people who work while the town sleeps.|What do they see that the rest of us never do?
+First Job Stories|Guests of different ages bring one object from their first job.|Which job no longer exists?
+The Name Behind the Name|Guests tell how they got their name or nickname.|Which family will argue about the true version?
+What I Collect|One collector per episode and the item they would save first.|Which collection will tempt me to start my own?
+
+# Music series
+The Album in Ten Rooms|One track per episode, each recorded in a different room.|Which room will ruin the song and which will make it?
+Instruments From the Recycling|Each episode builds one instrument, and the finale is a band.|Can they all play in tune at once?
+Songs My Relatives Sang|I learn one remembered song per episode from the person who knows it.|What if nobody agrees on the second verse?
+Score the Silent Classics|Each episode writes new music for a public-domain film clip.|Does the same scene become comedy or tragedy?
+# Sport series
+Five Sports I Was Bad At|One club visit per sport, with a coach, a season to improve.|Which one asks me back?
+The Garden Athletics Records|Homemade events with a record board that neighbours may challenge.|Who takes my only record from me?
+Road to the Fun Run|From the first jog to a real local event, filmed honestly.|What will I do on the day it rains?
+The Climbing Wall Ladder|Supervised indoor sessions, one new grade attempted per episode.|Where does the ladder stop for me?
+# Home series
+The Room a Month Refresh|One room, one small budget, one episode.|Which room will look worse before it looks better?
+The Appliance Manuals Club|Each episode reads one manual and uses every feature.|Which feature will I wish I had known years ago?
+The Heirloom Restoration File|One family object per episode, with advice from someone who repairs such things.|Should it be restored or left with its scratches?
+The Plant Hospital|Struggling houseplants from friends get a bed, a chart and a discharge date.|Who goes home, and who stays?
+The Seven-Day Home Café|Each episode my kitchen becomes a café for friends with a new menu.|Will the regulars complain about the prices in buttons?
 `.split("\n").reduce((out, line) => {
-  if (line[0] === "#") out.cat = line.slice(1).trim();
-  else if (line) { const [title, hook, twist] = line.split("|"); out.push({ title, hook, twist, cat: out.cat }); }
+  if (line[0] === "=") out.set = line.slice(1).trim();
+  else if (line[0] === "#") out.cat = line.slice(1).trim();
+  else if (line) { const [title, hook, twist] = line.split("|"); out.push({ title, hook, twist, cat: out.cat, set: out.set || "videos" }); }
   return out;
 }, []);
