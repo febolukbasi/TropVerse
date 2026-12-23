@@ -1,0 +1,439 @@
+Every CSS unit,
+Elke CSS-eenheid,
+Her CSS birimi,
+Jede CSS-Einheit,
+Todas las unidades CSS,
+所有 CSS 单位，
+Все единицы CSS —
+
+converted live.
+meteen omgerekend.
+anında çevrilir.
+live umgerechnet.
+convertidas al instante.
+实时换算。
+с мгновенным пересчётом.
+
+Type in any field. Everything else updates. Double-click a field or click a table cell to copy.
+Typ in een veld en de rest past zich aan. Dubbelklik een veld of klik een cel om te kopiëren.
+Herhangi bir alana yaz, gerisi güncellenir. Kopyalamak için alana çift, hücreye tek tıkla.
+In ein Feld tippen, alles andere folgt. Doppelklick aufs Feld oder Klick auf eine Zelle kopiert.
+Escribe en cualquier campo y el resto cambia. Doble clic en un campo o clic en una celda para copiar.
+在任意框中输入，其余自动更新。双击输入框或点表格单元即可复制。
+Введи в любое поле — остальное обновится. Двойной клик по полю или клик по ячейке копирует.
+
+Settings
+Instellingen
+Ayarlar
+Einstellungen
+Ajustes
+设置
+Настройки
+
+Root font size
+Basislettergrootte
+Kök yazı boyutu
+Basis-Schriftgröße
+Tamaño raíz
+根字号
+Корневой размер шрифта
+
+(html, for rem)
+(html, voor rem)
+(html, rem için)
+(html, für rem)
+(html, para rem)
+（html，用于 rem）
+(html, для rem)
+
+Parent font size
+Lettergrootte ouder
+Üst öğe yazı boyutu
+Eltern-Schriftgröße
+Tamaño del padre
+父级字号
+Размер шрифта родителя
+
+(for em / %)
+(voor em / %)
+(em / % için)
+(für em / %)
+(para em / %)
+（用于 em / %）
+(для em / %)
+
+Viewport width
+Vensterbreedte
+Görünüm genişliği
+Viewport-Breite
+Ancho de ventana
+视口宽度
+Ширина окна
+
+Viewport height
+Vensterhoogte
+Görünüm yüksekliği
+Viewport-Höhe
+Alto de ventana
+视口高度
+Высота окна
+
+(for vw)
+(voor vw)
+(vw için)
+(für vw)
+(para vw)
+（用于 vw）
+(для vw)
+
+(for vh)
+(voor vh)
+(vh için)
+(für vh)
+(para vh)
+（用于 vh）
+(для vh)
+
+Decimals
+Decimalen
+Ondalık
+Dezimalen
+Decimales
+小数位
+Знаков после запятой
+
+Use my screen size
+Mijn schermformaat
+Ekran boyutumu kullan
+Meine Bildschirmgröße
+Usar mi pantalla
+用我的屏幕尺寸
+Размер моего экрана
+
+Main converter
+Hoofdomrekenaar
+Ana çevirici
+Hauptrechner
+Conversor principal
+主换算器
+Основной конвертер
+
+Converter
+Omrekenaar
+Çevirici
+Umrechner
+Conversor
+换算
+Конвертер
+
+Pixels
+Pixels
+Piksel
+Pixel
+Píxeles
+像素
+Пиксели
+
+Other CSS units
+Andere CSS-eenheden
+Diğer CSS birimleri
+Weitere CSS-Einheiten
+Otras unidades CSS
+其他 CSS 单位
+Другие единицы CSS
+
+Percent (font)
+Procent (letter)
+Yüzde (yazı)
+Prozent (Schrift)
+Porcentaje (fuente)
+百分比（字号）
+Проценты (шрифт)
+
+Points
+Punten
+Punto
+Punkt
+Puntos
+磅 (pt)
+Пункты
+
+Picas
+Pica
+Pika
+Pica
+Picas
+派卡
+Пики
+
+Centimeters
+Centimeters
+Santimetre
+Zentimeter
+Centímetros
+厘米
+Сантиметры
+
+Millimeters
+Millimeters
+Milimetre
+Millimeter
+Milímetros
+毫米
+Миллиметры
+
+Quarter-mm
+Kwart mm
+Çeyrek mm
+Viertel-mm
+Cuarto de mm
+四分之一毫米
+Четверть мм
+
+Viewport min
+Venster min
+Görünüm min
+Viewport min
+Ventana mín.
+视口较小边
+Меньшая сторона окна
+
+Viewport max
+Venster max
+Görünüm maks
+Viewport max
+Ventana máx.
+视口较大边
+Большая сторона окна
+
+Fluid clamp generator
+Vloeiende clamp-maker
+Akışkan clamp üretici
+Fluid-Clamp-Generator
+Generador clamp fluido
+流式 clamp 生成器
+Генератор clamp
+
+Fluid size —
+Vloeiende grootte:
+Akışkan boyut:
+Fluide Größe:
+Tamaño fluido:
+流式尺寸：
+Гибкий размер —
+
+Scales smoothly between two sizes across a viewport range. Uses the root font size above.
+Schaalt soepel tussen twee groottes over een vensterbereik. Gebruikt de basisgrootte hierboven.
+Görünüm aralığında iki boyut arasında yumuşakça ölçeklenir. Yukarıdaki kök boyutu kullanır.
+Skaliert stufenlos zwischen zwei Größen. Nutzt die Basisgröße oben.
+Escala suavemente entre dos tamaños. Usa el tamaño raíz de arriba.
+在视口范围内平滑缩放于两个尺寸之间，使用上方根字号。
+Плавно масштабирует между двумя размерами. Использует корневой размер выше.
+
+Min viewport
+Min. venster
+En küçük görünüm
+Min. Viewport
+Ventana mínima
+最小视口
+Мин. окно
+
+Max viewport
+Max. venster
+En büyük görünüm
+Max. Viewport
+Ventana máxima
+最大视口
+Макс. окно
+
+Reference table
+Naslagtabel
+Başvuru tablosu
+Referenztabelle
+Tabla de referencia
+参考表
+Справочная таблица
+
+Filter px…
+Filter px…
+px süz…
+px filtern…
+Filtrar px…
+筛选 px…
+Фильтр px…
+
+Filter table by pixel value
+Filter op pixelwaarde
+Piksel değerine göre süz
+Nach Pixelwert filtern
+Filtrar por píxeles
+按像素值筛选
+Фильтр по пикселям
+
+Cheat sheet
+Spiekbriefje
+Kopya kâğıdı
+Spickzettel
+Chuleta
+速查表
+Шпаргалка
+
+Quick notes
+Korte notities
+Kısa notlar
+Kurznotizen
+Notas rápidas
+要点
+Кратко
+
+Absolute. 1px = 1/96 of an inch in CSS.
+Absoluut. 1px = 1/96 inch in CSS.
+Mutlak. CSS'te 1px = 1/96 inç.
+Absolut. 1px = 1/96 Zoll in CSS.
+Absoluta. 1px = 1/96 de pulgada.
+绝对单位。CSS 中 1px = 1/96 英寸。
+Абсолютная. 1px = 1/96 дюйма в CSS.
+
+Relative to the
+Relatief t.o.v. de
+Şuna göre:
+Relativ zur
+Relativa a la fuente
+相对于
+Относительно
+
+root
+basis
+kök
+Wurzel
+raíz
+根元素
+корня
+
+) font size. Predictable — best for spacing and type.
+)-lettergrootte. Voorspelbaar, ideaal voor ruimte en tekst.
+) yazı boyutu. Öngörülebilir, boşluk ve yazı için ideal.
+)-Schriftgröße. Berechenbar, ideal für Abstände und Text.
+). Predecible: ideal para espacios y texto.
+）字号。可预测，适合间距和文字。
+) размера шрифта. Предсказуемо — для отступов и текста.
+
+parent
+ouder
+üst öğe
+Eltern
+del padre
+父级
+родителя
+
+element's font size. Compounds when nested — great for padding that scales with a component's text.
+element. Stapelt bij nesten; handig voor padding die met de tekst meeschaalt.
+öğenin yazı boyutu. İç içe katlanır; metinle ölçeklenen iç boşluk için iyi.
+element. Multipliziert sich beim Verschachteln; gut für mitwachsendes Padding.
+. Se acumula al anidar: ideal para padding que crece con el texto.
+元素字号。嵌套时会叠加，适合随文字缩放的内边距。
+элемента. Накапливается при вложенности — удобно для отступов под текст.
+
+For
+Voor
+Şunda:
+Bei
+Para
+对于
+Для
+
+: relative to the parent font size (100% = 1em).
+: relatief t.o.v. de ouder (100% = 1em).
+: üst öğenin boyutuna göre (100% = 1em).
+: relativ zur Elterngröße (100% = 1em).
+: relativo al padre (100% = 1em).
+：相对父级字号（100% = 1em）。
+: от размера родителя (100% = 1em).
+
+1% of the viewport width / height.
+1% van de vensterbreedte/-hoogte.
+Görünüm genişlik/yüksekliğinin %1'i.
+1 % der Viewport-Breite/-Höhe.
+1 % del ancho/alto de la ventana.
+视口宽/高的 1%。
+1% ширины/высоты окна.
+
+Print unit. 1pt = 1/72 inch = 1.333px.
+Drukeenheid. 1pt = 1/72 inch = 1,333px.
+Baskı birimi. 1pt = 1/72 inç = 1,333px.
+Druckeinheit. 1pt = 1/72 Zoll = 1,333px.
+Unidad de imprenta. 1pt = 1/72 in = 1,333px.
+印刷单位。1pt = 1/72 英寸 = 1.333px。
+Типографская. 1pt = 1/72 дюйма = 1,333px.
+
+Formula:
+Formule:
+Formül:
+Formel:
+Fórmula:
+公式：
+Формула:
+
+Works offline · No tracking · Settings are saved in your browser
+Werkt offline · Geen tracking · Instellingen blijven in je browser
+Çevrimdışı çalışır · İzleme yok · Ayarlar tarayıcında
+Offline · Kein Tracking · Einstellungen im Browser
+Funciona sin conexión · Sin rastreo · Ajustes en tu navegador
+可离线 · 无跟踪 · 设置保存在浏览器
+Работает офлайн · Без слежки · Настройки в браузере
+
+Viewport set to {n} × {n1}
+Venster ingesteld op {n} × {n1}
+Görünüm {n} × {n1} yapıldı
+Viewport auf {n} × {n1}
+Ventana: {n} × {n1}
+视口设为 {n} × {n1}
+Окно: {n} × {n1}
+
+Settings reset
+Instellingen hersteld
+Ayarlar sıfırlandı
+Einstellungen zurückgesetzt
+Ajustes restablecidos
+设置已重置
+Настройки сброшены
+
+Fill in all four values.
+Vul alle vier de waarden in.
+Dört değeri de gir.
+Alle vier Werte eingeben.
+Rellena los cuatro valores.
+请填写全部四个值。
+Заполни все четыре значения.
+
+Max viewport must be larger than min viewport.
+Max. venster moet groter zijn dan min.
+En büyük görünüm en küçükten büyük olmalı.
+Max. Viewport muss größer als min. sein.
+La ventana máxima debe superar la mínima.
+最大视口须大于最小视口。
+Макс. окно должно быть больше минимального.
+
+Copy failed — select and copy manually
+Kopiëren mislukt; selecteer en kopieer zelf
+Kopyalanamadı, elle kopyala
+Kopieren fehlgeschlagen, manuell kopieren
+Error al copiar; hazlo a mano
+复制失败，请手动复制
+Не скопировалось — сделай вручную
+
+Copied: {x}
+Gekopieerd: {x}
+Kopyalandı: {x}
+Kopiert: {x}
+Copiado: {x}
+已复制：{x}
+Скопировано: {x}
+
+TropValue · CSS unit converter
+TropValue · CSS-eenheden omrekenen
+TropValue · CSS birim çevirici
+TropValue · CSS-Einheiten umrechnen
+TropValue · Conversor de unidades CSS
+TropValue · CSS 单位换算
+TropValue · Конвертер единиц CSS
