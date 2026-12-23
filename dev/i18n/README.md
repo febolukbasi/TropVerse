@@ -25,6 +25,9 @@ One block = 7 lines, blocks separated by an empty line. Order: English, nl, tr, 
 - Don't decide anything by reading a label back from the page (`textContent`): it may be translated.
   `TropVerse.t("text")` translates a string yourself (canvas drawings, search).
 
+**Long lesson texts** go in `lessons/<name>.txt` (same format). They are built to
+`assets/i18n/<name>.<lang>.js` and loaded only by pages with `data-lessons="<name>"` on the tropverse.js tag.
+
 Find what is missing (run from the repo root):
 
     python3 -m http.server 8765 &

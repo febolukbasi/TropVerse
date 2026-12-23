@@ -166,6 +166,7 @@
     window.TropLang = lang;
     root.lang = lang === "zh" ? "zh-CN" : lang;
     var files = [base + "assets/i18n.js", base + "assets/i18n/" + lang + ".js"];
+    if (opt("lessons")) files.push(base + "assets/i18n/" + opt("lessons") + "." + lang + ".js"); // long texts, only where they are shown
     if (document.readyState === "loading") // written here so it runs before the tool's own scripts
       document.write(files.map(function (f) { return '<script src="' + f.replace(/"/g, "&quot;") + '"><\/script>'; }).join(""));
     else files.forEach(function (f) { var sc = document.createElement("script"); sc.src = f; sc.async = false; document.head.appendChild(sc); });
