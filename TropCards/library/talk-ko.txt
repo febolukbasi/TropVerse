@@ -1,0 +1,99 @@
+## talk-ko-meet
+안녕하세요! 처음 뵙는 것 같아요. 저는 안나예요. | annyeonghaseyo! cheoeum boemneun geot gatayo. jeoneun Annayeyo. | Hi! I don't think we've met. I'm Anna.
+반가워요, 안나 씨. 저는 다니엘이에요. | bangawoyo, Anna ssi. jeoneun Daniel-ieyo. | Nice to meet you, Anna. I'm Daniel.
+어디에서 오셨어요? | eodieseo osyeosseoyo? | Where are you from?
+영국에서 왔는데, 지금은 여기에 살아요. | yeonggugeseo wanneunde, jigeumeun yeogie sarayo. | I'm from England, but I live here now.
+무슨 일을 하세요? | museun ireul haseyo? | What do you do?
+병원에서 일해요. 안나 씨는요? | byeongwoneseo ilhaeyo. Anna ssineunyo? | I work in a hospital. And you?
+저는 학생이에요. 역사를 공부해요. | jeoneun haksaeng-ieyo. yeoksareul gongbuhaeyo. | I'm a student. I'm studying history.
+한국어를 배운 지 얼마나 됐어요? | hangugeoreul baeun ji eolmana dwaesseoyo? | How long have you been learning the language?
+일 년쯤 됐어요. 쉽지 않지만 재미있어요. | il lyeonjjeum dwaesseoyo. swipji anchiman jaemiisseoyo. | About a year. It's not easy, but I like it.
+정말 잘하시네요. 또 봐요! | jeongmal jalhasineyo. tto bwayo! | You speak very well. See you soon!
+## talk-ko-cafe
+어서 오세요! 주문하시겠어요? | eoseo oseyo! jumunhasigesseoyo? | Good morning! What can I get you?
+카페라테 한 잔 주세요. | kaperate han jan juseyo. | A coffee with milk, please.
+작은 걸로 드릴까요, 큰 걸로 드릴까요? | jageun geollo deurilkkayo, keun geollo deurilkkayo? | Small or large?
+큰 걸로 주세요. | keun geollo juseyo. | Large, please.
+드실 것도 필요하세요? | deusil geotdo piryohaseyo? | Anything to eat?
+뭐가 맛있어요? | mwoga masisseoyo? | What do you recommend?
+오늘은 사과 케이크가 아주 맛있어요. | oneureun sagwa keikeuga aju masisseoyo. | The apple cake is very good today.
+그럼 사과 케이크 한 조각 주세요. | geureom sagwa keikeu han jogak juseyo. | Then I'll have a piece of apple cake.
+여기에서 드세요, 아니면 가져가세요? | yeogieseo deuseyo, animyeon gajyeogaseyo? | For here or to take away?
+여기에서 먹을게요. 얼마예요? | yeogieseo meogeulgeyo. eolmayeyo? | Here, please. How much is it?
+육천오백 원입니다. | yukcheon obaek wonimnida. | That's six fifty, please.
+## talk-ko-way
+실례합니다, 좀 도와주시겠어요? | sillyehamnida, jom dowajusigesseoyo? | Excuse me, can you help me?
+그럼요. 어디에 가세요? | geureomnyo. eodie gaseyo? | Of course. Where do you want to go?
+기차역을 찾고 있어요. | gichayeogeul chatgo isseoyo. | I'm looking for the train station.
+쭉 가다가 신호등에서 왼쪽으로 도세요. | jjuk gadaga sinhodeung-eseo oenjjogeuro doseyo. | Go straight on, then turn left at the traffic lights.
+멀어요? | meoreoyo? | Is it far?
+아니요, 걸어서 십 분쯤 걸려요. | aniyo, georeoseo sip bunjjeum geollyeoyo. | No, it's about ten minutes on foot.
+버스를 타도 돼요? | beoseureul tado dwaeyo? | Can I take a bus?
+네, 오 번 버스를 타세요. 정류장은 저쪽이에요. | ne, o beon beoseureul taseyo. jeongnyujang-eun jeojjogieyo. | Yes, the number five. The stop is over there.
+표는 어디에서 살 수 있어요? | pyoneun eodieseo sal su isseoyo? | Where can I buy a ticket?
+버스 안에서 카드로 낼 수 있어요. | beoseu aneseo kadeuro nael su isseoyo. | You can pay on the bus with your card.
+정말 감사합니다! | jeongmal gamsahamnida! | Thank you very much!
+아니에요. 잘 가세요! | anieyo. jal gaseyo! | You're welcome. Have a good trip!
+## talk-ko-shop
+어서 오세요. 무엇을 도와 드릴까요? | eoseo oseyo. mueoseul dowa deurilkkayo? | Hello, can I help you?
+네, 재킷을 찾고 있어요. | ne, jaekiseul chatgo isseoyo. | Yes, I'm looking for a jacket.
+사이즈가 어떻게 되세요? | saijeuga eotteoke doeseyo? | What size are you?
+미디엄인 것 같아요. 검은색 있어요? | midieomin geot gatayo. geomeunsaek isseoyo? | Medium, I think. Do you have it in black?
+네, 여기 있어요. | ne, yeogi isseoyo. | Yes, here it is.
+입어 봐도 돼요? | ibeo bwado dwaeyo? | Can I try it on?
+그럼요. 탈의실은 안쪽에 있어요. | geureomnyo. taruisireun anjjoge isseoyo. | Of course. The fitting rooms are at the back.
+좀 커요. 더 작은 거 있어요? | jom keoyo. deo jageun geo isseoyo? | It's a bit too big. Do you have a smaller one?
+여기 더 작은 거 있어요. | yeogi deo jageun geo isseoyo. | Here is a smaller one.
+이게 잘 맞아요. 얼마예요? | ige jal majayo. eolmayeyo? | This one fits well. How much is it?
+할인해서 사만 원입니다. | harinhaeseo saman wonimnida. | It's forty, with the discount.
+좋아요, 이걸로 할게요. | joayo, igeollo halgeyo. | Great, I'll take it.
+## talk-ko-doctor
+안녕하세요. 어디가 불편하세요? | annyeonghaseyo. eodiga bulpyeonhaseyo? | Good morning. What's the problem?
+몸이 안 좋아요. 목이 아프고 머리도 아파요. | momi an joayo. mogi apeugo meorido apayo. | I don't feel well. I have a sore throat and a headache.
+언제부터요? | eonjebuteoyo? | Since when?
+그저께부터요. | geujeokkebuteoyo. | Since the day before yesterday.
+열이 있어요? | yeori isseoyo? | Do you have a fever?
+네, 조금 있어요. | ne, jogeum isseoyo. | Yes, a little.
+약 알레르기가 있으세요? | yak allereugiga isseuseyo? | Are you allergic to any medicine?
+아니요, 없는 것 같아요. | aniyo, eomneun geot gatayo. | No, I don't think so.
+감기인 것 같아요. 물을 많이 드시고 푹 쉬세요. | gamgiin geot gatayo. mureul mani deusigo puk swiseyo. | It's probably a cold. Drink plenty of water and rest.
+약을 먹어야 돼요? | yageul meogeoya dwaeyo? | Do I need any medicine?
+이 약을 하루에 두 번 드세요. 심해지면 다시 오세요. | i yageul harue du beon deuseyo. simhaejimyeon dasi oseyo. | Take this twice a day. Come back if it gets worse.
+감사합니다, 선생님. | gamsahamnida, seonsaengnim. | Thank you, doctor.
+## talk-ko-phone
+감사합니다, 무엇을 도와 드릴까요? | gamsahamnida, mueoseul dowa deurilkkayo? | Good evening, how can I help you?
+안녕하세요. 토요일에 예약하고 싶은데요. | annyeonghaseyo. toyoire yeyakago sipeundeyo. | Good evening. I'd like to book a table for Saturday.
+몇 분이세요? | myeot buniseyo? | For how many people?
+네 명이에요. | ne myeong-ieyo. | For four people.
+몇 시로 해 드릴까요? | myeot siro hae deurilkkayo? | What time would you like?
+가능하면 여덟 시로 해 주세요. | ganeunghamyeon yeodeol siro hae juseyo. | At eight o'clock, if possible.
+죄송합니다, 여덟 시는 자리가 다 찼어요. 여덟 시 반은 괜찮으세요? | joesonghamnida, yeodeol sineun jariga da chasseoyo. yeodeol si baneun gwaenchaneuseyo? | I'm sorry, we're full at eight. Is half past eight all right?
+네, 괜찮아요. | ne, gwaenchanayo. | Yes, that's fine.
+성함이 어떻게 되세요? | seonghami eotteoke doeseyo? | What name is it, please?
+다니엘이에요. | Daniel-ieyo. | The name is Daniel.
+알겠습니다. 토요일에 뵙겠습니다! | algetseumnida. toyoire boepgetseumnida! | Perfect. See you on Saturday!
+감사합니다. 안녕히 계세요. | gamsahamnida. annyeonghi gyeseyo. | Thank you, goodbye.
+## talk-ko-hotel
+안녕하세요. 예약했는데요. | annyeonghaseyo. yeyakaenneundeyo. | Good evening. I have a reservation.
+어서 오세요! 성함이 어떻게 되세요? | eoseo oseyo! seonghami eotteoke doeseyo? | Welcome! What is your name?
+안나 브라운이에요. | Anna Beuraunieyo. | My name is Anna Brown.
+여권 좀 보여 주시겠어요? | yeogwon jom boyeo jusigesseoyo? | Can I see your passport, please?
+여기 있어요. | yeogi isseoyo. | Here you are.
+객실은 이 층 십이 호입니다. | gaeksireun i cheung sibi hoimnida. | You're in room twelve, on the second floor.
+조식이 포함돼 있어요? | josigi pohamdwae isseoyo? | Is breakfast included?
+네, 일곱 시부터 열 시까지예요. | ne, ilgop sibuteo yeol sikkajiyeyo. | Yes, it's from seven to ten.
+와이파이 비밀번호가 뭐예요? | waipai bimilbeonhoga mwoyeyo? | What's the Wi-Fi password?
+카드 키에 적혀 있어요. | kadeu kie jeokyeo isseoyo. | It's written on your key card.
+좋아요. 체크아웃은 몇 시예요? | joayo. chekeuauseun myeot siyeyo? | Great. What time do we need to check out?
+열한 시까지예요. 편히 쉬세요! | yeolhan sikkajiyeyo. pyeonhi swiseyo! | By eleven. Enjoy your stay!
+## talk-ko-plans
+이번 주말에 시간 있어요? | ibeon jumare sigan isseoyo? | Are you free this weekend?
+토요일은 바쁜데 일요일은 괜찮아요. | toyoireun bappeunde iryoireun gwaenchanayo. | I'm busy on Saturday, but Sunday is fine.
+영화 보러 갈까요? | yeonghwa boreo galkkayo? | Shall we go to the cinema?
+날씨가 좋으면 산책하는 게 더 좋아요. | nalssiga joeumyeon sanchaekaneun ge deo joayo. | I'd rather go for a walk, if the weather's nice.
+좋은 생각이에요. 어디에서 만날까요? | joeun saenggagieyo. eodieseo mannalkkayo? | Good idea. Where shall we meet?
+역 앞에서 만날까요? | yeok apeseo mannalkkayo? | In front of the station?
+좋아요. 몇 시에요? | joayo. myeot sieyo? | OK. What time?
+세 시 괜찮아요? | se si gwaenchanayo? | Is three o'clock all right?
+좋아요. 비가 오면 커피 마셔요. | joayo. biga omyeon keopi masyeoyo. | Perfect. If it rains, we can have a coffee.
+좋아요, 일요일에 봐요! | joayo, iryoire bwayo! | Great, see you on Sunday!

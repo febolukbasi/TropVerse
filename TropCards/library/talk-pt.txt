@@ -1,0 +1,99 @@
+## talk-pt-meet
+Olá! Acho que não nos conhecemos. Sou a Anna. |  | Hi! I don't think we've met. I'm Anna.
+Muito prazer, Anna. Sou o Daniel. |  | Nice to meet you, Anna. I'm Daniel.
+De onde és? |  | Where are you from?
+Sou de Inglaterra, mas agora moro aqui. |  | I'm from England, but I live here now.
+O que é que fazes? |  | What do you do?
+Trabalho num hospital. E tu? |  | I work in a hospital. And you?
+Sou estudante. Estudo História. |  | I'm a student. I'm studying history.
+Há quanto tempo estás a aprender a língua? |  | How long have you been learning the language?
+Há cerca de um ano. Não é fácil, mas gosto. |  | About a year. It's not easy, but I like it.
+Falas muito bem. Até breve! |  | You speak very well. See you soon!
+## talk-pt-cafe
+Bom dia! O que vai ser? |  | Good morning! What can I get you?
+Um café com leite, por favor. |  | A coffee with milk, please.
+Pequeno ou grande? |  | Small or large?
+Grande, por favor. |  | Large, please.
+Quer alguma coisa para comer? |  | Anything to eat?
+O que me recomenda? |  | What do you recommend?
+O bolo de maçã está muito bom hoje. |  | The apple cake is very good today.
+Então quero uma fatia de bolo de maçã. |  | Then I'll have a piece of apple cake.
+É para comer aqui ou para levar? |  | For here or to take away?
+É para aqui, por favor. Quanto é? |  | Here, please. How much is it?
+São seis e cinquenta, por favor. |  | That's six fifty, please.
+## talk-pt-way
+Desculpe, pode ajudar-me? |  | Excuse me, can you help me?
+Claro. Aonde quer ir? |  | Of course. Where do you want to go?
+Estou à procura da estação de comboios. |  | I'm looking for the train station.
+Siga em frente e depois vire à esquerda no semáforo. |  | Go straight on, then turn left at the traffic lights.
+É longe? |  | Is it far?
+Não, são cerca de dez minutos a pé. |  | No, it's about ten minutes on foot.
+Posso apanhar um autocarro? |  | Can I take a bus?
+Sim, o número cinco. A paragem é ali. |  | Yes, the number five. The stop is over there.
+Onde posso comprar um bilhete? |  | Where can I buy a ticket?
+Pode pagar com cartão no autocarro. |  | You can pay on the bus with your card.
+Muito obrigada! |  | Thank you very much!
+De nada. Boa viagem! |  | You're welcome. Have a good trip!
+## talk-pt-shop
+Olá, posso ajudar? |  | Hello, can I help you?
+Sim, estou à procura de um casaco. |  | Yes, I'm looking for a jacket.
+Que tamanho veste? |  | What size are you?
+O M, acho eu. Tem em preto? |  | Medium, I think. Do you have it in black?
+Sim, aqui está. |  | Yes, here it is.
+Posso experimentar? |  | Can I try it on?
+Claro. Os provadores são lá ao fundo. |  | Of course. The fitting rooms are at the back.
+Está um pouco grande. Tem um mais pequeno? |  | It's a bit too big. Do you have a smaller one?
+Aqui está um mais pequeno. |  | Here is a smaller one.
+Este fica-me bem. Quanto custa? |  | This one fits well. How much is it?
+São quarenta, com o desconto. |  | It's forty, with the discount.
+Ótimo, vou levar. |  | Great, I'll take it.
+## talk-pt-doctor
+Bom dia. O que se passa? |  | Good morning. What's the problem?
+Não me sinto bem. Dói-me a garganta e a cabeça. |  | I don't feel well. I have a sore throat and a headache.
+Desde quando? |  | Since when?
+Desde anteontem. |  | Since the day before yesterday.
+Tem febre? |  | Do you have a fever?
+Sim, um pouco. |  | Yes, a little.
+É alérgico a algum medicamento? |  | Are you allergic to any medicine?
+Não, acho que não. |  | No, I don't think so.
+Provavelmente é uma constipação. Beba muita água e descanse. |  | It's probably a cold. Drink plenty of water and rest.
+Preciso de algum medicamento? |  | Do I need any medicine?
+Tome isto duas vezes por dia. Volte se piorar. |  | Take this twice a day. Come back if it gets worse.
+Obrigado, senhor doutor. |  | Thank you, doctor.
+## talk-pt-phone
+Boa noite, em que posso ajudar? |  | Good evening, how can I help you?
+Boa noite. Queria reservar uma mesa para sábado. |  | Good evening. I'd like to book a table for Saturday.
+Para quantas pessoas? |  | For how many people?
+Para quatro pessoas. |  | For four people.
+A que horas? |  | What time would you like?
+Às oito, se for possível. |  | At eight o'clock, if possible.
+Lamento, às oito está tudo cheio. Pode ser às oito e meia? |  | I'm sorry, we're full at eight. Is half past eight all right?
+Sim, está ótimo. |  | Yes, that's fine.
+Em que nome, por favor? |  | What name is it, please?
+Em nome de Daniel. |  | The name is Daniel.
+Perfeito. Até sábado! |  | Perfect. See you on Saturday!
+Obrigado, boa noite. |  | Thank you, goodbye.
+## talk-pt-hotel
+Boa noite. Tenho uma reserva. |  | Good evening. I have a reservation.
+Bem-vinda! Como se chama? |  | Welcome! What is your name?
+Chamo-me Anna Brown. |  | My name is Anna Brown.
+Posso ver o seu passaporte, por favor? |  | Can I see your passport, please?
+Aqui está. |  | Here you are.
+Fica no quarto doze, no segundo andar. |  | You're in room twelve, on the second floor.
+O pequeno-almoço está incluído? |  | Is breakfast included?
+Sim, é das sete às dez. |  | Yes, it's from seven to ten.
+Qual é a palavra-passe do wi-fi? |  | What's the Wi-Fi password?
+Está escrita no cartão do quarto. |  | It's written on your key card.
+Ótimo. A que horas temos de fazer o check-out? |  | Great. What time do we need to check out?
+Até às onze. Boa estadia! |  | By eleven. Enjoy your stay!
+## talk-pt-plans
+Estás livre este fim de semana? |  | Are you free this weekend?
+No sábado estou ocupado, mas no domingo pode ser. |  | I'm busy on Saturday, but Sunday is fine.
+Vamos ao cinema? |  | Shall we go to the cinema?
+Prefiro dar um passeio, se estiver bom tempo. |  | I'd rather go for a walk, if the weather's nice.
+Boa ideia. Onde nos encontramos? |  | Good idea. Where shall we meet?
+Em frente à estação? |  | In front of the station?
+Está bem. A que horas? |  | OK. What time?
+Pode ser às três? |  | Is three o'clock all right?
+Perfeito. Se chover, podemos tomar um café. |  | Perfect. If it rains, we can have a coffee.
+Ótimo, até domingo! |  | Great, see you on Sunday!

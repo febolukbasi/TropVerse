@@ -1,0 +1,99 @@
+## talk-es-meet
+¡Hola! Creo que no nos conocemos. Soy Anna. |  | Hi! I don't think we've met. I'm Anna.
+Encantado, Anna. Yo soy Daniel. |  | Nice to meet you, Anna. I'm Daniel.
+¿De dónde eres? |  | Where are you from?
+Soy de Inglaterra, pero ahora vivo aquí. |  | I'm from England, but I live here now.
+¿A qué te dedicas? |  | What do you do?
+Trabajo en un hospital. ¿Y tú? |  | I work in a hospital. And you?
+Soy estudiante. Estudio Historia. |  | I'm a student. I'm studying history.
+¿Cuánto tiempo llevas aprendiendo el idioma? |  | How long have you been learning the language?
+Alrededor de un año. No es fácil, pero me gusta. |  | About a year. It's not easy, but I like it.
+Hablas muy bien. ¡Hasta pronto! |  | You speak very well. See you soon!
+## talk-es-cafe
+¡Buenos días! ¿Qué le pongo? |  | Good morning! What can I get you?
+Un café con leche, por favor. |  | A coffee with milk, please.
+¿Pequeño o grande? |  | Small or large?
+Grande, por favor. |  | Large, please.
+¿Algo de comer? |  | Anything to eat?
+¿Qué me recomienda? |  | What do you recommend?
+La tarta de manzana está muy buena hoy. |  | The apple cake is very good today.
+Entonces, un trozo de tarta de manzana. |  | Then I'll have a piece of apple cake.
+¿Para tomar aquí o para llevar? |  | For here or to take away?
+Para aquí, por favor. ¿Cuánto es? |  | Here, please. How much is it?
+Son seis cincuenta, por favor. |  | That's six fifty, please.
+## talk-es-way
+Perdone, ¿puede ayudarme? |  | Excuse me, can you help me?
+Claro. ¿Adónde quiere ir? |  | Of course. Where do you want to go?
+Busco la estación de tren. |  | I'm looking for the train station.
+Siga todo recto y luego gire a la izquierda en el semáforo. |  | Go straight on, then turn left at the traffic lights.
+¿Está lejos? |  | Is it far?
+No, está a unos diez minutos a pie. |  | No, it's about ten minutes on foot.
+¿Puedo ir en autobús? |  | Can I take a bus?
+Sí, el número cinco. La parada está allí. |  | Yes, the number five. The stop is over there.
+¿Dónde puedo comprar el billete? |  | Where can I buy a ticket?
+Puede pagar con tarjeta en el autobús. |  | You can pay on the bus with your card.
+¡Muchas gracias! |  | Thank you very much!
+De nada. ¡Buen viaje! |  | You're welcome. Have a good trip!
+## talk-es-shop
+Hola, ¿puedo ayudarle? |  | Hello, can I help you?
+Sí, busco una chaqueta. |  | Yes, I'm looking for a jacket.
+¿Qué talla usa? |  | What size are you?
+La mediana, creo. ¿La tiene en negro? |  | Medium, I think. Do you have it in black?
+Sí, aquí la tiene. |  | Yes, here it is.
+¿Puedo probármela? |  | Can I try it on?
+Claro. Los probadores están al fondo. |  | Of course. The fitting rooms are at the back.
+Me queda un poco grande. ¿Tiene una más pequeña? |  | It's a bit too big. Do you have a smaller one?
+Aquí tiene una más pequeña. |  | Here is a smaller one.
+Esta me queda bien. ¿Cuánto cuesta? |  | This one fits well. How much is it?
+Son cuarenta, con el descuento. |  | It's forty, with the discount.
+Muy bien, me la llevo. |  | Great, I'll take it.
+## talk-es-doctor
+Buenos días. ¿Qué le pasa? |  | Good morning. What's the problem?
+No me encuentro bien. Me duelen la garganta y la cabeza. |  | I don't feel well. I have a sore throat and a headache.
+¿Desde cuándo? |  | Since when?
+Desde anteayer. |  | Since the day before yesterday.
+¿Tiene fiebre? |  | Do you have a fever?
+Sí, un poco. |  | Yes, a little.
+¿Es alérgico a algún medicamento? |  | Are you allergic to any medicine?
+No, creo que no. |  | No, I don't think so.
+Probablemente es un resfriado. Beba mucha agua y descanse. |  | It's probably a cold. Drink plenty of water and rest.
+¿Necesito algún medicamento? |  | Do I need any medicine?
+Tome esto dos veces al día. Vuelva si empeora. |  | Take this twice a day. Come back if it gets worse.
+Gracias, doctor. |  | Thank you, doctor.
+## talk-es-phone
+Buenas tardes, ¿en qué puedo ayudarle? |  | Good evening, how can I help you?
+Buenas tardes. Quisiera reservar una mesa para el sábado. |  | Good evening. I'd like to book a table for Saturday.
+¿Para cuántas personas? |  | For how many people?
+Para cuatro personas. |  | For four people.
+¿A qué hora? |  | What time would you like?
+A las ocho, si es posible. |  | At eight o'clock, if possible.
+Lo siento, a las ocho está todo completo. ¿Le va bien a las ocho y media? |  | I'm sorry, we're full at eight. Is half past eight all right?
+Sí, está bien. |  | Yes, that's fine.
+¿A nombre de quién, por favor? |  | What name is it, please?
+A nombre de Daniel. |  | The name is Daniel.
+Perfecto. ¡Hasta el sábado! |  | Perfect. See you on Saturday!
+Gracias, adiós. |  | Thank you, goodbye.
+## talk-es-hotel
+Buenas noches. Tengo una reserva. |  | Good evening. I have a reservation.
+¡Bienvenida! ¿Cómo se llama? |  | Welcome! What is your name?
+Me llamo Anna Brown. |  | My name is Anna Brown.
+¿Me permite su pasaporte, por favor? |  | Can I see your passport, please?
+Aquí tiene. |  | Here you are.
+Tiene la habitación doce, en la segunda planta. |  | You're in room twelve, on the second floor.
+¿El desayuno está incluido? |  | Is breakfast included?
+Sí, es de siete a diez. |  | Yes, it's from seven to ten.
+¿Cuál es la contraseña del wifi? |  | What's the Wi-Fi password?
+Está escrita en la tarjeta de la habitación. |  | It's written on your key card.
+Muy bien. ¿A qué hora hay que dejar la habitación? |  | Great. What time do we need to check out?
+Antes de las once. ¡Que disfrute de su estancia! |  | By eleven. Enjoy your stay!
+## talk-es-plans
+¿Estás libre este fin de semana? |  | Are you free this weekend?
+El sábado estoy ocupado, pero el domingo me va bien. |  | I'm busy on Saturday, but Sunday is fine.
+¿Vamos al cine? |  | Shall we go to the cinema?
+Prefiero dar un paseo, si hace buen tiempo. |  | I'd rather go for a walk, if the weather's nice.
+Buena idea. ¿Dónde quedamos? |  | Good idea. Where shall we meet?
+¿Delante de la estación? |  | In front of the station?
+Vale. ¿A qué hora? |  | OK. What time?
+¿Te va bien a las tres? |  | Is three o'clock all right?
+Perfecto. Si llueve, podemos tomar un café. |  | Perfect. If it rains, we can have a coffee.
+Genial, ¡hasta el domingo! |  | Great, see you on Sunday!

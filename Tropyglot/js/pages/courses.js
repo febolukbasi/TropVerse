@@ -3,6 +3,9 @@
 // TropVerse styles and Tropyglot's styles never mix.
 import { store } from '../store.js';
 import { esc } from '../ui.js';
+import { t } from '../i18n.js';
+import { langName } from '../languages.js';
+import { TALK_LANGS, TALK_SCENES } from '../talk.js';
 
 const TOOLS = {
   mandarin: { load: () => import('../tools/mandarin.js'), lang: 'zh-CN', title: 'Speak Mandarin in 30 days', sub: 'One hour a day for small talk and travel in China: today\'s lesson and timer, tones, tricky sounds, flashcards, shadowing, role-plays and listening.' },
@@ -35,7 +38,27 @@ export async function courses(view) {
       ${card('ko', '한국어', 'Korean in 30 days', 'Hangul in week 1, then small talk, travel and real conversations, with flashcards, shadowing, role-plays and listening.', st('tropkorean.v1', 135), '#/korean')}
       ${card('ja', 'かな', 'Japanese kana', 'Learn hiragana and katakana: type romaji, pick the kana, and read real words.', knStatus, '#/kana', '<a class="btn btn-ghost" href="#/scripts?s=hiragana">Chart and writing</a>')}
       ${card('ko', '한글', 'Korean Hangul', 'Learn the Korean alphabet: how letters build syllable blocks, with a chart, practice and writing.', 'Letters and syllable blocks', '#/scripts?s=hangul')}
-    </div>`;
+    </div>
+    <section class="talk" id="talk"></section>`;
+  talk(view.querySelector('#talk'));
+}
+
+/* everyday conversations: pick a language, then a situation */
+function talk(box) {
+  const known = (c) => TALK_LANGS.some(([, l]) => l === c);
+  const mine = readJSON('tg.talkLang') || store.data.targetLangs.find(known) || 'es';
+  const code = (TALK_LANGS.find(([, l]) => l === mine) || TALK_LANGS[0])[0];
+  box.innerHTML = `<h2>${t('talkTitle')}</h2><p class="muted">${t('talkSub')}</p>
+    <div class="talk-langs" role="group">${TALK_LANGS.map(([, l]) => `<button type="button" class="btn btn-sm ${l === mine ? 'btn-primary' : 'btn-ghost'}" data-l="${l}" aria-pressed="${l === mine}">${esc(langName(l))}</button>`).join('')}</div>
+    <div class="talk-grid">${TALK_SCENES.map(([s, emoji]) => `<a class="card talk-card" href="#/study?talk=${code}-${s}"><span aria-hidden="true">${emoji}</span><strong>${t('talk_' + s)}</strong></a>`).join('')}</div>
+    ${code === 'en' ? '' : `<p class="small"><a class="link" href="../TropCards/">${t('talkCards')}</a></p>`}`;
+  box.onclick = (e) => {
+    const b = e.target.closest('[data-l]');
+    if (!b) return;
+    try { localStorage.setItem('tg.talkLang', JSON.stringify(b.dataset.l)); } catch { /* */ }
+    talk(box);
+    box.querySelector(`[data-l="${b.dataset.l}"]`).focus();
+  };
 }
 
 async function host(key, view, params) {

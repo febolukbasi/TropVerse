@@ -143,14 +143,14 @@ window.TropLibrary = (app) => {
     peeking = key;
     box.innerHTML = `<div class="lib-dhead"><span class="deck-icon">${esc(d.icon)}</span><div class="lib-text"><h2 id="libTitle">${esc(d.name)}</h2><span class="tv-small">${esc(d.desc)} · ${d.n} cards</span></div></div>
       <div class="lib-dbody"><p class="tv-small">Loading…</p></div>
-      <div class="lib-dfoot"><span class="tv-small"></span><button type="button" class="tv-btn tv-btn--ghost" data-close>Close</button>
+      <div class="lib-dfoot"><span class="tv-small"></span>${key.startsWith("talk-") ? `<a class="tv-btn tv-btn--ghost" href="../Tropyglot/#/study?talk=${key.slice(5)}">Practise in Tropyglot</a>` : ""}<button type="button" class="tv-btn tv-btn--ghost" data-close>Close</button>
       ${mine ? `<button type="button" class="tv-btn" data-go="#/deck/${mine.id}">Open my deck</button>` : `<button type="button" class="tv-btn tv-btn--primary" data-lib="${key}">Add deck</button>`}</div>`;
     if (!box.open) box.showModal();
     let cards;
     try { cards = await cardsOf(d); } catch (e) { if (peeking === key) box.querySelector(".lib-dbody p").textContent = "Couldn't load the cards. Check your connection."; return; }
     if (peeking !== key) return;
     const reading = cards.some((c) => c.r);
-    box.querySelector(".lib-dbody").innerHTML = `<table class="tv-table"><tbody>${cards.map((c) => `<tr><td>${esc(c.f)}</td>${reading ? `<td class="c-read">${esc(c.r)}</td>` : ""}<td>${esc(c.b)}</td></tr>`).join("")}</tbody></table>`;
+    box.querySelector(".lib-dbody").innerHTML = `<table class="tv-table" translate="no"><tbody>${cards.map((c) => `<tr><td>${esc(c.f)}</td>${reading ? `<td class="c-read">${esc(c.r)}</td>` : ""}<td>${esc(c.b)}</td></tr>`).join("")}</tbody></table>`;
     const mineCards = owned(), dup = cards.filter((c) => mineCards.has(cardKey(c))).length;
     if (dup && !mine) box.querySelector(".lib-dfoot .tv-small").textContent = `${dup} already in your decks, so they're left out`;
   }

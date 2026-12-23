@@ -78,7 +78,7 @@ export async function home(view) {
 
 function historyCard(v) {
   const pct = Math.round((v.progress || 0) * 100);
-  const href = v.id && v.source !== 'paste' ? `#/study?v=${v.id}` : v.sample ? `#/study?sample=${v.sample}` : v.paste ? `#/study?paste=${v.paste}` : `#/study?v=${v.id}`;
+  const href = v.id && v.source !== 'paste' ? `#/study?v=${v.id}` : v.talk ? `#/study?talk=${v.talk}` : v.sample ? `#/study?sample=${v.sample}` : v.paste ? `#/study?paste=${v.paste}` : `#/study?v=${v.id}`;
   return `<a class="vcard" href="${href}">
     <div class="vthumb ${v.id ? '' : 'vthumb-text'}">${v.id ? `<img loading="lazy" src="https://i.ytimg.com/vi/${encodeURIComponent(v.id)}/mqdefault.jpg" alt="">` : `<span class="sample-lang">${esc(langName(v.lang))}</span>`}
       ${v.completed ? `<span class="vdone">${icon('check', 14)}</span>` : ''}</div>

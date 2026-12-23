@@ -763,3 +763,12 @@ a.stat-card:hover { border-color: var(--accent); text-decoration: none; transfor
 .course-native { display: grid; place-items: center; min-width: 3.4rem; height: 3.4rem; padding: 0 .5rem; border-radius: 14px; background: var(--accent-soft); color: var(--text); font-size: 1.25rem; font-weight: 700; }
 .back-link { display: inline-flex; align-items: center; gap: .25rem; margin-bottom: .35rem; }
 .tool-host { margin-bottom: 2rem; }
+
+/* everyday conversations */
+.talk { margin-top: 2rem; }
+.talk-langs { display: flex; flex-wrap: wrap; gap: .4rem; margin: .75rem 0; }
+.talk-grid { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+.talk-card { margin: 0 !important; display: flex; align-items: center; gap: .7rem; padding: .9rem 1rem; color: inherit; text-decoration: none; }
+.talk-card:hover { text-decoration: none; border-color: var(--accent); }
+.talk-card span { font-size: 1.5rem; }
+.line-reading { margin: .1rem 0 0; }

@@ -1,0 +1,99 @@
+## talk-ru-meet
+Привет! Кажется, мы не знакомы. Я Анна. | privet! kazhetsya, my ne znakomy. ya anna. | Hi! I don't think we've met. I'm Anna.
+Очень приятно, Анна. Я Даниэль. | ochen' priyatno, anna. ya daniel'. | Nice to meet you, Anna. I'm Daniel.
+Откуда ты? | otkuda ty? | Where are you from?
+Я из Англии, но сейчас живу здесь. | ya iz anglii, no seychas zhivu zdes'. | I'm from England, but I live here now.
+Чем ты занимаешься? | chem ty zanimayesh'sya? | What do you do?
+Я работаю в больнице. А ты? | ya rabotayu v bol'nitse. a ty? | I work in a hospital. And you?
+Я студентка. Изучаю историю. | ya studentka. izuchayu istoriyu. | I'm a student. I'm studying history.
+Как давно ты учишь язык? | kak davno ty uchish' yazyk? | How long have you been learning the language?
+Около года. Это нелегко, но мне нравится. | okolo goda. eto nelegko, no mne nravitsya. | About a year. It's not easy, but I like it.
+Ты очень хорошо говоришь. До скорой встречи! | ty ochen' khorosho govorish'. do skoroy vstrechi! | You speak very well. See you soon!
+## talk-ru-cafe
+Доброе утро! Что вам принести? | dobroye utro! chto vam prinesti? | Good morning! What can I get you?
+Кофе с молоком, пожалуйста. | kofe s molokom, pozhaluysta. | A coffee with milk, please.
+Маленький или большой? | malen'kiy ili bol'shoy? | Small or large?
+Большой, пожалуйста. | bol'shoy, pozhaluysta. | Large, please.
+Что-нибудь поесть? | chto-nibud' poyest'? | Anything to eat?
+Что вы посоветуете? | chto vy posovetuyete? | What do you recommend?
+Яблочный пирог сегодня очень вкусный. | yablochnyy pirog segodnya ochen' vkusnyy. | The apple cake is very good today.
+Тогда я возьму кусочек яблочного пирога. | togda ya voz'mu kusochek yablochnogo piroga. | Then I'll have a piece of apple cake.
+Здесь или с собой? | zdes' ili s soboy? | For here or to take away?
+Здесь, пожалуйста. Сколько с меня? | zdes', pozhaluysta. skol'ko s menya? | Here, please. How much is it?
+С вас шесть пятьдесят. | s vas shest' pyat'desyat. | That's six fifty, please.
+## talk-ru-way
+Извините, вы не могли бы мне помочь? | izvinite, vy ne mogli by mne pomoch'? | Excuse me, can you help me?
+Конечно. Куда вы хотите пройти? | konechno. kuda vy khotite proyti? | Of course. Where do you want to go?
+Я ищу вокзал. | ya ishchu vokzal. | I'm looking for the train station.
+Идите прямо, а потом у светофора поверните налево. | idite pryamo, a potom u svetofora povernite nalevo. | Go straight on, then turn left at the traffic lights.
+Это далеко? | eto daleko? | Is it far?
+Нет, пешком около десяти минут. | net, peshkom okolo desyati minut. | No, it's about ten minutes on foot.
+Можно доехать на автобусе? | mozhno doyekhat' na avtobuse? | Can I take a bus?
+Да, на пятом. Остановка вон там. | da, na pyatom. ostanovka von tam. | Yes, the number five. The stop is over there.
+Где можно купить билет? | gde mozhno kupit' bilet? | Where can I buy a ticket?
+Можно оплатить картой прямо в автобусе. | mozhno oplatit' kartoy pryamo v avtobuse. | You can pay on the bus with your card.
+Большое спасибо! | bol'shoye spasibo! | Thank you very much!
+Пожалуйста. Счастливого пути! | pozhaluysta. schastlivogo puti! | You're welcome. Have a good trip!
+## talk-ru-shop
+Здравствуйте, вам помочь? | zdravstvuyte, vam pomoch'? | Hello, can I help you?
+Да, я ищу куртку. | da, ya ishchu kurtku. | Yes, I'm looking for a jacket.
+Какой у вас размер? | kakoy u vas razmer? | What size are you?
+Кажется, эм. А чёрная есть? | kazhetsya, em. a chyornaya yest'? | Medium, I think. Do you have it in black?
+Да, вот она. | da, vot ona. | Yes, here it is.
+Можно примерить? | mozhno primerit'? | Can I try it on?
+Конечно. Примерочные в глубине зала. | konechno. primerochnyye v glubine zala. | Of course. The fitting rooms are at the back.
+Немного велика. А есть поменьше? | nemnogo velika. a yest' pomen'she? | It's a bit too big. Do you have a smaller one?
+Вот размером поменьше. | vot razmerom pomen'she. | Here is a smaller one.
+Эта сидит хорошо. Сколько она стоит? | eta sidit khorosho. skol'ko ona stoit? | This one fits well. How much is it?
+Со скидкой сорок. | so skidkoy sorok. | It's forty, with the discount.
+Отлично, я её беру. | otlichno, ya yeyo beru. | Great, I'll take it.
+## talk-ru-doctor
+Доброе утро. Что вас беспокоит? | dobroye utro. chto vas bespokoit? | Good morning. What's the problem?
+Я плохо себя чувствую. У меня болят горло и голова. | ya plokho sebya chuvstvuyu. u menya bolyat gorlo i golova. | I don't feel well. I have a sore throat and a headache.
+С какого времени? | s kakogo vremeni? | Since when?
+С позавчерашнего дня. | s pozavcherashnego dnya. | Since the day before yesterday.
+Температура есть? | temperatura yest'? | Do you have a fever?
+Да, небольшая. | da, nebol'shaya. | Yes, a little.
+У вас есть аллергия на лекарства? | u vas yest' allergiya na lekarstva? | Are you allergic to any medicine?
+Нет, кажется, нет. | net, kazhetsya, net. | No, I don't think so.
+Скорее всего, это простуда. Пейте больше воды и отдыхайте. | skoreye vsego, eto prostuda. peyte bol'she vody i otdykhayte. | It's probably a cold. Drink plenty of water and rest.
+Мне нужны лекарства? | mne nuzhny lekarstva? | Do I need any medicine?
+Принимайте это два раза в день. Если станет хуже, приходите снова. | prinimayte eto dva raza v den'. yesli stanet khuzhe, prikhodite snova. | Take this twice a day. Come back if it gets worse.
+Спасибо, доктор. | spasibo, doktor. | Thank you, doctor.
+## talk-ru-phone
+Добрый вечер, чем могу помочь? | dobryy vecher, chem mogu pomoch'? | Good evening, how can I help you?
+Добрый вечер. Я хотел бы забронировать столик на субботу. | dobryy vecher. ya khotel by zabronirovat' stolik na subbotu. | Good evening. I'd like to book a table for Saturday.
+На сколько человек? | na skol'ko chelovek? | For how many people?
+На четверых. | na chetverykh. | For four people.
+На какое время? | na kakoye vremya? | What time would you like?
+В восемь, если можно. | v vosem', yesli mozhno. | At eight o'clock, if possible.
+К сожалению, на восемь мест нет. Половина девятого вам подойдёт? | k sozhaleniyu, na vosem' mest net. polovina devyatogo vam podoydyot? | I'm sorry, we're full at eight. Is half past eight all right?
+Да, подойдёт. | da, podoydyot. | Yes, that's fine.
+На чьё имя? | na ch'yo imya? | What name is it, please?
+На имя Даниэль. | na imya daniel'. | The name is Daniel.
+Отлично. Ждём вас в субботу! | otlichno. zhdyom vas v subbotu! | Perfect. See you on Saturday!
+Спасибо, до свидания. | spasibo, do svidaniya. | Thank you, goodbye.
+## talk-ru-hotel
+Добрый вечер. У меня забронирован номер. | dobryy vecher. u menya zabronirovan nomer. | Good evening. I have a reservation.
+Добро пожаловать! Как ваша фамилия? | dobro pozhalovat'! kak vasha familiya? | Welcome! What is your name?
+Меня зовут Анна Браун. | menya zovut anna braun. | My name is Anna Brown.
+Можно ваш паспорт, пожалуйста? | mozhno vash pasport, pozhaluysta? | Can I see your passport, please?
+Вот, пожалуйста. | vot, pozhaluysta. | Here you are.
+Ваш номер двенадцать, на втором этаже. | vash nomer dvenadtsat', na vtorom etazhe. | You're in room twelve, on the second floor.
+Завтрак включён? | zavtrak vklyuchyon? | Is breakfast included?
+Да, с семи до десяти. | da, s semi do desyati. | Yes, it's from seven to ten.
+Какой пароль от вайфая? | kakoy parol' ot vayfaya? | What's the Wi-Fi password?
+Он написан на вашей карте-ключе. | on napisan na vashey karte-klyuche. | It's written on your key card.
+Отлично. До скольки нужно освободить номер? | otlichno. do skol'ki nuzhno osvobodit' nomer? | Great. What time do we need to check out?
+До одиннадцати. Приятного отдыха! | do odinnadtsati. priyatnogo otdykha! | By eleven. Enjoy your stay!
+## talk-ru-plans
+Ты свободен в эти выходные? | ty svoboden v eti vykhodnyye? | Are you free this weekend?
+В субботу я занят, а в воскресенье могу. | v subbotu ya zanyat, a v voskresen'ye mogu. | I'm busy on Saturday, but Sunday is fine.
+Пойдём в кино? | poydyom v kino? | Shall we go to the cinema?
+Лучше погуляем, если будет хорошая погода. | luchshe pogulyayem, yesli budet khoroshaya pogoda. | I'd rather go for a walk, if the weather's nice.
+Хорошая идея. Где встретимся? | khoroshaya ideya. gde vstretimsya? | Good idea. Where shall we meet?
+Может, у вокзала? | mozhet, u vokzala? | In front of the station?
+Хорошо. Во сколько? | khorosho. vo skol'ko? | OK. What time?
+В три нормально? | v tri normal'no? | Is three o'clock all right?
+Отлично. Если пойдёт дождь, выпьем кофе. | otlichno. yesli poydyot dozhd', vyp'yem kofe. | Perfect. If it rains, we can have a coffee.
+Здорово, до воскресенья! | zdorovo, do voskresen'ya! | Great, see you on Sunday!

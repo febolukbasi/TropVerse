@@ -1,0 +1,99 @@
+## talk-zh-meet
+你好！我们好像没见过。我叫安娜。 | Nǐ hǎo! Wǒmen hǎoxiàng méi jiànguo. Wǒ jiào Ānnà. | Hi! I don't think we've met. I'm Anna.
+很高兴认识你，安娜。我叫丹尼尔。 | Hěn gāoxìng rènshi nǐ, Ānnà. Wǒ jiào Dānní'ěr. | Nice to meet you, Anna. I'm Daniel.
+你是哪里人？ | Nǐ shì nǎlǐ rén? | Where are you from?
+我是英国人，不过现在住在这里。 | Wǒ shì Yīngguó rén, búguò xiànzài zhù zài zhèlǐ. | I'm from England, but I live here now.
+你做什么工作？ | Nǐ zuò shénme gōngzuò? | What do you do?
+我在医院工作。你呢？ | Wǒ zài yīyuàn gōngzuò. Nǐ ne? | I work in a hospital. And you?
+我是学生，学历史。 | Wǒ shì xuésheng, xué lìshǐ. | I'm a student. I'm studying history.
+你学中文学了多长时间了？ | Nǐ xué Zhōngwén xuéle duō cháng shíjiān le? | How long have you been learning the language?
+大概一年了。不容易，可是我很喜欢。 | Dàgài yì nián le. Bù róngyì, kěshì wǒ hěn xǐhuan. | About a year. It's not easy, but I like it.
+你说得很好。回头见！ | Nǐ shuō de hěn hǎo. Huítóu jiàn! | You speak very well. See you soon!
+## talk-zh-cafe
+早上好！您要点儿什么？ | Zǎoshang hǎo! Nín yào diǎnr shénme? | Good morning! What can I get you?
+请给我一杯牛奶咖啡。 | Qǐng gěi wǒ yì bēi niúnǎi kāfēi. | A coffee with milk, please.
+要小杯还是大杯？ | Yào xiǎo bēi háishi dà bēi? | Small or large?
+大杯，谢谢。 | Dà bēi, xièxie. | Large, please.
+要吃点儿什么吗？ | Yào chī diǎnr shénme ma? | Anything to eat?
+您推荐什么？ | Nín tuījiàn shénme? | What do you recommend?
+今天的苹果蛋糕很好吃。 | Jīntiān de píngguǒ dàngāo hěn hǎochī. | The apple cake is very good today.
+那我要一块苹果蛋糕。 | Nà wǒ yào yí kuài píngguǒ dàngāo. | Then I'll have a piece of apple cake.
+在这儿吃还是带走？ | Zài zhèr chī háishi dàizǒu? | For here or to take away?
+在这儿吃。多少钱？ | Zài zhèr chī. Duōshao qián? | Here, please. How much is it?
+一共六块五。 | Yígòng liù kuài wǔ. | That's six fifty, please.
+## talk-zh-way
+不好意思，能帮个忙吗？ | Bù hǎoyìsi, néng bāng ge máng ma? | Excuse me, can you help me?
+当然可以。您要去哪儿？ | Dāngrán kěyǐ. Nín yào qù nǎr? | Of course. Where do you want to go?
+我在找火车站。 | Wǒ zài zhǎo huǒchēzhàn. | I'm looking for the train station.
+一直往前走，到红绿灯往左拐。 | Yìzhí wǎng qián zǒu, dào hónglǜdēng wǎng zuǒ guǎi. | Go straight on, then turn left at the traffic lights.
+远吗？ | Yuǎn ma? | Is it far?
+不远，走路大概十分钟。 | Bù yuǎn, zǒulù dàgài shí fēnzhōng. | No, it's about ten minutes on foot.
+可以坐公共汽车吗？ | Kěyǐ zuò gōnggòng qìchē ma? | Can I take a bus?
+可以，坐五路车。车站在那边。 | Kěyǐ, zuò wǔ lù chē. Chēzhàn zài nàbiān. | Yes, the number five. The stop is over there.
+在哪儿买票？ | Zài nǎr mǎi piào? | Where can I buy a ticket?
+在车上可以刷卡。 | Zài chē shang kěyǐ shuā kǎ. | You can pay on the bus with your card.
+非常感谢！ | Fēicháng gǎnxiè! | Thank you very much!
+不客气。一路顺风！ | Bú kèqi. Yílù shùnfēng! | You're welcome. Have a good trip!
+## talk-zh-shop
+您好，需要帮忙吗？ | Nín hǎo, xūyào bāngmáng ma? | Hello, can I help you?
+是的，我想买一件外套。 | Shì de, wǒ xiǎng mǎi yí jiàn wàitào. | Yes, I'm looking for a jacket.
+您穿多大号的？ | Nín chuān duō dà hào de? | What size are you?
+我想是中号。有黑色的吗？ | Wǒ xiǎng shì zhōng hào. Yǒu hēisè de ma? | Medium, I think. Do you have it in black?
+有，给您。 | Yǒu, gěi nín. | Yes, here it is.
+可以试一下吗？ | Kěyǐ shì yíxià ma? | Can I try it on?
+当然可以。试衣间在里面。 | Dāngrán kěyǐ. Shìyījiān zài lǐmiàn. | Of course. The fitting rooms are at the back.
+有点儿大。有小一点儿的吗？ | Yǒudiǎnr dà. Yǒu xiǎo yìdiǎnr de ma? | It's a bit too big. Do you have a smaller one?
+这件小一点儿。 | Zhè jiàn xiǎo yìdiǎnr. | Here is a smaller one.
+这件很合适。多少钱？ | Zhè jiàn hěn héshì. Duōshao qián? | This one fits well. How much is it?
+打折以后四十块。 | Dǎzhé yǐhòu sìshí kuài. | It's forty, with the discount.
+太好了，我买了。 | Tài hǎo le, wǒ mǎi le. | Great, I'll take it.
+## talk-zh-doctor
+早上好。您哪里不舒服？ | Zǎoshang hǎo. Nín nǎlǐ bù shūfu? | Good morning. What's the problem?
+我不舒服，嗓子疼，头也疼。 | Wǒ bù shūfu, sǎngzi téng, tóu yě téng. | I don't feel well. I have a sore throat and a headache.
+从什么时候开始的？ | Cóng shénme shíhou kāishǐ de? | Since when?
+从前天开始的。 | Cóng qiántiān kāishǐ de. | Since the day before yesterday.
+发烧吗？ | Fāshāo ma? | Do you have a fever?
+有一点儿发烧。 | Yǒu yìdiǎnr fāshāo. | Yes, a little.
+您对什么药过敏吗？ | Nín duì shénme yào guòmǐn ma? | Are you allergic to any medicine?
+没有。 | Méiyǒu. | No, I don't think so.
+可能是感冒了。多喝水，多休息。 | Kěnéng shì gǎnmào le. Duō hē shuǐ, duō xiūxi. | It's probably a cold. Drink plenty of water and rest.
+需要吃药吗？ | Xūyào chī yào ma? | Do I need any medicine?
+这个药一天吃两次。如果更严重了，请再来。 | Zhège yào yì tiān chī liǎng cì. Rúguǒ gèng yánzhòng le, qǐng zài lái. | Take this twice a day. Come back if it gets worse.
+谢谢医生。 | Xièxie yīshēng. | Thank you, doctor.
+## talk-zh-phone
+晚上好，请问有什么可以帮您？ | Wǎnshang hǎo, qǐngwèn yǒu shénme kěyǐ bāng nín? | Good evening, how can I help you?
+晚上好。我想订一个星期六的位子。 | Wǎnshang hǎo. Wǒ xiǎng dìng yí ge xīngqīliù de wèizi. | Good evening. I'd like to book a table for Saturday.
+几位？ | Jǐ wèi? | For how many people?
+四个人。 | Sì ge rén. | For four people.
+您想订几点的？ | Nín xiǎng dìng jǐ diǎn de? | What time would you like?
+可以的话，八点。 | Kěyǐ de huà, bā diǎn. | At eight o'clock, if possible.
+对不起，八点已经订满了。八点半可以吗？ | Duìbuqǐ, bā diǎn yǐjīng dìng mǎn le. Bā diǎn bàn kěyǐ ma? | I'm sorry, we're full at eight. Is half past eight all right?
+可以。 | Kěyǐ. | Yes, that's fine.
+请问您贵姓？ | Qǐngwèn nín guìxìng? | What name is it, please?
+我叫丹尼尔。 | Wǒ jiào Dānní'ěr. | The name is Daniel.
+好的。星期六见！ | Hǎo de. Xīngqīliù jiàn! | Perfect. See you on Saturday!
+谢谢，再见。 | Xièxie, zàijiàn. | Thank you, goodbye.
+## talk-zh-hotel
+晚上好。我预订了房间。 | Wǎnshang hǎo. Wǒ yùdìngle fángjiān. | Good evening. I have a reservation.
+欢迎光临！请问您叫什么名字？ | Huānyíng guānglín! Qǐngwèn nín jiào shénme míngzi? | Welcome! What is your name?
+我叫安娜·布朗。 | Wǒ jiào Ānnà Bùlǎng. | My name is Anna Brown.
+请出示一下您的护照。 | Qǐng chūshì yíxià nín de hùzhào. | Can I see your passport, please?
+给您。 | Gěi nín. | Here you are.
+您的房间是十二号，在二楼。 | Nín de fángjiān shì shí'èr hào, zài èr lóu. | You're in room twelve, on the second floor.
+房费包括早餐吗？ | Fángfèi bāokuò zǎocān ma? | Is breakfast included?
+包括，早餐时间是七点到十点。 | Bāokuò, zǎocān shíjiān shì qī diǎn dào shí diǎn. | Yes, it's from seven to ten.
+无线网密码是什么？ | Wúxiànwǎng mìmǎ shì shénme? | What's the Wi-Fi password?
+写在房卡上。 | Xiě zài fángkǎ shang. | It's written on your key card.
+太好了。几点退房？ | Tài hǎo le. Jǐ diǎn tuìfáng? | Great. What time do we need to check out?
+十一点以前。祝您住得愉快！ | Shíyī diǎn yǐqián. Zhù nín zhù de yúkuài! | By eleven. Enjoy your stay!
+## talk-zh-plans
+这个周末你有空吗？ | Zhège zhōumò nǐ yǒu kòng ma? | Are you free this weekend?
+星期六我很忙，不过星期天可以。 | Xīngqīliù wǒ hěn máng, búguò xīngqītiān kěyǐ. | I'm busy on Saturday, but Sunday is fine.
+我们去看电影好吗？ | Wǒmen qù kàn diànyǐng hǎo ma? | Shall we go to the cinema?
+如果天气好，我更想去散步。 | Rúguǒ tiānqì hǎo, wǒ gèng xiǎng qù sànbù. | I'd rather go for a walk, if the weather's nice.
+好主意。我们在哪儿见面？ | Hǎo zhǔyi. Wǒmen zài nǎr jiànmiàn? | Good idea. Where shall we meet?
+在车站前面，好吗？ | Zài chēzhàn qiánmiàn, hǎo ma? | In front of the station?
+好的。几点？ | Hǎo de. Jǐ diǎn? | OK. What time?
+三点可以吗？ | Sān diǎn kěyǐ ma? | Is three o'clock all right?
+没问题。要是下雨，我们可以去喝咖啡。 | Méi wèntí. Yàoshi xià yǔ, wǒmen kěyǐ qù hē kāfēi. | Perfect. If it rains, we can have a coffee.
+太好了，星期天见！ | Tài hǎo le, xīngqītiān jiàn! | Great, see you on Sunday!

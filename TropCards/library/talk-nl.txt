@@ -1,0 +1,99 @@
+## talk-nl-meet
+Hoi! Volgens mij kennen we elkaar nog niet. Ik ben Anna. |  | Hi! I don't think we've met. I'm Anna.
+Leuk je te ontmoeten, Anna. Ik ben Daniel. |  | Nice to meet you, Anna. I'm Daniel.
+Waar kom je vandaan? |  | Where are you from?
+Ik kom uit Engeland, maar ik woon nu hier. |  | I'm from England, but I live here now.
+Wat voor werk doe je? |  | What do you do?
+Ik werk in een ziekenhuis. En jij? |  | I work in a hospital. And you?
+Ik ben student. Ik studeer geschiedenis. |  | I'm a student. I'm studying history.
+Hoe lang leer je de taal al? |  | How long have you been learning the language?
+Ongeveer een jaar. Het is niet makkelijk, maar ik vind het leuk. |  | About a year. It's not easy, but I like it.
+Je spreekt heel goed. Tot snel! |  | You speak very well. See you soon!
+## talk-nl-cafe
+Goedemorgen! Wat mag het zijn? |  | Good morning! What can I get you?
+Een koffie met melk, alstublieft. |  | A coffee with milk, please.
+Klein of groot? |  | Small or large?
+Groot, graag. |  | Large, please.
+Wilt u er iets bij eten? |  | Anything to eat?
+Wat raadt u aan? |  | What do you recommend?
+De appeltaart is vandaag erg lekker. |  | The apple cake is very good today.
+Dan neem ik een stuk appeltaart. |  | Then I'll have a piece of apple cake.
+Voor hier of om mee te nemen? |  | For here or to take away?
+Hier, graag. Hoeveel is het? |  | Here, please. How much is it?
+Dat is zes vijftig, alstublieft. |  | That's six fifty, please.
+## talk-nl-way
+Pardon, kunt u mij helpen? |  | Excuse me, can you help me?
+Natuurlijk. Waar wilt u naartoe? |  | Of course. Where do you want to go?
+Ik zoek het station. |  | I'm looking for the train station.
+Ga rechtdoor en sla dan bij het stoplicht linksaf. |  | Go straight on, then turn left at the traffic lights.
+Is het ver? |  | Is it far?
+Nee, ongeveer tien minuten lopen. |  | No, it's about ten minutes on foot.
+Kan ik de bus nemen? |  | Can I take a bus?
+Ja, lijn vijf. De halte is daar. |  | Yes, the number five. The stop is over there.
+Waar kan ik een kaartje kopen? |  | Where can I buy a ticket?
+U kunt in de bus met uw pas betalen. |  | You can pay on the bus with your card.
+Heel erg bedankt! |  | Thank you very much!
+Graag gedaan. Goede reis! |  | You're welcome. Have a good trip!
+## talk-nl-shop
+Goedendag, kan ik u helpen? |  | Hello, can I help you?
+Ja, ik zoek een jas. |  | Yes, I'm looking for a jacket.
+Welke maat heeft u? |  | What size are you?
+Maat M, denk ik. Heeft u die in het zwart? |  | Medium, I think. Do you have it in black?
+Ja, alstublieft. |  | Yes, here it is.
+Mag ik hem passen? |  | Can I try it on?
+Natuurlijk. De paskamers zijn achterin. |  | Of course. The fitting rooms are at the back.
+Hij is een beetje te groot. Heeft u een kleinere maat? |  | It's a bit too big. Do you have a smaller one?
+Hier is een kleinere. |  | Here is a smaller one.
+Deze past goed. Hoeveel kost hij? |  | This one fits well. How much is it?
+Veertig, met korting. |  | It's forty, with the discount.
+Mooi, ik neem hem. |  | Great, I'll take it.
+## talk-nl-doctor
+Goedemorgen. Wat zijn de klachten? |  | Good morning. What's the problem?
+Ik voel me niet lekker. Ik heb keelpijn en hoofdpijn. |  | I don't feel well. I have a sore throat and a headache.
+Sinds wanneer? |  | Since when?
+Sinds eergisteren. |  | Since the day before yesterday.
+Heeft u koorts? |  | Do you have a fever?
+Ja, een beetje. |  | Yes, a little.
+Bent u allergisch voor medicijnen? |  | Are you allergic to any medicine?
+Nee, ik denk het niet. |  | No, I don't think so.
+Het is waarschijnlijk een verkoudheid. Drink veel water en neem rust. |  | It's probably a cold. Drink plenty of water and rest.
+Heb ik medicijnen nodig? |  | Do I need any medicine?
+Neem dit twee keer per dag. Kom terug als het erger wordt. |  | Take this twice a day. Come back if it gets worse.
+Dank u wel, dokter. |  | Thank you, doctor.
+## talk-nl-phone
+Goedenavond, waarmee kan ik u helpen? |  | Good evening, how can I help you?
+Goedenavond. Ik wil graag een tafel reserveren voor zaterdag. |  | Good evening. I'd like to book a table for Saturday.
+Voor hoeveel personen? |  | For how many people?
+Voor vier personen. |  | For four people.
+Hoe laat wilt u komen? |  | What time would you like?
+Om acht uur, als dat kan. |  | At eight o'clock, if possible.
+Het spijt me, om acht uur zitten we vol. Is half negen goed? |  | I'm sorry, we're full at eight. Is half past eight all right?
+Ja, dat is prima. |  | Yes, that's fine.
+Op welke naam, alstublieft? |  | What name is it, please?
+Op naam van Daniel. |  | The name is Daniel.
+Prima. Tot zaterdag! |  | Perfect. See you on Saturday!
+Dank u wel, tot ziens. |  | Thank you, goodbye.
+## talk-nl-hotel
+Goedenavond. Ik heb een reservering. |  | Good evening. I have a reservation.
+Welkom! Wat is uw naam? |  | Welcome! What is your name?
+Ik heet Anna Brown. |  | My name is Anna Brown.
+Mag ik uw paspoort zien, alstublieft? |  | Can I see your passport, please?
+Alstublieft. |  | Here you are.
+U heeft kamer twaalf, op de tweede verdieping. |  | You're in room twelve, on the second floor.
+Is het ontbijt inbegrepen? |  | Is breakfast included?
+Ja, van zeven tot tien. |  | Yes, it's from seven to ten.
+Wat is het wifiwachtwoord? |  | What's the Wi-Fi password?
+Het staat op uw sleutelkaart. |  | It's written on your key card.
+Mooi. Hoe laat moeten we uitchecken? |  | Great. What time do we need to check out?
+Voor elf uur. Een prettig verblijf! |  | By eleven. Enjoy your stay!
+## talk-nl-plans
+Heb je dit weekend tijd? |  | Are you free this weekend?
+Zaterdag ben ik druk, maar zondag kan wel. |  | I'm busy on Saturday, but Sunday is fine.
+Zullen we naar de bioscoop gaan? |  | Shall we go to the cinema?
+Ik ga liever wandelen, als het mooi weer is. |  | I'd rather go for a walk, if the weather's nice.
+Goed idee. Waar spreken we af? |  | Good idea. Where shall we meet?
+Voor het station? |  | In front of the station?
+Oké. Hoe laat? |  | OK. What time?
+Is drie uur goed? |  | Is three o'clock all right?
+Prima. Als het regent, kunnen we koffie gaan drinken. |  | Perfect. If it rains, we can have a coffee.
+Top, tot zondag! |  | Great, see you on Sunday!

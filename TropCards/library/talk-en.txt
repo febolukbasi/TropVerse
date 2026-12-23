@@ -1,0 +1,99 @@
+## talk-en-meet
+Hi! I don't think we've met. I'm Anna. |  | Hi! I don't think we've met. I'm Anna.
+Nice to meet you, Anna. I'm Daniel. |  | Nice to meet you, Anna. I'm Daniel.
+Where are you from? |  | Where are you from?
+I'm from England, but I live here now. |  | I'm from England, but I live here now.
+What do you do? |  | What do you do?
+I work in a hospital. And you? |  | I work in a hospital. And you?
+I'm a student. I'm studying history. |  | I'm a student. I'm studying history.
+How long have you been learning the language? |  | How long have you been learning the language?
+About a year. It's not easy, but I like it. |  | About a year. It's not easy, but I like it.
+You speak very well. See you soon! |  | You speak very well. See you soon!
+## talk-en-cafe
+Good morning! What can I get you? |  | Good morning! What can I get you?
+A coffee with milk, please. |  | A coffee with milk, please.
+Small or large? |  | Small or large?
+Large, please. |  | Large, please.
+Anything to eat? |  | Anything to eat?
+What do you recommend? |  | What do you recommend?
+The apple cake is very good today. |  | The apple cake is very good today.
+Then I'll have a piece of apple cake. |  | Then I'll have a piece of apple cake.
+For here or to take away? |  | For here or to take away?
+Here, please. How much is it? |  | Here, please. How much is it?
+That's six fifty, please. |  | That's six fifty, please.
+## talk-en-way
+Excuse me, can you help me? |  | Excuse me, can you help me?
+Of course. Where do you want to go? |  | Of course. Where do you want to go?
+I'm looking for the train station. |  | I'm looking for the train station.
+Go straight on, then turn left at the traffic lights. |  | Go straight on, then turn left at the traffic lights.
+Is it far? |  | Is it far?
+No, it's about ten minutes on foot. |  | No, it's about ten minutes on foot.
+Can I take a bus? |  | Can I take a bus?
+Yes, the number five. The stop is over there. |  | Yes, the number five. The stop is over there.
+Where can I buy a ticket? |  | Where can I buy a ticket?
+You can pay on the bus with your card. |  | You can pay on the bus with your card.
+Thank you very much! |  | Thank you very much!
+You're welcome. Have a good trip! |  | You're welcome. Have a good trip!
+## talk-en-shop
+Hello, can I help you? |  | Hello, can I help you?
+Yes, I'm looking for a jacket. |  | Yes, I'm looking for a jacket.
+What size are you? |  | What size are you?
+Medium, I think. Do you have it in black? |  | Medium, I think. Do you have it in black?
+Yes, here it is. |  | Yes, here it is.
+Can I try it on? |  | Can I try it on?
+Of course. The fitting rooms are at the back. |  | Of course. The fitting rooms are at the back.
+It's a bit too big. Do you have a smaller one? |  | It's a bit too big. Do you have a smaller one?
+Here is a smaller one. |  | Here is a smaller one.
+This one fits well. How much is it? |  | This one fits well. How much is it?
+It's forty, with the discount. |  | It's forty, with the discount.
+Great, I'll take it. |  | Great, I'll take it.
+## talk-en-doctor
+Good morning. What's the problem? |  | Good morning. What's the problem?
+I don't feel well. I have a sore throat and a headache. |  | I don't feel well. I have a sore throat and a headache.
+Since when? |  | Since when?
+Since the day before yesterday. |  | Since the day before yesterday.
+Do you have a fever? |  | Do you have a fever?
+Yes, a little. |  | Yes, a little.
+Are you allergic to any medicine? |  | Are you allergic to any medicine?
+No, I don't think so. |  | No, I don't think so.
+It's probably a cold. Drink plenty of water and rest. |  | It's probably a cold. Drink plenty of water and rest.
+Do I need any medicine? |  | Do I need any medicine?
+Take this twice a day. Come back if it gets worse. |  | Take this twice a day. Come back if it gets worse.
+Thank you, doctor. |  | Thank you, doctor.
+## talk-en-phone
+Good evening, how can I help you? |  | Good evening, how can I help you?
+Good evening. I'd like to book a table for Saturday. |  | Good evening. I'd like to book a table for Saturday.
+For how many people? |  | For how many people?
+For four people. |  | For four people.
+What time would you like? |  | What time would you like?
+At eight o'clock, if possible. |  | At eight o'clock, if possible.
+I'm sorry, we're full at eight. Is half past eight all right? |  | I'm sorry, we're full at eight. Is half past eight all right?
+Yes, that's fine. |  | Yes, that's fine.
+What name is it, please? |  | What name is it, please?
+The name is Daniel. |  | The name is Daniel.
+Perfect. See you on Saturday! |  | Perfect. See you on Saturday!
+Thank you, goodbye. |  | Thank you, goodbye.
+## talk-en-hotel
+Good evening. I have a reservation. |  | Good evening. I have a reservation.
+Welcome! What is your name? |  | Welcome! What is your name?
+My name is Anna Brown. |  | My name is Anna Brown.
+Can I see your passport, please? |  | Can I see your passport, please?
+Here you are. |  | Here you are.
+You're in room twelve, on the second floor. |  | You're in room twelve, on the second floor.
+Is breakfast included? |  | Is breakfast included?
+Yes, it's from seven to ten. |  | Yes, it's from seven to ten.
+What's the Wi-Fi password? |  | What's the Wi-Fi password?
+It's written on your key card. |  | It's written on your key card.
+Great. What time do we need to check out? |  | Great. What time do we need to check out?
+By eleven. Enjoy your stay! |  | By eleven. Enjoy your stay!
+## talk-en-plans
+Are you free this weekend? |  | Are you free this weekend?
+I'm busy on Saturday, but Sunday is fine. |  | I'm busy on Saturday, but Sunday is fine.
+Shall we go to the cinema? |  | Shall we go to the cinema?
+I'd rather go for a walk, if the weather's nice. |  | I'd rather go for a walk, if the weather's nice.
+Good idea. Where shall we meet? |  | Good idea. Where shall we meet?
+In front of the station? |  | In front of the station?
+OK. What time? |  | OK. What time?
+Is three o'clock all right? |  | Is three o'clock all right?
+Perfect. If it rains, we can have a coffee. |  | Perfect. If it rains, we can have a coffee.
+Great, see you on Sunday! |  | Great, see you on Sunday!

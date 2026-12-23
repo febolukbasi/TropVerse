@@ -1,0 +1,100 @@
+# Same lines, same order as europe.txt. chinese|pinyin
+## meet
+你好！我们好像没见过。我叫安娜。|Nǐ hǎo! Wǒmen hǎoxiàng méi jiànguo. Wǒ jiào Ānnà.
+很高兴认识你，安娜。我叫丹尼尔。|Hěn gāoxìng rènshi nǐ, Ānnà. Wǒ jiào Dānní'ěr.
+你是哪里人？|Nǐ shì nǎlǐ rén?
+我是英国人，不过现在住在这里。|Wǒ shì Yīngguó rén, búguò xiànzài zhù zài zhèlǐ.
+你做什么工作？|Nǐ zuò shénme gōngzuò?
+我在医院工作。你呢？|Wǒ zài yīyuàn gōngzuò. Nǐ ne?
+我是学生，学历史。|Wǒ shì xuésheng, xué lìshǐ.
+你学中文学了多长时间了？|Nǐ xué Zhōngwén xuéle duō cháng shíjiān le?
+大概一年了。不容易，可是我很喜欢。|Dàgài yì nián le. Bù róngyì, kěshì wǒ hěn xǐhuan.
+你说得很好。回头见！|Nǐ shuō de hěn hǎo. Huítóu jiàn!
+## cafe
+早上好！您要点儿什么？|Zǎoshang hǎo! Nín yào diǎnr shénme?
+请给我一杯牛奶咖啡。|Qǐng gěi wǒ yì bēi niúnǎi kāfēi.
+要小杯还是大杯？|Yào xiǎo bēi háishi dà bēi?
+大杯，谢谢。|Dà bēi, xièxie.
+要吃点儿什么吗？|Yào chī diǎnr shénme ma?
+您推荐什么？|Nín tuījiàn shénme?
+今天的苹果蛋糕很好吃。|Jīntiān de píngguǒ dàngāo hěn hǎochī.
+那我要一块苹果蛋糕。|Nà wǒ yào yí kuài píngguǒ dàngāo.
+在这儿吃还是带走？|Zài zhèr chī háishi dàizǒu?
+在这儿吃。多少钱？|Zài zhèr chī. Duōshao qián?
+一共六块五。|Yígòng liù kuài wǔ.
+## way
+不好意思，能帮个忙吗？|Bù hǎoyìsi, néng bāng ge máng ma?
+当然可以。您要去哪儿？|Dāngrán kěyǐ. Nín yào qù nǎr?
+我在找火车站。|Wǒ zài zhǎo huǒchēzhàn.
+一直往前走，到红绿灯往左拐。|Yìzhí wǎng qián zǒu, dào hónglǜdēng wǎng zuǒ guǎi.
+远吗？|Yuǎn ma?
+不远，走路大概十分钟。|Bù yuǎn, zǒulù dàgài shí fēnzhōng.
+可以坐公共汽车吗？|Kěyǐ zuò gōnggòng qìchē ma?
+可以，坐五路车。车站在那边。|Kěyǐ, zuò wǔ lù chē. Chēzhàn zài nàbiān.
+在哪儿买票？|Zài nǎr mǎi piào?
+在车上可以刷卡。|Zài chē shang kěyǐ shuā kǎ.
+非常感谢！|Fēicháng gǎnxiè!
+不客气。一路顺风！|Bú kèqi. Yílù shùnfēng!
+## shop
+您好，需要帮忙吗？|Nín hǎo, xūyào bāngmáng ma?
+是的，我想买一件外套。|Shì de, wǒ xiǎng mǎi yí jiàn wàitào.
+您穿多大号的？|Nín chuān duō dà hào de?
+我想是中号。有黑色的吗？|Wǒ xiǎng shì zhōng hào. Yǒu hēisè de ma?
+有，给您。|Yǒu, gěi nín.
+可以试一下吗？|Kěyǐ shì yíxià ma?
+当然可以。试衣间在里面。|Dāngrán kěyǐ. Shìyījiān zài lǐmiàn.
+有点儿大。有小一点儿的吗？|Yǒudiǎnr dà. Yǒu xiǎo yìdiǎnr de ma?
+这件小一点儿。|Zhè jiàn xiǎo yìdiǎnr.
+这件很合适。多少钱？|Zhè jiàn hěn héshì. Duōshao qián?
+打折以后四十块。|Dǎzhé yǐhòu sìshí kuài.
+太好了，我买了。|Tài hǎo le, wǒ mǎi le.
+## doctor
+早上好。您哪里不舒服？|Zǎoshang hǎo. Nín nǎlǐ bù shūfu?
+我不舒服，嗓子疼，头也疼。|Wǒ bù shūfu, sǎngzi téng, tóu yě téng.
+从什么时候开始的？|Cóng shénme shíhou kāishǐ de?
+从前天开始的。|Cóng qiántiān kāishǐ de.
+发烧吗？|Fāshāo ma?
+有一点儿发烧。|Yǒu yìdiǎnr fāshāo.
+您对什么药过敏吗？|Nín duì shénme yào guòmǐn ma?
+没有。|Méiyǒu.
+可能是感冒了。多喝水，多休息。|Kěnéng shì gǎnmào le. Duō hē shuǐ, duō xiūxi.
+需要吃药吗？|Xūyào chī yào ma?
+这个药一天吃两次。如果更严重了，请再来。|Zhège yào yì tiān chī liǎng cì. Rúguǒ gèng yánzhòng le, qǐng zài lái.
+谢谢医生。|Xièxie yīshēng.
+## phone
+晚上好，请问有什么可以帮您？|Wǎnshang hǎo, qǐngwèn yǒu shénme kěyǐ bāng nín?
+晚上好。我想订一个星期六的位子。|Wǎnshang hǎo. Wǒ xiǎng dìng yí ge xīngqīliù de wèizi.
+几位？|Jǐ wèi?
+四个人。|Sì ge rén.
+您想订几点的？|Nín xiǎng dìng jǐ diǎn de?
+可以的话，八点。|Kěyǐ de huà, bā diǎn.
+对不起，八点已经订满了。八点半可以吗？|Duìbuqǐ, bā diǎn yǐjīng dìng mǎn le. Bā diǎn bàn kěyǐ ma?
+可以。|Kěyǐ.
+请问您贵姓？|Qǐngwèn nín guìxìng?
+我叫丹尼尔。|Wǒ jiào Dānní'ěr.
+好的。星期六见！|Hǎo de. Xīngqīliù jiàn!
+谢谢，再见。|Xièxie, zàijiàn.
+## hotel
+晚上好。我预订了房间。|Wǎnshang hǎo. Wǒ yùdìngle fángjiān.
+欢迎光临！请问您叫什么名字？|Huānyíng guānglín! Qǐngwèn nín jiào shénme míngzi?
+我叫安娜·布朗。|Wǒ jiào Ānnà Bùlǎng.
+请出示一下您的护照。|Qǐng chūshì yíxià nín de hùzhào.
+给您。|Gěi nín.
+您的房间是十二号，在二楼。|Nín de fángjiān shì shí'èr hào, zài èr lóu.
+房费包括早餐吗？|Fángfèi bāokuò zǎocān ma?
+包括，早餐时间是七点到十点。|Bāokuò, zǎocān shíjiān shì qī diǎn dào shí diǎn.
+无线网密码是什么？|Wúxiànwǎng mìmǎ shì shénme?
+写在房卡上。|Xiě zài fángkǎ shang.
+太好了。几点退房？|Tài hǎo le. Jǐ diǎn tuìfáng?
+十一点以前。祝您住得愉快！|Shíyī diǎn yǐqián. Zhù nín zhù de yúkuài!
+## plans
+这个周末你有空吗？|Zhège zhōumò nǐ yǒu kòng ma?
+星期六我很忙，不过星期天可以。|Xīngqīliù wǒ hěn máng, búguò xīngqītiān kěyǐ.
+我们去看电影好吗？|Wǒmen qù kàn diànyǐng hǎo ma?
+如果天气好，我更想去散步。|Rúguǒ tiānqì hǎo, wǒ gèng xiǎng qù sànbù.
+好主意。我们在哪儿见面？|Hǎo zhǔyi. Wǒmen zài nǎr jiànmiàn?
+在车站前面，好吗？|Zài chēzhàn qiánmiàn, hǎo ma?
+好的。几点？|Hǎo de. Jǐ diǎn?
+三点可以吗？|Sān diǎn kěyǐ ma?
+没问题。要是下雨，我们可以去喝咖啡。|Méi wèntí. Yàoshi xià yǔ, wǒmen kěyǐ qù hē kāfēi.
+太好了，星期天见！|Tài hǎo le, xīngqītiān jiàn!

@@ -66,7 +66,7 @@ export async function progress(view) {
   <section class="card">
     <div class="section-head"><h2>${t('history')}</h2></div>
     ${history.length ? `<div class="history-list">${history.map((v) => {
-      const href = v.id && v.source !== 'paste' ? `#/study?v=${v.id}` : v.sample ? `#/study?sample=${v.sample}` : v.paste ? `#/study?paste=${v.paste}` : '#/';
+      const href = v.id && v.source !== 'paste' ? `#/study?v=${v.id}` : v.talk ? `#/study?talk=${v.talk}` : v.sample ? `#/study?sample=${v.sample}` : v.paste ? `#/study?paste=${v.paste}` : '#/';
       return `<a class="history-row" href="${href}"><span class="hr-title" dir="auto">${esc(v.title || '')}</span>
         <span class="badge">${esc(langName(v.lang))}</span>
         <span class="muted small">${Math.round((v.progress || 0) * 100)}%${v.quizBest != null ? ' · 📝 ' + v.quizBest + '%' : ''}</span>

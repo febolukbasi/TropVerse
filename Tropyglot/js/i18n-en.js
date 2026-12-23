@@ -1,6 +1,8 @@
 // English interface strings (the source for all other languages).
 // Use {name} for variables. Use "one|many" for plurals together with {n}.
 export const EN = {
+  talkTitle: 'Everyday conversations', talkSub: 'Short two-person dialogues for real situations. Listen line by line, say them aloud, then test yourself.', talkCards: 'Want them as flashcards? Each conversation is also a ready-made deck in TropCards.',
+  talk_meet: 'Meeting someone', talk_cafe: 'At the café', talk_way: 'Asking the way', talk_shop: 'Buying clothes', talk_doctor: 'At the doctor', talk_phone: 'Booking a table by phone', talk_hotel: 'At the hotel', talk_plans: 'Making plans',
   navLearn: 'Learn', navCourses: 'Courses', navDiscover: 'Discover', navWords: 'Words', navProgress: 'Progress', navLeaderboard: 'Leaderboard',
   settings: 'Settings', account: 'Account', logIn: 'Log in', signUp: 'Sign up', logOut: 'Log out', loggedOut: 'You are logged out.',
   close: 'Close', cancel: 'Cancel', confirm: 'Confirm', done: 'Done', save: 'Save', saved: 'Saved', edit: 'Edit', delete: 'Delete',

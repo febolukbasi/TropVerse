@@ -10,6 +10,7 @@ import {
 } from '../services.js';
 import { mergeFragments, computeEnds, cleanLines, tokenize, normWord, pickKeywords, looksFragmented } from '../transcript.js';
 import { SAMPLES } from '../samples.js';
+import { loadTalk } from '../talk.js';
 import { openPasteDialog, loadPasted } from '../lessons.js';
 import { buildQuiz, runQuiz } from '../quiz.js';
 import { runDictation } from '../dictation.js';
@@ -69,7 +70,11 @@ function cleanup() {
 /* ------------------------------------------------------------------ */
 async function loadLesson() {
   const p = S.params;
-  if (p.sample) {
+  if (p.talk) {
+    const c = await loadTalk(p.talk);
+    Object.assign(S, { key: 'talk:' + c.id, lang: c.lang, title: `${t('talk_' + c.scene)} · ${langName(c.lang)}`, author: 'Tropyglot', source: 'talk', english: c.lines.map((l) => l.en) });
+    S.lines = c.lines.map((l) => ({ start: null, dur: null, text: l.text, reading: l.reading }));
+  } else if (p.sample) {
     const s = SAMPLES[p.sample] || SAMPLES.es;
     Object.assign(S, { key: 'sample:' + s.lang, lang: s.lang, title: s.title, author: 'Tropyglot', source: 'sample' });
     S.lines = s.lines.map((text) => ({ start: null, dur: null, text }));
@@ -112,6 +117,7 @@ function saveHistory() {
   store.recordVideo(S.key, {
     id: S.videoId, title: S.title, author: S.author, lang: S.lang, n: S.lines.length, source: S.source,
     sample: S.source === 'sample' ? S.lang : undefined, paste: S.source === 'paste' ? S.params.paste : undefined,
+    talk: S.source === 'talk' ? S.params.talk : undefined,
     progress: Math.max(prev.progress || 0, S.visited.size / S.lines.length),
     visited: [...S.visited].slice(0, 2000), pos: S.lastPos ?? prev.pos ?? 0,
   });
@@ -229,7 +235,7 @@ function lineHTML(l, i) {
   const toks = tokenize(l.text, S.lang).map((tk) => (tk.word ? `<span class="w" data-w="${esc(tk.text)}">${esc(tk.text)}</span>` : esc(tk.text))).join('');
   return `<div class="line ${S.visited.has(i) ? 'seen' : ''}" data-i="${i}">
     ${S.timed ? `<button class="line-time" tabindex="-1">${fmtTime(l.start)}</button>` : `<span class="line-num">${i + 1}</span>`}
-    <div class="line-body"><p class="line-orig" dir="auto">${toks}</p><p class="line-tr" lang="${S.native}" dir="auto">${S.tr[i] != null ? esc(S.tr[i]) : '<span class="tr-pending"></span>'}</p></div>
+    <div class="line-body"><p class="line-orig" dir="auto" translate="no">${toks}</p>${l.reading ? `<p class="line-reading muted small" translate="no">${esc(l.reading)}</p>` : ''}<p class="line-tr" lang="${S.native}" dir="auto" translate="no">${S.tr[i] != null ? esc(S.tr[i]) : '<span class="tr-pending"></span>'}</p></div>
     <div class="line-actions"><button class="icon-btn line-speak" data-act="speak" aria-label="${t('listen')}" title="${t('listen')}" tabindex="-1">${icon('volume', 16)}</button>
     ${S.lang !== S.native ? `<button class="icon-btn line-speak" data-act="edit" aria-label="${t('fixTranslation')}" title="${t('fixTranslation')}" tabindex="-1">${icon('pencil', 15)}</button>` : ''}</div></div>`;
 }
@@ -534,6 +540,7 @@ async function translateAll() {
   const me = S;
   const status = () => $('#trStatus');
   if (me.lang === me.native) { me.tr = me.lines.map(() => ''); fillTranslations(); return; }
+  if (me.english && me.native === 'en') { me.tr = me.english.slice(); fillTranslations(); return; } // conversations come with their own English
   const ck = `tr:${me.key}:${me.native}`;
   const cached = cacheGet(ck);
   if (cached && cached.length === me.lines.length) { me.tr = cached; fillTranslations(); return; }
@@ -643,7 +650,7 @@ function chooseSource() {
     if (!c || c === S.lang) return;
     if (S.cacheKey) { const d = cacheGet(S.cacheKey); if (d) { d.language = c; cacheSet(S.cacheKey, d, 40); } }
     if (S.source === 'paste') { const l = loadPasted(S.params.paste); if (l) { l.lang = c; try { localStorage.setItem('tg.paste.' + S.params.paste, JSON.stringify(l)); } catch { /* */ } } }
-    if (S.source === 'sample') return;
+    if (S.source === 'sample' || S.source === 'talk') return;
     rerender();
   });
 }

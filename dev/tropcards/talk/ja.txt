@@ -1,0 +1,100 @@
+# Same lines, same order as europe.txt. japanese|romaji
+## meet
+こんにちは。はじめてお会いしますね。アンナです。|Konnichiwa. Hajimete oai shimasu ne. Anna desu.
+はじめまして、アンナさん。ダニエルです。|Hajimemashite, Anna-san. Danieru desu.
+ご出身はどちらですか。|Go-shusshin wa dochira desu ka.
+イギリスから来ましたが、今はここに住んでいます。|Igirisu kara kimashita ga, ima wa koko ni sunde imasu.
+お仕事は何ですか。|O-shigoto wa nan desu ka.
+病院で働いています。アンナさんは？|Byōin de hataraite imasu. Anna-san wa?
+学生です。歴史を勉強しています。|Gakusei desu. Rekishi o benkyō shite imasu.
+日本語はどのくらい勉強していますか。|Nihongo wa dono kurai benkyō shite imasu ka.
+一年くらいです。簡単じゃないですが、好きです。|Ichinen kurai desu. Kantan ja nai desu ga, suki desu.
+とてもお上手ですね。また会いましょう！|Totemo o-jōzu desu ne. Mata aimashō!
+## cafe
+おはようございます。ご注文は何になさいますか。|Ohayō gozaimasu. Go-chūmon wa nani ni nasaimasu ka.
+カフェオレをお願いします。|Kafe ore o onegai shimasu.
+サイズはSとLのどちらになさいますか。|Saizu wa esu to eru no dochira ni nasaimasu ka.
+Lでお願いします。|Eru de onegai shimasu.
+何か召し上がりますか。|Nanika meshiagarimasu ka.
+おすすめは何ですか。|O-susume wa nan desu ka.
+今日はアップルケーキがとてもおいしいですよ。|Kyō wa appuru kēki ga totemo oishii desu yo.
+じゃあ、アップルケーキを一つください。|Jā, appuru kēki o hitotsu kudasai.
+店内でお召し上がりですか、お持ち帰りですか。|Tennai de o-meshiagari desu ka, o-mochikaeri desu ka.
+ここで食べます。いくらですか。|Koko de tabemasu. Ikura desu ka.
+六百五十円です。|Roppyaku gojū en desu.
+## way
+すみません、ちょっといいですか。|Sumimasen, chotto ii desu ka.
+はい。どちらへ行きたいんですか。|Hai. Dochira e ikitai n desu ka.
+駅を探しています。|Eki o sagashite imasu.
+まっすぐ行って、信号を左に曲がってください。|Massugu itte, shingō o hidari ni magatte kudasai.
+遠いですか。|Tōi desu ka.
+いいえ、歩いて十分ぐらいです。|Iie, aruite juppun gurai desu.
+バスで行けますか。|Basu de ikemasu ka.
+はい、五番のバスです。バス停はあそこです。|Hai, goban no basu desu. Basutei wa asoko desu.
+切符はどこで買えますか。|Kippu wa doko de kaemasu ka.
+バスの中でカードで払えます。|Basu no naka de kādo de haraemasu.
+どうもありがとうございます。|Dōmo arigatō gozaimasu.
+どういたしまして。気をつけて！|Dō itashimashite. Ki o tsukete!
+## shop
+いらっしゃいませ。何かお探しですか。|Irasshaimase. Nanika o-sagashi desu ka.
+はい、ジャケットを探しています。|Hai, jaketto o sagashite imasu.
+サイズはおいくつですか。|Saizu wa o-ikutsu desu ka.
+Mだと思います。黒はありますか。|Emu da to omoimasu. Kuro wa arimasu ka.
+はい、こちらです。|Hai, kochira desu.
+試着してもいいですか。|Shichaku shite mo ii desu ka.
+もちろんです。試着室は奥にございます。|Mochiron desu. Shichakushitsu wa oku ni gozaimasu.
+ちょっと大きいです。もっと小さいのはありますか。|Chotto ōkii desu. Motto chiisai no wa arimasu ka.
+こちらは少し小さいサイズです。|Kochira wa sukoshi chiisai saizu desu.
+これはぴったりです。いくらですか。|Kore wa pittari desu. Ikura desu ka.
+割引で四千円です。|Waribiki de yonsen en desu.
+いいですね。これをください。|Ii desu ne. Kore o kudasai.
+## doctor
+おはようございます。どうされましたか。|Ohayō gozaimasu. Dō saremashita ka.
+気分が悪いです。のどと頭が痛いです。|Kibun ga warui desu. Nodo to atama ga itai desu.
+いつからですか。|Itsu kara desu ka.
+おとといからです。|Ototoi kara desu.
+熱はありますか。|Netsu wa arimasu ka.
+はい、少しあります。|Hai, sukoshi arimasu.
+薬のアレルギーはありますか。|Kusuri no arerugī wa arimasu ka.
+いいえ、ないと思います。|Iie, nai to omoimasu.
+たぶん風邪ですね。水をたくさん飲んで、休んでください。|Tabun kaze desu ne. Mizu o takusan nonde, yasunde kudasai.
+薬は必要ですか。|Kusuri wa hitsuyō desu ka.
+この薬を一日二回飲んでください。ひどくなったら、また来てください。|Kono kusuri o ichinichi nikai nonde kudasai. Hidoku nattara, mata kite kudasai.
+先生、ありがとうございました。|Sensei, arigatō gozaimashita.
+## phone
+お電話ありがとうございます。ご用件をお伺いします。|O-denwa arigatō gozaimasu. Go-yōken o o-ukagai shimasu.
+こんばんは。土曜日に予約をしたいんですが。|Konbanwa. Doyōbi ni yoyaku o shitai n desu ga.
+何名様ですか。|Nanmei-sama desu ka.
+四人です。|Yonin desu.
+何時になさいますか。|Nanji ni nasaimasu ka.
+できれば、八時にお願いします。|Dekireba, hachiji ni onegai shimasu.
+申し訳ありません、八時は満席です。八時半はいかがですか。|Mōshiwake arimasen, hachiji wa manseki desu. Hachiji han wa ikaga desu ka.
+はい、大丈夫です。|Hai, daijōbu desu.
+お名前をお願いします。|O-namae o onegai shimasu.
+ダニエルです。|Danieru desu.
+かしこまりました。土曜日にお待ちしております。|Kashikomarimashita. Doyōbi ni o-machi shite orimasu.
+ありがとうございます。失礼します。|Arigatō gozaimasu. Shitsurei shimasu.
+## hotel
+こんばんは。予約しています。|Konbanwa. Yoyaku shite imasu.
+いらっしゃいませ。お名前をお願いします。|Irasshaimase. O-namae o onegai shimasu.
+アンナ・ブラウンです。|Anna Buraun desu.
+パスポートを拝見できますか。|Pasupōto o haiken dekimasu ka.
+はい、どうぞ。|Hai, dōzo.
+お部屋は二階の十二号室です。|O-heya wa nikai no jūni gōshitsu desu.
+朝食は含まれていますか。|Chōshoku wa fukumarete imasu ka.
+はい、七時から十時までです。|Hai, shichiji kara jūji made desu.
+Wi-Fiのパスワードは何ですか。|Waifai no pasuwādo wa nan desu ka.
+カードキーに書いてあります。|Kādo kī ni kaite arimasu.
+わかりました。チェックアウトは何時ですか。|Wakarimashita. Chekkuauto wa nanji desu ka.
+十一時までです。ごゆっくりどうぞ。|Jūichiji made desu. Go-yukkuri dōzo.
+## plans
+今週末は空いていますか。|Konshūmatsu wa aite imasu ka.
+土曜日は忙しいですが、日曜日は大丈夫です。|Doyōbi wa isogashii desu ga, nichiyōbi wa daijōbu desu.
+映画を見に行きませんか。|Eiga o mi ni ikimasen ka.
+天気がよかったら、散歩のほうがいいです。|Tenki ga yokattara, sanpo no hō ga ii desu.
+いいですね。どこで会いましょうか。|Ii desu ne. Doko de aimashō ka.
+駅の前はどうですか。|Eki no mae wa dō desu ka.
+はい。何時にしますか。|Hai. Nanji ni shimasu ka.
+三時はどうですか。|Sanji wa dō desu ka.
+いいですよ。雨だったら、コーヒーを飲みましょう。|Ii desu yo. Ame dattara, kōhī o nomimashō.
+じゃあ、日曜日に！|Jā, nichiyōbi ni!

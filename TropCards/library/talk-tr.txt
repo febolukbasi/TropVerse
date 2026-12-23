@@ -1,0 +1,99 @@
+## talk-tr-meet
+Merhaba! Galiba tanışmıyoruz. Ben Anna. |  | Hi! I don't think we've met. I'm Anna.
+Memnun oldum Anna. Ben Daniel. |  | Nice to meet you, Anna. I'm Daniel.
+Nerelisin? |  | Where are you from?
+İngiltere'denim ama şimdi burada yaşıyorum. |  | I'm from England, but I live here now.
+Ne iş yapıyorsun? |  | What do you do?
+Bir hastanede çalışıyorum. Ya sen? |  | I work in a hospital. And you?
+Ben öğrenciyim. Tarih okuyorum. |  | I'm a student. I'm studying history.
+Ne zamandır dili öğreniyorsun? |  | How long have you been learning the language?
+Yaklaşık bir yıldır. Kolay değil ama seviyorum. |  | About a year. It's not easy, but I like it.
+Çok güzel konuşuyorsun. Görüşmek üzere! |  | You speak very well. See you soon!
+## talk-tr-cafe
+Günaydın! Ne alırsınız? |  | Good morning! What can I get you?
+Sütlü bir kahve, lütfen. |  | A coffee with milk, please.
+Küçük mü, büyük mü? |  | Small or large?
+Büyük, lütfen. |  | Large, please.
+Yiyecek bir şey ister misiniz? |  | Anything to eat?
+Ne tavsiye edersiniz? |  | What do you recommend?
+Elmalı kek bugün çok güzel. |  | The apple cake is very good today.
+O zaman bir dilim elmalı kek alayım. |  | Then I'll have a piece of apple cake.
+Burada mı, paket mi? |  | For here or to take away?
+Burada, lütfen. Borcum ne kadar? |  | Here, please. How much is it?
+Altı elli, lütfen. |  | That's six fifty, please.
+## talk-tr-way
+Affedersiniz, bana yardım eder misiniz? |  | Excuse me, can you help me?
+Tabii. Nereye gitmek istiyorsunuz? |  | Of course. Where do you want to go?
+Tren istasyonunu arıyorum. |  | I'm looking for the train station.
+Düz gidin, sonra trafik ışıklarından sola dönün. |  | Go straight on, then turn left at the traffic lights.
+Uzak mı? |  | Is it far?
+Hayır, yürüyerek yaklaşık on dakika. |  | No, it's about ten minutes on foot.
+Otobüse binebilir miyim? |  | Can I take a bus?
+Evet, beş numara. Durak şurada. |  | Yes, the number five. The stop is over there.
+Nereden bilet alabilirim? |  | Where can I buy a ticket?
+Otobüste kartla ödeyebilirsiniz. |  | You can pay on the bus with your card.
+Çok teşekkür ederim! |  | Thank you very much!
+Rica ederim. İyi yolculuklar! |  | You're welcome. Have a good trip!
+## talk-tr-shop
+Merhaba, yardımcı olabilir miyim? |  | Hello, can I help you?
+Evet, bir ceket arıyorum. |  | Yes, I'm looking for a jacket.
+Kaç beden giyiyorsunuz? |  | What size are you?
+Sanırım M. Siyahı var mı? |  | Medium, I think. Do you have it in black?
+Evet, buyurun. |  | Yes, here it is.
+Deneyebilir miyim? |  | Can I try it on?
+Tabii. Kabinler arkada. |  | Of course. The fitting rooms are at the back.
+Biraz büyük. Daha küçüğü var mı? |  | It's a bit too big. Do you have a smaller one?
+Buyurun, daha küçük beden. |  | Here is a smaller one.
+Bu tam oldu. Fiyatı ne kadar? |  | This one fits well. How much is it?
+İndirimli kırk. |  | It's forty, with the discount.
+Harika, alıyorum. |  | Great, I'll take it.
+## talk-tr-doctor
+Günaydın. Şikâyetiniz nedir? |  | Good morning. What's the problem?
+Kendimi iyi hissetmiyorum. Boğazım ve başım ağrıyor. |  | I don't feel well. I have a sore throat and a headache.
+Ne zamandan beri? |  | Since when?
+Evvelsi günden beri. |  | Since the day before yesterday.
+Ateşiniz var mı? |  | Do you have a fever?
+Evet, biraz. |  | Yes, a little.
+Herhangi bir ilaca alerjiniz var mı? |  | Are you allergic to any medicine?
+Hayır, sanmıyorum. |  | No, I don't think so.
+Muhtemelen soğuk algınlığı. Bol su için ve dinlenin. |  | It's probably a cold. Drink plenty of water and rest.
+İlaç kullanmam gerekiyor mu? |  | Do I need any medicine?
+Bunu günde iki kez alın. Kötüleşirse tekrar gelin. |  | Take this twice a day. Come back if it gets worse.
+Teşekkür ederim doktor bey. |  | Thank you, doctor.
+## talk-tr-phone
+İyi akşamlar, nasıl yardımcı olabilirim? |  | Good evening, how can I help you?
+İyi akşamlar. Cumartesi için bir masa ayırtmak istiyorum. |  | Good evening. I'd like to book a table for Saturday.
+Kaç kişilik? |  | For how many people?
+Dört kişilik. |  | For four people.
+Saat kaçta istersiniz? |  | What time would you like?
+Mümkünse saat sekizde. |  | At eight o'clock, if possible.
+Üzgünüm, sekizde yerimiz yok. Sekiz buçuk uygun mu? |  | I'm sorry, we're full at eight. Is half past eight all right?
+Evet, olur. |  | Yes, that's fine.
+Hangi isme, lütfen? |  | What name is it, please?
+Daniel adına. |  | The name is Daniel.
+Harika. Cumartesi görüşürüz! |  | Perfect. See you on Saturday!
+Teşekkürler, iyi akşamlar. |  | Thank you, goodbye.
+## talk-tr-hotel
+İyi akşamlar. Rezervasyonum var. |  | Good evening. I have a reservation.
+Hoş geldiniz! Adınız nedir? |  | Welcome! What is your name?
+Adım Anna Brown. |  | My name is Anna Brown.
+Pasaportunuzu görebilir miyim, lütfen? |  | Can I see your passport, please?
+Buyurun. |  | Here you are.
+On iki numaralı oda, ikinci katta. |  | You're in room twelve, on the second floor.
+Kahvaltı dahil mi? |  | Is breakfast included?
+Evet, yediden ona kadar. |  | Yes, it's from seven to ten.
+Wi-Fi şifresi nedir? |  | What's the Wi-Fi password?
+Oda kartınızda yazıyor. |  | It's written on your key card.
+Güzel. Odayı saat kaçta boşaltmamız gerekiyor? |  | Great. What time do we need to check out?
+On bire kadar. İyi konaklamalar! |  | By eleven. Enjoy your stay!
+## talk-tr-plans
+Bu hafta sonu boş musun? |  | Are you free this weekend?
+Cumartesi doluyum ama pazar uygun. |  | I'm busy on Saturday, but Sunday is fine.
+Sinemaya gidelim mi? |  | Shall we go to the cinema?
+Hava güzelse yürüyüş yapmayı tercih ederim. |  | I'd rather go for a walk, if the weather's nice.
+İyi fikir. Nerede buluşalım? |  | Good idea. Where shall we meet?
+İstasyonun önünde olur mu? |  | In front of the station?
+Tamam. Saat kaçta? |  | OK. What time?
+Saat üç uygun mu? |  | Is three o'clock all right?
+Harika. Yağmur yağarsa kahve içeriz. |  | Perfect. If it rains, we can have a coffee.
+Süper, pazar günü görüşürüz! |  | Great, see you on Sunday!

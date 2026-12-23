@@ -1,0 +1,99 @@
+## talk-it-meet
+Ciao! Credo che non ci conosciamo. Sono Anna. |  | Hi! I don't think we've met. I'm Anna.
+Piacere, Anna. Io sono Daniel. |  | Nice to meet you, Anna. I'm Daniel.
+Di dove sei? |  | Where are you from?
+Vengo dall'Inghilterra, ma adesso abito qui. |  | I'm from England, but I live here now.
+Che lavoro fai? |  | What do you do?
+Lavoro in un ospedale. E tu? |  | I work in a hospital. And you?
+Sono una studentessa. Studio storia. |  | I'm a student. I'm studying history.
+Da quanto tempo studi la lingua? |  | How long have you been learning the language?
+Da circa un anno. Non è facile, ma mi piace. |  | About a year. It's not easy, but I like it.
+Parli molto bene. A presto! |  | You speak very well. See you soon!
+## talk-it-cafe
+Buongiorno! Cosa le porto? |  | Good morning! What can I get you?
+Un caffellatte, per favore. |  | A coffee with milk, please.
+Piccolo o grande? |  | Small or large?
+Grande, grazie. |  | Large, please.
+Qualcosa da mangiare? |  | Anything to eat?
+Cosa mi consiglia? |  | What do you recommend?
+La torta di mele oggi è molto buona. |  | The apple cake is very good today.
+Allora prendo una fetta di torta di mele. |  | Then I'll have a piece of apple cake.
+Da consumare qui o da portare via? |  | For here or to take away?
+Qui, grazie. Quant'è? |  | Here, please. How much is it?
+Sono sei e cinquanta, grazie. |  | That's six fifty, please.
+## talk-it-way
+Mi scusi, mi può aiutare? |  | Excuse me, can you help me?
+Certo. Dove vuole andare? |  | Of course. Where do you want to go?
+Cerco la stazione. |  | I'm looking for the train station.
+Vada sempre dritto, poi al semaforo giri a sinistra. |  | Go straight on, then turn left at the traffic lights.
+È lontano? |  | Is it far?
+No, sono circa dieci minuti a piedi. |  | No, it's about ten minutes on foot.
+Posso prendere un autobus? |  | Can I take a bus?
+Sì, il numero cinque. La fermata è laggiù. |  | Yes, the number five. The stop is over there.
+Dove posso comprare il biglietto? |  | Where can I buy a ticket?
+Può pagare con la carta sull'autobus. |  | You can pay on the bus with your card.
+Grazie mille! |  | Thank you very much!
+Prego. Buon viaggio! |  | You're welcome. Have a good trip!
+## talk-it-shop
+Buongiorno, posso aiutarla? |  | Hello, can I help you?
+Sì, cerco una giacca. |  | Yes, I'm looking for a jacket.
+Che taglia porta? |  | What size are you?
+Una M, credo. Ce l'ha in nero? |  | Medium, I think. Do you have it in black?
+Sì, eccola. |  | Yes, here it is.
+Posso provarla? |  | Can I try it on?
+Certo. I camerini sono in fondo. |  | Of course. The fitting rooms are at the back.
+Mi sta un po' grande. Ce n'è una più piccola? |  | It's a bit too big. Do you have a smaller one?
+Eccone una più piccola. |  | Here is a smaller one.
+Questa mi sta bene. Quanto costa? |  | This one fits well. How much is it?
+Quaranta, con lo sconto. |  | It's forty, with the discount.
+Perfetto, la prendo. |  | Great, I'll take it.
+## talk-it-doctor
+Buongiorno. Qual è il problema? |  | Good morning. What's the problem?
+Non mi sento bene. Ho mal di gola e mal di testa. |  | I don't feel well. I have a sore throat and a headache.
+Da quando? |  | Since when?
+Dall'altro ieri. |  | Since the day before yesterday.
+Ha la febbre? |  | Do you have a fever?
+Sì, un po'. |  | Yes, a little.
+È allergico a qualche medicina? |  | Are you allergic to any medicine?
+No, non credo. |  | No, I don't think so.
+Probabilmente è un raffreddore. Beva molta acqua e si riposi. |  | It's probably a cold. Drink plenty of water and rest.
+Devo prendere qualche medicina? |  | Do I need any medicine?
+Prenda questo due volte al giorno. Torni se peggiora. |  | Take this twice a day. Come back if it gets worse.
+Grazie, dottore. |  | Thank you, doctor.
+## talk-it-phone
+Buonasera, come posso aiutarla? |  | Good evening, how can I help you?
+Buonasera. Vorrei prenotare un tavolo per sabato. |  | Good evening. I'd like to book a table for Saturday.
+Per quante persone? |  | For how many people?
+Per quattro persone. |  | For four people.
+A che ora? |  | What time would you like?
+Alle otto, se possibile. |  | At eight o'clock, if possible.
+Mi dispiace, alle otto siamo al completo. Alle otto e mezza va bene? |  | I'm sorry, we're full at eight. Is half past eight all right?
+Sì, va benissimo. |  | Yes, that's fine.
+A che nome, per favore? |  | What name is it, please?
+A nome Daniel. |  | The name is Daniel.
+Perfetto. A sabato! |  | Perfect. See you on Saturday!
+Grazie, arrivederci. |  | Thank you, goodbye.
+## talk-it-hotel
+Buonasera. Ho una prenotazione. |  | Good evening. I have a reservation.
+Benvenuta! Come si chiama? |  | Welcome! What is your name?
+Mi chiamo Anna Brown. |  | My name is Anna Brown.
+Posso vedere il suo passaporto, per favore? |  | Can I see your passport, please?
+Eccolo. |  | Here you are.
+Ha la camera dodici, al secondo piano. |  | You're in room twelve, on the second floor.
+La colazione è inclusa? |  | Is breakfast included?
+Sì, è dalle sette alle dieci. |  | Yes, it's from seven to ten.
+Qual è la password del wifi? |  | What's the Wi-Fi password?
+È scritta sulla chiave elettronica. |  | It's written on your key card.
+Benissimo. A che ora bisogna lasciare la camera? |  | Great. What time do we need to check out?
+Entro le undici. Buon soggiorno! |  | By eleven. Enjoy your stay!
+## talk-it-plans
+Sei libero questo fine settimana? |  | Are you free this weekend?
+Sabato sono impegnato, ma domenica va bene. |  | I'm busy on Saturday, but Sunday is fine.
+Andiamo al cinema? |  | Shall we go to the cinema?
+Preferisco fare una passeggiata, se fa bel tempo. |  | I'd rather go for a walk, if the weather's nice.
+Buona idea. Dove ci vediamo? |  | Good idea. Where shall we meet?
+Davanti alla stazione? |  | In front of the station?
+Va bene. A che ora? |  | OK. What time?
+Alle tre va bene? |  | Is three o'clock all right?
+Perfetto. Se piove, possiamo prendere un caffè. |  | Perfect. If it rains, we can have a coffee.
+Ottimo, a domenica! |  | Great, see you on Sunday!

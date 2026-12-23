@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds TropCards/library/: the ready-made decks and their index.
     python3 dev/tropcards/build.py      (then python3 dev/site.py)
-Sources: words.txt (word packs), lists/*.txt (Mandarin, Japanese, Korean), TropGames/daily/geo.js, TravelTropia's phrases.js."""
+Sources: words.txt (word packs), talk/*.txt (conversations, also used by Tropyglot), lists/*.txt (Mandarin, Japanese, Korean), TropGames/daily/geo.js, TravelTropia's phrases.js."""
 import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -67,6 +67,29 @@ for i, (code, lang, voice, icon) in enumerate(PACKS):
     for slug, name, rows in topics:
         deck("words-%s-%s" % (code, slug), "%s: %s" % (lang, name.lower()), icon, voice, lang, "Starter words", "words-" + code,
              [[r[i + 1], translit(r[i + 1]) if code == "ru" else "", r[0]] for r in rows])
+
+# ---------- everyday conversations (Tropyglot reads the same files) ----------
+def talk_scenes(name, cols):
+    scenes = []
+    for line in read(HERE, "talk", name).splitlines():
+        if line.startswith("## "):
+            scenes.append((line[3:].split("|")[0], []))
+        elif line and not line.startswith("#"):
+            row = line.split("|"); assert len(row) == cols, (name, row); scenes[-1][1].append(row)
+    return scenes
+
+europe = talk_scenes("europe.txt", 9)
+TITLES = dict(l[3:].split("|") for l in read(HERE, "talk", "europe.txt").splitlines() if l.startswith("## "))
+TALKS = [(code, lang, voice, icon, [(slug, [[r[i + 1], translit(r[i + 1]) if code == "ru" else "", r[0]] for r in rows]) for slug, rows in europe])
+         for i, (code, lang, voice, icon) in enumerate(PACKS)]
+for code, lang, voice, icon in [("zh", "Mandarin", "zh-CN", "中"), ("ja", "Japanese", "ja-JP", "日"), ("ko", "Korean", "ko-KR", "한")]:
+    own = talk_scenes(code + ".txt", 2)
+    assert [(s, len(r)) for s, r in own] == [(s, len(r)) for s, r in europe], code
+    TALKS.append((code, lang, voice, icon, [(slug, [[a[0], a[1], e[0]] for a, e in zip(rows, en)]) for (slug, rows), (_, en) in zip(own, europe)]))
+for code, lang, voice, icon, scenes in TALKS:
+    for slug, cards in scenes:
+        deck("talk-%s-%s" % (code, slug), "%s: %s" % (lang, TITLES[slug].lower()), icon, voice, lang, "Conversation", "talk-" + code, cards)
+FILES["talk-en"] = ["## talk-en-%s\n%s" % (slug, "\n".join("%s |  | %s" % (r[0], r[0]) for r in rows)) for slug, rows in europe]
 
 # ---------- capitals, flags and a few more ----------
 geo = json.loads(re.search(r"window\.TD_GEO\s*=\s*(\{.*\});?\s*$", read(ROOT, "TropGames", "daily", "geo.js"), re.S).group(1))

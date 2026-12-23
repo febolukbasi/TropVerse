@@ -1,0 +1,99 @@
+## talk-ja-meet
+こんにちは。はじめてお会いしますね。アンナです。 | Konnichiwa. Hajimete oai shimasu ne. Anna desu. | Hi! I don't think we've met. I'm Anna.
+はじめまして、アンナさん。ダニエルです。 | Hajimemashite, Anna-san. Danieru desu. | Nice to meet you, Anna. I'm Daniel.
+ご出身はどちらですか。 | Go-shusshin wa dochira desu ka. | Where are you from?
+イギリスから来ましたが、今はここに住んでいます。 | Igirisu kara kimashita ga, ima wa koko ni sunde imasu. | I'm from England, but I live here now.
+お仕事は何ですか。 | O-shigoto wa nan desu ka. | What do you do?
+病院で働いています。アンナさんは？ | Byōin de hataraite imasu. Anna-san wa? | I work in a hospital. And you?
+学生です。歴史を勉強しています。 | Gakusei desu. Rekishi o benkyō shite imasu. | I'm a student. I'm studying history.
+日本語はどのくらい勉強していますか。 | Nihongo wa dono kurai benkyō shite imasu ka. | How long have you been learning the language?
+一年くらいです。簡単じゃないですが、好きです。 | Ichinen kurai desu. Kantan ja nai desu ga, suki desu. | About a year. It's not easy, but I like it.
+とてもお上手ですね。また会いましょう！ | Totemo o-jōzu desu ne. Mata aimashō! | You speak very well. See you soon!
+## talk-ja-cafe
+おはようございます。ご注文は何になさいますか。 | Ohayō gozaimasu. Go-chūmon wa nani ni nasaimasu ka. | Good morning! What can I get you?
+カフェオレをお願いします。 | Kafe ore o onegai shimasu. | A coffee with milk, please.
+サイズはSとLのどちらになさいますか。 | Saizu wa esu to eru no dochira ni nasaimasu ka. | Small or large?
+Lでお願いします。 | Eru de onegai shimasu. | Large, please.
+何か召し上がりますか。 | Nanika meshiagarimasu ka. | Anything to eat?
+おすすめは何ですか。 | O-susume wa nan desu ka. | What do you recommend?
+今日はアップルケーキがとてもおいしいですよ。 | Kyō wa appuru kēki ga totemo oishii desu yo. | The apple cake is very good today.
+じゃあ、アップルケーキを一つください。 | Jā, appuru kēki o hitotsu kudasai. | Then I'll have a piece of apple cake.
+店内でお召し上がりですか、お持ち帰りですか。 | Tennai de o-meshiagari desu ka, o-mochikaeri desu ka. | For here or to take away?
+ここで食べます。いくらですか。 | Koko de tabemasu. Ikura desu ka. | Here, please. How much is it?
+六百五十円です。 | Roppyaku gojū en desu. | That's six fifty, please.
+## talk-ja-way
+すみません、ちょっといいですか。 | Sumimasen, chotto ii desu ka. | Excuse me, can you help me?
+はい。どちらへ行きたいんですか。 | Hai. Dochira e ikitai n desu ka. | Of course. Where do you want to go?
+駅を探しています。 | Eki o sagashite imasu. | I'm looking for the train station.
+まっすぐ行って、信号を左に曲がってください。 | Massugu itte, shingō o hidari ni magatte kudasai. | Go straight on, then turn left at the traffic lights.
+遠いですか。 | Tōi desu ka. | Is it far?
+いいえ、歩いて十分ぐらいです。 | Iie, aruite juppun gurai desu. | No, it's about ten minutes on foot.
+バスで行けますか。 | Basu de ikemasu ka. | Can I take a bus?
+はい、五番のバスです。バス停はあそこです。 | Hai, goban no basu desu. Basutei wa asoko desu. | Yes, the number five. The stop is over there.
+切符はどこで買えますか。 | Kippu wa doko de kaemasu ka. | Where can I buy a ticket?
+バスの中でカードで払えます。 | Basu no naka de kādo de haraemasu. | You can pay on the bus with your card.
+どうもありがとうございます。 | Dōmo arigatō gozaimasu. | Thank you very much!
+どういたしまして。気をつけて！ | Dō itashimashite. Ki o tsukete! | You're welcome. Have a good trip!
+## talk-ja-shop
+いらっしゃいませ。何かお探しですか。 | Irasshaimase. Nanika o-sagashi desu ka. | Hello, can I help you?
+はい、ジャケットを探しています。 | Hai, jaketto o sagashite imasu. | Yes, I'm looking for a jacket.
+サイズはおいくつですか。 | Saizu wa o-ikutsu desu ka. | What size are you?
+Mだと思います。黒はありますか。 | Emu da to omoimasu. Kuro wa arimasu ka. | Medium, I think. Do you have it in black?
+はい、こちらです。 | Hai, kochira desu. | Yes, here it is.
+試着してもいいですか。 | Shichaku shite mo ii desu ka. | Can I try it on?
+もちろんです。試着室は奥にございます。 | Mochiron desu. Shichakushitsu wa oku ni gozaimasu. | Of course. The fitting rooms are at the back.
+ちょっと大きいです。もっと小さいのはありますか。 | Chotto ōkii desu. Motto chiisai no wa arimasu ka. | It's a bit too big. Do you have a smaller one?
+こちらは少し小さいサイズです。 | Kochira wa sukoshi chiisai saizu desu. | Here is a smaller one.
+これはぴったりです。いくらですか。 | Kore wa pittari desu. Ikura desu ka. | This one fits well. How much is it?
+割引で四千円です。 | Waribiki de yonsen en desu. | It's forty, with the discount.
+いいですね。これをください。 | Ii desu ne. Kore o kudasai. | Great, I'll take it.
+## talk-ja-doctor
+おはようございます。どうされましたか。 | Ohayō gozaimasu. Dō saremashita ka. | Good morning. What's the problem?
+気分が悪いです。のどと頭が痛いです。 | Kibun ga warui desu. Nodo to atama ga itai desu. | I don't feel well. I have a sore throat and a headache.
+いつからですか。 | Itsu kara desu ka. | Since when?
+おとといからです。 | Ototoi kara desu. | Since the day before yesterday.
+熱はありますか。 | Netsu wa arimasu ka. | Do you have a fever?
+はい、少しあります。 | Hai, sukoshi arimasu. | Yes, a little.
+薬のアレルギーはありますか。 | Kusuri no arerugī wa arimasu ka. | Are you allergic to any medicine?
+いいえ、ないと思います。 | Iie, nai to omoimasu. | No, I don't think so.
+たぶん風邪ですね。水をたくさん飲んで、休んでください。 | Tabun kaze desu ne. Mizu o takusan nonde, yasunde kudasai. | It's probably a cold. Drink plenty of water and rest.
+薬は必要ですか。 | Kusuri wa hitsuyō desu ka. | Do I need any medicine?
+この薬を一日二回飲んでください。ひどくなったら、また来てください。 | Kono kusuri o ichinichi nikai nonde kudasai. Hidoku nattara, mata kite kudasai. | Take this twice a day. Come back if it gets worse.
+先生、ありがとうございました。 | Sensei, arigatō gozaimashita. | Thank you, doctor.
+## talk-ja-phone
+お電話ありがとうございます。ご用件をお伺いします。 | O-denwa arigatō gozaimasu. Go-yōken o o-ukagai shimasu. | Good evening, how can I help you?
+こんばんは。土曜日に予約をしたいんですが。 | Konbanwa. Doyōbi ni yoyaku o shitai n desu ga. | Good evening. I'd like to book a table for Saturday.
+何名様ですか。 | Nanmei-sama desu ka. | For how many people?
+四人です。 | Yonin desu. | For four people.
+何時になさいますか。 | Nanji ni nasaimasu ka. | What time would you like?
+できれば、八時にお願いします。 | Dekireba, hachiji ni onegai shimasu. | At eight o'clock, if possible.
+申し訳ありません、八時は満席です。八時半はいかがですか。 | Mōshiwake arimasen, hachiji wa manseki desu. Hachiji han wa ikaga desu ka. | I'm sorry, we're full at eight. Is half past eight all right?
+はい、大丈夫です。 | Hai, daijōbu desu. | Yes, that's fine.
+お名前をお願いします。 | O-namae o onegai shimasu. | What name is it, please?
+ダニエルです。 | Danieru desu. | The name is Daniel.
+かしこまりました。土曜日にお待ちしております。 | Kashikomarimashita. Doyōbi ni o-machi shite orimasu. | Perfect. See you on Saturday!
+ありがとうございます。失礼します。 | Arigatō gozaimasu. Shitsurei shimasu. | Thank you, goodbye.
+## talk-ja-hotel
+こんばんは。予約しています。 | Konbanwa. Yoyaku shite imasu. | Good evening. I have a reservation.
+いらっしゃいませ。お名前をお願いします。 | Irasshaimase. O-namae o onegai shimasu. | Welcome! What is your name?
+アンナ・ブラウンです。 | Anna Buraun desu. | My name is Anna Brown.
+パスポートを拝見できますか。 | Pasupōto o haiken dekimasu ka. | Can I see your passport, please?
+はい、どうぞ。 | Hai, dōzo. | Here you are.
+お部屋は二階の十二号室です。 | O-heya wa nikai no jūni gōshitsu desu. | You're in room twelve, on the second floor.
+朝食は含まれていますか。 | Chōshoku wa fukumarete imasu ka. | Is breakfast included?
+はい、七時から十時までです。 | Hai, shichiji kara jūji made desu. | Yes, it's from seven to ten.
+Wi-Fiのパスワードは何ですか。 | Waifai no pasuwādo wa nan desu ka. | What's the Wi-Fi password?
+カードキーに書いてあります。 | Kādo kī ni kaite arimasu. | It's written on your key card.
+わかりました。チェックアウトは何時ですか。 | Wakarimashita. Chekkuauto wa nanji desu ka. | Great. What time do we need to check out?
+十一時までです。ごゆっくりどうぞ。 | Jūichiji made desu. Go-yukkuri dōzo. | By eleven. Enjoy your stay!
+## talk-ja-plans
+今週末は空いていますか。 | Konshūmatsu wa aite imasu ka. | Are you free this weekend?
+土曜日は忙しいですが、日曜日は大丈夫です。 | Doyōbi wa isogashii desu ga, nichiyōbi wa daijōbu desu. | I'm busy on Saturday, but Sunday is fine.
+映画を見に行きませんか。 | Eiga o mi ni ikimasen ka. | Shall we go to the cinema?
+天気がよかったら、散歩のほうがいいです。 | Tenki ga yokattara, sanpo no hō ga ii desu. | I'd rather go for a walk, if the weather's nice.
+いいですね。どこで会いましょうか。 | Ii desu ne. Doko de aimashō ka. | Good idea. Where shall we meet?
+駅の前はどうですか。 | Eki no mae wa dō desu ka. | In front of the station?
+はい。何時にしますか。 | Hai. Nanji ni shimasu ka. | OK. What time?
+三時はどうですか。 | Sanji wa dō desu ka. | Is three o'clock all right?
+いいですよ。雨だったら、コーヒーを飲みましょう。 | Ii desu yo. Ame dattara, kōhī o nomimashō. | Perfect. If it rains, we can have a coffee.
+じゃあ、日曜日に！ | Jā, nichiyōbi ni! | Great, see you on Sunday!

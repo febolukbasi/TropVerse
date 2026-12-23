@@ -1,0 +1,99 @@
+## talk-fr-meet
+Salut ! Je crois qu'on ne se connaît pas. Moi, c'est Anna. |  | Hi! I don't think we've met. I'm Anna.
+Enchanté, Anna. Moi, c'est Daniel. |  | Nice to meet you, Anna. I'm Daniel.
+Tu viens d'où ? |  | Where are you from?
+Je viens d'Angleterre, mais j'habite ici maintenant. |  | I'm from England, but I live here now.
+Qu'est-ce que tu fais dans la vie ? |  | What do you do?
+Je travaille dans un hôpital. Et toi ? |  | I work in a hospital. And you?
+Je suis étudiante. J'étudie l'histoire. |  | I'm a student. I'm studying history.
+Depuis combien de temps apprends-tu la langue ? |  | How long have you been learning the language?
+Environ un an. Ce n'est pas facile, mais ça me plaît. |  | About a year. It's not easy, but I like it.
+Tu parles très bien. À bientôt ! |  | You speak very well. See you soon!
+## talk-fr-cafe
+Bonjour ! Qu'est-ce que je vous sers ? |  | Good morning! What can I get you?
+Un café au lait, s'il vous plaît. |  | A coffee with milk, please.
+Petit ou grand ? |  | Small or large?
+Grand, s'il vous plaît. |  | Large, please.
+Vous voulez manger quelque chose ? |  | Anything to eat?
+Qu'est-ce que vous me conseillez ? |  | What do you recommend?
+Le gâteau aux pommes est très bon aujourd'hui. |  | The apple cake is very good today.
+Alors je vais prendre une part de gâteau aux pommes. |  | Then I'll have a piece of apple cake.
+Sur place ou à emporter ? |  | For here or to take away?
+Sur place, s'il vous plaît. Ça fait combien ? |  | Here, please. How much is it?
+Ça fait six cinquante, s'il vous plaît. |  | That's six fifty, please.
+## talk-fr-way
+Excusez-moi, pouvez-vous m'aider ? |  | Excuse me, can you help me?
+Bien sûr. Où voulez-vous aller ? |  | Of course. Where do you want to go?
+Je cherche la gare. |  | I'm looking for the train station.
+Allez tout droit, puis tournez à gauche au feu. |  | Go straight on, then turn left at the traffic lights.
+C'est loin ? |  | Is it far?
+Non, c'est à dix minutes à pied environ. |  | No, it's about ten minutes on foot.
+Est-ce que je peux prendre un bus ? |  | Can I take a bus?
+Oui, le numéro cinq. L'arrêt est là-bas. |  | Yes, the number five. The stop is over there.
+Où est-ce que je peux acheter un ticket ? |  | Where can I buy a ticket?
+Vous pouvez payer par carte dans le bus. |  | You can pay on the bus with your card.
+Merci beaucoup ! |  | Thank you very much!
+Je vous en prie. Bon voyage ! |  | You're welcome. Have a good trip!
+## talk-fr-shop
+Bonjour, je peux vous aider ? |  | Hello, can I help you?
+Oui, je cherche une veste. |  | Yes, I'm looking for a jacket.
+Quelle taille faites-vous ? |  | What size are you?
+La taille M, je crois. Vous l'avez en noir ? |  | Medium, I think. Do you have it in black?
+Oui, la voici. |  | Yes, here it is.
+Je peux l'essayer ? |  | Can I try it on?
+Bien sûr. Les cabines sont au fond. |  | Of course. The fitting rooms are at the back.
+Elle est un peu trop grande. Vous l'avez en plus petit ? |  | It's a bit too big. Do you have a smaller one?
+En voici une plus petite. |  | Here is a smaller one.
+Celle-ci me va bien. Elle coûte combien ? |  | This one fits well. How much is it?
+Quarante, avec la réduction. |  | It's forty, with the discount.
+Parfait, je la prends. |  | Great, I'll take it.
+## talk-fr-doctor
+Bonjour. Qu'est-ce qui vous arrive ? |  | Good morning. What's the problem?
+Je ne me sens pas bien. J'ai mal à la gorge et à la tête. |  | I don't feel well. I have a sore throat and a headache.
+Depuis quand ? |  | Since when?
+Depuis avant-hier. |  | Since the day before yesterday.
+Vous avez de la fièvre ? |  | Do you have a fever?
+Oui, un peu. |  | Yes, a little.
+Êtes-vous allergique à un médicament ? |  | Are you allergic to any medicine?
+Non, je ne crois pas. |  | No, I don't think so.
+C'est sûrement un rhume. Buvez beaucoup d'eau et reposez-vous. |  | It's probably a cold. Drink plenty of water and rest.
+Est-ce que j'ai besoin d'un médicament ? |  | Do I need any medicine?
+Prenez ceci deux fois par jour. Revenez si ça s'aggrave. |  | Take this twice a day. Come back if it gets worse.
+Merci, docteur. |  | Thank you, doctor.
+## talk-fr-phone
+Bonsoir, en quoi puis-je vous aider ? |  | Good evening, how can I help you?
+Bonsoir. Je voudrais réserver une table pour samedi. |  | Good evening. I'd like to book a table for Saturday.
+Pour combien de personnes ? |  | For how many people?
+Pour quatre personnes. |  | For four people.
+À quelle heure ? |  | What time would you like?
+À vingt heures, si possible. |  | At eight o'clock, if possible.
+Désolé, c'est complet à vingt heures. Vingt heures trente, ça vous convient ? |  | I'm sorry, we're full at eight. Is half past eight all right?
+Oui, c'est parfait. |  | Yes, that's fine.
+C'est à quel nom, s'il vous plaît ? |  | What name is it, please?
+Au nom de Daniel. |  | The name is Daniel.
+Parfait. À samedi ! |  | Perfect. See you on Saturday!
+Merci, au revoir. |  | Thank you, goodbye.
+## talk-fr-hotel
+Bonsoir. J'ai une réservation. |  | Good evening. I have a reservation.
+Bienvenue ! Quel est votre nom ? |  | Welcome! What is your name?
+Je m'appelle Anna Brown. |  | My name is Anna Brown.
+Puis-je voir votre passeport, s'il vous plaît ? |  | Can I see your passport, please?
+Le voici. |  | Here you are.
+Vous avez la chambre douze, au deuxième étage. |  | You're in room twelve, on the second floor.
+Le petit-déjeuner est compris ? |  | Is breakfast included?
+Oui, il est servi de sept heures à dix heures. |  | Yes, it's from seven to ten.
+Quel est le mot de passe du wifi ? |  | What's the Wi-Fi password?
+Il est écrit sur votre carte-clé. |  | It's written on your key card.
+Très bien. À quelle heure faut-il libérer la chambre ? |  | Great. What time do we need to check out?
+Avant onze heures. Bon séjour ! |  | By eleven. Enjoy your stay!
+## talk-fr-plans
+Tu es libre ce week-end ? |  | Are you free this weekend?
+Samedi, je suis pris, mais dimanche ça me va. |  | I'm busy on Saturday, but Sunday is fine.
+On va au cinéma ? |  | Shall we go to the cinema?
+Je préfère aller me promener, s'il fait beau. |  | I'd rather go for a walk, if the weather's nice.
+Bonne idée. On se retrouve où ? |  | Good idea. Where shall we meet?
+Devant la gare ? |  | In front of the station?
+D'accord. À quelle heure ? |  | OK. What time?
+Quinze heures, ça te va ? |  | Is three o'clock all right?
+Parfait. S'il pleut, on pourra prendre un café. |  | Perfect. If it rains, we can have a coffee.
+Super, à dimanche ! |  | Great, see you on Sunday!
