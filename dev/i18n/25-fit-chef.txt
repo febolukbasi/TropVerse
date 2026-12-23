@@ -1,0 +1,2087 @@
+TropFit home
+TropFit start
+TropFit ana sayfa
+TropFit Start
+Inicio de TropFit
+TropFit 首页
+Главная TropFit
+
+Main
+Hoofdmenu
+Ana menü
+Hauptmenü
+Principal
+主导航
+Основное
+
+Closet
+Kast
+Gardırop
+Schrank
+Armario
+衣橱
+Гардероб
+
+Create
+Maken
+Oluştur
+Erstellen
+Crear
+搭配
+Создать
+
+Palettes
+Paletten
+Paletler
+Paletten
+Paletas
+配色
+Палитры
+
+Add clothing photos
+Kledingfoto's toevoegen
+Kıyafet fotoğrafı ekle
+Kleidungsfotos hinzufügen
+Añadir fotos de ropa
+添加衣物照片
+Добавить фото одежды
+
+Load demo closet
+Voorbeeldkast laden
+Örnek gardırobu yükle
+Demoschrank laden
+Cargar armario de ejemplo
+载入示例衣橱
+Загрузить демо-гардероб
+
+Export backup (.json)
+Back-up exporteren (.json)
+Yedek dışa aktar (.json)
+Backup exportieren (.json)
+Exportar copia (.json)
+导出备份 (.json)
+Экспорт копии (.json)
+
+Import backup
+Back-up importeren
+Yedek içe aktar
+Backup importieren
+Importar copia
+导入备份
+Импорт копии
+
+Create outfits
+Outfits maken
+Kombin oluştur
+Outfits erstellen
+Crear conjuntos
+生成穿搭
+Создать образы
+
+Saved outfits
+Bewaarde outfits
+Kayıtlı kombinler
+Gespeicherte Outfits
+Conjuntos guardados
+已存穿搭
+Сохранённые образы
+
+TropFit keeps your photos on this device only — nothing is uploaded to a server. Use
+TropFit bewaart je foto's alleen op dit apparaat. Niets gaat naar een server. Gebruik
+TropFit fotoğraflarını yalnızca bu cihazda tutar; sunucuya hiçbir şey yüklenmez. Şunu kullan:
+TropFit speichert Fotos nur auf diesem Gerät, nichts wird hochgeladen. Nutze
+TropFit guarda tus fotos solo en este dispositivo; no se sube nada. Usa
+TropFit 只把照片存在本设备，不会上传。使用
+TropFit хранит фото только на этом устройстве, на сервер ничего не уходит. Нажми
+
+Export backup
+Back-up exporteren
+Yedek dışa aktar
+Backup exportieren
+Exportar copia
+导出备份
+Экспорт копии
+
+to move your closet to another browser.
+om je kast naar een andere browser te verhuizen.
+ile gardırobunu başka tarayıcıya taşı.
+um den Schrank in einen anderen Browser zu übertragen.
+para llevar tu armario a otro navegador.
+即可把衣橱迁移到其他浏览器。
+чтобы перенести гардероб в другой браузер.
+
+New piece
+Nieuw kledingstuk
+Yeni parça
+Neues Teil
+Prenda nueva
+新衣物
+Новая вещь
+
+Edit piece
+Kledingstuk bewerken
+Parçayı düzenle
+Teil bearbeiten
+Editar prenda
+编辑衣物
+Изменить вещь
+
+Piece
+Stuk
+Parça
+Teil
+Prenda
+衣物
+Вещь
+
+Tap the photo to pick the
+Tik op de foto voor de
+Fotoğrafa dokunarak seç:
+Tippe aufs Foto für die
+Toca la foto para elegir el
+点照片拾取
+Коснись фото, чтобы взять
+
+main
+hoofd-
+ana
+Haupt-
+principal
+主
+основной
+
+second
+tweede
+ikinci
+zweite
+segundo
+次要
+второй
+
+colour exactly.
+kleur precies.
+rengi tam olarak.
+Farbe genau.
+color exacto.
+颜色。
+цвет точно.
+
+Main colour
+Hoofdkleur
+Ana renk
+Hauptfarbe
+Color principal
+主色
+Основной цвет
+
+Second colour
+Tweede kleur
+İkinci renk
+Zweitfarbe
+Segundo color
+次色
+Второй цвет
+
+Second (prints)
+Tweede (prints)
+İkinci (desen)
+Zweite (Muster)
+Segundo (estampados)
+次色（印花）
+Второй (принт)
+
+Pattern
+Patroon
+Desen
+Muster
+Estampado
+图案
+Узор
+
+Dressiness
+Netheid
+Şıklık
+Eleganz
+Formalidad
+正式程度
+Нарядность
+
+Warmth
+Warmte
+Sıcaklık
+Wärme
+Abrigo
+保暖度
+Теплота
+
+Style this piece
+Dit stylen
+Bunu kombinle
+Dieses Teil stylen
+Combinar esta prenda
+搭配这件
+Подобрать образ
+
+Drop your clothing photos
+Sleep je kledingfoto's hierheen
+Kıyafet fotoğraflarını bırak
+Kleidungsfotos hier ablegen
+Suelta tus fotos de ropa
+把衣物照片拖到这里
+Перетащи фото одежды
+
+TropFit — outfits from your own closet
+TropFit: outfits uit je eigen kast
+TropFit: kendi gardırobundan kombinler
+TropFit – Outfits aus deinem Schrank
+TropFit: conjuntos con tu ropa
+TropFit：用自己的衣橱搭配
+TropFit — образы из твоего гардероба
+
+Your closet, styled
+Je kast, gestyled
+Gardırobun, kombinlenmiş
+Dein Schrank, gestylt
+Tu armario, con estilo
+衣橱新搭配
+Твой гардероб со стилем
+
+Turn photos of your clothes into outfits that
+Maak van foto's van je kleding outfits die
+Kıyafet fotoğraflarını
+Mach aus Kleiderfotos Outfits, die
+Convierte fotos de tu ropa en conjuntos que
+把衣物照片变成
+Преврати фото одежды в образы, которые
+
+actually go together.
+echt bij elkaar passen.
+gerçekten uyan kombinlere çevir.
+wirklich zusammenpassen.
+de verdad combinan.
+真正合拍的穿搭。
+действительно сочетаются.
+
+Upload your pieces. TropFit reads their colours and builds balanced outfits for the occasion and the weather, using real styling rules instead of random picks.
+Upload je kleding. TropFit leest de kleuren en maakt uitgebalanceerde outfits voor gelegenheid en weer, met echte stijlregels in plaats van gokwerk.
+Parçalarını yükle. TropFit renklerini okur, ortam ve havaya göre gerçek stil kurallarıyla dengeli kombinler kurar.
+Lade deine Teile hoch. TropFit liest die Farben und baut nach echten Stilregeln stimmige Outfits für Anlass und Wetter.
+Sube tus prendas. TropFit lee sus colores y crea conjuntos equilibrados según la ocasión y el tiempo, con reglas de estilo reales.
+上传衣物，TropFit 识别颜色，按场合和天气用真实的搭配规则生成协调穿搭。
+Загрузи вещи. TropFit определит цвета и соберёт гармоничные образы под повод и погоду по настоящим правилам стиля.
+
+Try the demo closet
+Voorbeeldkast proberen
+Örnek gardırobu dene
+Demoschrank testen
+Probar el armario de ejemplo
+试用示例衣橱
+Попробовать демо
+
+Photograph each piece flat or on a hanger, on a plain background.
+Fotografeer elk stuk plat of op een hanger, tegen een effen achtergrond.
+Her parçayı düz zeminde veya askıda, sade fonda çek.
+Fotografiere jedes Teil flach oder am Bügel vor schlichtem Hintergrund.
+Fotografía cada prenda extendida o en percha, sobre fondo liso.
+把每件衣物平铺或挂起，在纯色背景上拍照。
+Сфотографируй каждую вещь на плоскости или вешалке на однотонном фоне.
+
+Confirm its type. The colour is detected for you.
+Bevestig het soort. De kleur wordt herkend.
+Türünü onayla. Renk otomatik bulunur.
+Bestätige die Art. Die Farbe wird erkannt.
+Confirma el tipo. El color se detecta solo.
+确认类型，颜色自动识别。
+Подтверди тип. Цвет определится сам.
+
+Generate outfits, lock favourites and swap pieces you don't love.
+Maak outfits, zet favorieten vast en wissel wat je niet mooi vindt.
+Kombin üret, favorileri kilitle, beğenmediğini değiştir.
+Outfits erzeugen, Lieblinge sperren, andere tauschen.
+Genera conjuntos, fija favoritos y cambia lo que no te guste.
+生成穿搭，锁定喜欢的，换掉不喜欢的。
+Создавай образы, закрепляй любимое и меняй остальное.
+
+Drop photos here
+Sleep foto's hierheen
+Fotoğrafları buraya bırak
+Fotos hier ablegen
+Suelta fotos aquí
+把照片拖到这里
+Перетащи фото сюда
+
+or click to browse. You can also paste an image.
+of klik om te bladeren. Plakken kan ook.
+veya tıklayıp seç. Görsel de yapıştırabilirsin.
+oder klicken. Einfügen geht auch.
+o haz clic para buscar. También puedes pegar.
+或点击选择，也可以粘贴图片。
+или нажми и выбери. Можно вставить картинку.
+
+Your closet
+Je kast
+Gardırobun
+Dein Schrank
+Tu armario
+你的衣橱
+Твой гардероб
+
+{n} pieces · about {n1} outfit combinations
+{n} stuk · ongeveer {n1} combinaties|{n} stuks · ongeveer {n1} combinaties
+{n} parça · yaklaşık {n1} kombin
+{n} Teil · etwa {n1} Kombinationen|{n} Teile · etwa {n1} Kombinationen
+{n} prenda · unas {n1} combinaciones|{n} prendas · unas {n1} combinaciones
+{n} 件 · 约 {n1} 种搭配
+{n} вещь · около {n1} сочетаний|{n} вещи · около {n1} сочетаний|{n} вещей · около {n1} сочетаний
+
+Remove demo pieces
+Voorbeeldstukken wissen
+Örnek parçaları sil
+Demoteile entfernen
+Quitar prendas de ejemplo
+移除示例衣物
+Убрать демо-вещи
+
+✦ What's missing? Ask Claude
+✦ Wat mist er? Vraag Claude
+✦ Ne eksik? Claude'a sor
+✦ Was fehlt? Claude fragen
+✦ ¿Qué falta? Pregunta a Claude
+✦ 还缺什么？问 Claude
+✦ Чего не хватает? Спросить Claude
+
+Add photos
+Foto's toevoegen
+Fotoğraf ekle
+Fotos hinzufügen
+Añadir fotos
+添加照片
+Добавить фото
+
+Colour mix of your closet
+Kleurenmix van je kast
+Gardırobunun renk dağılımı
+Farbmix deines Schranks
+Colores de tu armario
+衣橱颜色分布
+Цвета гардероба
+
+Filter by type
+Filter op soort
+Türe göre süz
+Nach Art filtern
+Filtrar por tipo
+按类型筛选
+Фильтр по типу
+
+Search colour or name
+Zoek kleur of naam
+Renk veya ad ara
+Farbe oder Name suchen
+Buscar color o nombre
+搜索颜色或名称
+Цвет или название
+
+Search closet
+Kast doorzoeken
+Gardıropta ara
+Schrank durchsuchen
+Buscar en el armario
+搜索衣橱
+Поиск по гардеробу
+
+Least worn
+Minst gedragen
+En az giyilen
+Selten getragen
+Menos usado
+穿得最少
+Редко ношенные
+
+Top
+Top
+Üst
+Oberteil
+Parte de arriba
+上装
+Верх
+
+Tops
+Tops
+Üstler
+Oberteile
+Partes de arriba
+上装
+Верх
+
+Bottom
+Broek/rok
+Alt
+Unterteil
+Parte de abajo
+下装
+Низ
+
+Bottoms
+Broeken/rokken
+Altlar
+Unterteile
+Partes de abajo
+下装
+Низ
+
+Dress
+Jurk
+Elbise
+Kleid
+Vestido
+连衣裙
+Платье
+
+Dresses
+Jurken
+Elbiseler
+Kleider
+Vestidos
+连衣裙
+Платья
+
+Outerwear
+Jas
+Dış giyim
+Jacken
+Abrigos
+外套
+Верхняя одежда
+
+Accessory
+Accessoire
+Aksesuar
+Accessoire
+Accesorio
+配饰
+Аксессуар
+
+Accessories
+Accessoires
+Aksesuarlar
+Accessoires
+Accesorios
+配饰
+Аксессуары
+
+Sporty
+Sportief
+Spor
+Sportlich
+Deportivo
+运动
+Спортивный
+
+Casual
+Casual
+Gündelik
+Lässig
+Informal
+休闲
+Повседневный
+
+Smart
+Netjes
+Şık
+Schick
+Arreglado
+得体
+Нарядный
+
+Business
+Zakelijk
+İş
+Business
+Oficina
+商务
+Деловой
+
+Formal
+Formeel
+Resmi
+Formell
+Formal
+正式
+Формальный
+
+Warm
+Warm
+Sıcak
+Warm
+Cálido
+保暖
+Тёплый
+
+Active
+Actief
+Aktif
+Aktiv
+Activo
+运动场合
+Активный отдых
+
+Smart casual
+Smart casual
+Smart casual
+Smart Casual
+Smart casual
+商务休闲
+Смарт-кэжуал
+
+Work
+Werk
+İş
+Arbeit
+Trabajo
+上班
+Работа
+
+Date night
+Date
+Randevu
+Date
+Cita
+约会
+Свидание
+
+Hot
+Heet
+Sıcak
+Heiß
+Calor
+炎热
+Жарко
+
+Mild
+Zacht
+Ilık
+Mild
+Templado
+温和
+Тепло
+
+Cold
+Koud
+Soğuk
+Kalt
+Frío
+寒冷
+Холодно
+
+Occasion
+Gelegenheid
+Ortam
+Anlass
+Ocasión
+场合
+Повод
+
+Use my local weather
+Mijn lokale weer gebruiken
+Yerel havayı kullan
+Lokales Wetter nutzen
+Usar el tiempo local
+使用本地天气
+Взять местную погоду
+
+Colour palette
+Kleurenpalet
+Renk paleti
+Farbpalette
+Paleta de color
+配色方案
+Цветовая палитра
+
+Any — let TropFit decide
+Maakt niet uit: TropFit kiest
+Fark etmez, TropFit seçsin
+Egal, TropFit entscheidet
+Cualquiera: decide TropFit
+任意，由 TropFit 决定
+Любая — решит TropFit
+
+Locked pieces
+Vastgezette stukken
+Kilitli parçalar
+Gesperrte Teile
+Prendas fijadas
+已锁定衣物
+Закреплённые вещи
+
+Shuffle outfits
+Outfits husselen
+Kombinleri karıştır
+Outfits mischen
+Mezclar conjuntos
+换一批穿搭
+Перемешать
+
+Generate outfits
+Outfits maken
+Kombin üret
+Outfits erzeugen
+Generar conjuntos
+生成穿搭
+Подобрать образы
+
+Nothing to style yet
+Nog niets te stylen
+Henüz kombinlenecek bir şey yok
+Noch nichts zu stylen
+Aún no hay nada que combinar
+还没有可搭配的衣物
+Пока нечего сочетать
+
+Add a few photos of your clothes (at least one top and one bottom, or a dress) and TropFit will start building outfits.
+Voeg een paar foto's toe (minstens een top en een broek, of een jurk) en TropFit maakt outfits.
+Birkaç kıyafet fotoğrafı ekle (en az bir üst ve bir alt veya bir elbise), TropFit kombin kursun.
+Füge ein paar Fotos hinzu (mind. Ober- und Unterteil oder ein Kleid), dann legt TropFit los.
+Añade unas fotos (al menos una parte de arriba y una de abajo, o un vestido) y TropFit creará conjuntos.
+添加几张衣物照片（至少一件上装和下装，或一条连衣裙），TropFit 就会搭配。
+Добавь несколько фото (минимум верх и низ или платье), и TropFit начнёт подбирать.
+
+Choose the occasion and weather. Lock pieces you love and swap the ones you don't.
+Kies gelegenheid en weer. Zet favorieten vast en wissel de rest.
+Ortamı ve havayı seç. Sevdiğini kilitle, gerisini değiştir.
+Wähle Anlass und Wetter. Lieblinge sperren, Rest tauschen.
+Elige ocasión y tiempo. Fija lo que te guste y cambia lo demás.
+选择场合和天气，锁定喜欢的，换掉其他。
+Выбери повод и погоду. Закрепи любимое, остальное меняй.
+
+Outfit settings
+Outfitinstellingen
+Kombin ayarları
+Outfit-Einstellungen
+Ajustes del conjunto
+穿搭设置
+Настройки образа
+
+Unlock
+Losmaken
+Kilidi aç
+Entsperren
+Soltar
+解锁
+Открепить
+
+Lock
+Vastzetten
+Kilitle
+Sperren
+Fijar
+锁定
+Закрепить
+
+Unlock {x}
+{x} losmaken
+{x} kilidini aç
+{x} entsperren
+Soltar {x}
+解锁 {x}
+Открепить: {x}
+
+Lock {x}
+{x} vastzetten
+{x} kilitle
+{x} sperren
+Fijar {x}
+锁定 {x}
+Закрепить: {x}
+
+Swap {x}
+{x} wisselen
+{x} değiştir
+{x} tauschen
+Cambiar {x}
+替换 {x}
+Заменить: {x}
+
+Keep this piece when shuffling
+Dit stuk houden bij husselen
+Karıştırırken bunu tut
+Beim Mischen behalten
+Conservar al mezclar
+换搭配时保留此件
+Оставить при перемешивании
+
+Swap for the next best match
+Wisselen voor de volgende beste
+Sıradaki en iyiyle değiştir
+Gegen nächstbesten Treffer tauschen
+Cambiar por la siguiente mejor
+换成下一个最合适的
+Заменить на следующий лучший
+
+Piece removed
+Stuk verwijderd
+Parça silinmiş
+Teil entfernt
+Prenda eliminada
+衣物已删除
+Вещь удалена
+
+Wear today
+Vandaag dragen
+Bugün giy
+Heute tragen
+Usar hoy
+今天穿这套
+Надеть сегодня
+
+Restyle
+Opnieuw stylen
+Yeniden kombinle
+Neu stylen
+Recombinar
+重新搭配
+Переделать
+
+Remove saved outfit
+Bewaarde outfit wissen
+Kayıtlı kombini sil
+Gespeichertes Outfit entfernen
+Quitar conjunto guardado
+删除已存穿搭
+Удалить образ
+
+Outfit colours
+Outfitkleuren
+Kombin renkleri
+Outfitfarben
+Colores del conjunto
+穿搭颜色
+Цвета образа
+
+How well the outfit follows the styling rules
+Hoe goed de outfit de stijlregels volgt
+Kombinin stil kurallarına uyumu
+Wie gut das Outfit den Stilregeln folgt
+Cuánto sigue las reglas de estilo
+穿搭符合搭配规则的程度
+Насколько образ следует правилам
+
+{n}% match
+{n}% match
+%{n} uyum
+{n} % passend
+{n} % de acierto
+匹配 {n}%
+Совпадение {n}%
+
+Colour combinations stylists rely on. See which ones your closet can already pull off.
+Kleurcombinaties van stylisten. Kijk welke jouw kast al aankan.
+Stilistlerin güvendiği renk uyumları. Gardırobun hangilerini yapabiliyor, bak.
+Bewährte Farbkombinationen. Sieh, welche dein Schrank schon hergibt.
+Combinaciones que usan los estilistas. Mira cuáles ya puedes lograr.
+造型师常用配色。看看你的衣橱能搭出哪些。
+Сочетания, которыми пользуются стилисты. Посмотри, что уже можно собрать.
+
+{n} of your pieces
+{n} van je stukken
+{n} parçan
+{n} deiner Teile
+{n} de tus prendas
+你的 {n} 件
+Твоих вещей: {n}
+
+Style this palette
+Dit palet stylen
+Bu paletle kombinle
+Palette stylen
+Combinar con esta paleta
+用此配色搭配
+Собрать в этой палитре
+
+Try it anyway
+Toch proberen
+Yine de dene
+Trotzdem probieren
+Probar igualmente
+仍然试试
+Всё равно попробовать
+
+How the outfit brain works
+Zo werkt het outfitbrein
+Kombin mantığı nasıl çalışır
+So denkt der Outfit-Kopf
+Cómo piensa TropFit
+搭配原理
+Как TropFit подбирает
+
+No saved outfits yet
+Nog geen bewaarde outfits
+Henüz kayıtlı kombin yok
+Noch keine gespeicherten Outfits
+Aún no hay conjuntos guardados
+还没有保存的穿搭
+Сохранённых образов пока нет
+
+Tap “Save” on any outfit you like and it will be kept here.
+Tik op ‘Bewaren’ bij een outfit en hij komt hier.
+Beğendiğin kombinde “Kaydet”e dokun, burada saklansın.
+Tippe bei einem Outfit auf „Speichern“, dann liegt es hier.
+Pulsa «Guardar» en un conjunto y quedará aquí.
+在喜欢的穿搭上点“保存”，就会显示在这里。
+Нажми «Сохранить» на образе, и он появится здесь.
+
+{n} outfits you love.
+{n} outfit om van te houden.|{n} outfits om van te houden.
+Sevdiğin {n} kombin.
+{n} Lieblingsoutfit.|{n} Lieblingsoutfits.
+{n} conjunto favorito.|{n} conjuntos favoritos.
+{n} 套喜欢的穿搭。
+Любимых образов: {n}.
+
+Solid
+Effen
+Düz
+Uni
+Liso
+纯色
+Однотонный
+
+Print / pattern
+Print / patroon
+Desenli
+Muster
+Estampado
+印花/图案
+Принт / узор
+
+Save & next
+Bewaren en volgende
+Kaydet ve sıradaki
+Speichern und weiter
+Guardar y seguir
+保存并下一件
+Сохранить и дальше
+
+Black
+Zwart
+Siyah
+Schwarz
+Negro
+黑色
+Чёрный
+
+White
+Wit
+Beyaz
+Weiß
+Blanco
+白色
+Белый
+
+Light grey
+Lichtgrijs
+Açık gri
+Hellgrau
+Gris claro
+浅灰
+Светло-серый
+
+Charcoal
+Antraciet
+Antrasit
+Anthrazit
+Antracita
+炭灰
+Антрацит
+
+Cream
+Crème
+Krem
+Creme
+Crema
+米白
+Кремовый
+
+Beige
+Beige
+Bej
+Beige
+Beis
+米色
+Бежевый
+
+Camel
+Camel
+Camel
+Camel
+Camel
+驼色
+Верблюжий
+
+Brown
+Bruin
+Kahverengi
+Braun
+Marrón
+棕色
+Коричневый
+
+Navy
+Marineblauw
+Lacivert
+Marineblau
+Azul marino
+藏青
+Тёмно-синий
+
+Denim
+Denim
+Kot mavisi
+Denim
+Vaquero
+牛仔蓝
+Деним
+
+Olive
+Olijf
+Haki
+Oliv
+Oliva
+橄榄绿
+Оливковый
+
+Burgundy
+Bordeaux
+Bordo
+Bordeaux
+Burdeos
+酒红
+Бордовый
+
+Red
+Rood
+Kırmızı
+Rot
+Rojo
+红色
+Красный
+
+Rust
+Roest
+Kiremit
+Rost
+Teja
+铁锈色
+Ржавый
+
+Mustard
+Mosterd
+Hardal
+Senf
+Mostaza
+芥末黄
+Горчичный
+
+Sage
+Saliegroen
+Adaçayı
+Salbei
+Salvia
+鼠尾草绿
+Шалфейный
+
+Deep red
+Dieprood
+Koyu kırmızı
+Tiefrot
+Rojo intenso
+深红
+Тёмно-красный
+
+Locked. Hit “Shuffle outfits” to rebuild around it.
+Vastgezet. Tik op ‘Outfits husselen’ om eromheen te bouwen.
+Kilitlendi. Etrafına kurmak için “Kombinleri karıştır”a bas.
+Gesperrt. „Outfits mischen“ baut drumherum.
+Fijado. Pulsa «Mezclar conjuntos» para construir en torno.
+已锁定。点“换一批穿搭”围绕它搭配。
+Закреплено. Нажми «Перемешать», чтобы собрать вокруг.
+
+Saved to your outfits ♥
+Bij je outfits bewaard ♥
+Kombinlerine kaydedildi ♥
+In Outfits gespeichert ♥
+Guardado en tus conjuntos ♥
+已存入穿搭 ♥
+Сохранено в образы ♥
+
+Removed from saved outfits
+Uit bewaarde outfits gehaald
+Kayıtlılardan çıkarıldı
+Aus gespeicherten entfernt
+Quitado de guardados
+已从收藏移除
+Убрано из сохранённых
+
+Already logged for today.
+Vandaag al genoteerd.
+Bugün zaten kaydedildi.
+Heute schon erfasst.
+Ya registrado hoy.
+今天已记录。
+Сегодня уже отмечено.
+
+Logged as worn today. These pieces will rest for a few days.
+Genoteerd als gedragen. Deze stukken rusten een paar dagen.
+Bugün giyildi olarak kaydedildi. Bu parçalar birkaç gün dinlenecek.
+Als getragen erfasst. Die Teile pausieren ein paar Tage.
+Registrado como usado. Estas prendas descansarán unos días.
+已记为今天穿过，这些衣物会歇几天。
+Отмечено. Эти вещи несколько дней отдохнут.
+
+Couldn’t save the outfit. Your browser storage may be full.
+Outfit niet bewaard. Misschien is de browseropslag vol.
+Kombin kaydedilemedi. Tarayıcı depolaması dolu olabilir.
+Outfit nicht gespeichert. Browserspeicher evtl. voll.
+No se pudo guardar. Quizá el almacenamiento esté lleno.
+无法保存穿搭，浏览器存储可能已满。
+Не удалось сохранить: хранилище браузера, возможно, заполнено.
+
+Couldn’t save. Your browser storage may be full.
+Niet bewaard. Misschien is de browseropslag vol.
+Kaydedilemedi. Tarayıcı depolaması dolu olabilir.
+Nicht gespeichert. Browserspeicher evtl. voll.
+No se pudo guardar. Quizá el almacenamiento esté lleno.
+无法保存，浏览器存储可能已满。
+Не удалось сохранить: хранилище браузера, возможно, заполнено.
+
+Please choose image files (JPG, PNG or WebP).
+Kies afbeeldingen (JPG, PNG of WebP).
+Görsel dosyası seç (JPG, PNG veya WebP).
+Bitte Bilddateien wählen (JPG, PNG, WebP).
+Elige imágenes (JPG, PNG o WebP).
+请选择图片文件（JPG、PNG 或 WebP）。
+Выбери изображения (JPG, PNG или WebP).
+
+Reading {n} photos…
+{n} foto's lezen…
+{n} fotoğraf okunuyor…
+{n} Fotos werden gelesen…
+Leyendo {n} fotos…
+正在读取 {n} 张照片…
+Читаем фото: {n}…
+
+Finish the piece you’re editing first.
+Maak eerst het stuk af dat je bewerkt.
+Önce düzenlediğin parçayı bitir.
+Erst das offene Teil abschließen.
+Termina primero la prenda que editas.
+请先完成正在编辑的衣物。
+Сначала закончи с открытой вещью.
+
+Added {n} pieces to your closet.
+{n} stuk aan je kast toegevoegd.|{n} stuks aan je kast toegevoegd.
+Gardıroba {n} parça eklendi.
+{n} Teil hinzugefügt.|{n} Teile hinzugefügt.
+{n} prenda añadida.|{n} prendas añadidas.
+已向衣橱添加 {n} 件。
+Добавлено вещей: {n}.
+
+Delete “{x}”? This can’t be undone.
+‘{x}’ verwijderen? Dit kan niet ongedaan.
+“{x}” silinsin mi? Geri alınamaz.
+„{x}“ löschen? Nicht rückgängig zu machen.
+¿Eliminar «{x}»? No se puede deshacer.
+删除“{x}”？无法撤销。
+Удалить «{x}»? Отменить нельзя.
+
+Piece deleted.
+Stuk verwijderd.
+Parça silindi.
+Teil gelöscht.
+Prenda eliminada.
+衣物已删除。
+Вещь удалена.
+
+The demo closet is already loaded.
+De voorbeeldkast is al geladen.
+Örnek gardırop zaten yüklü.
+Demoschrank ist schon geladen.
+El armario de ejemplo ya está cargado.
+示例衣橱已载入。
+Демо уже загружено.
+
+Added {n} demo pieces. Head to Create to see outfits.
+{n} voorbeeldstukken toegevoegd. Ga naar Maken voor outfits.
+{n} örnek parça eklendi. Kombinler için Oluştur'a geç.
+{n} Demoteile hinzugefügt. Outfits unter „Erstellen“.
+{n} prendas de ejemplo añadidas. Ve a Crear.
+已添加 {n} 件示例衣物，去“搭配”看看。
+Добавлено демо-вещей: {n}. Загляни в «Создать».
+
+Remove the {n} demo pieces from your closet?
+De {n} voorbeeldstukken uit je kast halen?
+{n} örnek parça gardıroptan silinsin mi?
+Die {n} Demoteile entfernen?
+¿Quitar las {n} prendas de ejemplo?
+从衣橱移除 {n} 件示例衣物？
+Убрать демо-вещи ({n})?
+
+Demo pieces removed.
+Voorbeeldstukken verwijderd.
+Örnek parçalar silindi.
+Demoteile entfernt.
+Prendas de ejemplo quitadas.
+示例衣物已移除。
+Демо-вещи убраны.
+
+Your closet is empty. Nothing to export yet.
+Je kast is leeg. Niets te exporteren.
+Gardırop boş. Dışa aktarılacak bir şey yok.
+Schrank leer. Nichts zu exportieren.
+Tu armario está vacío. Nada que exportar.
+衣橱是空的，暂无可导出内容。
+Гардероб пуст, экспортировать нечего.
+
+That file isn’t a valid TropFit backup.
+Dat is geen geldige TropFit-back-up.
+Geçerli bir TropFit yedeği değil.
+Kein gültiges TropFit-Backup.
+No es una copia válida de TropFit.
+这不是有效的 TropFit 备份。
+Это не копия TropFit.
+
+Already empty.
+Al leeg.
+Zaten boş.
+Schon leer.
+Ya está vacío.
+已经是空的。
+Уже пусто.
+
+Delete your whole closet and all saved outfits from this browser? This can’t be undone. Tip: export a backup first.
+Je hele kast en alle outfits uit deze browser wissen? Niet terug te draaien. Tip: maak eerst een back-up.
+Tüm gardırop ve kombinler bu tarayıcıdan silinsin mi? Geri alınamaz. Önce yedek al.
+Ganzen Schrank und alle Outfits löschen? Unwiderruflich. Tipp: erst Backup.
+¿Borrar todo el armario y los conjuntos? No se puede deshacer. Haz antes una copia.
+删除本浏览器中的整个衣橱和所有穿搭？无法撤销，建议先备份。
+Удалить весь гардероб и образы из браузера? Отменить нельзя. Сначала сделай копию.
+
+Everything deleted.
+Alles verwijderd.
+Her şey silindi.
+Alles gelöscht.
+Todo eliminado.
+已全部删除。
+Всё удалено.
+
+Location isn’t available in this browser. Pick the weather manually.
+Locatie werkt niet in deze browser. Kies het weer zelf.
+Bu tarayıcıda konum yok. Havayı elle seç.
+Kein Standort in diesem Browser. Wetter selbst wählen.
+La ubicación no está disponible. Elige el tiempo a mano.
+此浏览器无法定位，请手动选择天气。
+Геолокация недоступна. Выбери погоду вручную.
+
+Couldn’t fetch the weather. Pick it manually.
+Weer ophalen mislukt. Kies zelf.
+Hava alınamadı. Elle seç.
+Wetter nicht abrufbar. Selbst wählen.
+No se pudo obtener el tiempo. Elígelo a mano.
+无法获取天气，请手动选择。
+Погода не загрузилась. Выбери вручную.
+
+Location permission was denied. Pick the weather manually.
+Locatietoegang geweigerd. Kies het weer zelf.
+Konum izni verilmedi. Havayı elle seç.
+Standortfreigabe abgelehnt. Wetter selbst wählen.
+Permiso de ubicación denegado. Elige a mano.
+定位权限被拒，请手动选择天气。
+Доступ к геолокации запрещён. Выбери вручную.
+
+Kept the main pieces locked. Shuffling shoes and accessories.
+Hoofdstukken blijven vast. Schoenen en accessoires worden gehusseld.
+Ana parçalar kilitli. Ayakkabı ve aksesuar karıştırılıyor.
+Hauptteile bleiben. Schuhe und Accessoires werden gemischt.
+Prendas principales fijadas. Mezclando zapatos y accesorios.
+主要衣物保持锁定，正在更换鞋和配饰。
+Основное закреплено, меняем обувь и аксессуары.
+
+Couldn’t read your saved closet.
+Je bewaarde kast is niet leesbaar.
+Kayıtlı gardırop okunamadı.
+Gespeicherter Schrank nicht lesbar.
+No se pudo leer tu armario.
+无法读取已保存的衣橱。
+Не удалось прочитать гардероб.
+
+Browser storage is unavailable (private mode?). Your closet will only last for this visit.
+Browseropslag niet beschikbaar (privémodus?). Je kast blijft alleen dit bezoek.
+Depolama kullanılamıyor (gizli mod?). Gardırop yalnızca bu ziyarette kalır.
+Kein Browserspeicher (Privatmodus?). Der Schrank bleibt nur für diesen Besuch.
+Sin almacenamiento (¿modo privado?). El armario solo dura esta visita.
+浏览器存储不可用（无痕模式？），衣橱仅本次有效。
+Хранилище недоступно (приватный режим?). Гардероб сохранится только до закрытия.
+
+Head-to-toe tonal look — sleek and deliberate
+Ton-sur-ton van top tot teen: strak en doordacht
+Baştan aşağı ton sür ton: sade ve bilinçli
+Ton in Ton von Kopf bis Fuß: klar und gewollt
+Look tono sobre tono: elegante e intencionado
+全身同色系：利落有心思
+Тон в тон с головы до ног: стильно и продуманно
+
+Navy with warm neutrals — a classic, polished pairing
+Marine met warme neutralen: klassiek en verzorgd
+Lacivert ve sıcak nötrler: klasik ve şık
+Marine mit warmen Neutraltönen: klassisch
+Marino con neutros cálidos: clásico y pulido
+藏青配暖中性色：经典考究
+Тёмно-синий с тёплыми нейтралями — классика
+
+Blue and white — crisp and fresh
+Blauw en wit: fris
+Mavi beyaz: ferah
+Blau und Weiß: frisch
+Azul y blanco: fresco
+蓝白：清爽
+Синий с белым — свежо
+
+Black and white — sharp, high-contrast basics
+Zwart-wit: scherpe basics met contrast
+Siyah beyaz: keskin kontrast
+Schwarz-Weiß: klare Kontraste
+Blanco y negro: básicos con contraste
+黑白：利落高对比
+Чёрное с белым — чёткий контраст
+
+All-neutral palette — timeless and easy to wear
+Alleen neutralen: tijdloos en makkelijk
+Tamamen nötr: zamansız ve rahat
+Nur Neutraltöne: zeitlos und unkompliziert
+Todo neutro: atemporal y fácil
+全中性色：经典好穿
+Только нейтральные — вне времени
+
+A single {x} accent against neutrals — balanced and intentional
+Eén accent ({x}) tussen neutralen: in balans
+Nötrler içinde tek vurgu ({x}): dengeli
+Ein Akzent ({x}) zu Neutraltönen: ausgewogen
+Un solo acento ({x}) entre neutros: equilibrado
+中性色中一抹{x}：平衡有心思
+Один акцент ({x}) на нейтральном — гармонично
+
+Different shades of one colour — cohesive and polished
+Tinten van één kleur: samenhangend
+Tek rengin tonları: bütünlüklü
+Schattierungen einer Farbe: stimmig
+Tonos de un color: coherente
+同色深浅：协调精致
+Оттенки одного цвета — цельно
+
+Same colour twice — vary the shade for more depth
+Twee keer dezelfde kleur: varieer de tint
+Aynı renk iki kez: tonu değiştir
+Zweimal dieselbe Farbe: Ton variieren
+Mismo color dos veces: varía el tono
+同色重复，换个深浅更有层次
+Один цвет дважды — смени оттенок
+
+Neighbouring colours on the wheel — naturally harmonious
+Buurkleuren: vanzelf harmonieus
+Komşu renkler: doğal uyum
+Nachbarfarben: von Natur aus harmonisch
+Colores vecinos: armonía natural
+邻近色：天然和谐
+Соседние цвета — естественная гармония
+
+Two bold opposites — striking, but loud. Mute one for balance
+Twee felle tegenpolen: opvallend maar druk. Demp er een
+İki güçlü zıt renk: çarpıcı ama yüksek. Birini yumuşat
+Zwei kräftige Gegenfarben: laut. Eine dämpfen
+Dos opuestos fuertes: llamativo. Suaviza uno
+两种强烈对比色很抢眼，建议弱化一个
+Два ярких контраста — слишком громко. Приглуши один
+
+Opposite colours, one kept muted — contrast that still feels balanced
+Tegenkleuren, één gedempt: contrast in balans
+Zıt renkler, biri sakin: dengeli kontrast
+Gegenfarben, eine gedämpft: ausgewogen
+Opuestos con uno suave: contraste equilibrado
+对比色一方柔和：有对比又平衡
+Контраст с одним приглушённым — в балансе
+
+Two strong colours — confident, but anchor with neutrals
+Twee sterke kleuren: veranker met neutralen
+İki güçlü renk: nötrlerle dengele
+Zwei starke Farben: mit Neutraltönen erden
+Dos colores fuertes: ancla con neutros
+两种强色很自信，用中性色压一压
+Два сильных цвета — добавь нейтральные
+
+Contrasting colours softened by a muted tone
+Contrast verzacht door een gedempte tint
+Sakin tonla yumuşatılmış kontrast
+Kontrast durch gedämpften Ton gemildert
+Contraste suavizado por un tono apagado
+柔和色调缓和了对比
+Контраст смягчён приглушённым тоном
+
+These colours can clash — let one of them be a neutral
+Deze kleuren botsen: maak er een neutraal
+Bu renkler çatışabilir: biri nötr olsun
+Diese Farben beißen sich: eine neutral wählen
+Pueden chocar: deja uno neutro
+这些颜色可能冲突，让其中一个用中性色
+Цвета могут спорить — замени один на нейтральный
+
+Many colours at once — try anchoring with more neutrals
+Veel kleuren tegelijk: voeg neutralen toe
+Çok renk var: daha fazla nötr ekle
+Viele Farben: mehr Neutraltöne
+Muchos colores: añade neutros
+颜色太多，多用中性色
+Слишком много цветов — добавь нейтральные
+
+Three bright colours compete for attention
+Drie felle kleuren vechten om aandacht
+Üç parlak renk yarışıyor
+Drei grelle Farben konkurrieren
+Tres colores vivos compiten
+三种亮色在抢风头
+Три ярких цвета спорят друг с другом
+
+Little light/dark contrast — a lighter or darker piece would add definition
+Weinig licht-donkercontrast: een lichter of donkerder stuk helpt
+Açık-koyu kontrast az: daha açık veya koyu bir parça ekle
+Wenig Hell-Dunkel-Kontrast: ein helleres oder dunkleres Teil hilft
+Poco contraste claro/oscuro: añade algo más claro u oscuro
+明暗对比弱，加一件更浅或更深的
+Мало контраста — добавь вещь светлее или темнее
+
+Mixes very casual with very dressy pieces
+Mengt heel casual met heel chic
+Çok gündelik ile çok şık karışmış
+Sehr lässig trifft sehr schick
+Mezcla muy informal con muy formal
+很休闲和很正式混搭了
+Смешано очень простое и очень нарядное
+
+Dressiness suits {x}
+Netheid past bij: {x}
+Şıklık uygun: {x}
+Stil passt zu: {x}
+Formalidad adecuada: {x}
+正式程度适合{x}
+Нарядность подходит: {x}
+
+Layered up for the cold
+Lekker gelaagd tegen de kou
+Soğuğa karşı kat kat
+Gut geschichtet gegen Kälte
+Por capas para el frío
+叠穿御寒
+Слои от холода
+
+No outer layer — add a coat if it’s chilly
+Geen jas: neem er een mee als het fris is
+Dış katman yok: serinse mont al
+Keine Jacke: bei Kühle ergänzen
+Sin abrigo: añade uno si refresca
+没有外套，天凉请加一件
+Нет верхней одежды — добавь, если прохладно
+
+Pieces are on the light side for cold weather
+Vrij dun voor koud weer
+Soğuk hava için ince
+Eher dünn für Kälte
+Algo ligero para el frío
+对冷天来说偏薄
+Легковато для холода
+
+An outer layer may be too warm today
+Een jas is vandaag misschien te warm
+Bugün dış katman fazla sıcak olabilir
+Jacke heute evtl. zu warm
+Un abrigo puede sobrar hoy
+今天穿外套可能太热
+Сегодня верхняя одежда может быть лишней
+
+Light pieces for warm weather
+Lichte kleding voor warm weer
+Sıcak hava için ince parçalar
+Leichtes für warmes Wetter
+Prendas ligeras para el calor
+适合热天的轻薄衣物
+Лёгкие вещи для жары
+
+A little warm for the weather
+Iets te warm voor dit weer
+Hava için biraz sıcak
+Etwas warm für das Wetter
+Algo caluroso para hoy
+对天气来说稍厚
+Чуть тепловато по погоде
+
+One print, balanced by solids
+Eén print, in balans met effen
+Tek desen, düzlerle dengeli
+Ein Muster, mit Uni ausgeglichen
+Un estampado equilibrado con lisos
+一件印花配纯色，平衡
+Один принт и однотонное — баланс
+
+Two prints compete — swap one for a solid
+Twee prints botsen: kies er een effen
+İki desen çatışıyor: birini düzle değiştir
+Zwei Muster konkurrieren: eines gegen Uni tauschen
+Dos estampados compiten: cambia uno por liso
+两种印花冲突，换一件纯色
+Два принта спорят — замени один
+
+Shoes and accessory tones match
+Schoenen en accessoire passen qua tint
+Ayakkabı ve aksesuar tonu uyumlu
+Schuhe und Accessoire passen farblich
+Zapatos y accesorio a juego
+鞋与配饰色调一致
+Обувь и аксессуар в тон
+
+Includes pieces you wore very recently
+Bevat kort geleden gedragen stukken
+Yakın zamanda giydiklerini içeriyor
+Enthält kürzlich Getragenes
+Incluye prendas usadas hace poco
+包含最近穿过的衣物
+Есть недавно надетые вещи
+
+Cook for two,
+Kook voor twee,
+İki kişilik pişir,
+Koch für zwei
+Cocina para dos
+做两人份，
+Готовь на двоих
+
+or twenty.
+of voor twintig.
+ya da yirmi.
+oder für zwanzig.
+o para veinte.
+还是二十人份。
+или на двадцать.
+
+Paste any recipe and scale it. Convert cups to grams. Send it all to your shopping list.
+Plak een recept en schaal het. Reken cups om naar gram. Stuur alles naar je boodschappenlijst.
+Tarifi yapıştır, ölçekle. Bardağı grama çevir. Hepsini alışveriş listene gönder.
+Rezept einfügen und skalieren. Cups in Gramm umrechnen. Alles auf die Einkaufsliste.
+Pega una receta y ajústala. Convierte tazas a gramos. Envíalo a tu lista.
+粘贴食谱即可缩放份量，杯换算成克，一键加入购物清单。
+Вставь рецепт и пересчитай порции. Переведи чашки в граммы. Отправь всё в список покупок.
+
+Scale a recipe
+Recept schalen
+Tarifi ölçekle
+Rezept skalieren
+Ajustar receta
+缩放食谱
+Пересчитать рецепт
+
+Convert
+Omrekenen
+Dönüştür
+Umrechnen
+Convertir
+换算
+Перевести
+
+Shopping list
+Boodschappenlijst
+Alışveriş listesi
+Einkaufsliste
+Lista de la compra
+购物清单
+Список покупок
+
+Ingredients
+Ingrediënten
+Malzemeler
+Zutaten
+Ingredientes
+食材
+Ингредиенты
+
+Example
+Voorbeeld
+Örnek
+Beispiel
+Ejemplo
+示例
+Пример
+
+Recipe name (optional)
+Receptnaam (optioneel)
+Tarif adı (isteğe bağlı)
+Rezeptname (optional)
+Nombre de la receta (opcional)
+食谱名称（选填）
+Название (необязательно)
+
+Recipe name
+Receptnaam
+Tarif adı
+Rezeptname
+Nombre de la receta
+食谱名称
+Название рецепта
+
+Ingredients, one per line
+Ingrediënten, één per regel
+Malzemeler, her satıra bir
+Zutaten, eine pro Zeile
+Ingredientes, uno por línea
+食材，每行一个
+Ингредиенты, по одному в строке
+
+Serves
+Voor
+Porsiyon
+Portionen
+Raciones
+原份数
+Порций
+
+Original servings
+Oorspronkelijke porties
+Asıl porsiyon
+Ursprüngliche Portionen
+Raciones originales
+原始份数
+Исходные порции
+
+I need
+Ik heb nodig
+Bana gereken
+Ich brauche
+Necesito
+需要份数
+Нужно
+
+Servings you need
+Gewenste porties
+İstenen porsiyon
+Gewünschte Portionen
+Raciones que necesitas
+需要的份数
+Сколько порций нужно
+
+Show in grams and millilitres
+Toon in gram en milliliter
+Gram ve mililitre göster
+In Gramm und Milliliter
+Mostrar en gramos y mililitros
+以克和毫升显示
+В граммах и миллилитрах
+
+Scaled
+Omgerekend
+Ölçeklenmiş
+Skaliert
+Ajustada
+换算后
+Пересчитано
+
+✦ Steps from Claude
+✦ Stappen van Claude
+✦ Claude'dan adımlar
+✦ Schritte von Claude
+✦ Pasos de Claude
+✦ 让 Claude 写步骤
+✦ Шаги от Claude
+
+Paste ingredients on the left
+Plak de ingrediënten links
+Malzemeleri sola yapıştır
+Zutaten links einfügen
+Pega los ingredientes a la izquierda
+在左侧粘贴食材
+Вставь ингредиенты слева
+
+Quantities like 1 ½, 3/4 and 2–3 are understood.
+Hoeveelheden als 1 ½, 3/4 en 2–3 worden begrepen.
+1 ½, 3/4, 2–3 gibi miktarlar anlaşılır.
+Mengen wie 1 ½, 3/4 und 2–3 werden verstanden.
+Se entienden cantidades como 1 ½, 3/4 y 2–3.
+支持 1 ½、3/4、2–3 这类数量。
+Понимает 1 ½, 3/4 и 2–3.
+
+Save recipe
+Recept bewaren
+Tarifi kaydet
+Rezept speichern
+Guardar receta
+保存食谱
+Сохранить рецепт
+
+Saved recipes
+Bewaarde recepten
+Kayıtlı tarifler
+Gespeicherte Rezepte
+Recetas guardadas
+已存食谱
+Сохранённые рецепты
+
+Saved recipes ({n})
+Bewaarde recepten ({n})
+Kayıtlı tarifler ({n})
+Gespeicherte Rezepte ({n})
+Recetas guardadas ({n})
+已存食谱（{n}）
+Сохранённые рецепты ({n})
+
+Kitchen converter
+Keukenomrekenaar
+Mutfak çevirici
+Küchenrechner
+Conversor de cocina
+厨房换算
+Кухонный конвертер
+
+To
+Naar
+Hedef
+In
+A
+到
+В
+
+Ingredient
+Ingrediënt
+Malzeme
+Zutat
+Ingrediente
+食材
+Ингредиент
+
+needed between cups and grams
+nodig tussen cups en gram
+bardak-gram dönüşümü için gerekli
+nötig zwischen Cups und Gramm
+necesario entre tazas y gramos
+杯与克换算时需要
+нужен между чашками и граммами
+
+Oven temperatures
+Oventemperaturen
+Fırın sıcaklıkları
+Ofentemperaturen
+Temperaturas de horno
+烤箱温度
+Температуры духовки
+
+Fan °C
+Hetelucht °C
+Fanlı °C
+Umluft °C
+Ventilador °C
+热风 °C
+Конвекция °C
+
+Gas
+Gasstand
+Gaz
+Gasstufe
+Gas
+燃气档
+Газ
+
+Clear ticked
+Afgevinkte wissen
+İşaretlileri sil
+Erledigte löschen
+Borrar marcados
+清除已勾选
+Убрать отмеченные
+
+Your list is empty. Add items here or send a scaled recipe.
+Je lijst is leeg. Voeg iets toe of stuur een recept.
+Liste boş. Buraya ekle veya tarif gönder.
+Liste leer. Hier hinzufügen oder Rezept senden.
+Lista vacía. Añade aquí o envía una receta.
+清单为空。在此添加或发送食谱。
+Список пуст. Добавь вручную или отправь рецепт.
+
+cup
+kopje
+su bardağı
+Tasse
+taza
+杯
+чашка
+
+tsp
+tl
+çay k.
+TL
+cdta.
+茶匙
+ч. л.
+
+tbsp
+el
+yemek k.
+EL
+cda.
+汤匙
+ст. л.
+
+water
+water
+su
+Wasser
+agua
+水
+вода
+
+milk
+melk
+süt
+Milch
+leche
+牛奶
+молоко
+
+cream
+room
+krema
+Sahne
+nata
+奶油
+сливки
+
+yogurt
+yoghurt
+yoğurt
+Joghurt
+yogur
+酸奶
+йогурт
+
+oil
+olie
+sıvı yağ
+Öl
+aceite
+油
+масло растительное
+
+butter
+boter
+tereyağı
+Butter
+mantequilla
+黄油
+сливочное масло
+
+honey
+honing
+bal
+Honig
+miel
+蜂蜜
+мёд
+
+maple syrup
+ahornsiroop
+akçaağaç şurubu
+Ahornsirup
+sirope de arce
+枫糖浆
+кленовый сироп
+
+flour
+bloem
+un
+Mehl
+harina
+面粉
+мука
+
+whole wheat flour
+volkorenmeel
+tam buğday unu
+Vollkornmehl
+harina integral
+全麦面粉
+цельнозерновая мука
+
+sugar
+suiker
+şeker
+Zucker
+azúcar
+糖
+сахар
+
+brown sugar
+bruine suiker
+esmer şeker
+brauner Zucker
+azúcar moreno
+红糖
+тростниковый сахар
+
+powdered sugar
+poedersuiker
+pudra şekeri
+Puderzucker
+azúcar glas
+糖粉
+сахарная пудра
+
+cocoa powder
+cacaopoeder
+kakao
+Kakaopulver
+cacao en polvo
+可可粉
+какао
+
+rice
+rijst
+pirinç
+Reis
+arroz
+大米
+рис
+
+oats
+havermout
+yulaf
+Haferflocken
+avena
+燕麦
+овсянка
+
+salt
+zout
+tuz
+Salz
+sal
+盐
+соль
+
+baking powder
+bakpoeder
+kabartma tozu
+Backpulver
+levadura química
+泡打粉
+разрыхлитель
+
+grated cheese
+geraspte kaas
+rendelenmiş peynir
+Reibekäse
+queso rallado
+奶酪碎
+тёртый сыр
+
+chopped nuts
+gehakte noten
+doğranmış kuruyemiş
+gehackte Nüsse
+frutos secos picados
+坚果碎
+рубленые орехи
+
+chocolate chips
+chocoladedruppels
+damla çikolata
+Schokotropfen
+pepitas de chocolate
+巧克力豆
+шоколадные капли
+
+breadcrumbs
+paneermeel
+galeta unu
+Semmelbrösel
+pan rallado
+面包糠
+панировочные сухари
+
+1 cup flour → g
+1 cup bloem → g
+1 bardak un → g
+1 Cup Mehl → g
+1 taza de harina → g
+1 杯面粉 → 克
+1 чашка муки → г
+
+1 cup sugar → g
+1 cup suiker → g
+1 bardak şeker → g
+1 Cup Zucker → g
+1 taza de azúcar → g
+1 杯糖 → 克
+1 чашка сахара → г
+
+1 cup butter → g
+1 cup boter → g
+1 bardak tereyağı → g
+1 Cup Butter → g
+1 taza de mantequilla → g
+1 杯黄油 → 克
+1 чашка масла → г
+
+1 tbsp butter → g
+1 el boter → g
+1 yemek k. tereyağı → g
+1 EL Butter → g
+1 cda. de mantequilla → g
+1 汤匙黄油 → 克
+1 ст. л. масла → г
+
+100 g oats → cup
+100 g havermout → cup
+100 g yulaf → bardak
+100 g Haferflocken → Cup
+100 g de avena → taza
+100 克燕麦 → 杯
+100 г овсянки → чашки
+
+1 lb water → g
+1 lb water → g
+1 lb su → g
+1 lb Wasser → g
+1 lb de agua → g
+1 磅水 → 克
+1 фунт воды → г
+
+Very low
+Heel laag
+Çok düşük
+Sehr niedrig
+Muy bajo
+很低
+Очень слабый
+
+Low
+Laag
+Düşük
+Niedrig
+Bajo
+低
+Слабый
+
+Moderate
+Matig
+Orta
+Mäßig
+Moderado
+中
+Умеренный
+
+Moderately hot
+Matig heet
+Orta-sıcak
+Mittelheiß
+Medio fuerte
+中高
+Средне-сильный
+
+Very hot
+Heel heet
+Çok sıcak
+Sehr heiß
+Muy fuerte
+很高
+Очень сильный
+
+Using flour: {n} cup ≈ {n1} g.
+Bloem: {n} cup ≈ {n1} g.
+Un: {n} bardak ≈ {n1} g.
+Mehl: {n} Cup ≈ {n1} g.
+Harina: {n} taza ≈ {n1} g.
+按面粉：{n} 杯 ≈ {n1} 克。
+Мука: {n} чашка ≈ {n1} г.
+
+Paste ingredients first
+Plak eerst ingrediënten
+Önce malzemeleri yapıştır
+Erst Zutaten einfügen
+Pega primero los ingredientes
+请先粘贴食材
+Сначала вставь ингредиенты
+
+Paste some ingredients first
+Plak eerst ingrediënten
+Önce malzeme yapıştır
+Erst Zutaten einfügen
+Pega primero ingredientes
+请先粘贴食材
+Сначала вставь ингредиенты
+
+Nothing to add yet
+Nog niets toe te voegen
+Henüz eklenecek bir şey yok
+Noch nichts hinzuzufügen
+Nada que añadir aún
+暂无可添加内容
+Пока нечего добавить
+
+{n} items added to your shopping list
+{n} item op je boodschappenlijst|{n} items op je boodschappenlijst
+Listeye {n} öğe eklendi
+{n} Artikel zur Einkaufsliste|{n} Artikel zur Einkaufsliste
+{n} artículo añadido|{n} artículos añadidos
+已向清单添加 {n} 项
+Добавлено в список: {n}
+
+Saved “{x}”
+‘{x}’ bewaard
+“{x}” kaydedildi
+„{x}“ gespeichert
+«{x}» guardado
+已保存“{x}”
+«{x}» сохранено
+
+Delete “{x}”?
+‘{x}’ verwijderen?
+“{x}” silinsin mi?
+„{x}“ löschen?
+¿Eliminar «{x}»?
+删除“{x}”？
+Удалить «{x}»?
+
+Nothing left to buy
+Niets meer te kopen
+Alınacak bir şey kalmadı
+Nichts mehr zu kaufen
+No queda nada por comprar
+没有要买的了
+Покупать больше нечего
+
+Got {x}
+{x} gehaald
+{x} alındı
+{x} erledigt
+{x} comprado
+已买 {x}
+Куплено: {x}
+
+Volume to volume, no ingredient needed.
+Volume naar volume, geen ingrediënt nodig.
+Hacimden hacme, malzeme gerekmez.
+Volumen zu Volumen, keine Zutat nötig.
+De volumen a volumen, sin ingrediente.
+体积互换，无需选食材。
+Объём в объём, ингредиент не нужен.
+
+Weight to weight, no ingredient needed.
+Gewicht naar gewicht, geen ingrediënt nodig.
+Ağırlıktan ağırlığa, malzeme gerekmez.
+Gewicht zu Gewicht, keine Zutat nötig.
+De peso a peso, sin ingrediente.
+重量互换，无需选食材。
+Вес в вес, ингредиент не нужен.

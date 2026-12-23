@@ -136,7 +136,7 @@
       const qty = `${qs}${q2 != null ? "–" + nice(q2, unit) : ""}${unit ? " " + unitWord(unit, q2 != null ? q2 : q) : ""}`;
       return { q: qty, text: p.rest, plain: false };
     });
-    $("out").innerHTML = scaled.map((s) => s.plain ? `<li class="plain">${esc(s.text)}</li>` : `<li><span class="q">${esc(s.q)}</span><span>${esc(s.text)}</span></li>`).join("");
+    $("out").innerHTML = scaled.map((s) => s.plain ? `<li class="plain" translate="no">${esc(s.text)}</li>` : `<li><span class="q">${esc(s.q)}</span><span translate="no">${esc(s.text)}</span></li>`).join("");
     $("outEmpty").hidden = scaled.length > 0;
     state.text = $("rText").value; state.from = from; state.to = to; state.metric = $("metric").checked; state.name = $("rName").value;
     save();
@@ -174,7 +174,7 @@
       : { kind: "items", title: name, items, text: items.join("\n") };
   }, ["items"]));
   function renderRecipes() {
-    $("recipes").innerHTML = `<option value="">Saved recipes (${state.recipes.length})</option>` + state.recipes.map((r) => `<option value="${r.id}">${esc(r.name)}</option>`).join("");
+    $("recipes").innerHTML = `<option value="">Saved recipes (${state.recipes.length})</option>` + state.recipes.map((r) => `<option value="${r.id}" translate="no">${esc(r.name)}</option>`).join("");
     $("delRecipe").hidden = true;
   }
   $("saveRecipe").addEventListener("click", () => {
@@ -281,7 +281,7 @@
   function renderShop() {
     $("shop").innerHTML = state.shop.map((s) => `<li class="tv-item${s.done ? " is-done" : ""}" data-id="${s.id}">
       <input type="checkbox" ${s.done ? "checked" : ""} aria-label="Got ${esc(s.text)}">
-      <div class="tv-item__main"><div class="tv-item__title" style="font-weight:600">${esc(s.text)}</div></div>
+      <div class="tv-item__main"><div class="tv-item__title" style="font-weight:600" translate="no">${esc(s.text)}</div></div>
       <button class="tv-icon-btn tv-icon-btn--danger" aria-label="Remove ${esc(s.text)}">✕</button></li>`).join("");
     const left = state.shop.filter((s) => !s.done).length;
     $("shopCount").textContent = left ? `(${left})` : "";

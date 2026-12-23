@@ -29,7 +29,11 @@
     shirt: svg('<path d="M8 4l-5 3 2 4 3-1v10h8V10l3 1 2-4-5-3c-.5 1.5-2 2.5-4 2.5S8.5 5.5 8 4z"/>')
   };
   const label = (it) => (it.name && it.name.trim()) || autoName(it);
-  const autoName = (it) => `${C.colorName(it.color)} ${E.CATS[it.category] ? E.CATS[it.category].noun : 'piece'}`;
+  const autoName = (it) => {
+    const col = C.colorName(it.color), cat = E.CATS[it.category];
+    const T = window.TropI18n;
+    return T ? `${T.t(cat ? cat.label : 'Piece')} · ${T.t(col)}` : `${col} ${cat ? cat.noun : 'piece'}`;
+  };
   const fmtDate = (t) => { try { return new Date(t).toLocaleDateString(undefined, { day: 'numeric', month: 'short' }); } catch (e) { return ''; } };
 
   /* ---------- state ---------- */
@@ -203,7 +207,7 @@
   function itemCard(it) {
     return `<button class="card item" data-action="edit" data-id="${esc(it.id)}">
       <div class="ph"><img src="${it.img}" alt="${esc(label(it))}" loading="lazy"></div>
-      <div class="meta"><span class="dot" style="background:${it.color}"></span>${it.pattern && it.color2 !== it.color ? `<span class="dot" style="background:${it.color2}"></span>` : ''}<span class="nm">${esc(label(it))}</span></div>
+      <div class="meta"><span class="dot" style="background:${it.color}"></span>${it.pattern && it.color2 !== it.color ? `<span class="dot" style="background:${it.color2}"></span>` : ''}<span class="nm" translate="no">${esc(label(it))}</span></div>
       <div class="sub">${E.CATS[it.category].label} · ${E.FORMALITY[it.formality]}${it.wornCount ? ` · worn ${it.wornCount}×` : ''}</div>
     </button>`;
   }
@@ -243,7 +247,7 @@
     const chip = (group, val, text) => `<button type="button" class="chip" data-action="set-gen" data-group="${group}" data-value="${val}" aria-pressed="${state.gen[group] === val}">${text}</button>`;
     const locks = Object.entries(state.gen.locks).map(([slot, id]) => {
       const it = byId(id);
-      return it ? `<span class="lock-chip"><img src="${it.img}" alt="">${esc(label(it))}<button type="button" data-action="unlock" data-slot="${slot}" aria-label="Unlock ${esc(label(it))}">${I.x}</button></span>` : '';
+      return it ? `<span class="lock-chip"><img src="${it.img}" alt=""><span translate="no">${esc(label(it))}</span><button type="button" data-action="unlock" data-slot="${slot}" aria-label="Unlock ${esc(label(it))}">${I.x}</button></span>` : '';
     }).join('');
     p.innerHTML = `
       <div class="field"><span class="label">Occasion</span><div class="chips">${Object.entries(E.OCCASIONS).map(([k, o]) => chip('occasion', k, o.label)).join('')}</div></div>
@@ -299,7 +303,7 @@
         </div>` : '';
       return `<div class="tile ${big ? 'big' : 'small'} ${locked ? 'locked' : ''}" style="grid-column:span ${span}">
         ${it ? `<img src="${it.img}" alt="${esc(label(it))}">` : `<div class="missing">Piece removed</div>`}
-        <span class="tag">${it ? esc(label(it)) : E.CATS[slot].label}</span>${acts}</div>`;
+        <span class="tag">${it ? `<span translate="no">${esc(label(it))}</span>` : E.CATS[slot].label}</span>${acts}</div>`;
     };
     const sw = slots.map((s) => byId(o.ids[s])).filter(Boolean)
       .map((it) => `<span class="sw" style="background:${it.color}" title="${esc(C.colorName(it.color))}"></span>`).join('');
