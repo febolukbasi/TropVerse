@@ -1,13 +1,13 @@
 # TropVerse
 
-Thirty-six free tools in one website and one GitHub repo. Every tool shares one look
+Thirty-five free tools in one website and one GitHub repo. Every tool shares one look
 (TropCode style, each with its own colour), one light/dark switch, one site menu
 and one activity feed. Everything runs in the browser; data stays on your device.
 
 | Category | Tools |
 |---|---|
 | Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
-| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic, TropCreator, **TropTricks**, **TropSecret** |
+| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic, TropCreator, **TropSecret** |
 | Organise | TropNotes, TropShop |
 | Money | TropMoney (Tally, Split, Save, Budget and the Margin Calculator) |
 | Health | TropGym (programs, food plans and a workout log) |
@@ -23,8 +23,6 @@ front) and make your own collections with ＋.
 **Bold** = new.
 
 **TropCreator.** For YouTubers and streamers: video ideas (424 built in, six mixed ones per shuffle, `TropCreator/ideas.js`), a studio for titles, thumbnails, scripts and streams, a content calendar, money tools and a guide with sources. Platform rules in the guide and `money/app.js` were checked on 22 December 2026.
-
-**TropTricks.** A cool skill in about ten minutes: magic tricks, card handling, knots and memory stunts, with practice mode and a “show someone today” pick. `node dev/troptricks/check.js` checks the maths behind the methods.
 
 **TropSecret.** Spy school: Morse, binary, NATO, Greek, braille, semaphore, Roman numerals and ciphers up to Enigma, with practice and agent ranks. `node dev/tropsecret/check.js` checks every code both ways and against published test messages. Secret messages (`messages.js`) lock notes with AES-256 in the browser or hide them inside pictures; the key is never in the link. Field survival (`survival.js`) is seven short lessons with their sources, checked 23 December 2026. Four detective cases (`cases.js`) use the codes as clues; the check script decodes every one.
 
