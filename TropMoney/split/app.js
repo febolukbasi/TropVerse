@@ -111,7 +111,7 @@
 
     // group switcher
     const groups = Object.values(state.groups).sort((a, b) => b.created - a.created);
-    $("groupSelect").innerHTML = groups.map((x) => `<option value="${esc(x.id)}" ${x.id === g.id ? "selected" : ""}>${esc(x.name)}</option>`).join("") +
+    $("groupSelect").innerHTML = groups.map((x) => `<option translate="no" value="${esc(x.id)}" ${x.id === g.id ? "selected" : ""}>${esc(x.name)}</option>`).join("") +
       `<option value="__new">+ New group…</option>`;
 
     $("groupName").textContent = g.name;

@@ -68,7 +68,7 @@
   function fillTrips() {
     const cur = $("tripSel").value, today = dayKey(), open = state.trips.filter((t) => !t.end || t.end >= today || t.id === cur || daysBetween(t.end, today) <= 60);
     $("tripField").hidden = !open.length || kind !== "out";
-    $("tripSel").innerHTML = `<option value="">Not for a trip</option>` + open.map((t) => `<option value="${esc(t.id)}">${esc(t.name)}</option>`).join("");
+    $("tripSel").innerHTML = `<option value="">Not for a trip</option>` + open.map((t) => `<option translate="no" value="${esc(t.id)}">${esc(t.name)}</option>`).join("");
     const pick = tripTouched ? cur : tripOn($("form").elements.date.value);
     $("tripSel").value = open.some((t) => t.id === pick) ? pick : "";
     fillCats();
@@ -148,7 +148,7 @@
     $("kpis").innerHTML = `
       <div class="tv-kpi"><span>Income</span><b>${money(income)}</b></div>
       <div class="tv-kpi"><span>Spent</span><b>${money(spent)}</b></div>
-      <div class="tv-kpi"><span>${income ? "Left over" : "Saved"}</span><b style="color:${income - spent < 0 ? "var(--tv-danger)" : "inherit"}">${money(income - spent)}</b></div>
+      <div class="tv-kpi"><span>${income ? "Left over" : "Saved\u200b"}</span><b style="color:${income - spent < 0 ? "var(--tv-danger)" : "inherit"}">${money(income - spent)}</b></div>
       <div class="tv-kpi"><span>${isNow ? "You can spend per day" : "Savings rate"}</span><b>${isNow ? (perDay == null ? "—" : money(Math.max(0, perDay))) : income ? Math.round(((income - spent) / income) * 100) + "%" : "—"}</b></div>`;
 
     // donut

@@ -237,7 +237,7 @@
   function renderListPicker() {
     const sel = $("listSelect");
     const lists = Object.values(state.lists).sort((a, b) => a.created - b.created);
-    sel.innerHTML = lists.map((l) => `<option value="${l.id}">${esc(l.name)} (${l.items.length})</option>`).join("");
+    sel.innerHTML = lists.map((l) => `<option translate="no" value="${l.id}">${esc(l.name)} (${l.items.length})</option>`).join("");
     sel.value = state.activeId;
     const single = lists.length < 2;
     $("deleteListBtn").disabled = single;

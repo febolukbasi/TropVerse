@@ -1,0 +1,3730 @@
+
+# hub
+All your money tools,
+Al je geldtools,
+Tüm para araçların,
+Alle Geld-Tools
+Todas tus herramientas de dinero,
+所有理财工具，
+Все инструменты для денег —
+
+in one place.
+op één plek.
+tek yerde.
+an einem Ort.
+en un solo sitio.
+集中一处。
+в одном месте.
+
+Pick what you want to do.
+Kies wat je wilt doen.
+Ne yapmak istediğini seç.
+Wähle, was du tun willst.
+Elige qué quieres hacer.
+选择你要做的事。
+Выбери, что нужно.
+
+Tally
+Tally
+Tally
+Tally
+Tally
+Tally
+Tally
+
+Split
+Split
+Split
+Split
+Split
+Split
+Split
+
+Save
+Sparen
+Biriktir
+Sparen
+Ahorrar
+储蓄
+Накопления
+
+Margin
+Marge
+Kâr marjı
+Marge
+Margen
+利润率
+Маржа
+
+Start
+Start
+Başlangıç
+Start
+Inicio
+首页
+Начало
+
+TropMoney sections
+TropMoney-onderdelen
+TropMoney bölümleri
+TropMoney-Bereiche
+Secciones de TropMoney
+TropMoney 分区
+Разделы TropMoney
+
+Make a list of things with their prices, see the total and save it as a PDF.
+Maak een lijst met prijzen, zie het totaal en bewaar als PDF.
+Fiyatlı bir liste yap, toplamı gör ve PDF kaydet.
+Erstelle eine Liste mit Preisen, sieh die Summe und speichere als PDF.
+Haz una lista con precios, mira el total y guárdala en PDF.
+列出物品和价格，查看总额并保存为 PDF。
+Составь список с ценами, смотри итог и сохраняй в PDF.
+
+Share costs with friends and see who owes whom.
+Deel kosten met vrienden en zie wie wat moet betalen.
+Masrafları arkadaşlarla bölüş, kim kime borçlu gör.
+Teile Kosten mit Freunden und sieh, wer wem was schuldet.
+Comparte gastos con amigos y mira quién debe a quién.
+和朋友分摊费用，看谁欠谁。
+Дели расходы с друзьями и смотри, кто кому должен.
+
+Set a savings goal and see how much to put aside each week.
+Stel een spaardoel en zie hoeveel je per week opzij zet.
+Birikim hedefi koy, haftada ne ayıracağını gör.
+Setz ein Sparziel und sieh, wie viel du wöchentlich zurücklegst.
+Fija una meta y mira cuánto apartar cada semana.
+设定储蓄目标，看每周该存多少。
+Поставь цель и смотри, сколько откладывать в неделю.
+
+Write down what comes in and goes out each month, with limits.
+Noteer wat er per maand in en uit gaat, met limieten.
+Her ay gelen gideni limitlerle yaz.
+Notiere monatlich Einnahmen und Ausgaben, mit Limits.
+Apunta ingresos y gastos de cada mes, con límites.
+记录每月收支并设限额。
+Записывай доходы и расходы по месяцам с лимитами.
+
+Margin Calculator
+Margecalculator
+Kâr marjı hesaplayıcı
+Margenrechner
+Calculadora de márgenes
+利润率计算器
+Калькулятор маржи
+
+Work out your margin for each period from quantities and a base rate.
+Bereken je marge per periode uit aantallen en een basistarief.
+Adetler ve birim fiyattan her dönemin marjını hesapla.
+Berechne die Marge je Zeitraum aus Mengen und Basiswert.
+Calcula el margen por periodo con cantidades y una tarifa base.
+根据数量和基准单价计算各期利润。
+Считай маржу по периодам из количества и ставки.
+
+# common
+Expenses
+Uitgaven
+Masraflar
+Ausgaben
+Gastos
+支出
+Расходы
+
+Export
+Exporteren
+Dışa aktar
+Exportieren
+Exportar
+导出
+Экспорт
+
+CSV
+CSV
+CSV
+CSV
+CSV
+CSV
+CSV
+
+Copy text
+Tekst kopiëren
+Metni kopyala
+Text kopieren
+Copiar texto
+复制文字
+Копировать текст
+
+Share link
+Deellink
+Paylaşım bağlantısı
+Link teilen
+Compartir enlace
+分享链接
+Ссылка
+
+Theme
+Thema
+Tema
+Design
+Tema
+主题
+Тема
+
+Match system
+Systeem volgen
+Sisteme uy
+Wie System
+Según el sistema
+跟随系统
+Как в системе
+
+Light
+Licht
+Açık
+Hell
+Claro
+浅色
+Светлая
+
+Dark
+Donker
+Koyu
+Dunkel
+Oscuro
+深色
+Тёмная
+
+Description
+Omschrijving
+Açıklama
+Beschreibung
+Descripción
+说明
+Описание
+
+Amount
+Bedrag
+Tutar
+Betrag
+Importe
+金额
+Сумма
+
+Currency
+Valuta
+Para birimi
+Währung
+Moneda
+货币
+Валюта
+
+Type
+Type
+Tür
+Art
+Tipo
+类型
+Тип
+
+Payment
+Betaling
+Ödeme
+Zahlung
+Pago
+还款
+Платёж
+
+Note
+Notitie
+Not
+Notiz
+Nota
+备注
+Заметка
+
+Date
+Datum
+Tarih
+Datum
+Fecha
+日期
+Дата
+
+Sort
+Sorteren
+Sırala
+Sortieren
+Ordenar
+排序
+Сортировка
+
+General
+Algemeen
+Genel
+Allgemein
+General
+常规
+Общее
+
+Status
+Status
+Durum
+Status
+Estado
+状态
+Статус
+
+Items
+Items
+Ürünler
+Artikel
+Artículos
+项目
+Позиции
+
+Price
+Prijs
+Fiyat
+Preis
+Precio
+价格
+Цена
+
+Qty
+Aantal
+Adet
+Anzahl
+Cant.
+数量
+Кол-во
+
+Quantity
+Aantal
+Adet
+Menge
+Cantidad
+数量
+Количество
+
+Decrease
+Minder
+Azalt
+Weniger
+Reducir
+减少
+Меньше
+
+Increase
+Meer
+Artır
+Mehr
+Aumentar
+增加
+Больше
+
+Icon
+Icoon
+Simge
+Symbol
+Icono
+图标
+Значок
+
+Icon {x}
+Icoon {x}
+Simge {x}
+Symbol {x}
+Icono {x}
+图标 {x}
+Значок {x}
+
+Backup
+Back-up
+Yedek
+Backup
+Copia
+备份
+Копия
+
+optional
+optioneel
+isteğe bağlı
+optional
+opcional
+选填
+необязательно
+
+Reset
+Resetten
+Sıfırla
+Zurücksetzen
+Restablecer
+重置
+Сброс
+
+Overview
+Overzicht
+Özet
+Übersicht
+Resumen
+概览
+Обзор
+
+Download CSV
+CSV downloaden
+CSV indir
+CSV laden
+Descargar CSV
+下载 CSV
+Скачать CSV
+
+Duplicate
+Dupliceren
+Çoğalt
+Duplizieren
+Duplicar
+复制
+Дублировать
+
+Duplicate {x}
+{x} dupliceren
+{x} çoğalt
+{x} duplizieren
+Duplicar {x}
+复制 {x}
+Дублировать {x}
+
+Extra
+Extra
+Ek
+Extra
+Extra
+附加
+Надбавка
+
+Period
+Periode
+Dönem
+Zeitraum
+Periodo
+期间
+Период
+
+Period {n}
+Periode {n}
+Dönem {n}
+Zeitraum {n}
+Periodo {n}
+第 {n} 期
+Период {n}
+
+Settings & files
+Instellingen & bestanden
+Ayarlar ve dosyalar
+Einstellungen & Dateien
+Ajustes y archivos
+设置与文件
+Настройки и файлы
+
+Imported
+Geïmporteerd
+İçe aktarıldı
+Importiert
+Importado
+已导入
+Импортировано
+
+Saved.
+Opgeslagen.
+Kaydedildi.
+Gespeichert.
+Guardado.
+已保存。
+Сохранено.
+
+Deleted.
+Verwijderd.
+Silindi.
+Gelöscht.
+Eliminado.
+已删除。
+Удалено.
+
+Restored.
+Teruggezet.
+Geri yüklendi.
+Wiederhergestellt.
+Restaurado.
+已恢复。
+Восстановлено.
+
+Backup restored.
+Back-up teruggezet.
+Yedek geri yüklendi.
+Backup wiederhergestellt.
+Copia restaurada.
+备份已恢复。
+Копия восстановлена.
+
+Backup downloaded.
+Back-up gedownload.
+Yedek indirildi.
+Backup heruntergeladen.
+Copia descargada.
+备份已下载。
+Копия скачана.
+
+Restore backup?
+Back-up terugzetten?
+Yedek geri yüklensin mi?
+Backup wiederherstellen?
+¿Restaurar la copia?
+恢复备份？
+Восстановить копию?
+
+Replace all
+Alles vervangen
+Tümünü değiştir
+Alles ersetzen
+Reemplazar todo
+全部替换
+Заменить всё
+
+Add lists
+Lijsten toevoegen
+Listeleri ekle
+Listen hinzufügen
+Añadir listas
+添加清单
+Добавить списки
+
+That file isn't valid JSON.
+Dat bestand is geen geldige JSON.
+Dosya geçerli JSON değil.
+Keine gültige JSON-Datei.
+El archivo no es JSON válido.
+文件不是有效的 JSON。
+Это не корректный JSON.
+
+CSV downloaded — opens in Excel, Numbers or Google Sheets.
+CSV gedownload — opent in Excel, Numbers of Google Sheets.
+CSV indirildi — Excel, Numbers veya Google E-Tablolar'da açılır.
+CSV geladen — öffnet in Excel, Numbers oder Google Tabellen.
+CSV descargado: se abre en Excel, Numbers o Hojas de cálculo.
+CSV 已下载，可用 Excel、Numbers 或 Google 表格打开。
+CSV скачан — откроется в Excel, Numbers или Google Таблицах.
+
+Couldn't save the file here.
+Bestand opslaan lukt hier niet.
+Dosya burada kaydedilemedi.
+Datei lässt sich hier nicht speichern.
+No se pudo guardar el archivo.
+此处无法保存文件。
+Не удалось сохранить файл.
+
+Nothing to export.
+Niets te exporteren.
+Dışa aktarılacak bir şey yok.
+Nichts zu exportieren.
+Nada que exportar.
+没有可导出的内容。
+Нечего экспортировать.
+
+Nothing to export yet.
+Nog niets te exporteren.
+Henüz dışa aktarılacak bir şey yok.
+Noch nichts zu exportieren.
+Aún no hay nada que exportar.
+暂无可导出内容。
+Пока нечего экспортировать.
+
+Made by Trop©
+Gemaakt door Trop©
+Trop© yapımı
+Von Trop©
+Hecho por Trop©
+Trop© 制作
+Сделано Trop©
+
+# split
+Who owes whom,
+Wie wat moet betalen,
+Kim kime borçlu,
+Wer wem was schuldet,
+Quién debe a quién,
+谁欠谁，
+Кто кому должен —
+
+sorted in a minute.
+in een minuut geregeld.
+bir dakikada belli.
+in einer Minute geklärt.
+resuelto en un minuto.
+一分钟算清。
+за минуту.
+
+Add what everyone paid, in any currency. Split works out who owes whom, in as few payments as possible.
+Voer in wat iedereen betaalde, in elke valuta. Split berekent wie wat moet betalen, met zo min mogelijk betalingen.
+Herkesin ödediğini istediğin para biriminde gir. Split en az ödemeyle kimin kime borçlu olduğunu hesaplar.
+Trag ein, wer was bezahlt hat, in jeder Währung. Split rechnet aus, wer wem was schuldet, mit möglichst wenigen Zahlungen.
+Añade lo que pagó cada uno, en cualquier moneda. Split calcula quién debe a quién con los menos pagos posibles.
+录入每人付了多少（任意货币），Split 用最少的转账次数算清谁欠谁。
+Внеси, кто что оплатил, в любой валюте. Split посчитает долги с минимумом переводов.
+
+Split home
+Split-start
+Split ana sayfa
+Split-Start
+Inicio de Split
+Split 首页
+Начало Split
+
+Group
+Groep
+Grup
+Gruppe
+Grupo
+群组
+Группа
+
++ New group
++ Nieuwe groep
++ Yeni grup
++ Neue Gruppe
++ Nuevo grupo
++ 新建群组
++ Новая группа
+
++ New group…
++ Nieuwe groep…
++ Yeni grup…
++ Neue Gruppe…
++ Nuevo grupo…
++ 新建群组…
++ Новая группа…
+
+New group
+Nieuwe groep
+Yeni grup
+Neue Gruppe
+Nuevo grupo
+新建群组
+Новая группа
+
+Import / export
+Importeren / exporteren
+İçe / dışa aktar
+Import / Export
+Importar / exportar
+导入/导出
+Импорт / экспорт
+
+From TravelTropia
+Uit TravelTropia
+TravelTropia'dan
+Aus TravelTropia
+Desde TravelTropia
+从 TravelTropia 导入
+Из TravelTropia
+
+Split backup (.json)…
+Split-back-up (.json)…
+Split yedeği (.json)…
+Split-Backup (.json)…
+Copia de Split (.json)…
+Split 备份 (.json)…
+Копия Split (.json)…
+
+This group
+Deze groep
+Bu grup
+Diese Gruppe
+Este grupo
+本群组
+Эта группа
+
+Send to Tally
+Naar Tally sturen
+Tally'ye gönder
+An Tally senden
+Enviar a Tally
+发送到 Tally
+Отправить в Tally
+
+Download CSV (Excel / Sheets)
+CSV downloaden (Excel / Sheets)
+CSV indir (Excel / Sheets)
+CSV laden (Excel / Tabellen)
+Descargar CSV (Excel / Sheets)
+下载 CSV (Excel / 表格)
+Скачать CSV (Excel / Таблицы)
+
+Copy summary as text
+Samenvatting als tekst kopiëren
+Özeti metin olarak kopyala
+Zusammenfassung als Text kopieren
+Copiar resumen como texto
+复制文字摘要
+Копировать сводку текстом
+
+Copy share link
+Deellink kopiëren
+Paylaşım bağlantısını kopyala
+Freigabelink kopieren
+Copiar enlace para compartir
+复制分享链接
+Копировать ссылку
+
+Everything
+Alles
+Her şey
+Alles
+Todo
+全部
+Всё
+
+Back up all groups (.json)
+Back-up van alle groepen (.json)
+Tüm grupları yedekle (.json)
+Alle Gruppen sichern (.json)
+Copiar todos los grupos (.json)
+备份所有群组 (.json)
+Копия всех групп (.json)
+
+Start a group
+Begin een groep
+Grup başlat
+Gruppe starten
+Crear un grupo
+创建群组
+Создать группу
+
+Try an example
+Bekijk een voorbeeld
+Örneği dene
+Beispiel ansehen
+Probar un ejemplo
+试试示例
+Открыть пример
+
+Free, no account needed. Your data is saved in this browser. Coming from TravelTropia?
+Gratis, zonder account. Je gegevens blijven in deze browser. Kom je van TravelTropia?
+Ücretsiz, hesap gerekmez. Verilerin bu tarayıcıda. TravelTropia'dan mı geliyorsun?
+Kostenlos, ohne Konto. Daten bleiben im Browser. Kommst du von TravelTropia?
+Gratis y sin cuenta. Tus datos quedan en este navegador. ¿Vienes de TravelTropia?
+免费，无需账户，数据保存在本浏览器。来自 TravelTropia？
+Бесплатно и без аккаунта. Данные в этом браузере. Пришёл из TravelTropia?
+
+Import a trip
+Reis importeren
+Gezi içe aktar
+Reise importieren
+Importar un viaje
+导入行程
+Импортировать поездку
+
+Import trip
+Reis importeren
+Geziyi içe aktar
+Reise importieren
+Importar viaje
+导入行程
+Импортировать поездку
+
+Add people
+Mensen toevoegen
+Kişi ekle
+Personen hinzufügen
+Añadir personas
+添加成员
+Добавить людей
+
+Everyone in the trip or at the table.
+Iedereen van de reis of aan tafel.
+Gezideki veya masadaki herkes.
+Alle von der Reise oder am Tisch.
+Todos los del viaje o la mesa.
+同行或同桌的所有人。
+Все из поездки или за столом.
+
+Log expenses
+Uitgaven noteren
+Masrafları gir
+Ausgaben erfassen
+Registrar gastos
+记录支出
+Записать расходы
+
+Who paid, how much, and who it was for — split equally, by shares or by exact amounts.
+Wie betaalde, hoeveel en voor wie — gelijk, naar aandelen of exacte bedragen.
+Kim, ne kadar, kimin için ödedi — eşit, paya göre veya tam tutarla.
+Wer, wie viel und für wen — gleich, nach Anteilen oder genau.
+Quién pagó, cuánto y para quién: a partes iguales, por cuotas o exacto.
+谁付的、多少、为谁付——均摊、按份或按金额。
+Кто, сколько и за кого — поровну, долями или точными суммами.
+
+Settle up
+Afrekenen
+Hesaplaş
+Abrechnen
+Saldar cuentas
+结清
+Рассчитаться
+
+See the shortest list of payments, mark them as paid, and export to Tally or a spreadsheet.
+Zie de kortste lijst betalingen, markeer ze als betaald en exporteer naar Tally of een spreadsheet.
+En kısa ödeme listesini gör, ödendi diye işaretle, Tally'ye veya tabloya aktar.
+Sieh die kürzeste Zahlungsliste, hake sie ab und exportiere nach Tally oder in eine Tabelle.
+Mira la lista más corta de pagos, márcalos y exporta a Tally o una hoja.
+查看最少的转账清单，标记已付，导出到 Tally 或表格。
+Смотри кратчайший список платежей, отмечай и экспортируй в Tally или таблицу.
+
+Edit group
+Groep bewerken
+Grubu düzenle
+Gruppe bearbeiten
+Editar grupo
+编辑群组
+Изменить группу
+
+Search expenses
+Uitgaven zoeken
+Masraflarda ara
+Ausgaben suchen
+Buscar gastos
+搜索支出
+Поиск расходов
+
+Search…
+Zoeken…
+Ara…
+Suchen…
+Buscar…
+搜索…
+Поиск…
+
+People
+Mensen
+Kişiler
+Personen
+Personas
+成员
+Люди
+
+Add a person
+Persoon toevoegen
+Kişi ekle
+Person hinzufügen
+Añadir persona
+添加成员
+Добавить человека
+
+Balances
+Saldo's
+Bakiyeler
+Salden
+Saldos
+余额
+Балансы
+
+Part of the Trop family
+Onderdeel van de Trop-familie
+Trop ailesinden
+Teil der Trop-Familie
+Parte de la familia Trop
+Trop 家族成员
+Часть семейства Trop
+
+Plan the trip in
+Plan de reis in
+Geziyi şurada planla:
+Plane die Reise in
+Planifica el viaje en
+行程规划用
+Планируй поездку в
+
+, split the costs here, and keep the list in
+, deel de kosten hier en bewaar de lijst in
+, masrafı burada bölüş, listeyi şurada tut:
+, teile die Kosten hier und führe die Liste in
+, reparte los gastos aquí y guarda la lista en
+，在这里分摊费用，清单存在
+, дели расходы здесь, а список веди в
+
+Your data is saved in this browser. Exchange rates by
+Je gegevens blijven in deze browser. Wisselkoersen van
+Verilerin bu tarayıcıda. Kurlar:
+Daten bleiben im Browser. Wechselkurse von
+Tus datos quedan en este navegador. Tipos de cambio de
+数据保存在本浏览器。汇率来自
+Данные хранятся в браузере. Курсы:
+
+. Made by Trop©
+. Gemaakt door Trop©
+. Trop© yapımı
+. Von Trop©
+. Hecho por Trop©
+。Trop© 制作
+. Сделано Trop©
+
+e.g. Dinner at Tasca do Chico
+bijv. Eten bij Tasca do Chico
+örn. Tasca do Chico'da akşam yemeği
+z. B. Essen bei Tasca do Chico
+p. ej. Cena en Tasca do Chico
+如：Tasca do Chico 晚餐
+напр. Ужин в Tasca do Chico
+
+Paid by
+Betaald door
+Ödeyen
+Bezahlt von
+Pagado por
+付款人
+Кто платил
+
+Paid by {x}
+Betaald door {x}
+{x} ödedi
+Bezahlt von {x}
+Pagado por {x}
+{x} 支付
+Оплатил(а) {x}
+
+Paid to
+Betaald aan
+Ödenen
+Bezahlt an
+Pagado a
+收款人
+Кому
+
+Split method
+Verdeelmethode
+Bölüşme yöntemi
+Aufteilung
+Cómo repartir
+分摊方式
+Способ деления
+
+Split between
+Verdelen over
+Kimlere bölünsün
+Aufteilen auf
+Repartir entre
+分摊给
+Разделить между
+
+Equally
+Gelijk
+Eşit
+Gleich
+A partes iguales
+均摊
+Поровну
+
+By shares
+Naar aandelen
+Paya göre
+Nach Anteilen
+Por cuotas
+按份
+Долями
+
+Exact amounts
+Exacte bedragen
+Tam tutarlar
+Genaue Beträge
+Importes exactos
+按金额
+Точные суммы
+
+🍽️ Food & drinks
+🍽️ Eten & drinken
+🍽️ Yeme içme
+🍽️ Essen & Trinken
+🍽️ Comida y bebida
+🍽️ 餐饮
+🍽️ Еда и напитки
+
+🛏️ Stay
+🛏️ Verblijf
+🛏️ Konaklama
+🛏️ Unterkunft
+🛏️ Alojamiento
+🛏️ 住宿
+🛏️ Жильё
+
+🎟️ Activities
+🎟️ Activiteiten
+🎟️ Etkinlikler
+🎟️ Aktivitäten
+🎟️ Actividades
+🎟️ 活动
+🎟️ Развлечения
+
+Stay
+Verblijf
+Konaklama
+Unterkunft
+Alojamiento
+住宿
+Жильё
+
+Activities
+Activiteiten
+Etkinlikler
+Aktivitäten
+Actividades
+活动
+Развлечения
+
+Untitled group
+Naamloze groep
+Adsız grup
+Unbenannte Gruppe
+Grupo sin nombre
+未命名群组
+Группа без названия
+
+Couldn't save in this browser (storage blocked or full). Use Import / export → Back up.
+Opslaan in deze browser lukt niet (geblokkeerd of vol). Gebruik Importeren / exporteren → Back-up.
+Tarayıcıya kaydedilemedi (engelli veya dolu). İçe/dışa aktar → Yedekle'yi kullan.
+Speichern nicht möglich (blockiert oder voll). Nutze Import / Export → Sichern.
+No se pudo guardar (bloqueado o lleno). Usa Importar / exportar → Copia.
+无法保存到浏览器（被禁或已满）。请用“导入/导出 → 备份”。
+Не удалось сохранить (запрет или нет места). Используй Импорт / экспорт → Копия.
+
+Removed person
+Verwijderde persoon
+Silinen kişi
+Entfernte Person
+Persona eliminada
+已移除成员
+Удалённый участник
+
+{n} people · amounts settled in {x}
+{n} persoon · bedragen afgerekend in {x}|{n} personen · bedragen afgerekend in {x}
+{n} kişi · hesap {x} üzerinden
+{n} Person · Abrechnung in {x}|{n} Personen · Abrechnung in {x}
+{n} persona · cuentas en {x}|{n} personas · cuentas en {x}
+{n} 人 · 以 {x} 结算
+{n} человек · расчёт в {x}|{n} человека · расчёт в {x}|{n} человек · расчёт в {x}
+
+{n} person · amounts settled in {x}
+{n} persoon · bedragen afgerekend in {x}
+{n} kişi · hesap {x} üzerinden
+{n} Person · Abrechnung in {x}
+{n} persona · cuentas en {x}
+{n} 人 · 以 {x} 结算
+{n} человек · расчёт в {x}
+
+Total spent
+Totaal uitgegeven
+Toplam harcama
+Gesamtausgaben
+Total gastado
+总支出
+Всего потрачено
+
+Total spent: {x} ({n} people)
+Totaal uitgegeven: {x} ({n} personen)
+Toplam harcama: {x} ({n} kişi)
+Gesamt: {x} ({n} Personen)
+Total gastado: {x} ({n} personas)
+总支出：{x}（{n} 人）
+Всего: {x} (людей: {n})
+
+Per person
+Per persoon
+Kişi başı
+Pro Person
+Por persona
+人均
+На человека
+
+Still to settle
+Nog af te rekenen
+Hesaplaşılacak
+Noch offen
+Por saldar
+待结清
+Осталось рассчитать
+
+All square
+Alles verrekend
+Herkes ödeşti
+Alles ausgeglichen
+Todo saldado
+已结清
+Все в расчёте
+
+Everyone is square.
+Iedereen staat quitte.
+Herkes ödeşti.
+Alle sind quitt.
+Todos en paz.
+大家两清了。
+Все в расчёте.
+
+Start by adding the people in this group.
+Voeg eerst de mensen van de groep toe.
+Önce gruptaki kişileri ekle.
+Füge zuerst die Gruppenmitglieder hinzu.
+Empieza añadiendo a las personas del grupo.
+请先添加群组成员。
+Сначала добавь участников.
+
+No expenses yet. Add the first one — a dinner, a ticket, a taxi.
+Nog geen uitgaven. Voeg de eerste toe: een etentje, ticket of taxi.
+Henüz masraf yok. İlkini ekle: yemek, bilet, taksi.
+Noch keine Ausgaben. Erfasse die erste: Essen, Ticket, Taxi.
+Aún no hay gastos. Añade el primero: cena, entrada, taxi.
+还没有支出。添加第一笔：晚餐、门票、打车。
+Расходов пока нет. Добавь первый: ужин, билет, такси.
+
++ Add expense
++ Uitgave toevoegen
++ Masraf ekle
++ Ausgabe hinzufügen
++ Añadir gasto
++ 添加支出
++ Добавить расход
+
+Nothing matches “{x}”.
+Niets gevonden voor “{x}”.
+“{x}” ile eşleşen yok.
+Keine Treffer für „{x}“.
+Nada coincide con “{x}”.
+没有匹配“{x}”的内容。
+Ничего по запросу «{x}».
+
+No date
+Geen datum
+Tarihsiz
+Ohne Datum
+Sin fecha
+无日期
+Без даты
+
+No one yet.
+Nog niemand.
+Henüz kimse yok.
+Noch niemand.
+Nadie aún.
+还没有人。
+Пока никого.
+
+Balances appear once people are added.
+Saldo's verschijnen zodra er mensen zijn.
+Kişi ekleyince bakiyeler görünür.
+Salden erscheinen, sobald Personen da sind.
+Los saldos aparecen al añadir personas.
+添加成员后显示余额。
+Балансы появятся после добавления людей.
+
+Add expenses to see who owes whom.
+Voeg uitgaven toe om te zien wie wat moet betalen.
+Kim kime borçlu görmek için masraf ekle.
+Erfasse Ausgaben, um die Schulden zu sehen.
+Añade gastos para ver quién debe a quién.
+添加支出后可看到谁欠谁。
+Добавь расходы, чтобы увидеть долги.
+
+Record this payment
+Deze betaling noteren
+Bu ödemeyi kaydet
+Zahlung erfassen
+Registrar este pago
+记录这笔还款
+Записать платёж
+
+Record payment
+Betaling noteren
+Ödeme kaydet
+Zahlung erfassen
+Registrar pago
+记录还款
+Записать платёж
+
+e.g. Lisbon trip, Friday dinner
+bijv. Lissabon, vrijdagdiner
+örn. Lizbon gezisi, cuma yemeği
+z. B. Lissabon, Freitagsessen
+p. ej. Viaje a Lisboa, cena del viernes
+如：里斯本之旅、周五聚餐
+напр. Лиссабон, ужин в пятницу
+
+Create group
+Groep maken
+Grup oluştur
+Gruppe erstellen
+Crear grupo
+创建群组
+Создать группу
+
+Give the group a name.
+Geef de groep een naam.
+Gruba bir ad ver.
+Gib der Gruppe einen Namen.
+Pon nombre al grupo.
+请给群组起名。
+Назови группу.
+
+{x} is already in this group.
+{x} zit al in de groep.
+{x} zaten grupta.
+{x} ist schon in der Gruppe.
+{x} ya está en el grupo.
+{x} 已在群组中。
+{x} уже в группе.
+
+Enter the exchange rate to convert existing expenses.
+Vul de koers in om bestaande uitgaven om te rekenen.
+Mevcut masrafları çevirmek için kuru gir.
+Gib den Kurs ein, um Ausgaben umzurechnen.
+Introduce el cambio para convertir los gastos.
+输入汇率以换算现有支出。
+Введи курс для пересчёта расходов.
+
+Group updated.
+Groep bijgewerkt.
+Grup güncellendi.
+Gruppe aktualisiert.
+Grupo actualizado.
+群组已更新。
+Группа обновлена.
+
+This removes the group, its {n} people and {n1} expenses from this browser. Download a backup first if you might need it.
+Dit verwijdert de groep, {n} personen en {n1} uitgaven uit deze browser. Download eerst een back-up als je die nodig kunt hebben.
+Grup, {n} kişi ve {n1} masraf bu tarayıcıdan silinir. Gerekebilirse önce yedek indir.
+Entfernt Gruppe, {n} Personen und {n1} Ausgaben aus diesem Browser. Lade vorher ggf. ein Backup.
+Se borrarán el grupo, {n} personas y {n1} gastos de este navegador. Descarga antes una copia si la necesitas.
+这将从本浏览器删除群组、{n} 位成员和 {n1} 笔支出。如有需要请先备份。
+Из браузера удалятся группа, участники ({n}) и расходы ({n1}). Если нужно, сначала скачай копию.
+
+Delete group
+Groep verwijderen
+Grubu sil
+Gruppe löschen
+Eliminar grupo
+删除群组
+Удалить группу
+
+Group deleted.
+Groep verwijderd.
+Grup silindi.
+Gruppe gelöscht.
+Grupo eliminado.
+群组已删除。
+Группа удалена.
+
+Enter a name.
+Vul een naam in.
+Bir ad gir.
+Gib einen Namen ein.
+Escribe un nombre.
+请输入名称。
+Введи имя.
+
+Someone in this group already has that name.
+Iemand in de groep heet al zo.
+Grupta bu adda biri var.
+Jemand in der Gruppe heißt schon so.
+Ya hay alguien con ese nombre.
+群组中已有同名成员。
+Такое имя в группе уже есть.
+
+{x} is part of expenses. Edit or delete those first.
+{x} komt voor in uitgaven. Bewerk of verwijder die eerst.
+{x} masraflarda geçiyor. Önce onları düzenle veya sil.
+{x} kommt in Ausgaben vor. Bearbeite oder lösche diese zuerst.
+{x} figura en gastos. Edítalos o elimínalos primero.
+{x} 出现在支出中，请先编辑或删除。
+{x} участвует в расходах. Сначала измени или удали их.
+
+Add people to the group first.
+Voeg eerst mensen toe aan de groep.
+Önce gruba kişi ekle.
+Füge zuerst Personen hinzu.
+Añade primero personas al grupo.
+请先向群组添加成员。
+Сначала добавь людей в группу.
+
+Edit payment
+Betaling bewerken
+Ödemeyi düzenle
+Zahlung bearbeiten
+Editar pago
+编辑还款
+Изменить платёж
+
+Edit expense
+Uitgave bewerken
+Masrafı düzenle
+Ausgabe bearbeiten
+Editar gasto
+编辑支出
+Изменить расход
+
+Shares for {x}
+Aandelen voor {x}
+{x} payı
+Anteile für {x}
+Cuotas de {x}
+{x} 的份数
+Доли: {x}
+
+Amount for {x}
+Bedrag voor {x}
+{x} tutarı
+Betrag für {x}
+Importe de {x}
+{x} 的金额
+Сумма: {x}
+
+Entered {x} so far.
+Tot nu toe {x} ingevuld.
+Şu ana kadar {x} girildi.
+Bisher {x} eingetragen.
+Llevas {x}.
+目前已输入 {x}。
+Пока введено {x}.
+
+Adds up to {x}. ✓
+Opgeteld {x}. ✓
+Toplam {x}. ✓
+Ergibt {x}. ✓
+Suma {x}. ✓
+合计 {x}。✓
+В сумме {x}. ✓
+
+{x1} left to assign (of {x2}).
+Nog {x1} te verdelen (van {x2}).
+Dağıtılacak {x1} kaldı ({x2} içinden).
+Noch {x1} zu verteilen (von {x2}).
+Faltan {x1} por asignar (de {x2}).
+还剩 {x1} 未分配（共 {x2}）。
+Осталось распределить {x1} (из {x2}).
+
+{x1} too much (total is {x2}).
+{x1} te veel (totaal is {x2}).
+{x1} fazla (toplam {x2}).
+{x1} zu viel (Summe {x2}).
+Sobran {x1} (el total es {x2}).
+超出 {x1}（总额 {x2}）。
+Лишние {x1} (всего {x2}).
+
+Split between {n} people.
+Verdeeld over {n} persoon.|Verdeeld over {n} personen.
+{n} kişiye bölündü.
+Auf {n} Person aufgeteilt.|Auf {n} Personen aufgeteilt.
+Entre {n} persona.|Entre {n} personas.
+{n} 人分摊。
+На {n} человека.|На {n} человек.|На {n} человек.
+
+Split between {n} person.
+Verdeeld over {n} persoon.
+{n} kişiye bölündü.
+Auf {n} Person aufgeteilt.
+Entre {n} persona.
+{n} 人分摊。
+На {n} человека.
+
+Pick at least one person.
+Kies minstens één persoon.
+En az bir kişi seç.
+Wähle mindestens eine Person.
+Elige al menos una persona.
+请至少选一人。
+Выбери хотя бы одного.
+
+Add a short description.
+Voeg een korte omschrijving toe.
+Kısa bir açıklama ekle.
+Füge eine kurze Beschreibung hinzu.
+Añade una descripción breve.
+请填写简短说明。
+Добавь краткое описание.
+
+Enter an amount above zero.
+Vul een bedrag boven nul in.
+Sıfırdan büyük bir tutar gir.
+Gib einen Betrag über null ein.
+Introduce un importe mayor que cero.
+请输入大于零的金额。
+Введи сумму больше нуля.
+
+That amount is too small for {x}.
+Dat bedrag is te klein voor {x}.
+Bu tutar {x} için çok küçük.
+Betrag zu klein für {x}.
+Importe demasiado pequeño para {x}.
+该金额对 {x} 来说太小。
+Сумма слишком мала для {x}.
+
+That amount is too large.
+Dat bedrag is te groot.
+Tutar çok büyük.
+Betrag zu groß.
+Importe demasiado grande.
+金额过大。
+Сумма слишком велика.
+
+Enter the exchange rate from {x1} to {x2}.
+Vul de koers van {x1} naar {x2} in.
+{x1} → {x2} kurunu gir.
+Gib den Kurs von {x1} nach {x2} ein.
+Introduce el cambio de {x1} a {x2}.
+请输入 {x1} 到 {x2} 的汇率。
+Введи курс {x1} к {x2}.
+
+A payment needs two different people.
+Een betaling heeft twee verschillende mensen nodig.
+Ödeme için iki farklı kişi gerekir.
+Eine Zahlung braucht zwei verschiedene Personen.
+Un pago necesita dos personas distintas.
+还款需要两个不同的人。
+Для платежа нужны два разных человека.
+
+Pick at least one person to split with.
+Kies minstens één persoon om mee te delen.
+Bölüşmek için en az bir kişi seç.
+Wähle mindestens eine Person zum Teilen.
+Elige al menos una persona para repartir.
+请至少选一位分摊人。
+Выбери, с кем делить.
+
+Give at least one person a share.
+Geef minstens één persoon een aandeel.
+En az bir kişiye pay ver.
+Gib mindestens einer Person einen Anteil.
+Da una cuota a alguien.
+请至少给一人分配份数。
+Дай долю хотя бы одному.
+
+Enter who paid how much.
+Vul in wie hoeveel betaalde.
+Kimin ne kadar ödediğini gir.
+Trag ein, wer wie viel zahlte.
+Indica quién pagó cuánto.
+请填写各人金额。
+Укажи, кто сколько.
+
+The amounts are {x} short of the total.
+De bedragen zijn {x} te weinig.
+Tutarlar toplamdan {x} eksik.
+Es fehlen {x} zur Summe.
+Faltan {x} para el total.
+各金额比总额少 {x}。
+До общей суммы не хватает {x}.
+
+The amounts are {x} over the total.
+De bedragen zijn {x} te veel.
+Tutarlar toplamı {x} aşıyor.
+{x} mehr als die Summe.
+Los importes superan el total en {x}.
+各金额比总额多 {x}。
+Сумма превышена на {x}.
+
+Recorded a payment
+Betaling genoteerd
+Ödeme kaydedildi
+Zahlung erfasst
+Pago registrado
+记录了一笔还款
+Записан платёж
+
+Added an expense
+Uitgave toegevoegd
+Masraf eklendi
+Ausgabe erfasst
+Gasto añadido
+添加了一笔支出
+Добавлен расход
+
+Payment recorded.
+Betaling genoteerd.
+Ödeme kaydedildi.
+Zahlung erfasst.
+Pago registrado.
+还款已记录。
+Платёж записан.
+
+Expense added.
+Uitgave toegevoegd.
+Masraf eklendi.
+Ausgabe erfasst.
+Gasto añadido.
+支出已添加。
+Расход добавлен.
+
+Couldn't get today's rate. Enter it by hand.
+Koers van vandaag niet gevonden. Vul hem zelf in.
+Bugünün kuru alınamadı. Elle gir.
+Tageskurs nicht abrufbar. Gib ihn selbst ein.
+No se obtuvo el cambio de hoy. Escríbelo.
+无法获取今日汇率，请手动输入。
+Не удалось получить курс. Введи вручную.
+
+To settle up:
+Om af te rekenen:
+Hesaplaşmak için:
+Zum Abrechnen:
+Para saldar:
+结清方式：
+Чтобы рассчитаться:
+
+gets back {x}
+krijgt {x} terug
+{x} geri alacak
+bekommt {x} zurück
+recupera {x}
+应收回 {x}
+получит {x}
+
+Balance (+ gets back, − owes)
+Saldo (+ krijgt, − betaalt)
+Bakiye (+ alacak, − borç)
+Saldo (+ bekommt, − schuldet)
+Saldo (+ recibe, − debe)
+余额（+ 应收，− 应付）
+Баланс (+ получит, − должен)
+
+Sent to Tally.
+Naar Tally gestuurd.
+Tally'ye gönderildi.
+An Tally gesendet.
+Enviado a Tally.
+已发送到 Tally。
+Отправлено в Tally.
+
+Download file instead
+Liever bestand downloaden
+Bunun yerine dosyayı indir
+Stattdessen Datei laden
+Mejor descargar archivo
+改为下载文件
+Лучше скачать файл
+
+Send and open Tally
+Versturen en Tally openen
+Gönder ve Tally'yi aç
+Senden und Tally öffnen
+Enviar y abrir Tally
+发送并打开 Tally
+Отправить и открыть Tally
+
+Couldn't write to Tally here — downloading a file instead.
+Naar Tally schrijven lukt niet; er wordt een bestand gedownload.
+Tally'ye yazılamadı, dosya indiriliyor.
+Schreiben nach Tally ging nicht – Datei wird geladen.
+No se pudo escribir en Tally; se descarga un archivo.
+无法写入 Tally，改为下载文件。
+Не удалось записать в Tally — скачивается файл.
+
+Tally file downloaded
+Tally-bestand gedownload
+Tally dosyası indirildi
+Tally-Datei geladen
+Archivo de Tally descargado
+Tally 文件已下载
+Файл Tally скачан
+
+Copying isn't allowed here.
+Kopiëren mag hier niet.
+Burada kopyalamaya izin yok.
+Kopieren ist hier nicht erlaubt.
+Aquí no se permite copiar.
+此处不允许复制。
+Здесь нельзя копировать.
+
+Link copied — it's long, so some chat apps may cut it off. A backup file is safer.
+Link gekopieerd — hij is lang en sommige chatapps korten hem in. Een back-upbestand is veiliger.
+Bağlantı kopyalandı — uzun olduğu için bazı uygulamalar kesebilir. Yedek dosyası daha güvenli.
+Link kopiert – er ist lang und manche Chats kürzen ihn. Eine Backup-Datei ist sicherer.
+Enlace copiado: es largo y algunos chats lo cortan. Un archivo es más seguro.
+链接已复制。链接较长，有些聊天应用会截断，备份文件更稳妥。
+Ссылка скопирована. Она длинная, чаты могут обрезать — надёжнее файл.
+
+Link copied. Anyone who opens it gets a copy of this group.
+Link gekopieerd. Wie hem opent krijgt een kopie van de groep.
+Bağlantı kopyalandı. Açan grubun kopyasını alır.
+Link kopiert. Wer ihn öffnet, bekommt eine Kopie der Gruppe.
+Enlace copiado. Quien lo abra tendrá una copia del grupo.
+链接已复制，打开者将得到本群组的副本。
+Ссылка скопирована. Открывший получит копию группы.
+
+That share link is damaged.
+Die deellink is beschadigd.
+Paylaşım bağlantısı bozuk.
+Der Link ist beschädigt.
+El enlace está dañado.
+分享链接已损坏。
+Ссылка повреждена.
+
+Someone shared a group with {n} people and {n1} expenses.
+Iemand deelde een groep met {n} personen en {n1} uitgaven.
+Biri {n} kişi ve {n1} masraflı bir grup paylaştı.
+Jemand hat eine Gruppe mit {n} Personen und {n1} Ausgaben geteilt.
+Te han compartido un grupo con {n} personas y {n1} gastos.
+有人分享了一个群组：{n} 人，{n1} 笔支出。
+С тобой поделились группой: людей {n}, расходов {n1}.
+
+You already have a copy of it.
+Je hebt er al een kopie van.
+Zaten bir kopyan var.
+Du hast schon eine Kopie.
+Ya tienes una copia.
+你已有它的副本。
+У тебя уже есть копия.
+
+Keep both
+Beide houden
+İkisi de kalsın
+Beide behalten
+Conservar ambos
+两者都保留
+Оставить обе
+
+Replace my copy
+Mijn kopie vervangen
+Kopyamı değiştir
+Meine Kopie ersetzen
+Reemplazar mi copia
+替换我的副本
+Заменить мою копию
+
+Add group
+Groep toevoegen
+Grubu ekle
+Gruppe hinzufügen
+Añadir grupo
+添加群组
+Добавить группу
+
+Add groups
+Groepen toevoegen
+Grupları ekle
+Gruppen hinzufügen
+Añadir grupos
+添加群组
+Добавить группы
+
+Group added.
+Groep toegevoegd.
+Grup eklendi.
+Gruppe hinzugefügt.
+Grupo añadido.
+群组已添加。
+Группа добавлена.
+
+Nothing to back up yet.
+Nog niets om te back-uppen.
+Henüz yedeklenecek bir şey yok.
+Noch nichts zu sichern.
+Aún no hay nada que copiar.
+暂无可备份内容。
+Пока нечего сохранять.
+
+That's a Tally file. Open it in Tally instead.
+Dat is een Tally-bestand. Open het in Tally.
+Bu bir Tally dosyası. Tally'de aç.
+Das ist eine Tally-Datei. Öffne sie in Tally.
+Es un archivo de Tally. Ábrelo en Tally.
+这是 Tally 文件，请在 Tally 中打开。
+Это файл Tally. Открой его в Tally.
+
+That isn't a Split backup.
+Dat is geen Split-back-up.
+Bu bir Split yedeği değil.
+Das ist kein Split-Backup.
+No es una copia de Split.
+这不是 Split 备份。
+Это не копия Split.
+
+That backup has no groups.
+Die back-up heeft geen groepen.
+Yedekte grup yok.
+Das Backup enthält keine Gruppen.
+La copia no tiene grupos.
+备份中没有群组。
+В копии нет групп.
+
+The file has {n} groups. Add them next to your current groups, or replace everything?
+Het bestand heeft {n} groep. Toevoegen of alles vervangen?|Het bestand heeft {n} groepen. Toevoegen of alles vervangen?
+Dosyada {n} grup var. Mevcutlara eklensin mi, hepsi değiştirilsin mi?
+Die Datei hat {n} Gruppe. Hinzufügen oder alles ersetzen?|Die Datei hat {n} Gruppen. Hinzufügen oder alles ersetzen?
+El archivo tiene {n} grupo. ¿Añadirlo o reemplazar todo?|El archivo tiene {n} grupos. ¿Añadirlos o reemplazar todo?
+文件包含 {n} 个群组。添加到现有群组，还是全部替换？
+В файле {n} группа. Добавить или заменить всё?|В файле {n} группы. Добавить или заменить всё?|В файле {n} групп. Добавить или заменить всё?
+
+No TravelTropia trips found in this browser. Plan a trip in
+Geen TravelTropia-reizen in deze browser. Plan eerst een reis in
+Bu tarayıcıda TravelTropia gezisi yok. Önce şurada gezi planla:
+Keine TravelTropia-Reisen im Browser. Plane eine Reise in
+No hay viajes de TravelTropia aquí. Planifica uno en
+本浏览器没有 TravelTropia 行程。请先在
+Поездок TravelTropia здесь нет. Спланируй поездку в
+
+first (on this device and browser), then come back.
+(op dit apparaat en in deze browser) en kom dan terug.
+(bu cihaz ve tarayıcıda), sonra geri gel.
+(auf diesem Gerät und Browser) und komm zurück.
+(en este dispositivo y navegador) y vuelve.
+中规划行程（本设备本浏览器），再回来。
+(на этом устройстве и в этом браузере) и вернись.
+
+Split reads your trips straight from TravelTropia when both run on the same site. Open TropMoney from the same TropVerse site as TravelTropia to import trips.
+Split leest je reizen direct uit TravelTropia als beide op dezelfde site draaien. Open TropMoney op dezelfde TropVerse-site.
+İkisi aynı sitede çalışınca Split gezileri TravelTropia'dan okur. TropMoney'yi aynı TropVerse sitesinden aç.
+Split liest Reisen direkt aus TravelTropia, wenn beide auf derselben Seite laufen. Öffne TropMoney auf derselben TropVerse-Seite.
+Split lee tus viajes de TravelTropia si ambos están en el mismo sitio. Abre TropMoney desde el mismo TropVerse.
+当两者在同一网站时，Split 直接读取 TravelTropia 行程。请从同一个 TropVerse 打开 TropMoney。
+Split читает поездки из TravelTropia, если они на одном сайте. Открой TropMoney с того же TropVerse.
+
+Summary copied — paste it in your group chat.
+Samenvatting gekopieerd — plak in je groepsapp.
+Özet kopyalandı — grup sohbetine yapıştır.
+Zusammenfassung kopiert – in den Gruppenchat einfügen.
+Resumen copiado: pégalo en el grupo.
+摘要已复制，可粘贴到群聊。
+Сводка скопирована — вставь в групповой чат.
+
+Example loaded — click any expense to see how it's split.
+Voorbeeld geladen — tik op een uitgave om de verdeling te zien.
+Örnek yüklendi — bölüşümü görmek için bir masrafa dokun.
+Beispiel geladen – tippe eine Ausgabe an.
+Ejemplo cargado: toca un gasto para ver el reparto.
+示例已载入，点任一支出查看分摊。
+Пример загружен — нажми на расход.
+
+Weekend in Lisbon (example)
+Weekend in Lissabon (voorbeeld)
+Lizbon'da hafta sonu (örnek)
+Wochenende in Lissabon (Beispiel)
+Finde en Lisboa (ejemplo)
+里斯本周末（示例）
+Выходные в Лиссабоне (пример)
+
+# tally
+Price it up,
+Zet de prijs erbij,
+Fiyatını çıkar,
+Preise es aus,
+Ponle precio,
+算清价格，
+Подсчитай,
+
+item by item.
+item voor item.
+tek tek.
+Stück für Stück.
+artículo a artículo.
+逐项列出。
+пункт за пунктом.
+
+List things with their prices and links, see the total, and save the whole list as a PDF to keep or share.
+Zet spullen met prijs en link op een lijst, zie het totaal en bewaar alles als PDF.
+Fiyat ve bağlantılarıyla listele, toplamı gör, listeyi PDF olarak sakla veya paylaş.
+Liste Dinge mit Preisen und Links, sieh die Summe und speichere alles als PDF.
+Apunta cosas con precio y enlace, ve el total y guarda la lista en PDF.
+列出物品的价格和链接，查看总额，把清单存为 PDF 保留或分享。
+Добавляй вещи с ценами и ссылками, смотри итог и сохраняй список в PDF.
+
+My list
+Mijn lijst
+Listem
+Meine Liste
+Mi lista
+我的清单
+Мой список
+
+My list ({n})
+Mijn lijst ({n})
+Listem ({n})
+Meine Liste ({n})
+Mi lista ({n})
+我的清单 ({n})
+Мой список ({n})
+
+My list · Tally · TropMoney
+Mijn lijst · Tally · TropMoney
+Listem · Tally · TropMoney
+Meine Liste · Tally · TropMoney
+Mi lista · Tally · TropMoney
+我的清单 · Tally · TropMoney
+Мой список · Tally · TropMoney
+
+Choose list
+Kies lijst
+Liste seç
+Liste wählen
+Elegir lista
+选择清单
+Выбрать список
+
+New list
+Nieuwe lijst
+Yeni liste
+Neue Liste
+Nueva lista
+新建清单
+Новый список
+
+Rename list
+Lijst hernoemen
+Listeyi adlandır
+Liste umbenennen
+Renombrar lista
+重命名清单
+Переименовать список
+
+Duplicate list
+Lijst dupliceren
+Listeyi çoğalt
+Liste duplizieren
+Duplicar lista
+复制清单
+Дублировать список
+
+Delete list?
+Lijst verwijderen?
+Liste silinsin mi?
+Liste löschen?
+¿Eliminar la lista?
+删除清单？
+Удалить список?
+
+Give your list a name.
+Geef je lijst een naam.
+Listene ad ver.
+Gib der Liste einen Namen.
+Pon nombre a la lista.
+请给清单起名。
+Назови список.
+
+The list is already empty.
+De lijst is al leeg.
+Liste zaten boş.
+Die Liste ist schon leer.
+La lista ya está vacía.
+清单已是空的。
+Список уже пуст.
+
+Clear all items?
+Alle items wissen?
+Tümü silinsin mi?
+Alle Einträge löschen?
+¿Borrar todo?
+清除全部项目？
+Удалить все позиции?
+
+Clear all items
+Alle items wissen
+Tümünü sil
+Alle Einträge löschen
+Borrar todo
+清除全部
+Удалить всё
+
+Import a Tally PDF, CSV or backup
+Tally-PDF, CSV of back-up importeren
+Tally PDF, CSV veya yedek içe aktar
+Tally-PDF, CSV oder Backup importieren
+Importar PDF, CSV o copia de Tally
+导入 Tally PDF、CSV 或备份
+Импорт PDF, CSV или копии Tally
+
+Export as PDF
+Exporteren als PDF
+PDF olarak dışa aktar
+Als PDF exportieren
+Exportar como PDF
+导出为 PDF
+Экспорт в PDF
+
+⤓ Export PDF
+⤓ PDF exporteren
+⤓ PDF al
+⤓ PDF exportieren
+⤓ Exportar PDF
+⤓ 导出 PDF
+⤓ Экспорт PDF
+
+Export PDF
+PDF exporteren
+PDF al
+PDF exportieren
+Exportar PDF
+导出 PDF
+Экспорт PDF
+
+More options
+Meer opties
+Diğer seçenekler
+Mehr Optionen
+Más opciones
+更多选项
+Ещё
+
+Copy list as text
+Lijst als tekst kopiëren
+Listeyi metin olarak kopyala
+Liste als Text kopieren
+Copiar lista como texto
+复制清单文字
+Копировать список текстом
+
+Backup all lists (.json)
+Back-up van alle lijsten (.json)
+Tüm listeleri yedekle (.json)
+Alle Listen sichern (.json)
+Copiar todas las listas (.json)
+备份全部清单 (.json)
+Копия всех списков (.json)
+
+Import PDF / CSV / backup…
+PDF / CSV / back-up importeren…
+PDF / CSV / yedek içe aktar…
+PDF / CSV / Backup importieren…
+Importar PDF / CSV / copia…
+导入 PDF / CSV / 备份…
+Импорт PDF / CSV / копии…
+
+Add item
+Item toevoegen
+Ürün ekle
+Eintrag hinzufügen
+Añadir artículo
+添加项目
+Добавить позицию
+
+Edit item
+Item bewerken
+Ürünü düzenle
+Eintrag bearbeiten
+Editar artículo
+编辑项目
+Изменить позицию
+
+Item updated.
+Item bijgewerkt.
+Ürün güncellendi.
+Eintrag aktualisiert.
+Artículo actualizado.
+项目已更新。
+Позиция обновлена.
+
+Added an item
+Item toegevoegd
+Ürün eklendi
+Eintrag hinzugefügt
+Artículo añadido
+添加了项目
+Добавлена позиция
+
+Item restored.
+Item teruggezet.
+Ürün geri alındı.
+Eintrag wiederhergestellt.
+Artículo restaurado.
+项目已恢复。
+Позиция восстановлена.
+
+— paste it and the name fills in
+— plak hem en de naam wordt ingevuld
+— yapıştır, ad otomatik dolsun
+— einfügen und der Name wird ergänzt
+— pégalo y el nombre se rellena
+——粘贴后自动填入名称
+— вставь, и название заполнится
+
+Item name
+Naam van item
+Ürün adı
+Bezeichnung
+Nombre del artículo
+项目名称
+Название
+
+e.g. Wireless keyboard
+bijv. Draadloos toetsenbord
+örn. Kablosuz klavye
+z. B. Funktastatur
+p. ej. Teclado inalámbrico
+如：无线键盘
+напр. Беспроводная клавиатура
+
+Planned
+Gepland
+Planlanan
+Geplant
+Previsto
+计划中
+Запланировано
+
+Bought
+Gekocht
+Alındı
+Gekauft
+Comprado
+已购买
+Куплено
+
+Item note
+Notitie bij item
+Ürün notu
+Notiz zum Eintrag
+Nota del artículo
+项目备注
+Заметка
+
+Size, color, coupon code…
+Maat, kleur, kortingscode…
+Beden, renk, kupon…
+Größe, Farbe, Gutscheincode…
+Talla, color, cupón…
+尺码、颜色、优惠码…
+Размер, цвет, промокод…
+
+Line total
+Regeltotaal
+Satır toplamı
+Zeilensumme
+Total de línea
+小计
+Сумма строки
+
+Add to list
+Aan lijst toevoegen
+Listeye ekle
+Zur Liste
+Añadir a la lista
+加入清单
+В список
+
+Calculation & details
+Berekening & details
+Hesap ve ayrıntılar
+Berechnung & Details
+Cálculo y detalles
+计算与详情
+Расчёт и детали
+
+None
+Geen
+Yok
+Keine
+Ninguno
+无
+Нет
+
+Discount %
+Korting %
+İndirim %
+Rabatt %
+Descuento %
+折扣 %
+Скидка %
+
+Tax / VAT %
+Btw %
+Vergi / KDV %
+Steuer / MwSt. %
+IVA %
+税率 %
+Налог / НДС %
+
+Shipping
+Verzendkosten
+Kargo
+Versand
+Envío
+运费
+Доставка
+
+Prepared by
+Opgesteld door
+Hazırlayan
+Erstellt von
+Preparado por
+制表人
+Составил
+
+— shown on the PDF
+— staat op de PDF
+— PDF'de görünür
+— erscheint im PDF
+— aparece en el PDF
+——显示在 PDF 上
+— виден в PDF
+
+Leave “Maybe” items out of totals
+“Misschien” niet meetellen
+“Belki” olanları toplama katma
+„Vielleicht“ nicht mitrechnen
+No sumar los “Quizá”
+“也许”项目不计入总额
+Не учитывать «Возможно» в итогах
+
+* “Maybe” items are not included in totals.
+* “Misschien” telt niet mee.
+* “Belki” olanlar toplama dahil değil.
+* „Vielleicht“ zählt nicht mit.
+* Los “Quizá” no suman.
+* “也许”项目未计入总额。
+* «Возможно» не входит в итог.
+
+Grand total
+Eindtotaal
+Genel toplam
+Gesamtsumme
+Total general
+总计
+Итого
+
+Most expensive
+Duurste
+En pahalı
+Teuerstes
+Lo más caro
+最贵
+Самое дорогое
+
+Bought / remaining
+Gekocht / resterend
+Alınan / kalan
+Gekauft / offen
+Comprado / pendiente
+已买 / 待买
+Куплено / осталось
+
+Search items, notes, links…
+Zoek items, notities, links…
+Ürün, not, bağlantı ara…
+Einträge, Notizen, Links suchen…
+Buscar artículos, notas, enlaces…
+搜索项目、备注、链接…
+Поиск по позициям, заметкам, ссылкам…
+
+Search items, notes and links
+Zoek items, notities en links
+Ürün, not ve bağlantılarda ara
+Einträge, Notizen und Links durchsuchen
+Buscar en artículos, notas y enlaces
+搜索项目、备注和链接
+Поиск по позициям, заметкам и ссылкам
+
+Filter by category
+Filter op categorie
+Kategoriye göre süz
+Nach Kategorie filtern
+Filtrar por categoría
+按类别筛选
+Фильтр по категории
+
+Filter by status
+Filter op status
+Duruma göre süz
+Nach Status filtern
+Filtrar por estado
+按状态筛选
+Фильтр по статусу
+
+All categories
+Alle categorieën
+Tüm kategoriler
+Alle Kategorien
+Todas las categorías
+全部类别
+Все категории
+
+All statuses
+Alle statussen
+Tüm durumlar
+Alle Status
+Todos los estados
+全部状态
+Все статусы
+
+Order added
+Volgorde van toevoegen
+Eklenme sırası
+Reihenfolge
+Orden de alta
+添加顺序
+По добавлению
+
+Name A–Z
+Naam A–Z
+Ada göre A–Z
+Name A–Z
+Nombre A–Z
+名称 A–Z
+Название А–Я
+
+Total high–low
+Totaal hoog–laag
+Toplam çoktan aza
+Summe absteigend
+Total de mayor a menor
+总额从高到低
+Сумма по убыванию
+
+Total low–high
+Totaal laag–hoog
+Toplam azdan çoğa
+Summe aufsteigend
+Total de menor a mayor
+总额从低到高
+Сумма по возрастанию
+
+Price high–low
+Prijs hoog–laag
+Fiyat pahalıdan ucuza
+Preis absteigend
+Precio de mayor a menor
+价格从高到低
+Цена по убыванию
+
+Group by category
+Groeperen per categorie
+Kategoriye göre grupla
+Nach Kategorie gruppieren
+Agrupar por categoría
+按类别分组
+Группировать по категориям
+
+Notepad
+Kladblok
+Not defteri
+Notizblock
+Bloc de notas
+记事本
+Блокнот
+
+Add to bottom of PDF
+Onder aan de PDF zetten
+PDF'nin altına ekle
+Unten ins PDF
+Añadir al final del PDF
+附在 PDF 底部
+Добавить внизу PDF
+
+Write anything here — delivery dates, who pays what, things to compare…
+Schrijf hier wat je wilt — levertijden, wie wat betaalt, vergelijkingen…
+Buraya ne istersen yaz — teslim tarihleri, kim neyi ödüyor, karşılaştırmalar…
+Schreib alles hier rein — Liefertermine, wer was zahlt, Vergleiche…
+Escribe lo que quieras: fechas de entrega, quién paga qué, comparaciones…
+随便记：送货日期、谁付什么、待比较的东西…
+Пиши что угодно: сроки, кто что платит, что сравнить…
+
+The notepad is empty
+Het kladblok is leeg
+Not defteri boş
+Der Notizblock ist leer
+El bloc está vacío
+记事本是空的
+Блокнот пуст
+
+{n} characters
+{n} teken|{n} tekens
+{n} karakter
+{n} Zeichen
+{n} carácter|{n} caracteres
+{n} 个字符
+{n} символ|{n} символа|{n} символов
+
+By category
+Per categorie
+Kategoriye göre
+Nach Kategorie
+Por categoría
+按类别
+По категориям
+
+Your list is empty.
+Je lijst is leeg.
+Listen boş.
+Deine Liste ist leer.
+Tu lista está vacía.
+清单是空的。
+Список пуст.
+
+Add an item on the left, or
+Voeg links een item toe, of
+Soldan ürün ekle ya da
+Füge links etwas hinzu oder
+Añade algo a la izquierda o
+在左侧添加，或
+Добавь позицию слева или
+
+import a Tally PDF or CSV
+importeer een Tally-PDF of CSV
+Tally PDF veya CSV içe aktar
+importiere ein Tally-PDF oder CSV
+importa un PDF o CSV de Tally
+导入 Tally PDF 或 CSV
+импортируй PDF или CSV Tally
+
+Totals per category show up here once you add items.
+Totalen per categorie verschijnen hier zodra je items toevoegt.
+Ürün ekleyince kategori toplamları burada görünür.
+Summen je Kategorie erscheinen hier.
+Aquí verás totales por categoría al añadir artículos.
+添加项目后这里显示各类别合计。
+Итоги по категориям появятся здесь.
+
+No matches.
+Geen resultaten.
+Eşleşme yok.
+Keine Treffer.
+Sin resultados.
+无匹配。
+Ничего не найдено.
+
+No items match your search or filters.
+Geen items voor je zoekopdracht of filters.
+Aramana uyan ürün yok.
+Keine Einträge zu Suche oder Filtern.
+Nada coincide con la búsqueda o filtros.
+没有符合搜索或筛选的项目。
+Нет позиций по запросу или фильтрам.
+
+No items.
+Geen items.
+Ürün yok.
+Keine Einträge.
+Sin artículos.
+没有项目。
+Нет позиций.
+
+Not saved
+Niet opgeslagen
+Kaydedilmedi
+Nicht gespeichert
+Sin guardar
+未保存
+Не сохранено
+
+Couldn't save in this browser (storage blocked or full). Use More → Backup.
+Opslaan lukt niet (geblokkeerd of vol). Gebruik Meer → Back-up.
+Kaydedilemedi (engelli veya dolu). Diğer → Yedek'i kullan.
+Speichern nicht möglich. Nutze Mehr → Backup.
+No se pudo guardar. Usa Más → Copia.
+无法保存（被禁或已满）。请用“更多 → 备份”。
+Не удалось сохранить. Используй Ещё → Копия.
+
+Click to change status
+Klik om de status te wijzigen
+Durumu değiştirmek için dokun
+Antippen ändert den Status
+Toca para cambiar el estado
+点击更改状态
+Нажми, чтобы сменить статус
+
+Give the item a name.
+Geef het item een naam.
+Ürüne ad ver.
+Gib dem Eintrag einen Namen.
+Pon nombre al artículo.
+请填写项目名称。
+Назови позицию.
+
+Enter a valid price, e.g. 12.50 or 12,50.
+Vul een geldige prijs in, bijv. 12.50 of 12,50.
+Geçerli fiyat gir, örn. 12.50 veya 12,50.
+Gib einen gültigen Preis ein, z. B. 12,50.
+Introduce un precio válido, p. ej. 12,50.
+请输入有效价格，如 12.50。
+Введи цену, напр. 12,50.
+
+That link doesn't look like a valid web address.
+Die link lijkt geen geldig webadres.
+Bu bağlantı geçerli bir adrese benzemiyor.
+Der Link sieht nicht gültig aus.
+El enlace no parece válido.
+链接不像有效网址。
+Похоже, это не адрес сайта.
+
+· filtered view
+· gefilterde weergave
+· süzülmüş görünüm
+· gefilterte Ansicht
+· vista filtrada
+· 筛选视图
+· с фильтром
+
+Budget left
+Budget over
+Kalan bütçe
+Restbudget
+Presupuesto restante
+剩余预算
+Остаток бюджета
+
+Add some items first.
+Voeg eerst items toe.
+Önce ürün ekle.
+Füge erst Einträge hinzu.
+Añade artículos primero.
+请先添加项目。
+Сначала добавь позиции.
+
+Nothing to copy.
+Niets te kopiëren.
+Kopyalanacak bir şey yok.
+Nichts zu kopieren.
+Nada que copiar.
+没有可复制的内容。
+Нечего копировать.
+
+List copied — paste it in a chat or email.
+Lijst gekopieerd — plak in chat of mail.
+Liste kopyalandı — sohbete veya e-postaya yapıştır.
+Liste kopiert – in Chat oder Mail einfügen.
+Lista copiada: pégala en un chat o correo.
+清单已复制，可粘贴到聊天或邮件。
+Список скопирован — вставь в чат или письмо.
+
+List copied.
+Lijst gekopieerd.
+Liste kopyalandı.
+Liste kopiert.
+Lista copiada.
+清单已复制。
+Список скопирован.
+
+Copy isn't allowed here.
+Kopiëren mag hier niet.
+Burada kopyalamaya izin yok.
+Kopieren ist hier nicht erlaubt.
+Aquí no se permite copiar.
+此处不允许复制。
+Здесь нельзя копировать.
+
+Backup downloaded (all lists).
+Back-up gedownload (alle lijsten).
+Yedek indirildi (tüm listeler).
+Backup geladen (alle Listen).
+Copia descargada (todas las listas).
+备份已下载（全部清单）。
+Копия скачана (все списки).
+
+Reading PDF…
+PDF lezen…
+PDF okunuyor…
+PDF wird gelesen…
+Leyendo PDF…
+正在读取 PDF…
+Читаю PDF…
+
+Choose a PDF, CSV or Tally backup (.json).
+Kies een PDF, CSV of Tally-back-up (.json).
+PDF, CSV veya Tally yedeği (.json) seç.
+Wähle PDF, CSV oder Tally-Backup (.json).
+Elige un PDF, CSV o copia de Tally (.json).
+请选择 PDF、CSV 或 Tally 备份 (.json)。
+Выбери PDF, CSV или копию Tally (.json).
+
+No items found in that file.
+Geen items in dat bestand.
+Dosyada ürün bulunamadı.
+Keine Einträge in der Datei.
+No hay artículos en el archivo.
+文件中没有项目。
+В файле нет позиций.
+
+Couldn't read that file.
+Kon dat bestand niet lezen.
+Dosya okunamadı.
+Datei nicht lesbar.
+No se pudo leer el archivo.
+无法读取该文件。
+Не удалось прочитать файл.
+
+Imported list
+Geïmporteerde lijst
+İçe aktarılan liste
+Importierte Liste
+Lista importada
+导入的清单
+Импортированный список
+
+That file isn't a Tally backup.
+Dat is geen Tally-back-up.
+Bu bir Tally yedeği değil.
+Kein Tally-Backup.
+No es una copia de Tally.
+这不是 Tally 备份。
+Это не копия Tally.
+
+That backup has no lists.
+Die back-up heeft geen lijsten.
+Yedekte liste yok.
+Das Backup hat keine Listen.
+La copia no tiene listas.
+备份中没有清单。
+В копии нет списков.
+
+Couldn't find an “Item” or “Name” column in that CSV.
+Geen kolom “Item” of “Name” in die CSV.
+CSV'de “Item” veya “Name” sütunu yok.
+Keine Spalte „Item“ oder „Name“ in der CSV.
+El CSV no tiene columna “Item” o “Name”.
+CSV 中找不到 “Item” 或 “Name” 列。
+В CSV нет столбца «Item» или «Name».
+
+Couldn't load the PDF reader. Keep the “assets” folder of the TropVerse next to TropMoney, or go online.
+PDF-lezer laden lukt niet. Ga online.
+PDF okuyucu yüklenemedi. İnternete bağlan.
+PDF-Leser nicht ladbar. Geh online.
+No se pudo cargar el lector de PDF. Conéctate.
+无法加载 PDF 阅读器，请联网。
+Не загрузился PDF-модуль. Подключись к сети.
+
+No TropTally table found in that PDF. Only PDFs exported from TropTally (or Tally) can be imported.
+Geen Tally-tabel in die PDF. Alleen PDF's uit Tally kunnen worden geïmporteerd.
+PDF'de Tally tablosu yok. Yalnızca Tally'den alınan PDF'ler içe aktarılır.
+Keine Tally-Tabelle im PDF. Nur PDFs aus Tally lassen sich importieren.
+No hay tabla de Tally en el PDF. Solo se importan PDF de Tally.
+该 PDF 中没有 Tally 表格。只能导入 Tally 导出的 PDF。
+В PDF нет таблицы Tally. Импортируются только PDF из Tally.
+
+· the tidy price list
+· de nette prijslijst
+· derli toplu fiyat listesi
+· die ordentliche Preisliste
+· la lista de precios ordenada
+· 整洁的价格清单
+· аккуратный прайс-лист
+
+search ·
+zoeken ·
+ara ·
+Suche ·
+buscar ·
+搜索 ·
+поиск ·
+
+new item ·
+nieuw item ·
+yeni ürün ·
+neuer Eintrag ·
+nuevo ·
+新项目 ·
+новая позиция ·
+
+cancel ·
+annuleren ·
+iptal ·
+abbrechen ·
+cancelar ·
+取消 ·
+отмена ·
+
+undo delete
+verwijderen terugdraaien
+silmeyi geri al
+Löschen rückgängig
+deshacer borrado
+撤销删除
+отменить удаление
+
+· Made by Trop©
+· Gemaakt door Trop©
+· Trop© yapımı
+· Von Trop©
+· Hecho por Trop©
+· Trop© 制作
+· Сделано Trop©
+
+· Your data is saved in this browser
+· Je gegevens blijven in deze browser
+· Verilerin bu tarayıcıda
+· Daten bleiben im Browser
+· Tus datos quedan en el navegador
+· 数据保存在本浏览器
+· Данные в этом браузере
+
+Summary bar
+Samenvattingsbalk
+Özet çubuğu
+Übersichtsleiste
+Barra de resumen
+汇总栏
+Сводная панель
+
+Full links (not just site name)
+Volledige links (niet alleen sitenaam)
+Tam bağlantılar (yalnız site adı değil)
+Volle Links (nicht nur Seitenname)
+Enlaces completos
+完整链接（不只站名）
+Полные ссылки
+
+Status column
+Statuskolom
+Durum sütunu
+Statusspalte
+Columna de estado
+状态列
+Столбец статуса
+
+Item notes
+Notities bij items
+Ürün notları
+Notizen zu Einträgen
+Notas de artículos
+项目备注
+Заметки позиций
+
+Notepad at the bottom
+Kladblok onderaan
+Altta not defteri
+Notizblock unten
+Bloc de notas al final
+底部记事本
+Блокнот внизу
+
+Landscape page
+Liggende pagina
+Yatay sayfa
+Querformat
+Página horizontal
+横向页面
+Альбомная страница
+
+The PDF also stores your list invisibly, so you can import it back into Tally later. In the print window choose
+De PDF bewaart je lijst ook onzichtbaar, zodat je hem later weer in Tally kunt importeren. Kies in het printvenster
+PDF listeni gizlice de saklar, sonra Tally'ye geri aktarabilirsin. Yazdırma penceresinde şunu seç:
+Das PDF speichert die Liste unsichtbar mit, damit du sie später importieren kannst. Wähle im Druckfenster
+El PDF guarda la lista de forma oculta para reimportarla. En la ventana de impresión elige
+PDF 会隐藏保存清单，以便日后导回 Tally。在打印窗口选择
+PDF скрыто хранит список, чтобы потом вернуть его в Tally. В окне печати выбери
+
+Save as PDF
+Opslaan als PDF
+PDF olarak kaydet
+Als PDF speichern
+Guardar como PDF
+另存为 PDF
+Сохранить как PDF
+
+Drop to import
+Laat los om te importeren
+İçe aktarmak için bırak
+Zum Importieren loslassen
+Suelta para importar
+松开即可导入
+Отпусти для импорта
+
+Tally PDF, CSV or backup file
+Tally-PDF, CSV of back-up
+Tally PDF, CSV veya yedek dosyası
+Tally-PDF, CSV oder Backup
+PDF, CSV o copia de Tally
+Tally PDF、CSV 或备份文件
+PDF, CSV или копия Tally
+
+Made by TropTally
+Gemaakt met TropTally
+TropTally ile yapıldı
+Erstellt mit TropTally
+Hecho con TropTally
+由 TropTally 生成
+Создано в TropTally
+
+Made by
+Gemaakt door
+Yapan
+Von
+Hecho por
+制作：
+Сделано
+
+# save
+Save for it,
+Spaar ervoor,
+Onun için biriktir,
+Spar darauf,
+Ahorra para ello,
+为它存钱，
+Копи на мечту —
+
+week by week.
+week na week.
+hafta hafta.
+Woche für Woche.
+semana a semana.
+一周又一周。
+неделя за неделей.
+
+Set a goal and a date. Savings tells you what to put aside each week and month, and keeps count.
+Stel een doel en datum. Je ziet wat je per week en maand opzij zet, en de stand wordt bijgehouden.
+Hedef ve tarih koy. Haftalık ve aylık ne ayıracağını söyler, hesabı tutar.
+Setz Ziel und Datum. Du siehst, was du pro Woche und Monat zurücklegst.
+Pon una meta y fecha. Te dice cuánto apartar por semana y mes, y lleva la cuenta.
+设定目标和日期，告诉你每周每月该存多少，并记账。
+Задай цель и дату: увидишь, сколько откладывать, и счёт ведётся сам.
+
+New goal
+Nieuw doel
+Yeni hedef
+Neues Ziel
+Nueva meta
+新目标
+Новая цель
+
+What are you saving for?
+Waar spaar je voor?
+Ne için biriktiriyorsun?
+Worauf sparst du?
+¿Para qué ahorras?
+你在为什么存钱？
+На что копишь?
+
+e.g. Trip to Japan
+bijv. Reis naar Japan
+örn. Japonya gezisi
+z. B. Japanreise
+p. ej. Viaje a Japón
+如：日本之旅
+напр. Поездка в Японию
+
+Target
+Doelbedrag
+Hedef tutar
+Zielbetrag
+Objetivo
+目标金额
+Цель
+
+Already saved
+Al gespaard
+Birikmiş
+Schon gespart
+Ya ahorrado
+已存
+Уже накоплено
+
+Reach it by
+Halen voor
+Şu tarihe kadar
+Erreichen bis
+Conseguirlo antes de
+目标日期
+Накопить к
+
+Add goal
+Doel toevoegen
+Hedef ekle
+Ziel hinzufügen
+Añadir meta
+添加目标
+Добавить цель
+
+No goals yet
+Nog geen doelen
+Henüz hedef yok
+Noch keine Ziele
+Aún no hay metas
+还没有目标
+Целей пока нет
+
+Add one on the left. Small, regular amounts add up faster than you think.
+Voeg er links een toe. Kleine vaste bedragen tellen sneller op dan je denkt.
+Soldan bir tane ekle. Küçük düzenli tutarlar sandığından hızlı birikir.
+Füge links eins hinzu. Kleine regelmäßige Beträge summieren sich schnell.
+Añade una a la izquierda. Poco y constante suma rápido.
+在左侧添加。小额定期存，积得比想象快。
+Добавь слева. Небольшие регулярные суммы копятся быстро.
+
+Saved so far
+Tot nu gespaard
+Şu ana kadar
+Bisher gespart
+Ahorrado hasta ahora
+目前已存
+Накоплено
+
+Of all goals
+Van alle doelen
+Tüm hedeflerin
+Aller Ziele
+De todas las metas
+占全部目标
+От всех целей
+
+{x} in total
+{x} in totaal
+toplam {x}
+{x} insgesamt
+{x} en total
+共 {x}
+всего {x}
+
+To save per week
+Per week sparen
+Haftalık birikim
+Pro Woche sparen
+A ahorrar por semana
+每周需存
+В неделю
+
+to hit every date
+om alle data te halen
+tüm tarihleri tutturmak için
+für alle Termine
+para cumplir las fechas
+以按时达成
+чтобы успеть к датам
+
+Goals reached
+Doelen bereikt
+Ulaşılan hedefler
+Erreichte Ziele
+Metas cumplidas
+已达成目标
+Достигнуто целей
+
+✓ Right on track
+✓ Helemaal op schema
+✓ Tam yolunda
+✓ Voll im Plan
+✓ Vas bien
+✓ 进度正常
+✓ Всё по плану
+
+✓ Ahead of schedule by {x}
+✓ {x} voor op schema
+✓ Plandan {x} öndesin
+✓ {x} vor dem Plan
+✓ Adelantado en {x}
+✓ 超前 {x}
+✓ Опережаешь на {x}
+
+Savings over time
+Spaarverloop
+Zaman içinde birikim
+Sparverlauf
+Ahorro en el tiempo
+储蓄走势
+Динамика накоплений
+
+🎉 Goal reached. Enjoy it!
+🎉 Doel bereikt. Geniet ervan!
+🎉 Hedefe ulaştın. Keyfini çıkar!
+🎉 Ziel erreicht. Genieß es!
+🎉 Meta cumplida. ¡Disfrútala!
+🎉 目标达成，尽情享受！
+🎉 Цель достигнута. Наслаждайся!
+
+The date has passed with {x} to go. Pick a new date below.
+De datum is voorbij en er ontbreekt {x}. Kies hieronder een nieuwe datum.
+Tarih geçti, {x} kaldı. Aşağıdan yeni tarih seç.
+Datum vorbei, es fehlen {x}. Wähle unten ein neues.
+La fecha pasó y faltan {x}. Elige otra abajo.
+日期已过，还差 {x}。请在下方选新日期。
+Срок прошёл, не хватает {x}. Выбери новую дату.
+
+Delete goal
+Doel verwijderen
+Hedefi sil
+Ziel löschen
+Eliminar meta
+删除目标
+Удалить цель
+
+Amount to add to {x}
+Bedrag voor {x}
+{x} için eklenecek tutar
+Betrag für {x}
+Importe para {x}
+存入 {x} 的金额
+Сумма в «{x}»
+
+Take money out
+Geld opnemen
+Para çek
+Geld entnehmen
+Sacar dinero
+取出
+Снять деньги
+
+No entries yet.
+Nog geen boekingen.
+Henüz kayıt yok.
+Noch keine Einträge.
+Aún no hay movimientos.
+暂无记录。
+Записей пока нет.
+
+🎉 You reached “{x1}”!
+🎉 Je hebt “{x1}” gehaald!
+🎉 “{x1}” hedefine ulaştın!
+🎉 „{x1}“ erreicht!
+🎉 ¡Has logrado “{x1}”!
+🎉 你达成了“{x1}”！
+🎉 Цель «{x1}» достигнута!
+
+Took out {x}
+{x} opgenomen
+{x} çekildi
+{x} entnommen
+Sacado {x}
+取出 {x}
+Снято {x}
+
+Took out
+Opgenomen
+Çekilen
+Entnommen
+Sacado
+取出
+Снято
+
+Delete the goal “{x1}” and its history?
+Doel “{x1}” en geschiedenis verwijderen?
+“{x1}” hedefi ve geçmişi silinsin mi?
+Ziel „{x1}“ samt Verlauf löschen?
+¿Eliminar la meta “{x1}” y su historial?
+删除目标“{x1}”及其记录？
+Удалить цель «{x1}» и историю?
+
+Replace your current goals with the ones in this file?
+Je huidige doelen vervangen door die uit het bestand?
+Mevcut hedefler dosyadakilerle değiştirilsin mi?
+Aktuelle Ziele durch die aus der Datei ersetzen?
+¿Reemplazar tus metas por las del archivo?
+用文件中的目标替换现有目标？
+Заменить цели теми, что в файле?
+
+That file isn't a Save backup.
+Dat is geen Save-back-up.
+Bu bir Save yedeği değil.
+Kein Spar-Backup.
+No es una copia de Ahorros.
+这不是储蓄备份。
+Это не копия накоплений.
+
+Make a savings goal in TropMoney first.
+Maak eerst een spaardoel in TropMoney.
+Önce TropMoney'de birikim hedefi oluştur.
+Erstelle erst ein Sparziel in TropMoney.
+Primero crea una meta en TropMoney.
+请先在 TropMoney 创建储蓄目标。
+Сначала создай цель в TropMoney.
+
+Your goals are in {x1} and this is in {x2}.
+Je doelen zijn in {x1} en dit is in {x2}.
+Hedeflerin {x1}, bu ise {x2} cinsinden.
+Deine Ziele sind in {x1}, das hier in {x2}.
+Tus metas están en {x1} y esto en {x2}.
+你的目标使用 {x1}，而这笔是 {x2}。
+Цели в {x1}, а это в {x2}.
+
+# budget
+Know where
+Weet waar
+Bil bakalım
+Wisse, wohin
+Sabe adónde
+清楚知道
+Знай, куда
+
+your money goes.
+je geld blijft.
+paran nereye gidiyor.
+dein Geld geht.
+va tu dinero.
+钱花在哪儿。
+уходят деньги.
+
+Log what comes in and goes out, give each category a monthly limit and see how much you can still spend per day. Rent and salary can repeat every month by themselves.
+Noteer wat in en uit gaat, geef elke categorie een maandlimiet en zie wat je per dag nog kunt uitgeven. Huur en salaris kunnen vanzelf herhalen.
+Gelen gideni yaz, her kategoriye aylık sınır koy, günde ne kadar harcayabileceğini gör. Kira ve maaş her ay kendiliğinden tekrarlanabilir.
+Erfasse Einnahmen und Ausgaben, setz Monatslimits und sieh, was pro Tag bleibt. Miete und Gehalt wiederholen sich automatisch.
+Registra ingresos y gastos, pon límites mensuales y mira cuánto puedes gastar al día. Alquiler y sueldo pueden repetirse solos.
+记录收支，给每类设月限额，看每天还能花多少。房租和工资可每月自动重复。
+Записывай доходы и расходы, задай лимиты и смотри, сколько можно тратить в день. Аренда и зарплата могут повторяться сами.
+
+Previous month
+Vorige maand
+Önceki ay
+Voriger Monat
+Mes anterior
+上个月
+Предыдущий месяц
+
+Next month
+Volgende maand
+Sonraki ay
+Nächster Monat
+Mes siguiente
+下个月
+Следующий месяц
+
+This month
+Deze maand
+Bu ay
+Dieser Monat
+Este mes
+本月
+Этот месяц
+
+Income
+Inkomsten
+Gelir
+Einnahmen
+Ingresos
+收入
+Доход
+
+Spent
+Uitgegeven
+Harcanan
+Ausgegeben
+Gastado
+支出
+Потрачено
+
+spent
+uitgegeven
+harcandı
+ausgegeben
+gastado
+已花
+потрачено
+
+Trip
+Reis
+Gezi
+Reise
+Viaje
+行程
+Поездка
+
+Trips
+Reizen
+Geziler
+Reisen
+Viajes
+行程
+Поездки
+
+counts toward its budget
+telt mee voor het reisbudget
+gezi bütçesine sayılır
+zählt zum Reisebudget
+cuenta para su presupuesto
+计入该行程预算
+входит в бюджет поездки
+
+Not for a trip
+Niet voor een reis
+Gezi için değil
+Nicht für eine Reise
+No es de un viaje
+非行程支出
+Не для поездки
+
+e.g. Albert Heijn
+bijv. Albert Heijn
+örn. Albert Heijn
+z. B. Albert Heijn
+p. ej. Albert Heijn
+如：Albert Heijn
+напр. Albert Heijn
+
+Repeats every month
+Herhaalt elke maand
+Her ay tekrarlanır
+Jeden Monat
+Se repite cada mes
+每月重复
+Каждый месяц
+
+Monthly limits
+Maandlimieten
+Aylık sınırlar
+Monatslimits
+Límites mensuales
+月限额
+Лимиты на месяц
+
+Leave empty for no limit.
+Leeg = geen limiet.
+Sınır için boş bırak.
+Leer = kein Limit.
+Vacío = sin límite.
+留空表示不限。
+Пусто — без лимита.
+
+Repeating every month
+Elke maand terugkerend
+Her ay tekrarlananlar
+Monatlich wiederkehrend
+Se repiten cada mes
+每月固定项
+Повторяющиеся
+
+Export month (CSV)
+Maand exporteren (CSV)
+Ayı dışa aktar (CSV)
+Monat exportieren (CSV)
+Exportar mes (CSV)
+导出本月 (CSV)
+Экспорт месяца (CSV)
+
+Plan in TravelTropia
+Plannen in TravelTropia
+TravelTropia'da planla
+In TravelTropia planen
+Planificar en TravelTropia
+在 TravelTropia 规划
+Планировать в TravelTropia
+
+Where it went
+Waar het heen ging
+Nereye gitti
+Wohin es ging
+En qué se fue
+钱去哪了
+Куда ушло
+
+Spending by category
+Uitgaven per categorie
+Kategoriye göre harcama
+Ausgaben nach Kategorie
+Gasto por categoría
+分类支出
+Расходы по категориям
+
+Categories
+Categorieën
+Kategoriler
+Kategorien
+Categorías
+类别
+Категории
+
+Search this month
+Zoek in deze maand
+Bu ayda ara
+Diesen Monat durchsuchen
+Buscar en este mes
+搜索本月
+Поиск за месяц
+
+Nothing logged this month
+Niets genoteerd deze maand
+Bu ay kayıt yok
+Diesen Monat nichts erfasst
+Nada este mes
+本月暂无记录
+В этом месяце пусто
+
+Add your first expense or income on the left.
+Voeg links je eerste uitgave of inkomst toe.
+Soldan ilk gider veya gelirini ekle.
+Erfasse links deine erste Buchung.
+Añade a la izquierda tu primer gasto o ingreso.
+在左侧添加第一笔收支。
+Добавь слева первую запись.
+
+The year
+Het jaar
+Yıl
+Das Jahr
+El año
+全年
+Год
+
+click a month to open it
+klik op een maand om te openen
+açmak için aya dokun
+Monat antippen zum Öffnen
+toca un mes para abrirlo
+点击月份查看
+нажми месяц, чтобы открыть
+
+Income and spending per month
+Inkomsten en uitgaven per maand
+Aylara göre gelir gider
+Einnahmen und Ausgaben je Monat
+Ingresos y gastos por mes
+每月收支
+Доходы и расходы по месяцам
+
+🏠 Rent & housing
+🏠 Huur & wonen
+🏠 Kira ve konut
+🏠 Miete & Wohnen
+🏠 Alquiler y vivienda
+🏠 房租住房
+🏠 Жильё
+
+⚡ Bills & utilities
+⚡ Vaste lasten
+⚡ Faturalar
+⚡ Nebenkosten
+⚡ Facturas
+⚡ 账单水电
+⚡ Счета и коммуналка
+
+💊 Health & care
+💊 Gezondheid & zorg
+💊 Sağlık ve bakım
+💊 Gesundheit & Pflege
+💊 Salud y cuidado
+💊 医疗护理
+💊 Здоровье
+
+Rent & housing
+Huur & wonen
+Kira ve konut
+Miete & Wohnen
+Alquiler y vivienda
+房租住房
+Жильё
+
+Bills & utilities
+Vaste lasten
+Faturalar
+Nebenkosten
+Facturas
+账单水电
+Счета и коммуналка
+
+Health & care
+Gezondheid & zorg
+Sağlık ve bakım
+Gesundheit & Pflege
+Salud y cuidado
+医疗护理
+Здоровье
+
+Places to stay
+Overnachtingen
+Konaklama
+Unterkünfte
+Alojamientos
+住宿
+Ночлег
+
+No dates yet
+Nog geen data
+Henüz tarih yok
+Noch keine Daten
+Sin fechas
+尚无日期
+Без дат
+
+Remove this trip
+Deze reis verwijderen
+Bu geziyi kaldır
+Reise entfernen
+Quitar este viaje
+移除该行程
+Убрать поездку
+
+{x} a day for {n} more days
+{x} per dag, nog {n} dag|{x} per dag, nog {n} dagen
+Kalan {n} gün için günde {x}
+{x} pro Tag, noch {n} Tag|{x} pro Tag, noch {n} Tage
+{x} al día, queda {n} día|{x} al día, quedan {n} días
+还剩 {n} 天，每天 {x}
+{x} в день, ещё {n} день|{x} в день, ещё {n} дня|{x} в день, ещё {n} дней
+
+{x} a day for {n} more day
+{x} per dag, nog {n} dag
+Kalan {n} gün için günde {x}
+{x} pro Tag, noch {n} Tag
+{x} al día, queda {n} día
+还剩 {n} 天，每天 {x}
+{x} в день, ещё {n} день
+
+Remove the budget for “{x1}”? What you spent stays in your months.
+Budget voor “{x1}” verwijderen? Je uitgaven blijven in de maanden staan.
+“{x1}” bütçesi kaldırılsın mı? Harcamalar aylarda kalır.
+Budget für „{x1}“ entfernen? Ausgaben bleiben erhalten.
+¿Quitar el presupuesto de “{x1}”? Lo gastado se queda.
+删除“{x1}”的预算？已记支出保留。
+Убрать бюджет «{x1}»? Расходы останутся.
+
+{n} at a glance
+{n} in één oogopslag
+Bir bakışta {n}
+{n} auf einen Blick
+{n} de un vistazo
+{n} 年一览
+{n} год коротко
+
+Savings rate
+Spaarquote
+Birikim oranı
+Sparquote
+Tasa de ahorro
+储蓄率
+Норма сбережений
+
+Biggest spending this year
+Grootste uitgaven dit jaar
+Bu yılın en büyük harcaması
+Größte Ausgaben dieses Jahr
+Mayor gasto del año
+今年最大支出
+Самые большие траты года
+
+Left over
+Over
+Kalan
+Übrig
+Sobrante
+结余
+Остаток
+
+Avg. spent / month
+Gem. uitgaven / maand
+Ort. aylık harcama
+Ø Ausgaben / Monat
+Gasto medio al mes
+月均支出
+В среднем в месяц
+
+You can spend per day
+Per dag te besteden
+Günlük harcayabileceğin
+Pro Tag verfügbar
+Puedes gastar al día
+每日可花
+Можно в день
+
+No spending yet.
+Nog geen uitgaven.
+Henüz harcama yok.
+Noch keine Ausgaben.
+Aún sin gastos.
+暂无支出。
+Расходов пока нет.
+
+Set limits on the left to see how you're doing.
+Stel links limieten in om te zien hoe je ervoor staat.
+Durumunu görmek için soldan sınır koy.
+Setz links Limits, um den Stand zu sehen.
+Pon límites a la izquierda para ver cómo vas.
+在左侧设限额查看进度。
+Задай слева лимиты, чтобы видеть прогресс.
+
+day {n} of every month
+dag {n} van elke maand
+her ayın {n}. günü
+am {n}. jedes Monats
+día {n} de cada mes
+每月 {n} 日
+{n}-го числа каждого месяца
+
+Stop repeating
+Niet meer herhalen
+Tekrarı durdur
+Wiederholung beenden
+Dejar de repetir
+停止重复
+Не повторять
+
+Stop repeating “{x1}”? Months already logged stay.
+“{x1}” niet meer herhalen? Genoteerde maanden blijven.
+“{x1}” tekrarı durdurulsun mu? Girilen aylar kalır.
+Wiederholung von „{x1}“ beenden? Erfasste Monate bleiben.
+¿Dejar de repetir “{x1}”? Lo registrado se queda.
+停止重复“{x1}”？已记月份保留。
+Не повторять «{x1}»? Записанные месяцы останутся.
+
+Logged income
+Inkomsten genoteerd
+Gelir kaydedildi
+Einnahme erfasst
+Ingreso registrado
+记录了收入
+Записан доход
+
+Logged an expense
+Uitgave genoteerd
+Gider kaydedildi
+Ausgabe erfasst
+Gasto registrado
+记录了支出
+Записан расход
+
+That file isn't a Budget backup
+Dat is geen Budget-back-up
+Bu bir bütçe yedeği değil
+Kein Budget-Backup
+No es una copia de Presupuesto
+这不是预算备份
+Это не копия бюджета
+
+Your budget is in {x1} and this trip is in {x2}.
+Je budget is in {x1} en deze reis in {x2}.
+Bütçen {x1}, bu gezi {x2} cinsinden.
+Dein Budget ist in {x1}, die Reise in {x2}.
+Tu presupuesto está en {x1} y el viaje en {x2}.
+预算使用 {x1}，而该行程是 {x2}。
+Бюджет в {x1}, а поездка в {x2}.
+
+Your budget is in {x1} and this is in {x2}. Convert it first.
+Je budget is in {x1} en dit is in {x2}. Reken het eerst om.
+Bütçen {x1}, bu {x2}. Önce çevir.
+Budget in {x1}, das hier in {x2}. Erst umrechnen.
+Presupuesto en {x1} y esto en {x2}. Conviértelo primero.
+预算是 {x1}，这笔是 {x2}，请先换算。
+Бюджет в {x1}, а это в {x2}. Сначала переведи.
+
+New trip budget: {x}
+Nieuw reisbudget: {x}
+Yeni gezi bütçesi: {x}
+Neues Reisebudget: {x}
+Nuevo presupuesto de viaje: {x}
+新的旅行预算：{x}
+Новый бюджет поездки: {x}
+
+Updated: {x}
+Bijgewerkt: {x}
+Güncellendi: {x}
+Aktualisiert: {x}
+Actualizado: {x}
+已更新：{x}
+Обновлено: {x}
+
+# margin
+Calculator
+Calculator
+Hesaplayıcı
+Rechner
+Calculadora
+计算器
+Калькулятор
+
+Fill in the boxes and the margins update as you type. Everything stays in this browser.
+Vul de vakjes in; de marges rekenen mee terwijl je typt. Alles blijft in deze browser.
+Kutuları doldur, marjlar yazdıkça güncellenir. Her şey bu tarayıcıda kalır.
+Füll die Felder aus, die Margen rechnen mit. Alles bleibt im Browser.
+Rellena las casillas y los márgenes se actualizan. Todo queda en el navegador.
+填写各框，利润随输入实时更新。数据保存在本浏览器。
+Заполни поля — маржа считается на ходу. Всё остаётся в браузере.
+
+Base rate (€ per unit)
+Basistarief (€ per eenheid)
+Birim fiyat (€)
+Basiswert (€ je Einheit)
+Tarifa base (€ por unidad)
+基准单价（€/单位）
+Ставка (€ за единицу)
+
+What one unit is worth in euros.
+Wat één eenheid waard is in euro's.
+Bir birimin euro değeri.
+Wert einer Einheit in Euro.
+Lo que vale una unidad en euros.
+一个单位值多少欧元。
+Сколько евро стоит одна единица.
+
+Units
+Eenheden
+Birim
+Einheiten
+Unidades
+单位数
+Единицы
+
+: how many units one item of this category has. It is 1 unless you change it.
+: hoeveel eenheden één item van deze categorie heeft. Standaard 1.
+: bu kategoride bir ürünün kaç birim olduğu. Varsayılan 1.
+: wie viele Einheiten ein Stück dieser Kategorie hat. Standard 1.
+: cuántas unidades tiene un artículo de la categoría. Por defecto 1.
+：该类别每件包含几个单位，默认 1。
+: сколько единиц в одной позиции категории. По умолчанию 1.
+
+Multiplier %
+Vermenigvuldiger %
+Çarpan %
+Faktor %
+Multiplicador %
+倍率 %
+Множитель %
+
+: 100 counts it once, 150 counts it one and a half times. It is 100 unless you change it.
+: 100 telt één keer, 150 anderhalf keer. Standaard 100.
+: 100 bir kez, 150 bir buçuk kez sayar. Varsayılan 100.
+: 100 zählt einfach, 150 anderthalbfach. Standard 100.
+: 100 cuenta una vez, 150 una y media. Por defecto 100.
+：100 计一倍，150 计一倍半，默认 100。
+: 100 — один раз, 150 — полтора. По умолчанию 100.
+
+: how many of that category in that period.
+: hoeveel van die categorie in die periode.
+: o dönemde o kategoriden kaç tane.
+: wie viele davon in dem Zeitraum.
+: cuántos de esa categoría en el periodo.
+：该期间该类别的数量。
+: сколько этой категории за период.
+
+is added, then
+wordt opgeteld, daarna gaan
+eklenir, sonra
+kommt hinzu, dann werden
+se suma, luego se restan
+先加上，然后减去
+прибавляется, затем вычитаются
+
+Deduction %
+Inhouding %
+Kesinti %
+Abzug %
+Deducción %
+扣除 %
+Вычет %
+
+and then
+en dan
+ve ardından
+und dann
+y después
+再减
+и затем
+
+Deduction (€)
+Inhouding (€)
+Kesinti (€)
+Abzug (€)
+Deducción (€)
+扣除 (€)
+Вычет (€)
+
+are taken off, per period.
+eraf, per periode.
+dönem başına düşülür.
+je Zeitraum abgezogen.
+en cada periodo.
+（按期间）。
+по каждому периоду.
+
++ Period
++ Periode
++ Dönem
++ Zeitraum
++ Periodo
++ 期间
++ Период
+
+Average margin per period
+Gemiddelde marge per periode
+Dönem başına ortalama marj
+Ø Marge je Zeitraum
+Margen medio por periodo
+每期平均利润
+Средняя маржа за период
+
+Copy overview
+Overzicht kopiëren
+Özeti kopyala
+Übersicht kopieren
+Copiar resumen
+复制概览
+Копировать сводку
+
+Sum of the periods
+Som van de periodes
+Dönemler toplamı
+Summe der Zeiträume
+Suma de los periodos
+各期合计
+Сумма периодов
+
+Deduction from total (€)
+Inhouding op totaal (€)
+Toplamdan kesinti (€)
+Abzug von der Summe (€)
+Deducción del total (€)
+总额扣除 (€)
+Вычет из итога (€)
+
+Deduction from total
+Inhouding op totaal
+Toplamdan kesinti
+Abzug von der Summe
+Deducción del total
+总额扣除
+Вычет из итога
+
+Total margin
+Totale marge
+Toplam marj
+Gesamtmarge
+Margen total
+总利润
+Общая маржа
+
+Category / period
+Categorie / periode
+Kategori / dönem
+Kategorie / Zeitraum
+Categoría / periodo
+类别/期间
+Категория / период
+
+Period name or date
+Naam of datum van periode
+Dönem adı veya tarihi
+Name oder Datum des Zeitraums
+Nombre o fecha del periodo
+期间名称或日期
+Название или дата периода
+
+Category name
+Naam van categorie
+Kategori adı
+Kategoriename
+Nombre de categoría
+类别名称
+Название категории
+
+Quantity, {x1}, {x2}
+Aantal, {x1}, {x2}
+Adet, {x1}, {x2}
+Menge, {x1}, {x2}
+Cantidad, {x1}, {x2}
+数量，{x1}，{x2}
+Количество, {x1}, {x2}
+
+Extra (€)
+Extra (€)
+Ek (€)
+Extra (€)
+Extra (€)
+附加 (€)
+Надбавка (€)
+
+Extra amount in euros, {x}
+Extra bedrag in euro, {x}
+Ek tutar (euro), {x}
+Zusatzbetrag in Euro, {x}
+Importe extra en euros, {x}
+附加金额（欧元），{x}
+Надбавка в евро, {x}
+
+Deduction %, {x}
+Inhouding %, {x}
+Kesinti %, {x}
+Abzug %, {x}
+Deducción %, {x}
+扣除 %，{x}
+Вычет %, {x}
+
+Deduction in euros, {x}
+Inhouding in euro, {x}
+Kesinti (euro), {x}
+Abzug in Euro, {x}
+Deducción en euros, {x}
+扣除（欧元），{x}
+Вычет в евро, {x}
+
+Before deductions
+Voor inhoudingen
+Kesintilerden önce
+Vor Abzügen
+Antes de deducciones
+扣除前
+До вычетов
+
+Before deductions (€)
+Voor inhoudingen (€)
+Kesintilerden önce (€)
+Vor Abzügen (€)
+Antes de deducciones (€)
+扣除前 (€)
+До вычетов (€)
+
+Deducted
+Ingehouden
+Kesilen
+Abgezogen
+Deducido
+已扣除
+Вычтено
+
+Average per period
+Gemiddelde per periode
+Dönem ortalaması
+Ø je Zeitraum
+Media por periodo
+每期平均
+В среднем за период
+
+Margin overview
+Marge-overzicht
+Marj özeti
+Margenübersicht
+Resumen de márgenes
+利润概览
+Сводка по марже
+
+Overview copied
+Overzicht gekopieerd
+Özet kopyalandı
+Übersicht kopiert
+Resumen copiado
+概览已复制
+Сводка скопирована
+
+Couldn't copy here. Try Download CSV.
+Kopiëren lukt niet. Probeer CSV downloaden.
+Kopyalanamadı. CSV indirmeyi dene.
+Kopieren ging nicht. Lade die CSV.
+No se pudo copiar. Descarga el CSV.
+无法复制，请下载 CSV。
+Не скопировалось. Скачай CSV.
+
+Remove period
+Periode verwijderen
+Dönemi kaldır
+Zeitraum entfernen
+Quitar periodo
+删除期间
+Убрать период
+
+Remove category
+Categorie verwijderen
+Kategoriyi kaldır
+Kategorie entfernen
+Quitar categoría
+删除类别
+Убрать категорию
+
+Remove “{x1}” and its numbers?
+“{x1}” en de cijfers verwijderen?
+“{x1}” ve sayıları silinsin mi?
+„{x1}“ samt Zahlen entfernen?
+¿Quitar “{x1}” y sus cifras?
+删除“{x1}”及其数据？
+Удалить «{x1}» и его числа?
+
+Clear everything and start over?
+Alles wissen en opnieuw beginnen?
+Her şey silinip baştan başlansın mı?
+Alles löschen und neu beginnen?
+¿Borrar todo y empezar de nuevo?
+清空全部并重新开始？
+Всё стереть и начать заново?
+
+
+
+# "Saved" as an amount of money (the zero-width space keeps it apart from "Saved" = stored)
+Saved​
+Gespaard
+Biriken
+Gespart
+Ahorrado
+结余
+Отложено
