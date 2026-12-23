@@ -43,6 +43,7 @@
 
   /* ---- all tools in one grid, with a filter bar and search ---- */
   function mark(text, q) {
+    if (q) text = TV.t(text);
     const safe = esc(text);
     if (!q) return safe;
     const i = text.toLowerCase().indexOf(q);
@@ -95,16 +96,18 @@
     if (id.startsWith("col:")) { const c = TV.getCollections().find((x) => x.id === id.slice(4)); return c ? c.sites.map(TV.find).filter(Boolean) : []; }
     return [...favs, ...inOrder.filter((s) => !favs.includes(s))]; // favourites come first
   }
+  // what the search looks in: the English words and, in another language, the translated ones
+  const hay = (s) => `${s.name} ${s.desc} ${s.cat} ${TV.t(s.desc)} ${TV.t(s.cat)} ${TAGS[s.id] || ""}`.toLowerCase();
   function render(q) {
     q = (q || "").trim().toLowerCase();
     const cols = TV.getCollections(), favs = TV.getFavs();
     const chips = [["all", "All"], ...(favs.length ? [["favs", "★ Favourites"]] : []), ...cols.map((c) => ["col:" + c.id, `${c.emoji} ${c.name}`]), ...TV.categories.map((c) => ["cat:" + c, c])];
     if (!chips.some(([id]) => id === pick)) choose("all");
     const row = $("chips"), x = row.scrollLeft, had = document.activeElement && document.activeElement.closest("#chips [data-pick]"), hadId = had && had.dataset.pick;
-    row.innerHTML = chips.map(([id, name]) => `<button type="button" class="hub-chip" data-pick="${esc(id)}" aria-pressed="${!q && id === pick}">${esc(name)}</button>`).join("") + '<button type="button" class="hub-chip hub-chip--new" id="newCol" title="Make a collection of your own">＋ Collection</button>';
+    row.innerHTML = chips.map(([id, name]) => `<button type="button" class="hub-chip" data-pick="${esc(id)}" aria-pressed="${!q && id === pick}"${id.startsWith("col:") ? ' translate="no"' : ""}>${esc(name)}</button>`).join("") + '<button type="button" class="hub-chip hub-chip--new" id="newCol" title="Make a collection of your own">＋ Collection</button>';
     row.scrollLeft = x;
     if (hadId) { const again = [...row.children].find((b) => b.dataset.pick === hadId); if (again) again.focus({ preventScroll: true }); }
-    const list = q ? inOrder.filter((s) => `${s.name} ${s.desc} ${s.cat} ${TAGS[s.id] || ""}`.toLowerCase().includes(q)) : listFor(pick);
+    const list = q ? inOrder.filter((s) => hay(s).includes(q)) : listFor(pick);
     $("grid").innerHTML = list.map((s) => card(s, q)).join("");
     const col = !q && pick.startsWith("col:") && cols.find((c) => c.id === pick.slice(4));
     $("colBar").hidden = !col;
@@ -144,7 +147,7 @@
     const s = TV.find(menuSite);
     const cols = TV.getCollections();
     menu.innerHTML = `<p class="hub-menu__title">Add ${esc(s.name)} to…</p>` +
-      cols.map((c) => `<label class="tv-check hub-menu__item"><input type="checkbox" data-cid="${c.id}" ${c.sites.includes(menuSite) ? "checked" : ""}> ${esc(c.emoji)} ${esc(c.name)}</label>`).join("") +
+      cols.map((c) => `<label class="tv-check hub-menu__item"><input type="checkbox" data-cid="${c.id}" ${c.sites.includes(menuSite) ? "checked" : ""}> <span translate="no">${esc(c.emoji)} ${esc(c.name)}</span></label>`).join("") +
       `<button type="button" class="tv-btn tv-btn--sm hub-menu__new" data-menunew>＋ New collection</button>`;
     menu.hidden = false;
     const r = btn.getBoundingClientRect();
@@ -209,7 +212,7 @@
   const q = $("q");
   q.addEventListener("input", () => render(q.value));
   // type anything: "2 eggs" goes to TropGym, "€12 lunch" to TropBudget… (assets/connect.js)
-  const known = (v) => { v = v.trim().toLowerCase(); return sites.some((s) => `${s.name} ${s.desc} ${s.cat} ${TAGS[s.id] || ""}`.toLowerCase().includes(v)); };
+  const known = (v) => { v = v.trim().toLowerCase(); return sites.some((s) => hay(s).includes(v)); };
   const quick = window.TropConnect.attach(q, $("do"), { matches: known, after: () => { renderToday(); renderFeed(); showUsed(); } });
   $("askClaude").href = window.TropConnect.chat;
   $("pasteAns").addEventListener("click", async () => {
@@ -240,7 +243,7 @@
     $("feed").innerHTML = items.map((a) => {
       const s = TV.find(a.site);
       return `<li class="tv-item" style="--c:${s.color}"><span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span>
-        <div class="tv-item__main"><div class="tv-item__title" style="font-weight:600">${esc(a.action === "Visited" ? "Opened " + s.name : a.action)}${a.detail ? ` <span class="tv-muted">· ${esc(a.detail)}</span>` : ""}</div><div class="tv-item__meta">${esc(s.name)} · ${ago(a.t)}</div></div>
+        <div class="tv-item__main"><div class="tv-item__title" style="font-weight:600">${esc(a.action === "Visited" ? "Opened " + s.name : a.action)}${a.detail ? ` <span class="tv-muted" translate="no">· ${esc(a.detail)}</span>` : ""}</div><div class="tv-item__meta">${esc(s.name)} · ${ago(a.t)}</div></div>
         <a class="tv-btn tv-btn--sm tv-btn--ghost" href="${TV.url(s.id)}">Open</a></li>`;
     }).join("");
     $("feedEmpty").hidden = items.length > 0;
@@ -256,6 +259,7 @@
     const eod = new Date(now); eod.setHours(23, 59, 59, 999);
     const tiles = [];
     const tile = (id, big, small, extra) => { const s = TV.find(id), name = { tropdaily: "Daily", tropsudoku: "Sudoku", tropbudget: "Budget", tropsave: "Savings goal" }[id] || (s && s.name); if (s) tiles.push(`<a class="hub-tile" href="${TV.url(id)}${extra || ""}" style="--c:${s.color}"><span class="hub-tile__name"><span class="hub-tile__dot">${TV.glyph(s)}</span>${esc(name)}</span><b>${big}</b><small>${small}</small></a>`); };
+    const mine = (html) => `<span translate="no">${html}</span>`; // your own words stay as written
     const esc2 = (t) => String(t).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
     // flashcards due
     const cards = J("tropcards.v1");
@@ -282,7 +286,7 @@
     if (shop && shop.lists) {
       const l = shop.lists.find((x) => x.id === shop.cur) || shop.lists[0];
       const open = l ? l.items.filter((i) => !i.done) : [];
-      if (open.length) tile("tropshop", `${open.length} to buy`, esc2(open.slice(0, 3).map((i) => i.name).join(", ") + (open.length > 3 ? "…" : "")));
+      if (open.length) tile("tropshop", `${open.length} to buy`, mine(esc2(open.slice(0, 3).map((i) => i.name).join(", ") + (open.length > 3 ? "…" : ""))));
     }
     // budget this month
     const bud = J("tropbudget.v1");
@@ -296,7 +300,7 @@
     const sv = J("tropsave.v1");
     if (sv && sv.goals && sv.goals.length) {
       const g = sv.goals.map((x) => ({ x, s: (x.log || []).reduce((a, l) => a + l.amount, 0) })).filter((o) => o.s < o.x.target)[0];
-      if (g) tile("tropsave", `${Math.round((g.s / g.x.target) * 100)}%`, `${esc2(g.x.emoji || "")} ${esc2(g.x.name)}`);
+      if (g) tile("tropsave", `${Math.round((g.s / g.x.target) * 100)}%`, mine(`${esc2(g.x.emoji || "")} ${esc2(g.x.name)}`));
     }
     // daily challenges: three finished games a day keep the streak
     const dy = (J("tropdaily.v1") || {}).days || {}, dn = (k) => Object.values(dy[k] || {}).filter((e) => e && typeof e.s === "number" && !e.late).length;
@@ -313,7 +317,7 @@
       const open = notes.notes.reduce((a, n) => a + (String(n.text).match(/^\s*[-*] \[ \]\s*\S/gm) || []).length, 0);
       const last = notes.notes.slice().sort((a, b) => b.updated - a.updated)[0];
       const title = (String(last.text).split("\n").find((l) => l.trim()) || "Untitled").replace(/^#+\s*/, "").slice(0, 40);
-      tile("tropnotes", open ? `${open} open to-dos` : esc2(title), open ? "in your notes" : "last edited note", `#note=${last.id}`);
+      tile("tropnotes", open ? `${open} open to-dos` : mine(esc2(title)), open ? "in your notes" : "last edited note", `#note=${last.id}`);
     }
     $("todayWrap").hidden = !tiles.length;
     $("today").innerHTML = tiles.join("");

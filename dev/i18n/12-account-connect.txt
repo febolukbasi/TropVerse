@@ -1,0 +1,1443 @@
+min ago
+min geleden
+dk önce
+Min. her
+min atrás
+分钟前
+мин назад
+
+Too big to sync: {x}.
+Te groot om te synchroniseren: {x}.
+Eşitlemek için çok büyük: {x}.
+Zu groß zum Synchronisieren: {x}.
+Demasiado grande para sincronizar: {x}.
+过大无法同步：{x}。
+Слишком большой объём для синхронизации: {x}.
+
+Syncing…
+Synchroniseren…
+Eşitleniyor…
+Synchronisiere…
+Sincronizando…
+同步中…
+Синхронизация…
+
+Everything is synced. Last time: {x}.
+Alles is gesynchroniseerd. Laatst: {x}.
+Her şey eşitlendi. Son: {x}.
+Alles synchronisiert. Zuletzt: {x}.
+Todo sincronizado. Última vez: {x}.
+已全部同步。上次：{x}。
+Всё синхронизировано. Последний раз: {x}.
+
+Not synced yet.
+Nog niet gesynchroniseerd.
+Henüz eşitlenmedi.
+Noch nicht synchronisiert.
+Aún sin sincronizar.
+尚未同步。
+Ещё не синхронизировано.
+
+Create your account
+Maak je account
+Hesabını oluştur
+Erstelle dein Konto
+Crea tu cuenta
+创建你的账户
+Создай аккаунт
+
+Sign in to TropVerse
+Inloggen bij TropVerse
+TropVerse'e giriş yap
+Bei TropVerse anmelden
+Inicia sesión en TropVerse
+登录 TropVerse
+Вход в TropVerse
+
+One account for every tool. Your lists, notes, trips and progress are the same on your phone and laptop.
+Eén account voor elke tool. Je lijsten, notities, reizen en voortgang zijn op je telefoon en laptop hetzelfde.
+Tüm araçlar için tek hesap. Listelerin, notların, gezilerin ve ilerlemen telefonda ve bilgisayarda aynı.
+Ein Konto für alle Tools. Listen, Notizen, Reisen und Fortschritt sind auf Handy und Laptop gleich.
+Una cuenta para todo. Tus listas, notas, viajes y progreso, iguales en el móvil y el portátil.
+一个账户通用所有工具。清单、笔记、行程和进度在手机和电脑上保持一致。
+Один аккаунт для всех инструментов. Списки, заметки, поездки и прогресс одинаковы на телефоне и ноутбуке.
+
+Create account
+Account maken
+Hesap oluştur
+Konto erstellen
+Crear cuenta
+创建账户
+Создать аккаунт
+
+Your name
+Je naam
+Adın
+Dein Name
+Tu nombre
+你的名字
+Твоё имя
+
+Optional
+Optioneel
+İsteğe bağlı
+Optional
+Opcional
+选填
+Необязательно
+
+Email
+E-mail
+E-posta
+E-Mail
+Correo
+邮箱
+Эл. почта
+
+Password
+Wachtwoord
+Parola
+Passwort
+Contraseña
+密码
+Пароль
+
+At least 6 characters
+Minstens 6 tekens
+En az 6 karakter
+Mindestens 6 Zeichen
+Al menos 6 caracteres
+至少 6 个字符
+Не менее 6 символов
+
+Forgot your password?
+Wachtwoord vergeten?
+Parolanı mı unuttun?
+Passwort vergessen?
+¿Olvidaste tu contraseña?
+忘记密码？
+Забыл пароль?
+
+Not synced: TropPass, TropQR, TropDev, TropText, drawings and closet photos. They stay on each device.
+Niet gesynchroniseerd: TropPass, TropQR, TropDev, TropText, tekeningen en kastfoto's. Die blijven op elk apparaat.
+Eşitlenmeyenler: TropPass, TropQR, TropDev, TropText, çizimler ve dolap fotoğrafları. Her cihazda ayrı kalır.
+Nicht synchronisiert: TropPass, TropQR, TropDev, TropText, Zeichnungen und Schrankfotos. Sie bleiben auf dem jeweiligen Gerät.
+No se sincroniza: TropPass, TropQR, TropDev, TropText, dibujos y fotos del armario. Se quedan en cada dispositivo.
+不同步：TropPass、TropQR、TropDev、TropText、画作和衣橱照片，它们只保存在各自设备上。
+Не синхронизируются: TropPass, TropQR, TropDev, TropText, рисунки и фото гардероба. Они остаются на устройстве.
+
+Not synced: TropPass, TropQR, TropDev, TropText, drawings and closet photos.
+Niet gesynchroniseerd: TropPass, TropQR, TropDev, TropText, tekeningen en kastfoto's.
+Eşitlenmeyenler: TropPass, TropQR, TropDev, TropText, çizimler ve dolap fotoğrafları.
+Nicht synchronisiert: TropPass, TropQR, TropDev, TropText, Zeichnungen und Schrankfotos.
+No se sincroniza: TropPass, TropQR, TropDev, TropText, dibujos y fotos del armario.
+不同步：TropPass、TropQR、TropDev、TropText、画作和衣橱照片。
+Не синхронизируются: TropPass, TropQR, TropDev, TropText, рисунки и фото гардероба.
+
+Name
+Naam
+Ad
+Name
+Nombre
+名称
+Имя
+
+What should we call you?
+Hoe mogen we je noemen?
+Sana nasıl hitap edelim?
+Wie sollen wir dich nennen?
+¿Cómo te llamamos?
+怎么称呼你？
+Как тебя называть?
+
+Picture
+Afbeelding
+Resim
+Bild
+Imagen
+头像
+Картинка
+
+Upload a photo
+Foto uploaden
+Fotoğraf yükle
+Foto hochladen
+Subir foto
+上传照片
+Загрузить фото
+
+Use my initial
+Mijn beginletter gebruiken
+Baş harfimi kullan
+Initiale verwenden
+Usar mi inicial
+使用首字母
+Использовать букву
+
+Or pick an emoji
+Of kies een emoji
+Ya da emoji seç
+Oder wähle ein Emoji
+O elige un emoji
+或选一个表情
+Или выбери эмодзи
+
+Use {x}
+{x} gebruiken
+{x} kullan
+{x} verwenden
+Usar {x}
+使用 {x}
+Выбрать {x}
+
+Colour
+Kleur
+Renk
+Farbe
+Color
+颜色
+Цвет
+
+Orange
+Oranje
+Turuncu
+Orange
+Naranja
+橙色
+Оранжевый
+
+Pink
+Roze
+Pembe
+Pink
+Rosa
+粉色
+Розовый
+
+Purple
+Paars
+Mor
+Lila
+Morado
+紫色
+Фиолетовый
+
+Indigo
+Indigo
+Çivit
+Indigo
+Índigo
+靛蓝
+Индиго
+
+Blue
+Blauw
+Mavi
+Blau
+Azul
+蓝色
+Синий
+
+Sky
+Hemelsblauw
+Gök mavisi
+Himmelblau
+Celeste
+天蓝
+Голубой
+
+Teal
+Blauwgroen
+Deniz yeşili
+Petrol
+Turquesa
+青色
+Бирюзовый
+
+Green
+Groen
+Yeşil
+Grün
+Verde
+绿色
+Зелёный
+
+Yellow
+Geel
+Sarı
+Gelb
+Amarillo
+黄色
+Жёлтый
+
+Grey
+Grijs
+Gri
+Grau
+Gris
+灰色
+Серый
+
+Colours, logo animations and frames for your picture. You unlock more as you level up.
+Kleuren, logo-animaties en lijsten voor je foto. Je speelt er meer vrij als je levelt.
+Renkler, logo animasyonları ve resmin için çerçeveler. Seviye atladıkça daha fazlası açılır.
+Farben, Logo-Animationen und Rahmen für dein Bild. Mit jedem Level schaltest du mehr frei.
+Colores, animaciones del logo y marcos para tu foto. Desbloqueas más al subir de nivel.
+颜色、徽标动画和头像框。等级越高解锁越多。
+Цвета, анимации логотипа и рамки. С уровнем открывается больше.
+
+Choose a theme
+Thema kiezen
+Tema seç
+Theme wählen
+Elegir tema
+选择主题
+Выбрать тему
+
+Sync
+Synchronisatie
+Eşitleme
+Synchronisation
+Sincronización
+同步
+Синхронизация
+
+Sync now
+Nu synchroniseren
+Şimdi eşitle
+Jetzt synchronisieren
+Sincronizar ahora
+立即同步
+Синхронизировать
+
+Back up my data
+Back-up van mijn gegevens
+Verilerimi yedekle
+Meine Daten sichern
+Copiar mis datos
+备份我的数据
+Копия моих данных
+
+Account
+Account
+Hesap
+Konto
+Cuenta
+账户
+Аккаунт
+
+Change password
+Wachtwoord wijzigen
+Parolayı değiştir
+Passwort ändern
+Cambiar contraseña
+修改密码
+Сменить пароль
+
+Current password
+Huidig wachtwoord
+Mevcut parola
+Aktuelles Passwort
+Contraseña actual
+当前密码
+Текущий пароль
+
+New password
+Nieuw wachtwoord
+Yeni parola
+Neues Passwort
+Nueva contraseña
+新密码
+Новый пароль
+
+Your other devices will ask you to sign in again.
+Op je andere apparaten moet je opnieuw inloggen.
+Diğer cihazların yeniden giriş isteyecek.
+Auf anderen Geräten musst du dich neu anmelden.
+Tus otros dispositivos pedirán iniciar sesión de nuevo.
+其他设备需要重新登录。
+На других устройствах нужно будет войти снова.
+
+Change email
+E-mail wijzigen
+E-postayı değiştir
+E-Mail ändern
+Cambiar correo
+修改邮箱
+Сменить почту
+
+New email
+Nieuw e-mailadres
+Yeni e-posta
+Neue E-Mail
+Nuevo correo
+新邮箱
+Новая почта
+
+Send the link
+Link versturen
+Bağlantıyı gönder
+Link senden
+Enviar enlace
+发送链接
+Отправить ссылку
+
+Delete account
+Account verwijderen
+Hesabı sil
+Konto löschen
+Eliminar cuenta
+删除账户
+Удалить аккаунт
+
+This removes everything your account has online: synced data from every tool, your trips (also shared ones you own), friends and meet-ups. What's saved on this device stays. It can't be undone.
+Dit verwijdert alles van je account online: gesynchroniseerde gegevens, je reizen (ook gedeelde van jou), vrienden en meet-ups. Wat op dit apparaat staat, blijft. Dit kan niet ongedaan worden gemaakt.
+Hesabının internetteki her şeyi silinir: eşitlenen veriler, gezilerin (paylaştıkların da), arkadaşlar ve buluşmalar. Bu cihazdakiler kalır. Geri alınamaz.
+Alles Online-Gespeicherte wird gelöscht: synchronisierte Daten, deine Reisen (auch geteilte), Freunde und Treffen. Was auf diesem Gerät liegt, bleibt. Nicht rückgängig zu machen.
+Se borra todo lo que tu cuenta tiene en línea: datos sincronizados, tus viajes (también los compartidos), amigos y quedadas. Lo guardado en este dispositivo se queda. No se puede deshacer.
+这将删除账户在线上的全部内容：各工具的同步数据、行程（包括你分享的）、好友和聚会。本设备上的内容保留。此操作无法撤销。
+Удалится всё, что аккаунт хранит онлайн: данные инструментов, поездки (и общие твои), друзья и встречи. То, что на этом устройстве, останется. Отменить нельзя.
+
+Delete my account
+Mijn account verwijderen
+Hesabımı sil
+Mein Konto löschen
+Eliminar mi cuenta
+删除我的账户
+Удалить мой аккаунт
+
+Sign out
+Uitloggen
+Çıkış yap
+Abmelden
+Cerrar sesión
+退出登录
+Выйти
+
+Show
+Tonen
+Göster
+Anzeigen
+Mostrar
+显示
+Показать
+
+Hide
+Verbergen
+Gizle
+Verbergen
+Ocultar
+隐藏
+Скрыть
+
+Show password
+Wachtwoord tonen
+Parolayı göster
+Passwort anzeigen
+Mostrar contraseña
+显示密码
+Показать пароль
+
+Hide password
+Wachtwoord verbergen
+Parolayı gizle
+Passwort verbergen
+Ocultar contraseña
+隐藏密码
+Скрыть пароль
+
+Place your photo
+Plaats je foto
+Fotoğrafını yerleştir
+Foto ausrichten
+Coloca tu foto
+调整照片位置
+Размести фото
+
+Drag it into place and zoom with the slider.
+Sleep hem op zijn plek en zoom met de schuif.
+Sürükleyip yerleştir, kaydırıcıyla yakınlaştır.
+Zieh es zurecht und zoome mit dem Regler.
+Arrástrala y haz zoom con el control.
+拖动到合适位置，用滑块缩放。
+Перетащи и увеличь ползунком.
+
+Use this photo
+Deze foto gebruiken
+Bu fotoğrafı kullan
+Dieses Foto verwenden
+Usar esta foto
+使用此照片
+Использовать фото
+
+Cancel
+Annuleren
+İptal
+Abbrechen
+Cancelar
+取消
+Отмена
+
+Zoom
+Zoom
+Yakınlaştır
+Zoom
+Zoom
+缩放
+Масштаб
+
+Your photo
+Je foto
+Fotoğrafın
+Dein Foto
+Tu foto
+你的照片
+Твоё фото
+
+That file isn't a picture this browser can open.
+Deze browser kan dat bestand niet als afbeelding openen.
+Bu tarayıcı o dosyayı resim olarak açamıyor.
+Diese Datei ist kein lesbares Bild.
+Ese archivo no es una imagen que se pueda abrir.
+浏览器无法打开这个图片文件。
+Браузер не может открыть это изображение.
+
+Type your email first, then press this again.
+Typ eerst je e-mail en druk dan opnieuw.
+Önce e-postanı yaz, sonra tekrar bas.
+Gib zuerst deine E-Mail ein und drücke dann erneut.
+Escribe tu correo y vuelve a pulsar.
+请先输入邮箱，再点一次。
+Сначала введи почту, затем нажми снова.
+
+If there's an account for that email, a link to pick a new password is on its way. Check your spam folder too.
+Als er een account is voor dat adres, is er een link voor een nieuw wachtwoord onderweg. Kijk ook bij spam.
+Bu e-postayla bir hesap varsa yeni parola bağlantısı yolda. Spam klasörüne de bak.
+Falls es ein Konto gibt, ist ein Link für ein neues Passwort unterwegs. Schau auch im Spam nach.
+Si hay una cuenta con ese correo, te llegará un enlace para cambiar la contraseña. Mira también el spam.
+如果该邮箱有账户，重置密码的链接已发出。也请查看垃圾邮件。
+Если такой аккаунт есть, ссылка для нового пароля уже отправлена. Проверь и спам.
+
+Your data stays on this device and in your account.
+Je gegevens blijven op dit apparaat en in je account.
+Verilerin bu cihazda ve hesabında kalır.
+Deine Daten bleiben auf diesem Gerät und in deinem Konto.
+Tus datos siguen en este dispositivo y en tu cuenta.
+数据保留在本设备和你的账户中。
+Данные останутся на устройстве и в аккаунте.
+
+Stay signed in
+Ingelogd blijven
+Oturumu açık tut
+Angemeldet bleiben
+Seguir conectado
+保持登录
+Остаться
+
+One moment…
+Een moment…
+Bir saniye…
+Moment…
+Un momento…
+请稍候…
+Секунду…
+
+Signed out
+Uitgelogd
+Çıkış yapıldı
+Abgemeldet
+Sesión cerrada
+已退出登录
+Выход выполнен
+
+Signed in
+Ingelogd
+Giriş yapıldı
+Angemeldet
+Sesión iniciada
+已登录
+Вход выполнен
+
+Welcome to TropVerse
+Welkom bij TropVerse
+TropVerse'e hoş geldin
+Willkommen bei TropVerse
+Te damos la bienvenida a TropVerse
+欢迎使用 TropVerse
+Добро пожаловать в TropVerse
+
+Welcome to TropVerse, {x}
+Welkom bij TropVerse, {x}
+TropVerse'e hoş geldin, {x}
+Willkommen bei TropVerse, {x}
+Te damos la bienvenida a TropVerse, {x}
+欢迎使用 TropVerse，{x}
+Добро пожаловать в TropVerse, {x}
+
+Password changed
+Wachtwoord gewijzigd
+Parola değiştirildi
+Passwort geändert
+Contraseña cambiada
+密码已修改
+Пароль изменён
+
+We sent a link to {x}. Press it, then sign in here with your new email. Until then nothing changes.
+We hebben een link naar {x} gestuurd. Klik erop en log hier in met je nieuwe e-mail. Tot dan verandert er niets.
+{x} adresine bir bağlantı gönderdik. Ona bas, sonra yeni e-postanla giriş yap. O zamana kadar bir şey değişmez.
+Wir haben einen Link an {x} geschickt. Klick ihn an und melde dich mit der neuen E-Mail an. Bis dahin ändert sich nichts.
+Enviamos un enlace a {x}. Púlsalo e inicia sesión con tu nuevo correo. Hasta entonces nada cambia.
+链接已发送至 {x}。点击后用新邮箱在此登录。在此之前不会有任何变化。
+Ссылка отправлена на {x}. Перейди по ней и войди с новой почтой. До этого ничего не изменится.
+
+Your account is deleted
+Je account is verwijderd
+Hesabın silindi
+Dein Konto wurde gelöscht
+Tu cuenta se ha eliminado
+账户已删除
+Аккаунт удалён
+
+# connect (add box)
+Groceries
+Boodschappen
+Market
+Lebensmittel
+Supermercado
+食品杂货
+Продукты
+
+Transport
+Vervoer
+Ulaşım
+Verkehr
+Transporte
+交通
+Транспорт
+
+Eating out
+Uit eten
+Dışarıda yemek
+Auswärts essen
+Comer fuera
+外出就餐
+Кафе и рестораны
+
+Going out & fun
+Uitgaan & plezier
+Eğlence
+Ausgehen & Spaß
+Ocio
+娱乐
+Развлечения
+
+Shopping
+Winkelen
+Alışveriş
+Shopping
+Compras
+购物
+Покупки
+
+Subscriptions
+Abonnementen
+Abonelikler
+Abos
+Suscripciones
+订阅
+Подписки
+
+Study
+Studie
+Eğitim
+Studium
+Estudios
+学习
+Учёба
+
+Gifts
+Cadeaus
+Hediyeler
+Geschenke
+Regalos
+礼物
+Подарки
+
+Other
+Overig
+Diğer
+Sonstiges
+Otros
+其他
+Другое
+
+Salary
+Salaris
+Maaş
+Gehalt
+Sueldo
+工资
+Зарплата
+
+Side income
+Bijverdienste
+Ek gelir
+Nebeneinkommen
+Ingresos extra
+副业收入
+Подработка
+
+Gift
+Cadeau
+Hediye
+Geschenk
+Regalo
+礼金
+Подарок
+
+Refund
+Terugbetaling
+İade
+Erstattung
+Reembolso
+退款
+Возврат
+
+Other income
+Overige inkomsten
+Diğer gelir
+Sonstige Einnahmen
+Otros ingresos
+其他收入
+Прочий доход
+
+Expense
+Uitgave
+Gider
+Ausgabe
+Gasto
+支出
+Расход
+
+New cards
+Nieuwe kaarten
+Yeni kartlar
+Neue Karten
+Tarjetas nuevas
+新卡片
+Новые карточки
+
+My trip
+Mijn reis
+Gezim
+Meine Reise
+Mi viaje
+我的行程
+Моя поездка
+
+Log food
+Eten loggen
+Yemek kaydet
+Essen eintragen
+Registrar comida
+记录饮食
+Записать еду
+
+Log water
+Water loggen
+Su kaydet
+Wasser eintragen
+Registrar agua
+记录饮水
+Записать воду
+
+Log weight
+Gewicht loggen
+Kilo kaydet
+Gewicht eintragen
+Registrar peso
+记录体重
+Записать вес
+
+Log sets
+Sets loggen
+Set kaydet
+Sätze eintragen
+Registrar series
+记录组数
+Записать подходы
+
+Add income
+Inkomsten toevoegen
+Gelir ekle
+Einnahme hinzufügen
+Añadir ingreso
+添加收入
+Добавить доход
+
+Add expense
+Uitgave toevoegen
+Gider ekle
+Ausgabe hinzufügen
+Añadir gasto
+添加支出
+Добавить расход
+
+Take from savings
+Van spaargeld halen
+Birikimden çek
+Vom Ersparten nehmen
+Sacar de ahorros
+从储蓄取出
+Снять из накоплений
+
+Add to savings
+Bij spaargeld zetten
+Birikime ekle
+Zum Ersparten legen
+Añadir a ahorros
+存入储蓄
+В накопления
+
+Split a cost
+Kosten delen
+Masrafı bölüş
+Kosten teilen
+Dividir un gasto
+分摊费用
+Разделить расход
+
+Add to price list
+Op prijslijst zetten
+Fiyat listesine ekle
+Zur Preisliste
+Añadir a la lista de precios
+加入价格清单
+В прайс-лист
+
+Save a note
+Notitie bewaren
+Not kaydet
+Notiz speichern
+Guardar nota
+保存笔记
+Сохранить заметку
+
+Save a recipe
+Recept bewaren
+Tarif kaydet
+Rezept speichern
+Guardar receta
+保存食谱
+Сохранить рецепт
+
+Add to packing list
+Op paklijst zetten
+Valiz listesine ekle
+Zur Packliste
+Añadir al equipaje
+加入行李清单
+В список вещей
+
+Make a packing list
+Paklijst maken
+Valiz listesi yap
+Packliste erstellen
+Crear lista de equipaje
+生成行李清单
+Составить список вещей
+
+Make a trip budget
+Reisbudget maken
+Gezi bütçesi yap
+Reisebudget erstellen
+Crear presupuesto de viaje
+制定旅行预算
+Бюджет поездки
+
+Add clocks
+Klokken toevoegen
+Saat ekle
+Uhren hinzufügen
+Añadir relojes
+添加时钟
+Добавить часы
+
+Make a QR code
+QR-code maken
+QR kodu yap
+QR-Code erstellen
+Crear código QR
+生成二维码
+Сделать QR-код
+
+QR code
+QR-code
+QR kodu
+QR-Code
+Código QR
+二维码
+QR-код
+
+Saving
+Sparen
+Birikim
+Sparen
+Ahorro
+储蓄
+Накопление
+
+Recipe
+Recept
+Tarif
+Rezept
+Receta
+食谱
+Рецепт
+
+{n} cards
+{n} kaart|{n} kaarten
+{n} kart
+{n} Karte|{n} Karten
+{n} tarjeta|{n} tarjetas
+{n} 张卡片
+{n} карточка|{n} карточки|{n} карточек
+
+{n} nights
+{n} nacht|{n} nachten
+{n} gece
+{n} Nacht|{n} Nächte
+{n} noche|{n} noches
+{n} 晚
+{n} ночь|{n} ночи|{n} ночей
+
+This browser's storage is full.
+De opslag van deze browser is vol.
+Bu tarayıcının depolaması dolu.
+Der Speicher dieses Browsers ist voll.
+El almacenamiento del navegador está lleno.
+浏览器存储空间已满。
+Хранилище браузера заполнено.
+
+Waiting: it's added when you open {x}.
+Wacht: wordt toegevoegd als je {x} opent.
+Beklemede: {x} açılınca eklenecek.
+Wartet: wird hinzugefügt, wenn du {x} öffnest.
+En espera: se añade al abrir {x}.
+等待中：打开 {x} 时添加。
+Ожидает: добавится при открытии {x}.
+
+That didn't work.
+Dat lukte niet.
+Olmadı.
+Das hat nicht geklappt.
+No ha funcionado.
+操作失败。
+Не получилось.
+
+Added to {x}
+Toegevoegd aan {x}
+{x} içine eklendi
+Zu {x} hinzugefügt
+Añadido a {x}
+已添加到 {x}
+Добавлено в {x}
+
+Not added to {x}
+Niet toegevoegd aan {x}
+{x} içine eklenemedi
+Nicht zu {x} hinzugefügt
+No se añadió a {x}
+未添加到 {x}
+Не добавлено в {x}
+
+Undo
+Ongedaan maken
+Geri al
+Rückgängig
+Deshacer
+撤销
+Отменить
+
+Ask Claude instead
+Liever aan Claude vragen
+Bunun yerine Claude'a sor
+Lieber Claude fragen
+Preguntar a Claude
+改问 Claude
+Спросить Claude
+
+Ask Claude
+Vraag Claude
+Claude'a sor
+Claude fragen
+Preguntar a Claude
+问 Claude
+Спросить Claude
+
+Done
+Klaar
+Tamam
+Fertig
+Listo
+完成
+Готово
+
+Undone
+Ongedaan gemaakt
+Geri alındı
+Rückgängig gemacht
+Deshecho
+已撤销
+Отменено
+
+Copied. Paste it in the chat.
+Gekopieerd. Plak het in de chat.
+Kopyalandı. Sohbete yapıştır.
+Kopiert. In den Chat einfügen.
+Copiado. Pégalo en el chat.
+已复制。请粘贴到聊天中。
+Скопировано. Вставь в чат.
+
+Works out where it goes. Copies your text and opens the chat.
+Zoekt uit waar het hoort. Kopieert je tekst en opent de chat.
+Nereye gideceğini bulur. Metni kopyalar ve sohbeti açar.
+Findet heraus, wohin es gehört. Kopiert den Text und öffnet den Chat.
+Averigua dónde va. Copia tu texto y abre el chat.
+帮你判断归属。复制文字并打开聊天。
+Определит, куда это. Копирует текст и открывает чат.
+
+Already added
+Al toegevoegd
+Zaten eklendi
+Schon hinzugefügt
+Ya añadido
+已添加过
+Уже добавлено
+
+You added this answer before, so nothing changed.
+Je had dit antwoord al toegevoegd, dus er is niets veranderd.
+Bu cevabı zaten eklemiştin, bir şey değişmedi.
+Diese Antwort hattest du schon hinzugefügt, nichts geändert.
+Ya habías añadido esta respuesta; no ha cambiado nada.
+这条回答已添加过，未做更改。
+Этот ответ уже добавлен, ничего не изменилось.
+
+Adding…
+Toevoegen…
+Ekleniyor…
+Wird hinzugefügt…
+Añadiendo…
+添加中…
+Добавляю…
+
+Can't undo: it was changed since
+Kan niet ongedaan maken: het is sindsdien gewijzigd
+Geri alınamıyor: sonradan değiştirildi
+Nicht rückgängig: wurde inzwischen geändert
+No se puede deshacer: se ha cambiado desde entonces
+无法撤销：之后已被修改
+Нельзя отменить: уже изменено
+
+# cloud errors
+There's already an account with this email. Sign in instead.
+Er is al een account met dit e-mailadres. Log in.
+Bu e-postayla bir hesap var. Giriş yap.
+Zu dieser E-Mail gibt es schon ein Konto. Melde dich an.
+Ya hay una cuenta con este correo. Inicia sesión.
+该邮箱已注册，请直接登录。
+Аккаунт с этой почтой уже есть. Войди.
+
+That email address doesn't look right.
+Dat e-mailadres klopt niet.
+Bu e-posta adresi doğru görünmüyor.
+Diese E-Mail-Adresse sieht falsch aus.
+Ese correo no parece correcto.
+邮箱地址格式不对。
+Похоже, в адресе ошибка.
+
+Type your email address.
+Typ je e-mailadres.
+E-posta adresini yaz.
+Gib deine E-Mail-Adresse ein.
+Escribe tu correo.
+请输入邮箱。
+Введи эл. почту.
+
+That email and password don't match.
+E-mail en wachtwoord kloppen niet.
+E-posta ve parola eşleşmiyor.
+E-Mail und Passwort passen nicht zusammen.
+El correo y la contraseña no coinciden.
+邮箱与密码不匹配。
+Неверная почта или пароль.
+
+Type your password.
+Typ je wachtwoord.
+Parolanı yaz.
+Gib dein Passwort ein.
+Escribe tu contraseña.
+请输入密码。
+Введи пароль.
+
+Use at least 6 characters.
+Gebruik minstens 6 tekens.
+En az 6 karakter kullan.
+Nimm mindestens 6 Zeichen.
+Usa al menos 6 caracteres.
+请使用至少 6 个字符。
+Нужно не менее 6 символов.
+
+Pick a stronger password.
+Kies een sterker wachtwoord.
+Daha güçlü bir parola seç.
+Wähle ein stärkeres Passwort.
+Elige una contraseña más segura.
+请换一个更强的密码。
+Выбери пароль посложнее.
+
+Too many tries. Wait a few minutes.
+Te veel pogingen. Wacht een paar minuten.
+Çok fazla deneme. Birkaç dakika bekle.
+Zu viele Versuche. Warte ein paar Minuten.
+Demasiados intentos. Espera unos minutos.
+尝试次数过多，请稍等几分钟。
+Слишком много попыток. Подожди несколько минут.
+
+This account is switched off.
+Dit account is uitgeschakeld.
+Bu hesap kapatılmış.
+Dieses Konto ist deaktiviert.
+Esta cuenta está desactivada.
+该账户已停用。
+Этот аккаунт отключён.
+
+That didn't work. Try again later.
+Dat lukte niet. Probeer het later.
+Olmadı. Daha sonra tekrar dene.
+Das hat nicht geklappt. Versuch es später.
+No ha funcionado. Inténtalo más tarde.
+操作失败，请稍后再试。
+Не получилось. Попробуй позже.
+
+No connection. Try again when you're online.
+Geen verbinding. Probeer het als je online bent.
+Bağlantı yok. Çevrimiçi olunca tekrar dene.
+Keine Verbindung. Versuch es, wenn du online bist.
+Sin conexión. Inténtalo cuando tengas red.
+无网络连接，联网后重试。
+Нет соединения. Повтори, когда появится сеть.
+
+You've been signed out. Sign in again to keep syncing.
+Je bent uitgelogd. Log opnieuw in om te blijven synchroniseren.
+Oturumun kapandı. Eşitlemek için tekrar giriş yap.
+Du wurdest abgemeldet. Melde dich zum Synchronisieren neu an.
+Se cerró tu sesión. Vuelve a entrar para sincronizar.
+你已退出登录，请重新登录以继续同步。
+Сеанс завершён. Войди снова для синхронизации.
+
+There's newer data from your other device.
+Er zijn nieuwere gegevens van je andere apparaat.
+Diğer cihazından daha yeni veri var.
+Auf deinem anderen Gerät gibt es neuere Daten.
+Hay datos más nuevos de tu otro dispositivo.
+其他设备上有更新的数据。
+На другом устройстве есть новые данные.
+
+Offline. It syncs when you're back online.
+Offline. Synchroniseert zodra je weer online bent.
+Çevrimdışı. Bağlanınca eşitlenir.
+Offline. Wird synchronisiert, sobald du online bist.
+Sin conexión. Se sincroniza al volver.
+离线中，联网后自动同步。
+Нет сети. Синхронизируется при подключении.
+
+The free daily limit is used up. It continues tomorrow.
+De gratis daglimiet is op. Morgen gaat het verder.
+Günlük ücretsiz sınır doldu. Yarın devam eder.
+Das kostenlose Tageslimit ist erreicht. Morgen geht es weiter.
+Se agotó el límite diario gratuito. Sigue mañana.
+今日免费额度已用完，明天继续。
+Дневной бесплатный лимит исчерпан. Продолжим завтра.
+
+Couldn't sync just now. It tries again by itself.
+Synchroniseren lukte nu niet. Het probeert vanzelf opnieuw.
+Şu an eşitlenemedi. Kendisi tekrar deneyecek.
+Synchronisieren ging gerade nicht. Neuer Versuch folgt automatisch.
+No se pudo sincronizar. Lo reintentará solo.
+暂时无法同步，稍后自动重试。
+Не удалось синхронизировать. Повторится само.
+
+That's not your current password.
+Dat is niet je huidige wachtwoord.
+Bu mevcut parolan değil.
+Das ist nicht dein aktuelles Passwort.
+Esa no es tu contraseña actual.
+当前密码不正确。
+Это не текущий пароль.
+
+For safety, sign out, sign in again and then delete your account.
+Log voor de veiligheid uit en weer in en verwijder dan je account.
+Güvenlik için çıkış yapıp tekrar gir, sonra hesabı sil.
+Melde dich zur Sicherheit ab und wieder an und lösche dann das Konto.
+Por seguridad, cierra sesión, vuelve a entrar y elimina la cuenta.
+为安全起见，请先退出并重新登录，再删除账户。
+Для безопасности выйди, войди снова и затем удали аккаунт.
+
+# add.html and share.html
+Partly added
+Deels toegevoegd
+Kısmen eklendi
+Teilweise hinzugefügt
+Añadido en parte
+部分已添加
+Добавлено частично
+
+That didn't work
+Dat lukte niet
+Olmadı
+Hat nicht geklappt
+No ha funcionado
+操作失败
+Не получилось
+
+Nothing to undo
+Niets om ongedaan te maken
+Geri alınacak bir şey yok
+Nichts rückgängig zu machen
+Nada que deshacer
+没有可撤销的内容
+Отменять нечего
+
+Everything is back as it was
+Alles is weer zoals het was
+Her şey eski hâline döndü
+Alles ist wieder wie vorher
+Todo está como antes
+一切已恢复原样
+Всё как было
+
+It was changed since, so nothing was touched
+Het is sindsdien gewijzigd, dus er is niets aangepast
+Sonradan değiştiği için dokunulmadı
+Wurde inzwischen geändert, daher bleibt alles
+Se ha cambiado desde entonces; no se tocó nada
+之后已被修改，因此未做任何改动
+С тех пор изменено, поэтому ничего не тронуто
+
+Nothing to add
+Niets toe te voegen
+Eklenecek bir şey yok
+Nichts hinzuzufügen
+Nada que añadir
+没有可添加的内容
+Добавлять нечего
+
+This link has no answer in it
+Deze link bevat geen antwoord
+Bu bağlantıda cevap yok
+Dieser Link enthält keine Antwort
+Este enlace no contiene respuesta
+此链接不含回答
+В этой ссылке нет ответа
+
+Open the chat, type something, then press Add to TropVerse.
+Open de chat, typ iets en druk op Add to TropVerse.
+Sohbeti aç, bir şey yaz ve Add to TropVerse'e bas.
+Öffne den Chat, schreib etwas und drücke Add to TropVerse.
+Abre el chat, escribe algo y pulsa Add to TropVerse.
+打开聊天，输入内容，然后点 Add to TropVerse。
+Открой чат, напиши что-нибудь и нажми Add to TropVerse.
+
+You added this answer before
+Je had dit antwoord al toegevoegd
+Bu cevabı daha önce eklemiştin
+Diese Antwort hast du schon hinzugefügt
+Ya añadiste esta respuesta
+这条回答已添加过
+Этот ответ уже добавлен
+
+You're signed in, so this shows up on your other devices too.
+Je bent ingelogd, dus dit verschijnt ook op je andere apparaten.
+Giriş yaptın, bu diğer cihazlarında da görünür.
+Du bist angemeldet, das erscheint auch auf anderen Geräten.
+Has iniciado sesión, así que aparecerá también en tus otros dispositivos.
+你已登录，其他设备上也会显示。
+Ты в аккаунте, это появится и на других устройствах.
+
+Add to TropVerse
+Toevoegen aan TropVerse
+TropVerse'e ekle
+Zu TropVerse hinzufügen
+Añadir a TropVerse
+添加到 TropVerse
+Добавить в TropVerse
+
+Puts an answer from the TropVerse chat into the right tools.
+Zet een antwoord uit de TropVerse-chat in de juiste tools.
+TropVerse sohbetindeki cevabı doğru araçlara koyar.
+Legt eine Antwort aus dem TropVerse-Chat in die richtigen Tools.
+Pone una respuesta del chat en las herramientas correctas.
+把 TropVerse 聊天的回答放入对应工具。
+Раскладывает ответ из чата по нужным инструментам.
+
+Send a link or text from any app into one of your TropVerse tools.
+Stuur een link of tekst uit elke app naar een TropVerse-tool.
+Herhangi bir uygulamadan bir TropVerse aracına bağlantı veya metin gönder.
+Sende Links oder Text aus jeder App an ein TropVerse-Tool.
+Envía un enlace o texto desde cualquier app a una herramienta.
+从任何应用把链接或文字发到 TropVerse 工具。
+Отправляй ссылки и текст из любого приложения в инструменты.
+
+Paste a link, a list or any text
+Plak een link, lijst of tekst
+Bağlantı, liste veya metin yapıştır
+Link, Liste oder Text einfügen
+Pega un enlace, lista o texto
+粘贴链接、清单或任意文字
+Вставь ссылку, список или текст
+
+Keep it with your notes
+Bewaar het bij je notities
+Notlarınla sakla
+Zu deinen Notizen
+Guárdalo con tus notas
+和笔记存在一起
+Сохранить к заметкам
+
+Each line becomes an item
+Elke regel wordt een item
+Her satır bir ürün olur
+Jede Zeile wird ein Eintrag
+Cada línea es un artículo
+每行一项
+Каждая строка — пункт
+
+One card per line: front - back
+Eén kaart per regel: voorkant - achterkant
+Her satıra bir kart: ön - arka
+Eine Karte pro Zeile: Vorderseite - Rückseite
+Una tarjeta por línea: anverso - reverso
+每行一张卡：正面 - 背面
+По карточке в строке: лицо - оборот
+
+Great for links and Wi-Fi
+Handig voor links en wifi
+Bağlantı ve Wi-Fi için ideal
+Ideal für Links und WLAN
+Ideal para enlaces y wifi
+适合链接和 Wi-Fi
+Удобно для ссылок и Wi-Fi
+
+Count and clean
+Tellen en opschonen
+Say ve temizle
+Zählen und säubern
+Contar y limpiar
+统计与清理
+Подсчёт и чистка
+
+Words, reading time, readability
+Woorden, leestijd, leesbaarheid
+Kelime, okuma süresi, okunabilirlik
+Wörter, Lesezeit, Lesbarkeit
+Palabras, tiempo de lectura, legibilidad
+字数、阅读时间、可读性
+Слова, время чтения, читабельность
+
+Paste or share something first
+Plak of deel eerst iets
+Önce bir şey yapıştır veya paylaş
+Erst etwas einfügen oder teilen
+Primero pega o comparte algo
+请先粘贴或分享内容
+Сначала вставь или отправь что-нибудь
+
+Link
+Link
+Bağlantı
+Link
+Enlace
+链接
+Ссылка
+
+TropVerse · Every Trop site in one place
+TropVerse · Alle Trop-sites op één plek
+TropVerse · Tüm Trop siteleri tek yerde
+TropVerse · Alle Trop-Seiten an einem Ort
+TropVerse · Todos los sitios Trop en un lugar
+TropVerse · 所有 Trop 网站尽在一处
+TropVerse · Все сайты Trop в одном месте
+
+{n} XP
+{n} XP
+{n} XP
+{n} XP
+{n} XP
+{n} XP
+{n} XP
+
+Putting it in the right place
+Op de juiste plek zetten
+Doğru yere koyuluyor
+Wird an den richtigen Ort gelegt
+Poniéndolo en su sitio
+正在放到正确位置
+Кладу на нужное место
+
+Add it again anyway
+Toch opnieuw toevoegen
+Yine de tekrar ekle
+Trotzdem erneut hinzufügen
+Añadir de nuevo igualmente
+仍要再次添加
+Всё равно добавить ещё раз
+
+This is saved in this browser. To see it in the TropVerse app on your phone too, press Sign in at the top right, here and in the app.
+Dit is in deze browser bewaard. Wil je het ook in de TropVerse-app op je telefoon, druk dan rechtsboven op Inloggen, hier en in de app.
+Bu, bu tarayıcıya kaydedildi. Telefondaki TropVerse uygulamasında da görmek için hem burada hem uygulamada sağ üstten Giriş yap'a bas.
+Das ist in diesem Browser gespeichert. Damit du es auch in der TropVerse-App siehst, drücke hier und in der App oben rechts auf Anmelden.
+Se ha guardado en este navegador. Para verlo también en la app del móvil, pulsa Iniciar sesión arriba a la derecha, aquí y en la app.
+已保存在本浏览器。想在手机的 TropVerse 应用中看到，请在这里和应用中都点右上角的“登录”。
+Сохранено в этом браузере. Чтобы видеть и в приложении на телефоне, нажми «Войти» справа сверху здесь и в приложении.
+
+Send to TropVerse
+Naar TropVerse sturen
+TropVerse'e gönder
+An TropVerse senden
+Enviar a TropVerse
+发送到 TropVerse
+Отправить в TropVerse
+
+Share a link or text from any app on your phone (choose TropVerse in the share menu once it's installed), or paste it here. Then pick where it goes.
+Deel een link of tekst vanuit een app op je telefoon (kies TropVerse in het deelmenu na installatie), of plak het hier. Kies dan waar het heen gaat.
+Telefonundaki bir uygulamadan bağlantı veya metin paylaş (yükledikten sonra paylaş menüsünden TropVerse'i seç) ya da buraya yapıştır. Sonra nereye gideceğini seç.
+Teile Link oder Text aus einer App (wähle nach der Installation TropVerse im Teilen-Menü) oder füge ihn hier ein. Dann wähle das Ziel.
+Comparte un enlace o texto desde una app (elige TropVerse en el menú de compartir tras instalarla) o pégalo aquí. Luego elige el destino.
+从手机任意应用分享链接或文字（安装后在分享菜单中选 TropVerse），或粘贴到这里，再选择去处。
+Поделись ссылкой или текстом из приложения (после установки выбери TropVerse в меню «Поделиться») или вставь здесь. Потом выбери, куда.
+
+Title
+Titel
+Başlık
+Titel
+Título
+标题
+Название
+
+Text or link
+Tekst of link
+Metin veya bağlantı
+Text oder Link
+Texto o enlace
+文字或链接
+Текст или ссылка
+
+Nothing leaves your device: the tool you pick opens with your text in it.
+Niets verlaat je apparaat: de gekozen tool opent met je tekst erin.
+Hiçbir şey cihazından çıkmaz: seçtiğin araç metninle açılır.
+Nichts verlässt dein Gerät: Das gewählte Tool öffnet sich mit deinem Text.
+Nada sale de tu dispositivo: la herramienta elegida se abre con tu texto.
+内容不会离开你的设备：所选工具会带着文字打开。
+Ничего не покидает устройство: выбранный инструмент откроется с твоим текстом.
+

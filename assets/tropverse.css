@@ -1253,10 +1253,17 @@ html { scrollbar-gutter: stable; }
   .tv-bar .tv-bar__side--end { gap: 2px; }
   .tv-bar .tv-bar__me:not(.is-in) { padding: 0 10px; font-size: 13.5px; }
   .tv-bar .tv-bar__btn--icon { width: 28px; min-width: 28px; }
+  .tv-bar .tv-bar__lang { min-width: 26px; padding: 0 3px; font-size: 12px; }
+}
+@media (max-width: 420px) {
+  /* signed out, the language button and "Sign in" need the room next to the logo */
+  .tv-bar .tv-bar__inner:has(.tv-bar__me:not(.is-in)) .tv-bar__word { display: none; }
 }
 @media (max-width: 350px) {
   .tv-bar .tv-bar__word { display: none; }
 }
+/* longer words in other languages wrap instead of being cut off */
+html:not([lang="en"]) .tv-btn { max-width: 100%; white-space: normal; }
 .tv-bar .tv-bar__btn {
   display: inline-flex;
   align-items: center;
@@ -1283,6 +1290,9 @@ html { scrollbar-gutter: stable; }
   padding: 0;
   width: 32px;
 }
+.tv-bar .tv-bar__lang { position: relative; padding: 0 6px; font-size: 12.5px; letter-spacing: 0.02em; }
+.tv-bar__lang select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
+.tv-bar__lang:focus-within { outline: 2px solid var(--tv-accent); outline-offset: 1px; }
 .tv-bar svg {
   display: block;
   flex: none;

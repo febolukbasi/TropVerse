@@ -1,0 +1,1636 @@
+# categories
+Learn
+Leren
+Öğren
+Lernen
+Aprender
+学习
+Учёба
+
+Skills
+Vaardigheden
+Beceriler
+Fähigkeiten
+Habilidades
+技能
+Навыки
+
+Organise
+Organiseren
+Düzenle
+Organisieren
+Organizar
+整理
+Порядок
+
+Money
+Geld
+Para
+Geld
+Dinero
+理财
+Деньги
+
+Health
+Gezondheid
+Sağlık
+Gesundheit
+Salud
+健康
+Здоровье
+
+Travel
+Reizen
+Seyahat
+Reisen
+Viajes
+旅行
+Путешествия
+
+Design
+Design
+Tasarım
+Design
+Diseño
+设计
+Дизайн
+
+Files & text
+Bestanden & tekst
+Dosya ve metin
+Dateien & Text
+Archivos y texto
+文件与文本
+Файлы и текст
+
+Everyday
+Dagelijks
+Günlük
+Alltag
+Día a día
+日常
+На каждый день
+
+Play
+Spelen
+Oyun
+Spielen
+Jugar
+娱乐
+Игры
+
+# tools
+Home of every Trop site
+Het thuis van alle Trop-sites
+Tüm Trop sitelerinin evi
+Die Startseite aller Trop-Seiten
+El inicio de todos los sitios Trop
+所有 Trop 网站的主页
+Дом всех сайтов Trop
+
+Learn languages: videos, courses, tones and alphabets
+Talen leren: video's, cursussen, tonen en alfabetten
+Dil öğren: videolar, kurslar, tonlar ve alfabeler
+Sprachen lernen: Videos, Kurse, Töne und Alphabete
+Aprende idiomas: vídeos, cursos, tonos y alfabetos
+学语言：视频、课程、声调和字母
+Учи языки: видео, курсы, тоны и алфавиты
+
+Learn to code with tiny games
+Leer programmeren met minigames
+Mini oyunlarla kodlama öğren
+Programmieren lernen mit Minispielen
+Aprende a programar con minijuegos
+用小游戏学编程
+Учись программировать с мини-играми
+
+Flashcards for any language or topic
+Flashcards voor elke taal of elk onderwerp
+Her dil ve konu için bilgi kartları
+Karteikarten für jede Sprache und jedes Thema
+Tarjetas para cualquier idioma o tema
+适用于任何语言和主题的抽认卡
+Карточки для любого языка и темы
+
+Price lists, cost splitting, savings, budget and margins
+Prijslijsten, kosten delen, sparen, budget en marges
+Fiyat listeleri, masraf bölüşme, birikim, bütçe ve kâr marjı
+Preislisten, Kosten teilen, Sparen, Budget und Margen
+Listas de precios, gastos compartidos, ahorros, presupuesto y márgenes
+价格清单、分摊费用、储蓄、预算和利润率
+Прайс-листы, деление расходов, накопления, бюджет и маржа
+
+Plan trips with budget and itinerary
+Plan reizen met budget en reisschema
+Bütçe ve rota ile gezi planla
+Reisen mit Budget und Route planen
+Planifica viajes con presupuesto e itinerario
+按预算和行程规划旅行
+Планируй поездки с бюджетом и маршрутом
+
+Packing lists that write themselves
+Paklijsten die zichzelf schrijven
+Kendini yazan valiz listeleri
+Packlisten, die sich selbst schreiben
+Listas de equipaje que se hacen solas
+自动生成的行李清单
+Списки вещей, которые составляются сами
+
+Time zones and meeting planner
+Tijdzones en vergaderplanner
+Saat dilimleri ve toplantı planlayıcı
+Zeitzonen und Meeting-Planer
+Zonas horarias y planificador de reuniones
+时区与会议安排
+Часовые пояса и планировщик встреч
+
+Palettes, image colours, contrast
+Paletten, kleuren uit afbeeldingen, contrast
+Paletler, görsel renkleri, kontrast
+Paletten, Bildfarben, Kontrast
+Paletas, colores de imágenes, contraste
+配色、图片取色、对比度
+Палитры, цвета из картинок, контраст
+
+Convert px, em, rem, vw and more
+Reken px, em, rem, vw en meer om
+px, em, rem, vw ve daha fazlasını dönüştür
+px, em, rem, vw und mehr umrechnen
+Convierte px, em, rem, vw y más
+换算 px、em、rem、vw 等
+Перевод px, em, rem, vw и других единиц
+
+QR codes for links, Wi-Fi and contacts
+QR-codes voor links, wifi en contacten
+Bağlantı, Wi-Fi ve kişiler için QR kodları
+QR-Codes für Links, WLAN und Kontakte
+Códigos QR para enlaces, wifi y contactos
+链接、Wi-Fi 和联系人二维码
+QR-коды для ссылок, Wi-Fi и контактов
+
+Images, file conversion and PDFs
+Afbeeldingen, bestanden omzetten en PDF's
+Görseller, dosya dönüştürme ve PDF
+Bilder, Dateiumwandlung und PDFs
+Imágenes, conversión de archivos y PDF
+图片、文件转换和 PDF
+Картинки, конвертация файлов и PDF
+
+Count, clean, convert and compare text
+Tekst tellen, opschonen, omzetten en vergelijken
+Metni say, temizle, dönüştür ve karşılaştır
+Text zählen, säubern, umwandeln und vergleichen
+Cuenta, limpia, convierte y compara texto
+统计、清理、转换和对比文本
+Подсчёт, чистка, преобразование и сравнение текста
+
+Outfits from your own closet
+Outfits uit je eigen kast
+Kendi dolabından kombinler
+Outfits aus deinem eigenen Schrank
+Conjuntos con tu propio armario
+用你自己的衣橱搭配
+Образы из твоего гардероба
+
+Scale recipes, convert units, shop
+Recepten schalen, eenheden omrekenen, boodschappen
+Tarifleri ölçekle, birim çevir, alışveriş yap
+Rezepte anpassen, Einheiten umrechnen, einkaufen
+Ajusta recetas, convierte unidades, compra
+调整食谱分量、换算单位、采购
+Пересчёт рецептов, единицы, покупки
+
+Typing speed test and practice
+Typsnelheid testen en oefenen
+Yazma hızı testi ve alıştırma
+Tipptest und Tippübungen
+Test y práctica de mecanografía
+打字速度测试与练习
+Тест и тренировка скорости печати
+
+Get better at chess and GeoGuessr
+Word beter in schaken en GeoGuessr
+Satrançta ve GeoGuessr'da geliş
+Werde besser in Schach und GeoGuessr
+Mejora en ajedrez y GeoGuessr
+提升国际象棋和 GeoGuessr 水平
+Прокачай шахматы и GeoGuessr
+
+Quick notes with Markdown
+Snelle notities met Markdown
+Markdown ile hızlı notlar
+Schnelle Notizen mit Markdown
+Notas rápidas con Markdown
+支持 Markdown 的快速笔记
+Быстрые заметки с Markdown
+
+Grocery lists sorted by aisle
+Boodschappenlijsten op gangpad gesorteerd
+Reyona göre sıralı alışveriş listeleri
+Einkaufslisten, nach Gängen sortiert
+Listas de la compra ordenadas por pasillo
+按货架分区的购物清单
+Списки покупок по отделам
+
+Gym programs, food plans and a workout log
+Trainingsschema's, voedingsplannen en een logboek
+Antrenman programları, beslenme planları ve kayıt
+Trainingspläne, Ernährungspläne und Trainingstagebuch
+Rutinas, planes de comida y diario de entrenos
+健身计划、饮食方案和训练记录
+Программы тренировок, планы питания и дневник
+
+Convert any unit
+Reken elke eenheid om
+Her birimi dönüştür
+Jede Einheit umrechnen
+Convierte cualquier unidad
+换算任意单位
+Перевод любых единиц
+
+Strong passwords and passphrases
+Sterke wachtwoorden en wachtzinnen
+Güçlü parolalar ve parola cümleleri
+Starke Passwörter und Passphrasen
+Contraseñas y frases seguras
+强密码和密码短语
+Надёжные пароли и парольные фразы
+
+Coin, dice, wheel and team maker
+Munt, dobbelstenen, rad en teams maken
+Yazı tura, zar, çark ve takım kurucu
+Münze, Würfel, Glücksrad und Teams
+Moneda, dados, ruleta y equipos
+抛硬币、掷骰子、转盘和分组
+Монетка, кубики, колесо и команды
+
+Toolbox for coders: tidy JSON, test regex, decode tokens
+Gereedschap voor programmeurs: JSON ordenen, regex testen, tokens decoderen
+Kodcular için araçlar: JSON düzenle, regex dene, token çöz
+Werkzeuge für Entwickler: JSON ordnen, Regex testen, Tokens dekodieren
+Herramientas para programar: ordena JSON, prueba regex, decodifica tokens
+程序员工具箱：整理 JSON、测试正则、解码令牌
+Инструменты программиста: JSON, регулярные выражения, токены
+
+Piano, beat maker, metronome, tuner and ear training
+Piano, beatmaker, metronoom, stemapparaat en gehoortraining
+Piyano, ritim yapıcı, metronom, akort ve kulak eğitimi
+Klavier, Beatmaker, Metronom, Stimmgerät und Gehörtraining
+Piano, ritmos, metrónomo, afinador y entrenamiento auditivo
+钢琴、节拍制作、节拍器、调音器和练耳
+Пианино, биты, метроном, тюнер и тренировка слуха
+
+Test your reaction time and memory
+Test je reactietijd en geheugen
+Tepki süreni ve hafızanı test et
+Teste Reaktionszeit und Gedächtnis
+Pon a prueba tus reflejos y tu memoria
+测试你的反应速度和记忆力
+Проверь реакцию и память
+
+Drawing board and pixel art animations
+Tekenbord en pixelart-animaties
+Çizim tahtası ve piksel animasyonları
+Zeichenbrett und Pixel-Art-Animationen
+Pizarra de dibujo y animaciones pixel art
+画板和像素动画
+Доска для рисования и пиксельная анимация
+
+Gradients, shadows and corners
+Verlopen, schaduwen en hoeken
+Geçişler, gölgeler ve köşeler
+Verläufe, Schatten und Ecken
+Degradados, sombras y esquinas
+渐变、阴影和圆角
+Градиенты, тени и углы
+
+Daily challenges, Sudoku, trivia, party games and more
+Dagelijkse uitdagingen, sudoku, quiz, partyspellen en meer
+Günlük görevler, Sudoku, bilgi yarışması, parti oyunları ve daha fazlası
+Tagesaufgaben, Sudoku, Quiz, Partyspiele und mehr
+Retos diarios, sudoku, trivia, juegos de grupo y más
+每日挑战、数独、问答、聚会游戏等
+Ежедневные задания, судоку, викторины, игры для компании
+
+Video ideas for YouTubers and streamers
+Video-ideeën voor YouTubers en streamers
+YouTuber ve yayıncılar için video fikirleri
+Videoideen für YouTuber und Streamer
+Ideas de vídeo para youtubers y streamers
+给 UP 主和主播的视频创意
+Идеи видео для ютуберов и стримеров
+
+Spy school, secret messages, survival and detective cases
+Spionnenschool, geheime berichten, overleven en detectivezaken
+Casus okulu, gizli mesajlar, hayatta kalma ve dedektif vakaları
+Spionageschule, Geheimbotschaften, Survival und Kriminalfälle
+Escuela de espías, mensajes secretos, supervivencia y casos policiales
+间谍学校、秘密消息、生存和侦探案件
+Школа шпионов, тайные послания, выживание и детективы
+
+# home page
+Welcome to the TropVerse
+Welkom in de TropVerse
+TropVerse'e hoş geldin
+Willkommen im TropVerse
+Te damos la bienvenida al TropVerse
+欢迎来到 TropVerse
+Добро пожаловать в TropVerse
+
+Good day.
+Goedendag.
+Merhaba.
+Guten Tag.
+Hola.
+你好。
+Привет.
+
+Good day, {x}.
+Goedendag, {x}.
+Merhaba, {x}.
+Guten Tag, {x}.
+Hola, {x}.
+你好，{x}。
+Привет, {x}.
+
+Good morning.
+Goedemorgen.
+Günaydın.
+Guten Morgen.
+Buenos días.
+早上好。
+Доброе утро.
+
+Good morning, {x}.
+Goedemorgen, {x}.
+Günaydın, {x}.
+Guten Morgen, {x}.
+Buenos días, {x}.
+早上好，{x}。
+Доброе утро, {x}.
+
+Good afternoon.
+Goedemiddag.
+İyi günler.
+Guten Nachmittag.
+Buenas tardes.
+下午好。
+Добрый день.
+
+Good afternoon, {x}.
+Goedemiddag, {x}.
+İyi günler, {x}.
+Guten Nachmittag, {x}.
+Buenas tardes, {x}.
+下午好，{x}。
+Добрый день, {x}.
+
+Good evening.
+Goedenavond.
+İyi akşamlar.
+Guten Abend.
+Buenas noches.
+晚上好。
+Добрый вечер.
+
+Good evening, {x}.
+Goedenavond, {x}.
+İyi akşamlar, {x}.
+Guten Abend, {x}.
+Buenas noches, {x}.
+晚上好，{x}。
+Добрый вечер, {x}.
+
+Up late?
+Nog wakker?
+Geç mi yattın?
+Noch wach?
+¿Trasnochando?
+还没睡？
+Не спится?
+
+Up late, {x}?
+Nog wakker, {x}?
+Hâlâ ayakta mısın, {x}?
+Noch wach, {x}?
+¿Trasnochando, {x}?
+还没睡，{x}？
+Не спится, {x}?
+
+What are we doing?
+Wat gaan we doen?
+Ne yapıyoruz?
+Was machen wir?
+¿Qué hacemos?
+我们做点什么？
+Чем займёмся?
+
+What do you want to do?
+Wat wil je doen?
+Ne yapmak istiyorsun?
+Was möchtest du tun?
+¿Qué quieres hacer?
+你想做什么？
+Что хочешь сделать?
+
+Find a tool or add…
+Zoek een tool of voeg toe…
+Araç bul veya ekle…
+Tool suchen oder hinzufügen…
+Busca o añade…
+查找工具或添加…
+Найти или добавить…
+
+Find a tool or add something
+Zoek een tool of voeg iets toe
+Araç bul veya bir şey ekle
+Tool suchen oder etwas hinzufügen
+Busca una herramienta o añade algo
+查找工具或添加内容
+Найти инструмент или добавить
+
+Type a tool's name to open it, or write what you ate or spent and press Enter to save it in the right tool.
+Typ de naam van een tool, of schrijf in het Engels wat je at of uitgaf en druk op Enter om het op te slaan.
+Açmak için aracın adını yaz ya da yediğini veya harcadığını İngilizce yazıp Enter'a bas, doğru araca kaydedilsin.
+Gib den Namen eines Tools ein oder schreib auf Englisch, was du gegessen oder ausgegeben hast, und drücke Enter.
+Escribe el nombre de una herramienta, o en inglés lo que comiste o gastaste, y pulsa Enter para guardarlo.
+输入工具名称即可打开；或用英语写下吃了什么、花了多少，按回车保存到对应工具。
+Введи название инструмента или напиши по-английски, что съедено или потрачено, и нажми Enter.
+
+Chat with Claude, photos too
+Chat met Claude, ook foto's
+Claude ile sohbet et, fotoğraf da olur
+Mit Claude chatten, auch mit Fotos
+Chatea con Claude, también con fotos
+和 Claude 聊天，支持照片
+Чат с Claude, можно с фото
+
+Paste its answer
+Plak het antwoord
+Cevabını yapıştır
+Antwort einfügen
+Pega su respuesta
+粘贴回答
+Вставить ответ
+
+Today
+Vandaag
+Bugün
+Heute
+Hoy
+今天
+Сегодня
+
+Today · {x}
+Vandaag · {x}
+Bugün · {x}
+Heute · {x}
+Hoy · {x}
+今天 · {x}
+Сегодня · {x}
+
+Your level
+Jouw niveau
+Seviyen
+Dein Level
+Tu nivel
+你的等级
+Твой уровень
+
+Pick up where you left off
+Ga verder waar je was
+Kaldığın yerden devam et
+Mach da weiter, wo du warst
+Sigue donde lo dejaste
+继续上次的内容
+Продолжи с того же места
+
+Show tools from
+Toon tools uit
+Şu gruptaki araçları göster
+Tools zeigen aus
+Mostrar herramientas de
+显示分类
+Показать инструменты из
+
+No tool matches that
+Geen tool gevonden
+Eşleşen araç yok
+Kein passendes Tool
+Ninguna herramienta coincide
+没有匹配的工具
+Ничего не найдено
+
+Try another word, like “money” or “image”.
+Probeer een ander woord, zoals “geld” of “afbeelding”.
+“para” veya “görsel” gibi başka bir kelime dene.
+Versuch ein anderes Wort, etwa „Geld“ oder „Bild“.
+Prueba otra palabra, como “dinero” o “imagen”.
+换个词试试，比如“理财”或“图片”。
+Попробуй другое слово, например «деньги» или «картинки».
+
+Recent activity
+Recente activiteit
+Son etkinlikler
+Letzte Aktivitäten
+Actividad reciente
+最近动态
+Недавние действия
+
+Clear
+Wissen
+Temizle
+Leeren
+Borrar
+清除
+Очистить
+
+Nothing here yet. What you do in the tools shows up here. This list stays in this browser.
+Nog niets. Wat je in de tools doet, verschijnt hier. Deze lijst blijft in deze browser.
+Henüz bir şey yok. Araçlarda yaptıkların burada görünür. Bu liste bu tarayıcıda kalır.
+Noch nichts da. Was du in den Tools machst, erscheint hier. Die Liste bleibt in diesem Browser.
+Aún no hay nada. Lo que hagas en las herramientas aparecerá aquí. La lista se queda en este navegador.
+这里还是空的。你在工具中的操作会显示在这里。此列表只保存在本浏览器。
+Пока пусто. Здесь появится то, что ты делаешь в инструментах. Список хранится в этом браузере.
+
+Your data
+Jouw gegevens
+Verilerin
+Deine Daten
+Tus datos
+你的数据
+Твои данные
+
+Everything you make in TropVerse is saved in this browser. It only goes online if you sign in (top right). Download a backup now and then to keep a copy of your own.
+Alles wat je in TropVerse maakt, staat in deze browser. Het gaat alleen online als je inlogt (rechtsboven). Download af en toe een back-up als eigen kopie.
+TropVerse'te yaptığın her şey bu tarayıcıda saklanır. Yalnızca giriş yaparsan (sağ üstte) internete gider. Ara sıra yedek indir.
+Alles, was du in TropVerse machst, wird in diesem Browser gespeichert. Online geht es nur, wenn du dich anmeldest (oben rechts). Lade ab und zu ein Backup herunter.
+Todo lo que haces en TropVerse se guarda en este navegador. Solo se sube si inicias sesión (arriba a la derecha). Descarga una copia de vez en cuando.
+你在 TropVerse 中创建的一切都保存在本浏览器。只有登录（右上角）后才会上传。建议时常下载备份。
+Всё, что ты делаешь в TropVerse, хранится в этом браузере. В интернет это попадает, только если войти (справа сверху). Иногда скачивай резервную копию.
+
+Download backup
+Back-up downloaden
+Yedeği indir
+Backup herunterladen
+Descargar copia
+下载备份
+Скачать копию
+
+Restore backup
+Back-up terugzetten
+Yedeği geri yükle
+Backup wiederherstellen
+Restaurar copia
+恢复备份
+Восстановить
+
+📲 Install as app
+📲 Als app installeren
+📲 Uygulama olarak yükle
+📲 Als App installieren
+📲 Instalar como app
+📲 安装为应用
+📲 Установить как приложение
+
+📥 Send text or a link to a tool
+📥 Stuur tekst of een link naar een tool
+📥 Bir araca metin veya bağlantı gönder
+📥 Text oder Link an ein Tool senden
+📥 Enviar texto o enlace a una herramienta
+📥 发送文字或链接到工具
+📥 Отправить текст или ссылку в инструмент
+
+Tip: TropVerse works offline once you've opened it. Drawings in TropDraw's gallery are kept separately: download them as PNG to keep them safe.
+Tip: TropVerse werkt offline zodra je het hebt geopend. Tekeningen in de TropDraw-galerij worden apart bewaard: download ze als PNG om ze te bewaren.
+İpucu: TropVerse bir kez açıldıktan sonra çevrimdışı çalışır. TropDraw galerisindeki çizimler ayrı tutulur: korumak için PNG olarak indir.
+Tipp: Nach dem ersten Öffnen funktioniert TropVerse offline. Zeichnungen in der TropDraw-Galerie werden separat gespeichert: Lade sie zur Sicherheit als PNG herunter.
+Consejo: TropVerse funciona sin conexión una vez abierto. Los dibujos de la galería de TropDraw se guardan aparte: descárgalos en PNG para no perderlos.
+提示：打开过一次后，TropVerse 即可离线使用。TropDraw 画廊中的画作单独保存：请下载为 PNG 以防丢失。
+Совет: после первого открытия TropVerse работает без интернета. Рисунки из галереи TropDraw хранятся отдельно: скачай их в PNG, чтобы не потерять.
+
+tools
+tools
+araç
+Tools
+herramientas
+个工具
+инструментов
+
+categories
+categorieën
+kategori
+Kategorien
+categorías
+个分类
+категорий
+
+things done this week
+dingen gedaan deze week
+bu hafta yapılan işlem
+Aktionen diese Woche
+acciones esta semana
+本周操作次数
+действий за неделю
+
+your favourite
+je favoriet
+favorin
+dein Favorit
+tu favorita
+最常用
+твой фаворит
+
+just now
+zojuist
+az önce
+gerade eben
+ahora mismo
+刚刚
+только что
+
+{n} min ago
+{n} min geleden
+{n} dk önce
+vor {n} Min.
+hace {n} min
+{n} 分钟前
+{n} мин назад
+
+{n} h ago
+{n} u geleden
+{n} sa önce
+vor {n} Std.
+hace {n} h
+{n} 小时前
+{n} ч назад
+
+yesterday
+gisteren
+dün
+gestern
+ayer
+昨天
+вчера
+
+{n} days ago
+{n} dag geleden|{n} dagen geleden
+{n} gün önce
+vor {n} Tag|vor {n} Tagen
+hace {n} día|hace {n} días
+{n} 天前
+{n} день назад|{n} дня назад|{n} дней назад
+
+All
+Alles
+Tümü
+Alle
+Todo
+全部
+Все
+
+Favourites
+Favorieten
+Favoriler
+Favoriten
+Favoritos
+收藏
+Избранное
+
+Favourite
+Favoriet
+Favori
+Favorit
+Favorito
+收藏
+В избранном
+
+Make a collection of your own
+Maak je eigen collectie
+Kendi koleksiyonunu oluştur
+Eigene Sammlung erstellen
+Crea tu propia colección
+创建自己的合集
+Создать свою подборку
+
+＋ Collection
+＋ Collectie
+＋ Koleksiyon
+＋ Sammlung
+＋ Colección
+＋ 合集
+＋ Подборка
+
+New
+Nieuw
+Yeni
+Neu
+Nuevo
+新
+Новое
+
+Add {x} to favourites
+{x} aan favorieten toevoegen
+{x} aracını favorilere ekle
+{x} zu Favoriten hinzufügen
+Añadir {x} a favoritos
+收藏 {x}
+Добавить {x} в избранное
+
+Remove {x} from favourites
+{x} uit favorieten halen
+{x} aracını favorilerden çıkar
+{x} aus Favoriten entfernen
+Quitar {x} de favoritos
+取消收藏 {x}
+Убрать {x} из избранного
+
+Add {x} to a collection
+{x} aan een collectie toevoegen
+{x} aracını koleksiyona ekle
+{x} zu einer Sammlung hinzufügen
+Añadir {x} a una colección
+将 {x} 加入合集
+Добавить {x} в подборку
+
+Add to a collection
+Aan collectie toevoegen
+Koleksiyona ekle
+Zu Sammlung hinzufügen
+Añadir a una colección
+加入合集
+В подборку
+
+Add {x} to…
+{x} toevoegen aan…
+{x} şuraya ekle…
+{x} hinzufügen zu…
+Añadir {x} a…
+将 {x} 添加到…
+Добавить {x} в…
+
+＋ New collection
+＋ Nieuwe collectie
+＋ Yeni koleksiyon
+＋ Neue Sammlung
+＋ Nueva colección
+＋ 新建合集
+＋ Новая подборка
+
+Name your collection, e.g. Study or Money:
+Geef je collectie een naam, bijv. Studie of Geld:
+Koleksiyonuna bir ad ver, örn. Ders veya Para:
+Gib deiner Sammlung einen Namen, z. B. Lernen oder Geld:
+Pon nombre a tu colección, p. ej. Estudio o Dinero:
+给合集起个名字，例如“学习”或“理财”：
+Назови подборку, например «Учёба» или «Деньги»:
+
+New name:
+Nieuwe naam:
+Yeni ad:
+Neuer Name:
+Nuevo nombre:
+新名称：
+Новое название:
+
+Added to {x}
+Toegevoegd aan {x}
+{x} içine eklendi
+Zu {x} hinzugefügt
+Añadido a {x}
+已添加到 {x}
+Добавлено в {x}
+
+Delete the collection “{x1}”? The tools themselves stay.
+Collectie “{x1}” verwijderen? De tools zelf blijven.
+“{x1}” koleksiyonu silinsin mi? Araçlar yerinde kalır.
+Sammlung „{x1}“ löschen? Die Tools selbst bleiben.
+¿Eliminar la colección “{x1}”? Las herramientas se quedan.
+删除合集“{x1}”？工具本身会保留。
+Удалить подборку «{x1}»? Сами инструменты останутся.
+
+★ {x} is a favourite
+★ {x} is nu een favoriet
+★ {x} favorilere eklendi
+★ {x} ist jetzt ein Favorit
+★ {x} está en favoritos
+★ 已收藏 {x}
+★ {x} теперь в избранном
+
+Removed from favourites
+Uit favorieten gehaald
+Favorilerden çıkarıldı
+Aus Favoriten entfernt
+Quitado de favoritos
+已取消收藏
+Убрано из избранного
+
+Your own collection.
+Je eigen collectie.
+Kendi koleksiyonun.
+Deine eigene Sammlung.
+Tu colección.
+你的合集。
+Твоя подборка.
+
+Empty for now. Choose All and press ＋ on a tool to add it here.
+Nog leeg. Kies Alles en druk op ＋ bij een tool om hem toe te voegen.
+Şimdilik boş. Tümü'nü seç ve bir aracı eklemek için ＋'ya bas.
+Noch leer. Wähle Alle und drücke ＋ bei einem Tool.
+Aún vacía. Elige Todo y pulsa ＋ en una herramienta para añadirla.
+目前为空。选择“全部”，点工具上的 ＋ 添加。
+Пока пусто. Выбери «Все» и нажми ＋ у инструмента.
+
+Rename
+Hernoemen
+Yeniden adlandır
+Umbenennen
+Renombrar
+重命名
+Переименовать
+
+Delete
+Verwijderen
+Sil
+Löschen
+Eliminar
+删除
+Удалить
+
+Delete collection
+Collectie verwijderen
+Koleksiyonu sil
+Sammlung löschen
+Eliminar colección
+删除合集
+Удалить подборку
+
+Open
+Openen
+Aç
+Öffnen
+Abrir
+打开
+Открыть
+
+Opened {x}
+{x} geopend
+{x} açıldı
+{x} geöffnet
+Abriste {x}
+打开了 {x}
+Открыто: {x}
+
+Visited
+Bezocht
+Ziyaret edildi
+Besucht
+Visitado
+已访问
+Открыто
+
+Sent to {x}
+Gestuurd naar {x}
+{x} aracına gönderildi
+An {x} gesendet
+Enviado a {x}
+已发送到 {x}
+Отправлено в {x}
+
+Clear your recent activity?
+Recente activiteit wissen?
+Son etkinlikler temizlensin mi?
+Letzte Aktivitäten löschen?
+¿Borrar la actividad reciente?
+清除最近动态？
+Очистить недавние действия?
+
+{x} used in this browser
+{x} gebruikt in deze browser
+Bu tarayıcıda {x} kullanılıyor
+{x} in diesem Browser belegt
+{x} usado en este navegador
+本浏览器已用 {x}
+Занято в этом браузере: {x}
+
+Backup downloaded ({n} items)
+Back-up gedownload ({n} item)|Back-up gedownload ({n} items)
+Yedek indirildi ({n} öğe)
+Backup heruntergeladen ({n} Eintrag)|Backup heruntergeladen ({n} Einträge)
+Copia descargada ({n} elemento)|Copia descargada ({n} elementos)
+备份已下载（{n} 项）
+Копия скачана ({n} объект)|Копия скачана ({n} объекта)|Копия скачана ({n} объектов)
+
+an unknown date
+een onbekende datum
+bilinmeyen bir tarih
+unbekanntem Datum
+fecha desconocida
+未知日期
+неизвестной даты
+
+Restore the backup from {x} ({n} items)?
+Back-up van {x} terugzetten ({n} items)?
+{x} tarihli yedek geri yüklensin mi ({n} öğe)?
+Backup vom {x} wiederherstellen ({n} Einträge)?
+¿Restaurar la copia del {x} ({n} elementos)?
+恢复 {x} 的备份（{n} 项）？
+Восстановить копию от {x} ({n} объектов)?
+
+OK = replace what's in this browser with the backup
+OK = vervang alles in deze browser door de back-up
+Tamam = bu tarayıcıdakileri yedekle değiştir
+OK = Inhalt dieses Browsers durch das Backup ersetzen
+Aceptar = reemplazar lo de este navegador por la copia
+确定 = 用备份替换本浏览器中的内容
+ОК = заменить данные в браузере копией
+
+Cancel = choose to merge instead
+Annuleren = liever samenvoegen
+İptal = bunun yerine birleştir
+Abbrechen = stattdessen zusammenführen
+Cancelar = mejor combinar
+取消 = 改为合并
+Отмена = объединить
+
+Merge the backup with what's here? Items in the backup overwrite the same items here; everything else stays.
+Back-up samenvoegen met wat er is? Dezelfde items worden overschreven; de rest blijft.
+Yedek buradakilerle birleştirilsin mi? Aynı öğelerin üzerine yazılır; diğerleri kalır.
+Backup mit dem Vorhandenen zusammenführen? Gleiche Einträge werden überschrieben, alles andere bleibt.
+¿Combinar la copia con lo que hay? Los elementos repetidos se sobrescriben; el resto se queda.
+将备份与现有内容合并？相同项目会被覆盖，其他保留。
+Объединить копию с тем, что есть? Совпадающее перезапишется, остальное останется.
+
+Restored {n} items
+{n} item teruggezet|{n} items teruggezet
+{n} öğe geri yüklendi
+{n} Eintrag wiederhergestellt|{n} Einträge wiederhergestellt
+{n} elemento restaurado|{n} elementos restaurados
+已恢复 {n} 项
+Восстановлен {n} объект|Восстановлено {n} объекта|Восстановлено {n} объектов
+
+That file isn't a TropVerse backup
+Dat bestand is geen TropVerse-back-up
+Bu dosya bir TropVerse yedeği değil
+Diese Datei ist kein TropVerse-Backup
+Ese archivo no es una copia de TropVerse
+该文件不是 TropVerse 备份
+Это не резервная копия TropVerse
+
+Installed. Find TropVerse with your other apps.
+Geïnstalleerd. TropVerse staat bij je andere apps.
+Yüklendi. TropVerse diğer uygulamalarının yanında.
+Installiert. TropVerse findest du bei deinen anderen Apps.
+Instalada. Busca TropVerse entre tus apps.
+已安装。可在其他应用中找到 TropVerse。
+Установлено. TropVerse — рядом с другими приложениями.
+
+Paste it in the box above
+Plak het in het vak hierboven
+Yukarıdaki kutuya yapıştır
+Füge es ins Feld oben ein
+Pégalo en la casilla de arriba
+粘贴到上方输入框
+Вставь в поле выше
+
+No answer from the chat on your clipboard. Press Copy there first.
+Geen antwoord uit de chat op je klembord. Druk daar eerst op Copy.
+Panoda sohbetten bir cevap yok. Önce orada Copy'ye bas.
+Keine Antwort aus dem Chat in der Zwischenablage. Drücke dort zuerst Copy.
+No hay respuesta del chat en el portapapeles. Pulsa Copy allí primero.
+剪贴板里没有聊天回答。请先在那里点 Copy。
+В буфере нет ответа из чата. Сначала нажми там Copy.
+
+# today tiles
+{n} to review
+{n} te herhalen
+{n} tekrar
+{n} zu wiederholen
+{n} por repasar
+{n} 张待复习
+{n} на повторение
+
+{n} new cards
+{n} nieuwe kaart|{n} nieuwe kaarten
+{n} yeni kart
+{n} neue Karte|{n} neue Karten
+{n} tarjeta nueva|{n} tarjetas nuevas
+{n} 张新卡
+{n} новая карточка|{n} новые карточки|{n} новых карточек
+
+{n} new card
+{n} nieuwe kaart
+{n} yeni kart
+{n} neue Karte
+{n} tarjeta nueva
+{n} 张新卡
+{n} новая карточка
+
+All done ✓
+Alles gedaan ✓
+Hepsi tamam ✓
+Alles erledigt ✓
+Todo hecho ✓
+全部完成 ✓
+Всё сделано ✓
+
+plus up to {n} new
+plus maximaal {n} nieuwe
+artı en fazla {n} yeni
+plus bis zu {n} neue
+y hasta {n} nuevas
+另有最多 {n} 张新卡
+плюс до {n} новых
+
+nothing to review today
+vandaag niets te herhalen
+bugün tekrar yok
+heute nichts zu wiederholen
+hoy no hay repaso
+今天无需复习
+сегодня нечего повторять
+
+come back tomorrow
+kom morgen terug
+yarın yine gel
+komm morgen wieder
+vuelve mañana
+明天再来
+приходи завтра
+
+Trained ✓
+Getraind ✓
+Antrenman tamam ✓
+Trainiert ✓
+Entreno hecho ✓
+已训练 ✓
+Тренировка есть ✓
+
+Rest day
+Rustdag
+Dinlenme günü
+Ruhetag
+Día de descanso
+休息日
+День отдыха
+
+{n} exercises · ~{n1} min
+{n} oefeningen · ~{n1} min
+{n} hareket · ~{n1} dk
+{n} Übungen · ~{n1} Min.
+{n} ejercicios · ~{n1} min
+{n} 个动作 · 约 {n1} 分钟
+{n} упр. · ~{n1} мин
+
+walk, stretch or do some cardio
+wandel, rek of doe wat cardio
+yürü, esne ya da biraz kardiyo yap
+spazieren, dehnen oder etwas Cardio
+camina, estira o haz cardio
+散步、拉伸或做点有氧
+прогулка, растяжка или кардио
+
+{n} to buy
+{n} te kopen
+{n} alınacak
+{n} zu kaufen
+{n} por comprar
+{n} 样待买
+{n} купить
+
+{x} spent
+{x} uitgegeven
+{x} harcandı
+{x} ausgegeben
+{x} gastado
+已花 {x}
+Потрачено {x}
+
+{x1} left of {x2} this month
+{x1} over van {x2} deze maand
+Bu ay {x2} içinden {x1} kaldı
+{x1} von {x2} übrig diesen Monat
+Quedan {x1} de {x2} este mes
+本月 {x2} 还剩 {x1}
+Осталось {x1} из {x2} в этом месяце
+
+this month
+deze maand
+bu ay
+diesen Monat
+este mes
+本月
+в этом месяце
+
+Budget
+Budget
+Bütçe
+Budget
+Presupuesto
+预算
+Бюджет
+
+Savings goal
+Spaardoel
+Birikim hedefi
+Sparziel
+Meta de ahorro
+储蓄目标
+Цель накопления
+
+Daily
+Dagelijks
+Günlük
+Täglich
+Diario
+每日
+Ежедневное
+
+Sudoku
+Sudoku
+Sudoku
+Sudoku
+Sudoku
+数独
+Судоку
+
+{n} games done ✓
+{n} spellen gedaan ✓
+{n} oyun tamam ✓
+{n} Spiele geschafft ✓
+{n} juegos hechos ✓
+已完成 {n} 局 ✓
+Сыграно: {n} ✓
+
+{n} of 3 games
+{n} van 3 spellen
+3 oyundan {n}
+{n} von 3 Spielen
+{n} de 3 juegos
+3 局中已玩 {n} 局
+{n} из 3 игр
+
+New games today
+Nieuwe spellen vandaag
+Bugün yeni oyunlar
+Neue Spiele heute
+Hoy hay juegos nuevos
+今日新游戏
+Сегодня новые игры
+
+{n} days in a row
+{n} dag op rij|{n} dagen op rij
+Üst üste {n} gün
+{n} Tag in Folge|{n} Tage in Folge
+{n} día seguido|{n} días seguidos
+连续 {n} 天
+{n} день подряд|{n} дня подряд|{n} дней подряд
+
+{n} days in a row, keep it going
+{n} dagen op rij, ga zo door
+Üst üste {n} gün, böyle devam
+{n} Tage in Folge, weiter so
+{n} días seguidos, sigue así
+连续 {n} 天，继续保持
+{n} дней подряд, продолжай
+
+{n} day in a row
+{n} dag op rij
+Üst üste {n} gün
+{n} Tag in Folge
+{n} día seguido
+连续 {n} 天
+{n} день подряд
+
+{n} day in a row, keep it going
+{n} dag op rij, ga zo door
+Üst üste {n} gün, böyle devam
+{n} Tag in Folge, weiter so
+{n} día seguido, sigue así
+连续 {n} 天，继续保持
+{n} день подряд, продолжай
+
+three a day makes a streak
+drie per dag houdt de reeks vast
+günde üç tanesi seri yapar
+drei am Tag ergeben eine Serie
+tres al día forman una racha
+每天三局即可连胜
+три в день — это серия
+
+Daily done ✓
+Dagpuzzel klaar ✓
+Günlük tamam ✓
+Tagesrätsel gelöst ✓
+Reto del día hecho ✓
+今日已完成 ✓
+Задача дня решена ✓
+
+Daily puzzle
+Dagpuzzel
+Günlük bulmaca
+Tagesrätsel
+Puzle diario
+每日谜题
+Головоломка дня
+
+see you tomorrow
+tot morgen
+yarın görüşürüz
+bis morgen
+hasta mañana
+明天见
+до завтра
+
+same puzzle for everyone today
+vandaag voor iedereen dezelfde puzzel
+bugün herkese aynı bulmaca
+heute für alle dasselbe Rätsel
+hoy el mismo puzle para todos
+今天大家做同一题
+сегодня задача одна для всех
+
+{n} open to-dos
+{n} open taak|{n} open taken
+{n} açık görev
+{n} offene Aufgabe|{n} offene Aufgaben
+{n} tarea pendiente|{n} tareas pendientes
+{n} 项待办
+{n} открытая задача|{n} открытые задачи|{n} открытых задач
+
+in your notes
+in je notities
+notlarında
+in deinen Notizen
+en tus notas
+在你的笔记中
+в заметках
+
+last edited note
+laatst bewerkte notitie
+son düzenlenen not
+zuletzt bearbeitete Notiz
+última nota editada
+最近编辑的笔记
+последняя заметка
+
+Untitled
+Naamloos
+Adsız
+Ohne Titel
+Sin título
+无标题
+Без названия
+
+# top bar, footer
+Search
+Zoeken
+Ara
+Suchen
+Buscar
+搜索
+Поиск
+
+Search all tools or add something
+Zoek in alle tools of voeg iets toe
+Tüm araçlarda ara veya bir şey ekle
+Alle Tools durchsuchen oder etwas hinzufügen
+Busca en todo o añade algo
+搜索所有工具或添加内容
+Поиск по инструментам или добавление
+
+Find a tool by name, or add something (Ctrl K)
+Zoek een tool of voeg iets toe (Ctrl K)
+Adıyla araç bul veya bir şey ekle (Ctrl K)
+Tool nach Namen suchen oder etwas hinzufügen (Strg K)
+Busca por nombre o añade algo (Ctrl K)
+按名称查找工具或添加内容（Ctrl K）
+Найти по названию или добавить (Ctrl K)
+
+Close search
+Zoeken sluiten
+Aramayı kapat
+Suche schließen
+Cerrar búsqueda
+关闭搜索
+Закрыть поиск
+
+TropVerse home
+TropVerse-startpagina
+TropVerse ana sayfa
+TropVerse-Startseite
+Inicio de TropVerse
+TropVerse 主页
+Главная TropVerse
+
+TropVerse home →
+TropVerse-startpagina →
+TropVerse ana sayfa →
+TropVerse-Startseite →
+Inicio de TropVerse →
+TropVerse 主页 →
+Главная TropVerse →
+
+Language
+Taal
+Dil
+Sprache
+Idioma
+语言
+Язык
+
+Switch light or dark theme
+Wissel tussen licht en donker
+Açık/koyu temayı değiştir
+Hell/Dunkel wechseln
+Cambiar entre claro y oscuro
+切换深色/浅色
+Светлая или тёмная тема
+
+Light or dark
+Licht of donker
+Açık veya koyu
+Hell oder dunkel
+Claro u oscuro
+浅色或深色
+Светлая или тёмная
+
+All TropVerse sites
+Alle TropVerse-sites
+Tüm TropVerse siteleri
+Alle TropVerse-Seiten
+Todos los sitios de TropVerse
+全部 TropVerse 网站
+Все сайты TropVerse
+
+All sites
+Alle sites
+Tüm siteler
+Alle Seiten
+Todos los sitios
+全部网站
+Все сайты
+
+No site matches.
+Geen site gevonden.
+Eşleşen site yok.
+Keine passende Seite.
+Ningún sitio coincide.
+没有匹配的网站。
+Ничего не найдено.
+
+opens this anywhere
+opent dit overal
+her yerde bunu açar
+öffnet dies überall
+abre esto en cualquier sitio
+在任何页面打开
+открывает это везде
+
+In your tools
+In je tools
+Araçlarında
+In deinen Tools
+En tus herramientas
+在你的工具中
+В твоих инструментах
+
+Sign in
+Inloggen
+Giriş yap
+Anmelden
+Iniciar sesión
+登录
+Войти
+
+Your account
+Je account
+Hesabın
+Dein Konto
+Tu cuenta
+你的账户
+Твой аккаунт
+
+Your account, {x}
+Je account, {x}
+Hesabın, {x}
+Dein Konto, {x}
+Tu cuenta, {x}
+你的账户，{x}
+Твой аккаунт, {x}
+
+Sign in or create an account
+Inloggen of account maken
+Giriş yap veya hesap oluştur
+Anmelden oder Konto erstellen
+Inicia sesión o crea una cuenta
+登录或注册
+Войти или создать аккаунт
+
+Home
+Home
+Ana sayfa
+Startseite
+Inicio
+主页
+Главная
+
+Back up your data
+Back-up van je gegevens
+Verilerini yedekle
+Daten sichern
+Copia de tus datos
+备份数据
+Копия данных
+
+© {n} TropVerse · Made by Trop · Your data stays in this browser.
+© {n} TropVerse · Gemaakt door Trop · Je gegevens blijven in deze browser.
+© {n} TropVerse · Trop yapımı · Verilerin bu tarayıcıda kalır.
+© {n} TropVerse · Von Trop · Deine Daten bleiben in diesem Browser.
+© {n} TropVerse · Hecho por Trop · Tus datos se quedan en este navegador.
+© {n} TropVerse · Trop 制作 · 数据保存在本浏览器。
+© {n} TropVerse · Сделано Trop · Данные остаются в этом браузере.
+
+Made by Trop
+Gemaakt door Trop
+Trop yapımı
+Von Trop
+Hecho por Trop
+Trop 制作
+Сделано Trop
+
+Your data syncs with your account.
+Je gegevens synchroniseren met je account.
+Verilerin hesabınla eşitlenir.
+Deine Daten werden mit deinem Konto synchronisiert.
+Tus datos se sincronizan con tu cuenta.
+数据与你的账户同步。
+Данные синхронизируются с аккаунтом.
+
+Your data stays in this browser.
+Je gegevens blijven in deze browser.
+Verilerin bu tarayıcıda kalır.
+Deine Daten bleiben in diesem Browser.
+Tus datos se quedan en este navegador.
+数据保存在本浏览器。
+Данные остаются в этом браузере.
+
+Skip to content
+Naar de inhoud
+İçeriğe geç
+Zum Inhalt
+Saltar al contenido
+跳到内容
+К содержимому
+
+Offline · your tools still work
+Offline · je tools werken nog
+Çevrimdışı · araçların yine çalışır
+Offline · deine Tools funktionieren weiter
+Sin conexión · tus herramientas siguen funcionando
+离线 · 工具仍可使用
+Нет сети · инструменты работают
+
+A newer version of TropVerse is ready.
+Er is een nieuwe versie van TropVerse.
+TropVerse'ün yeni sürümü hazır.
+Eine neue Version von TropVerse ist da.
+Hay una versión nueva de TropVerse.
+TropVerse 有新版本。
+Доступна новая версия TropVerse.
+
+Refresh
+Vernieuwen
+Yenile
+Neu laden
+Actualizar
+刷新
+Обновить
+
+Update
+Bijwerken
+Güncelle
+Aktualisieren
+Actualizar
+更新
+Обновить
+
+Couldn't open the themes. Check your connection and try again.
+Thema's openen mislukt. Controleer je verbinding en probeer opnieuw.
+Temalar açılamadı. Bağlantını kontrol edip tekrar dene.
+Themes ließen sich nicht öffnen. Prüfe deine Verbindung.
+No se pudieron abrir los temas. Revisa tu conexión.
+无法打开主题。请检查网络后重试。
+Не удалось открыть темы. Проверь соединение.
+
+Couldn't open your account. Check your connection and try again.
+Account openen mislukt. Controleer je verbinding en probeer opnieuw.
+Hesabın açılamadı. Bağlantını kontrol edip tekrar dene.
+Dein Konto ließ sich nicht öffnen. Prüfe deine Verbindung.
+No se pudo abrir tu cuenta. Revisa tu conexión.
+无法打开账户。请检查网络后重试。
+Не удалось открыть аккаунт. Проверь соединение.
+
+Send to another tool
+Naar een andere tool sturen
+Başka bir araca gönder
+An anderes Tool senden
+Enviar a otra herramienta
+发送到其他工具
+Отправить в другой инструмент
+
+Save as a note
+Als notitie bewaren
+Not olarak kaydet
+Als Notiz speichern
+Guardar como nota
+存为笔记
+Сохранить как заметку
+
+Make flashcards
+Flashcards maken
+Bilgi kartı yap
+Karteikarten erstellen
+Crear tarjetas
+制作抽认卡
+Сделать карточки
+
+Add to shopping list
+Op boodschappenlijst zetten
+Alışveriş listesine ekle
+Auf die Einkaufsliste
+Añadir a la compra
+加入购物清单
+В список покупок
+
+Count and clean the text
+Tekst tellen en opschonen
+Metni say ve temizle
+Text zählen und säubern
+Contar y limpiar el texto
+统计并清理文本
+Посчитать и почистить текст
+
+Turn into a QR code
+Er een QR-code van maken
+QR koda dönüştür
+Als QR-Code
+Convertir en código QR
+生成二维码
+Сделать QR-код
+
+one card per line: front - back
+één kaart per regel: voorkant - achterkant
+her satıra bir kart: ön - arka
+eine Karte pro Zeile: Vorderseite - Rückseite
+una tarjeta por línea: anverso - reverso
+每行一张卡：正面 - 背面
+по карточке в строке: лицо - оборот
+
+one item per line
+één item per regel
+her satıra bir ürün
+ein Eintrag pro Zeile
+un artículo por línea
+每行一项
+по пункту в строке
+
+Couldn't send: storage is full
+Versturen mislukt: opslag is vol
+Gönderilemedi: depolama dolu
+Senden fehlgeschlagen: Speicher voll
+No se pudo enviar: almacenamiento lleno
+发送失败：存储已满
+Не отправлено: хранилище заполнено
+
+Something went wrong there.
+Daar ging iets mis.
+Bir şeyler ters gitti.
+Da ist etwas schiefgelaufen.
+Algo ha fallado.
+出了点问题。
+Что-то пошло не так.
+
+Nothing to send yet
+Nog niets te versturen
+Henüz gönderilecek bir şey yok
+Noch nichts zu senden
+Aún no hay nada que enviar
+暂无可发送内容
+Пока нечего отправить
+
+Copy this, then paste it in Claude (pick Haiku):
+Kopieer dit en plak het in Claude (kies Haiku):
+Bunu kopyala ve Claude'a yapıştır (Haiku'yu seç):
+Kopiere das und füge es in Claude ein (wähle Haiku):
+Copia esto y pégalo en Claude (elige Haiku):
+复制后粘贴到 Claude（选择 Haiku）：
+Скопируй и вставь в Claude (выбери Haiku):
+
+Copied. In Claude, pick Haiku, then paste and send.
+Gekopieerd. Kies in Claude Haiku, plak en verstuur.
+Kopyalandı. Claude'da Haiku'yu seç, yapıştır ve gönder.
+Kopiert. In Claude Haiku wählen, einfügen und senden.
+Copiado. En Claude elige Haiku, pega y envía.
+已复制。在 Claude 中选择 Haiku，粘贴并发送。
+Скопировано. В Claude выбери Haiku, вставь и отправь.

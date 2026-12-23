@@ -1,0 +1,1041 @@
+# levels
+Amateur
+Amateur
+Amatör
+Amateur
+Aficionado
+新手
+Новичок
+
+Intermediate
+Gemiddeld
+Orta seviye
+Fortgeschrittener Anfänger
+Intermedio
+进阶
+Средний
+
+Advanced
+Gevorderd
+İleri
+Fortgeschritten
+Avanzado
+熟练
+Продвинутый
+
+Expert
+Expert
+Uzman
+Experte
+Experto
+专家
+Эксперт
+
+Professional
+Professional
+Profesyonel
+Profi
+Profesional
+专业
+Профи
+
+World-class
+Wereldklasse
+Dünya çapında
+Weltklasse
+De clase mundial
+世界级
+Мировой класс
+
+Intergalactic
+Intergalactisch
+Galaksiler arası
+Intergalaktisch
+Intergaláctico
+星际
+Межгалактический
+
+Extraterrestrial
+Buitenaards
+Dünya dışı
+Außerirdisch
+Extraterrestre
+外星级
+Внеземной
+
+Cosmic legend
+Kosmische legende
+Kozmik efsane
+Kosmische Legende
+Leyenda cósmica
+宇宙传奇
+Космическая легенда
+
+Curious
+Nieuwsgierig
+Meraklı
+Neugierig
+Curioso
+好奇
+Любопытный
+
+Use 5 different tools
+Gebruik 5 verschillende tools
+5 farklı araç kullan
+Nutze 5 verschiedene Tools
+Usa 5 herramientas distintas
+使用 5 种工具
+Используй 5 разных инструментов
+
+Globetrotter
+Globetrotter
+Gezgin
+Globetrotter
+Trotamundos
+环游者
+Путешественник
+
+Use 15 different tools
+Gebruik 15 verschillende tools
+15 farklı araç kullan
+Nutze 15 verschiedene Tools
+Usa 15 herramientas distintas
+使用 15 种工具
+Используй 15 разных инструментов
+
+Whole universe
+Heel het universum
+Tüm evren
+Ganzes Universum
+Todo el universo
+全宇宙
+Вся вселенная
+
+Use 25 different tools
+Gebruik 25 verschillende tools
+25 farklı araç kullan
+Nutze 25 verschiedene Tools
+Usa 25 herramientas distintas
+使用 25 种工具
+Используй 25 разных инструментов
+
+Warming up
+Opwarmen
+Isınma
+Aufwärmen
+Calentando
+热身
+Разогрев
+
+3 days in a row
+3 dagen op rij
+Üst üste 3 gün
+3 Tage in Folge
+3 días seguidos
+连续 3 天
+3 дня подряд
+
+Full week
+Hele week
+Tam hafta
+Ganze Woche
+Semana completa
+整整一周
+Целая неделя
+
+7 days in a row
+7 dagen op rij
+Üst üste 7 gün
+7 Tage in Folge
+7 días seguidos
+连续 7 天
+7 дней подряд
+
+Unstoppable
+Niet te stoppen
+Durdurulamaz
+Unaufhaltsam
+Imparable
+势不可挡
+Неудержимый
+
+30 days in a row
+30 dagen op rij
+Üst üste 30 gün
+30 Tage in Folge
+30 días seguidos
+连续 30 天
+30 дней подряд
+
+Challenger
+Uitdager
+Meydan okuyan
+Herausforderer
+Retador
+挑战者
+Претендент
+
+Win a friend battle
+Win een duel met een vriend
+Bir arkadaş düellosu kazan
+Gewinne ein Duell mit Freunden
+Gana un duelo con un amigo
+赢一场好友对战
+Выиграй битву с другом
+
+Undefeated spirit
+Onverslaanbare geest
+Yenilmez ruh
+Unbesiegbar
+Espíritu invicto
+不败斗志
+Несгибаемый дух
+
+Win 10 friend battles
+Win 10 duels met vrienden
+10 arkadaş düellosu kazan
+Gewinne 10 Duelle mit Freunden
+Gana 10 duelos con amigos
+赢 10 场好友对战
+Выиграй 10 битв с друзьями
+
+Full check-up
+Volledige check
+Tam kontrol
+Komplett-Check
+Chequeo completo
+全面体检
+Полная проверка
+
+Try every TropBench test
+Probeer elke TropBench-test
+Tüm TropBench testlerini dene
+Probiere jeden TropBench-Test
+Prueba todos los tests de TropBench
+尝试 TropBench 的全部测试
+Пройди все тесты TropBench
+
+Lightning
+Bliksem
+Yıldırım
+Blitz
+Rayo
+闪电
+Молния
+
+Average under 220 ms in Reaction time
+Gemiddeld onder 220 ms bij reactietijd
+Tepki süresinde ortalama 220 ms altı
+Im Schnitt unter 220 ms Reaktionszeit
+Media inferior a 220 ms en reacción
+反应时间平均低于 220 毫秒
+Средняя реакция быстрее 220 мс
+
+Know-it-all
+Weetal
+Çok bilmiş
+Besserwisser
+Sabelotodo
+万事通
+Всезнайка
+
+100 right answers in Trivia
+100 goede antwoorden in Trivia
+Bilgi yarışmasında 100 doğru
+100 richtige Quizantworten
+100 aciertos en Trivia
+问答答对 100 题
+100 верных ответов в викторине
+
+Perfect ten
+Perfecte tien
+Kusursuz on
+Perfekte Zehn
+Diez perfecto
+十全十美
+Десять из десяти
+
+10 out of 10 in a Classic quiz
+10 uit 10 in een klassieke quiz
+Klasik testte 10'da 10
+10 von 10 im Klassik-Quiz
+10 de 10 en un quiz clásico
+经典问答 10 题全对
+10 из 10 в классической викторине
+
+Number cruncher
+Cijferkraker
+Sayı canavarı
+Zahlenfuchs
+Devoranúmeros
+数字高手
+Мастер чисел
+
+Solve 10 sudokus
+Los 10 sudoku's op
+10 sudoku çöz
+Löse 10 Sudokus
+Resuelve 10 sudokus
+解出 10 个数独
+Реши 10 судоку
+
+Fast fingers
+Snelle vingers
+Hızlı parmaklar
+Flinke Finger
+Dedos rápidos
+指速如飞
+Быстрые пальцы
+
+Type 60 words a minute
+Typ 60 woorden per minuut
+Dakikada 60 kelime yaz
+Tippe 60 Wörter pro Minute
+Escribe 60 palabras por minuto
+每分钟打 60 词
+Печатай 60 слов в минуту
+
+Map reader
+Kaartlezer
+Harita okuyucu
+Kartenleser
+Lector de mapas
+读图高手
+Знаток карт
+
+Learn 5 GeoGuessr lessons in TropMeta
+Leer 5 GeoGuessr-lessen in TropMeta
+TropMeta'da 5 GeoGuessr dersi öğren
+Lerne 5 GeoGuessr-Lektionen in TropMeta
+Aprende 5 lecciones de GeoGuessr en TropMeta
+在 TropMeta 学完 5 节 GeoGuessr 课
+Пройди 5 уроков GeoGuessr в TropMeta
+
+Tactician
+Tacticus
+Taktisyen
+Taktiker
+Estratega
+战术家
+Тактик
+
+Learn 5 chess lessons in TropMeta
+Leer 5 schaaklessen in TropMeta
+TropMeta'da 5 satranç dersi öğren
+Lerne 5 Schachlektionen in TropMeta
+Aprende 5 lecciones de ajedrez en TropMeta
+在 TropMeta 学完 5 节象棋课
+Пройди 5 уроков шахмат в TropMeta
+
+Good memory
+Goed geheugen
+İyi hafıza
+Gutes Gedächtnis
+Buena memoria
+好记性
+Хорошая память
+
+Study flashcards on 7 days
+Oefen flashcards op 7 dagen
+7 gün bilgi kartı çalış
+Lerne an 7 Tagen Karteikarten
+Repasa tarjetas 7 días
+在 7 天里复习抽认卡
+Учи карточки 7 дней
+
+Polyglot
+Polyglot
+Çok dilli
+Sprachtalent
+Políglota
+语言达人
+Полиглот
+
+Practise a language course on 7 days
+Oefen een taalcursus op 7 dagen
+7 gün dil kursu çalış
+Übe an 7 Tagen einen Sprachkurs
+Practica un curso de idiomas 7 días
+在 7 天里练习语言课程
+Занимайся языковым курсом 7 дней
+
+Coder
+Programmeur
+Kodcu
+Coder
+Programador
+程序员
+Кодер
+
+Solve 25 TropCode exercises
+Los 25 TropCode-oefeningen op
+25 TropCode alıştırması çöz
+Löse 25 TropCode-Übungen
+Resuelve 25 ejercicios de TropCode
+完成 25 道 TropCode 练习
+Реши 25 заданий TropCode
+
+Beat maker
+Beatmaker
+Ritim ustası
+Beatbauer
+Creador de ritmos
+节拍大师
+Битмейкер
+
+Save 3 beats in TropMusic
+Bewaar 3 beats in TropMusic
+TropMusic'te 3 ritim kaydet
+Speichere 3 Beats in TropMusic
+Guarda 3 ritmos en TropMusic
+在 TropMusic 保存 3 段节拍
+Сохрани 3 бита в TropMusic
+
+Strong start
+Sterke start
+Güçlü başlangıç
+Starker Start
+Buen comienzo
+良好开端
+Мощный старт
+
+Log 10 workouts
+Log 10 trainingen
+10 antrenman kaydet
+Trage 10 Trainings ein
+Registra 10 entrenos
+记录 10 次训练
+Запиши 10 тренировок
+
+Iron habit
+IJzeren gewoonte
+Demir alışkanlık
+Eiserne Gewohnheit
+Hábito de hierro
+钢铁习惯
+Железная привычка
+
+Log 50 workouts
+Log 50 trainingen
+50 antrenman kaydet
+Trage 50 Trainings ein
+Registra 50 entrenos
+记录 50 次训练
+Запиши 50 тренировок
+
+Goal reached
+Doel bereikt
+Hedefe ulaşıldı
+Ziel erreicht
+Meta cumplida
+目标达成
+Цель достигнута
+
+Fill a savings goal in TropMoney
+Haal een spaardoel in TropMoney
+TropMoney'de bir birikim hedefini doldur
+Erreiche ein Sparziel in TropMoney
+Completa una meta de ahorro en TropMoney
+在 TropMoney 完成一个储蓄目标
+Накопи на цель в TropMoney
+
+Daily player
+Dagelijkse speler
+Günlük oyuncu
+Stammspieler
+Jugador diario
+每日玩家
+Игрок дня
+
+Play the daily challenges on 10 days
+Speel de dagelijkse uitdagingen op 10 dagen
+10 gün günlük görevleri oyna
+Spiele an 10 Tagen die Tagesaufgaben
+Juega los retos diarios 10 días
+在 10 天里参加每日挑战
+Играй в ежедневные задания 10 дней
+
+Boss slayer
+Baasverslager
+Boss avcısı
+Bossbezwinger
+Matajefes
+屠龙者
+Победитель босса
+
+Beat the boss of the week
+Versla de baas van de week
+Haftanın boss'unu yen
+Besiege den Boss der Woche
+Vence al jefe de la semana
+击败本周首领
+Победи босса недели
+
+Giant killer
+Reuzendoder
+Dev avcısı
+Riesentöter
+Matagigantes
+巨人杀手
+Гроза гигантов
+
+Beat 5 weekly bosses
+Versla 5 weekbazen
+5 haftalık boss yen
+Besiege 5 Wochenbosse
+Vence a 5 jefes semanales
+击败 5 个周首领
+Победи 5 боссов недели
+
+Untouchable
+Onaantastbaar
+Dokunulmaz
+Unantastbar
+Intocable
+毫发无伤
+Неуязвимый
+
+Beat a weekly boss without losing a heart
+Versla een weekbaas zonder een hart te verliezen
+Hiç can kaybetmeden haftalık boss yen
+Besiege einen Wochenboss ohne Herzverlust
+Vence a un jefe semanal sin perder vidas
+不失一颗心击败周首领
+Победи босса, не потеряв ни одной жизни
+
+Level {n} · {x}
+Level {n} · {x}
+Seviye {n} · {x}
+Level {n} · {x}
+Nivel {n} · {x}
+等级 {n} · {x}
+Уровень {n} · {x}
+
+Progress to level {n}
+Voortgang naar level {n}
+Seviye {n} için ilerleme
+Fortschritt zu Level {n}
+Progreso al nivel {n}
+升到 {n} 级的进度
+Прогресс до уровня {n}
+
+{n} XP to level {n1}
+Nog {n} XP tot level {n1}
+Seviye {n1} için {n} XP
+Noch {n} XP bis Level {n1}
+{n} XP para el nivel {n1}
+距 {n1} 级还差 {n} XP
+{n} XP до уровня {n1}
+
+{n} today
+{n} vandaag
+bugün {n}
+{n} heute
+{n} hoy
+今天 {n}
+{n} сегодня
+
+{n} XP to level {n1} · {x}
+Nog {n} XP tot level {n1} · {x}
+Seviye {n1} için {n} XP · {x}
+Noch {n} XP bis Level {n1} · {x}
+{n} XP para el nivel {n1} · {x}
+距 {n1} 级还差 {n} XP · {x}
+{n} XP до уровня {n1} · {x}
+
+Themes
+Thema's
+Temalar
+Themes
+Temas
+主题
+Темы
+
+Badges {n}/{n1}
+Badges {n}/{n1}
+Rozetler {n}/{n1}
+Abzeichen {n}/{n1}
+Insignias {n}/{n1}
+徽章 {n}/{n1}
+Значки {n}/{n1}
+
+Close
+Sluiten
+Kapat
+Schließen
+Cerrar
+关闭
+Закрыть
+
+Streak
+Reeks
+Seri
+Serie
+Racha
+连续天数
+Серия
+
+{n} days
+{n} dag|{n} dagen
+{n} gün
+{n} Tag|{n} Tage
+{n} día|{n} días
+{n} 天
+{n} день|{n} дня|{n} дней
+
+{n} day
+{n} dag
+{n} gün
+{n} Tag
+{n} día
+{n} 天
+{n} день
+
+Battles won
+Gewonnen duels
+Kazanılan düello
+Gewonnene Duelle
+Duelos ganados
+对战胜场
+Побед в битвах
+
+You earn 10 XP for things you do in the tools, 20 extra for the first one each day, and {n} for a badge. Harder things give more.
+Je krijgt 10 XP voor dingen in de tools, 20 extra voor de eerste van de dag en {n} voor een badge. Moeilijkere dingen leveren meer op.
+Araçlarda yaptığın her şey 10 XP, günün ilki 20 XP ek, rozet {n} XP kazandırır. Zor işler daha çok verir.
+Für Aktionen in den Tools gibt es 10 XP, 20 extra für die erste des Tages und {n} für ein Abzeichen. Schwereres bringt mehr.
+Ganas 10 XP por lo que haces en las herramientas, 20 extra por lo primero del día y {n} por insignia. Lo difícil da más.
+在工具中每完成一件事得 10 XP，每天第一件额外 20，徽章 {n}。越难得越多。
+За действия в инструментах даётся 10 XP, за первое в день ещё 20, за значок {n}. За сложное больше.
+
+Show a small “+10 XP” when I earn some
+Toon een kleine “+10 XP” als ik punten verdien
+XP kazanınca küçük bir “+10 XP” göster
+Kleines „+10 XP“ anzeigen, wenn ich welche bekomme
+Mostrar un pequeño “+10 XP” cuando gane puntos
+获得经验时显示“+10 XP”
+Показывать маленькое «+10 XP» при начислении
+
+Earned {x}
+Behaald op {x}
+Kazanıldı: {x}
+Erhalten am {x}
+Conseguida el {x}
+获得于 {x}
+Получен {x}
+
+{n} of {n1}
+{n} van {n1}
+{n}/{n1}
+{n} von {n1}
+{n} de {n1}
+{n}/{n1}
+{n} из {n1}
+
+Level {n}! New title: {x}.
+Level {n}! Nieuwe titel: {x}.
+Seviye {n}! Yeni unvan: {x}.
+Level {n}! Neuer Titel: {x}.
+¡Nivel {n}! Nuevo título: {x}.
+{n} 级！新称号：{x}。
+Уровень {n}! Новое звание: {x}.
+
+Level {n}!
+Level {n}!
+Seviye {n}!
+Level {n}!
+¡Nivel {n}!
+{n} 级！
+Уровень {n}!
+
+{n} new badges
+{n} nieuwe badge|{n} nieuwe badges
+{n} yeni rozet
+{n} neues Abzeichen|{n} neue Abzeichen
+{n} insignia nueva|{n} insignias nuevas
+{n} 个新徽章
+{n} новый значок|{n} новых значка|{n} новых значков
+
+New badge: {x}
+Nieuwe badge: {x}
+Yeni rozet: {x}
+Neues Abzeichen: {x}
+Nueva insignia: {x}
+新徽章：{x}
+Новый значок: {x}
+
+# themes
+House style
+Huisstijl
+Varsayılan stil
+Hausstil
+Estilo de la casa
+默认风格
+Фирменный стиль
+
+Lagoon
+Lagune
+Lagün
+Lagune
+Laguna
+泻湖
+Лагуна
+
+Sunset
+Zonsondergang
+Gün batımı
+Sonnenuntergang
+Atardecer
+日落
+Закат
+
+Forest
+Bos
+Orman
+Wald
+Bosque
+森林
+Лес
+
+Blossom
+Bloesem
+Çiçek
+Blüte
+Flor
+花开
+Цветение
+
+Midnight
+Middernacht
+Gece yarısı
+Mitternacht
+Medianoche
+午夜
+Полночь
+
+Nebula
+Nevel
+Nebula
+Nebel
+Nebulosa
+星云
+Туманность
+
+Ember
+Gloed
+Kor
+Glut
+Brasa
+余烬
+Уголёк
+
+Aurora
+Poollicht
+Kutup ışığı
+Polarlicht
+Aurora
+极光
+Аврора
+
+Gold rush
+Goudkoorts
+Altına hücum
+Goldrausch
+Fiebre del oro
+淘金热
+Золотая лихорадка
+
+Supernova
+Supernova
+Süpernova
+Supernova
+Supernova
+超新星
+Сверхновая
+
+Orbit
+Baan
+Yörünge
+Umlaufbahn
+Órbita
+轨道
+Орбита
+
+Two moons
+Twee manen
+İki ay
+Zwei Monde
+Dos lunas
+双月
+Две луны
+
+Heartbeat
+Hartslag
+Kalp atışı
+Herzschlag
+Latido
+心跳
+Сердцебиение
+
+Bouncy
+Stuiterend
+Zıpzıp
+Hüpfend
+Saltarín
+弹跳
+Прыгучий
+
+Comet
+Komeet
+Kuyruklu yıldız
+Komet
+Cometa
+彗星
+Комета
+
+Day and night
+Dag en nacht
+Gece ve gündüz
+Tag und Nacht
+Día y noche
+昼夜
+День и ночь
+
+Atom
+Atoom
+Atom
+Atom
+Átomo
+原子
+Атом
+
+Starlight
+Sterrenlicht
+Yıldız ışığı
+Sternenlicht
+Luz de estrellas
+星光
+Звёздный свет
+
+Big bang
+Oerknal
+Büyük patlama
+Urknall
+Big bang
+大爆炸
+Большой взрыв
+
+No frame
+Geen lijst
+Çerçevesiz
+Kein Rahmen
+Sin marco
+无边框
+Без рамки
+
+Ring
+Ring
+Halka
+Ring
+Anillo
+圆环
+Кольцо
+
+Stitches
+Stiksels
+Dikişler
+Nähte
+Puntadas
+缝线
+Стежки
+
+Petals
+Bloemblaadjes
+Taç yapraklar
+Blütenblätter
+Pétalos
+花瓣
+Лепестки
+
+Laurel
+Lauwerkrans
+Defne
+Lorbeer
+Laurel
+月桂
+Лавр
+
+Own moon
+Eigen maan
+Kendi ayın
+Eigener Mond
+Luna propia
+专属月亮
+Своя луна
+
+Rainbow
+Regenboog
+Gökkuşağı
+Regenbogen
+Arcoíris
+彩虹
+Радуга
+
+Crown
+Kroon
+Taç
+Krone
+Corona
+皇冠
+Корона
+
+Cosmic
+Kosmisch
+Kozmik
+Kosmisch
+Cósmico
+宇宙
+Космос
+
+Colours
+Kleuren
+Renkler
+Farben
+Colores
+颜色
+Цвета
+
+Logo animation
+Logo-animatie
+Logo animasyonu
+Logo-Animation
+Animación del logo
+徽标动画
+Анимация логотипа
+
+Profile frame
+Profiellijst
+Profil çerçevesi
+Profilrahmen
+Marco de perfil
+头像框
+Рамка профиля
+
+logo animation
+logo-animatie
+logo animasyonu
+Logo-Animation
+animación del logo
+徽标动画
+анимация логотипа
+
+profile frame
+profiellijst
+profil çerçevesi
+Profilrahmen
+marco de perfil
+头像框
+рамка профиля
+
+You're level {n}, with {n1} of {n2} unlocked. Next: {x1} ({x2}) at level {n3}, {n4} XP to go.
+Je bent level {n}, met {n1} van {n2} vrijgespeeld. Volgende: {x1} ({x2}) op level {n3}, nog {n4} XP.
+Seviye {n}: {n2} temadan {n1} açık. Sıradaki: {x1} ({x2}), seviye {n3}'te, {n4} XP kaldı.
+Du bist Level {n}, {n1} von {n2} freigeschaltet. Als Nächstes: {x1} ({x2}) ab Level {n3}, noch {n4} XP.
+Eres nivel {n}, con {n1} de {n2} desbloqueados. Siguiente: {x1} ({x2}) en el nivel {n3}, faltan {n4} XP.
+你是 {n} 级，已解锁 {n1}/{n2}。下一个：{n3} 级解锁 {x1}（{x2}），还差 {n4} XP。
+У тебя уровень {n}, открыто {n1} из {n2}. Дальше: {x1} ({x2}) на уровне {n3}, осталось {n4} XP.
+
+You have them all.
+Je hebt ze allemaal.
+Hepsine sahipsin.
+Du hast alle.
+Ya los tienes todos.
+你已全部解锁。
+У тебя есть все.
+
+Tap a locked one to try it.
+Tik op een vergrendelde om hem te proberen.
+Denemek için kilitli birine dokun.
+Tippe auf ein gesperrtes, um es auszuprobieren.
+Toca uno bloqueado para probarlo.
+点按未解锁项即可试用。
+Нажми на закрытую, чтобы примерить.
+
+Keep each tool's own colour, and only change the background
+Houd de kleur van elke tool en verander alleen de achtergrond
+Her aracın rengi kalsın, yalnızca arka plan değişsin
+Farbe jedes Tools behalten, nur den Hintergrund ändern
+Mantener el color de cada herramienta y cambiar solo el fondo
+保留各工具原色，只换背景
+Сохранить цвет инструментов, менять только фон
+
+Your picture and its frame show in the top bar once you sign in.
+Je foto en lijst verschijnen in de bovenbalk zodra je inlogt.
+Resmin ve çerçevesi giriş yapınca üst çubukta görünür.
+Bild und Rahmen erscheinen oben, sobald du angemeldet bist.
+Tu foto y su marco aparecen arriba al iniciar sesión.
+登录后，头像和边框会显示在顶栏。
+Фото и рамка появятся в верхней панели после входа.
+
+In use
+In gebruik
+Kullanımda
+Aktiv
+En uso
+使用中
+Используется
+
+Trying it
+Aan het proberen
+Deneniyor
+Wird getestet
+Probando
+试用中
+Примерка
+
+Unlocked
+Vrijgespeeld
+Açık
+Freigeschaltet
+Desbloqueado
+已解锁
+Открыто
+
+Level {n}
+Level {n}
+Seviye {n}
+Level {n}
+Nivel {n}
+{n} 级
+Уровень {n}
+
+Trying {x}. It's yours at level {n}, {n1} XP to go.
+Je probeert {x}. Hij is van jou op level {n}, nog {n1} XP.
+{x} deneniyor. Seviye {n}'te senin, {n1} XP kaldı.
+{x} im Test. Ab Level {n} gehört es dir, noch {n1} XP.
+Probando {x}. Es tuyo en el nivel {n}, faltan {n1} XP.
+正在试用 {x}。{n} 级即可拥有，还差 {n1} XP。
+Примерка: {x}. Станет твоим на уровне {n}, осталось {n1} XP.
+
+Use it
+Gebruiken
+Kullan
+Verwenden
+Usar
+使用
+Выбрать
+
+Stop trying
+Stoppen met proberen
+Denemeyi bırak
+Test beenden
+Dejar de probar
+停止试用
+Прекратить
+
+One moment, still loading. Try again.
+Nog even laden. Probeer opnieuw.
+Hâlâ yükleniyor. Tekrar dene.
+Lädt noch. Versuch es erneut.
+Aún cargando. Inténtalo de nuevo.
+仍在加载，请重试。
+Ещё загружается. Попробуй снова.

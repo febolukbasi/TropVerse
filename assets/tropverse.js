@@ -154,6 +154,38 @@
     } catch (e) {}
   }
 
+  /* ---- Language ------------------------------------------------------- */
+  // English is built in. Another language loads assets/i18n.js and its dictionary before the page is
+  // drawn; anything without a translation stays English.
+  var KEY_LANG = "tropverse.lang";
+  var LANGS = [["en", "English"], ["nl", "Nederlands"], ["de", "Deutsch"], ["es", "Español"], ["tr", "Türkçe"], ["ru", "Русский"], ["zh", "中文"]];
+  function knownLang(code) { return LANGS.some(function (l) { return l[0] === code; }); }
+  var lang = read(KEY_LANG, "en");
+  if (!knownLang(lang)) lang = "en";
+  if (lang !== "en") {
+    window.TropLang = lang;
+    root.lang = lang === "zh" ? "zh-CN" : lang;
+    var files = [base + "assets/i18n.js", base + "assets/i18n/" + lang + ".js"];
+    if (document.readyState === "loading") // written here so it runs before the tool's own scripts
+      document.write(files.map(function (f) { return '<script src="' + f.replace(/"/g, "&quot;") + '"><\/script>'; }).join(""));
+    else files.forEach(function (f) { var sc = document.createElement("script"); sc.src = f; sc.async = false; document.head.appendChild(sc); });
+  }
+  function t(text) { return window.TropI18n ? window.TropI18n.t(text) : text; }
+  function setLang(code) {
+    if (!knownLang(code) || code === lang) return;
+    write(KEY_LANG, code);
+    location.reload();
+  }
+  // the browser's language is only a suggestion, made once
+  function suggestLang() {
+    if (read(KEY_LANG, null) !== null) return;
+    var want = String(navigator.language || "").slice(0, 2).toLowerCase();
+    var ASK = { nl: ["TropVerse is er ook in het Nederlands.", "Overschakelen"], de: ["TropVerse gibt es auch auf Deutsch.", "Umschalten"], es: ["TropVerse también está en español.", "Cambiar"], tr: ["TropVerse Türkçe de kullanılabilir.", "Geçiş yap"], ru: ["TropVerse есть и на русском.", "Переключить"], zh: ["TropVerse 也提供中文版。", "切换"] };
+    if (!ASK[want]) return;
+    write(KEY_LANG, "en");
+    updateBar(ASK[want][0], ASK[want][1], function () { setLang(want); });
+  }
+
   /* ---- Site colour (before first paint) -------------------------------- */
   var mine = find(siteId);
   var siteColor = opt("color") || (mine && mine.color) || "";
@@ -573,7 +605,7 @@
     var items = ordered
       .map(function (s) {
         return (
-          '<a class="tv-switcher__item" href="' + siteUrl(s) + '" data-q="' + esc((s.name + " " + s.desc + " " + s.cat).toLowerCase()) + '"' +
+          '<a class="tv-switcher__item" href="' + siteUrl(s) + '" data-q="' + esc((s.name + " " + s.desc + " " + s.cat + " " + t(s.desc) + " " + t(s.cat)).toLowerCase()) + '"' +
           (mine && s.id === mine.id ? ' aria-current="page"' : "") + ">" +
           '<span class="tv-switcher__icon" aria-hidden="true" style="--c:' + esc(s.color) + '">' + glyph(s) + "</span>" +
           '<span class="tv-switcher__text"><span class="tv-switcher__name">' + esc(s.name) + (favs.indexOf(s.id) >= 0 ? ' <span class="tv-switcher__fav" title="Favourite">★</span>' : recent.indexOf(s.id) >= 0 ? ' <span class="tv-switcher__recent" title="Used recently">recent</span>' : "") +
@@ -595,6 +627,8 @@
       "</div>" +
       '<a class="tv-bar__home" href="' + siteUrl(hub) + '" aria-label="TropVerse home">' + logoMark(getSkin().logo) + '<span class="tv-bar__word">TropVerse</span></a>' +
       '<div class="tv-bar__side tv-bar__side--end">' +
+      '<label class="tv-bar__btn tv-bar__lang" translate="no" title="Language"><span aria-hidden="true">' + lang.toUpperCase() + "</span>" +
+      '<select aria-label="Language">' + LANGS.map(function (l) { return '<option value="' + l[0] + '"' + (l[0] === lang ? " selected" : "") + ">" + l[1] + "</option>"; }).join("") + "</select></label>" +
       '<button class="tv-bar__btn tv-bar__btn--icon" type="button" data-tv="theme" aria-label="Switch light or dark theme" title="Light or dark">' +
       ICON_SUN + ICON_MOON + "</button>" +
       '<button class="tv-bar__me" type="button" data-tv="account" aria-haspopup="dialog"></button>' +
@@ -625,7 +659,7 @@
       stuffBox.hidden = !found.length;
       stuffBox.innerHTML = found.length ? '<div class="tv-switcher__label">In your tools</div>' + found.map(function (r) {
         var site = find(r.site);
-        return '<a class="tv-switcher__hit" href="' + (site ? pageUrl(r.site) : "#") + (r.hash || "") + '"><span class="tv-switcher__dot" style="background:' + (site ? site.color : "#888") + '">' + (site ? glyph(site) : "") + '</span><span class="tv-switcher__hittext"><b>' + esc(r.title) + "</b><small>" + esc((site ? site.name : "") + (r.sub ? " · " + r.sub : "")) + "</small></span></a>";
+        return '<a class="tv-switcher__hit" href="' + (site ? pageUrl(r.site) : "#") + (r.hash || "") + '"><span class="tv-switcher__dot" style="background:' + (site ? site.color : "#888") + '">' + (site ? glyph(site) : "") + '</span><span class="tv-switcher__hittext" translate="no"><b>' + esc(r.title) + "</b><small>" + esc((site ? site.name : "") + (r.sub ? " · " + r.sub : "")) + "</small></span></a>";
       }).join("") : "";
       none.hidden = shown > 0 || found.length > 0 || q.length > 2;
     }
@@ -704,6 +738,7 @@
         else open(sw.hidden);
       }
     });
+    bar.querySelector(".tv-bar__lang select").addEventListener("change", function (e) { setLang(e.target.value); });
     bar.querySelector('[data-tv="theme"]').addEventListener("click", toggleTheme);
     bar.querySelector('[data-tv="account"]').addEventListener("click", function () { openAccount(); });
     showMe(bar);
@@ -1064,7 +1099,7 @@
     loadCloud();
     loadLevels();
     offlineBadge();
-    if (!framed) lateToast();
+    if (!framed) { lateToast(); suggestLang(); }
     if (framed) { root.classList.add("tv-framed"); return; }
 
     // A page without data-site gets no shared chrome.
@@ -1160,6 +1195,10 @@
     setTheme: setTheme,
     toggleTheme: toggleTheme,
     toast: toast,
+    t: t,
+    lang: lang,
+    langs: LANGS,
+    setLang: setLang,
     askClaude: askClaude,
     esc: esc,
     // Small storage helpers for the TropVerse tools: TropVerse.load("tropsubs.v1", {...})
