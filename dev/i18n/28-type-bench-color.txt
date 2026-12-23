@@ -1,0 +1,1759 @@
+Type faster,
+Typ sneller,
+Daha hızlı yaz,
+Schneller tippen,
+Teclea más rápido,
+打得更快，
+Печатай быстрее,
+
+make fewer typos.
+maak minder fouten.
+daha az hata yap.
+weniger vertippen.
+con menos errores.
+错得更少。
+ошибайся реже.
+
+Start typing and the timer starts. TropType measures your words per minute and accuracy, keeps your best scores, and lets you practise with English, Dutch or your own text.
+Begin te typen en de tijd loopt. TropType meet woorden per minuut en nauwkeurigheid, bewaart je beste scores en laat je oefenen met Engels, Nederlands of eigen tekst.
+Yazmaya başla, süre başlasın. TropType dakikadaki sözcük ve doğruluğu ölçer, en iyilerini saklar; İngilizce, Felemenkçe veya kendi metninle çalış.
+Lostippen, die Zeit läuft. TropType misst Wörter pro Minute und Genauigkeit, merkt sich Bestwerte und übt mit Englisch, Niederländisch oder eigenem Text.
+Empieza a teclear y corre el tiempo. TropType mide palabras por minuto y precisión, guarda tus récords y practicas en inglés, neerlandés o tu texto.
+开始打字即开始计时。TropType 测量每分钟字数和准确率，保存最好成绩，可用英语、荷兰语或自定义文本练习。
+Начни печатать — пойдёт таймер. TropType считает слова в минуту и точность, хранит рекорды; тренируйся на английском, нидерландском или своём тексте.
+
+English
+Engels
+İngilizce
+Englisch
+Inglés
+英语
+Английский
+
+Quotes
+Citaten
+Alıntılar
+Zitate
+Citas
+名言
+Цитаты
+
+Code
+Code
+Kod
+Code
+Código
+代码
+Код
+
+My text
+Eigen tekst
+Metnim
+Eigener Text
+Mi texto
+我的文本
+Свой текст
+
+time
+tijd
+süre
+Zeit
+tiempo
+时间
+время
+
+punctuation
+leestekens
+noktalama
+Satzzeichen
+puntuación
+标点
+пунктуация
+
+numbers
+cijfers
+rakam
+Zahlen
+números
+数字
+цифры
+
+Paste the text you want to practise (song lines, vocabulary, code…)
+Plak de tekst die je wilt oefenen (liedjes, woorden, code…)
+Çalışmak istediğin metni yapıştır (şarkı, kelime, kod…)
+Übungstext einfügen (Liedzeilen, Vokabeln, Code…)
+Pega el texto a practicar (letras, vocabulario, código…)
+粘贴想练习的文本（歌词、单词、代码…）
+Вставь текст для тренировки (песни, слова, код…)
+
+Type here
+Typ hier
+Buraya yaz
+Hier tippen
+Escribe aquí
+在此输入
+Печатай здесь
+
+restarts ·
+herstart ·
+yeniden başlatır ·
+Neustart ·
+reinicia ·
+重新开始 ·
+заново ·
+
+Backspace
+Backspace
+Backspace
+Rücktaste
+Retroceso
+退格键
+Backspace
+
+clears a word
+wist een woord
+sözcüğü siler
+löscht ein Wort
+borra una palabra
+删除一个词
+стирает слово
+
+Speed during the test
+Snelheid tijdens de test
+Test sırasında hız
+Tempo im Test
+Velocidad durante la prueba
+测试中的速度
+Скорость во время теста
+
+Again
+Opnieuw
+Tekrar
+Nochmal
+Otra vez
+再来一次
+Ещё раз
+
+Your tests
+Je tests
+Testlerin
+Deine Tests
+Tus pruebas
+你的测试
+Твои тесты
+
+Words per minute over your last tests
+Woorden per minuut in je laatste tests
+Son testlerde dakikadaki sözcük
+Wörter pro Minute in den letzten Tests
+Palabras por minuto en tus últimas pruebas
+最近测试的每分钟字数
+Слова в минуту за последние тесты
+
+When
+Wanneer
+Ne zaman
+Wann
+Cuándo
+时间
+Когда
+
+Test
+Test
+Test
+Test
+Prueba
+测试
+Тест
+
+WPM
+WPM
+DKS
+WPM
+PPM
+WPM
+сл/мин
+
+Accuracy
+Nauwkeurigheid
+Doğruluk
+Genauigkeit
+Precisión
+准确率
+Точность
+
+Raw
+Bruto
+Ham
+Roh
+Bruto
+原始
+Сырая
+
+Do two tests to see your progress here
+Doe twee tests om hier je voortgang te zien
+İlerlemeni görmek için iki test yap
+Mach zwei Tests, um den Fortschritt zu sehen
+Haz dos pruebas para ver tu progreso
+完成两次测试即可看到进步
+Пройди два теста, чтобы увидеть прогресс
+
+After a few tests, the keys you miss most show up here with a practice button.
+Na een paar tests zie je hier je lastigste toetsen met een oefenknop.
+Birkaç testten sonra en çok kaçırdığın tuşlar burada görünür.
+Nach ein paar Tests stehen hier deine Fehlertasten zum Üben.
+Tras varias pruebas verás aquí tus teclas falladas para practicar.
+几次测试后，这里会列出常错按键并可练习。
+После пары тестов здесь появятся проблемные клавиши и тренировка.
+
+Best
+Beste
+En iyi
+Bestwert
+Récord
+最佳
+Лучший
+
+— wpm
+— wpm
+— dks
+— WPM
+— ppm
+— wpm
+— сл/мин
+
+Average, last 10
+Gemiddelde, laatste 10
+Ortalama, son 10
+Schnitt, letzte 10
+Media, últimas 10
+最近 10 次平均
+Среднее за 10
+
+Accuracy, last 10
+Nauwkeurigheid, laatste 10
+Doğruluk, son 10
+Genauigkeit, letzte 10
+Precisión, últimas 10
+最近 10 次准确率
+Точность за 10
+
+Tests
+Tests
+Test
+Tests
+Pruebas
+测试次数
+Тесты
+
+No tests yet.
+Nog geen tests.
+Henüz test yok.
+Noch keine Tests.
+Aún no hay pruebas.
+还没有测试。
+Тестов пока нет.
+
+Tip: slow down a little. Accuracy first, speed follows.
+Tip: iets langzamer. Eerst nauwkeurig, dan snel.
+İpucu: biraz yavaşla. Önce doğruluk, hız sonra gelir.
+Tipp: etwas langsamer. Erst genau, dann schnell.
+Consejo: ve más despacio. Primero precisión, luego velocidad.
+建议：放慢一点，先准后快。
+Совет: чуть медленнее. Сначала точность, скорость придёт.
+
+Clear all test results?
+Alle testresultaten wissen?
+Tüm sonuçlar silinsin mi?
+Alle Ergebnisse löschen?
+¿Borrar todos los resultados?
+清除所有测试结果？
+Стереть все результаты?
+
+Benchmark
+Test
+Sına
+Teste
+Pon a prueba
+测一测
+Проверь
+
+your brain.
+je brein.
+beynini.
+dein Gehirn.
+tu cerebro.
+你的大脑。
+свой мозг.
+
+Eight quick tests of reaction speed, aim and memory, like Human Benchmark but private: every score is saved on your device so you can watch yourself improve.
+Acht snelle tests voor reactie, mikken en geheugen. Privé: elke score blijft op je apparaat, zodat je vooruitgang ziet.
+Tepki, nişan ve hafıza için sekiz hızlı test. Gizli: her skor cihazında kalır, gelişimini izlersin.
+Acht kurze Tests zu Reaktion, Zielen und Gedächtnis. Privat: Ergebnisse bleiben auf deinem Gerät.
+Ocho pruebas rápidas de reacción, puntería y memoria. Privado: todo queda en tu dispositivo para ver tu mejora.
+八个反应、瞄准和记忆小测试。成绩只存本设备，可看到进步。
+Восемь быстрых тестов на реакцию, меткость и память. Результаты только на устройстве — следи за прогрессом.
+
+Want a typing test too? That's in
+Ook een typtest? Die zit in
+Yazma testi de mi? Şurada:
+Auch ein Tipptest? Den gibt's in
+¿Quieres también mecanografía? Está en
+还想测打字？在
+Нужен тест печати? Он в
+
+. Scores stay in this browser.
+. Scores blijven in deze browser.
+. Skorlar bu tarayıcıda kalır.
+. Ergebnisse bleiben in diesem Browser.
+. Las marcas quedan en este navegador.
+。成绩保存在本浏览器。
+. Результаты остаются в браузере.
+
+‹ All tests
+‹ Alle tests
+‹ Tüm testler
+‹ Alle Tests
+‹ Todas las pruebas
+‹ 全部测试
+‹ Все тесты
+
+Challenge a friend with your best
+Daag een vriend uit met je beste score
+En iyinle arkadaşına meydan oku
+Fordere jemanden mit deinem Bestwert
+Reta a alguien con tu récord
+用最好成绩挑战好友
+Брось вызов другу своим рекордом
+
+Reset scores
+Scores wissen
+Skorları sıfırla
+Ergebnisse zurücksetzen
+Borrar marcas
+重置成绩
+Сбросить результаты
+
+Reaction time
+Reactietijd
+Tepki süresi
+Reaktionszeit
+Tiempo de reacción
+反应时间
+Время реакции
+
+Click as soon as the screen turns green. Average of 5.
+Klik zodra het scherm groen wordt. Gemiddelde van 5.
+Ekran yeşil olunca tıkla. 5 denemenin ortalaması.
+Klick, sobald der Bildschirm grün wird. Schnitt aus 5.
+Pulsa cuando se ponga verde. Media de 5.
+屏幕变绿立即点击，取 5 次平均。
+Жми, как только экран позеленеет. Среднее из 5.
+
+Aim trainer
+Miktrainer
+Nişan antrenmanı
+Zieltrainer
+Puntería
+瞄准训练
+Тренировка меткости
+
+Hit 30 targets as fast as you can.
+Raak zo snel mogelijk 30 doelen.
+30 hedefi olabildiğince hızlı vur.
+Triff so schnell wie möglich 30 Ziele.
+Acierta 30 dianas lo antes posible.
+尽快击中 30 个目标。
+Попади в 30 мишеней как можно быстрее.
+
+Number memory
+Getallengeheugen
+Sayı hafızası
+Zahlengedächtnis
+Memoria de números
+数字记忆
+Память на числа
+
+Remember the longest number you can.
+Onthoud een zo lang mogelijk getal.
+Aklında tutabildiğin en uzun sayı.
+Merk dir eine möglichst lange Zahl.
+Recuerda el número más largo posible.
+记住尽可能长的数字。
+Запомни как можно более длинное число.
+
+Sequence memory
+Volgordegeheugen
+Sıra hafızası
+Reihenfolgengedächtnis
+Memoria de secuencias
+顺序记忆
+Память на последовательность
+
+Repeat a growing pattern of flashing squares.
+Herhaal een groeiend patroon van vakjes.
+Büyüyen kare desenini tekrarla.
+Wiederhole ein wachsendes Muster.
+Repite un patrón creciente de casillas.
+重复不断变长的闪烁方块顺序。
+Повтори растущий узор из квадратов.
+
+Verbal memory
+Woordgeheugen
+Sözcük hafızası
+Wortgedächtnis
+Memoria verbal
+词语记忆
+Память на слова
+
+Seen this word before, or is it new? 3 lives.
+Al gezien of nieuw? 3 levens.
+Bu sözcüğü gördün mü, yeni mi? 3 can.
+Schon gesehen oder neu? 3 Leben.
+¿Ya la viste o es nueva? 3 vidas.
+这个词见过还是新的？3 条命。
+Было это слово или новое? 3 жизни.
+
+Visual memory
+Beeldgeheugen
+Görsel hafıza
+Bildgedächtnis
+Memoria visual
+视觉记忆
+Зрительная память
+
+Remember which squares lit up. The grid keeps growing.
+Onthoud welke vakjes oplichtten. Het raster groeit.
+Yanan kareleri hatırla. Izgara büyür.
+Merk dir die Felder. Das Raster wächst.
+Recuerda qué casillas se encendieron. La cuadrícula crece.
+记住亮起的方块，格子会越来越大。
+Запомни, какие квадраты загорались. Поле растёт.
+
+Chimp test
+Chimpanseetest
+Şempanze testi
+Schimpansentest
+Test del chimpancé
+黑猩猩测试
+Тест шимпанзе
+
+Click the numbers in order — they hide after the first click.
+Klik de cijfers op volgorde; na de eerste klik verdwijnen ze.
+Sayılara sırayla tıkla, ilk tıktan sonra gizlenirler.
+Zahlen der Reihe nach klicken, nach dem ersten Klick verschwinden sie.
+Pulsa los números en orden; se ocultan tras el primero.
+按顺序点数字，点第一个后其余会隐藏。
+Жми числа по порядку — после первого они скроются.
+
+Colour clash
+Kleurverwarring
+Renk karmaşası
+Farbverwirrung
+Choque de colores
+颜色干扰
+Конфликт цвета
+
+Click the INK colour, not the word. As many as you can in 30 seconds.
+Klik de kleur van de inkt, niet het woord. Zoveel mogelijk in 30 seconden.
+Sözcüğe değil yazı rengine tıkla. 30 saniyede en çok.
+Klick die Schriftfarbe, nicht das Wort. 30 Sekunden.
+Pulsa el color de la tinta, no la palabra. 30 segundos.
+点字的颜色而不是字义，30 秒内越多越好。
+Жми цвет букв, а не слово. Как можно больше за 30 секунд.
+
+Not played yet
+Nog niet gespeeld
+Henüz oynanmadı
+Noch nicht gespielt
+Sin jugar aún
+尚未玩过
+Ещё не играл
+
+Tries
+Pogingen
+Deneme
+Versuche
+Intentos
+次数
+Попытки
+
+No scores yet
+Nog geen scores
+Henüz skor yok
+Noch keine Ergebnisse
+Sin marcas aún
+暂无成绩
+Результатов пока нет
+
+Wait for green…
+Wacht op groen…
+Yeşili bekle…
+Warte auf Grün…
+Espera al verde…
+等变绿…
+Жди зелёного…
+
+When the red screen turns green, click as fast as you can.
+Wordt rood groen, klik dan zo snel je kunt.
+Kırmızı ekran yeşil olunca hemen tıkla.
+Wird Rot zu Grün, so schnell wie möglich klicken.
+Cuando el rojo pase a verde, pulsa rápido.
+红屏变绿时尽快点击。
+Когда красный станет зелёным, жми как можно быстрее.
+
+Click anywhere to start
+Klik ergens om te beginnen
+Başlamak için tıkla
+Zum Start irgendwo klicken
+Pulsa para empezar
+点击任意处开始
+Нажми в любом месте
+
+Too soon!
+Te vroeg!
+Erken!
+Zu früh!
+¡Demasiado pronto!
+太早了！
+Слишком рано!
+
+Wait for green. Click to retry this round.
+Wacht op groen. Klik om opnieuw te proberen.
+Yeşili bekle. Tekrar için tıkla.
+Auf Grün warten. Klick für neuen Versuch.
+Espera al verde. Pulsa para repetir.
+请等变绿。点击重试本轮。
+Жди зелёного. Нажми, чтобы повторить.
+
+Click to keep going
+Klik om door te gaan
+Devam için tıkla
+Zum Weitermachen klicken
+Pulsa para seguir
+点击继续
+Нажми, чтобы продолжить
+
+What was the number?
+Wat was het getal?
+Sayı neydi?
+Welche Zahl war es?
+¿Cuál era el número?
+刚才的数字是？
+Какое было число?
+
+Submit
+Bevestigen
+Gönder
+Bestätigen
+Enviar
+提交
+Ответить
+
+Correct!
+Goed!
+Doğru!
+Richtig!
+¡Correcto!
+正确！
+Верно!
+
+Next level
+Volgend level
+Sonraki seviye
+Nächstes Level
+Siguiente nivel
+下一级
+Следующий уровень
+
+Lives
+Levens
+Can
+Leben
+Vidas
+生命
+Жизни
+
+Score
+Score
+Skor
+Punkte
+Puntos
+得分
+Счёт
+
+Seen
+Gezien
+Gördüm
+Gesehen
+Vista
+见过
+Было
+
+Lightning fast — top tier.
+Razendsnel: topniveau.
+Şimşek gibi: en üst düzey.
+Blitzschnell: Spitzenklasse.
+Rapidísimo: nivel top.
+闪电般快，顶尖水平。
+Молниеносно — высший класс.
+
+About average.
+Ongeveer gemiddeld.
+Ortalama civarı.
+Etwa Durchschnitt.
+En la media.
+中等水平。
+Около среднего.
+
+Exceptional.
+Uitzonderlijk.
+Olağanüstü.
+Außergewöhnlich.
+Excepcional.
+非常出色。
+Выдающийся результат.
+
+Try again
+Opnieuw proberen
+Tekrar dene
+Nochmal versuchen
+Reintentar
+再试一次
+Ещё раз
+
+Color,
+Kleur,
+Renk,
+Farbe,
+Color,
+色彩，
+Цвет,
+
+made readable.
+goed leesbaar.
+okunur halde.
+gut lesbar.
+que se lee.
+清晰易读。
+который читается.
+
+Build a palette, pull colors out of a photo and check that your text passes WCAG contrast. Everything runs in your browser. Nothing is uploaded.
+Maak een palet, haal kleuren uit een foto en check het WCAG-contrast. Alles in je browser, niets geüpload.
+Palet oluştur, fotoğraftan renk çek, metnin WCAG kontrastını denetle. Hepsi tarayıcında, yükleme yok.
+Paletten bauen, Farben aus Fotos holen, WCAG-Kontrast prüfen. Alles im Browser, ohne Upload.
+Crea paletas, saca colores de fotos y comprueba el contraste WCAG. Todo en tu navegador, sin subir nada.
+生成配色、从照片取色、检查 WCAG 对比度。全部在浏览器中完成，不上传。
+Собирай палитры, бери цвета из фото и проверяй контраст по WCAG. Всё в браузере, без загрузки.
+
+TropPalette home
+TropPalette start
+TropPalette ana sayfa
+TropPalette Start
+Inicio de TropPalette
+TropPalette 首页
+Главная TropPalette
+
+Palette
+Palet
+Palet
+Palette
+Paleta
+配色
+Палитра
+
+From image
+Uit afbeelding
+Görselden
+Aus Bild
+Desde imagen
+从图片
+Из картинки
+
+Contrast
+Contrast
+Kontrast
+Kontrast
+Contraste
+对比度
+Контраст
+
+Palette generator
+Paletmaker
+Palet üretici
+Palettengenerator
+Generador de paletas
+配色生成器
+Генератор палитр
+
+Pick a base color and a harmony. Lock the swatches you like, then generate again. Tip: press
+Kies een basiskleur en harmonie. Zet mooie kleuren vast en maak opnieuw. Tip: druk op
+Ana renk ve uyum seç. Beğendiklerini kilitleyip yeniden üret. İpucu:
+Grundfarbe und Harmonie wählen. Gute Farben sperren und neu erzeugen. Tipp:
+Elige color base y armonía. Fija los que gusten y genera de nuevo. Consejo: pulsa
+选基色和配色规则，锁定喜欢的颜色后重新生成。提示：按
+Выбери базовый цвет и гармонию. Закрепи удачные и сгенерируй снова. Совет: нажми
+
+Space
+Spatie
+Boşluk
+Leertaste
+Espacio
+空格
+Пробел
+
+to generate.
+om te maken.
+ile üret.
+zum Erzeugen.
+para generar.
+即可生成。
+для генерации.
+
+Base color
+Basiskleur
+Ana renk
+Grundfarbe
+Color base
+基色
+Базовый цвет
+
+Base color picker
+Basiskleurkiezer
+Ana renk seçici
+Grundfarbwähler
+Selector de color base
+基色选择器
+Выбор базового цвета
+
+Base colour as a hex code
+Basiskleur als hexcode
+Ana renk hex kodu
+Grundfarbe als Hexcode
+Color base en hexadecimal
+基色十六进制代码
+Базовый цвет в hex
+
+Harmony
+Harmonie
+Uyum
+Harmonie
+Armonía
+配色规则
+Гармония
+
+Analogous
+Analoog
+Komşu
+Analog
+Análoga
+邻近色
+Аналоговая
+
+Monochromatic
+Monochroom
+Tek renk
+Monochrom
+Monocromática
+单色
+Монохром
+
+Complementary
+Complementair
+Tamamlayıcı
+Komplementär
+Complementaria
+互补色
+Комплементарная
+
+Split complementary
+Gesplitst complementair
+Ayrık tamamlayıcı
+Geteilt komplementär
+Complementaria dividida
+分裂互补
+Расщеплённая
+
+Triadic
+Triadisch
+Üçlü
+Triadisch
+Tríada
+三角配色
+Триада
+
+Tetradic
+Tetradisch
+Dörtlü
+Tetradisch
+Tétrada
+四角配色
+Тетрада
+
+Random
+Willekeurig
+Rastgele
+Zufällig
+Aleatoria
+随机
+Случайная
+
+Colors
+Kleuren
+Renkler
+Farben
+Colores
+颜色
+Цвета
+
+Generate
+Maken
+Üret
+Erzeugen
+Generar
+生成
+Создать
+
+Export format
+Exportformaat
+Dışa aktarma biçimi
+Exportformat
+Formato de exportación
+导出格式
+Формат экспорта
+
+HEX list
+HEX-lijst
+HEX listesi
+HEX-Liste
+Lista HEX
+HEX 列表
+Список HEX
+
+Copy code
+Code kopiëren
+Kodu kopyala
+Code kopieren
+Copiar código
+复制代码
+Копировать код
+
+Contrast of every color pair in this palette
+Contrast van elk kleurenpaar in dit palet
+Paletteki her renk çiftinin kontrastı
+Kontrast aller Farbpaare
+Contraste de cada par de colores
+配色中每对颜色的对比度
+Контраст всех пар палитры
+
+Each cell shows the row color as text on the column color as background. ✓ means it passes AA for normal text (4.5:1).
+Elk vak toont de rijkleur als tekst op de kolomkleur. ✓ = haalt AA voor gewone tekst (4,5:1).
+Her hücre satır rengini sütun zemininde metin olarak gösterir. ✓ normal metinde AA (4,5:1) demek.
+Jede Zelle: Zeilenfarbe als Text auf Spaltenfarbe. ✓ = AA für normalen Text (4,5:1).
+Cada celda: color de fila como texto sobre el de columna. ✓ = cumple AA (4,5:1).
+每格以行颜色为文字、列颜色为背景。✓ 表示正文达到 AA（4.5:1）。
+В ячейке цвет строки — текст на фоне цвета столбца. ✓ — AA для обычного текста (4,5:1).
+
+Colors from an image
+Kleuren uit een afbeelding
+Görselden renkler
+Farben aus einem Bild
+Colores de una imagen
+从图片取色
+Цвета из картинки
+
+Drop in a photo, screenshot or logo. TropPalette finds its main colors. Click anywhere on the image to pick one exact pixel.
+Sleep er een foto, screenshot of logo in. TropPalette vindt de hoofdkleuren. Klik voor één exacte pixel.
+Fotoğraf, ekran görüntüsü veya logo bırak. Ana renkleri bulur. Tek piksel için tıkla.
+Foto, Screenshot oder Logo ablegen. TropPalette findet die Hauptfarben. Klick wählt ein Pixel.
+Suelta una foto, captura o logo. Halla sus colores. Pulsa para un píxel exacto.
+拖入照片、截图或标志，自动找出主色。点图片可取单个像素色。
+Добавь фото, скриншот или лого — найдём главные цвета. Нажми на картинку, чтобы взять пиксель.
+
+Drop an image here
+Sleep een afbeelding hierheen
+Görseli buraya bırak
+Bild hier ablegen
+Suelta una imagen aquí
+把图片拖到这里
+Перетащи картинку сюда
+
+or click to choose a file. You can also paste with
+of klik om te kiezen. Plakken kan met
+veya tıklayıp seç. Yapıştırmak için
+oder klicken. Einfügen geht mit
+o pulsa para elegir. También pega con
+或点击选择文件，也可用以下快捷键粘贴
+или выбери файл. Вставить можно через
+
+Uploaded image. Click to pick a color.
+Geüploade afbeelding. Klik om een kleur te kiezen.
+Yüklenen görsel. Renk için tıkla.
+Bild. Klicken, um eine Farbe zu wählen.
+Imagen cargada. Pulsa para tomar un color.
+已载入图片，点击取色。
+Картинка загружена. Нажми, чтобы взять цвет.
+
+Choose another image
+Andere afbeelding kiezen
+Başka görsel seç
+Anderes Bild wählen
+Elegir otra imagen
+换一张图片
+Другая картинка
+
+Number of colors:
+Aantal kleuren:
+Renk sayısı:
+Anzahl Farben:
+Número de colores:
+颜色数量：
+Число цветов:
+
+Your colors will appear here.
+Je kleuren verschijnen hier.
+Renklerin burada görünür.
+Deine Farben erscheinen hier.
+Aquí aparecerán tus colores.
+颜色会显示在这里。
+Здесь появятся цвета.
+
+Send these colors to the palette
+Deze kleuren naar het palet
+Bu renkleri palete gönder
+Farben in die Palette
+Enviar a la paleta
+把这些颜色发到配色
+Отправить цвета в палитру
+
+Contrast checker
+Contrastchecker
+Kontrast denetleyici
+Kontrastprüfer
+Comprobador de contraste
+对比度检查
+Проверка контраста
+
+Check whether text is readable on its background, following WCAG 2.2.
+Check of tekst leesbaar is op de achtergrond, volgens WCAG 2.2.
+Metnin zeminde okunurluğunu WCAG 2.2'ye göre denetle.
+Prüfe Lesbarkeit nach WCAG 2.2.
+Comprueba si el texto se lee según WCAG 2.2.
+按 WCAG 2.2 检查文字在背景上的可读性。
+Проверь читаемость текста на фоне по WCAG 2.2.
+
+Text color
+Tekstkleur
+Metin rengi
+Textfarbe
+Color del texto
+文字颜色
+Цвет текста
+
+Text color picker
+Tekstkleurkiezer
+Metin rengi seçici
+Textfarbwähler
+Selector de color del texto
+文字颜色选择器
+Выбор цвета текста
+
+Background color
+Achtergrondkleur
+Arka plan rengi
+Hintergrundfarbe
+Color de fondo
+背景颜色
+Цвет фона
+
+Background color picker
+Achtergrondkleurkiezer
+Arka plan seçici
+Hintergrundwähler
+Selector de fondo
+背景颜色选择器
+Выбор цвета фона
+
+Contrast ratio
+Contrastverhouding
+Kontrast oranı
+Kontrastverhältnis
+Relación de contraste
+对比度比值
+Коэффициент контраста
+
+Large text: the quick brown fox
+Grote tekst: de snelle bruine vos
+Büyük metin: hızlı kahverengi tilki
+Großer Text: der flinke braune Fuchs
+Texto grande: el veloz zorro marrón
+大号文字：敏捷的棕色狐狸
+Крупный текст: быстрая бурая лиса
+
+Button
+Knop
+Düğme
+Button
+Botón
+按钮
+Кнопка
+
+UI parts and icons
+UI-onderdelen en iconen
+Arayüz öğeleri ve ikonlar
+UI-Elemente und Icons
+Elementos e iconos
+界面元素和图标
+Элементы UI и значки
+
+How WCAG contrast works
+Zo werkt WCAG-contrast
+WCAG kontrastı nasıl işler
+So funktioniert WCAG-Kontrast
+Cómo funciona el contraste WCAG
+WCAG 对比度说明
+Как устроен контраст WCAG
+
+Same color
+Zelfde kleur
+Aynı renk
+Gleiche Farbe
+Mismo color
+相同颜色
+Тот же цвет
+
+✓ Pass
+✓ Geslaagd
+✓ Geçti
+✓ Bestanden
+✓ Cumple
+✓ 通过
+✓ Проходит
+
+✗ Fail
+✗ Gezakt
+✗ Kaldı
+✗ Nicht bestanden
+✗ No cumple
+✗ 未通过
+✗ Не проходит
+
+Needs {n}:1
+Vereist {n}:1
+Gereken {n}:1
+Braucht {n}:1
+Requiere {n}:1
+需要 {n}:1
+Нужно {n}:1
+
+Change color
+Kleur wijzigen
+Rengi değiştir
+Farbe ändern
+Cambiar color
+更改颜色
+Изменить цвет
+
+Change {x}
+{x} wijzigen
+{x} değiştir
+{x} ändern
+Cambiar {x}
+更改 {x}
+Изменить {x}
+
+Copy {x}
+{x} kopiëren
+{x} kopyala
+{x} kopieren
+Copiar {x}
+复制 {x}
+Копировать {x}
+
+Click to copy
+Klik om te kopiëren
+Kopyalamak için tıkla
+Zum Kopieren klicken
+Pulsa para copiar
+点击复制
+Нажми, чтобы скопировать
+
+Color {n} of {n1}: {x}
+Kleur {n} van {n1}: {x}
+Renk {n}/{n1}: {x}
+Farbe {n} von {n1}: {x}
+Color {n} de {n1}: {x}
+颜色 {n}/{n1}：{x}
+Цвет {n} из {n1}: {x}
+
+Excellent: passes AAA for all text
+Uitstekend: AAA voor alle tekst
+Mükemmel: tüm metinde AAA
+Ausgezeichnet: AAA für allen Text
+Excelente: AAA en todo el texto
+优秀：所有文字达 AAA
+Отлично: AAA для любого текста
+
+TropPalette: palettes, image colors and contrast checks
+TropPalette: paletten, kleuren uit beeld en contrast
+TropPalette: palet, görsel renkleri, kontrast
+TropPalette: Paletten, Bildfarben, Kontrast
+TropPalette: paletas, colores y contraste
+TropPalette：配色、图片取色与对比度
+TropPalette: палитры, цвета из фото и контраст
+
+Copy failed. Select the text and copy it by hand.
+Kopiëren mislukt. Selecteer en kopieer zelf.
+Kopyalanamadı. Seçip elle kopyala.
+Kopieren fehlgeschlagen. Text markieren und kopieren.
+Error al copiar. Selecciona y copia a mano.
+复制失败，请手动选中复制。
+Не скопировалось. Выдели и скопируй вручную.
+
+Text color set to {x}
+Tekstkleur: {x}
+Metin rengi: {x}
+Textfarbe: {x}
+Color de texto: {x}
+文字颜色设为 {x}
+Цвет текста: {x}
+
+Background set to {x}
+Achtergrond: {x}
+Arka plan: {x}
+Hintergrund: {x}
+Fondo: {x}
+背景设为 {x}
+Фон: {x}
+
+CSS, made
+CSS, maar dan
+CSS'i
+CSS,
+CSS,
+CSS，
+CSS
+
+visually.
+visueel.
+görsel yap.
+ganz visuell.
+en visual.
+可视化生成。
+визуально.
+
+Build gradients, layered box shadows, rounded corners and blobs, frosted glass and fluid font sizes with sliders and a live preview, then copy clean CSS.
+Maak verlopen, schaduwen, ronde hoeken, blobs, matglas en vloeiende lettergroottes met schuifjes en live voorbeeld, en kopieer nette CSS.
+Kaydırıcı ve canlı önizlemeyle gradyan, gölge, yuvarlak köşe, buzlu cam ve akışkan yazı boyutu yap, temiz CSS kopyala.
+Verläufe, Schatten, runde Ecken, Blobs, Milchglas und fluide Schrift mit Reglern und Live-Vorschau, dann CSS kopieren.
+Crea degradados, sombras, esquinas, cristal esmerilado y tipografía fluida con vista previa y copia el CSS.
+用滑块和实时预览制作渐变、阴影、圆角、毛玻璃和流式字号，复制干净的 CSS。
+Градиенты, тени, скругления, матовое стекло и гибкие шрифты с ползунками и предпросмотром — копируй чистый CSS.
+
+Gradient
+Verloop
+Gradyan
+Verlauf
+Degradado
+渐变
+Градиент
+
+Box shadow
+Kaderschaduw
+Kutu gölgesi
+Box-Schatten
+Sombra de caja
+盒阴影
+Тень блока
+
+Corners & blobs
+Hoeken en blobs
+Köşeler ve lekeler
+Ecken & Blobs
+Esquinas y formas
+圆角与异形
+Углы и формы
+
+Glass
+Glas
+Cam
+Glas
+Cristal
+毛玻璃
+Стекло
+
+Text shadow
+Tekstschaduw
+Metin gölgesi
+Textschatten
+Sombra de texto
+文字阴影
+Тень текста
+
+Fluid type
+Vloeiende tekst
+Akışkan yazı
+Fluide Schrift
+Texto fluido
+流式字号
+Гибкий шрифт
+
+Copy CSS
+CSS kopiëren
+CSS kopyala
+CSS kopieren
+Copiar CSS
+复制 CSS
+Копировать CSS
+
+🎲 Random
+🎲 Willekeurig
+🎲 Rastgele
+🎲 Zufall
+🎲 Al azar
+🎲 随机
+🎲 Случайно
+
+Linear
+Lineair
+Doğrusal
+Linear
+Lineal
+线性
+Линейный
+
+Radial
+Radiaal
+Dairesel
+Radial
+Radial
+径向
+Радиальный
+
+Conic
+Conisch
+Konik
+Konisch
+Cónico
+锥形
+Конический
+
+Colour {n}
+Kleur {n}
+Renk {n}
+Farbe {n}
+Color {n}
+颜色 {n}
+Цвет {n}
+
+Position {n}
+Positie {n}
+Konum {n}
+Position {n}
+Posición {n}
+位置 {n}
+Позиция {n}
+
+Hello there
+Hallo daar
+Merhaba
+Hallo du
+Hola
+你好呀
+Привет
+
+Fluid headline
+Vloeiende kop
+Akışkan başlık
+Fluide Überschrift
+Titular fluido
+流式标题
+Гибкий заголовок
+
+Circle
+Cirkel
+Daire
+Kreis
+Círculo
+圆形
+Круг
+
+Ellipse
+Ellips
+Elips
+Ellipse
+Elipse
+椭圆
+Эллипс
+
+Centre X
+Midden X
+Merkez X
+Mitte X
+Centro X
+中心 X
+Центр X
+
+Centre Y
+Midden Y
+Merkez Y
+Mitte Y
+Centro Y
+中心 Y
+Центр Y
+
+Remove colour
+Kleur verwijderen
+Rengi sil
+Farbe entfernen
+Quitar color
+删除颜色
+Убрать цвет
+
+Preset
+Voorinstelling
+Hazır ayar
+Vorlage
+Preajuste
+预设
+Заготовка
+
+Radius
+Straal
+Yarıçap
+Radius
+Radio
+半径
+Радиус
+
+Shadow colour
+Schaduwkleur
+Gölge rengi
+Schattenfarbe
+Color de sombra
+阴影颜色
+Цвет тени
+
+Remove layer
+Laag verwijderen
+Katmanı sil
+Ebene entfernen
+Quitar capa
+删除图层
+Убрать слой
+
+Blur
+Vervaging
+Bulanıklık
+Weichzeichnen
+Desenfoque
+模糊
+Размытие
+
+Spread
+Spreiding
+Yayılma
+Ausbreitung
+Extensión
+扩展
+Растяжение
+
+Opacity
+Dekking
+Opaklık
+Deckkraft
+Opacidad
+不透明度
+Непрозрачность
+
+Left
+Links
+Sol
+Links
+Izquierda
+左
+Слева
+
+Right
+Rechts
+Sağ
+Rechts
+Derecha
+右
+Справа
+
+Top left
+Linksboven
+Sol üst
+Oben links
+Arriba izquierda
+左上
+Сверху слева
+
+Top right
+Rechtsboven
+Sağ üst
+Oben rechts
+Arriba derecha
+右上
+Сверху справа
+
+Bottom right
+Rechtsonder
+Sağ alt
+Unten rechts
+Abajo derecha
+右下
+Снизу справа
+
+Bottom left
+Linksonder
+Sol alt
+Unten links
+Abajo izquierda
+左下
+Снизу слева
+
+🎲 New blob
+🎲 Nieuwe blob
+🎲 Yeni şekil
+🎲 Neuer Blob
+🎲 Nueva forma
+🎲 新形状
+🎲 Новая форма
+
+Frosted glass
+Matglas
+Buzlu cam
+Milchglas
+Cristal esmerilado
+毛玻璃
+Матовое стекло
+
+Things behind me are blurred.
+Wat achter me ligt is vervaagd.
+Arkamdakiler bulanık.
+Hinter mir ist alles unscharf.
+Lo que hay detrás se desenfoca.
+我身后的内容是模糊的。
+Всё позади меня размыто.
+
+Border
+Rand
+Kenarlık
+Rahmen
+Borde
+边框
+Рамка
+
+Saturation
+Verzadiging
+Doygunluk
+Sättigung
+Saturación
+饱和度
+Насыщенность
+
+Tint
+Tint
+Ton
+Tönung
+Tinte
+色调
+Оттенок
+
+Works in all modern browsers. Put the glass on top of something colourful.
+Werkt in alle moderne browsers. Leg het glas op iets kleurrijks.
+Tüm modern tarayıcılarda çalışır. Camı renkli bir şeyin üstüne koy.
+Läuft in allen modernen Browsern. Am besten über Buntem.
+Funciona en navegadores modernos. Ponlo sobre algo colorido.
+所有现代浏览器可用，放在彩色内容上效果好。
+Работает во всех современных браузерах. Клади стекло на что-то яркое.
+
+Direction X
+Richting X
+Yön X
+Richtung X
+Dirección X
+方向 X
+Направление X
+
+Direction Y
+Richting Y
+Yön Y
+Richtung Y
+Dirección Y
+方向 Y
+Направление Y
+
+Glow
+Gloed
+Parıltı
+Leuchten
+Resplandor
+发光
+Свечение
+
+Depth
+Diepte
+Derinlik
+Tiefe
+Profundidad
+深度
+Глубина
+
+Font size
+Lettergrootte
+Yazı boyutu
+Schriftgröße
+Tamaño de letra
+字号
+Размер шрифта
+
+Shadow
+Schaduw
+Gölge
+Schatten
+Sombra
+阴影
+Тень
+
+Preview text
+Voorbeeldtekst
+Önizleme metni
+Vorschautext
+Texto de muestra
+预览文字
+Текст предпросмотра
+
+Min screen
+Min. scherm
+En küçük ekran
+Min. Bildschirm
+Pantalla mín.
+最小屏宽
+Мин. экран
+
+Max screen
+Max. scherm
+En büyük ekran
+Max. Bildschirm
+Pantalla máx.
+最大屏宽
+Макс. экран
+
+Root font
+Basisletter
+Kök yazı boyutu
+Basisschrift
+Fuente raíz
+根字号
+Базовый шрифт
+
+CSS copied
+CSS gekopieerd
+CSS kopyalandı
+CSS kopiert
+CSS copiado
+CSS 已复制
+CSS скопирован
+
+Box
+Kader
+Kutu
+Box
+Caja
+盒子
+Блок
+
+Layer {n}
+Laag {n}
+Katman {n}
+Ebene {n}
+Capa {n}
+图层 {n}
+Слой {n}
+
+Inset
+Binnenwaarts
+İç gölge
+Innen
+Interior
+内阴影
+Внутренняя
+
+＋ Layer
+＋ Laag
+＋ Katman
+＋ Ebene
+＋ Capa
+＋ 图层
+＋ Слой
+
+Soft preset
+Zacht
+Yumuşak
+Weich
+Suave
+柔和预设
+Мягкая
+
+Neumorphism
+Neumorfisme
+Neomorfizm
+Neumorphismus
+Neumorfismo
+新拟态
+Неоморфизм
+
+Corners (px)
+Hoeken (px)
+Köşeler (px)
+Ecken (px)
+Esquinas (px)
+圆角 (px)
+Углы (px)
+
+Blob (8 values)
+Blob (8 waarden)
+Leke (8 değer)
+Blob (8 Werte)
+Forma (8 valores)
+异形（8 个值）
+Форма (8 значений)
+
+Soft
+Zacht
+Yumuşak
+Weich
+Suave
+柔和
+Мягкая
+
+Neon
+Neon
+Neon
+Neon
+Neón
+霓虹
+Неон
+
+Retro 3D
+Retro 3D
+Retro 3D
+Retro-3D
+Retro 3D
+复古 3D
+Ретро 3D
+
+Outline
+Omlijning
+Dış çizgi
+Kontur
+Contorno
+描边
+Контур
+
+X offset
+X-verschuiving
+X kayması
+X-Versatz
+Desplazamiento X
+X 偏移
+Сдвиг X
+
+Y offset
+Y-verschuiving
+Y kayması
+Y-Versatz
+Desplazamiento Y
+Y 偏移
+Сдвиг Y
+
+At your window width ({x}) this is {x1}. Resize the window to see it change.
+Bij jouw vensterbreedte ({x}) is dit {x1}. Verander de breedte om het te zien.
+Pencere genişliğinde ({x}) bu {x1}. Değişimi görmek için boyutlandır.
+Bei deiner Fensterbreite ({x}) sind das {x1}. Fenster ändern, um es zu sehen.
+Con tu ancho ({x}) son {x1}. Cambia la ventana para verlo.
+当前窗口宽度（{x}）下为 {x1}，调整窗口可看到变化。
+При ширине окна {x} это {x1}. Измени размер окна, чтобы увидеть.
+
+Text ↓ / Bg →
+Tekst ↓ / Achtergr. →
+Metin ↓ / Zemin →
+Text ↓ / Grund →
+Texto ↓ / Fondo →
+文字 ↓ / 背景 →
+Текст ↓ / Фон →
+
+AA · Normal text
+AA · Gewone tekst
+AA · Normal metin
+AA · Normaler Text
+AA · Texto normal
+AA · 正文
+AA · Обычный текст
+
+AA · Large text
+AA · Grote tekst
+AA · Büyük metin
+AA · Großer Text
+AA · Texto grande
+AA · 大号文字
+AA · Крупный текст
+
+AAA · Normal text
+AAA · Gewone tekst
+AAA · Normal metin
+AAA · Normaler Text
+AAA · Texto normal
+AAA · 正文
+AAA · Обычный текст
+
+AAA · Large text
+AAA · Grote tekst
+AAA · Büyük metin
+AAA · Großer Text
+AAA · Texto grande
+AAA · 大号文字
+AAA · Крупный текст
+
+UI parts & icons
+UI-onderdelen en iconen
+Arayüz ve ikonlar
+UI & Icons
+Interfaz e iconos
+界面与图标
+UI и значки
+
+AA normal text
+AA gewone tekst
+AA normal metin
+AA normaler Text
+AA texto normal
+AA 正文
+AA обычный текст
+
+needs 4.5:1.
+vereist 4,5:1.
+4,5:1 ister.
+braucht 4,5:1.
+requiere 4,5:1.
+需要 4.5:1。
+нужно 4,5:1.
+
+needs 7:1.
+vereist 7:1.
+7:1 ister.
+braucht 7:1.
+requiere 7:1.
+需要 7:1。
+нужно 7:1.
+
+Large text
+Grote tekst
+Büyük metin
+Großer Text
+Texto grande
+大号文字
+Крупный текст

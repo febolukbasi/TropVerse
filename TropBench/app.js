@@ -150,7 +150,7 @@
       const reuse = shown.length > 3 && Math.random() < Math.min(0.55, 0.25 + shown.length / 120);
       if (reuse) word = shown[Math.floor(Math.random() * shown.length)];
       else { const fresh = WORDS.filter((w) => !seen.has(w)); word = fresh.length ? fresh[Math.floor(Math.random() * fresh.length)] : shown[Math.floor(Math.random() * shown.length)]; }
-      setA("", `<div><p>Lives <span class="lives">${"❤️".repeat(lives)}${"🤍".repeat(3 - lives)}</span> · Score ${score}</p><div class="word">${word}</div><div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--primary" type="button" data-v="seen">Seen <span class="tv-kbd">S</span></button><button class="tv-btn tv-btn--primary" type="button" data-v="new">New <span class="tv-kbd">N</span></button></div></div>`);
+      setA("", `<div><p>Lives <span class="lives">${"❤️".repeat(lives)}${"🤍".repeat(3 - lives)}</span> · Score ${score}</p><div class="word" translate="no">${word}</div><div class="tv-row" style="justify-content:center"><button class="tv-btn tv-btn--primary" type="button" data-v="seen">Seen <span class="tv-kbd">S</span></button><button class="tv-btn tv-btn--primary" type="button" data-v="new">New <span class="tv-kbd">N</span></button></div></div>`);
     }
     function answer(v) {
       const wasSeen = seen.has(word);
