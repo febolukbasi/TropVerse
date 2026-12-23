@@ -244,6 +244,7 @@
     } },
   ];
 
+  TS.flagSvg = flagSvg;
   TS.morse = { play: playMorse, stop: stopMorse };
   TS.add({
     id: "school",

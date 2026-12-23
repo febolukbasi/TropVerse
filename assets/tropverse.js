@@ -71,7 +71,7 @@
     { id: "tropgames", name: "TropGames", path: "TropGames", icon: "Gm", color: "#ff7b6b", cat: "Play", desc: "Daily challenges, Sudoku, trivia, party games and more" },
     { id: "tropcreator", name: "TropCreator", path: "TropCreator", icon: "Cr", color: "#f77fd0", cat: "Skills", desc: "Video ideas for YouTubers and streamers", isNew: true },
     { id: "troptricks", name: "TropTricks", path: "TropTricks", icon: "Tt", color: "#d4a373", cat: "Skills", desc: "Learn a cool skill in 10 minutes: magic, cards, knots, memory", isNew: true },
-    { id: "tropsecret", name: "TropSecret", path: "TropSecret", icon: "Se", color: "#b5c26a", cat: "Skills", desc: "Spy school: codes, secret alphabets and agent ranks", isNew: true }
+    { id: "tropsecret", name: "TropSecret", path: "TropSecret", icon: "Se", color: "#b5c26a", cat: "Skills", desc: "Spy school, secret messages, survival and detective cases", isNew: true }
   ];
 
   var KEY_ACTIVITY = "tropverse.activity";
