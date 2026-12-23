@@ -289,7 +289,7 @@
       const pct = c.total ? Math.round((c.mastered / c.total) * 100) : 0;
       return `<article class="deck-card">
         <button class="deck-open" data-go="#/deck/${d.id}" aria-label="Open ${esc(d.name)}"><span class="deck-icon">${esc(d.icon)}</span>
-          <span class="deck-text"><b>${esc(d.name)}</b><span class="tv-small">${c.total} card${c.total === 1 ? "" : "s"} · ${pct}% known well</span></span></button>
+          <span class="deck-text"><b translate="no">${esc(d.name)}</b><span class="tv-small">${c.total} card${c.total === 1 ? "" : "s"} · ${pct}% known well</span></span></button>
         <div class="tv-progress"><i style="width:${pct}%"></i></div>
         <div class="deck-foot">
           <span class="pill ${c.due ? "pill--due" : ""}">${c.due} to review</span><span class="pill">${c.newToday} new</span>
@@ -359,7 +359,7 @@
     const q = $("search").value.trim().toLowerCase();
     const list = d.cards.filter((c) => !q || (c.f + " " + c.r + " " + c.b).toLowerCase().includes(q));
     $("cardCount").textContent = q ? `${list.length} of ${d.cards.length} cards` : `${d.cards.length} card${d.cards.length === 1 ? "" : "s"}`;
-    $("cardRows").innerHTML = list.slice(0, 500).map((c) => `<tr data-id="${c.id}"><td class="c-front">${esc(c.f)}</td><td class="c-read">${esc(c.r)}</td><td>${esc(c.b)}</td><td>${dueText(c)}</td>
+    $("cardRows").innerHTML = list.slice(0, 500).map((c) => `<tr data-id="${c.id}"><td class="c-front" translate="no">${esc(c.f)}</td><td class="c-read" translate="no">${esc(c.r)}</td><td translate="no">${esc(c.b)}</td><td>${dueText(c)}</td>
       <td class="c-act"><button class="tv-icon-btn" data-act="edit" aria-label="Edit card">✎</button><button class="tv-icon-btn tv-icon-btn--danger" data-act="del" aria-label="Delete card">✕</button></td></tr>`).join("") +
       (list.length > 500 ? `<tr><td colspan="5" class="tv-small">…and ${list.length - 500} more. Search to find them.</td></tr>` : "");
     $("noCards").hidden = d.cards.length > 0;
@@ -401,7 +401,7 @@
     const have = new Set(d.cards.map((c) => c.f + "\u0000" + c.b));
     const fresh = parsed.cards.filter((c) => !have.has(c.f + "\u0000" + c.b)).length;
     $("impPreview").innerHTML = parsed.cards.length
-      ? parsed.cards.slice(0, 12).map((c) => `<tr><td class="c-front">${esc(c.f)}</td><td class="c-read">${esc(c.r)}</td><td>${esc(c.b)}</td></tr>`).join("") + (parsed.cards.length > 12 ? `<tr><td colspan="3" class="tv-small">…and ${parsed.cards.length - 12} more</td></tr>` : "")
+      ? parsed.cards.slice(0, 12).map((c) => `<tr><td class="c-front" translate="no">${esc(c.f)}</td><td class="c-read" translate="no">${esc(c.r)}</td><td translate="no">${esc(c.b)}</td></tr>`).join("") + (parsed.cards.length > 12 ? `<tr><td colspan="3" class="tv-small">…and ${parsed.cards.length - 12} more</td></tr>` : "")
       : `<tr><td colspan="3" class="tv-small">${$("impText").value.trim() ? "No cards found yet. Try another “Split by”." : "Paste something to see the cards here."}</td></tr>`;
     $("impCount").textContent = parsed.cards.length ? `${parsed.cards.length} cards · split by ${parsed.how}` : "";
     $("impInfo").textContent = [parsed.cards.length && fresh < parsed.cards.length ? `${parsed.cards.length - fresh} already in the deck` : "", parsed.skipped ? `${parsed.skipped} line${parsed.skipped === 1 ? "" : "s"} skipped` : ""].filter(Boolean).join(" · ");
@@ -531,8 +531,8 @@
   }
   function answerHTML() {
     const c = S.cur.c;
-    if (S.cur.dir === "fb") return `${c.r ? `<div class="cf-reading">${esc(c.r)}</div>` : ""}<div class="cf-back">${esc(c.b)}</div>`;
-    return `<div class="cf-front-big ${sizeClass(c.f)}">${esc(c.f)}</div>${c.r ? `<div class="cf-reading">${esc(c.r)}</div>` : ""}`;
+    if (S.cur.dir === "fb") return `${c.r ? `<div class="cf-reading" translate="no">${esc(c.r)}</div>` : ""}<div class="cf-back" translate="no">${esc(c.b)}</div>`;
+    return `<div translate="no" class="cf-front-big ${sizeClass(c.f)}">${esc(c.f)}</div>${c.r ? `<div class="cf-reading" translate="no">${esc(c.r)}</div>` : ""}`;
   }
   function reveal() {
     if (!S || !S.cur || S.revealed) return;

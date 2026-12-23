@@ -1,0 +1,519 @@
+Remember anything,
+Onthoud alles,
+Her şeyi hatırla,
+Merk dir alles,
+Recuerda cualquier cosa,
+记住任何内容，
+Запоминай что угодно —
+
+for good.
+voorgoed.
+kalıcı olarak.
+für immer.
+para siempre.
+牢牢记住。
+навсегда.
+
+Paste a list, pick a ready-made deck, or type your own. TropCards shows each card right before you'd forget it.
+Plak een lijst, kies een kant-en-klaar deck of typ zelf. TropCards toont elke kaart vlak voor je hem vergeet.
+Liste yapıştır, hazır deste seç veya kendin yaz. TropCards her kartı tam unutacakken gösterir.
+Liste einfügen, fertiges Deck wählen oder selbst tippen. TropCards zeigt jede Karte kurz vorm Vergessen.
+Pega una lista, elige un mazo o escribe el tuyo. TropCards muestra cada tarjeta justo antes de que la olvides.
+粘贴列表、选现成卡组或自己输入。TropCards 在你快忘记时出示卡片。
+Вставь список, выбери готовую колоду или напиши свою. TropCards покажет карточку перед тем, как ты её забудешь.
+
+Study everything due
+Alles wat klaarstaat leren
+Bekleyenleri çalış
+Alles Fällige lernen
+Estudiar lo pendiente
+复习全部到期卡
+Повторить всё
+
+＋ New deck
+＋ Nieuw deck
+＋ Yeni deste
+＋ Neues Deck
+＋ Nuevo mazo
+＋ 新卡组
+＋ Новая колода
+
+Restore
+Terugzetten
+Geri yükle
+Wiederherstellen
+Restaurar
+恢复
+Восстановить
+
+Your decks
+Je decks
+Destelerin
+Deine Decks
+Tus mazos
+你的卡组
+Твои колоды
+
+No decks yet
+Nog geen decks
+Henüz deste yok
+Noch keine Decks
+Aún no hay mazos
+还没有卡组
+Колод пока нет
+
+Start with a ready-made deck below, or make your own and paste a list into it.
+Begin met een deck hieronder, of maak er zelf een en plak een lijst.
+Aşağıdan hazır desteyle başla veya kendin yapıp liste yapıştır.
+Starte mit einem Deck unten oder erstelle eines und füge eine Liste ein.
+Empieza con un mazo de abajo o crea el tuyo y pega una lista.
+从下面的现成卡组开始，或新建并粘贴列表。
+Начни с готовой колоды ниже или создай свою и вставь список.
+
+Ready-made decks
+Kant-en-klare decks
+Hazır desteler
+Fertige Decks
+Mazos listos
+现成卡组
+Готовые колоды
+
+tap one to look inside
+tik er een aan om te kijken
+içine bakmak için dokun
+antippen zum Ansehen
+toca uno para verlo
+点击查看内容
+нажми, чтобы заглянуть
+
+Search decks: Japanese, food, capitals…
+Zoek decks: Japans, eten, hoofdsteden…
+Deste ara: Japonca, yemek, başkent…
+Decks suchen: Japanisch, Essen, Hauptstädte…
+Buscar: japonés, comida, capitales…
+搜索卡组：日语、食物、首都…
+Поиск: японский, еда, столицы…
+
+Search ready-made decks
+Kant-en-klare decks zoeken
+Hazır destelerde ara
+Fertige Decks suchen
+Buscar mazos listos
+搜索现成卡组
+Поиск готовых колод
+
+← All decks
+← Alle decks
+← Tüm desteler
+← Alle Decks
+← Todos los mazos
+← 全部卡组
+← Все колоды
+
+Cards
+Kaarten
+Kartlar
+Karten
+Tarjetas
+卡片
+Карточки
+
+Paste a list
+Lijst plakken
+Liste yapıştır
+Liste einfügen
+Pegar lista
+粘贴列表
+Вставить список
+
+Add a card
+Kaart toevoegen
+Kart ekle
+Karte hinzufügen
+Añadir tarjeta
+添加卡片
+Добавить карточку
+
+what you see
+wat je ziet
+gördüğün
+was du siehst
+lo que ves
+正面内容
+что видишь
+
+Reading
+Uitspraak
+Okunuş
+Lesung
+Lectura
+读音
+Чтение
+
+optional: pinyin, romaji, a hint
+optioneel: pinyin, romaji, hint
+isteğe bağlı: pinyin, romaji, ipucu
+optional: Pinyin, Romaji, Hinweis
+opcional: pinyin, romaji, pista
+选填：拼音、罗马字、提示
+необязательно: пиньинь, ромадзи, подсказка
+
+the answer
+het antwoord
+cevap
+die Antwort
+la respuesta
+答案
+ответ
+
+Add card
+Kaart toevoegen
+Kart ekle
+Karte hinzufügen
+Añadir
+添加
+Добавить
+
+Enter adds the card. The special characters are below.
+Enter voegt toe. Speciale tekens staan hieronder.
+Enter kartı ekler. Özel karakterler aşağıda.
+Enter fügt hinzu. Sonderzeichen unten.
+Enter añade la tarjeta. Caracteres especiales abajo.
+按回车添加，特殊字符在下方。
+Enter добавляет. Спецсимволы ниже.
+
+Search cards
+Kaarten zoeken
+Kart ara
+Karten suchen
+Buscar tarjetas
+搜索卡片
+Поиск карточек
+
+No cards yet. Add one above, or use “Paste a list”.
+Nog geen kaarten. Voeg er een toe of gebruik ‘Lijst plakken’.
+Henüz kart yok. Yukarıdan ekle veya “Liste yapıştır”.
+Noch keine Karten. Oben hinzufügen oder „Liste einfügen“.
+Aún no hay tarjetas. Añade arriba o usa «Pegar lista».
+还没有卡片。在上方添加或用“粘贴列表”。
+Карточек нет. Добавь выше или «Вставить список».
+
+Paste your list
+Plak je lijst
+Listeni yapıştır
+Liste einfügen
+Pega tu lista
+粘贴你的列表
+Вставь список
+
+Split by
+Splitsen op
+Ayırıcı
+Trennen mit
+Separar por
+分隔符
+Разделитель
+
+Find it for me
+Zelf herkennen
+Benim için bul
+Automatisch
+Detectar
+自动识别
+Определить самому
+
+Front and back on separate lines
+Voor en achter op aparte regels
+Ön ve arka ayrı satırda
+Vorder-/Rückseite auf eigenen Zeilen
+Anverso y reverso en líneas distintas
+正反面分行
+Стороны на разных строках
+
+Add cards
+Kaarten toevoegen
+Kart ekle
+Karten hinzufügen
+Añadir tarjetas
+添加卡片
+Добавить карточки
+
+Paste something to see the cards here.
+Plak iets om de kaarten te zien.
+Kartları görmek için bir şey yapıştır.
+Etwas einfügen, um Karten zu sehen.
+Pega algo para ver las tarjetas.
+粘贴内容后在此预览。
+Вставь текст, чтобы увидеть карточки.
+
+Let an AI write the list
+Laat AI de lijst maken
+Listeyi yapay zekâ yazsın
+Liste von KI schreiben lassen
+Que la IA escriba la lista
+让 AI 写列表
+Пусть ИИ составит список
+
+Ask Claude (or any AI) with this prompt, then paste the answer on the left. It uses your own Claude usage: to use the least, pick Haiku in Claude's model menu.
+Vraag Claude (of een andere AI) met deze prompt en plak het antwoord links. Dit gebruikt je eigen Claude-tegoed: kies Haiku voor het zuinigst.
+Bu istemle Claude'a sor, cevabı sola yapıştır. Kendi Claude kullanımından gider; en azı için Haiku seç.
+Frage Claude (oder eine KI) mit diesem Prompt und füge die Antwort links ein. Nutzt dein Claude-Kontingent: Haiku verbraucht am wenigsten.
+Pregunta a Claude con este texto y pega la respuesta a la izquierda. Usa tu cuota: elige Haiku para gastar menos.
+用此提示词问 Claude（或其他 AI），把回答粘到左侧。会消耗你的 Claude 额度，选 Haiku 最省。
+Спроси Claude (или другой ИИ) этим запросом и вставь ответ слева. Расходуется твой лимит — Haiku экономнее всего.
+
+Topic, e.g. Mandarin words for food
+Onderwerp, bijv. Chinese woorden voor eten
+Konu, örn. Mandarin yemek sözcükleri
+Thema, z. B. Chinesisch: Essen
+Tema, p. ej. comida en chino
+主题，如：食物类中文词
+Тема, напр. китайские слова о еде
+
+Topic
+Onderwerp
+Konu
+Thema
+Tema
+主题
+Тема
+
+Deck name
+Naam van het deck
+Deste adı
+Deck-Name
+Nombre del mazo
+卡组名称
+Название колоды
+
+one character or emoji
+één teken of emoji
+tek karakter veya emoji
+ein Zeichen oder Emoji
+un carácter o emoji
+一个字符或表情
+один символ или эмодзи
+
+Read aloud in
+Voorlezen in
+Sesli okuma dili
+Vorlesen auf
+Leer en voz alta en
+朗读语言
+Озвучивать на
+
+Front → back
+Voor → achter
+Ön → arka
+Vorne → hinten
+Anverso → reverso
+正→反
+Лицо → оборот
+
+Back → front
+Achter → voor
+Arka → ön
+Hinten → vorne
+Reverso → anverso
+反→正
+Оборот → лицо
+
+Both, mixed
+Allebei, gemengd
+İkisi karışık
+Beides gemischt
+Ambos mezclados
+双向混合
+Обе вперемешку
+
+New cards per day
+Nieuwe kaarten per dag
+Günlük yeni kart
+Neue Karten pro Tag
+Tarjetas nuevas al día
+每日新卡
+Новых в день
+
+Reset progress
+Voortgang wissen
+İlerlemeyi sıfırla
+Fortschritt zurücksetzen
+Reiniciar progreso
+重置进度
+Сбросить прогресс
+
+How to answer
+Hoe antwoorden
+Cevap şekli
+Antwortart
+Cómo responder
+作答方式
+Как отвечать
+
+Choose
+Kiezen
+Seç
+Auswahl
+Elegir
+选择
+Выбор
+
+Read aloud
+Voorlezen
+Sesli oku
+Vorlesen
+Leer en voz alta
+朗读
+Озвучить
+
+Read aloud (S)
+Voorlezen (S)
+Sesli oku (S)
+Vorlesen (S)
+Leer (S)
+朗读 (S)
+Озвучить (S)
+
+Don't read aloud
+Niet voorlezen
+Sesli okuma
+Nicht vorlesen
+No leer
+不朗读
+Не озвучивать
+
+⌨ Special characters & converters
+⌨ Speciale tekens en omzetters
+⌨ Özel karakter ve çeviriciler
+⌨ Sonderzeichen & Umwandler
+⌨ Caracteres especiales
+⌨ 特殊字符与转换
+⌨ Спецсимволы и конвертеры
+
+Accents
+Accenten
+Aksanlar
+Akzente
+Acentos
+重音字母
+Диакритика
+
+Symbols
+Symbolen
+Semboller
+Symbole
+Símbolos
+符号
+Символы
+
+Insert
+Invoegen
+Ekle
+Einfügen
+Insertar
+插入
+Вставить
+
+To study now
+Nu te leren
+Şimdi çalışılacak
+Jetzt zu lernen
+Para estudiar
+待学习
+К повторению
+
+Reviewed today
+Vandaag herhaald
+Bugün tekrar edilen
+Heute wiederholt
+Repasadas hoy
+今日复习
+Повторено сегодня
+
+Cards known well
+Goed gekende kaarten
+İyi bilinen kart
+Sicher gewusst
+Bien sabidas
+掌握的卡
+Хорошо знаешь
+
+Last 12 weeks
+Laatste 12 weken
+Son 12 hafta
+Letzte 12 Wochen
+Últimas 12 semanas
+最近 12 周
+Последние 12 недель
+
+{n} reviews in the last 30 days
+{n} herhalingen in 30 dagen
+Son 30 günde {n} tekrar
+{n} Wiederholungen in 30 Tagen
+{n} repasos en 30 días
+近 30 天复习 {n} 次
+Повторений за 30 дней: {n}
+
+{x}: {n} reviews
+{x}: {n} herhalingen
+{x}: {n} tekrar
+{x}: {n} Wiederholungen
+{x}: {n} repasos
+{x}：复习 {n} 次
+{x}: повторений {n}
+
+{n} cards · {n1}% known well
+{n} kaarten · {n1}% goed gekend
+{n} kart · %{n1} iyi
+{n} Karten · {n1} % sicher
+{n} tarjetas · {n1} % sabidas
+{n} 张 · 掌握 {n1}%
+Карточек: {n} · знаешь {n1}%
+
+show answer ·
+antwoord tonen ·
+cevabı göster ·
+Antwort zeigen ·
+ver respuesta ·
+显示答案 ·
+показать ответ ·
+
+grade or choose ·
+beoordelen of kiezen ·
+puanla veya seç ·
+bewerten oder wählen ·
+calificar o elegir ·
+评分或选择 ·
+оценить или выбрать ·
+
+read aloud ·
+voorlezen ·
+sesli oku ·
+vorlesen ·
+leer ·
+朗读 ·
+озвучить ·
+
+read aloud automatically
+automatisch voorlezen
+otomatik sesli oku
+automatisch vorlesen
+leer automáticamente
+自动朗读
+озвучивать автоматически
+
+Show answer
+Antwoord tonen
+Cevabı göster
+Antwort zeigen
+Ver respuesta
+显示答案
+Показать ответ
+
+Good
+Goed
+İyi
+Gut
+Bien
+良好
+Хорошо
