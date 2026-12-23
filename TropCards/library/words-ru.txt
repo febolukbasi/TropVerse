@@ -145,3 +145,142 @@
 счастливый | schastlivyy | happy
 усталый | ustalyy | tired
 голодный | golodnyy | hungry
+## words-ru-body
+голова | golova | the head
+глаз | glaz | the eye
+ухо | ukho | the ear
+нос | nos | the nose
+рот | rot | the mouth
+зуб | zub | the tooth
+рука (hand) | ruka (hand) | the hand
+рука (arm) | ruka (arm) | the arm
+нога (leg) | noga (leg) | the leg
+нога (foot) | noga (foot) | the foot
+спина | spina | the back
+желудок | zheludok | the stomach
+сердце | serdtse | the heart
+волосы | volosy | the hair
+палец | palets | the finger
+врач | vrach | the doctor
+лекарство | lekarstvo | the medicine
+аптека | apteka | the pharmacy
+боль | bol' | the pain
+температура | temperatura | the fever
+## words-ru-home
+дверь | dver' | the door
+окно | okno | the window
+стол | stol | the table
+стул | stul | the chair
+кровать | krovat' | the bed
+кухня | kukhnya | the kitchen
+ванная | vannaya | the bathroom
+гостиная | gostinaya | the living room
+спальня | spal'nya | the bedroom
+ключ | klyuch | the key
+лампа | lampa | the lamp
+холодильник | kholodil'nik | the fridge
+диван | divan | the sofa
+зеркало | zerkalo | the mirror
+сад | sad | the garden
+лестница | lestnitsa | the stairs
+пол | pol | the floor
+стена | stena | the wall
+крыша | krysha | the roof
+полотенце | polotentse | the towel
+## words-ru-shopping
+рубашка | rubashka | the shirt
+футболка | futbolka | the T-shirt
+брюки | bryuki | the trousers
+платье | plat'ye | the dress
+юбка | yubka | the skirt
+куртка | kurtka | the jacket
+туфли | tufli | the shoes
+носки | noski | the socks
+шляпа | shlyapa | the hat
+сумка | sumka | the bag
+зонт | zont | the umbrella
+цена | tsena | the price
+деньги | den'gi | the money
+банковская карта | bankovskaya karta | the bank card
+наличные | nalichnyye | cash
+чек | chek | the receipt
+размер | razmer | the size
+скидка | skidka | the discount
+подарок | podarok | the gift
+## words-ru-nature
+солнце | solntse | the sun
+луна | luna | the moon
+звезда | zvezda | the star
+небо | nebo | the sky
+дождь | dozhd' | the rain
+снег | sneg | the snow
+ветер | veter | the wind
+облако | oblako | the cloud
+море | more | the sea
+река | reka | the river
+гора | gora | the mountain
+лес | les | the forest
+дерево | derevo | the tree
+цветок | tsvetok | the flower
+пляж | plyazh | the beach
+остров | ostrov | the island
+собака | sobaka | the dog
+кошка | koshka | the cat
+птица | ptitsa | the bird
+лошадь | loshad' | the horse
+## words-ru-colours
+цвет | tsvet | the colour
+красный | krasnyy | red
+синий | siniy | blue
+голубой | goluboy | light blue
+зелёный | zelyonyy | green
+жёлтый | zhyoltyy | yellow
+чёрный | chyornyy | black
+белый | belyy | white
+серый | seryy | grey
+коричневый | korichnevyy | brown
+оранжевый | oranzhevyy | orange (colour)
+розовый | rozovyy | pink
+фиолетовый | fioletovyy | purple
+## words-ru-verbs2
+открывать | otkryvat' | to open
+закрывать | zakryvat' | to close
+помогать | pomogat' | to help
+спрашивать | sprashivat' | to ask (a question)
+отвечать | otvechat' | to answer
+ждать | zhdat' | to wait
+искать | iskat' | to look for
+находить | nakhodit' | to find
+платить | platit' | to pay
+звонить | zvonit' | to phone
+ходить пешком | khodit' peshkom | to walk
+бегать | begat' | to run
+плавать | plavat' | to swim
+готовить | gotovit' | to cook
+учить | uchit' | to learn
+слушать | slushat' | to listen
+думать | dumat' | to think
+жить | zhit' | to live (in a place)
+играть | igrat' | to play (a game)
+начинать | nachinat' | to begin
+## words-ru-describe2
+длинный | dlinnyy | long
+короткий | korotkiy | short (not long)
+тяжёлый | tyazhyolyy | heavy
+лёгкий (not heavy) | lyogkiy (not heavy) | light (not heavy)
+полный | polnyy | full
+пустой | pustoy | empty
+чистый | chistyy | clean
+грязный | gryaznyy | dirty
+молодой | molodoy | young
+сильный | sil'nyy | strong
+слабый | slabyy | weak
+близко | blizko | near
+далеко | daleko | far
+рано | rano | early
+поздно | pozdno | late
+правильный | pravil'nyy | right (correct)
+неправильный | nepravil'nyy | wrong
+бесплатный | besplatnyy | free (no cost)
+занятой | zanyatoy | busy (a person)
+важный | vazhnyy | important

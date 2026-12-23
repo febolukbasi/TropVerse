@@ -146,3 +146,143 @@ closed|cerrado|fermé|geschlossen|chiuso|fechado|gesloten|kapalı|закрыты
 happy|feliz|heureux|glücklich|felice|feliz|blij|mutlu|счастливый
 tired|cansado|fatigué|müde|stanco|cansado|moe|yorgun|усталый
 hungry|hambriento|affamé|hungrig|affamato|esfomeado|hongerig|aç|голодный
+
+## body|Body & health
+the head|la cabeza|la tête|der Kopf|la testa|a cabeça|het hoofd|baş|голова
+the eye|el ojo|l'œil (m)|das Auge|l'occhio (m)|o olho|het oog|göz|глаз
+the ear|la oreja|l'oreille (f)|das Ohr|l'orecchio (m)|a orelha|het oor|kulak|ухо
+the nose|la nariz|le nez|die Nase|il naso|o nariz|de neus|burun|нос
+the mouth|la boca|la bouche|der Mund|la bocca|a boca|de mond|ağız|рот
+the tooth|el diente|la dent|der Zahn|il dente|o dente|de tand|diş|зуб
+the hand|la mano|la main|die Hand|la mano|a mão|de hand|el|рука (hand)
+the arm|el brazo|le bras|der Arm|il braccio|o braço|de arm|kol|рука (arm)
+the leg|la pierna|la jambe|das Bein|la gamba|a perna|het been|bacak|нога (leg)
+the foot|el pie|le pied|der Fuß|il piede|o pé|de voet|ayak|нога (foot)
+the back|la espalda|le dos|der Rücken|la schiena|as costas|de rug|sırt|спина
+the stomach|el estómago|l'estomac (m)|der Magen|lo stomaco|o estômago|de maag|mide|желудок
+the heart|el corazón|le cœur|das Herz|il cuore|o coração|het hart|kalp|сердце
+the hair|el pelo|les cheveux (m)|die Haare|i capelli|o cabelo|het haar|saç|волосы
+the finger|el dedo|le doigt|der Finger|il dito|o dedo|de vinger|parmak|палец
+the doctor|el médico|le médecin|der Arzt|il medico|o médico|de dokter|doktor|врач
+the medicine|el medicamento|le médicament|das Medikament|la medicina|o remédio|het medicijn|ilaç|лекарство
+the pharmacy|la farmacia|la pharmacie|die Apotheke|la farmacia|a farmácia|de apotheek|eczane|аптека
+the pain|el dolor|la douleur|der Schmerz|il dolore|a dor|de pijn|ağrı|боль
+the fever|la fiebre|la fièvre|das Fieber|la febbre|a febre|de koorts|ateş|температура
+## home|At home
+the door|la puerta|la porte|die Tür|la porta|a porta|de deur|kapı|дверь
+the window|la ventana|la fenêtre|das Fenster|la finestra|a janela|het raam|pencere|окно
+the table|la mesa|la table|der Tisch|il tavolo|a mesa|de tafel|masa|стол
+the chair|la silla|la chaise|der Stuhl|la sedia|a cadeira|de stoel|sandalye|стул
+the bed|la cama|le lit|das Bett|il letto|a cama|het bed|yatak|кровать
+the kitchen|la cocina|la cuisine|die Küche|la cucina|a cozinha|de keuken|mutfak|кухня
+the bathroom|el cuarto de baño|la salle de bains|das Badezimmer|il bagno|a casa de banho|de badkamer|banyo|ванная
+the living room|el salón|le salon|das Wohnzimmer|il soggiorno|a sala de estar|de woonkamer|oturma odası|гостиная
+the bedroom|el dormitorio|la chambre à coucher|das Schlafzimmer|la camera da letto|o quarto de dormir|de slaapkamer|yatak odası|спальня
+the key|la llave|la clé|der Schlüssel|la chiave|a chave|de sleutel|anahtar|ключ
+the lamp|la lámpara|la lampe|die Lampe|la lampada|o candeeiro|de lamp|lamba|лампа
+the fridge|la nevera|le réfrigérateur|der Kühlschrank|il frigorifero|o frigorífico|de koelkast|buzdolabı|холодильник
+the sofa|el sofá|le canapé|das Sofa|il divano|o sofá|de bank (sofa)|kanepe|диван
+the mirror|el espejo|le miroir|der Spiegel|lo specchio|o espelho|de spiegel|ayna|зеркало
+the garden|el jardín|le jardin|der Garten|il giardino|o jardim|de tuin|bahçe|сад
+the stairs|la escalera|l'escalier (m)|die Treppe|le scale|as escadas|de trap|merdiven|лестница
+the floor|el suelo|le sol|der Boden|il pavimento|o chão|de vloer|zemin|пол
+the wall|la pared|le mur|die Wand|la parete|a parede|de muur|duvar|стена
+the roof|el tejado|le toit|das Dach|il tetto|o telhado|het dak|çatı|крыша
+the towel|la toalla|la serviette|das Handtuch|l'asciugamano (m)|a toalha|de handdoek|havlu|полотенце
+## shopping|Clothes & shopping
+the shirt|la camisa|la chemise|das Hemd|la camicia|a camisa|het overhemd|gömlek|рубашка
+the T-shirt|la camiseta|le t-shirt|das T-Shirt|la maglietta|a t-shirt|het T-shirt|tişört|футболка
+the trousers|los pantalones|le pantalon|die Hose|i pantaloni|as calças|de broek|pantolon|брюки
+the dress|el vestido|la robe|das Kleid|il vestito|o vestido|de jurk|elbise|платье
+the skirt|la falda|la jupe|der Rock|la gonna|a saia|de rok|etek|юбка
+the jacket|la chaqueta|la veste|die Jacke|la giacca|o casaco|de jas|ceket|куртка
+the shoes|los zapatos|les chaussures (f)|die Schuhe|le scarpe|os sapatos|de schoenen|ayakkabı|туфли
+the socks|los calcetines|les chaussettes (f)|die Socken|i calzini|as meias|de sokken|çorap|носки
+the hat|el sombrero|le chapeau|der Hut|il cappello|o chapéu|de hoed|şapka|шляпа
+the bag|el bolso|le sac|die Tasche|la borsa|a mala|de tas|çanta|сумка
+the umbrella|el paraguas|le parapluie|der Regenschirm|l'ombrello (m)|o guarda-chuva|de paraplu|şemsiye|зонт
+the price|el precio|le prix|der Preis|il prezzo|o preço|de prijs|fiyat|цена
+the money|el dinero|l'argent (m)|das Geld|i soldi|o dinheiro|het geld|para|деньги
+the bank card|la tarjeta|la carte bancaire|die Bankkarte|la carta|o cartão|de pinpas|banka kartı|банковская карта
+cash|el efectivo|les espèces (f)|das Bargeld|i contanti|o dinheiro vivo|het contant geld|nakit|наличные
+the receipt|el recibo|le reçu|die Quittung|lo scontrino|o recibo|de bon|fiş|чек
+the size|la talla|la taille|die Größe|la taglia|o tamanho|de maat|beden|размер
+the discount|el descuento|la réduction|der Rabatt|lo sconto|o desconto|de korting|indirim|скидка
+the gift|el regalo|le cadeau|das Geschenk|il regalo|o presente|het cadeau|hediye|подарок
+## nature|Weather, nature & animals
+the sun|el sol|le soleil|die Sonne|il sole|o sol|de zon|güneş|солнце
+the moon|la luna|la lune|der Mond|la luna|a lua|de maan|ay|луна
+the star|la estrella|l'étoile (f)|der Stern|la stella|a estrela|de ster|yıldız|звезда
+the sky|el cielo|le ciel|der Himmel|il cielo|o céu|de lucht|gökyüzü|небо
+the rain|la lluvia|la pluie|der Regen|la pioggia|a chuva|de regen|yağmur|дождь
+the snow|la nieve|la neige|der Schnee|la neve|a neve|de sneeuw|kar|снег
+the wind|el viento|le vent|der Wind|il vento|o vento|de wind|rüzgâr|ветер
+the cloud|la nube|le nuage|die Wolke|la nuvola|a nuvem|de wolk|bulut|облако
+the sea|el mar|la mer|das Meer|il mare|o mar|de zee|deniz|море
+the river|el río|la rivière|der Fluss|il fiume|o rio|de rivier|nehir|река
+the mountain|la montaña|la montagne|der Berg|la montagna|a montanha|de berg|dağ|гора
+the forest|el bosque|la forêt|der Wald|il bosco|a floresta|het bos|orman|лес
+the tree|el árbol|l'arbre (m)|der Baum|l'albero (m)|a árvore|de boom|ağaç|дерево
+the flower|la flor|la fleur|die Blume|il fiore|a flor|de bloem|çiçek|цветок
+the beach|la playa|la plage|der Strand|la spiaggia|a praia|het strand|plaj|пляж
+the island|la isla|l'île (f)|die Insel|l'isola (f)|a ilha|het eiland|ada|остров
+the dog|el perro|le chien|der Hund|il cane|o cão|de hond|köpek|собака
+the cat|el gato|le chat|die Katze|il gatto|o gato|de kat|kedi|кошка
+the bird|el pájaro|l'oiseau (m)|der Vogel|l'uccello (m)|o pássaro|de vogel|kuş|птица
+the horse|el caballo|le cheval|das Pferd|il cavallo|o cavalo|het paard|at|лошадь
+## colours|Colours
+the colour|el color|la couleur|die Farbe|il colore|a cor|de kleur|renk|цвет
+red|rojo|rouge|rot|rosso|vermelho|rood|kırmızı|красный
+blue|azul|bleu|blau|blu|azul|blauw|mavi|синий
+light blue|celeste|bleu clair|hellblau|azzurro|azul-claro|lichtblauw|açık mavi|голубой
+green|verde|vert|grün|verde|verde|groen|yeşil|зелёный
+yellow|amarillo|jaune|gelb|giallo|amarelo|geel|sarı|жёлтый
+black|negro|noir|schwarz|nero|preto|zwart|siyah|чёрный
+white|blanco|blanc|weiß|bianco|branco|wit|beyaz|белый
+grey|gris|gris|grau|grigio|cinzento|grijs|gri|серый
+brown|marrón|marron|braun|marrone|castanho|bruin|kahverengi|коричневый
+orange (colour)|naranja|orange|orange|arancione|cor de laranja|oranje|turuncu|оранжевый
+pink|rosa|rose|rosa|rosa|cor-de-rosa|roze|pembe|розовый
+purple|morado|violet|lila|viola|roxo|paars|mor|фиолетовый
+## verbs2|More verbs
+to open|abrir|ouvrir|öffnen|aprire|abrir|openen|açmak|открывать
+to close|cerrar|fermer|schließen|chiudere|fechar|sluiten|kapatmak|закрывать
+to help|ayudar|aider|helfen|aiutare|ajudar|helpen|yardım etmek|помогать
+to ask (a question)|preguntar|demander|fragen|chiedere|perguntar|vragen|sormak|спрашивать
+to answer|responder|répondre|antworten|rispondere|responder|antwoorden|cevaplamak|отвечать
+to wait|esperar|attendre|warten|aspettare|esperar|wachten|beklemek|ждать
+to look for|buscar|chercher|suchen|cercare|procurar|zoeken|aramak|искать
+to find|encontrar|trouver|finden|trovare|encontrar|vinden|bulmak|находить
+to pay|pagar|payer|bezahlen|pagare|pagar|betalen|ödemek|платить
+to phone|llamar por teléfono|téléphoner|anrufen|telefonare|telefonar|bellen|telefon etmek|звонить
+to walk|caminar|marcher|zu Fuß gehen|camminare|caminhar|lopen|yürümek|ходить пешком
+to run|correr|courir|rennen|correre|correr|rennen|koşmak|бегать
+to swim|nadar|nager|schwimmen|nuotare|nadar|zwemmen|yüzmek|плавать
+to cook|cocinar|cuisiner|kochen|cucinare|cozinhar|koken|yemek pişirmek|готовить
+to learn|aprender|apprendre|lernen|imparare|aprender|leren|öğrenmek|учить
+to listen|escuchar|écouter|zuhören|ascoltare|ouvir|luisteren|dinlemek|слушать
+to think|pensar|penser|denken|pensare|pensar|denken|düşünmek|думать
+to live (in a place)|vivir|habiter|wohnen|abitare|morar|wonen|oturmak|жить
+to play (a game)|jugar|jouer|spielen|giocare|jogar|spelen|oynamak|играть
+to begin|empezar|commencer|anfangen|cominciare|começar|beginnen|başlamak|начинать
+## describe2|More describing words
+long|largo|long|lang|lungo|comprido|lang|uzun|длинный
+short (not long)|corto|court|kurz|corto|curto|kort|kısa|короткий
+heavy|pesado|lourd|schwer|pesante|pesado|zwaar|ağır|тяжёлый
+light (not heavy)|ligero|léger|leicht|leggero|leve|licht|hafif|лёгкий (not heavy)
+full|lleno|plein|voll|pieno|cheio|vol|dolu|полный
+empty|vacío|vide|leer|vuoto|vazio|leeg|boş|пустой
+clean|limpio|propre|sauber|pulito|limpo|schoon|temiz|чистый
+dirty|sucio|sale|schmutzig|sporco|sujo|vies|kirli|грязный
+young|joven|jeune|jung|giovane|jovem|jong|genç|молодой
+strong|fuerte|fort|stark|forte|forte|sterk|güçlü|сильный
+weak|débil|faible|schwach|debole|fraco|zwak|zayıf|слабый
+near|cerca|près|nah|vicino|perto|dichtbij|yakın|близко
+far|lejos|loin|weit|lontano|longe|ver|uzak|далеко
+early|temprano|tôt|früh|presto|cedo|vroeg|erken|рано
+late|tarde|tard|spät|tardi|tarde|laat|geç|поздно
+right (correct)|correcto|correct|richtig|giusto|certo|juist|doğru|правильный
+wrong|incorrecto|faux|falsch|sbagliato|errado|fout|yanlış|неправильный
+free (no cost)|gratis|gratuit|kostenlos|gratuito|grátis|gratis|ücretsiz|бесплатный
+busy (a person)|ocupado|occupé|beschäftigt|occupato|ocupado|druk bezig|meşgul|занятой
+important|importante|important|wichtig|importante|importante|belangrijk|önemli|важный

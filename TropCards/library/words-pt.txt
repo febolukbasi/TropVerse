@@ -145,3 +145,142 @@ fechado |  | closed
 feliz |  | happy
 cansado |  | tired
 esfomeado |  | hungry
+## words-pt-body
+a cabeça |  | the head
+o olho |  | the eye
+a orelha |  | the ear
+o nariz |  | the nose
+a boca |  | the mouth
+o dente |  | the tooth
+a mão |  | the hand
+o braço |  | the arm
+a perna |  | the leg
+o pé |  | the foot
+as costas |  | the back
+o estômago |  | the stomach
+o coração |  | the heart
+o cabelo |  | the hair
+o dedo |  | the finger
+o médico |  | the doctor
+o remédio |  | the medicine
+a farmácia |  | the pharmacy
+a dor |  | the pain
+a febre |  | the fever
+## words-pt-home
+a porta |  | the door
+a janela |  | the window
+a mesa |  | the table
+a cadeira |  | the chair
+a cama |  | the bed
+a cozinha |  | the kitchen
+a casa de banho |  | the bathroom
+a sala de estar |  | the living room
+o quarto de dormir |  | the bedroom
+a chave |  | the key
+o candeeiro |  | the lamp
+o frigorífico |  | the fridge
+o sofá |  | the sofa
+o espelho |  | the mirror
+o jardim |  | the garden
+as escadas |  | the stairs
+o chão |  | the floor
+a parede |  | the wall
+o telhado |  | the roof
+a toalha |  | the towel
+## words-pt-shopping
+a camisa |  | the shirt
+a t-shirt |  | the T-shirt
+as calças |  | the trousers
+o vestido |  | the dress
+a saia |  | the skirt
+o casaco |  | the jacket
+os sapatos |  | the shoes
+as meias |  | the socks
+o chapéu |  | the hat
+a mala |  | the bag
+o guarda-chuva |  | the umbrella
+o preço |  | the price
+o dinheiro |  | the money
+o cartão |  | the bank card
+o dinheiro vivo |  | cash
+o recibo |  | the receipt
+o tamanho |  | the size
+o desconto |  | the discount
+o presente |  | the gift
+## words-pt-nature
+o sol |  | the sun
+a lua |  | the moon
+a estrela |  | the star
+o céu |  | the sky
+a chuva |  | the rain
+a neve |  | the snow
+o vento |  | the wind
+a nuvem |  | the cloud
+o mar |  | the sea
+o rio |  | the river
+a montanha |  | the mountain
+a floresta |  | the forest
+a árvore |  | the tree
+a flor |  | the flower
+a praia |  | the beach
+a ilha |  | the island
+o cão |  | the dog
+o gato |  | the cat
+o pássaro |  | the bird
+o cavalo |  | the horse
+## words-pt-colours
+a cor |  | the colour
+vermelho |  | red
+azul |  | blue
+azul-claro |  | light blue
+verde |  | green
+amarelo |  | yellow
+preto |  | black
+branco |  | white
+cinzento |  | grey
+castanho |  | brown
+cor de laranja |  | orange (colour)
+cor-de-rosa |  | pink
+roxo |  | purple
+## words-pt-verbs2
+abrir |  | to open
+fechar |  | to close
+ajudar |  | to help
+perguntar |  | to ask (a question)
+responder |  | to answer
+esperar |  | to wait
+procurar |  | to look for
+encontrar |  | to find
+pagar |  | to pay
+telefonar |  | to phone
+caminhar |  | to walk
+correr |  | to run
+nadar |  | to swim
+cozinhar |  | to cook
+aprender |  | to learn
+ouvir |  | to listen
+pensar |  | to think
+morar |  | to live (in a place)
+jogar |  | to play (a game)
+começar |  | to begin
+## words-pt-describe2
+comprido |  | long
+curto |  | short (not long)
+pesado |  | heavy
+leve |  | light (not heavy)
+cheio |  | full
+vazio |  | empty
+limpo |  | clean
+sujo |  | dirty
+jovem |  | young
+forte |  | strong
+fraco |  | weak
+perto |  | near
+longe |  | far
+cedo |  | early
+tarde |  | late
+certo |  | right (correct)
+errado |  | wrong
+grátis |  | free (no cost)
+ocupado |  | busy (a person)
+importante |  | important

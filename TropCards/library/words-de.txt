@@ -145,3 +145,142 @@ geschlossen |  | closed
 glücklich |  | happy
 müde |  | tired
 hungrig |  | hungry
+## words-de-body
+der Kopf |  | the head
+das Auge |  | the eye
+das Ohr |  | the ear
+die Nase |  | the nose
+der Mund |  | the mouth
+der Zahn |  | the tooth
+die Hand |  | the hand
+der Arm |  | the arm
+das Bein |  | the leg
+der Fuß |  | the foot
+der Rücken |  | the back
+der Magen |  | the stomach
+das Herz |  | the heart
+die Haare |  | the hair
+der Finger |  | the finger
+der Arzt |  | the doctor
+das Medikament |  | the medicine
+die Apotheke |  | the pharmacy
+der Schmerz |  | the pain
+das Fieber |  | the fever
+## words-de-home
+die Tür |  | the door
+das Fenster |  | the window
+der Tisch |  | the table
+der Stuhl |  | the chair
+das Bett |  | the bed
+die Küche |  | the kitchen
+das Badezimmer |  | the bathroom
+das Wohnzimmer |  | the living room
+das Schlafzimmer |  | the bedroom
+der Schlüssel |  | the key
+die Lampe |  | the lamp
+der Kühlschrank |  | the fridge
+das Sofa |  | the sofa
+der Spiegel |  | the mirror
+der Garten |  | the garden
+die Treppe |  | the stairs
+der Boden |  | the floor
+die Wand |  | the wall
+das Dach |  | the roof
+das Handtuch |  | the towel
+## words-de-shopping
+das Hemd |  | the shirt
+das T-Shirt |  | the T-shirt
+die Hose |  | the trousers
+das Kleid |  | the dress
+der Rock |  | the skirt
+die Jacke |  | the jacket
+die Schuhe |  | the shoes
+die Socken |  | the socks
+der Hut |  | the hat
+die Tasche |  | the bag
+der Regenschirm |  | the umbrella
+der Preis |  | the price
+das Geld |  | the money
+die Bankkarte |  | the bank card
+das Bargeld |  | cash
+die Quittung |  | the receipt
+die Größe |  | the size
+der Rabatt |  | the discount
+das Geschenk |  | the gift
+## words-de-nature
+die Sonne |  | the sun
+der Mond |  | the moon
+der Stern |  | the star
+der Himmel |  | the sky
+der Regen |  | the rain
+der Schnee |  | the snow
+der Wind |  | the wind
+die Wolke |  | the cloud
+das Meer |  | the sea
+der Fluss |  | the river
+der Berg |  | the mountain
+der Wald |  | the forest
+der Baum |  | the tree
+die Blume |  | the flower
+der Strand |  | the beach
+die Insel |  | the island
+der Hund |  | the dog
+die Katze |  | the cat
+der Vogel |  | the bird
+das Pferd |  | the horse
+## words-de-colours
+die Farbe |  | the colour
+rot |  | red
+blau |  | blue
+hellblau |  | light blue
+grün |  | green
+gelb |  | yellow
+schwarz |  | black
+weiß |  | white
+grau |  | grey
+braun |  | brown
+orange |  | orange (colour)
+rosa |  | pink
+lila |  | purple
+## words-de-verbs2
+öffnen |  | to open
+schließen |  | to close
+helfen |  | to help
+fragen |  | to ask (a question)
+antworten |  | to answer
+warten |  | to wait
+suchen |  | to look for
+finden |  | to find
+bezahlen |  | to pay
+anrufen |  | to phone
+zu Fuß gehen |  | to walk
+rennen |  | to run
+schwimmen |  | to swim
+kochen |  | to cook
+lernen |  | to learn
+zuhören |  | to listen
+denken |  | to think
+wohnen |  | to live (in a place)
+spielen |  | to play (a game)
+anfangen |  | to begin
+## words-de-describe2
+lang |  | long
+kurz |  | short (not long)
+schwer |  | heavy
+leicht |  | light (not heavy)
+voll |  | full
+leer |  | empty
+sauber |  | clean
+schmutzig |  | dirty
+jung |  | young
+stark |  | strong
+schwach |  | weak
+nah |  | near
+weit |  | far
+früh |  | early
+spät |  | late
+richtig |  | right (correct)
+falsch |  | wrong
+kostenlos |  | free (no cost)
+beschäftigt |  | busy (a person)
+wichtig |  | important

@@ -145,3 +145,142 @@ gesloten |  | closed
 blij |  | happy
 moe |  | tired
 hongerig |  | hungry
+## words-nl-body
+het hoofd |  | the head
+het oog |  | the eye
+het oor |  | the ear
+de neus |  | the nose
+de mond |  | the mouth
+de tand |  | the tooth
+de hand |  | the hand
+de arm |  | the arm
+het been |  | the leg
+de voet |  | the foot
+de rug |  | the back
+de maag |  | the stomach
+het hart |  | the heart
+het haar |  | the hair
+de vinger |  | the finger
+de dokter |  | the doctor
+het medicijn |  | the medicine
+de apotheek |  | the pharmacy
+de pijn |  | the pain
+de koorts |  | the fever
+## words-nl-home
+de deur |  | the door
+het raam |  | the window
+de tafel |  | the table
+de stoel |  | the chair
+het bed |  | the bed
+de keuken |  | the kitchen
+de badkamer |  | the bathroom
+de woonkamer |  | the living room
+de slaapkamer |  | the bedroom
+de sleutel |  | the key
+de lamp |  | the lamp
+de koelkast |  | the fridge
+de bank (sofa) |  | the sofa
+de spiegel |  | the mirror
+de tuin |  | the garden
+de trap |  | the stairs
+de vloer |  | the floor
+de muur |  | the wall
+het dak |  | the roof
+de handdoek |  | the towel
+## words-nl-shopping
+het overhemd |  | the shirt
+het T-shirt |  | the T-shirt
+de broek |  | the trousers
+de jurk |  | the dress
+de rok |  | the skirt
+de jas |  | the jacket
+de schoenen |  | the shoes
+de sokken |  | the socks
+de hoed |  | the hat
+de tas |  | the bag
+de paraplu |  | the umbrella
+de prijs |  | the price
+het geld |  | the money
+de pinpas |  | the bank card
+het contant geld |  | cash
+de bon |  | the receipt
+de maat |  | the size
+de korting |  | the discount
+het cadeau |  | the gift
+## words-nl-nature
+de zon |  | the sun
+de maan |  | the moon
+de ster |  | the star
+de lucht |  | the sky
+de regen |  | the rain
+de sneeuw |  | the snow
+de wind |  | the wind
+de wolk |  | the cloud
+de zee |  | the sea
+de rivier |  | the river
+de berg |  | the mountain
+het bos |  | the forest
+de boom |  | the tree
+de bloem |  | the flower
+het strand |  | the beach
+het eiland |  | the island
+de hond |  | the dog
+de kat |  | the cat
+de vogel |  | the bird
+het paard |  | the horse
+## words-nl-colours
+de kleur |  | the colour
+rood |  | red
+blauw |  | blue
+lichtblauw |  | light blue
+groen |  | green
+geel |  | yellow
+zwart |  | black
+wit |  | white
+grijs |  | grey
+bruin |  | brown
+oranje |  | orange (colour)
+roze |  | pink
+paars |  | purple
+## words-nl-verbs2
+openen |  | to open
+sluiten |  | to close
+helpen |  | to help
+vragen |  | to ask (a question)
+antwoorden |  | to answer
+wachten |  | to wait
+zoeken |  | to look for
+vinden |  | to find
+betalen |  | to pay
+bellen |  | to phone
+lopen |  | to walk
+rennen |  | to run
+zwemmen |  | to swim
+koken |  | to cook
+leren |  | to learn
+luisteren |  | to listen
+denken |  | to think
+wonen |  | to live (in a place)
+spelen |  | to play (a game)
+beginnen |  | to begin
+## words-nl-describe2
+lang |  | long
+kort |  | short (not long)
+zwaar |  | heavy
+licht |  | light (not heavy)
+vol |  | full
+leeg |  | empty
+schoon |  | clean
+vies |  | dirty
+jong |  | young
+sterk |  | strong
+zwak |  | weak
+dichtbij |  | near
+ver |  | far
+vroeg |  | early
+laat |  | late
+juist |  | right (correct)
+fout |  | wrong
+gratis |  | free (no cost)
+druk bezig |  | busy (a person)
+belangrijk |  | important

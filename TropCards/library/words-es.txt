@@ -145,3 +145,142 @@ cerrado |  | closed
 feliz |  | happy
 cansado |  | tired
 hambriento |  | hungry
+## words-es-body
+la cabeza |  | the head
+el ojo |  | the eye
+la oreja |  | the ear
+la nariz |  | the nose
+la boca |  | the mouth
+el diente |  | the tooth
+la mano |  | the hand
+el brazo |  | the arm
+la pierna |  | the leg
+el pie |  | the foot
+la espalda |  | the back
+el estómago |  | the stomach
+el corazón |  | the heart
+el pelo |  | the hair
+el dedo |  | the finger
+el médico |  | the doctor
+el medicamento |  | the medicine
+la farmacia |  | the pharmacy
+el dolor |  | the pain
+la fiebre |  | the fever
+## words-es-home
+la puerta |  | the door
+la ventana |  | the window
+la mesa |  | the table
+la silla |  | the chair
+la cama |  | the bed
+la cocina |  | the kitchen
+el cuarto de baño |  | the bathroom
+el salón |  | the living room
+el dormitorio |  | the bedroom
+la llave |  | the key
+la lámpara |  | the lamp
+la nevera |  | the fridge
+el sofá |  | the sofa
+el espejo |  | the mirror
+el jardín |  | the garden
+la escalera |  | the stairs
+el suelo |  | the floor
+la pared |  | the wall
+el tejado |  | the roof
+la toalla |  | the towel
+## words-es-shopping
+la camisa |  | the shirt
+la camiseta |  | the T-shirt
+los pantalones |  | the trousers
+el vestido |  | the dress
+la falda |  | the skirt
+la chaqueta |  | the jacket
+los zapatos |  | the shoes
+los calcetines |  | the socks
+el sombrero |  | the hat
+el bolso |  | the bag
+el paraguas |  | the umbrella
+el precio |  | the price
+el dinero |  | the money
+la tarjeta |  | the bank card
+el efectivo |  | cash
+el recibo |  | the receipt
+la talla |  | the size
+el descuento |  | the discount
+el regalo |  | the gift
+## words-es-nature
+el sol |  | the sun
+la luna |  | the moon
+la estrella |  | the star
+el cielo |  | the sky
+la lluvia |  | the rain
+la nieve |  | the snow
+el viento |  | the wind
+la nube |  | the cloud
+el mar |  | the sea
+el río |  | the river
+la montaña |  | the mountain
+el bosque |  | the forest
+el árbol |  | the tree
+la flor |  | the flower
+la playa |  | the beach
+la isla |  | the island
+el perro |  | the dog
+el gato |  | the cat
+el pájaro |  | the bird
+el caballo |  | the horse
+## words-es-colours
+el color |  | the colour
+rojo |  | red
+azul |  | blue
+celeste |  | light blue
+verde |  | green
+amarillo |  | yellow
+negro |  | black
+blanco |  | white
+gris |  | grey
+marrón |  | brown
+naranja |  | orange (colour)
+rosa |  | pink
+morado |  | purple
+## words-es-verbs2
+abrir |  | to open
+cerrar |  | to close
+ayudar |  | to help
+preguntar |  | to ask (a question)
+responder |  | to answer
+esperar |  | to wait
+buscar |  | to look for
+encontrar |  | to find
+pagar |  | to pay
+llamar por teléfono |  | to phone
+caminar |  | to walk
+correr |  | to run
+nadar |  | to swim
+cocinar |  | to cook
+aprender |  | to learn
+escuchar |  | to listen
+pensar |  | to think
+vivir |  | to live (in a place)
+jugar |  | to play (a game)
+empezar |  | to begin
+## words-es-describe2
+largo |  | long
+corto |  | short (not long)
+pesado |  | heavy
+ligero |  | light (not heavy)
+lleno |  | full
+vacío |  | empty
+limpio |  | clean
+sucio |  | dirty
+joven |  | young
+fuerte |  | strong
+débil |  | weak
+cerca |  | near
+lejos |  | far
+temprano |  | early
+tarde |  | late
+correcto |  | right (correct)
+incorrecto |  | wrong
+gratis |  | free (no cost)
+ocupado |  | busy (a person)
+importante |  | important

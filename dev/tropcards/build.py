@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds TropCards/library/: the ready-made decks and their index.
     python3 dev/tropcards/build.py      (then python3 dev/site.py)
-Sources: words.txt (word packs), lists/*.txt (Mandarin, Japanese, Korean), TropDaily/geo.js, TravelTropia's phrases.js."""
+Sources: words.txt (word packs), lists/*.txt (Mandarin, Japanese, Korean), TropGames/daily/geo.js, TravelTropia's phrases.js."""
 import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -69,7 +69,7 @@ for i, (code, lang, voice, icon) in enumerate(PACKS):
              [[r[i + 1], translit(r[i + 1]) if code == "ru" else "", r[0]] for r in rows])
 
 # ---------- capitals, flags and a few more ----------
-geo = json.loads(re.search(r"window\.TD_GEO\s*=\s*(\{.*\});?\s*$", read(ROOT, "TropDaily", "geo.js"), re.S).group(1))
+geo = json.loads(re.search(r"window\.TD_GEO\s*=\s*(\{.*\});?\s*$", read(ROOT, "TropGames", "daily", "geo.js"), re.S).group(1))
 countries = sorted((c for c in geo["countries"] if c.get("k") and c.get("f")), key=lambda c: -c["p"])  # best known first
 flag = lambda cc: "".join(chr(0x1F1E6 + ord(x) - ord("a")) for x in cc)
 for region in ["Europe", "Asia", "Africa", "North America", "South America", "Oceania"]:

@@ -145,3 +145,142 @@ kapalı |  | closed
 mutlu |  | happy
 yorgun |  | tired
 aç |  | hungry
+## words-tr-body
+baş |  | the head
+göz |  | the eye
+kulak |  | the ear
+burun |  | the nose
+ağız |  | the mouth
+diş |  | the tooth
+el |  | the hand
+kol |  | the arm
+bacak |  | the leg
+ayak |  | the foot
+sırt |  | the back
+mide |  | the stomach
+kalp |  | the heart
+saç |  | the hair
+parmak |  | the finger
+doktor |  | the doctor
+ilaç |  | the medicine
+eczane |  | the pharmacy
+ağrı |  | the pain
+ateş |  | the fever
+## words-tr-home
+kapı |  | the door
+pencere |  | the window
+masa |  | the table
+sandalye |  | the chair
+yatak |  | the bed
+mutfak |  | the kitchen
+banyo |  | the bathroom
+oturma odası |  | the living room
+yatak odası |  | the bedroom
+anahtar |  | the key
+lamba |  | the lamp
+buzdolabı |  | the fridge
+kanepe |  | the sofa
+ayna |  | the mirror
+bahçe |  | the garden
+merdiven |  | the stairs
+zemin |  | the floor
+duvar |  | the wall
+çatı |  | the roof
+havlu |  | the towel
+## words-tr-shopping
+gömlek |  | the shirt
+tişört |  | the T-shirt
+pantolon |  | the trousers
+elbise |  | the dress
+etek |  | the skirt
+ceket |  | the jacket
+ayakkabı |  | the shoes
+çorap |  | the socks
+şapka |  | the hat
+çanta |  | the bag
+şemsiye |  | the umbrella
+fiyat |  | the price
+para |  | the money
+banka kartı |  | the bank card
+nakit |  | cash
+fiş |  | the receipt
+beden |  | the size
+indirim |  | the discount
+hediye |  | the gift
+## words-tr-nature
+güneş |  | the sun
+ay |  | the moon
+yıldız |  | the star
+gökyüzü |  | the sky
+yağmur |  | the rain
+kar |  | the snow
+rüzgâr |  | the wind
+bulut |  | the cloud
+deniz |  | the sea
+nehir |  | the river
+dağ |  | the mountain
+orman |  | the forest
+ağaç |  | the tree
+çiçek |  | the flower
+plaj |  | the beach
+ada |  | the island
+köpek |  | the dog
+kedi |  | the cat
+kuş |  | the bird
+at |  | the horse
+## words-tr-colours
+renk |  | the colour
+kırmızı |  | red
+mavi |  | blue
+açık mavi |  | light blue
+yeşil |  | green
+sarı |  | yellow
+siyah |  | black
+beyaz |  | white
+gri |  | grey
+kahverengi |  | brown
+turuncu |  | orange (colour)
+pembe |  | pink
+mor |  | purple
+## words-tr-verbs2
+açmak |  | to open
+kapatmak |  | to close
+yardım etmek |  | to help
+sormak |  | to ask (a question)
+cevaplamak |  | to answer
+beklemek |  | to wait
+aramak |  | to look for
+bulmak |  | to find
+ödemek |  | to pay
+telefon etmek |  | to phone
+yürümek |  | to walk
+koşmak |  | to run
+yüzmek |  | to swim
+yemek pişirmek |  | to cook
+öğrenmek |  | to learn
+dinlemek |  | to listen
+düşünmek |  | to think
+oturmak |  | to live (in a place)
+oynamak |  | to play (a game)
+başlamak |  | to begin
+## words-tr-describe2
+uzun |  | long
+kısa |  | short (not long)
+ağır |  | heavy
+hafif |  | light (not heavy)
+dolu |  | full
+boş |  | empty
+temiz |  | clean
+kirli |  | dirty
+genç |  | young
+güçlü |  | strong
+zayıf |  | weak
+yakın |  | near
+uzak |  | far
+erken |  | early
+geç |  | late
+doğru |  | right (correct)
+yanlış |  | wrong
+ücretsiz |  | free (no cost)
+meşgul |  | busy (a person)
+önemli |  | important

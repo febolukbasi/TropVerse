@@ -145,3 +145,142 @@ fermé |  | closed
 heureux |  | happy
 fatigué |  | tired
 affamé |  | hungry
+## words-fr-body
+la tête |  | the head
+l'œil (m) |  | the eye
+l'oreille (f) |  | the ear
+le nez |  | the nose
+la bouche |  | the mouth
+la dent |  | the tooth
+la main |  | the hand
+le bras |  | the arm
+la jambe |  | the leg
+le pied |  | the foot
+le dos |  | the back
+l'estomac (m) |  | the stomach
+le cœur |  | the heart
+les cheveux (m) |  | the hair
+le doigt |  | the finger
+le médecin |  | the doctor
+le médicament |  | the medicine
+la pharmacie |  | the pharmacy
+la douleur |  | the pain
+la fièvre |  | the fever
+## words-fr-home
+la porte |  | the door
+la fenêtre |  | the window
+la table |  | the table
+la chaise |  | the chair
+le lit |  | the bed
+la cuisine |  | the kitchen
+la salle de bains |  | the bathroom
+le salon |  | the living room
+la chambre à coucher |  | the bedroom
+la clé |  | the key
+la lampe |  | the lamp
+le réfrigérateur |  | the fridge
+le canapé |  | the sofa
+le miroir |  | the mirror
+le jardin |  | the garden
+l'escalier (m) |  | the stairs
+le sol |  | the floor
+le mur |  | the wall
+le toit |  | the roof
+la serviette |  | the towel
+## words-fr-shopping
+la chemise |  | the shirt
+le t-shirt |  | the T-shirt
+le pantalon |  | the trousers
+la robe |  | the dress
+la jupe |  | the skirt
+la veste |  | the jacket
+les chaussures (f) |  | the shoes
+les chaussettes (f) |  | the socks
+le chapeau |  | the hat
+le sac |  | the bag
+le parapluie |  | the umbrella
+le prix |  | the price
+l'argent (m) |  | the money
+la carte bancaire |  | the bank card
+les espèces (f) |  | cash
+le reçu |  | the receipt
+la taille |  | the size
+la réduction |  | the discount
+le cadeau |  | the gift
+## words-fr-nature
+le soleil |  | the sun
+la lune |  | the moon
+l'étoile (f) |  | the star
+le ciel |  | the sky
+la pluie |  | the rain
+la neige |  | the snow
+le vent |  | the wind
+le nuage |  | the cloud
+la mer |  | the sea
+la rivière |  | the river
+la montagne |  | the mountain
+la forêt |  | the forest
+l'arbre (m) |  | the tree
+la fleur |  | the flower
+la plage |  | the beach
+l'île (f) |  | the island
+le chien |  | the dog
+le chat |  | the cat
+l'oiseau (m) |  | the bird
+le cheval |  | the horse
+## words-fr-colours
+la couleur |  | the colour
+rouge |  | red
+bleu |  | blue
+bleu clair |  | light blue
+vert |  | green
+jaune |  | yellow
+noir |  | black
+blanc |  | white
+gris |  | grey
+marron |  | brown
+orange |  | orange (colour)
+rose |  | pink
+violet |  | purple
+## words-fr-verbs2
+ouvrir |  | to open
+fermer |  | to close
+aider |  | to help
+demander |  | to ask (a question)
+répondre |  | to answer
+attendre |  | to wait
+chercher |  | to look for
+trouver |  | to find
+payer |  | to pay
+téléphoner |  | to phone
+marcher |  | to walk
+courir |  | to run
+nager |  | to swim
+cuisiner |  | to cook
+apprendre |  | to learn
+écouter |  | to listen
+penser |  | to think
+habiter |  | to live (in a place)
+jouer |  | to play (a game)
+commencer |  | to begin
+## words-fr-describe2
+long |  | long
+court |  | short (not long)
+lourd |  | heavy
+léger |  | light (not heavy)
+plein |  | full
+vide |  | empty
+propre |  | clean
+sale |  | dirty
+jeune |  | young
+fort |  | strong
+faible |  | weak
+près |  | near
+loin |  | far
+tôt |  | early
+tard |  | late
+correct |  | right (correct)
+faux |  | wrong
+gratuit |  | free (no cost)
+occupé |  | busy (a person)
+important |  | important

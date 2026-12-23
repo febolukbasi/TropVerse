@@ -145,3 +145,142 @@ chiuso |  | closed
 felice |  | happy
 stanco |  | tired
 affamato |  | hungry
+## words-it-body
+la testa |  | the head
+l'occhio (m) |  | the eye
+l'orecchio (m) |  | the ear
+il naso |  | the nose
+la bocca |  | the mouth
+il dente |  | the tooth
+la mano |  | the hand
+il braccio |  | the arm
+la gamba |  | the leg
+il piede |  | the foot
+la schiena |  | the back
+lo stomaco |  | the stomach
+il cuore |  | the heart
+i capelli |  | the hair
+il dito |  | the finger
+il medico |  | the doctor
+la medicina |  | the medicine
+la farmacia |  | the pharmacy
+il dolore |  | the pain
+la febbre |  | the fever
+## words-it-home
+la porta |  | the door
+la finestra |  | the window
+il tavolo |  | the table
+la sedia |  | the chair
+il letto |  | the bed
+la cucina |  | the kitchen
+il bagno |  | the bathroom
+il soggiorno |  | the living room
+la camera da letto |  | the bedroom
+la chiave |  | the key
+la lampada |  | the lamp
+il frigorifero |  | the fridge
+il divano |  | the sofa
+lo specchio |  | the mirror
+il giardino |  | the garden
+le scale |  | the stairs
+il pavimento |  | the floor
+la parete |  | the wall
+il tetto |  | the roof
+l'asciugamano (m) |  | the towel
+## words-it-shopping
+la camicia |  | the shirt
+la maglietta |  | the T-shirt
+i pantaloni |  | the trousers
+il vestito |  | the dress
+la gonna |  | the skirt
+la giacca |  | the jacket
+le scarpe |  | the shoes
+i calzini |  | the socks
+il cappello |  | the hat
+la borsa |  | the bag
+l'ombrello (m) |  | the umbrella
+il prezzo |  | the price
+i soldi |  | the money
+la carta |  | the bank card
+i contanti |  | cash
+lo scontrino |  | the receipt
+la taglia |  | the size
+lo sconto |  | the discount
+il regalo |  | the gift
+## words-it-nature
+il sole |  | the sun
+la luna |  | the moon
+la stella |  | the star
+il cielo |  | the sky
+la pioggia |  | the rain
+la neve |  | the snow
+il vento |  | the wind
+la nuvola |  | the cloud
+il mare |  | the sea
+il fiume |  | the river
+la montagna |  | the mountain
+il bosco |  | the forest
+l'albero (m) |  | the tree
+il fiore |  | the flower
+la spiaggia |  | the beach
+l'isola (f) |  | the island
+il cane |  | the dog
+il gatto |  | the cat
+l'uccello (m) |  | the bird
+il cavallo |  | the horse
+## words-it-colours
+il colore |  | the colour
+rosso |  | red
+blu |  | blue
+azzurro |  | light blue
+verde |  | green
+giallo |  | yellow
+nero |  | black
+bianco |  | white
+grigio |  | grey
+marrone |  | brown
+arancione |  | orange (colour)
+rosa |  | pink
+viola |  | purple
+## words-it-verbs2
+aprire |  | to open
+chiudere |  | to close
+aiutare |  | to help
+chiedere |  | to ask (a question)
+rispondere |  | to answer
+aspettare |  | to wait
+cercare |  | to look for
+trovare |  | to find
+pagare |  | to pay
+telefonare |  | to phone
+camminare |  | to walk
+correre |  | to run
+nuotare |  | to swim
+cucinare |  | to cook
+imparare |  | to learn
+ascoltare |  | to listen
+pensare |  | to think
+abitare |  | to live (in a place)
+giocare |  | to play (a game)
+cominciare |  | to begin
+## words-it-describe2
+lungo |  | long
+corto |  | short (not long)
+pesante |  | heavy
+leggero |  | light (not heavy)
+pieno |  | full
+vuoto |  | empty
+pulito |  | clean
+sporco |  | dirty
+giovane |  | young
+forte |  | strong
+debole |  | weak
+vicino |  | near
+lontano |  | far
+presto |  | early
+tardi |  | late
+giusto |  | right (correct)
+sbagliato |  | wrong
+gratuito |  | free (no cost)
+occupato |  | busy (a person)
+importante |  | important
