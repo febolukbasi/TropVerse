@@ -1,7 +1,7 @@
 /* SQL path, unit 1: reading data. Checks compare results with the model solution (sql-engine.js).
    Check with: node dev/tropcode/tools/verify_sql.mjs */
 (function () {
-const C = (label, spec = {}) => [label, spec];
+const C = (label, spec = {}) => [label, Object.assign({}, spec)];
 const L = (db, t, body, ex, task, start, sol, hint, checks) => ({ db, t, body, ex, task, start, sol, hint, checks });
 
 TropPath.unit("sql", {

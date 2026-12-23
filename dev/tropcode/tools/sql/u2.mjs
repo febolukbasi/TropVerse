@@ -88,7 +88,7 @@ export const sets = [
 ["u2l9", "Text", [
   o(1, null, "SELECT 'sun' || 'set';", ["sun set", "sun || set", "An error"], "|| joins with nothing between."),
   o(2, null, "SELECT LENGTH('tea cup');", ["6", "8", "2"], "The space counts."),
-  o(2, null, "SELECT SUBSTR('database', 5, 4);", ["abas", "base ", "data"], "Four characters from the fifth."),
+  o(2, null, "SELECT SUBSTR('database', 5, 4);", ["abas", "abase", "data"], "Four characters from the fifth."),
   k(1, S, "SELECT ____(name) FROM customers\nWHERE id = 1;", "UPPER", "UPPER makes capitals."),
   k(2, S, "SELECT name ____ '!' FROM products\nWHERE id = 2;", "||", "|| glues text."),
   b(2, S, "Plus isn't glue", "Show Ana Porto", "SELECT\n  name + ' ' + city\nFROM customers WHERE id = 1;", 1, "  name || ' ' || city", "+ is for numbers."),
