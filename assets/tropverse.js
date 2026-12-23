@@ -69,8 +69,8 @@
     { id: "tropdraw", name: "TropDraw", path: "TropDraw", icon: "Dr", color: "#7fd6a8", cat: "Design", desc: "Drawing board and pixel art animations" },
     { id: "tropcss", name: "TropCSS", path: "TropCSS", icon: "CSS", color: "#8fc7ff", cat: "Design", desc: "Gradients, shadows and corners" },
     { id: "tropgames", name: "TropGames", path: "TropGames", icon: "Gm", color: "#ff7b6b", cat: "Play", desc: "Daily challenges, Sudoku, trivia, party games and more" },
-    { id: "tropcreator", name: "TropCreator", path: "TropCreator", icon: "Cr", color: "#f77fd0", cat: "Skills", desc: "Video ideas for YouTubers and streamers", isNew: true },
-    { id: "tropsecret", name: "TropSecret", path: "TropSecret", icon: "Se", color: "#b5c26a", cat: "Skills", desc: "Spy school, secret messages, survival and detective cases", isNew: true }
+    { id: "tropcreator", name: "TropCreator", path: "TropCreator", icon: "Cr", color: "#f77fd0", cat: "Skills", desc: "Video ideas for YouTubers and streamers" },
+    { id: "tropsecret", name: "TropSecret", path: "TropSecret", icon: "Se", color: "#b5c26a", cat: "Skills", desc: "Spy school, secret messages, survival and detective cases" }
   ];
 
   var KEY_ACTIVITY = "tropverse.activity";

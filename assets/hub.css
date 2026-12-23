@@ -143,17 +143,6 @@
 :root[data-theme="light"] .hub-card:hover .hub-card__go {
   color: color-mix(in oklab, var(--c) 58%, #000);
 }
-.hub-new {
-  margin-left: auto;
-  padding: 2px 9px;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--c) 18%, transparent);
-  color: var(--tv-text);
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
 .hub-recent {
   display: grid;
   gap: 10px;
@@ -227,8 +216,7 @@ mark.hub-hit {
 .hub-menu__item { padding: 6px 6px; border-radius: 8px; }
 .hub-menu__item:hover { background: var(--tv-hover); }
 .hub-menu__new { margin-top: 6px; }
-.hub-cell .hub-new { position: absolute; right: 16px; bottom: 16px; margin: 0; }
-
+.hub-cell 
 .hub-backup { margin-top: 18px; }
 
 .hub-today { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 155px), 1fr)); margin-bottom: 26px; }

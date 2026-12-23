@@ -7,7 +7,7 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Category | Tools |
 |---|---|
 | Learn | Tropyglot (with Mandarin, Japanese and Korean courses), TropCode, TropCards |
-| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic, TropCreator, **TropSecret** |
+| Skills | TropMeta (GeoGuessr and chess guides), TropType, TropMusic, TropCreator, TropSecret |
 | Organise | TropNotes, TropShop |
 | Money | TropMoney (Tally, Split, Save, Budget and the Margin Calculator) |
 | Health | TropGym (programs, food plans and a workout log) |
@@ -19,8 +19,6 @@ and one activity feed. Everything runs in the browser; data stays on your device
 
 On the home page you filter the grid by category, star ☆ favourites (they move to the
 front) and make your own collections with ＋.
-
-**Bold** = new.
 
 **TropCreator.** For YouTubers and streamers: video ideas (800 built in across videos, Shorts and TikTok, live streams and series; six mixed ones per shuffle, `TropCreator/ideas.js`), a studio for titles, thumbnails, scripts and streams, a content calendar, money tools and a guide with sources. Platform rules in the guide and `money/app.js` were checked on 22 December 2026.
 

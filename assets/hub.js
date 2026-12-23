@@ -76,7 +76,7 @@
   const card = (s, q) => `
         <div class="hub-cell">
           <a class="hub-card" href="${TV.url(s.id)}" style="--c:${s.color}">
-            <div class="hub-card__top"><span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span><span class="hub-card__name">${mark(s.name, q)}</span>${s.isNew ? '<span class="hub-new">New</span>' : ""}</div>
+            <div class="hub-card__top"><span class="tv-tile" aria-hidden="true">${TV.glyph(s)}</span><span class="hub-card__name">${mark(s.name, q)}</span></div>
             <p class="hub-card__desc">${mark(s.desc, q)}</p>
             <span class="hub-card__go">${esc(s.cat)}<span aria-hidden="true">→</span></span>
           </a>
