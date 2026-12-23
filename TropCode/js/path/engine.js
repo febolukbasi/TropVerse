@@ -14,6 +14,9 @@ P.unit = (lang, u) => {
   if (lang === "html" || lang === "css") u.lessons.forEach(l => { l.file = l.file || lang; });
   const list = (paths[lang] = paths[lang] || []).filter(x => x.n !== u.n); list.push(u); paths[lang] = list;
 };
+/* Extra projects, outside the units: `<lang>-x.js`, shown at the end of the path as x1, x2… */
+const extras = P.extras = P.extras || {};
+P.extra = (lang, list) => { extras[lang] = list.map((p, i) => ({ n: "x" + (i + 1), lessons: [], project: Object.assign({ lang }, p) })); };
 /* Short builders for checks. Each returns [label, code]; the code is a string because it runs inside the sandbox. */
 const J = JSON.stringify, rx = r => r ? `/${r.source}/${r.flags}` : "null";
 P.ck = {
@@ -383,6 +386,7 @@ function viewPath(lang, app) {
     const p = P.capstone, st = projState(p.id);
     chapters.push({ title: "Final project", sub: p.blurb, nodes: [{ type: "project", label: "Project: " + p.title, meta: st.done ? "built" : st.step ? `step ${st.step + 1} of ${p.steps.length}` : "", href: "#css-path/final", done: !!st.done }] });
   }
+  if (extras[lang]) chapters.push({ title: "More projects", sub: "Extra things to build once you have the basics.", nodes: extras[lang].map(u => { const st = projState(`${lang}-p${u.n}`); return { type: "project", label: "Project: " + u.project.title, meta: st.done ? "built" : st.step ? `step ${st.step + 1} of ${u.project.steps.length}` : "", href: href(lang, u.n), done: !!st.done }; }) });
   app.innerHTML = `<section class="band"><div class="wrap tp">
     <div class="gtop"><a href="#${lang}" class="btn sm ghost">← ${esc(A.LANGS[lang].name)}</a></div>
     <div class="sechead"><div><h2>${esc(A.LANGS[lang].name)} path</h2><p>${c.lessons} lessons and ${c.projects} real projects. ${done}/${c.lessons} lessons and ${pdone}/${c.projects} projects done.</p></div></div>
@@ -663,6 +667,8 @@ P.lab = (api, lang, sub, app) => {
 P.view = (api, lang, page, app) => {
   A = P.api = api; P.stop();
   if (page === "final" && lang === "css" && P.capstone) return viewProject(lang, app, { id: P.capstone.id, lessons: [], project: P.capstone }, null, { href: href(lang), label: "Path", tag: "Final project" });
+  const x = (extras[lang] || []).find(u => u.n === page);
+  if (x) return viewProject(lang, app, x, null, { href: href(lang), label: "Path", tag: "Extra project" });
   const m = String(page || "").match(/^(?:u(\d+)l(\d+)|p(\d+))$/);
   if (m) {
     const u = units(lang).find(x => x.n === +(m[1] || m[3]));

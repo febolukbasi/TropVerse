@@ -127,7 +127,7 @@ function projectPage(lang, app, u, at) {
   const unfinished = u.lessons.filter((l, i) => !lessonDone(`${lang}-u${u.n}l${i + 1}`)).length;
   const sol = solutionAt(p, k);
   app.innerHTML = `<section class="band"><div class="wrap tp tp-narrow">
-    <div class="gtop"><a href="${href(lang)}" class="btn sm ghost">← Path</a><span class="status">Project ${u.n}</span></div>
+    <div class="gtop"><a href="${href(lang)}" class="btn sm ghost">← Path</a><span class="status">${u.lessons.length ? "Project " + u.n : "Extra project"}</span></div>
     <div class="sechead"><div><h2>${esc(p.title)}</h2><p>${esc(p.intro)}</p></div></div>
     ${unfinished ? `<p class="note">This project uses the lessons in unit ${u.n}. You have ${unfinished} left, so <a href="${href(lang)}">do those first</a> if a step feels hard.</p>` : ""}
     <div class="tp-steps">${p.steps.map((s, j) => `<button data-step="${j}" class="${j === k ? "on" : ""} ${st.done || j < reached ? "ok" : ""}" ${j > reached ? "disabled" : ""} aria-label="Step ${j + 1}">${st.done || j < reached ? "✓" : j + 1}</button>`).join("")}</div>
@@ -196,6 +196,8 @@ P.view = (api, lang, page, app) => {
   const u = m && units(lang).find(x => x.n === +(m[1] || m[3]));
   if (u && m[1] && u.lessons[m[2] - 1]) return lessonPage(lang, app, u, m[2] - 1);
   if (u && m[3] && u.project) return projectPage(lang, app, u);
+  const x = (P.extras[lang] || []).find(e => e.n === page);
+  if (x) return projectPage(lang, app, x);
   view(api, lang, page, app);
   // the earlier three-chapter map and its finals stay reachable
   const note = app.querySelector(".wrap.tp > p.status");
