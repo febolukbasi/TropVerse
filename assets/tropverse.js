@@ -819,6 +819,25 @@
   }
 
   function signedIn() { try { return !!localStorage.getItem("tropverse.auth"); } catch (e) { return false; } }
+  // the tools that go well with each tool, linked at the foot of its pages
+  var RELATED = {
+    tropyglot: "tropcards tropsecret troptype", tropcode: "tropdev tropcss troptype", tropcards: "tropyglot tropnotes tropmeta",
+    tropmoney: "traveltropia tropshop tropgym", traveltropia: "troppack tropzone tropmoney", troppack: "traveltropia tropfit tropshop",
+    tropzone: "traveltropia tropunits tropcreator", troppalette: "tropcss tropfit tropdraw", tralue: "tropcss tropunits tropdev",
+    tropqr: "troppass tropfiles tropsecret", tropfiles: "tropdraw troptext tropqr", troptext: "tropnotes tropfiles tropdev",
+    tropfit: "troppack troppalette tropgym", tropchef: "tropshop tropgym tropunits", troptype: "tropbench tropcode tropgames",
+    tropmeta: "tropgames tropcards tropbench", tropnotes: "tropcards troptext tropshop", tropshop: "tropchef tropmoney tropnotes",
+    tropgym: "tropchef tropshop tropbench", tropunits: "tropchef tralue tropzone", troppass: "tropsecret tropqr tropdev",
+    troppick: "tropgames tropchef tropcreator", tropdev: "tropcode tropcss troptext", tropmusic: "tropcreator tropbench tropdraw",
+    tropbench: "tropgames troptype tropmeta", tropdraw: "tropfiles troppalette tropgames", tropcss: "troppalette tralue tropdev",
+    tropgames: "tropbench tropmeta troppick", tropcreator: "tropdraw tropmusic tropfiles", tropsecret: "troppass tropyglot tropgames"
+  };
+  function relatedRow() {
+    var links = String(RELATED[siteId] || "").split(" ").map(find).filter(Boolean).map(function (s) {
+      return '<a href="' + siteUrl(s) + '" style="--c:' + esc(s.color) + '"><span aria-hidden="true">' + glyph(s) + '</span><b translate="no">' + esc(s.name) + "</b></a>";
+    });
+    return links.length ? '<nav class="tv-related" aria-label="Goes well with"><span>Goes well with</span>' + links.join("") + "</nav>" : "";
+  }
   function buildFooter() {
     var hub = SITES[0];
     var foot = document.createElement("div");
@@ -826,6 +845,7 @@
     foot.setAttribute("role", "contentinfo");
     foot.setAttribute("data-tropverse", "footer");
     foot.innerHTML =
+      relatedRow() +
       '<div class="tv-foot__inner">' +
       "<span>© " + new Date().getFullYear() + " TropVerse · Made by Trop · " + (signedIn() ? "Your data syncs with your account." : "Your data stays in this browser.") + "</span>" +
       '<span class="tv-foot__links"><a href="' + siteUrl(hub) + '">Home</a><a href="' + siteUrl(hub) + '#backup">Back up your data</a>' +

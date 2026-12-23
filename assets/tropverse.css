@@ -1470,6 +1470,12 @@ html:not([lang="en"]) .tv-btn { max-width: 100%; white-space: normal; }
   font-size: 13px;
   line-height: 1.5;
 }
+.tv-foot .tv-related { max-width: var(--tv-max); margin: 0 auto 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.tv-related > span { margin-right: 4px; font-weight: 600; }
+.tv-foot .tv-related a { display: inline-flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 14px; border: 1px solid var(--tv-line); border-radius: 999px; color: var(--tv-text); text-decoration: none; }
+.tv-foot .tv-related a:hover { border-color: var(--c); }
+.tv-related a > span { display: inline-flex; color: var(--c); }
+.tv-related .tv-glyph { width: 17px; height: 17px; }
 .tv-foot .tv-foot__inner {
   max-width: var(--tv-max);
   margin: 0 auto;
