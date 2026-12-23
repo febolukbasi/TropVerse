@@ -123,7 +123,7 @@
       $("pMsg").innerHTML = `<span style="color:var(--tv-danger)">Not the best move.</span> Try again – look at checks, captures and threats first.`;
     }
   });
-  $("pHint").addEventListener("click", () => { if (pDone || pBusy) return; pMiss++; const f = sol()[ply].slice(0, 2); pSel = null; drawPuz({ [f]: "sel" }); const th = cur[4].map((t) => THEME[t]).filter(Boolean)[0]; $("pMsg").innerHTML = `Hint: move the piece on <b>${f}</b>${th ? ` (idea: ${esc(th)})` : ""}.`; });
+  $("pHint").addEventListener("click", () => { if (pDone || pBusy) return; pMiss++; const f = sol()[ply].slice(0, 2); pSel = null; drawPuz({ [f]: "sel" }); const th = cur[4].map((t) => THEME[t]).filter(Boolean)[0]; $("pMsg").innerHTML = `<b>${esc(TV.t("Hint: move the piece on " + f))}</b>${th ? ` (${esc(TV.t("idea: " + th))})` : ""}.`; });
   $("pShow").addEventListener("click", () => { if (pDone || pBusy) return; pMiss++; const m = sol()[ply]; pFen = fenMove(pFen, m); pLast = [m.slice(0, 2), m.slice(2, 4)]; ply++; drawPuz({ [pLast[0]]: "good", [pLast[1]]: "good" }); if (ply >= sol().length) finish(false); else { pBusy = true; $("pMsg").innerHTML = "That was the move. Your turn again after the reply…"; later(oppMove, 700); } });
   $("pNext").addEventListener("click", () => loadPuz());
   $("pLevel").value = RP.level; $("pLevel").addEventListener("change", (e) => { RP.level = e.target.value; save(); loadPuz(); });
@@ -166,7 +166,7 @@
         if (s > prev) { state.best[state.mode] = s; save(); }
         TV.log("tropmeta", state.mode === "find" ? "Square drill" : "Colour drill", `${s} in 30s`);
         $("dTarget").textContent = `${s}`;
-        $("dAnswer").innerHTML = `<p style="margin:0">${s} right, ${run.miss} wrong${s > prev ? " · 🏆 new best!" : ""}. ${state.mode === "find" ? "Strong players get 25+." : "Tip: a1 is dark; if file number + rank is even, the square is dark."}</p>`;
+        $("dAnswer").innerHTML = `<p style="margin:0"><span>${s} right, ${run.miss} wrong</span>${s > prev ? " · <span>🏆 new best!</span>" : ""}. <span>${state.mode === "find" ? "Strong players get 25+." : "Tip: a1 is dark; if file number + rank is even, the square is dark."}</span></p>`;
         run = null; stats();
         $("dGo").textContent = "Start 30 seconds";
       }

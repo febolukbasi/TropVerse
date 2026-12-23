@@ -1,0 +1,2369 @@
+# TropMeta: the chess and GeoGuessr guides (loaded only on TropMeta)
+
+{n} of {n1} lessons
+{n} van {n1} lessen
+{n} / {n1} ders
+{n} von {n1} Lektionen
+{n} de {n1} lecciones
+已学 {n} / {n1} 课
+{n} из {n1} уроков
+
+1. The check before every move
+1. De check vóór elke zet
+1. Her hamleden önceki kontrol
+1. Der Check vor jedem Zug
+1. La revisión antes de cada jugada
+1. 每步棋前的检查
+1. Проверка перед каждым ходом
+
+2. Openings: principles first
+2. Openingen: eerst de principes
+2. Açılışlar: önce ilkeler
+2. Eröffnungen: erst die Prinzipien
+2. Aperturas: primero los principios
+2. 开局：原则优先
+2. Дебюты: сначала принципы
+
+3. Tactics that win material
+3. Tactieken die materiaal winnen
+3. Taş kazandıran taktikler
+3. Taktiken, die Material gewinnen
+3. Tácticas que ganan material
+3. 得子战术
+3. Тактика, выигрывающая материал
+
+4. Checkmate patterns
+4. Matpatronen
+4. Mat kalıpları
+4. Mattbilder
+4. Patrones de mate
+4. 将杀模式
+4. Матовые схемы
+
+5. Endgames you must know
+5. Eindspelen die je moet kennen
+5. Bilmen gereken oyun sonları
+5. Endspiele, die man kennen muss
+5. Finales que debes saber
+5. 必会残局
+5. Эндшпили, которые надо знать
+
+6. Plans and strategy
+6. Plannen en strategie
+6. Plan ve strateji
+6. Pläne und Strategie
+6. Planes y estrategia
+6. 计划与战略
+6. Планы и стратегия
+
+7. Your study plan
+7. Je studieplan
+7. Çalışma planın
+7. Dein Trainingsplan
+7. Tu plan de estudio
+7. 你的学习计划
+7. Твой план занятий
+
+8. Board vision drills
+8. Oefeningen voor bordinzicht
+8. Tahta görüşü alıştırmaları
+8. Übungen zur Brettvorstellung
+8. Ejercicios de visión del tablero
+8. 棋盘视觉训练
+8. Упражнения на видение доски
+
+9. Puzzles by rating
+9. Puzzels per rating
+9. Reytinge göre bulmacalar
+9. Aufgaben nach Wertungszahl
+9. Problemas por Elo
+9. 按等级分的习题
+9. Задачи по рейтингу
+
+10. Flashcards
+10. Flashcards
+10. Bilgi kartları
+10. Lernkarten
+10. Tarjetas
+10. 记忆卡
+10. Карточки
+
+Below about 1500, most games are decided by a piece left hanging or a simple tactic missed. This routine fixes that. Do it every move, even in blitz.
+Onder de 1500 worden de meeste partijen beslist door een stuk dat los staat of een simpele gemiste tactiek. Deze routine lost dat op. Doe het bij elke zet, ook bij blitz.
+1500 civarının altında çoğu oyunu havada bırakılan bir taş ya da kaçırılan basit bir taktik belirler. Bu rutin bunu çözer. Her hamlede uygula, yıldırımda bile.
+Unter etwa 1500 werden die meisten Partien durch eine eingestellte Figur oder eine übersehene einfache Taktik entschieden. Diese Routine behebt das. Mach sie bei jedem Zug, auch im Blitz.
+Por debajo de unos 1500, la mayoría de las partidas se deciden por una pieza colgada o una táctica sencilla que se escapa. Esta rutina lo arregla. Hazla en cada jugada, incluso en blitz.
+等级分 1500 以下的对局，大多由挂子或漏掉的简单战术决定。这套流程能解决问题。每一步都做，下快棋也一样。
+Примерно до 1500 большинство партий решает подвешенная фигура или пропущенная простая тактика. Эта привычка это исправляет. Делай так на каждом ходу, даже в блице.
+
+When your opponent moves, ask:
+Als je tegenstander zet, vraag je:
+Rakibin oynadığında sor:
+Wenn der Gegner zieht, frage:
+Cuando mueva tu rival, pregúntate:
+对手走棋后，问自己：
+Когда соперник сделал ход, спроси:
+
+<1>What does that move want?</1> What does it attack now, and what did it stop defending?
+<1>Wat wil die zet?</1> Wat valt hij nu aan, en wat verdedigt hij niet meer?
+<1>Bu hamle ne istiyor?</1> Şimdi neye saldırıyor, neyi savunmayı bıraktı?
+<1>Was will dieser Zug?</1> Was greift er jetzt an, und was deckt er nicht mehr?
+<1>¿Qué quiere esa jugada?</1> ¿Qué ataca ahora y qué ha dejado de defender?
+<1>这步棋想干什么？</1>它现在攻击什么？又放弃了保护什么？
+<1>Чего хочет этот ход?</1> Что он теперь атакует и что перестал защищать?
+
+<1>Is any of my pieces hanging?</1> Undefended, or attacked more times than it's defended.
+<1>Staat een van mijn stukken los?</1> Onverdedigd, of vaker aangevallen dan verdedigd.
+<1>Havada kalan taşım var mı?</1> Savunmasız ya da savunulduğundan fazla saldırılan.
+<1>Hängt eine meiner Figuren?</1> Ungedeckt oder öfter angegriffen als gedeckt.
+<1>¿Tengo alguna pieza colgada?</1> Sin defensa, o atacada más veces de las que está defendida.
+<1>我有没有挂子？</1>没有保护，或者攻击它的子多于保护它的子。
+<1>Не висит ли моя фигура?</1> Незащищённая или атакованная больше раз, чем защищена.
+
+Before you move, look at Checks, Captures, Threats
+Kijk vóór je zet naar schaakjes, slagzetten en dreigingen
+Oynamadan önce şahlara, taş almalara ve tehditlere bak
+Vor deinem Zug: Schachs, Schlagzüge, Drohungen prüfen
+Antes de mover, mira jaques, capturas y amenazas
+走棋前，先看将军、吃子和威胁
+Перед ходом смотри на шахи, взятия и угрозы
+
+<1>Checks</1>Every check you can give, even ones that look silly. Forcing moves come first.
+<1>Schaakjes</1>Elk schaak dat je kunt geven, ook als het er gek uitziet. Gedwongen zetten eerst.
+<1>Şahlar</1>Saçma görünse bile verebileceğin her şah. Zorlayıcı hamleler önce gelir.
+<1>Schachs</1>Jedes Schach, das du geben kannst, auch wenn es albern aussieht. Forcierende Züge zuerst.
+<1>Jaques</1>Todos los jaques que puedas dar, aunque parezcan absurdos. Primero las jugadas forzantes.
+<1>将军</1>所有能将军的走法，看着再傻也要算。先看逼迫性着法。
+<1>Шахи</1>Каждый возможный шах, даже нелепый на вид. Форсирующие ходы – в первую очередь.
+
+<1>Captures</1>Every capture, for both sides. Count attackers and defenders.
+<1>Slagzetten</1>Elke slagzet, voor beide kanten. Tel aanvallers en verdedigers.
+<1>Taş almalar</1>İki taraf için de her taş alma. Saldıranları ve savunanları say.
+<1>Schlagzüge</1>Jedes Schlagen, für beide Seiten. Zähle Angreifer und Verteidiger.
+<1>Capturas</1>Todas las capturas, de ambos bandos. Cuenta atacantes y defensores.
+<1>吃子</1>双方所有的吃子。数一数攻击者和保护者。
+<1>Взятия</1>Все взятия за обе стороны. Считай нападающих и защитников.
+
+<1>Threats</1>What can you threaten next? What is your opponent threatening?
+<1>Dreigingen</1>Wat kun je daarna dreigen? Wat dreigt je tegenstander?
+<1>Tehditler</1>Sırada ne tehdit edebilirsin? Rakibin neyi tehdit ediyor?
+<1>Drohungen</1>Was kannst du als Nächstes drohen? Was droht der Gegner?
+<1>Amenazas</1>¿Qué puedes amenazar después? ¿Qué está amenazando tu rival?
+<1>威胁</1>你下一步能威胁什么？对手在威胁什么？
+<1>Угрозы</1>Чем ты можешь пригрозить дальше? Чем грозит соперник?
+
+Then, with your chosen move in mind:
+En dan, met je gekozen zet in gedachten:
+Sonra, seçtiğin hamleyi aklında tutarak:
+Dann, mit deinem gewählten Zug im Kopf:
+Después, con tu jugada elegida en mente:
+然后，带着你选好的那步棋检查：
+Затем, держа в уме выбранный ход:
+
+<1>Blunder check:</1> after this move, can they check me, take something, or fork me?
+<1>Blundercheck:</1> kunnen ze na deze zet schaak geven, iets slaan of me vorken?
+<1>Gaf kontrolü:</1> bu hamleden sonra bana şah çekebilirler mi, bir şey alabilirler mi, çatal atabilirler mi?
+<1>Patzer-Check:</1> Kann er nach diesem Zug Schach geben, etwas schlagen oder mich gabeln?
+<1>Control de errores:</1> después de esta jugada, ¿pueden darme jaque, comerme algo o hacerme un doble?
+<1>漏着检查：</1>走完这步，对方能将我军、吃我子或捉双吗？
+<1>Проверка на зевок:</1> могут ли после этого хода дать шах, что-то взять или поставить вилку?
+
+<1>Is the piece I move safe on its new square?</1> And did it stop guarding something?
+<1>Staat het stuk dat ik zet veilig op zijn nieuwe veld?</1> En stopt het ermee iets te bewaken?
+<1>Oynadığım taş yeni karesinde güvende mi?</1> Bir şeyi korumayı bıraktı mı?
+<1>Steht die gezogene Figur auf dem neuen Feld sicher?</1> Und deckt sie jetzt etwas nicht mehr?
+<1>¿Está segura la pieza que muevo en su nueva casilla?</1> ¿Y ha dejado de proteger algo?
+<1>走动的棋子在新格子安全吗？</1>它是否不再保护某个东西了？
+<1>Безопасно ли фигуре на новом поле?</1> И не перестала ли она что-то защищать?
+
+Sit on your hands: decide on your move, then do one more 5-second blunder check before touching a piece. It sounds slow; it wins more games than any opening.
+Blijf op je handen zitten: kies je zet en doe nog een blundercheck van 5 seconden voordat je een stuk aanraakt. Klinkt traag, maar wint meer partijen dan welke opening ook.
+Ellerinin üstüne otur: hamlene karar ver, sonra taşa dokunmadan önce 5 saniyelik bir gaf kontrolü daha yap. Yavaş gibi gelir; her açılıştan daha çok oyun kazandırır.
+Setz dich auf die Hände: Entscheide dich für den Zug und mach dann noch 5 Sekunden Patzer-Check, bevor du eine Figur berührst. Klingt langsam, gewinnt aber mehr Partien als jede Eröffnung.
+Siéntate sobre las manos: decide tu jugada y haz otra revisión de 5 segundos antes de tocar una pieza. Parece lento; gana más partidas que cualquier apertura.
+管住手：决定好走法后，碰棋子前再花 5 秒检查一遍。听起来慢，却比任何开局赢得都多。
+Не торопи руку: выбрав ход, ещё 5 секунд проверь на зевок, прежде чем трогать фигуру. Кажется медленным, а приносит больше побед, чем любой дебют.
+
+✦ Quiz me with Claude
+✦ Claude overhoort me
+✦ Claude beni sınasın
+✦ Claude fragt mich ab
+✦ Que Claude me pregunte
+✦ 让 Claude 考考我
+✦ Пусть Claude меня спросит
+
+Don't memorise long lines yet. Ten good habits get you a fine position in almost any opening.
+Leer nog geen lange varianten uit je hoofd. Tien goede gewoontes geven je in bijna elke opening een prima stelling.
+Henüz uzun varyantlar ezberleme. On iyi alışkanlık hemen her açılışta sana sağlam bir konum verir.
+Lerne noch keine langen Varianten auswendig. Zehn gute Gewohnheiten bringen dich in fast jeder Eröffnung gut aus den Startlöchern.
+Todavía no memorices líneas largas. Diez buenos hábitos te dan una buena posición en casi cualquier apertura.
+先别背长变例。十个好习惯能让你在几乎任何开局中得到不错的局面。
+Пока не заучивай длинные варианты. Десять хороших привычек дают приличную позицию почти в любом дебюте.
+
+<1>Fight for the centre</1> with pawns (e4, d4 / e5, d5) and pieces.
+<1>Vecht om het centrum</1> met pionnen (e4, d4 / e5, d5) en stukken.
+Piyonlarla (e4, d4 / e5, d5) ve taşlarla <1>merkez için savaş</1>.
+<1>Kämpfe ums Zentrum</1> mit Bauern (e4, d4 / e5, d5) und Figuren.
+<1>Lucha por el centro</1> con peones (e4, d4 / e5, d5) y piezas.
+用兵（e4、d4 / e5、d5）和子力<1>争夺中心</1>。
+<1>Борись за центр</1> пешками (e4, d4 / e5, d5) и фигурами.
+
+<1>Develop your pieces</1>: knights and bishops out before moving the same piece twice.
+<1>Ontwikkel je stukken</1>: eerst paarden en lopers eruit, dan pas een stuk twee keer zetten.
+<1>Taşlarını geliştir</1>: aynı taşı iki kez oynamadan önce atları ve filleri çıkar.
+<1>Entwickle deine Figuren</1>: erst Springer und Läufer raus, bevor du eine Figur zweimal ziehst.
+<1>Desarrolla tus piezas</1>: saca caballos y alfiles antes de mover dos veces la misma.
+<1>出动子力</1>：同一个子走两次之前，先把马和象出动。
+<1>Развивай фигуры</1>: выведи коней и слонов, прежде чем ходить одной фигурой дважды.
+
+<1>Castle early</1>, usually in the first 10 moves. A king in the middle gets attacked.
+<1>Rokeer vroeg</1>, meestal binnen de eerste 10 zetten. Een koning in het midden wordt aangevallen.
+<1>Erken rok at</1>, genellikle ilk 10 hamlede. Ortadaki şah saldırıya uğrar.
+<1>Rochiere früh</1>, meist in den ersten 10 Zügen. Ein König in der Mitte wird angegriffen.
+<1>Enroca pronto</1>, normalmente en las 10 primeras jugadas. Un rey en el centro recibe ataques.
+<1>尽早易位</1>，通常在前 10 步内。留在中路的王会受攻。
+<1>Рокируйся пораньше</1>, обычно в первые 10 ходов. Король в центре попадает под атаку.
+
+<1>Don't bring your queen out early</1>; it gets chased while your opponent develops.
+<1>Haal je dame niet te vroeg naar buiten</1>; ze wordt opgejaagd terwijl je tegenstander ontwikkelt.
+<1>Vezirini erken çıkarma</1>; rakibin gelişirken o kovalanır.
+<1>Bring die Dame nicht früh heraus</1>; sie wird gejagt, während der Gegner entwickelt.
+<1>No saques la dama demasiado pronto</1>; la persiguen mientras tu rival se desarrolla.
+<1>别太早出后</1>：后会被追着打，对手趁机出子。
+<1>Не выводи ферзя рано</1>: его будут гонять, а соперник тем временем разовьётся.
+
+<1>Connect your rooks</1> (nothing between them on the back rank) and put them on open files.
+<1>Verbind je torens</1> (niets ertussen op de onderste rij) en zet ze op open lijnen.
+<1>Kalelerini bağla</1> (son yatayda aralarında taş kalmasın) ve açık dikeylere koy.
+<1>Verbinde deine Türme</1> (nichts zwischen ihnen auf der Grundreihe) und stell sie auf offene Linien.
+<1>Conecta tus torres</1> (nada entre ellas en la primera fila) y ponlas en columnas abiertas.
+<1>连通双车</1>（底线上两车之间没有子），并放到开放线上。
+<1>Соедини ладьи</1> (между ними на первой горизонтали пусто) и ставь на открытые линии.
+
+<1>Don't grab pawns</1> if it costs you several moves of development.
+<1>Snoep geen pionnen</1> als het je een paar ontwikkelingszetten kost.
+Birkaç gelişim hamlesine mal olacaksa <1>piyon kapma</1>.
+<1>Friss keine Bauern</1>, wenn es dich mehrere Entwicklungszüge kostet.
+<1>No te comas peones</1> si te cuesta varias jugadas de desarrollo.
+如果要耽误好几步出子，<1>别贪吃兵</1>。
+<1>Не хватай пешки</1>, если это стоит нескольких темпов развития.
+
+<1>Every move should do something</1>: develop, control the centre, or make your king safe.
+<1>Elke zet moet iets doen</1>: ontwikkelen, het centrum beheersen of je koning veiliger maken.
+<1>Her hamle bir işe yaramalı</1>: geliştir, merkezi kontrol et ya da şahını güvene al.
+<1>Jeder Zug soll etwas tun</1>: entwickeln, das Zentrum kontrollieren oder den König sichern.
+<1>Cada jugada debe hacer algo</1>: desarrollar, controlar el centro o proteger tu rey.
+<1>每步棋都要有用处</1>：出子、控制中心，或让王更安全。
+<1>Каждый ход должен что-то делать</1>: развивать, контролировать центр или укрывать короля.
+
+<1>Watch f7 (f2 for White)</1>: it's only defended by the king early on. That's where quick attacks hit.
+<1>Let op f7 (f2 voor wit)</1>: in het begin verdedigt alleen de koning dat veld. Daar slaan snelle aanvallen toe.
+<1>f7'ye dikkat (beyaz için f2)</1>: başta onu yalnızca şah savunur. Hızlı saldırılar oraya vurur.
+<1>Achte auf f7 (bei Weiß f2)</1>: Anfangs deckt es nur der König. Dort schlagen schnelle Angriffe ein.
+<1>Vigila f7 (f2 para las blancas)</1>: al principio solo la defiende el rey. Ahí golpean los ataques rápidos.
+<1>注意 f7（白方是 f2）</1>：开局时只有王保护它，快攻就打这里。
+<1>Следи за f7 (у белых f2)</1>: в начале его защищает только король. Сюда и бьют быстрые атаки.
+
+A simple starter repertoire
+Een eenvoudig startrepertoire
+Basit bir başlangıç repertuvarı
+Ein einfaches Startrepertoire
+Un repertorio sencillo para empezar
+简单的入门开局库
+Простой стартовый репертуар
+
+You play
+Jij speelt
+Sen oynarsın
+Du spielst
+Juegas
+你执
+Ты играешь
+
+Why
+Waarom
+Neden
+Warum
+Por qué
+理由
+Почему
+
+The Italian Game: natural development, quick castling, attacks f7.
+Het Italiaans: natuurlijke ontwikkeling, snel rokeren, aanval op f7.
+İtalyan Açılışı: doğal gelişim, hızlı rok, f7'ye saldırı.
+Italienische Partie: natürliche Entwicklung, schnelle Rochade, Angriff auf f7.
+La Apertura Italiana: desarrollo natural, enroque rápido, ataca f7.
+意大利开局：自然出子，快速易位，攻击 f7。
+Итальянская партия: естественное развитие, быстрая рокировка, давление на f7.
+
+The London System: the same solid setup against almost anything.
+Het Londen-systeem: dezelfde solide opstelling tegen bijna alles.
+Londra Sistemi: hemen her şeye karşı aynı sağlam diziliş.
+Das Londoner System: derselbe solide Aufbau gegen fast alles.
+El Sistema Londres: la misma formación sólida contra casi todo.
+伦敦体系：用同一套稳固阵型应对几乎一切。
+Лондонская система: одна и та же прочная расстановка почти против всего.
+
+Black vs 1.e4
+Zwart tegen 1.e4
+1.e4'e karşı siyah
+Schwarz gegen 1.e4
+Negras contra 1.e4
+黑方应对 1.e4
+Чёрными против 1.e4
+
+1…e5 (or 1…c6)
+1…e5 (of 1…c6)
+1…e5 (ya da 1…c6)
+1…e5 (oder 1…c6)
+1…e5 (o 1…c6)
+1…e5（或 1…c6）
+1…e5 (или 1…c6)
+
+1…e5 teaches classical chess; the Caro-Kann (1…c6) is very solid.
+1…e5 leert je klassiek schaak; de Caro-Kann (1…c6) is heel solide.
+1…e5 klasik satrancı öğretir; Caro-Kann (1…c6) çok sağlamdır.
+1…e5 lehrt klassisches Schach; Caro-Kann (1…c6) ist sehr solide.
+1…e5 enseña ajedrez clásico; la Caro-Kann (1…c6) es muy sólida.
+1…e5 学的是古典下法；卡罗-卡恩防御（1…c6）非常稳固。
+1…e5 учит классической игре, а защита Каро-Канн (1…c6) очень прочная.
+
+Black vs 1.d4
+Zwart tegen 1.d4
+1.d4'e karşı siyah
+Schwarz gegen 1.d4
+Negras contra 1.d4
+黑方应对 1.d4
+Чёрными против 1.d4
+
+The Queen's Gambit Declined: solid and full of good ideas.
+Het geweigerd damegambiet: solide en vol goede ideeën.
+Reddedilen Vezir Gambiti: sağlam ve güzel fikirlerle dolu.
+Das abgelehnte Damengambit: solide und voller guter Ideen.
+El Gambito de Dama rehusado: sólido y lleno de buenas ideas.
+拒后翼弃兵：稳固且思路丰富。
+Отказанный ферзевый гамбит: надёжный и богатый идеями.
+
+Watch out for <1>Scholar's mate</1>: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#. Against an early Qh5 and Bc4, defend f7 with …g6 or …Qe7, then develop and chase the queen.
+Pas op voor het <1>herdersmat</1>: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#. Verdedig tegen een vroege Qh5 en Bc4 eerst f7 met …g6 of …Qe7, ontwikkel dan en jaag op de dame.
+<1>Çoban matına</1> dikkat: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#. Erken Qh5 ve Bc4'e karşı f7'yi …g6 ya da …Qe7 ile savun, sonra gelişip veziri kovala.
+Vorsicht vor dem <1>Schäfermatt</1>: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#. Gegen frühes Qh5 und Bc4 erst f7 mit …g6 oder …Qe7 decken, dann entwickeln und die Dame jagen.
+Cuidado con el <1>mate del pastor</1>: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#. Ante Qh5 y Bc4 tempranos, defiende f7 con …g6 o …Qe7, y luego desarrolla persiguiendo la dama.
+小心<1>学者将杀</1>：1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#。对方早出 Qh5 和 Bc4 时，用 …g6 或 …Qe7 守住 f7，然后出子赶后。
+Берегись <1>детского мата</1>: 1.e4 e5 2.Qh5 Nc6 3.Bc4 Nf6?? 4.Qxf7#. Против ранних Qh5 и Bc4 защити f7 ходом …g6 или …Qe7, потом развивайся и гоняй ферзя.
+
+A tactic is a short, forcing sequence that wins something. Learn to recognise the patterns; then do puzzles daily.
+Een tactiek is een korte, gedwongen reeks zetten die iets wint. Leer de patronen herkennen en doe dan dagelijks puzzels.
+Taktik, bir şey kazandıran kısa ve zorlayıcı bir hamle dizisidir. Kalıpları tanımayı öğren, sonra her gün bulmaca çöz.
+Eine Taktik ist eine kurze, forcierte Zugfolge, die etwas gewinnt. Lerne die Muster erkennen und löse dann täglich Aufgaben.
+Una táctica es una secuencia corta y forzada que gana algo. Aprende a reconocer los patrones y luego haz problemas a diario.
+战术是一串能得利的短小强制着法。先学会认出这些模式，再每天做题。
+Тактика – это короткая форсированная серия ходов, которая что-то выигрывает. Научись узнавать схемы и решай задачи каждый день.
+
+Chess diagram
+Schaakdiagram
+Satranç diyagramı
+Schachdiagramm
+Diagrama de ajedrez
+棋局图
+Шахматная диаграмма
+
+<1>Fork.</1> The knight on c7 attacks the king and the rook at once. Black must move the king, and the rook falls.
+<1>Vork.</1> Het paard op c7 valt koning en toren tegelijk aan. Zwart moet de koning verzetten en de toren valt.
+<1>Çatal.</1> c7'deki at aynı anda şaha ve kaleye saldırır. Siyah şahı oynamak zorunda, kale düşer.
+<1>Gabel.</1> Der Springer auf c7 greift König und Turm gleichzeitig an. Schwarz muss den König ziehen und der Turm fällt.
+<1>Doble.</1> El caballo en c7 ataca a la vez al rey y a la torre. Las negras deben mover el rey y la torre cae.
+<1>捉双。</1>c7 的马同时攻击王和车。黑方必须动王，车就丢了。
+<1>Вилка.</1> Конь на c7 атакует сразу короля и ладью. Чёрные должны уйти королём, и ладья теряется.
+
+<1>Pin.</1> The bishop pins the knight to the king: the knight can't move without exposing the king.
+<1>Penning.</1> De loper pint het paard aan de koning: het paard kan niet weg zonder de koning bloot te stellen.
+<1>Açmaz.</1> Fil atı şaha bağlar: at, şahı açığa çıkarmadan oynayamaz.
+<1>Fesselung.</1> Der Läufer fesselt den Springer an den König: Er kann nicht ziehen, ohne den König preiszugeben.
+<1>Clavada.</1> El alfil clava el caballo al rey: el caballo no puede moverse sin dejar expuesto al rey.
+<1>牵制。</1>象把马牵制在王前：马一动，王就暴露了。
+<1>Связка.</1> Слон связывает коня с королём: конь не может уйти, не подставив короля.
+
+<1>Skewer.</1> The rook checks the king; when it steps aside, the queen behind it is lost. A pin in reverse.
+<1>Spies.</1> De toren geeft schaak; als de koning opzij gaat, is de dame erachter verloren. Een omgekeerde penning.
+<1>Şiş.</1> Kale şah çeker; şah çekilince arkasındaki vezir düşer. Ters açmaz.
+<1>Spieß.</1> Der Turm gibt dem König Schach; weicht er aus, ist die Dame dahinter verloren. Eine umgekehrte Fesselung.
+<1>Enfilada.</1> La torre da jaque; cuando el rey se aparta, se pierde la dama de detrás. Una clavada al revés.
+<1>串击。</1>车将军，王一闪开，后面的后就丢了。相当于反向牵制。
+<1>Сквозной удар.</1> Ладья даёт шах; король уходит, и ферзь за ним теряется. Связка наоборот.
+
+Double attack
+Dubbele aanval
+Çifte saldırı
+Doppelangriff
+Ataque doble
+双重攻击
+Двойной удар
+
+One move creates two threats. Your opponent can only answer one.
+Eén zet schept twee dreigingen. Je tegenstander kan er maar op één reageren.
+Tek hamle iki tehdit yaratır. Rakibin yalnızca birine cevap verebilir.
+Ein Zug schafft zwei Drohungen. Der Gegner kann nur auf eine antworten.
+Una jugada crea dos amenazas. Tu rival solo puede responder a una.
+一步棋造成两个威胁，对手只能应付一个。
+Один ход создаёт две угрозы, а ответить соперник может только на одну.
+
+Discovered attack
+Aftrekaanval
+Açarak saldırı
+Abzugsangriff
+Ataque a la descubierta
+闪击
+Вскрытое нападение
+
+Moving one piece uncovers an attack by another piece behind it. If the moving piece also attacks something, it's deadly.
+Een stuk zetten maakt de aanval vrij van een stuk erachter. Valt het gezette stuk zelf ook iets aan, dan is het dodelijk.
+Bir taşı oynamak arkasındaki başka bir taşın saldırısını açar. Oynayan taş da bir şeye saldırıyorsa ölümcüldür.
+Ein Zug gibt den Angriff einer Figur dahinter frei. Greift die gezogene Figur selbst auch etwas an, ist es tödlich.
+Al mover una pieza se destapa el ataque de otra que está detrás. Si la pieza que mueve también ataca algo, es letal.
+一个子走开，露出后面另一个子的攻击。如果走开的子同时也在攻击，往往就是致命的。
+Ход одной фигурой открывает нападение другой, стоящей за ней. Если уходящая фигура тоже что-то атакует, это смертельно.
+
+Discovered / double check
+Aftrek- / dubbelschaak
+Açarak şah / çifte şah
+Abzugs- / Doppelschach
+Jaque a la descubierta / doble
+闪将 / 双将
+Вскрытый / двойной шах
+
+A discovered check (or a check by two pieces at once) forces the king to move, so the other piece can do anything.
+Een aftrekschaak (of schaak van twee stukken tegelijk) dwingt de koning te zetten, dus het andere stuk kan van alles doen.
+Açarak şah (ya da iki taşın birden şah çekmesi) şahı oynamaya zorlar; böylece diğer taş istediğini yapabilir.
+Ein Abzugsschach (oder Schach durch zwei Figuren zugleich) zwingt den König zu ziehen, so dass die andere Figur alles tun kann.
+Un jaque a la descubierta (o de dos piezas a la vez) obliga a mover el rey, así que la otra pieza puede hacer lo que quiera.
+闪将（或两个子同时将军）迫使王移动，另一个子就可以为所欲为。
+Вскрытый шах (или шах двумя фигурами сразу) заставляет короля ходить, и вторая фигура может делать что угодно.
+
+Removing the defender
+De verdediger uitschakelen
+Savunanı ortadan kaldırma
+Den Verteidiger beseitigen
+Eliminar al defensor
+消除保护子
+Уничтожение защитника
+
+Take or chase away the piece that guards something, then win what it guarded.
+Sla of verjaag het stuk dat iets bewaakt, en win dan wat het bewaakte.
+Bir şeyi koruyan taşı al ya da kovala, sonra koruduğunu kazan.
+Schlage oder vertreibe die Figur, die etwas deckt, und gewinne dann das Gedeckte.
+Captura o ahuyenta la pieza que protege algo y gana lo que protegía.
+吃掉或赶走保护子，再拿下它原本保护的东西。
+Побей или прогони фигуру-защитника, а затем забери то, что она охраняла.
+
+Deflection
+Afleiding
+Saptırma
+Ablenkung
+Desviación
+引离
+Отвлечение
+
+Force a defender to leave its job, for example by offering it a piece it must take.
+Dwing een verdediger zijn taak los te laten, bijvoorbeeld door een stuk aan te bieden dat hij moet slaan.
+Savunanı görevinden ayrılmaya zorla; örneğin almak zorunda olduğu bir taş sunarak.
+Zwinge einen Verteidiger, seine Aufgabe aufzugeben, etwa indem du ihm eine Figur anbietest, die er schlagen muss.
+Obliga a un defensor a abandonar su función, por ejemplo ofreciéndole una pieza que deba capturar.
+迫使保护子离开岗位，比如送给它一个不得不吃的子。
+Заставь защитника бросить свой пост, например предложив фигуру, которую он обязан взять.
+
+Overloading
+Overbelasting
+Aşırı yüklenme
+Überlastung
+Sobrecarga
+过载
+Перегрузка
+
+One piece defends two things. Attack one, and the other falls.
+Eén stuk verdedigt twee dingen. Val het ene aan en het andere valt.
+Tek taş iki şeyi savunuyor. Birine saldır, diğeri düşer.
+Eine Figur deckt zwei Dinge. Greif das eine an, und das andere fällt.
+Una pieza defiende dos cosas. Ataca una y cae la otra.
+一个子要保护两样东西。攻击其中一个，另一个就丢了。
+Одна фигура защищает два объекта. Атакуй один – упадёт другой.
+
+In-between move (zwischenzug)
+Tussenzet (zwischenzug)
+Ara hamle (zwischenzug)
+Zwischenzug
+Jugada intermedia (zwischenzug)
+过渡着（中间着）
+Промежуточный ход
+
+Instead of the expected recapture, play a check or bigger threat first.
+Speel in plaats van de verwachte terugslag eerst een schaak of een grotere dreiging.
+Beklenen geri alma yerine önce bir şah ya da daha büyük bir tehdit oyna.
+Statt des erwarteten Zurückschlagens spiel zuerst ein Schach oder eine größere Drohung.
+En lugar de la recaptura esperada, juega primero un jaque o una amenaza mayor.
+不急着吃回，先下一步将军或更大的威胁。
+Вместо ожидаемого ответного взятия сначала сделай шах или более сильную угрозу.
+
+Trapped piece
+Opgesloten stuk
+Kapana kısılan taş
+Gefangene Figur
+Pieza atrapada
+困子
+Пойманная фигура
+
+A piece with no safe squares. Bishops on the edge and knights in corners are classic victims.
+Een stuk zonder veilige velden. Lopers aan de rand en paarden in de hoek zijn klassieke slachtoffers.
+Güvenli karesi olmayan taş. Kenardaki filler ve köşedeki atlar klasik kurbanlardır.
+Eine Figur ohne sichere Felder. Läufer am Rand und Springer in der Ecke sind klassische Opfer.
+Una pieza sin casillas seguras. Alfiles en el borde y caballos en la esquina son víctimas clásicas.
+没有安全格可去的棋子。边线的象和角落的马是典型受害者。
+Фигура без безопасных полей. Слоны на краю и кони в углу – классические жертвы.
+
+Practice: 15–20 minutes of puzzles a day (lichess.org has free, endless puzzles). Solve slowly at first and don't move until you've seen the whole idea.
+Oefenen: 15–20 minuten puzzels per dag (lichess.org heeft gratis, eindeloze puzzels). Los ze eerst langzaam op en zet pas als je het hele idee ziet.
+Alıştırma: günde 15–20 dakika bulmaca (lichess.org'da ücretsiz ve sınırsız). Başta yavaş çöz ve fikrin tamamını görmeden oynama.
+Üben: 15–20 Minuten Aufgaben am Tag (lichess.org hat kostenlose, endlose Aufgaben). Löse anfangs langsam und zieh erst, wenn du die ganze Idee siehst.
+Práctica: 15–20 minutos de problemas al día (lichess.org tiene problemas gratis e ilimitados). Al principio resuelve despacio y no muevas hasta ver la idea completa.
+练习：每天做 15–20 分钟习题（lichess.org 有免费且无限的题目）。开始时慢慢做，看清整个思路再走棋。
+Практика: 15–20 минут задач в день (на lichess.org они бесплатны и бесконечны). Сначала решай медленно и не ходи, пока не увидишь всю идею.
+
+Most mates repeat a handful of patterns. Once you know them, you'll spot them in your own games.
+De meeste matten herhalen een handvol patronen. Ken je die, dan zie je ze in je eigen partijen.
+Matların çoğu bir avuç kalıbı tekrarlar. Bir kez öğrendin mi kendi oyunlarında fark edersin.
+Die meisten Matts wiederholen eine Handvoll Muster. Kennst du sie, entdeckst du sie in eigenen Partien.
+La mayoría de los mates repiten unos pocos patrones. Cuando los conozcas, los verás en tus partidas.
+大多数将杀都是那几种模式。记住之后，你就能在自己的对局里发现它们。
+Большинство матов повторяют горстку схем. Зная их, ты будешь замечать их в своих партиях.
+
+<1>Back-rank mate.</1> Rd8# : the king is trapped behind its own pawns. Prevent it with a “luft” move like h3/h6.
+<1>Mat op de onderste rij.</1> Rd8# : de koning zit vast achter zijn eigen pionnen. Voorkom het met een ‘luchtgaatje’ zoals h3/h6.
+<1>Son yatay matı.</1> Rd8# : şah kendi piyonlarının arkasında sıkışır. h3/h6 gibi bir “nefes” hamlesiyle önle.
+<1>Grundreihenmatt.</1> Rd8# : Der König ist hinter den eigenen Bauern gefangen. Verhindere es mit einem „Luftloch“ wie h3/h6.
+<1>Mate del pasillo.</1> Rd8# : el rey queda atrapado tras sus propios peones. Evítalo con una jugada de «aire» como h3/h6.
+<1>底线将杀。</1>Rd8#：王被自己的兵关住了。可以用 h3/h6 这样的“透气”着法预防。
+<1>Мат по последней горизонтали.</1> Rd8# : король заперт своими пешками. Защита – «форточка» h3/h6.
+
+<1>Smothered mate.</1> The king is blocked by its own pieces and the knight gives check. Nothing can take the knight.
+<1>Stikmat.</1> De koning wordt ingesloten door zijn eigen stukken en het paard geeft schaak. Niets kan het paard slaan.
+<1>Boğmaca matı.</1> Şah kendi taşlarıyla sıkışmıştır ve at şah çeker. Atı hiçbir şey alamaz.
+<1>Ersticktes Matt.</1> Der König ist von eigenen Figuren eingeklemmt und der Springer gibt Schach. Nichts kann ihn schlagen.
+<1>Mate de la coz.</1> El rey está bloqueado por sus propias piezas y el caballo da jaque. Nada puede capturarlo.
+<1>闷将。</1>王被自己的子堵住，马来将军，而没有子能吃掉马。
+<1>Спёртый мат.</1> Король зажат своими фигурами, а конь даёт шах. Взять коня нечем.
+
+<1>Queen and king.</1> The king protects the queen right next to the enemy king. This is how you finish K+Q vs K.
+<1>Dame en koning.</1> De koning dekt de dame vlak naast de vijandelijke koning. Zo win je K+D tegen K.
+<1>Vezir ve şah.</1> Şah, rakip şahın hemen yanındaki veziri korur. Ş+V – Ş böyle bitirilir.
+<1>Dame und König.</1> Der König deckt die Dame direkt neben dem gegnerischen König. So gewinnt man K+D gegen K.
+<1>Dama y rey.</1> El rey protege a la dama justo al lado del rey rival. Así se remata R+D contra R.
+<1>后和王。</1>王保护紧贴对方王的后。单后杀王就是这样收官的。
+<1>Ферзь и король.</1> Король защищает ферзя вплотную к чужому королю. Так матуют К+Ф против К.
+
+<1>Careful: stalemate!</1> Black isn't in check but has no legal move: it's a draw. Always leave the king a square until you're ready to mate.
+<1>Let op: pat!</1> Zwart staat niet schaak maar heeft geen geldige zet: remise. Laat de koning altijd een veld tot je klaar bent om mat te geven.
+<1>Dikkat: pat!</1> Siyah şah altında değil ama yasal hamlesi yok: beraberlik. Mat etmeye hazır olana kadar şaha hep bir kare bırak.
+<1>Vorsicht: Patt!</1> Schwarz steht nicht im Schach, hat aber keinen legalen Zug: Remis. Lass dem König immer ein Feld, bis du mattsetzen kannst.
+<1>¡Cuidado: ahogado!</1> Las negras no están en jaque pero no tienen jugada legal: tablas. Deja siempre una casilla al rey hasta que puedas dar mate.
+<1>小心逼和！</1>黑方没被将军，却无棋可走：和棋。在能将杀之前，总要给王留一格。
+<1>Осторожно: пат!</1> Чёрным не шах, но ходов нет – ничья. Всегда оставляй королю поле, пока не готов поставить мат.
+
+<1>Ladder mate:</1> two rooks (or rook + queen) take turns checking, pushing the king rank by rank to the edge.
+<1>Laddermat:</1> twee torens (of toren + dame) geven om de beurt schaak en duwen de koning rij voor rij naar de rand.
+<1>Merdiven matı:</1> iki kale (ya da kale + vezir) sırayla şah çekip şahı yatay yatay kenara iter.
+<1>Treppenmatt:</1> Zwei Türme (oder Turm + Dame) geben abwechselnd Schach und drängen den König Reihe um Reihe an den Rand.
+<1>Mate de la escalera:</1> dos torres (o torre + dama) se turnan dando jaque y empujan al rey fila a fila hasta el borde.
+<1>阶梯将杀：</1>双车（或车加后）轮流将军，一线一线把王逼到边上。
+<1>Линейный мат:</1> две ладьи (или ладья и ферзь) шахуют по очереди и гонят короля к краю горизонталь за горизонталью.
+
+<1>Box method (K+R vs K):</1> use the rook to cut the king into a shrinking box, bring your king up, and mate on the edge.
+<1>Kadermethode (K+T tegen K):</1> gebruik de toren om de koning in een krimpend vak te zetten, haal je koning erbij en geef mat aan de rand.
+<1>Kutu yöntemi (Ş+K – Ş):</1> kaleyle şahı giderek küçülen bir kutuya hapset, şahını getir ve kenarda mat et.
+<1>Kastenmethode (K+T gegen K):</1> Sperre den König mit dem Turm in einen immer kleineren Kasten, hol deinen König dazu und setze am Rand matt.
+<1>Método de la caja (R+T contra R):</1> usa la torre para encerrar al rey en una caja cada vez menor, acerca tu rey y da mate en el borde.
+<1>缩小包围圈（王车对王）：</1>用车把对方王困在越来越小的框里，带上自己的王，在边线将杀。
+<1>Метод квадрата (К+Л против К):</1> ладьёй загоняй короля в сужающийся ящик, подведи своего короля и матуй на краю.
+
+<1>Look for mates near a castled king</1> when its pawn cover is weak or missing (h-, g- or f-pawn moved).
+<1>Zoek matten bij een gerokeerde koning</1> als zijn pionnenschild zwak is of ontbreekt (h-, g- of f-pion gezet).
+Piyon kalkanı zayıf ya da eksikse (h, g veya f piyonu oynamışsa) <1>rok atmış şahın çevresinde mat ara</1>.
+<1>Suche Matts beim rochierten König</1>, wenn sein Bauernschild schwach ist oder fehlt (h-, g- oder f-Bauer gezogen).
+<1>Busca mates junto a un rey enrocado</1> cuando su escudo de peones sea débil o falte (peón h, g o f movido).
+当易位后的王前兵阵薄弱或缺失（h、g 或 f 兵动过）时，<1>寻找将杀机会</1>。
+<1>Ищи маты возле рокированного короля</1>, когда пешечный щит слаб или дыряв (ходили пешки h, g или f).
+
+Winning a won position is a skill. These few ideas cover most endgames you'll get.
+Een gewonnen stelling winnen is een vaardigheid. Deze paar ideeën dekken de meeste eindspelen die je krijgt.
+Kazanılmış konumu kazanmak bir beceridir. Bu birkaç fikir karşılaşacağın oyun sonlarının çoğunu kapsar.
+Eine gewonnene Stellung zu gewinnen ist eine Fertigkeit. Diese wenigen Ideen decken die meisten Endspiele ab.
+Ganar una posición ganada es una habilidad. Estas pocas ideas cubren la mayoría de los finales que te tocarán.
+把胜势下成胜局是一门本事。下面这几个要点覆盖了你会遇到的大部分残局。
+Выиграть выигранную позицию – это умение. Эти несколько идей покрывают большинство твоих эндшпилей.
+
+<1>Opposition.</1> Kings face each other with one square between. The side that does <2>not</2> have to move “has the opposition” and can push the other king back.
+<1>Oppositie.</1> De koningen staan tegenover elkaar met één veld ertussen. Wie <2>niet</2> aan zet is, ‘heeft de oppositie’ en duwt de andere koning terug.
+<1>Opozisyon.</1> Şahlar aralarında bir kare ile karşı karşıyadır. Hamle sırası <2>kendisinde olmayan</2> taraf “opozisyona sahiptir” ve diğer şahı geri itebilir.
+<1>Opposition.</1> Die Könige stehen sich mit einem Feld dazwischen gegenüber. Wer <2>nicht</2> ziehen muss, „hat die Opposition“ und kann den anderen König zurückdrängen.
+<1>Oposición.</1> Los reyes se enfrentan con una casilla en medio. El bando que <2>no</2> tiene que mover «tiene la oposición» y puede hacer retroceder al otro rey.
+<1>对王。</1>两王相对，中间隔一格。<2>不用</2>走棋的一方“掌握对王”，能把对方王逼退。
+<1>Оппозиция.</1> Короли стоят друг напротив друга через поле. Тот, кому <2>не</2> надо ходить, «владеет оппозицией» и оттесняет чужого короля.
+
+<1>Rule of the square.</1> Draw a square from the pawn to its queening rank (a4–e4–e8–a8). If the king can't step into it, it can't catch the pawn. Here Black is too late.
+<1>Kwadraatregel.</1> Teken een vierkant van de pion tot zijn promotieveld (a4–e4–e8–a8). Kan de koning er niet in stappen, dan haalt hij de pion niet. Hier is zwart te laat.
+<1>Kare kuralı.</1> Piyondan vezir olacağı kareye bir kare çiz (a4–e4–e8–a8). Şah bu kareye giremezse piyonu yakalayamaz. Burada siyah geç kalıyor.
+<1>Quadratregel.</1> Zieh ein Quadrat vom Bauern bis zu seinem Umwandlungsfeld (a4–e4–e8–a8). Kann der König nicht hineinziehen, holt er den Bauern nicht ein. Hier ist Schwarz zu spät.
+<1>Regla del cuadrado.</1> Dibuja un cuadrado desde el peón hasta su casilla de coronación (a4–e4–e8–a8). Si el rey no puede entrar, no alcanza al peón. Aquí las negras llegan tarde.
+<1>方形法则。</1>从兵到升变格画一个正方形（a4–e4–e8–a8）。王进不去，就追不上兵。此局黑方来不及了。
+<1>Правило квадрата.</1> Построй квадрат от пешки до поля превращения (a4–e4–e8–a8). Если король не может в него войти, пешку не догнать. Здесь чёрные опаздывают.
+
+<1>Lucena (winning).</1> Win by “building a bridge”: 1.Rd1+ Ke7 2.Rd4! then walk the king out; the rook on d4 blocks the checks.
+<1>Lucena (winnend).</1> Win door ‘een brug te bouwen’: 1.Rd1+ Ke7 2.Rd4! en loop dan met de koning naar buiten; de toren op d4 blokt de schaakjes.
+<1>Lucena (kazandırır).</1> “Köprü kurarak” kazan: 1.Rd1+ Ke7 2.Rd4!, sonra şahı dışarı yürüt; d4'teki kale şahları keser.
+<1>Lucena (Gewinn).</1> Gewinne durch „Brückenbau“: 1.Rd1+ Ke7 2.Rd4!, dann den König hinausführen; der Turm auf d4 blockt die Schachs.
+<1>Lucena (gana).</1> Se gana «construyendo un puente»: 1.Rd1+ Ke7 2.Rd4! y luego saca el rey; la torre en d4 tapa los jaques.
+<1>卢塞纳局面（胜）。</1>用“搭桥”取胜：1.Rd1+ Ke7 2.Rd4!，然后把王走出来，d4 的车挡住将军。
+<1>Лусена (выигрыш).</1> Выигрывай, «строя мост»: 1.Rd1+ Ke7 2.Rd4!, затем выводи короля – ладья на d4 закроет шахи.
+
+<1>Philidor (drawing).</1> Keep your rook on your 3rd rank (here b6) so the king can't come forward. When the pawn advances, check from behind.
+<1>Philidor (remise).</1> Houd je toren op je derde rij (hier b6) zodat de koning niet vooruit kan. Zodra de pion oprukt, geef je van achteren schaak.
+<1>Philidor (beraberlik).</1> Şah ilerleyemesin diye kaleni 3. yatayında tut (burada b6). Piyon ilerleyince arkadan şah çek.
+<1>Philidor (Remis).</1> Halte den Turm auf deiner 3. Reihe (hier b6), damit der König nicht vorrücken kann. Rückt der Bauer vor, gib Schach von hinten.
+<1>Philidor (tablas).</1> Mantén la torre en tu tercera fila (aquí b6) para que el rey no avance. Cuando avance el peón, da jaques por detrás.
+<1>菲利多尔防御（和）。</1>车守在己方第 3 横线（此处为 b6），阻止对方王前进。兵一推进，就从后面将军。
+<1>Филидор (ничья).</1> Держи ладью на своей 3-й горизонтали (здесь b6), чтобы король не прошёл вперёд. Когда пешка пойдёт, шахуй сзади.
+
+<1>Activate your king.</1> In the endgame the king is a strong piece: bring it to the centre.
+<1>Activeer je koning.</1> In het eindspel is de koning een sterk stuk: breng hem naar het centrum.
+<1>Şahını etkinleştir.</1> Oyun sonunda şah güçlü bir taştır: merkeze getir.
+<1>Aktiviere den König.</1> Im Endspiel ist er eine starke Figur: Bring ihn ins Zentrum.
+<1>Activa tu rey.</1> En el final el rey es una pieza fuerte: llévalo al centro.
+<1>让王出击。</1>残局中王是强子：把它带到中心。
+<1>Активизируй короля.</1> В эндшпиле король – сильная фигура: веди его в центр.
+
+<1>Passed pawns must be pushed</1>, and the king should go in front of its own pawn.
+<1>Vrijpionnen moeten lopen</1>, en de koning hoort vóór zijn eigen pion.
+<1>Geçer piyonlar sürülmeli</1> ve şah kendi piyonunun önünde olmalı.
+<1>Freibauern müssen vorrücken</1>, und der König gehört vor den eigenen Bauern.
+<1>Los peones pasados deben avanzar</1>, y el rey debe ir por delante de su propio peón.
+<1>通路兵要挺进</1>，王应走在自己兵的前面。
+<1>Проходные пешки надо двигать</1>, а король должен идти впереди своей пешки.
+
+<1>Rooks belong behind passed pawns</1>, yours or your opponent's.
+<1>Torens horen achter vrijpionnen</1>, die van jou of van je tegenstander.
+<1>Kaleler geçer piyonların arkasında durur</1>, ister seninki ister rakibinki.
+<1>Türme gehören hinter Freibauern</1>, eigene oder gegnerische.
+<1>Las torres van detrás de los peones pasados</1>, tuyos o del rival.
+<1>车应放在通路兵后面</1>，不论是自己的还是对方的。
+<1>Ладьи ставят позади проходных</1> – своих или чужих.
+
+<1>When ahead in material, trade pieces, not pawns.</1> When behind, trade pawns and keep pieces.
+<1>Sta je materiaal voor, ruil dan stukken, geen pionnen.</1> Sta je achter, ruil pionnen en houd stukken.
+<1>Materyal üstünlüğün varsa piyon değil taş değiştir.</1> Gerideysen piyon değiştir, taşları tut.
+<1>Mit Materialvorteil tausche Figuren, nicht Bauern.</1> Bist du hinten, tausche Bauern und behalte Figuren.
+<1>Con ventaja de material, cambia piezas, no peones.</1> Si vas por detrás, cambia peones y conserva piezas.
+<1>子力占优时兑子，别兑兵。</1>落后时兑兵，保留子力。
+<1>С лишним материалом меняй фигуры, а не пешки.</1> Отставая, меняй пешки и сохраняй фигуры.
+
+A lone bishop or knight can't mate; with one pawn left, the defender often draws by sacrificing for it.
+Een enkele loper of een enkel paard kan niet matzetten; met nog één pion haalt de verdediger vaak remise door er iets voor te offeren.
+Tek fil ya da at mat edemez; tek piyon kaldığında savunan taraf onun için feda vererek çoğu kez beraberlik alır.
+Ein einzelner Läufer oder Springer kann nicht mattsetzen; bei nur noch einem Bauern hält der Verteidiger oft Remis, indem er dafür opfert.
+Un alfil o caballo solo no da mate; si queda un peón, el defensor suele lograr tablas sacrificándose por él.
+单象或单马无法将杀；只剩一个兵时，守方常靠弃子换掉它而求和。
+Одинокий слон или конь не матует; при одной пешке защищающийся часто добивается ничьей, отдав за неё фигуру.
+
+When there's no tactic, improve your worst piece and play where you're stronger.
+Is er geen tactiek, verbeter dan je slechtste stuk en speel waar je sterker bent.
+Taktik yoksa en kötü taşını iyileştir ve güçlü olduğun yerde oyna.
+Gibt es keine Taktik, verbessere deine schlechteste Figur und spiele dort, wo du stärker bist.
+Cuando no haya táctica, mejora tu peor pieza y juega donde eres más fuerte.
+没有战术时，改善最差的子，在自己占优的地方行动。
+Когда тактики нет, улучшай худшую фигуру и играй там, где ты сильнее.
+
+Piece activity
+Actieve stukken
+Taş etkinliği
+Figurenaktivität
+Actividad de las piezas
+子力活跃度
+Активность фигур
+
+Pieces that control many squares are worth more. Find your worst piece and give it a job.
+Stukken die veel velden beheersen zijn meer waard. Zoek je slechtste stuk en geef het een taak.
+Çok kare denetleyen taşlar daha değerlidir. En kötü taşını bul ve ona iş ver.
+Figuren, die viele Felder kontrollieren, sind mehr wert. Finde deine schlechteste und gib ihr eine Aufgabe.
+Las piezas que controlan muchas casillas valen más. Busca tu peor pieza y dale un trabajo.
+控制格子多的子价值更高。找出最差的子，给它安排任务。
+Фигуры, контролирующие много полей, ценнее. Найди худшую и дай ей дело.
+
+Outposts
+Voorposten
+İleri karakollar
+Vorposten
+Puestos avanzados
+前哨
+Форпосты
+
+A square no enemy pawn can attack, ideally protected by your pawn. A knight there is a monster.
+Een veld dat geen vijandelijke pion kan aanvallen, liefst gedekt door een eigen pion. Een paard daar is een monster.
+Rakip piyonun saldıramayacağı, tercihen kendi piyonunun koruduğu kare. Oraya konan at canavardır.
+Ein Feld, das kein gegnerischer Bauer angreifen kann, am besten von deinem Bauern gedeckt. Ein Springer dort ist ein Monster.
+Una casilla que ningún peón rival puede atacar, idealmente protegida por un peón tuyo. Un caballo ahí es un monstruo.
+对方兵攻击不到、最好有己方兵保护的格子。马占住那里威力惊人。
+Поле, которое не может атаковать пешка соперника, лучше защищённое твоей пешкой. Конь там – чудовище.
+
+Open files
+Open lijnen
+Açık dikeyler
+Offene Linien
+Columnas abiertas
+开放线
+Открытые линии
+
+Put rooks on files with no pawns. Doubled rooks on an open file can invade the 7th rank.
+Zet torens op lijnen zonder pionnen. Verdubbelde torens op een open lijn kunnen de 7e rij binnendringen.
+Kaleleri piyonsuz dikeylere koy. Açık dikeyde üst üste kaleler 7. yataya sızabilir.
+Stell Türme auf Linien ohne Bauern. Verdoppelte Türme auf einer offenen Linie können auf die 7. Reihe eindringen.
+Pon las torres en columnas sin peones. Dobladas en una columna abierta pueden invadir la séptima fila.
+把车放在没有兵的直线上。开放线上的叠车可以侵入第 7 横线。
+Ставь ладьи на линии без пешек. Сдвоенные ладьи на открытой линии вторгаются на 7-ю горизонталь.
+
+Pawn weaknesses
+Pionzwaktes
+Piyon zayıflıkları
+Bauernschwächen
+Debilidades de peones
+兵形弱点
+Пешечные слабости
+
+Isolated, doubled and backward pawns are targets. Create them in your opponent's camp; avoid them in yours.
+Geïsoleerde, dubbele en achtergebleven pionnen zijn doelwitten. Maak ze bij je tegenstander, vermijd ze bij jezelf.
+İzole, çift ve geri kalmış piyonlar hedeftir. Rakipte yarat, kendinde kaçın.
+Isolierte, doppelte und rückständige Bauern sind Ziele. Schaffe sie beim Gegner, vermeide sie bei dir.
+Los peones aislados, doblados y retrasados son objetivos. Créalos en campo rival y evítalos en el tuyo.
+孤兵、叠兵和落后兵都是靶子。让对手出现这些弱点，自己避免。
+Изолированные, сдвоенные и отсталые пешки – мишени. Создавай их у соперника и избегай у себя.
+
+Good vs bad bishop
+Goede en slechte loper
+İyi ve kötü fil
+Guter und schlechter Läufer
+Alfil bueno y malo
+好象与坏象
+Хороший и плохой слон
+
+A bishop blocked by its own pawns on its colour is “bad”. Put your pawns on the other colour.
+Een loper die door eigen pionnen op zijn kleur wordt gehinderd is ‘slecht’. Zet je pionnen op de andere kleur.
+Kendi renginde kendi piyonlarınca tıkanan fil “kötü”dür. Piyonlarını diğer renge koy.
+Ein Läufer, den eigene Bauern auf seiner Farbe blockieren, ist „schlecht“. Stell die Bauern auf die andere Farbe.
+Un alfil bloqueado por sus peones en su color es «malo». Pon tus peones en el otro color.
+被己方同色格兵挡住的象是“坏象”。把兵放到另一种颜色的格子上。
+Слон, запертый своими пешками на его цвете, «плохой». Ставь пешки на другой цвет.
+
+Prophylaxis
+Profylaxe
+Profilaksi
+Prophylaxe
+Profilaxis
+预防
+Профилактика
+
+Ask “what does my opponent want to do?” and stop it before it happens.
+Vraag ‘wat wil mijn tegenstander?’ en voorkom het voor het gebeurt.
+“Rakibim ne yapmak istiyor?” diye sor ve olmadan önle.
+Frag „Was will mein Gegner?“ und verhindere es, bevor es passiert.
+Pregunta «¿qué quiere hacer mi rival?» e impídelo antes de que ocurra.
+问自己“对手想干什么？”，并提前阻止。
+Спроси «чего хочет соперник?» и помешай этому заранее.
+
+Attack where you're stronger
+Val aan waar je sterker bent
+Güçlü olduğun yerde saldır
+Greif an, wo du stärker bist
+Ataca donde eres más fuerte
+在优势一侧进攻
+Атакуй там, где ты сильнее
+
+Your pawns point to where you should attack: more space on one side means play on that side.
+Je pionnen wijzen waar je moet aanvallen: meer ruimte aan één kant betekent daar spelen.
+Piyonların nereye saldırman gerektiğini gösterir: bir kanatta fazla alan, o kanatta oynamak demektir.
+Deine Bauern zeigen, wo du angreifen solltest: mehr Raum auf einer Seite heißt, dort spielen.
+Tus peones señalan dónde atacar: más espacio en un lado significa jugar en ese lado.
+兵形指向进攻方向：哪一侧空间大，就在哪一侧行动。
+Пешки показывают, где атаковать: больше пространства на фланге – играй там.
+
+Don't hurry
+Haast je niet
+Acele etme
+Nichts überstürzen
+No tengas prisa
+不要着急
+Не спеши
+
+If your opponent has no counterplay, improve slowly. Rushing gives chances back.
+Heeft je tegenstander geen tegenspel, verbeter dan rustig. Haasten geeft kansen terug.
+Rakibinin karşı oyunu yoksa yavaşça iyileştir. Acele etmek şans geri verir.
+Hat der Gegner kein Gegenspiel, verbessere in Ruhe. Hast gibt Chancen zurück.
+Si tu rival no tiene contrajuego, mejora despacio. Las prisas devuelven oportunidades.
+对手没有反击时就慢慢改善。急躁会把机会送回去。
+Если у соперника нет контригры, усиливайся не спеша. Торопливость возвращает ему шансы.
+
+Improvement comes from playing slower games, reviewing them, and daily tactics.
+Vooruitgang komt van langzamere partijen spelen, die nakijken en dagelijkse tactiek.
+Gelişim; daha yavaş oyunlar oynamaktan, onları incelemekten ve günlük taktikten gelir.
+Fortschritt kommt durch langsamere Partien, deren Analyse und tägliche Taktik.
+Se mejora jugando partidas lentas, repasándolas y haciendo táctica a diario.
+进步来自下慢棋、复盘和每天练战术。
+Растут, играя медленные партии, разбирая их и ежедневно решая тактику.
+
+Rating
+Rating
+Reyting
+Wertungszahl
+Elo
+等级分
+Рейтинг
+
+Under 800
+Onder 800
+800 altı
+Unter 800
+Menos de 800
+800 以下
+До 800
+
+Know every rule (castling, en passant, promotion, stalemate). Do the blunder check every move. Learn K+Q and K+R mates.
+Ken alle regels (rokade, en passant, promotie, pat). Doe de blundercheck bij elke zet. Leer mat met K+D en K+T.
+Tüm kuralları bil (rok, geçerken alma, terfi, pat). Her hamlede gaf kontrolü yap. Ş+V ve Ş+K matlarını öğren.
+Kenne alle Regeln (Rochade, en passant, Umwandlung, Patt). Mach den Patzer-Check bei jedem Zug. Lerne die Matts mit K+D und K+T.
+Conoce todas las reglas (enroque, al paso, coronación, ahogado). Revisa errores en cada jugada. Aprende los mates R+D y R+T.
+掌握全部规则（王车易位、吃过路兵、升变、逼和）。每步检查漏着。学会单后和单车杀王。
+Знай все правила (рокировка, взятие на проходе, превращение, пат). Проверяй на зевок каждый ход. Выучи маты К+Ф и К+Л.
+
+Daily tactics (forks, pins, skewers). Opening principles. Play 15+10 rapid, not bullet. Look at every lost game once.
+Dagelijks tactiek (vorken, penningen, spiesen). Openingsprincipes. Speel 15+10 rapid, geen bullet. Kijk elke verloren partij één keer na.
+Her gün taktik (çatal, açmaz, şiş). Açılış ilkeleri. Bullet değil 15+10 rapid oyna. Kaybettiğin her oyuna bir kez bak.
+Täglich Taktik (Gabeln, Fesselungen, Spieße). Eröffnungsprinzipien. Spiel 15+10 Rapid statt Bullet. Sieh dir jede Niederlage einmal an.
+Táctica diaria (dobles, clavadas, enfiladas). Principios de apertura. Juega rápidas 15+10, no bullet. Revisa una vez cada derrota.
+每天练战术（捉双、牵制、串击）。掌握开局原则。下 15+10 快棋，不下超快棋。输的每盘棋都看一遍。
+Ежедневная тактика (вилки, связки, сквозные удары). Принципы дебюта. Играй 15+10, а не пулю. Разок разбирай каждое поражение.
+
+Harder tactics and calculation. Opposition, Lucena and Philidor. A small repertoire you understand. Review games before checking the engine.
+Moeilijkere tactiek en rekenen. Oppositie, Lucena en Philidor. Een klein repertoire dat je begrijpt. Kijk partijen na voordat je de engine raadpleegt.
+Daha zor taktikler ve hesaplama. Opozisyon, Lucena ve Philidor. Anladığın küçük bir repertuvar. Motora bakmadan önce oyunlarını incele.
+Schwerere Taktik und Berechnung. Opposition, Lucena und Philidor. Ein kleines Repertoire, das du verstehst. Analysiere Partien, bevor du die Engine fragst.
+Táctica y cálculo más difíciles. Oposición, Lucena y Philidor. Un repertorio pequeño que entiendas. Repasa las partidas antes de mirar el módulo.
+更难的战术和计算。对王、卢塞纳和菲利多尔。一套自己理解的小型开局库。先自己复盘，再看引擎。
+Тактика посложнее и расчёт. Оппозиция, Лусена и Филидор. Небольшой понятный репертуар. Разбирай партии до того, как включать движок.
+
+Strategy books, typical plans for your openings, deeper endgames, calculating longer lines without moving pieces.
+Strategieboeken, typische plannen in je openingen, diepere eindspelen, langere varianten berekenen zonder stukken te zetten.
+Strateji kitapları, açılışlarının tipik planları, daha derin oyun sonları, taş oynatmadan uzun varyant hesaplama.
+Strategiebücher, typische Pläne deiner Eröffnungen, tiefere Endspiele, längere Varianten rechnen, ohne Figuren zu bewegen.
+Libros de estrategia, planes típicos de tus aperturas, finales más profundos, calcular líneas largas sin mover piezas.
+战略书籍、所下开局的典型计划、更深的残局、不动子计算长变化。
+Книги по стратегии, типовые планы твоих дебютов, глубокие эндшпили, расчёт длинных вариантов без передвижения фигур.
+
+A week of chess (about 30 minutes a day)
+Een week schaken (ongeveer 30 minuten per dag)
+Bir haftalık satranç (günde yaklaşık 30 dakika)
+Eine Schachwoche (etwa 30 Minuten am Tag)
+Una semana de ajedrez (unos 30 minutos al día)
+一周象棋计划（每天约 30 分钟）
+Шахматная неделя (около 30 минут в день)
+
+<1>Every day:</1> 15 min puzzles + your TropCards chess decks.
+<1>Elke dag:</1> 15 min puzzels + je TropCards-schaakdecks.
+<1>Her gün:</1> 15 dk bulmaca + TropCards satranç destelerin.
+<1>Jeden Tag:</1> 15 Min. Aufgaben + deine TropCards-Schachstapel.
+<1>Cada día:</1> 15 min de problemas + tus mazos de ajedrez en TropCards.
+<1>每天：</1>15 分钟习题 + TropCards 里的象棋卡组。
+<1>Каждый день:</1> 15 мин задач + шахматные колоды в TropCards.
+
+<1>3× a week:</1> one rapid game (15+10 or slower), then review it: where did the evaluation change, and why?
+<1>3× per week:</1> één rapidpartij (15+10 of langzamer), daarna nakijken: waar veranderde de beoordeling, en waarom?
+<1>Haftada 3×:</1> bir rapid oyun (15+10 ya da daha yavaş), sonra incele: değerlendirme nerede değişti, neden?
+<1>3× pro Woche:</1> eine Rapidpartie (15+10 oder langsamer), dann analysieren: Wo kippte die Bewertung und warum?
+<1>3 veces por semana:</1> una partida rápida (15+10 o más lenta) y repásala: ¿dónde cambió la evaluación y por qué?
+<1>每周 3 次：</1>下一盘快棋（15+10 或更慢），然后复盘：形势判断在哪里变了？为什么？
+<1>3 раза в неделю:</1> одна партия в рапид (15+10 или медленнее) и разбор: где изменилась оценка и почему?
+
+<1>2× a week:</1> 15 min of endgames or a model game from a book.
+<1>2× per week:</1> 15 min eindspelen of een voorbeeldpartij uit een boek.
+<1>Haftada 2×:</1> 15 dk oyun sonu ya da kitaptan örnek bir oyun.
+<1>2× pro Woche:</1> 15 Min. Endspiele oder eine Musterpartie aus einem Buch.
+<1>2 veces por semana:</1> 15 min de finales o una partida modelo de un libro.
+<1>每周 2 次：</1>15 分钟残局，或研究书中一盘范局。
+<1>2 раза в неделю:</1> 15 мин эндшпилей или образцовая партия из книги.
+
+How to review a game
+Zo kijk je een partij na
+Bir oyun nasıl incelenir
+So analysierst du eine Partie
+Cómo repasar una partida
+如何复盘
+Как разбирать партию
+
+First on your own: write down where you think you went wrong and what you were thinking.
+Eerst zelf: schrijf op waar je denkt dat het misging en wat je toen dacht.
+Önce kendin: nerede hata yaptığını ve o an ne düşündüğünü yaz.
+Zuerst selbst: Schreib auf, wo du deiner Meinung nach danebenlagst und was du dachtest.
+Primero a solas: anota dónde crees que fallaste y qué estabas pensando.
+先自己来：写下你认为哪里出了错、当时在想什么。
+Сначала сам: запиши, где, по-твоему, ошибся и о чём тогда думал.
+
+Then check with an engine: find the 1–3 biggest mistakes, not every inaccuracy.
+Controleer dan met een engine: zoek de 1–3 grootste fouten, niet elke onnauwkeurigheid.
+Sonra motorla kontrol et: her küçük hatayı değil, en büyük 1–3 yanlışı bul.
+Dann mit der Engine prüfen: Finde die 1–3 größten Fehler, nicht jede Ungenauigkeit.
+Luego compruébalo con un módulo: busca los 1–3 errores más grandes, no cada imprecisión.
+再用引擎检查：找出 1–3 个最大的错误，不必计较每处不精确。
+Затем проверь движком: найди 1–3 крупнейшие ошибки, а не каждую неточность.
+
+For each one ask: which part of the blunder check would have caught it? Make a flashcard of the lesson.
+Vraag bij elke: welk deel van de blundercheck had dit gevangen? Maak van de les een flashcard.
+Her biri için sor: gaf kontrolünün hangi adımı bunu yakalardı? Dersi bir bilgi kartına yaz.
+Frag bei jedem: Welcher Teil des Patzer-Checks hätte das gefunden? Mach aus der Lehre eine Lernkarte.
+En cada uno pregunta: ¿qué parte de la revisión lo habría detectado? Haz una tarjeta con la lección.
+每个错误都问：漏着检查的哪一步本能发现它？把教训做成记忆卡。
+Про каждую спроси: какой пункт проверки её бы поймал? Сделай из вывода карточку.
+
+Good resources
+Goede bronnen
+İyi kaynaklar
+Gute Quellen
+Buenos recursos
+优质资源
+Полезные ресурсы
+
+<1>lichess.org</1>: free puzzles, studies, practice positions and analysis.
+<1>lichess.org</1>: gratis puzzels, studies, oefenstellingen en analyse.
+<1>lichess.org</1>: ücretsiz bulmacalar, çalışmalar, alıştırma konumları ve analiz.
+<1>lichess.org</1>: kostenlose Aufgaben, Studien, Übungsstellungen und Analyse.
+<1>lichess.org</1>: problemas, estudios, posiciones de práctica y análisis gratis.
+<1>lichess.org</1>：免费的习题、课题、练习局面和分析。
+<1>lichess.org</1>: бесплатные задачи, студии, тренировочные позиции и анализ.
+
+<1>Chess Steps</1> (the Dutch “Stappenmethode”): the step-by-step method used by many clubs.
+<1>Chess Steps</1> (de Nederlandse ‘Stappenmethode’): de stap-voor-stapmethode die veel clubs gebruiken.
+<1>Chess Steps</1> (Hollanda'nın “Stappenmethode”si): birçok kulübün kullandığı adım adım yöntem.
+<1>Chess Steps</1> (die niederländische „Stappenmethode“): die Schritt-für-Schritt-Methode vieler Vereine.
+<1>Chess Steps</1> (el «Stappenmethode» neerlandés): el método paso a paso que usan muchos clubes.
+<1>Chess Steps</1>（荷兰“阶梯教学法”）：很多俱乐部使用的分步教程。
+<1>Chess Steps</1> (голландская «Stappenmethode»): пошаговая методика многих клубов.
+
+<1>“Logical Chess: Move by Move”</1> by Irving Chernev: every move of master games explained.
+<1>“Logical Chess: Move by Move”</1> van Irving Chernev: elke zet van meesterpartijen uitgelegd.
+Irving Chernev'in <1>“Logical Chess: Move by Move”</1> kitabı: usta oyunlarının her hamlesi açıklanıyor.
+<1>„Logical Chess: Move by Move“</1> von Irving Chernev: jeder Zug aus Meisterpartien erklärt.
+<1>«Logical Chess: Move by Move»</1> de Irving Chernev: cada jugada de partidas magistrales explicada.
+Irving Chernev 的<1>《Logical Chess: Move by Move》</1>：逐步讲解大师对局。
+<1>«Logical Chess: Move by Move»</1> Ирвинга Чернева: объяснён каждый ход мастерских партий.
+
+<1>“Silman's Complete Endgame Course”</1> by Jeremy Silman: endgames sorted by rating.
+<1>“Silman's Complete Endgame Course”</1> van Jeremy Silman: eindspelen gesorteerd op rating.
+Jeremy Silman'ın <1>“Silman's Complete Endgame Course”</1> kitabı: reytinge göre sıralı oyun sonları.
+<1>„Silman's Complete Endgame Course“</1> von Jeremy Silman: Endspiele nach Spielstärke sortiert.
+<1>«Silman's Complete Endgame Course»</1> de Jeremy Silman: finales ordenados por Elo.
+Jeremy Silman 的<1>《Silman's Complete Endgame Course》</1>：按等级分编排的残局。
+<1>«Silman's Complete Endgame Course»</1> Джереми Силмана: эндшпили по уровням рейтинга.
+
+Knowing every square instantly makes calculation and reading notation much easier. Strong players can name the colour of any square blindfold.
+Elk veld direct kennen maakt rekenen en notatie lezen veel makkelijker. Sterke spelers noemen blind de kleur van elk veld.
+Her kareyi anında bilmek hesaplamayı ve notasyon okumayı çok kolaylaştırır. Güçlü oyuncular gözü kapalı her karenin rengini söyler.
+Wer jedes Feld sofort kennt, rechnet und liest Notation viel leichter. Starke Spieler nennen blind die Farbe jedes Feldes.
+Conocer al instante cada casilla facilita mucho el cálculo y la lectura de la notación. Los fuertes dicen a ciegas el color de cualquier casilla.
+熟记每个格子，计算和读谱会轻松很多。高手闭着眼也能说出任意格子的颜色。
+Если мгновенно знать каждое поле, считать и читать нотацию гораздо легче. Сильные игроки вслепую называют цвет любого поля.
+
+Find the square
+Zoek het veld
+Kareyi bul
+Finde das Feld
+Encuentra la casilla
+找格子
+Найди поле
+
+Light or dark?
+Licht of donker?
+Açık mı koyu mu?
+Hell oder dunkel?
+¿Clara u oscura?
+浅色还是深色？
+Светлое или тёмное?
+
+best {n}
+beste {n}
+en iyi {n}
+Rekord {n}
+récord {n}
+最佳 {n}
+рекорд {n}
+
+Start 30 seconds
+Start 30 seconden
+30 saniyeyi başlat
+30 Sekunden starten
+Empezar 30 segundos
+开始 30 秒
+Старт на 30 секунд
+
+Play as Black
+Speel als zwart
+Siyahla oyna
+Als Schwarz spielen
+Jugar con negras
+执黑
+Играть чёрными
+
+Show coordinates
+Coördinaten tonen
+Koordinatları göster
+Koordinaten zeigen
+Mostrar coordenadas
+显示坐标
+Показать координаты
+
+I've done the drills
+Ik heb de oefeningen gedaan
+Alıştırmaları yaptım
+Übungen erledigt
+He hecho los ejercicios
+我做完训练了
+Упражнения сделаны
+
+259 real puzzles from games played on Lichess, each with its Lichess rating (from 450 to 3000). Pick a level, or let your own puzzle rating choose. The first move is your opponent's – then find the best reply. Longer puzzles keep going: the opponent answers and you find the next move.
+259 echte puzzels uit partijen op Lichess, elk met zijn Lichess-rating (van 450 tot 3000). Kies een niveau of laat je eigen puzzelrating kiezen. De eerste zet is van je tegenstander – vind dan het beste antwoord. Langere puzzels gaan door: de tegenstander antwoordt en jij zoekt de volgende zet.
+Lichess'te oynanan oyunlardan 259 gerçek bulmaca, her biri Lichess reytingiyle (450'den 3000'e). Bir seviye seç ya da kendi bulmaca reytingin seçsin. İlk hamle rakibindir – sonra en iyi cevabı bul. Uzun bulmacalar sürer: rakip cevap verir, sen sıradaki hamleyi bulursun.
+259 echte Aufgaben aus Lichess-Partien, jede mit ihrer Lichess-Wertung (450 bis 3000). Wähle eine Stufe oder lass deine Aufgabenwertung wählen. Der erste Zug ist vom Gegner – dann finde die beste Antwort. Längere Aufgaben gehen weiter: Der Gegner antwortet und du findest den nächsten Zug.
+259 problemas reales de partidas jugadas en Lichess, cada uno con su Elo de Lichess (de 450 a 3000). Elige un nivel o deja que elija tu propio Elo de problemas. La primera jugada es del rival; después encuentra la mejor respuesta. Los largos continúan: el rival contesta y tú buscas la siguiente.
+259 道来自 Lichess 实战的习题，各带 Lichess 难度分（450 到 3000）。选一个级别，或按你的做题分自动选。第一步是对手走的，然后找出最佳应着。较长的题会继续：对手应对，你找下一步。
+259 настоящих задач из партий на Lichess, у каждой свой рейтинг Lichess (от 450 до 3000). Выбери уровень или доверься своему задачному рейтингу. Первый ход – соперника, найди лучший ответ. Длинные задачи продолжаются: соперник отвечает, ты ищешь следующий ход.
+
+🎯 Match my rating
+🎯 Passend bij mijn rating
+🎯 Reytingime göre
+🎯 Passend zu meiner Wertung
+🎯 Según mi Elo
+🎯 匹配我的等级分
+🎯 По моему рейтингу
+
+Club player · 1200–1600
+Clubspeler · 1200–1600
+Kulüp oyuncusu · 1200–1600
+Vereinsspieler · 1200–1600
+Jugador de club · 1200–1600
+俱乐部水平 · 1200–1600
+Клубный игрок · 1200–1600
+
+♚ Checkmates only (all levels)
+♚ Alleen matpuzzels (alle niveaus)
+♚ Yalnızca matlar (tüm seviyeler)
+♚ Nur Mattaufgaben (alle Stufen)
+♚ Solo mates (todos los niveles)
+♚ 只做将杀题（所有级别）
+♚ Только маты (все уровни)
+
+{n} puzzles at this level
+{n} puzzels op dit niveau
+Bu seviyede {n} bulmaca
+{n} Aufgaben auf dieser Stufe
+{n} problemas en este nivel
+本级别 {n} 题
+Задач этого уровня: {n}
+
+Puzzle rating
+Puzzelrating
+Bulmaca reytingi
+Aufgabenwertung
+Elo del problema
+习题难度分
+Рейтинг задачи
+
+Your rating
+Jouw rating
+Senin reytingin
+Deine Wertung
+Tu Elo
+你的等级分
+Твой рейтинг
+
+White to play – find the best move
+Wit aan zet – vind de beste zet
+Beyaz oynar – en iyi hamleyi bul
+Weiß am Zug – finde den besten Zug
+Juegan blancas: encuentra la mejor jugada
+白先，找出最佳着法
+Ход белых – найди лучший
+
+Show the answer
+Toon het antwoord
+Cevabı göster
+Lösung zeigen
+Ver la respuesta
+显示答案
+Показать ответ
+
+Puzzles: <1>Lichess puzzle database</1> (public domain). Every solution was checked move by move.
+Puzzels: <1>Lichess-puzzeldatabase</1> (publiek domein). Elke oplossing is zet voor zet gecontroleerd.
+Bulmacalar: <1>Lichess bulmaca veritabanı</1> (kamu malı). Her çözüm hamle hamle kontrol edildi.
+Aufgaben: <1>Lichess-Aufgabendatenbank</1> (gemeinfrei). Jede Lösung wurde Zug für Zug geprüft.
+Problemas: <1>base de problemas de Lichess</1> (dominio público). Cada solución se comprobó jugada a jugada.
+习题来源：<1>Lichess 习题库</1>（公有领域）。每个解答都逐步核对过。
+Задачи: <1>база задач Lichess</1> (общественное достояние). Каждое решение проверено ход за ходом.
+
+I've solved the puzzles
+Ik heb de puzzels opgelost
+Bulmacaları çözdüm
+Aufgaben gelöst
+He resuelto los problemas
+我做完习题了
+Задачи решены
+
+Make it stick with spaced repetition in TropCards.
+Onthoud het blijvend met gespreide herhaling in TropCards.
+TropCards'ta aralıklı tekrarla kalıcı hale getir.
+Festige es mit verteilter Wiederholung in TropCards.
+Fíjalo con repetición espaciada en TropCards.
+用 TropCards 的间隔重复牢牢记住。
+Закрепи интервальными повторениями в TropCards.
+
+Add “Chess openings” deck
+Deck ‘Schaakopeningen’ toevoegen
+“Satranç açılışları” destesini ekle
+Stapel „Schacheröffnungen“ hinzufügen
+Añadir el mazo «Aperturas de ajedrez»
+添加“象棋开局”卡组
+Добавить колоду «Шахматные дебюты»
+
+Add “Tactics & endgame ideas” deck
+Deck ‘Tactiek en eindspelideeën’ toevoegen
+“Taktik ve oyun sonu fikirleri” destesini ekle
+Stapel „Taktik- und Endspielideen“ hinzufügen
+Añadir el mazo «Táctica y finales»
+添加“战术与残局要点”卡组
+Добавить колоду «Тактика и идеи эндшпиля»
+
+Italy
+Italië
+İtalya
+Italien
+Italia
+意大利
+Италия
+
+Czechia
+Tsjechië
+Çekya
+Tschechien
+Chequia
+捷克
+Чехия
+
+Hungary
+Hongarije
+Macaristan
+Ungarn
+Hungría
+匈牙利
+Венгрия
+
+Romania
+Roemenië
+Romanya
+Rumänien
+Rumanía
+罗马尼亚
+Румыния
+
+Turkey
+Turkije
+Türkiye
+Türkei
+Turquía
+土耳其
+Турция
+
+Sweden
+Zweden
+İsveç
+Schweden
+Suecia
+瑞典
+Швеция
+
+Denmark
+Denemarken
+Danimarka
+Dänemark
+Dinamarca
+丹麦
+Дания
+
+Norway
+Noorwegen
+Norveç
+Norwegen
+Noruega
+挪威
+Норвегия
+
+Finland
+Finland
+Finlandiya
+Finnland
+Finlandia
+芬兰
+Финляндия
+
+Estonia
+Estland
+Estonya
+Estland
+Estonia
+爱沙尼亚
+Эстония
+
+Latvia
+Letland
+Letonya
+Lettland
+Letonia
+拉脱维亚
+Латвия
+
+Lithuania
+Litouwen
+Litvanya
+Litauen
+Lituania
+立陶宛
+Литва
+
+Thailand
+Thailand
+Tayland
+Thailand
+Tailandia
+泰国
+Таиланд
+
+Netherlands
+Nederland
+Hollanda
+Niederlande
+Países Bajos
+荷兰
+Нидерланды
+
+Belgium
+België
+Belçika
+Belgien
+Bélgica
+比利时
+Бельгия
+
+France
+Frankrijk
+Fransa
+Frankreich
+Francia
+法国
+Франция
+
+Spain
+Spanje
+İspanya
+Spanien
+España
+西班牙
+Испания
+
+United Kingdom
+Verenigd Koninkrijk
+Birleşik Krallık
+Vereinigtes Königreich
+Reino Unido
+英国
+Великобритания
+
+Ireland
+Ierland
+İrlanda
+Irland
+Irlanda
+爱尔兰
+Ирландия
+
+Germany
+Duitsland
+Almanya
+Deutschland
+Alemania
+德国
+Германия
+
+Austria
+Oostenrijk
+Avusturya
+Österreich
+Austria
+奥地利
+Австрия
+
+Switzerland
+Zwitserland
+İsviçre
+Schweiz
+Suiza
+瑞士
+Швейцария
+
+Poland
+Polen
+Polonya
+Polen
+Polonia
+波兰
+Польша
+
+Greece
+Griekenland
+Yunanistan
+Griechenland
+Grecia
+希腊
+Греция
+
+Portugal
+Portugal
+Portekiz
+Portugal
+Portugal
+葡萄牙
+Португалия
+
+Ukraine
+Oekraïne
+Ukrayna
+Ukraine
+Ucrania
+乌克兰
+Украина
+
+Mexico
+Mexico
+Meksika
+Mexiko
+México
+墨西哥
+Мексика
+
+Brazil
+Brazilië
+Brezilya
+Brasilien
+Brasil
+巴西
+Бразилия
+
+Argentina
+Argentinië
+Arjantin
+Argentinien
+Argentina
+阿根廷
+Аргентина
+
+Chile
+Chili
+Şili
+Chile
+Chile
+智利
+Чили
+
+Colombia
+Colombia
+Kolombiya
+Kolumbien
+Colombia
+哥伦比亚
+Колумбия
+
+Peru
+Peru
+Peru
+Peru
+Perú
+秘鲁
+Перу
+
+South Africa
+Zuid-Afrika
+Güney Afrika
+Südafrika
+Sudáfrica
+南非
+Южно-Африканская Республика
+
+Kenya
+Kenia
+Kenya
+Kenia
+Kenia
+肯尼亚
+Кения
+
+Australia
+Australië
+Avustralya
+Australien
+Australia
+澳大利亚
+Австралия
+
+New Zealand
+Nieuw-Zeeland
+Yeni Zelanda
+Neuseeland
+Nueva Zelanda
+新西兰
+Новая Зеландия
+
+Japan
+Japan
+Japonya
+Japan
+Japón
+日本
+Япония
+
+South Korea
+Zuid-Korea
+Güney Kore
+Südkorea
+Corea del Sur
+韩国
+Республика Корея
+
+Taiwan
+Taiwan
+Tayvan
+Taiwan
+Taiwán
+台湾
+Тайвань
+
+Malaysia
+Maleisië
+Malezya
+Malaysia
+Malasia
+马来西亚
+Малайзия
+
+Indonesia
+Indonesië
+Endonezya
+Indonesien
+Indonesia
+印度尼西亚
+Индонезия
+
+Philippines
+Filipijnen
+Filipinler
+Philippinen
+Filipinas
+菲律宾
+Филиппины
+
+India
+India
+Hindistan
+Indien
+India
+印度
+Индия
+
+Israel
+Israël
+İsrail
+Israel
+Israel
+以色列
+Израиль
+
+Luxembourg
+Luxemburg
+Lüksemburg
+Luxemburg
+Luxemburgo
+卢森堡
+Люксембург
+
+Iceland
+IJsland
+İzlanda
+Island
+Islandia
+冰岛
+Исландия
+
+Czech Republic
+Tsjechië
+Çekya
+Tschechien
+Chequia
+捷克
+Чехия
+
+Bulgaria
+Bulgarije
+Bulgaristan
+Bulgarien
+Bulgaria
+保加利亚
+Болгария
+
+Serbia
+Servië
+Sırbistan
+Serbien
+Serbia
+塞尔维亚
+Сербия
+
+Russia
+Rusland
+Rusya
+Russland
+Rusia
+俄罗斯
+Россия
+
+United States
+Verenigde Staten
+Amerika Birleşik Devletleri
+Vereinigte Staaten
+Estados Unidos
+美国
+Соединенные Штаты
+
+Canada
+Canada
+Kanada
+Kanada
+Canadá
+加拿大
+Канада
+
+Guatemala
+Guatemala
+Guatemala
+Guatemala
+Guatemala
+危地马拉
+Гватемала
+
+Ecuador
+Ecuador
+Ekvador
+Ecuador
+Ecuador
+厄瓜多尔
+Эквадор
+
+Bolivia
+Bolivia
+Bolivya
+Bolivien
+Bolivia
+玻利维亚
+Боливия
+
+Uruguay
+Uruguay
+Uruguay
+Uruguay
+Uruguay
+乌拉圭
+Уругвай
+
+Hong Kong
+Hongkong SAR van China
+Çin Hong Kong ÖİB
+Sonderverwaltungsregion Hongkong
+RAE de Hong Kong (China)
+中国香港特别行政区
+Гонконг (САР)
+
+Macau
+Macau SAR van China
+Çin Makao ÖİB
+Sonderverwaltungsregion Macau
+RAE de Macao (China)
+中国澳门特别行政区
+Макао (САР)
+
+Singapore
+Singapore
+Singapur
+Singapur
+Singapur
+新加坡
+Сингапур
+
+Cambodia
+Cambodja
+Kamboçya
+Kambodscha
+Camboya
+柬埔寨
+Камбоджа
+
+Laos
+Laos
+Laos
+Laos
+Laos
+老挝
+Лаос
+
+Vietnam
+Vietnam
+Vietnam
+Vietnam
+Vietnam
+越南
+Вьетнам
+
+Sri Lanka
+Sri Lanka
+Sri Lanka
+Sri Lanka
+Sri Lanka
+斯里兰卡
+Шри-Ланка
+
+Bangladesh
+Bangladesh
+Bangladeş
+Bangladesch
+Bangladés
+孟加拉国
+Бангладеш
+
+Bhutan
+Bhutan
+Butan
+Bhutan
+Bután
+不丹
+Бутан
+
+Mongolia
+Mongolië
+Moğolistan
+Mongolei
+Mongolia
+蒙古
+Монголия
+
+Kyrgyzstan
+Kirgizië
+Kırgızistan
+Kirgisistan
+Kirguistán
+吉尔吉斯斯坦
+Киргизия
+
+Jordan
+Jordanië
+Ürdün
+Jordanien
+Jordania
+约旦
+Иордания
+
+United Arab Emirates
+Verenigde Arabische Emiraten
+Birleşik Arap Emirlikleri
+Vereinigte Arabische Emirate
+Emiratos Árabes Unidos
+阿拉伯联合酋长国
+ОАЭ
+
+Uganda
+Oeganda
+Uganda
+Uganda
+Uganda
+乌干达
+Уганда
+
+Rwanda
+Rwanda
+Ruanda
+Ruanda
+Ruanda
+卢旺达
+Руанда
+
+Botswana
+Botswana
+Botsvana
+Botsuana
+Botsuana
+博茨瓦纳
+Ботсвана
+
+Lesotho
+Lesotho
+Lesotho
+Lesotho
+Lesoto
+莱索托
+Лесото
+
+Eswatini
+Eswatini
+Esvatini
+Eswatini
+Esuatini
+斯威士兰
+Эсватини
+
+Nigeria
+Nigeria
+Nijerya
+Nigeria
+Nigeria
+尼日利亚
+Нигерия
+
+Ghana
+Ghana
+Gana
+Ghana
+Ghana
+加纳
+Гана
+
+Senegal
+Senegal
+Senegal
+Senegal
+Senegal
+塞内加尔
+Сенегал
+
+Tunisia
+Tunesië
+Tunus
+Tunesien
+Túnez
+突尼斯
+Тунис
+
+Madagascar
+Madagaskar
+Madagaskar
+Madagaskar
+Madagascar
+马达加斯加
+Мадагаскар
+
+Black to play – find the best move
+Zwart aan zet – vind de beste zet
+Siyah oynar – en iyi hamleyi bul
+Schwarz am Zug – finde den besten Zug
+Juegan negras: encuentra la mejor jugada
+黑先，找出最佳着法
+Ход чёрных – найди лучший
+
+Watch your opponent's move…
+Kijk naar de zet van je tegenstander…
+Rakibin hamlesini izle…
+Sieh dir den Zug des Gegners an…
+Mira la jugada del rival…
+看对手的着法……
+Смотри ход соперника…
+
+You solved this one before.
+Deze heb je al eens opgelost.
+Bunu daha önce çözdün.
+Diese hast du schon gelöst.
+Ya resolviste este.
+这道题你做过了。
+Эту задачу ты уже решал.
+
+✓ Solved!
+✓ Opgelost!
+✓ Çözüldü!
+✓ Gelöst!
+✓ ¡Resuelto!
+✓ 解出了！
+✓ Решено!
+
+Puzzle over.
+Puzzel voorbij.
+Bulmaca bitti.
+Aufgabe vorbei.
+Problema terminado.
+本题结束。
+Задача окончена.
+
+Theme: {x}
+Thema: {x}
+Tema: {x}
+Motiv: {x}
+Tema: {x}
+主题：{x}
+Тема: {x}
+
+open on Lichess
+openen op Lichess
+Lichess'te aç
+auf Lichess öffnen
+abrir en Lichess
+在 Lichess 打开
+открыть на Lichess
+
+✓ Good move!
+✓ Goede zet!
+✓ İyi hamle!
+✓ Guter Zug!
+✓ ¡Buena jugada!
+✓ 好棋！
+✓ Хороший ход!
+
+Keep going…
+Ga door…
+Devam et…
+Weiter so…
+Sigue…
+继续……
+Продолжай…
+
+Not the best move.
+Niet de beste zet.
+En iyi hamle değil.
+Nicht der beste Zug.
+No es la mejor jugada.
+不是最佳着法。
+Не лучший ход.
+
+Try again – look at checks, captures and threats first.
+Probeer opnieuw – kijk eerst naar schaakjes, slagzetten en dreigingen.
+Tekrar dene – önce şahlara, taş almalara ve tehditlere bak.
+Versuch es noch einmal – prüfe zuerst Schachs, Schlagzüge und Drohungen.
+Inténtalo otra vez: mira primero jaques, capturas y amenazas.
+再试一次，先看将军、吃子和威胁。
+Попробуй ещё: сначала смотри шахи, взятия и угрозы.
+
+Hint: move the piece on {x}
+Hint: zet het stuk op {x}
+İpucu: {x} karesindeki taşı oyna
+Tipp: Zieh die Figur auf {x}
+Pista: mueve la pieza de {x}
+提示：走 {x} 上的棋子
+Подсказка: ходи фигурой с {x}
+
+idea: {x}
+idee: {x}
+fikir: {x}
+Idee: {x}
+idea: {x}
+思路：{x}
+идея: {x}
+
+That was the move. Your turn again after the reply…
+Dat was de zet. Na het antwoord ben jij weer…
+Hamle buydu. Cevaptan sonra sıra yine sende…
+Das war der Zug. Nach der Antwort bist du wieder dran…
+Esa era la jugada. Tras la respuesta te toca otra vez…
+正着就是这步。对手应对后又轮到你……
+Это был нужный ход. После ответа снова твоя очередь…
+
+checkmate
+schaakmat
+mat
+Schachmatt
+jaque mate
+将杀
+мат
+
+mate in 1
+mat in 1
+1 hamlede mat
+Matt in 1
+mate en 1
+一步杀
+мат в 1
+
+mate in 2
+mat in 2
+2 hamlede mat
+Matt in 2
+mate en 2
+两步杀
+мат в 2
+
+mate in 3
+mat in 3
+3 hamlede mat
+Matt in 3
+mate en 3
+三步杀
+мат в 3
+
+mate in 4
+mat in 4
+4 hamlede mat
+Matt in 4
+mate en 4
+四步杀
+мат в 4
+
+fork
+vork
+çatal
+Gabel
+doble
+捉双
+вилка
+
+pin
+penning
+açmaz
+Fesselung
+clavada
+牵制
+связка
+
+skewer
+spies
+şiş
+Spieß
+enfilada
+串击
+сквозной удар
+
+discovered attack
+aftrekaanval
+açarak saldırı
+Abzugsangriff
+ataque a la descubierta
+闪击
+вскрытое нападение
+
+discovered check
+aftrekschaak
+açarak şah
+Abzugsschach
+jaque a la descubierta
+闪将
+вскрытый шах
+
+double check
+dubbelschaak
+çifte şah
+Doppelschach
+jaque doble
+双将
+двойной шах
+
+back-rank mate
+mat op de onderste rij
+son yatay matı
+Grundreihenmatt
+mate del pasillo
+底线杀
+мат по последней горизонтали
+
+sacrifice
+offer
+feda
+Opfer
+sacrificio
+弃子
+жертва
+
+deflection
+afleiding
+saptırma
+Ablenkung
+desviación
+引离
+отвлечение
+
+attraction
+lokzet
+çekme
+Hinlenkung
+atracción
+引入
+завлечение
+
+hanging piece
+los stuk
+havada kalan taş
+hängende Figur
+pieza colgada
+挂子
+висящая фигура
+
+trapped piece
+opgesloten stuk
+kapana kısılan taş
+gefangene Figur
+pieza atrapada
+困子
+пойманная фигура
+
+promotion
+promotie
+terfi
+Umwandlung
+coronación
+升变
+превращение
+
+advanced pawn
+ver opgerukte pion
+ilerlemiş piyon
+weit vorgerückter Bauer
+peón avanzado
+深入兵
+далеко продвинутая пешка
+
+kingside attack
+aanval op de koningsvleugel
+şah kanadı saldırısı
+Königsflügelangriff
+ataque en el flanco de rey
+王翼进攻
+атака на королевском фланге
+
+queenside attack
+aanval op de damevleugel
+vezir kanadı saldırısı
+Damenflügelangriff
+ataque en el flanco de dama
+后翼进攻
+атака на ферзевом фланге
+
+exposed king
+blootgestelde koning
+açıkta kalan şah
+entblößter König
+rey expuesto
+王暴露
+открытый король
+
+clearance
+ruimen
+boşaltma
+Räumung
+despeje
+腾挪
+освобождение поля
+
+interference
+interferentie
+araya sokma
+Unterbrechung
+interferencia
+拦截
+перекрытие
+
+in-between move
+tussenzet
+ara hamle
+Zwischenzug
+jugada intermedia
+过渡着
+промежуточный ход
+
+quiet move
+stille zet
+sessiz hamle
+stiller Zug
+jugada tranquila
+安静着法
+тихий ход
+
+defensive move
+verdedigende zet
+savunma hamlesi
+Verteidigungszug
+jugada defensiva
+防守着法
+защитный ход
+
+zugzwang
+zetdwang
+zugzwang
+Zugzwang
+zugzwang
+无等着（楚茨文克）
+цугцванг
+
+remove the defender
+verdediger uitschakelen
+savunanı ortadan kaldırma
+Verteidiger beseitigen
+eliminar al defensor
+消除保护子
+уничтожение защитника
+
+f2/f7 attack
+aanval op f2/f7
+f2/f7 saldırısı
+Angriff auf f2/f7
+ataque a f2/f7
+攻击 f2/f7
+атака на f2/f7
+
+en passant
+en passant
+geçerken alma
+en passant
+al paso
+吃过路兵
+взятие на проходе
+
+Anastasia's mate
+mat van Anastasia
+Anastasia matı
+Matt der Anastasia
+mate de Anastasia
+阿纳斯塔西娅杀法
+мат Анастасии
+
+Arabian mate
+Arabisch mat
+Arap matı
+Arabisches Matt
+mate árabe
+阿拉伯杀法
+арабский мат
+
+Boden's mate
+mat van Boden
+Boden matı
+Bodens Matt
+mate de Boden
+博登杀法
+мат Бодена
+
+Opera mate
+operamat
+Opera matı
+Opernmatt
+mate de la ópera
+歌剧院杀法
+оперный мат
+
+smothered mate
+stikmat
+boğmaca matı
+ersticktes Matt
+mate de la coz
+闷杀
+спёртый мат
+
+corner mate
+hoekmat
+köşe matı
+Eckenmatt
+mate en la esquina
+角落杀
+мат в углу
+
+Vuković mate
+mat van Vuković
+Vuković matı
+Vuković-Matt
+mate de Vuković
+武科维奇杀法
+мат Вуковича
+
+swallowtail mate
+zwaluwstaartmat
+kırlangıç kuyruğu matı
+Schwalbenschwanzmatt
+mate de la cola de golondrina
+燕尾杀
+мат «ласточкин хвост»
+
+blind swine mate
+mat van de blinde zwijnen
+kör domuzlar matı
+Matt der blinden Schweine
+mate de los cerdos ciegos
+盲猪杀法
+мат «слепые свиньи»
+
+pawn endgame
+pionneneindspel
+piyon oyun sonu
+Bauernendspiel
+final de peones
+兵残局
+пешечный эндшпиль
+
+rook endgame
+toreneindspel
+kale oyun sonu
+Turmendspiel
+final de torres
+车残局
+ладейный эндшпиль
+
+bishop endgame
+lopereindspel
+fil oyun sonu
+Läuferendspiel
+final de alfiles
+象残局
+слоновый эндшпиль
+
+knight endgame
+paardeindspel
+at oyun sonu
+Springerendspiel
+final de caballos
+马残局
+коневой эндшпиль
+
+queen & rook endgame
+dame-toreneindspel
+vezir ve kale oyun sonu
+Damen-Turm-Endspiel
+final de dama y torre
+后车残局
+ферзево-ладейный эндшпиль
+
+Click {x} on the board.
+Klik op {x} op het bord.
+Tahtada {x} karesine tıkla.
+Klick auf {x} auf dem Brett.
+Haz clic en {x} en el tablero.
+在棋盘上点击 {x}。
+Нажми {x} на доске.
+
+{n} right, {n1} wrong
+{n} goed, {n1} fout
+{n} doğru, {n1} yanlış
+{n} richtig, {n1} falsch
+{n} bien, {n1} mal
+对 {n}，错 {n1}
+Верно: {n}, ошибок: {n1}
+
+🏆 new best!
+🏆 nieuw record!
+🏆 yeni rekor!
+🏆 neuer Rekord!
+🏆 ¡nuevo récord!
+🏆 新纪录！
+🏆 новый рекорд!
+
+Strong players get 25+.
+Sterke spelers halen 25+.
+Güçlü oyuncular 25+ yapar.
+Starke Spieler schaffen 25+.
+Los fuertes consiguen más de 25.
+高手能拿 25 分以上。
+Сильные игроки набирают 25+.
+
+Tip: a1 is dark; if file number + rank is even, the square is dark.
+Tip: a1 is donker; is lijnnummer + rij even, dan is het veld donker.
+İpucu: a1 koyudur; dikey numarası + yatay çiftse kare koyudur.
+Tipp: a1 ist dunkel; ist Liniennummer + Reihe gerade, ist das Feld dunkel.
+Truco: a1 es oscura; si número de columna + fila es par, la casilla es oscura.
+窍门：a1 是深色；列号加行号为偶数的格子是深色。
+Подсказка: a1 тёмное; если номер вертикали + горизонталь чётны, поле тёмное.
+
+score {n}
+score {n}
+skor {n}
+Punkte {n}
+puntos {n}
+得分 {n}
+счёт {n}
+
+Square drill
+Veldoefening
+Kare alıştırması
+Feldübung
+Ejercicio de casillas
+找格子训练
+Тренировка полей
+
+Colour drill
+Kleuroefening
+Renk alıştırması
+Farbübung
+Ejercicio de colores
+格子颜色训练
+Тренировка цветов
+
+That deck is already in TropCards
+Dat deck staat al in TropCards
+Bu deste zaten TropCards'ta
+Dieser Stapel ist schon in TropCards
+Ese mazo ya está en TropCards
+这个卡组已在 TropCards 中
+Эта колода уже есть в TropCards
+
+Added {n} cards to TropCards
+{n} kaarten toegevoegd aan TropCards
+TropCards'a {n} kart eklendi
+{n} Karten zu TropCards hinzugefügt
+{n} tarjetas añadidas a TropCards
+已向 TropCards 添加 {n} 张卡
+Добавлено карточек в TropCards: {n}
+
+Stop blundering,
+Stop met blunderen,
+Gaf yapmayı bırak,
+Schluss mit Patzern,
+Deja de regalar,
+告别漏着，
+Хватит зевать,
+
+start winning.
+begin te winnen.
+kazanmaya başla.
+fang an zu gewinnen.
+empieza a ganar.
+开始赢棋。
+начни побеждать.
+
+A complete chess improvement course: a check you do every move, opening principles and a simple repertoire, the tactics and mates that decide most games, the endgames every player must know, and a study plan for your level. With board diagrams, drills and flashcards.
+Een complete schaakcursus om beter te worden: een check bij elke zet, openingsprincipes en een eenvoudig repertoire, de tactieken en matten die de meeste partijen beslissen, de eindspelen die elke speler moet kennen en een studieplan voor jouw niveau. Met diagrammen, oefeningen en flashcards.
+Eksiksiz bir satranç gelişim kursu: her hamlede yapılan bir kontrol, açılış ilkeleri ve basit bir repertuvar, çoğu oyunu belirleyen taktikler ve matlar, her oyuncunun bilmesi gereken oyun sonları ve seviyene göre bir çalışma planı. Diyagramlar, alıştırmalar ve bilgi kartlarıyla.
+Ein kompletter Schachkurs zum Besserwerden: ein Check bei jedem Zug, Eröffnungsprinzipien und ein einfaches Repertoire, die Taktiken und Matts, die die meisten Partien entscheiden, die Endspiele, die jeder kennen muss, und ein Trainingsplan für dein Niveau. Mit Diagrammen, Übungen und Lernkarten.
+Un curso completo para mejorar en ajedrez: una revisión en cada jugada, principios de apertura y un repertorio sencillo, las tácticas y mates que deciden la mayoría de partidas, los finales que todo jugador debe saber y un plan de estudio para tu nivel. Con diagramas, ejercicios y tarjetas.
+完整的象棋提高课程：每步必做的检查、开局原则和简单开局库、决定大多数对局的战术与将杀、每位棋手必会的残局，以及适合你水平的学习计划。配有棋图、训练和记忆卡。
+Полный курс для роста в шахматах: проверка на каждом ходу, принципы дебюта и простой репертуар, тактика и маты, решающие большинство партий, обязательные эндшпили и план занятий под твой уровень. С диаграммами, упражнениями и карточками.
+
+Restart
+Opnieuw
+Yeniden başlat
+Neu starten
+Reiniciar
+重新开始
+Начать заново
+
+Chess guide · TropMeta
+Schaakgids · TropMeta
+Satranç rehberi · TropMeta
+Schach-Guide · TropMeta
+Guía de ajedrez · TropMeta
+国际象棋指南 · TropMeta
+Гид по шахматам · TropMeta
