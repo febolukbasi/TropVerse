@@ -72,10 +72,10 @@ export async function scripts(view, params) {
   const selected = state.groups[sc.id];
 
   view.innerHTML = `<div class="page-head"><h1>${t('scriptsTitle')}</h1><p class="muted">${t('scriptsSub')}</p></div>
-    <div class="chips script-chips">${order.map((k) => `<button class="chip ${k === sc.id ? 'active' : ''}" data-script="${k}">${recommended.includes(k) ? '★ ' : ''}<span lang="${SCRIPTS[k].lang}">${esc(SCRIPTS[k].native)}</span> · ${esc(SCRIPTS[k].name)}</button>`).join('')}</div>
+    <div class="chips script-chips">${order.map((k) => `<button class="chip ${k === sc.id ? 'active' : ''}" data-script="${k}">${recommended.includes(k) ? '★ ' : ''}<span translate="no" lang="${SCRIPTS[k].lang}">${esc(SCRIPTS[k].native)}</span> · ${esc(SCRIPTS[k].name)}</button>`).join('')}</div>
     <section class="card script-hero">
       <div class="result-ring">${ring(prog.learned / prog.total, 84, 8)}<span class="small-ring-txt">${prog.learned}/${prog.total}</span></div>
-      <div><h2><span lang="${sc.lang}">${esc(sc.native)}</span> · ${esc(sc.name)}</h2><p class="muted small">${esc(sc.desc)}</p>
+      <div><h2><span translate="no" lang="${sc.lang}">${esc(sc.native)}</span> · ${esc(sc.name)}</h2><p class="muted small">${esc(sc.desc)}</p>
         <p class="muted small">${t('usedFor')}: ${Object.entries(SCRIPT_FOR_LANG).filter(([, v]) => v.includes(sc.id)).map(([l]) => esc(langName(l))).join(', ')}</p></div>
     </section>
     <div class="filters">
@@ -121,7 +121,7 @@ async function renderChart(body, sc) {
   body.innerHTML = sc.groups.filter((g) => sel.includes(g.id)).map((g) => `<div class="section-head"><h3 data-gh="${g.id}">${esc(names[sc.groups.indexOf(g) + 1] || g.name)}</h3></div>
     <div class="char-grid ${sc.meaning ? 'wide' : ''}">${g.items.map((it) => {
       const lv = levelOf(sc.id, it.c);
-      return `<button class="char-cell lv${lv}" data-c="${esc(it.c)}"><span class="cc-char" lang="${sc.lang}" ${sc.rtl ? 'dir="rtl"' : ''}>${esc(it.c)}</span>
+      return `<button class="char-cell lv${lv}" data-c="${esc(it.c)}"><span class="cc-char" translate="no" lang="${sc.lang}" ${sc.rtl ? 'dir="rtl"' : ''}>${esc(it.c)}</span>
         <span class="cc-r">${esc(sc.pinyin ? it.pinyin : sc.id === 'kanji' ? (mean[it.c] || it.n) : it.r)}</span>${sc.meaning && sc.pinyin ? `<span class="cc-m">${esc(mean[it.c] || it.n)}</span>` : ''}
         <span class="cc-bar"><i style="width:${lv * 20}%"></i></span></button>`;
     }).join('')}</div>`).join('') + `<p class="muted small center">${t('chartTip')}</p>`;
@@ -137,12 +137,12 @@ function charDetail(sc, it, mean) {
   const m = openModal({
     title: it.c,
     content: `<div class="char-detail">
-      <div class="cd-big" lang="${sc.lang}">${esc(it.c)}</div>
+      <div class="cd-big" translate="no" lang="${sc.lang}">${esc(it.c)}</div>
       <div class="cd-info">
         <div class="cd-r">${esc(sc.pinyin ? it.pinyin : it.r)}</div>
         ${it.n && it.n !== it.r ? `<div class="muted">${esc(mean[it.c] || it.n)}</div>` : ''}
         ${it.on ? `<div class="small"><strong>On:</strong> ${esc(it.on)}${it.kun ? ` · <strong>Kun:</strong> ${esc(it.kun)}` : ''}</div>` : ''}
-        ${it.ex ? `<div class="small"><strong>${t('example')}:</strong> <span lang="${sc.lang}">${esc(it.ex)}</span></div>` : ''}
+        ${it.ex ? `<div class="small"><strong>${t('example')}:</strong> <span translate="no" lang="${sc.lang}">${esc(it.ex)}</span></div>` : ''}
         ${it.alt && it.alt.length ? `<div class="muted small">${t('alsoWritten')}: ${esc(it.alt.join(', '))}</div>` : ''}
         <button class="btn btn-soft btn-sm" data-say>${icon('volume', 15)} ${t('listen')}</button>
       </div></div>
@@ -207,13 +207,13 @@ function runPractice(body, sc, items, mode, mean) {
     const { right, opts } = options(it);
     const prompt = mode === 'reverse' ? `<div class="pr-roman">${esc(answerOf(sc, it, sc.meaning ? 'meaning' : 'read', mean))}</div>`
       : mode === 'listen' ? `<button class="btn btn-soft btn-lg" data-say>${icon('headphones', 20)} ${t('playAudio')}</button>`
-        : `<div class="pr-char" lang="${sc.lang}">${esc(it.c)}</div>`;
+        : `<div class="pr-char" translate="no" lang="${sc.lang}">${esc(it.c)}</div>`;
     body.innerHTML = `<div class="card practice">
       <div class="quiz-top"><div class="bar"><div style="width:${(i / qs.length) * 100}%"></div></div><span class="muted small">${i + 1} / ${qs.length}</span></div>
       <div class="pr-prompt">${prompt}</div>
       ${mode === 'type'
     ? `<form class="pr-type" autocomplete="off"><input class="input" id="prInput" placeholder="${t('typeReading')}" autocapitalize="off" spellcheck="false"><button class="btn btn-primary">${t('check')}</button></form>`
-    : `<div class="options ${mode === 'listen' || mode === 'reverse' ? 'char-options' : ''}">${opts.map((o, k) => `<button class="option" data-o="${esc(o)}"><span class="opt-key">${k + 1}</span><span ${mode === 'listen' || mode === 'reverse' ? `lang="${sc.lang}" class="opt-char"` : ''}>${esc(o)}</span></button>`).join('')}</div>`}
+    : `<div translate="no" class="options ${mode === 'listen' || mode === 'reverse' ? 'char-options' : ''}">${opts.map((o, k) => `<button class="option" data-o="${esc(o)}"><span class="opt-key">${k + 1}</span><span ${mode === 'listen' || mode === 'reverse' ? `translate="no" lang="${sc.lang}" class="opt-char"` : ''}>${esc(o)}</span></button>`).join('')}</div>`}
       <div class="q-feedback" hidden></div>
       <div class="q-next" hidden><button class="btn btn-primary" data-next>${t('next')} ${icon('chevronRight', 16)}</button></div></div>`;
     const sayIt = () => speak(it.say || it.c, sc.lang, { rate: 0.8 });
@@ -243,7 +243,7 @@ function runPractice(body, sc, items, mode, mean) {
     const fb = $('.q-feedback', body);
     fb.className = 'q-feedback ' + (ok ? 'ok' : 'bad');
     fb.innerHTML = `<strong>${ok ? '✓ ' + t('correct') : '✗ ' + t('notQuite')}</strong>
-      <div><span lang="${sc.lang}" class="fb-char">${esc(it.c)}</span> = ${esc(sc.pinyin ? `${it.pinyin} · ${mean[it.c] || it.n}` : it.r)}${it.n && it.n !== it.r && !sc.pinyin ? ` · ${esc(mean[it.c] || it.n)}` : ''}</div>
+      <div><span translate="no" lang="${sc.lang}" class="fb-char">${esc(it.c)}</span> = ${esc(sc.pinyin ? `${it.pinyin} · ${mean[it.c] || it.n}` : it.r)}${it.n && it.n !== it.r && !sc.pinyin ? ` · ${esc(mean[it.c] || it.n)}` : ''}</div>
       ${!ok && mode === 'type' ? `<div class="override-row"><span class="muted small">${t('thinkCorrect')}</span><button class="btn btn-ghost btn-sm" data-override>${icon('check', 14)} ${t('myAnswerCorrect')}</button></div>` : ''}`;
     fb.hidden = false;
     $('.q-next', body).hidden = false;
@@ -293,7 +293,7 @@ function writePad(host, sc, list, start, single) {
     const it = list[idx];
     host.innerHTML = `<div class="write-pad">
       <div class="wp-top">${single ? '' : `<button class="icon-btn" data-prev ${idx === 0 ? 'disabled' : ''}>${icon('chevronLeft')}</button>`}
-        <div class="wp-label"><span lang="${sc.lang}" class="wp-char">${esc(it.c)}</span> <span class="muted">${esc(sc.pinyin ? it.pinyin : it.r)}</span></div>
+        <div class="wp-label"><span translate="no" lang="${sc.lang}" class="wp-char">${esc(it.c)}</span> <span class="muted">${esc(sc.pinyin ? it.pinyin : it.r)}</span></div>
         ${single ? '' : `<button class="icon-btn" data-next ${idx >= list.length - 1 ? 'disabled' : ''}>${icon('chevronRight')}</button>`}</div>
       <canvas width="560" height="560" aria-label="${t('writeHere')}"></canvas>
       <div class="btn-row center wrap"><button class="btn btn-ghost btn-sm" data-clear>${t('clear')}</button><button class="btn btn-ghost btn-sm" data-guide>${guide ? t('hideGuide') : t('showGuide')}</button><button class="btn btn-ghost btn-sm" data-say>${icon('volume', 14)}</button>${single ? '' : `<button class="btn btn-soft btn-sm" data-done>${t('wroteIt')} ✓</button>`}</div></div>`;

@@ -194,8 +194,8 @@ export function runSpeaking(root, ctx) {
       <div class="dict-top"><span class="muted small">${t('lineXofY', { x: i + 1, y: ctx.lines.length })}</span>
         <div class="btn-row"><button class="icon-btn" data-prev ${i === 0 ? 'disabled' : ''}>${icon('chevronLeft')}</button><button class="icon-btn" data-next ${i >= ctx.lines.length - 1 ? 'disabled' : ''}>${icon('chevronRight')}</button></div></div>
       <div class="speak-card">
-        <p class="speak-line" lang="${ctx.lang}" dir="auto">${esc(L.text)}</p>
-        ${ctx.tr[i] ? `<p class="muted small" lang="${ctx.native}" dir="auto">${esc(ctx.tr[i])}</p>` : ''}
+        <p class="speak-line" translate="no" lang="${ctx.lang}" dir="auto">${esc(L.text)}</p>
+        ${ctx.tr[i] ? `<p class="muted small" translate="no" lang="${ctx.native}" dir="auto">${esc(ctx.tr[i])}</p>` : ''}
         <div class="btn-row center"><button class="btn btn-soft btn-sm" data-listen>${icon('headphones', 16)} ${t('listen')}</button><button class="btn btn-ghost btn-sm" data-slow>${t('slower')}</button></div>
       </div>
       ${micHTML(t('tapAndSay'))}
@@ -226,8 +226,8 @@ export function runSpeaking(root, ctx) {
       const pct = Math.round(c.acc * 100);
       award(c.acc);
       html = `<div class="dict-score ${pct >= 85 ? 'ok' : pct >= 60 ? 'mid' : 'bad'}">${pct}% ${pct >= 85 ? '🎉' : ''}</div>
-        <div class="dict-answer" lang="${ctx.lang}">${c.a.map((u, k) => `<span class="dw ${c.status[k]}">${esc(u.surface)}</span>`).join(sep)}</div>
-        <div class="muted small">${t('youSaid')}: <span lang="${ctx.lang}">“${esc(res.text)}”</span></div>
+        <div class="dict-answer" translate="no" lang="${ctx.lang}">${c.a.map((u, k) => `<span class="dw ${c.status[k]}">${esc(u.surface)}</span>`).join(sep)}</div>
+        <div class="muted small">${t('youSaid')}: <span translate="no" lang="${ctx.lang}">“${esc(res.text)}”</span></div>
         ${pct < 100 ? `<div class="override-row"><span class="muted small">${t('recognitionWrong')}</span><button class="btn btn-ghost btn-sm" data-override>${icon('check', 14)} ${t('iSaidItRight')}</button></div>` : ''}`;
     } else {
       html = `<p class="muted">${res.engine === 'self' && res.error ? t('sttFailedSelf') : t('selfCheck')}</p>
@@ -268,7 +268,7 @@ export function runSpeaking(root, ctx) {
       <div class="chat-log" aria-live="polite"></div>
       <div class="chat-input">
         <button class="mic-btn small" data-rec aria-label="${t('record')}">${micIcon()}</button>
-        <input class="input" type="text" lang="${ctx.lang}" dir="auto" placeholder="${t('chatPlaceholder')}" autocomplete="off">
+        <input class="input" type="text" translate="no" lang="${ctx.lang}" dir="auto" placeholder="${t('chatPlaceholder')}" autocomplete="off">
         <button class="btn btn-primary" data-send>${t('send')}</button>
       </div>
       <div class="mic-meter thin"><div></div></div>
@@ -303,9 +303,9 @@ export function runSpeaking(root, ctx) {
     const el = document.createElement('div');
     el.className = 'msg ' + (m.role === 'user' ? 'me' : 'ai');
     el.innerHTML = m.role === 'user'
-      ? `<div class="bubble" lang="${ctx.lang}" dir="auto">${esc(m.text)}</div>${m.correction ? `<div class="msg-fix"><span class="muted small">${t('betterSay')}:</span> <span lang="${ctx.lang}">${esc(m.correction)}</span></div>` : ''}`
-      : `<div class="bubble" lang="${ctx.lang}" dir="auto">${esc(m.text)} <button class="icon-btn tiny" data-say>${icon('volume', 14)}</button></div>
-         ${m.native ? `<details class="msg-tr"><summary class="muted small">${t('showTranslation')}</summary><span lang="${ctx.native}">${esc(m.native)}</span></details>` : ''}
+      ? `<div class="bubble" translate="no" lang="${ctx.lang}" dir="auto">${esc(m.text)}</div>${m.correction ? `<div class="msg-fix"><span class="muted small">${t('betterSay')}:</span> <span translate="no" lang="${ctx.lang}">${esc(m.correction)}</span></div>` : ''}`
+      : `<div class="bubble" translate="no" lang="${ctx.lang}" dir="auto">${esc(m.text)} <button class="icon-btn tiny" data-say>${icon('volume', 14)}</button></div>
+         ${m.native ? `<details class="msg-tr"><summary class="muted small">${t('showTranslation')}</summary><span translate="no" lang="${ctx.native}">${esc(m.native)}</span></details>` : ''}
          ${m.tip ? `<div class="msg-tip small">💡 ${esc(m.tip)}</div>` : ''}`;
     const say = el.querySelector('[data-say]'); if (say) say.onclick = () => speak(m.text, ctx.lang, { rate: store.data.prefs.ttsRate });
     log.appendChild(el);
@@ -330,7 +330,7 @@ export function runSpeaking(root, ctx) {
       if (lastUser && r.correction && r.correction.trim() && r.correction.trim() !== lastUser.text.trim()) {
         lastUser.correction = r.correction;
         const els = $$('.msg.me', body); const el = els[els.length - 1];
-        if (el && !el.querySelector('.msg-fix')) el.insertAdjacentHTML('beforeend', `<div class="msg-fix"><span class="muted small">${t('betterSay')}:</span> <span lang="${ctx.lang}">${esc(r.correction)}</span></div>`);
+        if (el && !el.querySelector('.msg-fix')) el.insertAdjacentHTML('beforeend', `<div class="msg-fix"><span class="muted small">${t('betterSay')}:</span> <span translate="no" lang="${ctx.lang}">${esc(r.correction)}</span></div>`);
       }
       const m = { role: 'ai', text: r.reply, native: r.reply_native, tip: r.tip };
       chat.history.push(m);

@@ -176,14 +176,14 @@ function renderLayout() {
     <div class="study-grid">
       <div class="study-left">
         <div class="player-wrap ${hasVideo ? '' : 'tts-wrap'}" id="playerWrap">${hasVideo ? '<div id="ytPlayer"></div>' : ttsPanel()}</div>
-        <div class="live-cap mode-${S.display}" id="liveCap" aria-live="polite"><p class="lc-orig" lang="${S.lang}" dir="auto"></p><p class="lc-tr" lang="${S.native}" dir="auto"></p></div>
+        <div class="live-cap mode-${S.display}" id="liveCap" aria-live="polite"><p class="lc-orig" translate="no" lang="${S.lang}" dir="auto"></p><p class="lc-tr" translate="no" lang="${S.native}" dir="auto"></p></div>
         <div class="controls" id="controls"></div>
         <div class="seg" id="displaySeg" role="group"></div>
         <p class="muted small kbd-tip" id="kbdTip"></p>
       </div>
       <div class="study-right card">
         <div class="tabs" role="tablist" id="tabs"></div>
-        <div class="tab-panel transcript mode-${S.display}" data-panel="transcript" id="transcript" lang="${S.lang}" ${isRTL(S.lang) ? 'dir="rtl"' : ''}></div>
+        <div class="tab-panel transcript mode-${S.display}" data-panel="transcript" id="transcript" translate="no" lang="${S.lang}" ${isRTL(S.lang) ? 'dir="rtl"' : ''}></div>
         <div class="tab-panel" data-panel="quiz" id="quizPanel" hidden></div>
         <div class="tab-panel" data-panel="speaking" id="speakPanel" hidden></div>
         <div class="tab-panel" data-panel="dictation" id="dictPanel" hidden></div>
@@ -235,7 +235,7 @@ function lineHTML(l, i) {
   const toks = tokenize(l.text, S.lang).map((tk) => (tk.word ? `<span class="w" data-w="${esc(tk.text)}">${esc(tk.text)}</span>` : esc(tk.text))).join('');
   return `<div class="line ${S.visited.has(i) ? 'seen' : ''}" data-i="${i}">
     ${S.timed ? `<button class="line-time" tabindex="-1">${fmtTime(l.start)}</button>` : `<span class="line-num">${i + 1}</span>`}
-    <div class="line-body"><p class="line-orig" dir="auto" translate="no">${toks}</p>${l.reading ? `<p class="line-reading muted small" translate="no">${esc(l.reading)}</p>` : ''}<p class="line-tr" lang="${S.native}" dir="auto" translate="no">${S.tr[i] != null ? esc(S.tr[i]) : '<span class="tr-pending"></span>'}</p></div>
+    <div class="line-body"><p class="line-orig" dir="auto" translate="no">${toks}</p>${l.reading ? `<p class="line-reading muted small" translate="no">${esc(l.reading)}</p>` : ''}<p class="line-tr" translate="no" lang="${S.native}" dir="auto" translate="no">${S.tr[i] != null ? esc(S.tr[i]) : '<span class="tr-pending"></span>'}</p></div>
     <div class="line-actions"><button class="icon-btn line-speak" data-act="speak" aria-label="${t('listen')}" title="${t('listen')}" tabindex="-1">${icon('volume', 16)}</button>
     ${S.lang !== S.native ? `<button class="icon-btn line-speak" data-act="edit" aria-label="${t('fixTranslation')}" title="${t('fixTranslation')}" tabindex="-1">${icon('pencil', 15)}</button>` : ''}</div></div>`;
 }
@@ -578,8 +578,8 @@ function editTranslation(i) {
   const me = S;
   const m = openModal({
     title: t('fixTranslation'),
-    content: `<p class="small" lang="${me.lang}" dir="auto"><strong>${esc(me.lines[i].text)}</strong></p>
-      <textarea class="input" rows="3" lang="${me.native}" dir="auto">${esc(me.tr[i] || '')}</textarea>
+    content: `<p class="small" translate="no" lang="${me.lang}" dir="auto"><strong>${esc(me.lines[i].text)}</strong></p>
+      <textarea class="input" rows="3" translate="no" lang="${me.native}" dir="auto">${esc(me.tr[i] || '')}</textarea>
       <p class="muted small">${t('fixTranslationSub')}</p>
       <div class="modal-actions"><button class="btn btn-ghost" data-close>${t('cancel')}</button><button class="btn btn-primary" data-save>${t('save')}</button></div>`,
   });
@@ -690,9 +690,9 @@ async function openWordPop(el, surface, lineIndex) {
   pop = document.createElement('div');
   pop.className = 'word-pop';
   pop.setAttribute('role', 'dialog');
-  pop.innerHTML = `<div class="wp-head"><span class="wp-word" lang="${S.lang}">${esc(surface)}</span>
+  pop.innerHTML = `<div class="wp-head"><span class="wp-word" translate="no" lang="${S.lang}">${esc(surface)}</span>
       <button class="icon-btn" data-speak aria-label="${t('listen')}">${icon('volume', 18)}</button></div>
-    <div class="wp-tr" lang="${S.native}">${S.lang === S.native ? '' : `<span class="muted">${t('translating')}</span>`}</div>
+    <div class="wp-tr" translate="no" lang="${S.native}">${S.lang === S.native ? '' : `<span class="muted">${t('translating')}</span>`}</div>
     <div class="wp-actions">
       <button class="btn btn-primary btn-sm" data-save ${saved ? 'disabled' : ''}>${saved ? icon('check', 16) + ' ' + t('saved') : icon('plus', 16) + ' ' + t('saveWord')}</button>
       <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/${encodeURIComponent(word)}">${t('dictionary')} ${icon('external', 14)}</a>
@@ -838,11 +838,11 @@ async function renderWords() {
     <div class="kw-list">${me.keywords.map((k, i) => {
       const saved = !!store.findWord(me.lang, k.word);
       return `<div class="kw"><button class="icon-btn" data-sp="${i}" aria-label="${t('listen')}">${icon('volume', 16)}</button>
-        <div class="kw-text"><span class="kw-word" lang="${me.lang}">${esc(k.surface || k.word)}</span><span class="kw-tr" lang="${me.native}">${esc(k.tr)}</span></div>
+        <div class="kw-text"><span class="kw-word" translate="no" lang="${me.lang}">${esc(k.surface || k.word)}</span><span class="kw-tr" translate="no" lang="${me.native}">${esc(k.tr)}</span></div>
         <button class="btn btn-sm ${saved ? 'btn-ghost' : 'btn-soft'}" data-add="${i}" ${saved ? 'disabled' : ''}>${saved ? icon('check', 14) : icon('plus', 14)}</button></div>`;
     }).join('')}</div>
     <div class="section-head"><h3>${t('savedFromVideo')} (${savedHere.length})</h3>${savedHere.length ? `<a class="link" href="#/review">${t('reviewNow')} ${icon('chevronRight', 14)}</a>` : ''}</div>
-    ${savedHere.length ? `<div class="kw-list">${savedHere.map((v) => `<div class="kw"><div class="kw-text"><span class="kw-word" lang="${v.lang}">${esc(v.word)}</span><span class="kw-tr">${esc(v.tr)}</span></div></div>`).join('')}</div>` : `<p class="muted small">${t('savedHint')}</p>`}
+    ${savedHere.length ? `<div class="kw-list">${savedHere.map((v) => `<div class="kw"><div class="kw-text"><span class="kw-word" translate="no" lang="${v.lang}">${esc(v.word)}</span><span class="kw-tr">${esc(v.tr)}</span></div></div>`).join('')}</div>` : `<p class="muted small">${t('savedHint')}</p>`}
   </div>`;
   box.onclick = (e) => {
     const sp = e.target.closest('[data-sp]');

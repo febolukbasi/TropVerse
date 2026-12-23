@@ -61,7 +61,7 @@ export async function vocab(view) {
     ${d.vocab.length ? `<div class="filters">
       <div class="chips"><button class="chip ${filters.lang === 'all' ? 'active' : ''}" data-lang="all">${t('all')}</button>${langs.map((l) => `<button class="chip ${filters.lang === l ? 'active' : ''}" data-lang="${l}">${esc(langName(l))}</button>`).join('')}</div>
       <label class="search-field small">${icon('search', 16)}<input type="search" id="vocabSearch" placeholder="${t('searchWords')}" value="${esc(filters.q)}"></label>
-    </div><div class="word-list" id="wordList"></div>`
+    </div><div translate="no" class="word-list" id="wordList"></div>`
     : `<div class="empty card"><div class="big-emoji">🌱</div><h3>${t('noWordsYet')}</h3><p class="muted">${t('noWordsHint')}</p><a class="btn btn-primary" href="#/">${t('startLearning')}</a></div>`}`;
 
   const drawList = () => {
@@ -70,9 +70,9 @@ export async function vocab(view) {
     const list = d.vocab.filter((v) => (filters.lang === 'all' || v.lang === filters.lang) && (!q || v.word.toLowerCase().includes(q) || (v.tr || '').toLowerCase().includes(q)));
     box.innerHTML = list.length ? list.map((v) => `<div class="word-row" data-id="${v.id}">
         <button class="icon-btn" data-speak aria-label="${t('listen')}">${icon('volume', 16)}</button>
-        <div class="wr-main"><div class="wr-word" lang="${v.lang}">${esc(v.word)} <span class="badge">${esc(langName(v.lang))}</span></div>
-          <div class="wr-tr" lang="${v.native || ''}">${esc(v.tr || '—')}</div>
-          ${v.ctx ? `<div class="wr-ctx muted small" lang="${v.lang}" dir="auto">${esc(v.ctx)}</div>` : ''}
+        <div class="wr-main"><div class="wr-word" translate="no" lang="${v.lang}">${esc(v.word)} <span class="badge">${esc(langName(v.lang))}</span></div>
+          <div class="wr-tr" translate="no" lang="${v.native || ''}">${esc(v.tr || '—')}</div>
+          ${v.ctx ? `<div class="wr-ctx muted small" translate="no" lang="${v.lang}" dir="auto">${esc(v.ctx)}</div>` : ''}
           ${v.src && (v.src.id || v.src.key) ? `<a class="wr-src small" href="${v.src.id ? `#/study?v=${v.src.id}` : '#/'}">${icon('play', 12)} ${esc((v.src.title || '').slice(0, 60))}</a>` : ''}</div>
         <div class="wr-side"><div class="strength" title="${t('strength')}"><div style="width:${Math.round(strength(v) * 100)}%"></div></div>
           <span class="muted small">${(v.due || 0) <= Date.now() ? t('dueNow') : relTime(v.due)}</span>
@@ -156,9 +156,9 @@ export async function review(view, params) {
       <div class="quiz-top"><div class="bar"><div style="width:${(i / queue.length) * 100}%"></div></div><span class="muted small">${i + 1} / ${queue.length}</span></div>
       <div class="flashcard ${flipped ? 'flipped' : ''}" id="card" tabindex="0">
         <div class="fc-lang badge">${esc(langName(c.lang))}</div>
-        <div class="fc-word" lang="${c.lang}">${esc(c.word)} <button class="icon-btn" data-speak aria-label="${t('listen')}">${icon('volume', 18)}</button></div>
-        ${ctxHTML ? `<div class="fc-ctx" lang="${c.lang}" dir="auto">${ctxHTML}</div>` : ''}
-        ${flipped ? `<div class="fc-divider"></div><div class="fc-tr" lang="${c.native || d.nativeLang}">${esc(c.tr || '—')}</div>${c.ctxTr ? `<div class="fc-ctx muted" dir="auto">${esc(c.ctxTr)}</div>` : ''}` : ''}
+        <div class="fc-word" translate="no" lang="${c.lang}">${esc(c.word)} <button class="icon-btn" data-speak aria-label="${t('listen')}">${icon('volume', 18)}</button></div>
+        ${ctxHTML ? `<div class="fc-ctx" translate="no" lang="${c.lang}" dir="auto">${ctxHTML}</div>` : ''}
+        ${flipped ? `<div class="fc-divider"></div><div class="fc-tr" translate="no" lang="${c.native || d.nativeLang}">${esc(c.tr || '—')}</div>${c.ctxTr ? `<div class="fc-ctx muted" dir="auto">${esc(c.ctxTr)}</div>` : ''}` : ''}
       </div>
       ${flipped ? `<div class="grades">
         ${[[0, 'again'], [1, 'hard'], [2, 'good'], [3, 'easy']].map(([g, k]) => `<button class="grade g${g}" data-g="${g}"><span>${t('grade_' + k)}</span><small>${previewLabel(c, g)}</small><kbd>${g + 1}</kbd></button>`).join('')}

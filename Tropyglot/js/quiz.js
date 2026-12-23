@@ -122,20 +122,20 @@ export function runQuiz(root, questions, ctx) {
     return `<div class="quiz-top"><div class="bar"><div style="width:${(i / total) * 100}%"></div></div><span class="muted small">${i + 1} / ${total}</span></div>`;
   }
   function optionsHTML(q, langAttr) {
-    return `<div class="options">${q.options.map((o, k) => `<button class="option" data-k="${k}" ${langAttr ? `lang="${langAttr}"` : ''}><span class="opt-key">${k + 1}</span><span>${esc(o)}</span></button>`).join('')}</div>`;
+    return `<div translate="no" class="options">${q.options.map((o, k) => `<button class="option" data-k="${k}" ${langAttr ? `translate="no" lang="${langAttr}"` : ''}><span class="opt-key">${k + 1}</span><span>${esc(o)}</span></button>`).join('')}</div>`;
   }
   function body(q) {
     const L = ctx.lang; const N = ctx.native;
     switch (q.type) {
-      case 'vocab': return `<p class="q-prompt">${t('qVocab')}</p><div class="q-word" lang="${L}">${esc(q.word)}</div>${optionsHTML(q, N)}`;
-      case 'reverse': return `<p class="q-prompt">${t('qReverse')}</p><div class="q-word" lang="${N}">${esc(q.prompt)}</div>${optionsHTML(q, L)}`;
-      case 'cloze': return `<p class="q-prompt">${t('qCloze')}</p><div class="q-sentence" lang="${L}">${esc(q.before)}<span class="blank">____</span>${esc(q.after)}</div>${optionsHTML(q, L)}`;
-      case 'meaning': return `<p class="q-prompt">${t('qMeaning')}</p><div class="q-sentence" lang="${L}">${esc(q.sentence)}</div>${optionsHTML(q, N)}`;
+      case 'vocab': return `<p class="q-prompt">${t('qVocab')}</p><div class="q-word" translate="no" lang="${L}">${esc(q.word)}</div>${optionsHTML(q, N)}`;
+      case 'reverse': return `<p class="q-prompt">${t('qReverse')}</p><div class="q-word" translate="no" lang="${N}">${esc(q.prompt)}</div>${optionsHTML(q, L)}`;
+      case 'cloze': return `<p class="q-prompt">${t('qCloze')}</p><div class="q-sentence" translate="no" lang="${L}">${esc(q.before)}<span class="blank">____</span>${esc(q.after)}</div>${optionsHTML(q, L)}`;
+      case 'meaning': return `<p class="q-prompt">${t('qMeaning')}</p><div class="q-sentence" translate="no" lang="${L}">${esc(q.sentence)}</div>${optionsHTML(q, N)}`;
       case 'listen': return `<p class="q-prompt">${t('qListen')}</p><button class="btn btn-soft btn-lg q-play" data-play>${icon('headphones')} ${t('playAudio')}</button>${optionsHTML(q, L)}`;
-      case 'order': return `<p class="q-prompt">${t('qOrder')}</p>${q.translation ? `<p class="q-hint" lang="${N}">“${esc(q.translation)}”</p>` : ''}
-        <div class="order-answer" lang="${L}"></div><div class="order-tiles" lang="${L}">${q.tiles.map((w, k) => `<button class="tile" data-k="${k}">${esc(w)}</button>`).join('')}</div>
+      case 'order': return `<p class="q-prompt">${t('qOrder')}</p>${q.translation ? `<p class="q-hint" translate="no" lang="${N}">“${esc(q.translation)}”</p>` : ''}
+        <div class="order-answer" translate="no" lang="${L}"></div><div class="order-tiles" translate="no" lang="${L}">${q.tiles.map((w, k) => `<button class="tile" data-k="${k}">${esc(w)}</button>`).join('')}</div>
         <div class="row-end"><button class="btn btn-primary" data-check disabled>${t('check')}</button></div>`;
-      case 'ai': return `<p class="q-prompt">${esc(q.question)}</p>${q.question_native ? `<p class="q-hint" lang="${N}">${esc(q.question_native)}</p>` : ''}${optionsHTML(q)}`;
+      case 'ai': return `<p class="q-prompt">${esc(q.question)}</p>${q.question_native ? `<p class="q-hint" translate="no" lang="${N}">${esc(q.question_native)}</p>` : ''}${optionsHTML(q)}`;
       default: return '';
     }
   }
@@ -156,15 +156,15 @@ export function runQuiz(root, questions, ctx) {
     const fb = $('.q-feedback', root);
     const right = q.type === 'order' ? q.answer.join(q.joiner) : q.answer;
     let extra = '';
-    if (q.type === 'cloze' && q.translation) extra = `<div class="fb-extra" lang="${ctx.native}">${esc(q.translation)}</div>`;
-    if ((q.type === 'listen' || q.type === 'order') && q.translation) extra = `<div class="fb-extra" lang="${ctx.native}">${esc(q.translation)}</div>`;
+    if (q.type === 'cloze' && q.translation) extra = `<div class="fb-extra" translate="no" lang="${ctx.native}">${esc(q.translation)}</div>`;
+    if ((q.type === 'listen' || q.type === 'order') && q.translation) extra = `<div class="fb-extra" translate="no" lang="${ctx.native}">${esc(q.translation)}</div>`;
     if (q.type === 'ai' && q.explanation) extra = `<div class="fb-extra">${esc(q.explanation)}</div>`;
     if (!correct && q.saveWord && store.data.prefs.autoAddMissed) {
       const added = store.addWord({ word: q.saveWord.word, tr: q.saveWord.tr, lang: ctx.lang, native: ctx.native, ctx: ctx.lines?.[q.saveWord.line]?.text || '', ctxTr: ctx.tr?.[q.saveWord.line] || '', src: ctx.src });
       if (added) { q.addedWord = store.findWord(ctx.lang, q.saveWord.word)?.id; extra += `<div class="fb-extra small">${icon('bookmark', 14)} ${t('addedToReview')}</div>`; }
     }
     fb.className = 'q-feedback ' + (correct ? 'ok' : 'bad');
-    fb.innerHTML = `<strong>${correct ? '✓ ' + t('correct') : '✗ ' + t('notQuite')}</strong>${correct ? '' : `<div>${t('correctAnswer')}: <span lang="${['vocab', 'meaning'].includes(q.type) ? ctx.native : ctx.lang}">${esc(right)}</span></div>`}${extra}
+    fb.innerHTML = `<strong>${correct ? '✓ ' + t('correct') : '✗ ' + t('notQuite')}</strong>${correct ? '' : `<div>${t('correctAnswer')}: <span translate="no" lang="${['vocab', 'meaning'].includes(q.type) ? ctx.native : ctx.lang}">${esc(right)}</span></div>`}${extra}
       ${correct ? '' : `<div class="override-row"><span class="muted small">${t('thinkCorrect')}</span>
         <button class="btn btn-ghost btn-sm" data-override>${icon('check', 14)} ${t('iWasRight')}</button>
         ${q.type === 'order' ? `<button class="btn btn-ghost btn-sm" data-aicheck hidden>${icon('sparkles', 14)} ${t('checkWithAI')}</button>` : ''}</div>
@@ -266,7 +266,7 @@ export function runQuiz(root, questions, ctx) {
       <div class="result-ring">${ring(score / total, 120, 10)}<span>${pct}%</span></div>
       <h3>${msg}</h3>
       <p class="muted">${t('scoreLine', { score, total })} · +${score * 10 + 10 + (score === total ? 20 : 0)} XP</p>
-      ${missed.length ? `<div class="missed"><h4>${t('reviewMistakes')}</h4>${missed.map((q) => `<div class="missed-item"><div lang="${ctx.lang}">${esc(q.word || q.sentence || q.prompt || q.question || (q.type === 'order' ? q.answer.join(q.joiner) : q.answer))}</div><div class="muted small">${t('correctAnswer')}: ${esc(q.type === 'order' ? q.answer.join(q.joiner) : q.answer)}</div></div>`).join('')}</div>` : ''}
+      ${missed.length ? `<div class="missed"><h4>${t('reviewMistakes')}</h4>${missed.map((q) => `<div class="missed-item"><div translate="no" lang="${ctx.lang}">${esc(q.word || q.sentence || q.prompt || q.question || (q.type === 'order' ? q.answer.join(q.joiner) : q.answer))}</div><div class="muted small">${t('correctAnswer')}: ${esc(q.type === 'order' ? q.answer.join(q.joiner) : q.answer)}</div></div>`).join('')}</div>` : ''}
       <div class="row-center"><button class="btn btn-primary" data-retry>${icon('replay', 16)} ${t('newQuestions')}</button></div></div>`;
     $('[data-retry]', root).onclick = () => ctx.onRetry && ctx.onRetry();
     ctx.onFinish && ctx.onFinish({ score, total, pct, missed });

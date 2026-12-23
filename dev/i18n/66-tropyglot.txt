@@ -1,0 +1,3543 @@
+Courses
+Cursussen
+Kurslar
+Kurse
+Cursos
+课程
+Курсы
+
+Discover
+Ontdekken
+Keşfet
+Entdecken
+Descubrir
+发现
+Обзор
+
+Log in
+Inloggen
+Giriş yap
+Anmelden
+Entrar
+登录
+Войти
+
+Sign up
+Registreren
+Kaydol
+Registrieren
+Crear cuenta
+注册
+Регистрация
+
+Log out
+Uitloggen
+Çıkış yap
+Abmelden
+Salir
+退出登录
+Выйти
+
+You are logged out.
+Je bent uitgelogd.
+Çıkış yaptın.
+Du bist abgemeldet.
+Has cerrado sesión.
+你已退出登录。
+Ты вышел из аккаунта.
+
+Confirm
+Bevestigen
+Onayla
+Bestätigen
+Confirmar
+确认
+Подтвердить
+
+Edit
+Bewerken
+Düzenle
+Bearbeiten
+Editar
+编辑
+Изменить
+
+Next
+Volgende
+İleri
+Weiter
+Siguiente
+下一步
+Далее
+
+Previous
+Vorige
+Geri
+Zurück
+Anterior
+上一步
+Назад
+
+or
+of
+veya
+oder
+o
+或
+или
+
+Error
+Fout
+Hata
+Fehler
+Error
+错误
+Ошибка
+
+day
+dag
+gün
+Tag
+día
+天
+день
+
+Search languages…
+Talen zoeken…
+Dil ara…
+Sprachen suchen…
+Buscar idiomas…
+搜索语言…
+Поиск языков…
+
+Nothing found.
+Niets gevonden.
+Sonuç yok.
+Nichts gefunden.
+Sin resultados.
+没有找到。
+Ничего не найдено.
+
+Something went wrong
+Er ging iets mis
+Bir şeyler ters gitti
+Etwas ging schief
+Algo ha fallado
+出错了
+Что-то пошло не так
+
+Back to home
+Terug naar start
+Ana sayfaya dön
+Zur Startseite
+Volver al inicio
+返回首页
+На главную
+
+Learn languages with the videos you love.
+Leer talen met video's die je leuk vindt.
+Sevdiğin videolarla dil öğren.
+Lerne Sprachen mit Videos, die du liebst.
+Aprende idiomas con los vídeos que te gustan.
+用喜欢的视频学语言。
+Учи языки по любимым видео.
+
+Your language learning buddy
+Je taalmaatje
+Dil arkadaşın
+Dein Sprachbuddy
+Tu compañero de idiomas
+你的语言学习伙伴
+Твой помощник в языках
+
+Learn any language from any YouTube video
+Leer elke taal met elke YouTube-video
+Herhangi bir YouTube videosundan dil öğren
+Lerne jede Sprache mit jedem YouTube-Video
+Aprende cualquier idioma con cualquier vídeo de YouTube
+用任意 YouTube 视频学任意语言
+Учи любой язык по любому видео YouTube
+
+Paste a link and read along with subtitles translated into your language. Tap any word, then practise with quizzes, dictation and flashcards.
+Plak een link en lees mee met ondertitels in jouw taal. Tik op een woord en oefen met quizzen, dictee en kaartjes.
+Bağlantı yapıştır, altyazıyı kendi dilinde takip et. Bir kelimeye dokun; test, yazdırma ve kartlarla çalış.
+Link einfügen und mit Untertiteln in deiner Sprache mitlesen. Wörter antippen, dann mit Quiz, Diktat und Karten üben.
+Pega un enlace y lee con subtítulos en tu idioma. Toca palabras y practica con tests, dictado y tarjetas.
+粘贴链接，看翻成你语言的字幕。点任意单词，再用测验、听写和卡片练习。
+Вставь ссылку и читай субтитры на своём языке. Нажимай на слова и тренируйся: тесты, диктант, карточки.
+
+Paste a YouTube link…
+Plak een YouTube-link…
+YouTube bağlantısı yapıştır…
+YouTube-Link einfügen…
+Pega un enlace de YouTube…
+粘贴 YouTube 链接…
+Вставь ссылку YouTube…
+
+Start learning
+Begin met leren
+Öğrenmeye başla
+Loslernen
+Empezar
+开始学习
+Начать
+
+Translate to
+Vertalen naar
+Çeviri dili
+Übersetzen in
+Traducir a
+翻译为
+Переводить на
+
+Translate into which language?
+Naar welke taal vertalen?
+Hangi dile çevrilsin?
+In welche Sprache übersetzen?
+¿A qué idioma traducir?
+翻译成哪种语言？
+На какой язык переводить?
+
+Videos, words and quizzes will be translated into this language.
+Video's, woorden en quizzen worden naar deze taal vertaald.
+Videolar, kelimeler ve testler bu dile çevrilir.
+Videos, Wörter und Quiz werden in diese Sprache übersetzt.
+Vídeos, palabras y tests se traducirán a este idioma.
+视频、单词和测验将翻译成这种语言。
+Видео, слова и тесты будут переведены на этот язык.
+
+Try a sample lesson
+Probeer een voorbeeldles
+Örnek ders dene
+Beispiellektion testen
+Prueba una lección de ejemplo
+试试示例课
+Пробный урок
+
+Paste a transcript
+Plak een transcript
+Döküm yapıştır
+Transkript einfügen
+Pegar transcripción
+粘贴文字稿
+Вставить транскрипт
+
+That does not look like a YouTube link.
+Dat lijkt geen YouTube-link.
+Bu YouTube bağlantısına benzemiyor.
+Das sieht nicht nach einem YouTube-Link aus.
+No parece un enlace de YouTube.
+这看起来不是 YouTube 链接。
+Это не похоже на ссылку YouTube.
+
+Today’s goal
+Doel van vandaag
+Bugünkü hedef
+Tagesziel
+Meta de hoy
+今日目标
+Цель на сегодня
+
+1 day
+1 dag
+1 gün
+1 Tag
+1 día
+1 天
+1 день
+
+Words to review
+Woorden om te herhalen
+Tekrar edilecek kelimeler
+Wörter zum Wiederholen
+Palabras por repasar
+待复习单词
+Слова на повторение
+
+1 word is ready for review.
+1 woord klaar om te herhalen.
+1 kelime tekrara hazır.
+1 Wort zum Wiederholen.
+1 palabra lista para repasar.
+1 个单词可复习。
+1 слово ждёт повторения.
+
+{n} words are ready for review.
+{n} woorden klaar om te herhalen.
+{n} kelime tekrara hazır.
+{n} Wörter zum Wiederholen.
+{n} palabras listas para repasar.
+{n} 个单词可复习。
+{n} слово ждёт повторения.|{n} слова ждут повторения.|{n} слов ждут повторения.
+
+Review now
+Nu herhalen
+Şimdi tekrarla
+Jetzt wiederholen
+Repasar ya
+立即复习
+Повторить
+
+Continue learning
+Verder leren
+Öğrenmeye devam
+Weiterlernen
+Seguir aprendiendo
+继续学习
+Продолжить
+
+Recommended for you
+Aanbevolen voor jou
+Sana önerilenler
+Für dich empfohlen
+Recomendado para ti
+为你推荐
+Рекомендуем
+
+See all
+Alles zien
+Tümünü gör
+Alle ansehen
+Ver todo
+查看全部
+Все
+
+Save your progress
+Bewaar je voortgang
+İlerlemeni kaydet
+Fortschritt sichern
+Guarda tu progreso
+保存进度
+Сохрани прогресс
+
+Create a free account to keep your streak, words and XP, and to join the leaderboard.
+Maak een gratis account om reeks, woorden en XP te bewaren en mee te doen aan de ranglijst.
+Serini, kelimelerini ve XP'ni korumak ve sıralamaya katılmak için ücretsiz hesap aç.
+Gratis Konto erstellen, um Serie, Wörter und XP zu behalten und in die Rangliste zu kommen.
+Crea una cuenta gratis para conservar racha, palabras y XP y entrar en la clasificación.
+注册免费账号，保留连续天数、单词和 XP，并加入排行榜。
+Заведи бесплатный аккаунт, чтобы сохранить серию, слова и XP и попасть в рейтинг.
+
+TropVerse account
+TropVerse-account
+TropVerse hesabı
+TropVerse-Konto
+Cuenta TropVerse
+TropVerse 账号
+Аккаунт TropVerse
+
+Sign in to TropVerse to keep your streak, words and XP safe and the same on all your devices.
+Log in bij TropVerse om reeks, woorden en XP veilig en gelijk op al je apparaten te houden.
+Serin, kelimelerin ve XP'n güvende ve tüm cihazlarında aynı olsun diye TropVerse'e giriş yap.
+Bei TropVerse anmelden: Serie, Wörter und XP sicher und auf allen Geräten gleich.
+Entra en TropVerse para tener racha, palabras y XP seguros e iguales en todos tus dispositivos.
+登录 TropVerse，让连续天数、单词和 XP 安全并在所有设备同步。
+Войди в TropVerse, чтобы серия, слова и XP были в сохранности на всех устройствах.
+
+You’re signed in to TropVerse, so your progress is on all your devices.
+Je bent ingelogd bij TropVerse, dus je voortgang staat op al je apparaten.
+TropVerse'e giriş yaptın; ilerlemen tüm cihazlarında.
+Du bist bei TropVerse angemeldet, dein Fortschritt ist auf allen Geräten.
+Has entrado en TropVerse: tu progreso está en todos tus dispositivos.
+你已登录 TropVerse，进度在所有设备上可用。
+Ты вошёл в TropVerse: прогресс есть на всех устройствах.
+
+Paste a link
+Plak een link
+Bağlantı yapıştır
+Link einfügen
+Pega un enlace
+粘贴链接
+Вставь ссылку
+
+Any YouTube video with subtitles: a vlog, a podcast, the news, a cooking show.
+Elke YouTube-video met ondertitels: vlog, podcast, nieuws, kookshow.
+Altyazılı her YouTube videosu: vlog, podcast, haber, yemek programı.
+Jedes YouTube-Video mit Untertiteln: Vlog, Podcast, Nachrichten, Kochshow.
+Cualquier vídeo de YouTube con subtítulos: vlog, pódcast, noticias, cocina.
+任何带字幕的 YouTube 视频：vlog、播客、新闻、做饭节目。
+Любое видео YouTube с субтитрами: влог, подкаст, новости, кулинарное шоу.
+
+Read, listen and tap
+Lees, luister en tik
+Oku, dinle, dokun
+Lesen, hören, tippen
+Lee, escucha y toca
+读、听、点
+Читай, слушай, нажимай
+
+Subtitles appear in both languages. Tap a word to hear it, see what it means and save it.
+Ondertitels in beide talen. Tik op een woord om het te horen, de betekenis te zien en te bewaren.
+Altyazılar iki dilde. Duymak, anlamını görmek ve kaydetmek için kelimeye dokun.
+Untertitel in beiden Sprachen. Wort antippen: hören, Bedeutung sehen, speichern.
+Subtítulos en ambos idiomas. Toca una palabra para oírla, ver su significado y guardarla.
+双语字幕。点单词可听发音、看意思并保存。
+Субтитры на двух языках. Нажми на слово, чтобы услышать, узнать значение и сохранить.
+
+Practise and grow
+Oefen en groei
+Pratik yap, geliş
+Üben und wachsen
+Practica y avanza
+练习进步
+Тренируйся и расти
+
+Quizzes, dictation and smart flashcards are made from the video. Earn XP and keep your streak.
+Quizzen, dictee en slimme kaartjes komen uit de video. Verdien XP en houd je reeks vast.
+Testler, yazdırma ve akıllı kartlar videodan hazırlanır. XP kazan, serini koru.
+Quiz, Diktat und Karten entstehen aus dem Video. XP sammeln, Serie halten.
+Tests, dictado y tarjetas salen del vídeo. Gana XP y mantén la racha.
+测验、听写和智能卡片都来自视频。赚 XP，保持连续。
+Тесты, диктанты и карточки из самого видео. Зарабатывай XP и держи серию.
+
+Sample lesson · read aloud
+Voorbeeldles · voorgelezen
+Örnek ders · sesli okunur
+Beispiellektion · vorgelesen
+Lección de ejemplo · en voz alta
+示例课 · 朗读
+Пробный урок · озвучка
+
+Choose a sample lesson
+Kies een voorbeeldles
+Örnek ders seç
+Beispiellektion wählen
+Elige una lección
+选择示例课
+Выбери пробный урок
+
+Short stories read aloud by your device. They work right away, no video needed.
+Korte verhalen, voorgelezen door je apparaat. Werken direct, zonder video.
+Cihazının okuduğu kısa hikâyeler. Hemen çalışır, video gerekmez.
+Kurzgeschichten, vom Gerät vorgelesen. Sofort nutzbar, ohne Video.
+Relatos cortos leídos por tu dispositivo. Funcionan sin vídeo.
+设备朗读的短故事，无需视频，立即可用。
+Короткие рассказы озвучивает устройство. Видео не нужно.
+
+Use this when a video’s subtitles can’t be loaded automatically, or to study any text you like.
+Voor als ondertitels niet automatisch laden, of om eigen tekst te leren.
+Altyazı otomatik yüklenmezse veya istediğin metni çalışmak için.
+Wenn Untertitel nicht automatisch laden, oder für eigene Texte.
+Úsalo si los subtítulos no cargan solos, o para estudiar cualquier texto.
+字幕无法自动加载时使用，也可学习任意文本。
+Если субтитры не загружаются сами или хочешь учить свой текст.
+
+YouTube link (optional)
+YouTube-link (optioneel)
+YouTube bağlantısı (isteğe bağlı)
+YouTube-Link (optional)
+Enlace de YouTube (opcional)
+YouTube 链接（可选）
+Ссылка YouTube (необязательно)
+
+Title (optional)
+Titel (optioneel)
+Başlık (isteğe bağlı)
+Titel (optional)
+Título (opcional)
+标题（可选）
+Название (необязательно)
+
+Language of the text
+Taal van de tekst
+Metnin dili
+Sprache des Textes
+Idioma del texto
+文本语言
+Язык текста
+
+Transcript or text
+Transcript of tekst
+Döküm veya metin
+Transkript oder Text
+Transcripción o texto
+文字稿或文本
+Транскрипт или текст
+
+Paste the transcript here. Timestamps (0:05) and .srt/.vtt files are supported.
+Plak hier het transcript. Tijdcodes (0:05) en .srt/.vtt werken.
+Dökümü buraya yapıştır. Zaman damgaları (0:05) ve .srt/.vtt desteklenir.
+Transkript hier einfügen. Zeitmarken (0:05) und .srt/.vtt gehen.
+Pega aquí la transcripción. Admite marcas de tiempo (0:05) y .srt/.vtt.
+在此粘贴文字稿。支持时间戳 (0:05) 和 .srt/.vtt。
+Вставь транскрипт сюда. Поддерживаются метки времени (0:05) и .srt/.vtt.
+
+Upload subtitle file
+Ondertitelbestand uploaden
+Altyazı dosyası yükle
+Untertiteldatei hochladen
+Subir archivo de subtítulos
+上传字幕文件
+Загрузить субтитры
+
+That file is too big.
+Dat bestand is te groot.
+Dosya çok büyük.
+Die Datei ist zu groß.
+El archivo es demasiado grande.
+文件太大。
+Файл слишком большой.
+
+Please paste some text first.
+Plak eerst wat tekst.
+Önce bir metin yapıştır.
+Bitte zuerst Text einfügen.
+Pega primero algo de texto.
+请先粘贴文本。
+Сначала вставь текст.
+
+How to copy a transcript from YouTube
+Een transcript van YouTube kopiëren
+YouTube'dan döküm nasıl kopyalanır
+Transkript von YouTube kopieren
+Cómo copiar una transcripción de YouTube
+如何从 YouTube 复制文字稿
+Как скопировать транскрипт с YouTube
+
+Open the video on YouTube (on a computer).
+Open de video op YouTube (op een computer).
+Videoyu YouTube'da aç (bilgisayarda).
+Video auf YouTube öffnen (am Computer).
+Abre el vídeo en YouTube (en un ordenador).
+在电脑上打开 YouTube 视频。
+Открой видео на YouTube (на компьютере).
+
+Click “…more” under the video description.
+Klik op “…meer” onder de beschrijving.
+Açıklamanın altında “…daha fazla”ya tıkla.
+Unter der Beschreibung auf „…mehr“ klicken.
+Pulsa “…más” bajo la descripción.
+点击说明下方的“…更多”。
+Нажми «…ещё» под описанием.
+
+Scroll down and click “Show transcript”.
+Scrol omlaag en klik op “Transcript tonen”.
+Aşağı kaydır ve “Dökümü göster”e tıkla.
+Runterscrollen und „Transkript anzeigen“ klicken.
+Baja y pulsa “Mostrar transcripción”.
+向下滚动，点击“显示文字记录”。
+Прокрути вниз и нажми «Показать расшифровку».
+
+Select all the transcript text, copy it and paste it here.
+Selecteer alle transcripttekst, kopieer en plak hier.
+Tüm dökümü seç, kopyala ve buraya yapıştır.
+Ganzen Text markieren, kopieren und hier einfügen.
+Selecciona todo el texto, cópialo y pégalo aquí.
+全选文字稿，复制并粘贴到这里。
+Выдели весь текст, скопируй и вставь сюда.
+
+Loading subtitles…
+Ondertitels laden…
+Altyazılar yükleniyor…
+Untertitel laden…
+Cargando subtítulos…
+正在加载字幕…
+Загружаем субтитры…
+
+We couldn’t load the subtitles automatically
+Ondertitels konden niet automatisch laden
+Altyazılar otomatik yüklenemedi
+Untertitel ließen sich nicht automatisch laden
+No se pudieron cargar los subtítulos
+无法自动加载字幕
+Не удалось загрузить субтитры
+
+Automatic subtitles are not switched on for this website yet. You can still study this video by pasting its transcript.
+Automatische ondertitels staan nog niet aan op deze site. Je kunt het transcript plakken.
+Bu sitede otomatik altyazı henüz açık değil. Dökümü yapıştırarak çalışabilirsin.
+Automatische Untertitel sind hier noch nicht aktiv. Du kannst das Transkript einfügen.
+Los subtítulos automáticos aún no están activados. Puedes pegar la transcripción.
+本站尚未开启自动字幕，可以粘贴文字稿来学习。
+Автосубтитры на сайте ещё не включены. Можно вставить транскрипт.
+
+This video has no subtitles. Pick a video with subtitles (CC), or paste a transcript.
+Deze video heeft geen ondertitels. Kies er een met ondertitels (CC) of plak een transcript.
+Bu videoda altyazı yok. Altyazılı (CC) video seç veya döküm yapıştır.
+Dieses Video hat keine Untertitel. Wähle eins mit CC oder füge ein Transkript ein.
+Este vídeo no tiene subtítulos. Elige uno con CC o pega una transcripción.
+该视频没有字幕。请选带字幕 (CC) 的视频或粘贴文字稿。
+У видео нет субтитров. Выбери с CC или вставь транскрипт.
+
+YouTube didn’t return the subtitles right now. Try again in a few minutes or paste the transcript.
+YouTube gaf de ondertitels nu niet. Probeer zo opnieuw of plak het transcript.
+YouTube şu an altyazıyı vermedi. Birkaç dakika sonra dene veya dökümü yapıştır.
+YouTube lieferte gerade keine Untertitel. Später erneut versuchen oder Transkript einfügen.
+YouTube no devolvió los subtítulos. Reintenta en unos minutos o pega la transcripción.
+YouTube 暂时未返回字幕。几分钟后再试或粘贴文字稿。
+YouTube не отдал субтитры. Попробуй позже или вставь транскрипт.
+
+This video is unavailable or private.
+Deze video is niet beschikbaar of privé.
+Bu video kullanılamıyor veya özel.
+Video nicht verfügbar oder privat.
+El vídeo no está disponible o es privado.
+视频不可用或为私享。
+Видео недоступно или закрыто.
+
+The subtitle service could not be reached.
+De ondertiteldienst is niet bereikbaar.
+Altyazı servisine ulaşılamadı.
+Untertiteldienst nicht erreichbar.
+No se pudo conectar con el servicio de subtítulos.
+无法连接字幕服务。
+Служба субтитров недоступна.
+
+Loading the subtitles failed.
+Ondertitels laden mislukt.
+Altyazılar yüklenemedi.
+Laden der Untertitel fehlgeschlagen.
+Falló la carga de subtítulos.
+字幕加载失败。
+Не удалось загрузить субтитры.
+
+This lesson was not found on this device.
+Deze les staat niet op dit apparaat.
+Bu ders bu cihazda bulunamadı.
+Diese Lektion gibt es auf diesem Gerät nicht.
+Esta lección no está en este dispositivo.
+本设备上找不到该课程。
+Этого урока нет на устройстве.
+
+Paste the transcript
+Plak het transcript
+Dökümü yapıştır
+Transkript einfügen
+Pega la transcripción
+粘贴文字稿
+Вставь транскрипт
+
+Own transcript
+Eigen transcript
+Kendi dökümün
+Eigenes Transkript
+Transcripción propia
+自己的文字稿
+Свой транскрипт
+
+Website owner? Follow step 2 in README.md to switch on automatic subtitles for free.
+Site-eigenaar? Volg stap 2 in README.md om automatische ondertitels gratis aan te zetten.
+Site sahibi misin? Ücretsiz otomatik altyazı için README.md'deki 2. adımı izle.
+Seitenbetreiber? Schritt 2 in README.md schaltet automatische Untertitel gratis ein.
+¿Dueño del sitio? Sigue el paso 2 de README.md para activarlos gratis.
+站长？按 README.md 第 2 步可免费开启自动字幕。
+Владелец сайта? Шаг 2 в README.md бесплатно включает автосубтитры.
+
+Your device reads each line aloud. Press play or tap a line.
+Je apparaat leest elke regel voor. Druk op afspelen of tik op een regel.
+Cihazın her satırı okur. Oynat'a bas veya satıra dokun.
+Dein Gerät liest jede Zeile vor. Abspielen oder Zeile antippen.
+Tu dispositivo lee cada línea. Pulsa reproducir o toca una línea.
+设备会逐行朗读。按播放或点某一行。
+Устройство читает каждую строку. Нажми «пуск» или строку.
+
+Your browser can’t read text aloud.
+Je browser kan niet voorlezen.
+Tarayıcın metni sesli okuyamıyor.
+Dein Browser kann nicht vorlesen.
+Tu navegador no puede leer en voz alta.
+浏览器无法朗读。
+Браузер не умеет читать вслух.
+
+Listen
+Luisteren
+Dinle
+Anhören
+Escuchar
+听
+Слушать
+
+Subtitles
+Ondertitels
+Altyazılar
+Untertitel
+Subtítulos
+字幕
+Субтитры
+
+auto
+auto
+otomatik
+auto
+auto
+自动
+авто
+
+Auto-generated
+Automatisch gemaakt
+Otomatik oluşturulmuş
+Automatisch erzeugt
+Generados automáticamente
+自动生成
+Автоматические
+
+Choose subtitles
+Ondertitels kiezen
+Altyazı seç
+Untertitel wählen
+Elegir subtítulos
+选择字幕
+Выбрать субтитры
+
+Pick the language that is spoken in the video for the best results.
+Kies de gesproken taal van de video voor het beste resultaat.
+En iyi sonuç için videoda konuşulan dili seç.
+Für beste Ergebnisse die gesprochene Sprache wählen.
+Elige el idioma hablado en el vídeo.
+为获得最佳效果，请选视频中所说的语言。
+Для лучшего результата выбери язык речи в видео.
+
+Download bilingual transcript
+Tweetalig transcript downloaden
+İki dilli dökümü indir
+Zweisprachiges Transkript laden
+Descargar transcripción bilingüe
+下载双语文字稿
+Скачать двуязычный транскрипт
+
+Previous line
+Vorige regel
+Önceki satır
+Vorige Zeile
+Línea anterior
+上一行
+Предыдущая строка
+
+Next line
+Volgende regel
+Sonraki satır
+Nächste Zeile
+Línea siguiente
+下一行
+Следующая строка
+
+Repeat line
+Regel herhalen
+Satırı tekrarla
+Zeile wiederholen
+Repetir línea
+重复本行
+Повторить строку
+
+Loop
+Herhalen
+Döngü
+Schleife
+Bucle
+循环
+Цикл
+
+Repeat the current line
+Huidige regel herhalen
+Bu satırı tekrarla
+Aktuelle Zeile wiederholen
+Repetir la línea actual
+重复当前行
+Повторить текущую строку
+
+Looping this line
+Regel wordt herhaald
+Satır döngüde
+Zeile läuft in Schleife
+Repitiendo esta línea
+正在循环本行
+Строка зациклена
+
+Loop off
+Herhalen uit
+Döngü kapalı
+Schleife aus
+Bucle desactivado
+循环已关
+Цикл выключен
+
+Auto-pause
+Auto-pauze
+Otomatik duraklat
+Auto-Pause
+Autopausa
+自动暂停
+Автопауза
+
+Pause after every line so you can repeat it (shadowing)
+Pauze na elke regel om na te zeggen (shadowing)
+Tekrar edebilmen için her satırdan sonra durur (shadowing)
+Pause nach jeder Zeile zum Nachsprechen (Shadowing)
+Pausa tras cada línea para repetirla (shadowing)
+每行后暂停以便跟读
+Пауза после каждой строки для повторения
+
+Auto-pause on: the video stops after each line
+Auto-pauze aan: de video stopt na elke regel
+Otomatik duraklatma açık: video her satırda durur
+Auto-Pause an: Stopp nach jeder Zeile
+Autopausa activada: para tras cada línea
+自动暂停已开：每行后停止
+Автопауза включена: стоп после строки
+
+Auto-pause off
+Auto-pauze uit
+Otomatik duraklatma kapalı
+Auto-Pause aus
+Autopausa desactivada
+自动暂停已关
+Автопауза выключена
+
+Translation
+Vertaling
+Çeviri
+Übersetzung
+Traducción
+翻译
+Перевод
+
+Reveal
+Tonen
+Göster
+Aufdecken
+Mostrar
+显示
+Показать
+
+Space play/pause · ←/→ lines · R repeat · L loop · P auto-pause · T display
+Spatie afspelen/pauze · ←/→ regels · R herhaal · L lus · P auto-pauze · T weergave
+Boşluk oynat/duraklat · ←/→ satır · R tekrar · L döngü · P otomatik duraklat · T görünüm
+Leertaste Start/Pause · ←/→ Zeilen · R wiederholen · L Schleife · P Auto-Pause · T Anzeige
+Espacio play/pausa · ←/→ líneas · R repetir · L bucle · P autopausa · T vista
+空格 播放/暂停 · ←/→ 换行 · R 重复 · L 循环 · P 自动暂停 · T 显示
+Пробел пуск/пауза · ←/→ строки · R повтор · L цикл · P автопауза · T вид
+
+Transcript
+Transcript
+Döküm
+Transkript
+Transcripción
+文字稿
+Транскрипт
+
+Quiz
+Quiz
+Test
+Quiz
+Test
+测验
+Тест
+
+Dictation
+Dictee
+Yazdırma
+Diktat
+Dictado
+听写
+Диктант
+
+This video is in your own language, so no translation is shown.
+De video is in je eigen taal, dus geen vertaling.
+Video kendi dilinde, çeviri gösterilmiyor.
+Video ist in deiner Sprache, daher keine Übersetzung.
+El vídeo está en tu idioma, no hay traducción.
+视频就是你的语言，不显示翻译。
+Видео на твоём языке, перевод не нужен.
+
+This transcript has no timestamps, so it can’t follow the video.
+Dit transcript heeft geen tijdcodes en kan de video niet volgen.
+Dökümde zaman damgası yok, videoyu izleyemez.
+Ohne Zeitmarken kann das Transkript dem Video nicht folgen.
+Sin marcas de tiempo no puede seguir el vídeo.
+文字稿没有时间戳，无法跟随视频。
+Без меток времени транскрипт не следует за видео.
+
+Translation is not available right now.
+Vertaling is nu niet beschikbaar.
+Çeviri şu an kullanılamıyor.
+Übersetzung derzeit nicht verfügbar.
+Traducción no disponible ahora.
+暂时无法翻译。
+Перевод сейчас недоступен.
+
+The free translation limit for today has been reached.
+De gratis vertaallimiet van vandaag is bereikt.
+Bugünkü ücretsiz çeviri sınırı doldu.
+Das kostenlose Tageslimit ist erreicht.
+Límite gratuito de traducción de hoy alcanzado.
+今日免费翻译额度已用完。
+Дневной лимит бесплатного перевода исчерпан.
+
+The YouTube player could not be loaded.
+De YouTube-speler kon niet laden.
+YouTube oynatıcısı yüklenemedi.
+YouTube-Player konnte nicht laden.
+No se pudo cargar el reproductor.
+YouTube 播放器加载失败。
+Не удалось загрузить плеер YouTube.
+
+Video completed! +20 XP
+Video klaar! +20 XP
+Video bitti! +20 XP
+Video geschafft! +20 XP
+¡Vídeo completado! +20 XP
+视频完成！+20 XP
+Видео пройдено! +20 XP
+
+Translating…
+Vertalen…
+Çevriliyor…
+Übersetzen…
+Traduciendo…
+翻译中…
+Переводим…
+
+Save word
+Woord bewaren
+Kelimeyi kaydet
+Wort speichern
+Guardar palabra
+保存单词
+Сохранить слово
+
+Added to your words
+Aan je woorden toegevoegd
+Kelimelerine eklendi
+Zu deinen Wörtern hinzugefügt
+Añadida a tus palabras
+已加入生词本
+Добавлено в слова
+
+Dictionary
+Woordenboek
+Sözlük
+Wörterbuch
+Diccionario
+词典
+Словарь
+
+Test yourself
+Test jezelf
+Kendini sına
+Teste dich
+Ponte a prueba
+自我测试
+Проверь себя
+
+10 questions made from this video: words, meaning, listening, fill-in-the-blank and word order.
+10 vragen uit deze video: woorden, betekenis, luisteren, invullen en woordvolgorde.
+Bu videodan 10 soru: kelime, anlam, dinleme, boşluk doldurma ve sıralama.
+10 Fragen aus dem Video: Wörter, Bedeutung, Hören, Lücken und Wortstellung.
+10 preguntas del vídeo: palabras, significado, escucha, huecos y orden.
+本视频出 10 题：单词、意思、听力、填空和语序。
+10 вопросов по видео: слова, смысл, аудирование, пропуски и порядок слов.
+
+Start quiz
+Quiz starten
+Teste başla
+Quiz starten
+Empezar test
+开始测验
+Начать тест
+
+AI comprehension questions
+AI-begripsvragen
+Yapay zekâ anlama soruları
+KI-Verständnisfragen
+Preguntas de comprensión con IA
+AI 理解题
+Вопросы на понимание от ИИ
+
+Best score
+Beste score
+En iyi skor
+Bestwert
+Mejor puntuación
+最高分
+Лучший счёт
+
+Preparing your questions…
+Vragen voorbereiden…
+Sorular hazırlanıyor…
+Fragen werden vorbereitet…
+Preparando preguntas…
+正在出题…
+Готовим вопросы…
+
+This video is too short to make a quiz.
+Deze video is te kort voor een quiz.
+Video test için çok kısa.
+Das Video ist zu kurz für ein Quiz.
+El vídeo es muy corto para un test.
+视频太短，无法出测验。
+Видео слишком короткое для теста.
+
+The quiz could not be created.
+De quiz kon niet worden gemaakt.
+Test oluşturulamadı.
+Quiz konnte nicht erstellt werden.
+No se pudo crear el test.
+无法生成测验。
+Не удалось создать тест.
+
+Vocabulary
+Woordenschat
+Kelime bilgisi
+Wortschatz
+Vocabulario
+词汇
+Лексика
+
+Say it
+Zeg het
+Söyle
+Sag es
+Dilo
+说出来
+Скажи это
+
+Fill in the blank
+Vul in
+Boşluk doldur
+Lücke füllen
+Completa el hueco
+填空
+Заполни пропуск
+
+Meaning
+Betekenis
+Anlam
+Bedeutung
+Significado
+意思
+Значение
+
+Listening
+Luisteren
+Dinleme
+Hören
+Escucha
+听力
+Аудирование
+
+Word order
+Woordvolgorde
+Kelime sırası
+Wortstellung
+Orden de palabras
+语序
+Порядок слов
+
+Comprehension
+Begrip
+Anlama
+Verständnis
+Comprensión
+理解
+Понимание
+
+What does this word mean?
+Wat betekent dit woord?
+Bu kelime ne demek?
+Was bedeutet dieses Wort?
+¿Qué significa esta palabra?
+这个词是什么意思？
+Что значит это слово?
+
+How do you say this?
+Hoe zeg je dit?
+Bu nasıl söylenir?
+Wie sagt man das?
+¿Cómo se dice esto?
+这个怎么说？
+Как это сказать?
+
+Which word completes the sentence?
+Welk woord maakt de zin af?
+Cümleyi hangi kelime tamamlar?
+Welches Wort ergänzt den Satz?
+¿Qué palabra completa la frase?
+哪个词能补全句子？
+Какое слово дополнит предложение?
+
+What does this sentence mean?
+Wat betekent deze zin?
+Bu cümle ne demek?
+Was bedeutet dieser Satz?
+¿Qué significa esta frase?
+这句话是什么意思？
+Что значит это предложение?
+
+Listen. Which sentence do you hear?
+Luister. Welke zin hoor je?
+Dinle. Hangi cümleyi duyuyorsun?
+Hör zu. Welchen Satz hörst du?
+Escucha. ¿Qué frase oyes?
+听一听，你听到哪一句？
+Слушай. Какое предложение звучит?
+
+Put the words in the right order.
+Zet de woorden in de juiste volgorde.
+Kelimeleri doğru sıraya diz.
+Bring die Wörter in die richtige Reihenfolge.
+Ordena las palabras.
+把单词排成正确顺序。
+Расставь слова по порядку.
+
+Play audio
+Audio afspelen
+Sesi çal
+Audio abspielen
+Reproducir audio
+播放音频
+Включить аудио
+
+Tap the words below in the right order
+Tik de woorden hieronder in de juiste volgorde aan
+Aşağıdaki kelimelere doğru sırayla dokun
+Tippe die Wörter unten in richtiger Reihenfolge an
+Toca las palabras en orden
+按正确顺序点击下面的单词
+Нажимай слова ниже по порядку
+
+Not quite
+Net niet
+Tam değil
+Nicht ganz
+Casi
+不太对
+Не совсем
+
+Correct answer
+Juiste antwoord
+Doğru cevap
+Richtige Antwort
+Respuesta correcta
+正确答案
+Правильный ответ
+
+Added to your review deck
+Aan je herhaalstapel toegevoegd
+Tekrar destene eklendi
+Zum Wiederholstapel hinzugefügt
+Añadido a tu repaso
+已加入复习卡组
+Добавлено в повторение
+
+See results
+Resultaten zien
+Sonuçları gör
+Ergebnisse ansehen
+Ver resultados
+查看结果
+Результаты
+
+{n} of {n1} correct
+{n} van {n1} goed
+{n1} sorudan {n} doğru
+{n} von {n1} richtig
+{n} de {n1} correctas
+答对 {n}/{n1}
+Верно {n} из {n1}
+
+Review your mistakes
+Bekijk je fouten
+Hatalarını incele
+Fehler ansehen
+Repasa tus errores
+查看错题
+Разбор ошибок
+
+New questions
+Nieuwe vragen
+Yeni sorular
+Neue Fragen
+Preguntas nuevas
+换新题
+Новые вопросы
+
+Perfect score! 🎉
+Perfecte score! 🎉
+Tam puan! 🎉
+Volle Punktzahl! 🎉
+¡Pleno! 🎉
+满分！🎉
+Идеально! 🎉
+
+Great job!
+Goed gedaan!
+Harika!
+Super gemacht!
+¡Muy bien!
+太棒了！
+Отлично!
+
+Good effort!
+Mooie poging!
+Güzel deneme!
+Guter Versuch!
+¡Buen intento!
+不错的尝试！
+Хорошая попытка!
+
+Keep going, you’re learning!
+Ga door, je leert!
+Devam, öğreniyorsun!
+Weiter so, du lernst!
+¡Sigue, estás aprendiendo!
+继续，你在进步！
+Продолжай, ты учишься!
+
+Line {n} of {n1}
+Regel {n} van {n1}
+Satır {n}/{n1}
+Zeile {n} von {n1}
+Línea {n} de {n1}
+第 {n}/{n1} 行
+Строка {n} из {n1}
+
+Play line
+Regel afspelen
+Satırı çal
+Zeile abspielen
+Reproducir línea
+播放本行
+Проиграть строку
+
+Slower
+Langzamer
+Daha yavaş
+Langsamer
+Más lento
+慢一点
+Медленнее
+
+Type what you hear…
+Typ wat je hoort…
+Duyduğunu yaz…
+Tippe, was du hörst…
+Escribe lo que oyes…
+输入你听到的内容…
+Напиши, что слышишь…
+
+Show translation
+Vertaling tonen
+Çeviriyi göster
+Übersetzung zeigen
+Mostrar traducción
+显示翻译
+Показать перевод
+
+Tip: press Enter to check. Accents that are slightly off still count for most points.
+Tip: Enter om te controleren. Kleine accentfouten tellen grotendeels mee.
+İpucu: kontrol için Enter. Küçük aksan hataları çoğunlukla puan alır.
+Tipp: Enter zum Prüfen. Kleine Akzentfehler zählen größtenteils.
+Consejo: Enter para comprobar. Los acentos casi correctos puntúan.
+提示：按回车检查。重音符号略有偏差仍可得大部分分。
+Совет: Enter — проверить. Мелкие ошибки в акцентах почти не в счёт.
+
+Key words
+Kernwoorden
+Anahtar kelimeler
+Schlüsselwörter
+Palabras clave
+关键词
+Ключевые слова
+
+Useful words from this video
+Handige woorden uit deze video
+Bu videodan faydalı kelimeler
+Nützliche Wörter aus dem Video
+Palabras útiles de este vídeo
+本视频的实用词汇
+Полезные слова из видео
+
+Saved from this video
+Bewaard uit deze video
+Bu videodan kaydedilenler
+Aus diesem Video gespeichert
+Guardadas de este vídeo
+本视频已保存
+Сохранено из видео
+
+Tap any word in the transcript to save it.
+Tik op een woord in het transcript om het te bewaren.
+Kaydetmek için dökümdeki bir kelimeye dokun.
+Wort im Transkript antippen, um es zu speichern.
+Toca una palabra de la transcripción para guardarla.
+点文字稿中的单词即可保存。
+Нажми слово в транскрипте, чтобы сохранить.
+
+Videos with subtitles picked for your languages, level and interests.
+Video's met ondertitels, gekozen voor jouw talen, niveau en interesses.
+Dillerine, seviyene ve ilgine göre seçilmiş altyazılı videolar.
+Videos mit Untertiteln passend zu Sprachen, Niveau und Interessen.
+Vídeos con subtítulos según tus idiomas, nivel e intereses.
+按你的语言、水平和兴趣挑选的带字幕视频。
+Видео с субтитрами под твои языки, уровень и интересы.
+
+Which language are you learning?
+Welke taal leer je?
+Hangi dili öğreniyorsun?
+Welche Sprache lernst du?
+¿Qué idioma aprendes?
+你在学哪种语言？
+Какой язык ты учишь?
+
+Choose one or more languages to get recommendations.
+Kies een of meer talen voor aanbevelingen.
+Öneri için bir veya daha fazla dil seç.
+Wähle Sprachen für Empfehlungen.
+Elige idiomas para recibir recomendaciones.
+选择一种或多种语言以获得推荐。
+Выбери языки для рекомендаций.
+
+Choose languages
+Talen kiezen
+Dil seç
+Sprachen wählen
+Elegir idiomas
+选择语言
+Выбрать языки
+
+Languages you’re learning
+Talen die je leert
+Öğrendiğin diller
+Deine Lernsprachen
+Idiomas que aprendes
+正在学的语言
+Языки, которые учишь
+
+Add language
+Taal toevoegen
+Dil ekle
+Sprache hinzufügen
+Añadir idioma
+添加语言
+Добавить язык
+
+Results for
+Resultaten voor
+Sonuçlar:
+Ergebnisse für
+Resultados de
+搜索结果：
+Результаты по
+
+all with subtitles
+allemaal met ondertitels
+hepsi altyazılı
+alle mit Untertiteln
+todos con subtítulos
+均带字幕
+все с субтитрами
+
+Start here
+Begin hier
+Buradan başla
+Hier starten
+Empieza aquí
+从这里开始
+Начни здесь
+
+Popular channels for learners
+Populaire kanalen voor leerlingen
+Öğrenenler için popüler kanallar
+Beliebte Kanäle für Lernende
+Canales populares para estudiantes
+学习者热门频道
+Популярные каналы для учащихся
+
+Find more on YouTube
+Meer op YouTube
+YouTube'da daha fazlası
+Mehr auf YouTube
+Más en YouTube
+在 YouTube 上找更多
+Ещё на YouTube
+
+Opens YouTube with the subtitles filter on. Copy a video link and paste it on the home page.
+Opent YouTube met het ondertitelfilter aan. Kopieer een videolink en plak die op de startpagina.
+YouTube'u altyazı filtresiyle açar. Video bağlantısını kopyalayıp ana sayfaya yapıştır.
+Öffnet YouTube mit Untertitelfilter. Videolink kopieren und auf der Startseite einfügen.
+Abre YouTube con filtro de subtítulos. Copia un enlace y pégalo en el inicio.
+打开带字幕筛选的 YouTube。复制视频链接粘贴到首页。
+Откроет YouTube с фильтром субтитров. Скопируй ссылку и вставь на главной.
+
+Video recommendations inside Tropyglot appear automatically once the free Worker is set up (README step 2).
+Videotips verschijnen in Tropyglot zodra de gratis Worker is ingesteld (README stap 2).
+Ücretsiz Worker kurulunca video önerileri Tropyglot içinde görünür (README 2. adım).
+Videoempfehlungen erscheinen, sobald der kostenlose Worker eingerichtet ist (README Schritt 2).
+Las recomendaciones aparecen al configurar el Worker gratis (README paso 2).
+设置免费 Worker 后，推荐视频会显示在 Tropyglot 内（README 第 2 步）。
+Рекомендации появятся после настройки бесплатного Worker (README, шаг 2).
+
+Everyday life
+Dagelijks leven
+Günlük hayat
+Alltag
+Vida diaria
+日常生活
+Повседневная жизнь
+
+Stories
+Verhalen
+Hikâyeler
+Geschichten
+Historias
+故事
+Истории
+
+Interviews
+Interviews
+Röportajlar
+Interviews
+Entrevistas
+访谈
+Интервью
+
+Culture
+Cultuur
+Kültür
+Kultur
+Cultura
+文化
+Культура
+
+News
+Nieuws
+Haberler
+Nachrichten
+Noticias
+新闻
+Новости
+
+Science
+Wetenschap
+Bilim
+Wissenschaft
+Ciencia
+科学
+Наука
+
+Music
+Muziek
+Müzik
+Musik
+Música
+音乐
+Музыка
+
+Every word you save is scheduled for review at the right moment.
+Elk bewaard woord komt op het juiste moment terug.
+Kaydettiğin her kelime doğru anda tekrara gelir.
+Jedes gespeicherte Wort kommt zur richtigen Zeit zurück.
+Cada palabra guardada se repasa en su momento.
+保存的每个单词都会在合适时间安排复习。
+Каждое слово вернётся на повторение вовремя.
+
+Add word
+Woord toevoegen
+Kelime ekle
+Wort hinzufügen
+Añadir palabra
+添加单词
+Добавить слово
+
+Export (CSV / Anki)
+Exporteren (CSV / Anki)
+Dışa aktar (CSV / Anki)
+Exportieren (CSV / Anki)
+Exportar (CSV / Anki)
+导出 (CSV / Anki)
+Экспорт (CSV / Anki)
+
+Due now
+Nu aan de beurt
+Sırası gelen
+Jetzt fällig
+Para hoy
+待复习
+К повторению
+
+Mastered
+Beheerst
+Öğrenildi
+Gemeistert
+Dominadas
+已掌握
+Выучено
+
+1 word ready to review
+1 woord klaar om te herhalen
+1 kelime tekrara hazır
+1 Wort zum Wiederholen
+1 palabra lista para repasar
+1 个单词可复习
+1 слово ждёт повторения
+
+{n} words ready to review
+{n} woorden klaar om te herhalen
+{n} kelime tekrara hazır
+{n} Wörter zum Wiederholen
+{n} palabras listas para repasar
+{n} 个单词可复习
+{n} слово ждёт повторения|{n} слова ждут повторения|{n} слов ждут повторения
+
+All caught up!
+Helemaal bij!
+Hepsi tamam!
+Alles erledigt!
+¡Todo al día!
+全部完成！
+Всё сделано!
+
+No words are due right now. Come back later or learn new words from a video.
+Nu niets te herhalen. Kom later terug of leer nieuwe woorden uit een video.
+Şu an tekrar yok. Sonra gel veya videodan yeni kelime öğren.
+Gerade nichts fällig. Komm später wieder oder lerne neue Wörter.
+Nada pendiente. Vuelve luego o aprende palabras nuevas.
+现在没有要复习的。稍后再来或从视频学新词。
+Повторять нечего. Зайди позже или выучи новые слова из видео.
+
+Spaced repetition shows each word just before you would forget it.
+Gespreid herhalen toont elk woord vlak voor je het zou vergeten.
+Aralıklı tekrar, her kelimeyi unutmadan hemen önce gösterir.
+Verteiltes Wiederholen zeigt jedes Wort kurz vor dem Vergessen.
+El repaso espaciado muestra cada palabra justo antes de olvidarla.
+间隔重复会在你快忘记前显示单词。
+Интервальное повторение показывает слово, пока ты его не забыл.
+
+Search words…
+Woorden zoeken…
+Kelime ara…
+Wörter suchen…
+Buscar palabras…
+搜索单词…
+Поиск слов…
+
+No words yet
+Nog geen woorden
+Henüz kelime yok
+Noch keine Wörter
+Aún no hay palabras
+还没有单词
+Слов пока нет
+
+Tap words in a video’s transcript to save them here.
+Tik op woorden in een transcript om ze hier te bewaren.
+Buraya kaydetmek için dökümdeki kelimelere dokun.
+Wörter im Transkript antippen, um sie hier zu sammeln.
+Toca palabras en una transcripción para guardarlas aquí.
+点文字稿中的单词即可保存到这里。
+Нажимай слова в транскрипте — они появятся здесь.
+
+Memory strength
+Geheugensterkte
+Hafıza gücü
+Gedächtnisstärke
+Fuerza de memoria
+记忆强度
+Прочность памяти
+
+Delete this word?
+Dit woord verwijderen?
+Bu kelime silinsin mi?
+Dieses Wort löschen?
+¿Borrar esta palabra?
+删除这个单词？
+Удалить это слово?
+
+Downloaded
+Gedownload
+İndirildi
+Heruntergeladen
+Descargado
+已下载
+Скачано
+
+Word
+Woord
+Kelime
+Wort
+Palabra
+单词
+Слово
+
+filled in automatically if empty
+leeg laten om automatisch in te vullen
+boşsa otomatik doldurulur
+leer lassen zum automatischen Ausfüllen
+se rellena sola si queda vacía
+留空则自动填写
+заполнится само, если пусто
+
+You already saved this word.
+Dit woord heb je al bewaard.
+Bu kelimeyi zaten kaydettin.
+Dieses Wort hast du schon gespeichert.
+Ya habías guardado esta palabra.
+这个单词已保存过。
+Это слово уже сохранено.
+
+Keep learning
+Doorgaan met leren
+Öğrenmeye devam
+Weiterlernen
+Seguir aprendiendo
+继续学习
+Учиться дальше
+
+Review complete!
+Herhaling klaar!
+Tekrar bitti!
+Wiederholung fertig!
+¡Repaso completado!
+复习完成！
+Повторение окончено!
+
+You reviewed 1 card.
+Je herhaalde 1 kaart.
+1 kart tekrar ettin.
+1 Karte wiederholt.
+Repasaste 1 tarjeta.
+你复习了 1 张卡片。
+Повторена 1 карточка.
+
+You reviewed {n} cards.
+Je herhaalde {n} kaarten.
+{n} kart tekrar ettin.
+{n} Karten wiederholt.
+Repasaste {n} tarjetas.
+你复习了 {n} 张卡片。
+Повторена {n} карточка.|Повторено {n} карточки.|Повторено {n} карточек.
+
+Your progress
+Je voortgang
+İlerlemen
+Dein Fortschritt
+Tu progreso
+你的进度
+Твой прогресс
+
+Everything you’ve achieved so far.
+Alles wat je tot nu toe hebt bereikt.
+Şimdiye kadar başardıkların.
+Alles, was du bisher erreicht hast.
+Todo lo que has logrado.
+你目前的所有成果。
+Всё, чего ты уже достиг.
+
+Saved in this browser. Sign in to TropVerse to have it on all your devices.
+Bewaard in deze browser. Log in bij TropVerse voor al je apparaten.
+Bu tarayıcıda kayıtlı. Tüm cihazlar için TropVerse'e giriş yap.
+Im Browser gespeichert. Mit TropVerse-Anmeldung auf allen Geräten.
+Guardado en este navegador. Entra en TropVerse para tenerlo en todos.
+保存在本浏览器。登录 TropVerse 可在所有设备使用。
+Сохранено в браузере. Войди в TropVerse для всех устройств.
+
+Level
+Niveau
+Seviye
+Level
+Nivel
+等级
+Уровень
+
+{n} XP to the next level
+{n} XP tot het volgende niveau
+Sonraki seviyeye {n} XP
+{n} XP bis zum nächsten Level
+{n} XP para el siguiente nivel
+距下一级 {n} XP
+{n} XP до следующего уровня
+
+best
+beste
+en iyi
+Rekord
+récord
+最佳
+рекорд
+
+Videos completed
+Video's voltooid
+Biten videolar
+Fertige Videos
+Vídeos completados
+完成视频
+Пройдено видео
+
+Minutes watched
+Minuten gekeken
+İzlenen dakika
+Minuten gesehen
+Minutos vistos
+观看分钟
+Минут просмотра
+
+Words saved
+Woorden bewaard
+Kaydedilen kelime
+Gespeicherte Wörter
+Palabras guardadas
+保存单词
+Сохранено слов
+
+Quizzes
+Quizzen
+Testler
+Quiz
+Tests
+测验
+Тесты
+
+Quiz accuracy
+Quiznauwkeurigheid
+Test doğruluğu
+Quiz-Trefferquote
+Acierto en tests
+测验正确率
+Точность в тестах
+
+Dictations
+Dictees
+Yazdırmalar
+Diktate
+Dictados
+听写
+Диктанты
+
+Reviews
+Herhalingen
+Tekrarlar
+Wiederholungen
+Repasos
+复习
+Повторения
+
+Last 30 days
+Laatste 30 dagen
+Son 30 gün
+Letzte 30 Tage
+Últimos 30 días
+最近 30 天
+Последние 30 дней
+
+Line = daily goal ({n} XP)
+Lijn = dagdoel ({n} XP)
+Çizgi = günlük hedef ({n} XP)
+Linie = Tagesziel ({n} XP)
+Línea = meta diaria ({n} XP)
+线 = 每日目标 ({n} XP)
+Линия — цель на день ({n} XP)
+
+Earn XP by watching, quizzing and reviewing.
+Verdien XP met kijken, quizzen en herhalen.
+İzleyerek, test çözerek ve tekrarla XP kazan.
+XP durch Ansehen, Quiz und Wiederholen.
+Gana XP viendo, haciendo tests y repasando.
+通过观看、测验和复习赚 XP。
+XP за просмотр, тесты и повторение.
+
+Achievements
+Prestaties
+Başarımlar
+Erfolge
+Logros
+成就
+Достижения
+
+Videos you study appear here.
+Video's die je leert verschijnen hier.
+Çalıştığın videolar burada görünür.
+Gelernte Videos erscheinen hier.
+Los vídeos que estudies aparecerán aquí.
+学过的视频会显示在这里。
+Здесь появятся изученные видео.
+
+Achievement unlocked
+Prestatie behaald
+Başarım açıldı
+Erfolg freigeschaltet
+Logro desbloqueado
+解锁成就
+Достижение открыто
+
+First video
+Eerste video
+İlk video
+Erstes Video
+Primer vídeo
+第一个视频
+Первое видео
+
+Finish your first video
+Voltooi je eerste video
+İlk videonu bitir
+Erstes Video abschließen
+Termina tu primer vídeo
+看完第一个视频
+Заверши первое видео
+
+Quiz taker
+Quizdeelnemer
+Testçi
+Quizteilnehmer
+Concursante
+答题者
+Участник тестов
+
+Complete a quiz
+Voltooi een quiz
+Bir test bitir
+Ein Quiz abschließen
+Completa un test
+完成一次测验
+Пройди тест
+
+Perfectionist
+Perfectionist
+Mükemmeliyetçi
+Perfektionist
+Perfeccionista
+完美主义者
+Перфекционист
+
+Get every quiz question right
+Alle quizvragen goed
+Tüm test sorularını doğru yap
+Alle Quizfragen richtig
+Acierta todas las preguntas
+测验全对
+Ответь на всё верно
+
+On fire
+In vuur en vlam
+Alev aldın
+In Flammen
+En racha
+火力全开
+В огне
+
+Learn 3 days in a row
+Leer 3 dagen op rij
+3 gün üst üste öğren
+3 Tage in Folge lernen
+Aprende 3 días seguidos
+连续学习 3 天
+Учись 3 дня подряд
+
+Volcano
+Vulkaan
+Volkan
+Vulkan
+Volcán
+火山
+Вулкан
+
+Learn 7 days in a row
+Leer 7 dagen op rij
+7 gün üst üste öğren
+7 Tage in Folge lernen
+Aprende 7 días seguidos
+连续学习 7 天
+Учись 7 дней подряд
+
+Sunshine
+Zonneschijn
+Gün ışığı
+Sonnenschein
+Sol radiante
+阳光
+Солнце
+
+Learn 30 days in a row
+Leer 30 dagen op rij
+30 gün üst üste öğren
+30 Tage in Folge lernen
+Aprende 30 días seguidos
+连续学习 30 天
+Учись 30 дней подряд
+
+Seedling
+Zaailing
+Fidan
+Sämling
+Brote
+幼苗
+Росток
+
+Save 10 words
+Bewaar 10 woorden
+10 kelime kaydet
+10 Wörter speichern
+Guarda 10 palabras
+保存 10 个单词
+Сохрани 10 слов
+
+Palm tree
+Palmboom
+Palmiye
+Palme
+Palmera
+棕榈树
+Пальма
+
+Save 100 words
+Bewaar 100 woorden
+100 kelime kaydet
+100 Wörter speichern
+Guarda 100 palabras
+保存 100 个单词
+Сохрани 100 слов
+
+Star learner
+Sterleerling
+Yıldız öğrenci
+Starschüler
+Estudiante estrella
+明星学员
+Звёздный ученик
+
+Earn 1,000 XP
+Verdien 1.000 XP
+1.000 XP kazan
+1.000 XP sammeln
+Gana 1.000 XP
+获得 1,000 XP
+Набери 1000 XP
+
+Earn 50 XP in 3 languages
+Verdien 50 XP in 3 talen
+3 dilde 50 XP kazan
+50 XP in 3 Sprachen
+Gana 50 XP en 3 idiomas
+在 3 种语言中各得 50 XP
+Набери 50 XP на 3 языках
+
+Sharp ears
+Scherpe oren
+Keskin kulak
+Gute Ohren
+Oído fino
+耳聪
+Острый слух
+
+Complete 25 dictations
+Voltooi 25 dictees
+25 yazdırma bitir
+25 Diktate schaffen
+Completa 25 dictados
+完成 25 次听写
+Напиши 25 диктантов
+
+Memory master
+Geheugenmeester
+Hafıza ustası
+Gedächtnismeister
+Maestro de la memoria
+记忆大师
+Мастер памяти
+
+Review 100 flashcards
+Herhaal 100 kaartjes
+100 kart tekrar et
+100 Karten wiederholen
+Repasa 100 tarjetas
+复习 100 张卡片
+Повтори 100 карточек
+
+Daily goal reached! Great work.
+Dagdoel gehaald! Goed werk.
+Günlük hedef tamam! Aferin.
+Tagesziel erreicht! Stark.
+¡Meta diaria cumplida!
+今日目标达成！干得好。
+Цель дня выполнена! Молодец.
+
+Who learned the most? XP is earned by watching, quizzes, dictation and reviews.
+Wie leerde het meest? XP komt van kijken, quizzen, dictee en herhalen.
+En çok kim öğrendi? XP izleme, test, yazdırma ve tekrardan gelir.
+Wer hat am meisten gelernt? XP gibt es fürs Ansehen, Quiz, Diktat und Wiederholen.
+¿Quién aprendió más? XP por ver, tests, dictados y repasos.
+谁学得最多？观看、测验、听写和复习都能得 XP。
+Кто выучил больше? XP за просмотр, тесты, диктанты и повторения.
+
+All languages
+Alle talen
+Tüm diller
+Alle Sprachen
+Todos los idiomas
+所有语言
+Все языки
+
+All time
+Ooit
+Tüm zamanlar
+Gesamt
+Histórico
+总榜
+За всё время
+
+you
+jij
+sen
+du
+tú
+你
+ты
+
+1 language
+1 taal
+1 dil
+1 Sprache
+1 idioma
+1 种语言
+1 язык
+
+{n} languages
+{n} talen
+{n} dil
+{n} Sprachen
+{n} idiomas
+{n} 种语言
+{n} язык|{n} языка|{n} языков
+
+Create an account to appear on the leaderboard.
+Maak een account om op de ranglijst te komen.
+Sıralamada görünmek için hesap aç.
+Konto erstellen, um in der Rangliste zu erscheinen.
+Crea una cuenta para salir en la clasificación.
+注册账号即可上榜。
+Заведи аккаунт, чтобы попасть в рейтинг.
+
+No one here yet. Be the first!
+Nog niemand. Wees de eerste!
+Henüz kimse yok. İlk sen ol!
+Noch niemand. Sei die Nummer eins!
+Aún no hay nadie. ¡Estrénala!
+还没有人，快来抢第一！
+Пока никого. Стань первым!
+
+The leaderboard could not be loaded.
+De ranglijst kon niet laden.
+Sıralama yüklenemedi.
+Rangliste konnte nicht laden.
+No se pudo cargar la clasificación.
+排行榜加载失败。
+Не удалось загрузить рейтинг.
+
+This leaderboard shows accounts on this device. The website owner can enable a worldwide leaderboard (README step 3).
+Deze ranglijst toont accounts op dit apparaat. De site-eigenaar kan een wereldranglijst aanzetten (README stap 3).
+Bu sıralama bu cihazdaki hesapları gösterir. Site sahibi dünya sıralamasını açabilir (README 3. adım).
+Zeigt Konten auf diesem Gerät. Der Betreiber kann eine weltweite Rangliste aktivieren (README Schritt 3).
+Muestra cuentas de este dispositivo. El dueño puede activar una mundial (README paso 3).
+此榜仅显示本设备账号。站长可开启全球排行榜（README 第 3 步）。
+Здесь аккаунты этого устройства. Владелец может включить мировой рейтинг (README, шаг 3).
+
+Welcome back
+Welkom terug
+Tekrar hoş geldin
+Willkommen zurück
+Hola de nuevo
+欢迎回来
+С возвращением
+
+Log in to continue your streak.
+Log in om je reeks voort te zetten.
+Serine devam etmek için giriş yap.
+Anmelden und Serie fortsetzen.
+Entra para seguir tu racha.
+登录以延续连续记录。
+Войди, чтобы продолжить серию.
+
+Email or username
+E-mail of gebruikersnaam
+E-posta veya kullanıcı adı
+E-Mail oder Benutzername
+Correo o usuario
+邮箱或用户名
+Почта или имя
+
+No account yet?
+Nog geen account?
+Hesabın yok mu?
+Noch kein Konto?
+¿No tienes cuenta?
+还没有账号？
+Нет аккаунта?
+
+Already have an account?
+Heb je al een account?
+Zaten hesabın var mı?
+Schon ein Konto?
+¿Ya tienes cuenta?
+已有账号？
+Уже есть аккаунт?
+
+Username
+Gebruikersnaam
+Kullanıcı adı
+Benutzername
+Usuario
+用户名
+Имя пользователя
+
+2–24 letters, numbers, dots, dashes or underscores. Shown on the leaderboard.
+2–24 letters, cijfers, punten, streepjes of underscores. Zichtbaar op de ranglijst.
+2–24 harf, rakam, nokta, tire veya alt çizgi. Sıralamada görünür.
+2–24 Buchstaben, Zahlen, Punkte, Binde- oder Unterstriche. In der Rangliste sichtbar.
+2–24 letras, números, puntos, guiones o guiones bajos. Visible en la clasificación.
+2–24 个字母、数字、点、短横或下划线，显示在排行榜。
+2–24 буквы, цифры, точки, дефисы или «_». Видно в рейтинге.
+
+At least 6 characters.
+Minstens 6 tekens.
+En az 6 karakter.
+Mindestens 6 Zeichen.
+Mínimo 6 caracteres.
+至少 6 个字符。
+Не меньше 6 символов.
+
+I speak (translate into)
+Ik spreek (vertalen naar)
+Konuştuğum dil (çeviri)
+Ich spreche (Übersetzung in)
+Hablo (traducir a)
+我说（翻译为）
+Я говорю (перевод на)
+
+Free forever. Track your progress and join the leaderboard.
+Altijd gratis. Volg je voortgang en doe mee aan de ranglijst.
+Sonsuza dek ücretsiz. İlerlemeni takip et, sıralamaya katıl.
+Dauerhaft gratis. Fortschritt verfolgen, Rangliste mitmachen.
+Gratis siempre. Sigue tu progreso y entra en la clasificación.
+永久免费。追踪进度，加入排行榜。
+Бесплатно навсегда. Следи за прогрессом и участвуй в рейтинге.
+
+Check your email
+Check je e-mail
+E-postanı kontrol et
+Prüf deine E-Mails
+Revisa tu correo
+查看邮箱
+Проверь почту
+
+We sent a confirmation link to {x}. Click it, then log in.
+We stuurden een bevestigingslink naar {x}. Klik erop en log in.
+{x} adresine onay bağlantısı gönderdik. Tıkla, sonra giriş yap.
+Bestätigungslink an {x} gesendet. Anklicken, dann anmelden.
+Enviamos un enlace a {x}. Púlsalo y entra.
+确认链接已发送至 {x}。点击后登录。
+Ссылка отправлена на {x}. Перейди по ней и войди.
+
+Account created! Welcome to Tropyglot.
+Account gemaakt! Welkom bij Tropyglot.
+Hesap açıldı! Tropyglot'a hoş geldin.
+Konto erstellt! Willkommen bei Tropyglot.
+¡Cuenta creada! Bienvenido a Tropyglot.
+账号已创建！欢迎来到 Tropyglot。
+Аккаунт создан! Добро пожаловать в Tropyglot.
+
+Welcome back, {x}!
+Welkom terug, {x}!
+Tekrar hoş geldin, {x}!
+Willkommen zurück, {x}!
+¡Hola de nuevo, {x}!
+欢迎回来，{x}！
+С возвращением, {x}!
+
+Accounts are stored in this browser on this device.
+Accounts staan in deze browser op dit apparaat.
+Hesaplar bu cihazdaki tarayıcıda saklanır.
+Konten liegen im Browser dieses Geräts.
+Las cuentas se guardan en este navegador.
+账号保存在本设备的浏览器中。
+Аккаунты хранятся в этом браузере.
+
+Usernames need 2–24 letters, numbers, dots, dashes or underscores.
+Gebruikersnamen: 2–24 letters, cijfers, punten, streepjes of underscores.
+Kullanıcı adı 2–24 harf, rakam, nokta, tire veya alt çizgi olmalı.
+Benutzernamen: 2–24 Buchstaben, Zahlen, Punkte, Binde- oder Unterstriche.
+El usuario requiere 2–24 letras, números, puntos o guiones.
+用户名需为 2–24 个字母、数字、点、短横或下划线。
+Имя: 2–24 буквы, цифры, точки, дефисы или «_».
+
+Please enter a valid email address.
+Voer een geldig e-mailadres in.
+Geçerli bir e-posta gir.
+Bitte gültige E-Mail eingeben.
+Introduce un correo válido.
+请输入有效邮箱。
+Введи правильный адрес почты.
+
+Your password needs at least 6 characters.
+Je wachtwoord moet minstens 6 tekens zijn.
+Şifre en az 6 karakter olmalı.
+Das Passwort braucht mindestens 6 Zeichen.
+La contraseña necesita al menos 6 caracteres.
+密码至少需要 6 个字符。
+В пароле нужно не меньше 6 символов.
+
+That username is already taken.
+Die gebruikersnaam is al bezet.
+Bu kullanıcı adı alınmış.
+Benutzername schon vergeben.
+Ese usuario ya está en uso.
+该用户名已被使用。
+Это имя уже занято.
+
+An account with this email already exists.
+Er bestaat al een account met dit e-mailadres.
+Bu e-postayla bir hesap zaten var.
+Mit dieser E-Mail gibt es schon ein Konto.
+Ya existe una cuenta con este correo.
+该邮箱已注册。
+Аккаунт с этой почтой уже есть.
+
+Wrong email/username or password.
+Verkeerde e-mail/gebruikersnaam of wachtwoord.
+E-posta/kullanıcı adı veya şifre yanlış.
+E-Mail/Benutzername oder Passwort falsch.
+Correo/usuario o contraseña incorrectos.
+邮箱/用户名或密码错误。
+Неверная почта/имя или пароль.
+
+Please confirm your email address first (check your inbox).
+Bevestig eerst je e-mailadres (check je inbox).
+Önce e-postanı onayla (gelen kutuna bak).
+Bitte erst E-Mail bestätigen (Posteingang).
+Confirma antes tu correo (mira la bandeja).
+请先验证邮箱（查看收件箱）。
+Сначала подтверди почту (проверь входящие).
+
+Too many attempts. Please wait a moment.
+Te veel pogingen. Wacht even.
+Çok fazla deneme. Biraz bekle.
+Zu viele Versuche. Kurz warten.
+Demasiados intentos. Espera un momento.
+尝试次数过多，请稍候。
+Слишком много попыток. Подожди немного.
+
+Something went wrong. Please try again.
+Er ging iets mis. Probeer opnieuw.
+Bir şeyler ters gitti. Tekrar dene.
+Etwas ging schief. Bitte erneut versuchen.
+Algo ha fallado. Inténtalo de nuevo.
+出错了，请重试。
+Что-то пошло не так. Попробуй ещё раз.
+
+That file is not a Tropyglot backup.
+Dat is geen Tropyglot-back-up.
+Bu bir Tropyglot yedeği değil.
+Das ist kein Tropyglot-Backup.
+No es una copia de Tropyglot.
+这不是 Tropyglot 备份文件。
+Это не резервная копия Tropyglot.
+
+Saved in
+Bewaard in
+Kayıt yeri
+Gespeichert in
+Guardado en
+保存位置
+Где хранится
+
+Cloud (all devices)
+Cloud (alle apparaten)
+Bulut (tüm cihazlar)
+Cloud (alle Geräte)
+Nube (todos los dispositivos)
+云端（所有设备）
+Облако (все устройства)
+
+This browser
+Deze browser
+Bu tarayıcı
+Dieser Browser
+Este navegador
+本浏览器
+Этот браузер
+
+You’re learning as a guest. Your progress is saved in this browser.
+Je leert als gast. Voortgang staat in deze browser.
+Misafir olarak öğreniyorsun. İlerleme bu tarayıcıda.
+Du lernst als Gast. Fortschritt liegt im Browser.
+Aprendes como invitado. El progreso queda en este navegador.
+你以访客身份学习，进度保存在本浏览器。
+Ты учишься как гость. Прогресс в этом браузере.
+
+Interface language
+Taal van de interface
+Arayüz dili
+Oberflächensprache
+Idioma de la interfaz
+界面语言
+Язык интерфейса
+
+The language of menus and buttons.
+De taal van menu's en knoppen.
+Menü ve düğmelerin dili.
+Sprache von Menüs und Schaltflächen.
+El idioma de menús y botones.
+菜单和按钮的语言。
+Язык меню и кнопок.
+
+Same as translation
+Zelfde als vertaling
+Çeviri diliyle aynı
+Wie Übersetzung
+Igual que la traducción
+与翻译语言相同
+Как язык перевода
+
+Built in: {x}. Other languages are translated automatically.
+Ingebouwd: {x}. Andere talen worden automatisch vertaald.
+Yerleşik: {x}. Diğer diller otomatik çevrilir.
+Eingebaut: {x}. Andere Sprachen werden automatisch übersetzt.
+Incluidos: {x}. Los demás se traducen solos.
+内置：{x}。其他语言自动翻译。
+Встроено: {x}. Другие языки переводятся автоматически.
+
+None yet
+Nog geen
+Henüz yok
+Noch keine
+Ninguno aún
+暂无
+Пока нет
+
+Interests
+Interesses
+İlgi alanları
+Interessen
+Intereses
+兴趣
+Интересы
+
+Goals & study
+Doelen en studie
+Hedefler ve çalışma
+Ziele & Lernen
+Metas y estudio
+目标与学习
+Цели и учёба
+
+Daily goal
+Dagdoel
+Günlük hedef
+Tagesziel
+Meta diaria
+每日目标
+Цель на день
+
+Regular
+Normaal
+Normal
+Normal
+Normal
+常规
+Обычный
+
+Serious
+Serieus
+Ciddi
+Ernsthaft
+Serio
+认真
+Серьёзный
+
+Intense
+Intensief
+Yoğun
+Intensiv
+Intenso
+高强度
+Интенсивный
+
+Save missed quiz words
+Gemiste quizwoorden bewaren
+Kaçırılan test kelimelerini kaydet
+Verpasste Quizwörter speichern
+Guardar palabras falladas
+保存答错的单词
+Сохранять ошибочные слова
+
+Words you get wrong are added to your review deck.
+Foute woorden gaan naar je herhaalstapel.
+Yanlış yaptığın kelimeler tekrar destene eklenir.
+Falsche Wörter kommen in den Wiederholstapel.
+Las que falles se añaden al repaso.
+答错的单词会加入复习卡组。
+Ошибочные слова попадают в повторение.
+
+Voice speed
+Spreeksnelheid
+Ses hızı
+Sprechtempo
+Velocidad de voz
+语速
+Скорость голоса
+
+For words and lessons read aloud by your device.
+Voor woorden en lessen die je apparaat voorleest.
+Cihazının okuduğu kelime ve dersler için.
+Für vom Gerät vorgelesene Wörter und Lektionen.
+Para palabras y lecciones leídas por el dispositivo.
+用于设备朗读的单词和课程。
+Для слов и уроков, читаемых устройством.
+
+Appearance
+Weergave
+Görünüm
+Darstellung
+Apariencia
+外观
+Оформление
+
+Automatic
+Automatisch
+Otomatik
+Automatisch
+Automático
+自动
+Авто
+
+Backup imported.
+Back-up geïmporteerd.
+Yedek içe aktarıldı.
+Backup importiert.
+Copia importada.
+备份已导入。
+Копия импортирована.
+
+No subtitles were received
+Geen ondertitels ontvangen
+Altyazı alınmadı
+Keine Untertitel erhalten
+No llegaron subtítulos
+未收到字幕
+Субтитры не получены
+
+This deletes your XP, words, history and achievements. Your settings stay. This cannot be undone.
+Dit wist je XP, woorden, geschiedenis en prestaties. Instellingen blijven. Niet terug te draaien.
+XP, kelimeler, geçmiş ve başarımlar silinir. Ayarlar kalır. Geri alınamaz.
+Löscht XP, Wörter, Verlauf und Erfolge. Einstellungen bleiben. Unwiderruflich.
+Borra XP, palabras, historial y logros. Los ajustes se mantienen. No se puede deshacer.
+将删除 XP、单词、历史和成就，设置保留。无法撤销。
+Удалит XP, слова, историю и достижения. Настройки останутся. Отменить нельзя.
+
+Your account and all its data will be deleted permanently. This cannot be undone.
+Je account en alle gegevens worden definitief verwijderd. Niet terug te draaien.
+Hesabın ve tüm verileri kalıcı olarak silinecek. Geri alınamaz.
+Konto und alle Daten werden endgültig gelöscht. Unwiderruflich.
+Tu cuenta y sus datos se borrarán para siempre. No se puede deshacer.
+账号及所有数据将永久删除，无法撤销。
+Аккаунт и все данные будут удалены навсегда. Отменить нельзя.
+
+Your account was deleted.
+Je account is verwijderd.
+Hesabın silindi.
+Dein Konto wurde gelöscht.
+Tu cuenta se ha borrado.
+账号已删除。
+Аккаунт удалён.
+
+Connections (for the website owner)
+Koppelingen (voor de site-eigenaar)
+Bağlantılar (site sahibi için)
+Verbindungen (für den Betreiber)
+Conexiones (para el dueño del sitio)
+连接（站长用）
+Подключения (для владельца)
+
+Optional services that power subtitles, recommendations and cloud accounts.
+Optionele diensten voor ondertitels, aanbevelingen en cloudaccounts.
+Altyazı, öneri ve bulut hesapları için isteğe bağlı servisler.
+Optionale Dienste für Untertitel, Empfehlungen und Cloudkonten.
+Servicios opcionales para subtítulos, recomendaciones y cuentas en la nube.
+为字幕、推荐和云账号提供支持的可选服务。
+Дополнительные службы для субтитров, рекомендаций и облачных аккаунтов.
+
+Connected
+Verbonden
+Bağlı
+Verbunden
+Conectado
+已连接
+Подключено
+
+Not connected
+Niet verbonden
+Bağlı değil
+Nicht verbunden
+Sin conexión
+未连接
+Не подключено
+
+Save & test
+Bewaren en testen
+Kaydet ve test et
+Speichern & testen
+Guardar y probar
+保存并测试
+Сохранить и проверить
+
+Save & reload
+Bewaren en herladen
+Kaydet ve yenile
+Speichern & neu laden
+Guardar y recargar
+保存并刷新
+Сохранить и перезагрузить
+
+Set in js/config.js:
+Stel in js/config.js in:
+js/config.js içinde ayarla:
+In js/config.js setzen:
+Configura en js/config.js:
+在 js/config.js 中设置：
+Задай в js/config.js:
+
+Paste your Cloudflare Worker URL to try it in this browser. To enable it for everyone, put it in js/config.js.
+Plak je Cloudflare Worker-URL om hem in deze browser te testen. Voor iedereen: zet hem in js/config.js.
+Bu tarayıcıda denemek için Cloudflare Worker URL'ni yapıştır. Herkes için js/config.js'e koy.
+Cloudflare-Worker-URL zum Testen hier einfügen. Für alle in js/config.js eintragen.
+Pega la URL del Worker para probarla aquí. Para todos, ponla en js/config.js.
+粘贴 Cloudflare Worker 网址在本浏览器试用。要对所有人启用，请写入 js/config.js。
+Вставь URL Cloudflare Worker для пробы здесь. Для всех — в js/config.js.
+
+For worldwide accounts and leaderboard. For everyone, put these in js/config.js.
+Voor wereldwijde accounts en ranglijst. Voor iedereen: zet dit in js/config.js.
+Dünya çapında hesap ve sıralama için. Herkes için js/config.js'e koy.
+Für weltweite Konten und Rangliste. Für alle in js/config.js eintragen.
+Para cuentas y clasificación mundiales. Para todos, en js/config.js.
+用于全球账号和排行榜。要对所有人启用，请写入 js/config.js。
+Для мировых аккаунтов и рейтинга. Для всех — в js/config.js.
+
+Made for curious learners. Not affiliated with YouTube.
+Gemaakt voor nieuwsgierige leerlingen. Niet verbonden aan YouTube.
+Meraklı öğrenciler için. YouTube ile bağlantılı değildir.
+Für neugierige Lernende. Nicht mit YouTube verbunden.
+Para mentes curiosas. Sin afiliación con YouTube.
+为好奇的学习者打造，与 YouTube 无关联。
+Для любознательных. Не связано с YouTube.
+
+Your data stays in your browser, and in your TropVerse account if you sign in. Translations are done by third-party services.
+Je gegevens blijven in je browser, en in je TropVerse-account als je inlogt. Vertalingen komen van externe diensten.
+Verilerin tarayıcında, giriş yaparsan TropVerse hesabında kalır. Çeviriler üçüncü taraf servislerdendir.
+Daten bleiben im Browser, bei Anmeldung auch im TropVerse-Konto. Übersetzungen kommen von Drittanbietern.
+Tus datos se quedan en el navegador, y en tu cuenta TropVerse si entras. Las traducciones son de terceros.
+数据保存在浏览器，登录后也存入 TropVerse 账号。翻译由第三方提供。
+Данные остаются в браузере и в аккаунте TropVerse после входа. Переводят сторонние службы.
+
+Welcome to Tropyglot!
+Welkom bij Tropyglot!
+Tropyglot'a hoş geldin!
+Willkommen bei Tropyglot!
+¡Bienvenido a Tropyglot!
+欢迎来到 Tropyglot！
+Добро пожаловать в Tropyglot!
+
+Which language do you speak? Everything will be translated into it.
+Welke taal spreek je? Alles wordt daarnaar vertaald.
+Hangi dili konuşuyorsun? Her şey ona çevrilecek.
+Welche Sprache sprichst du? Alles wird in sie übersetzt.
+¿Qué idioma hablas? Todo se traducirá a él.
+你说什么语言？所有内容都会翻译成它。
+На каком языке ты говоришь? Всё будет переведено на него.
+
+What do you want to learn?
+Wat wil je leren?
+Ne öğrenmek istiyorsun?
+Was willst du lernen?
+¿Qué quieres aprender?
+你想学什么？
+Что хочешь учить?
+
+Choose one or more languages. You can change this any time.
+Kies een of meer talen. Je kunt dit altijd wijzigen.
+Bir veya daha fazla dil seç. İstediğin zaman değiştirebilirsin.
+Wähle eine oder mehrere. Jederzeit änderbar.
+Elige uno o varios. Puedes cambiarlo cuando quieras.
+选择一种或多种语言，随时可改。
+Выбери один или несколько. Можно изменить позже.
+
+What’s your level?
+Wat is je niveau?
+Seviyen ne?
+Wie ist dein Niveau?
+¿Cuál es tu nivel?
+你的水平如何？
+Какой у тебя уровень?
+
+Let’s go
+Aan de slag
+Hadi başlayalım
+Los geht's
+Vamos
+出发
+Поехали
+
+The Tropyglot button
+De Tropyglot-knop
+Tropyglot düğmesi
+Der Tropyglot-Button
+El botón de Tropyglot
+Tropyglot 按钮
+Кнопка Tropyglot
+
+YouTube only lets your own browser read subtitles, so this little button does it for you: one click on any YouTube video turns it into a Tropyglot lesson.
+Alleen je eigen browser mag ondertitels lezen, dus dit knopje doet het: één klik op een YouTube-video maakt er een les van.
+YouTube altyazıyı yalnız kendi tarayıcına verir; bu küçük düğme halleder: tek tıkla video derse dönüşür.
+Nur dein Browser darf Untertitel lesen, also erledigt das dieser Button: ein Klick macht aus dem Video eine Lektion.
+YouTube solo deja leer subtítulos a tu navegador; con un clic este botón convierte el vídeo en lección.
+YouTube 只让你自己的浏览器读字幕，这个小按钮代劳：在视频上一点即可变成课程。
+Субтитры YouTube отдаёт только твоему браузеру: один клик по кнопке превращает видео в урок.
+
+Show your bookmarks bar
+Toon je bladwijzerbalk
+Yer imleri çubuğunu göster
+Lesezeichenleiste einblenden
+Muestra la barra de marcadores
+显示书签栏
+Покажи панель закладок
+
+Press Ctrl+Shift+B (Windows) or Cmd+Shift+B (Mac). In Safari: View → Show Favorites Bar.
+Druk Ctrl+Shift+B (Windows) of Cmd+Shift+B (Mac). Safari: Weergave → Favorietenbalk.
+Ctrl+Shift+B (Windows) veya Cmd+Shift+B (Mac). Safari: Görünüm → Sık Kullanılanlar Çubuğu.
+Ctrl+Shift+B (Windows) oder Cmd+Shift+B (Mac). Safari: Darstellung → Favoritenleiste.
+Pulsa Ctrl+Shift+B (Windows) o Cmd+Shift+B (Mac). En Safari: Visualización → Barra de favoritos.
+按 Ctrl+Shift+B（Windows）或 Cmd+Shift+B（Mac）。Safari：显示 → 显示个人收藏栏。
+Нажми Ctrl+Shift+B (Windows) или Cmd+Shift+B (Mac). В Safari: Вид → Панель избранного.
+
+Drag this button onto the bar
+Sleep deze knop op de balk
+Bu düğmeyi çubuğa sürükle
+Button in die Leiste ziehen
+Arrastra este botón a la barra
+把按钮拖到书签栏
+Перетащи кнопку на панель
+
+Hold the green button with your mouse and drop it on your bookmarks bar. You only do this once.
+Houd de groene knop vast en laat hem op de bladwijzerbalk vallen. Eenmalig.
+Yeşil düğmeyi fareyle tutup yer imleri çubuğuna bırak. Bir kez yeter.
+Grünen Button mit der Maus auf die Leiste ziehen. Nur einmal nötig.
+Arrastra el botón verde a la barra de marcadores. Solo una vez.
+按住绿色按钮拖到书签栏，只需一次。
+Перетащи зелёную кнопку на панель закладок. Один раз.
+
+Click it on any YouTube video
+Klik erop bij een YouTube-video
+Bir YouTube videosunda tıkla
+Auf einem YouTube-Video klicken
+Púlsalo en un vídeo de YouTube
+在任意视频上点击它
+Нажми её на любом видео
+
+Open a video on YouTube and click “Tropyglot” in your bookmarks bar. A new tab opens with translated subtitles and exercises.
+Open een video op YouTube en klik op “Tropyglot” in je bladwijzerbalk. Er opent een tabblad met vertaalde ondertitels en oefeningen.
+YouTube'da video aç ve yer imlerinden “Tropyglot”a tıkla. Çevirili altyazı ve alıştırmalarla yeni sekme açılır.
+Video öffnen und „Tropyglot“ in der Leiste klicken. Ein neuer Tab mit übersetzten Untertiteln und Übungen öffnet sich.
+Abre un vídeo y pulsa “Tropyglot” en tus marcadores. Se abre una pestaña con subtítulos traducidos y ejercicios.
+打开视频，点书签栏中的“Tropyglot”。新标签页会显示翻译字幕和练习。
+Открой видео и нажми «Tropyglot» на панели. Откроется вкладка с переводом и упражнениями.
+
+Drag me to your bookmarks bar
+Sleep mij naar je bladwijzerbalk
+Beni yer imleri çubuğuna sürükle
+Zieh mich in die Lesezeichenleiste
+Arrástrame a tus marcadores
+把我拖到书签栏
+Перетащи меня на панель закладок
+
+Can’t drag it?
+Lukt slepen niet?
+Sürükleyemiyor musun?
+Ziehen klappt nicht?
+¿No puedes arrastrar?
+拖不动？
+Не получается перетащить?
+
+Copy the code, create a new bookmark named Tropyglot and paste the code as its address (URL).
+Kopieer de code, maak een bladwijzer Tropyglot en plak de code als adres (URL).
+Kodu kopyala, Tropyglot adlı yer imi oluştur ve kodu adres (URL) olarak yapıştır.
+Code kopieren, Lesezeichen „Tropyglot“ anlegen und den Code als Adresse (URL) einfügen.
+Copia el código, crea un marcador Tropyglot y pégalo como dirección (URL).
+复制代码，新建名为 Tropyglot 的书签，把代码粘贴为网址。
+Скопируй код, создай закладку Tropyglot и вставь код как адрес (URL).
+
+Copy the button code
+Knopcode kopiëren
+Düğme kodunu kopyala
+Button-Code kopieren
+Copiar código del botón
+复制按钮代码
+Копировать код кнопки
+
+Copied! Now paste it as the address of a new bookmark.
+Gekopieerd! Plak het als adres van een nieuwe bladwijzer.
+Kopyalandı! Yeni bir yer iminin adresine yapıştır.
+Kopiert! Als Adresse eines neuen Lesezeichens einfügen.
+¡Copiado! Pégalo como dirección de un marcador nuevo.
+已复制！粘贴为新书签的网址。
+Скопировано! Вставь как адрес новой закладки.
+
+Why is this needed?
+Waarom is dit nodig?
+Bu neden gerekli?
+Warum ist das nötig?
+¿Por qué hace falta?
+为什么需要这个？
+Зачем это нужно?
+
+Since 2025, YouTube blocks websites and servers from reading subtitles. Your own browser is still allowed, so the button reads the transcript right on the YouTube page and opens it in Tropyglot. It sends nothing anywhere else.
+Sinds 2025 blokkeert YouTube ondertitels voor websites en servers. Je eigen browser mag het wel: de knop leest het transcript op YouTube en opent het in Tropyglot. Verder wordt niets verstuurd.
+YouTube 2025'ten beri site ve sunuculara altyazı vermiyor. Kendi tarayıcın okuyabilir: düğme dökümü YouTube sayfasından alıp Tropyglot'ta açar. Başka yere bir şey gitmez.
+Seit 2025 sperrt YouTube Untertitel für Websites und Server. Dein Browser darf: Der Button liest das Transkript auf YouTube und öffnet es in Tropyglot. Sonst wird nichts gesendet.
+Desde 2025 YouTube bloquea los subtítulos a webs y servidores. Tu navegador sí puede: el botón lee la transcripción y la abre en Tropyglot. No envía nada más.
+自 2025 年起 YouTube 禁止网站和服务器读字幕，但你的浏览器可以：按钮在视频页读取文字稿并在 Tropyglot 打开，不发往别处。
+С 2025 года YouTube не даёт субтитры сайтам и серверам. Твоему браузеру можно: кнопка берёт транскрипт со страницы и открывает в Tropyglot. Больше никуда.
+
+On a phone, bookmark buttons are tricky. Use “Paste the transcript” there, or use a computer.
+Op een telefoon zijn bladwijzerknoppen lastig. Gebruik daar “Plak het transcript” of een computer.
+Telefonda bu düğmeler zor. Orada “Dökümü yapıştır”ı veya bilgisayar kullan.
+Am Handy ist das fummelig. Nutze dort „Transkript einfügen“ oder einen Computer.
+En el móvil es complicado. Usa “Pega la transcripción” o un ordenador.
+手机上不好用书签按钮，请用“粘贴文字稿”或电脑。
+На телефоне это неудобно. Используй «Вставь транскрипт» или компьютер.
+
+Open this video on YouTube
+Open deze video op YouTube
+Bu videoyu YouTube'da aç
+Dieses Video auf YouTube öffnen
+Abrir este vídeo en YouTube
+在 YouTube 打开此视频
+Открыть это видео на YouTube
+
+This video has no transcript on YouTube. Try another video with subtitles (CC).
+Deze video heeft geen transcript op YouTube. Probeer een andere met ondertitels (CC).
+Bu videonun dökümü yok. Altyazılı (CC) başka video dene.
+Kein Transkript auf YouTube. Probier ein anderes Video mit CC.
+Este vídeo no tiene transcripción. Prueba otro con CC.
+该视频在 YouTube 上没有文字稿，请换带字幕 (CC) 的。
+У видео нет расшифровки. Попробуй другое с CC.
+
+Getting the subtitles from YouTube…
+Ondertitels van YouTube ophalen…
+Altyazılar YouTube'dan alınıyor…
+Hole Untertitel von YouTube…
+Obteniendo subtítulos de YouTube…
+正在从 YouTube 获取字幕…
+Получаем субтитры с YouTube…
+
+Keep the YouTube tab open for a moment. This page updates by itself.
+Houd het YouTube-tabblad even open. Deze pagina werkt vanzelf bij.
+YouTube sekmesini biraz açık tut. Sayfa kendiliğinden güncellenir.
+YouTube-Tab kurz offen lassen. Die Seite aktualisiert sich selbst.
+Deja abierta la pestaña de YouTube un momento. Esta página se actualiza sola.
+请暂时保持 YouTube 标签页打开，本页会自动更新。
+Не закрывай вкладку YouTube. Страница обновится сама.
+
+The data from YouTube could not be read. Please click the Tropyglot button on the video again.
+Gegevens van YouTube niet leesbaar. Klik nog eens op de Tropyglot-knop bij de video.
+YouTube verisi okunamadı. Videoda Tropyglot düğmesine yeniden tıkla.
+Daten von YouTube unlesbar. Tropyglot-Button am Video erneut klicken.
+No se pudieron leer los datos. Pulsa otra vez el botón en el vídeo.
+无法读取 YouTube 数据，请在视频上再点一次 Tropyglot 按钮。
+Не удалось прочитать данные. Нажми кнопку Tropyglot на видео ещё раз.
+
+Set up the button
+Knop instellen
+Düğmeyi kur
+Button einrichten
+Configurar el botón
+设置按钮
+Настроить кнопку
+
+One more click to get the subtitles
+Nog één klik voor de ondertitels
+Altyazı için bir tık daha
+Noch ein Klick zu den Untertiteln
+Un clic más para los subtítulos
+再点一下即可获取字幕
+Ещё один клик до субтитров
+
+YouTube blocks websites from loading subtitles directly. The Tropyglot button reads them on the YouTube page instead. Setup takes 30 seconds, once.
+YouTube blokkeert het direct laden van ondertitels. De Tropyglot-knop leest ze op de YouTube-pagina. Instellen: 30 seconden, eenmalig.
+YouTube altyazıların doğrudan yüklenmesini engeller. Tropyglot düğmesi YouTube sayfasında okur. Kurulum bir kez, 30 saniye.
+YouTube blockiert das direkte Laden. Der Tropyglot-Button liest sie auf der YouTube-Seite. Einmalig 30 Sekunden.
+YouTube bloquea la carga directa. El botón los lee en la página de YouTube. Se configura una vez, 30 segundos.
+YouTube 禁止网站直接加载字幕，Tropyglot 按钮在视频页读取。设置只需一次，30 秒。
+YouTube не даёт загрузить субтитры напрямую. Кнопка читает их на странице YouTube. Настройка 30 секунд, один раз.
+
+Drag this button to your bookmarks bar (Ctrl+Shift+B shows the bar):
+Sleep deze knop naar je bladwijzerbalk (Ctrl+Shift+B toont de balk):
+Bu düğmeyi yer imleri çubuğuna sürükle (Ctrl+Shift+B çubuğu gösterir):
+Button in die Lesezeichenleiste ziehen (Ctrl+Shift+B zeigt sie):
+Arrastra este botón a tus marcadores (Ctrl+Shift+B muestra la barra):
+把按钮拖到书签栏（Ctrl+Shift+B 显示书签栏）：
+Перетащи кнопку на панель закладок (Ctrl+Shift+B покажет её):
+
+Open this video on YouTube:
+Open deze video op YouTube:
+Bu videoyu YouTube'da aç:
+Dieses Video auf YouTube öffnen:
+Abre este vídeo en YouTube:
+在 YouTube 打开此视频：
+Открой это видео на YouTube:
+
+Click “Tropyglot” in your bookmarks bar. The lesson opens automatically.
+Klik op “Tropyglot” in je bladwijzerbalk. De les opent vanzelf.
+Yer imlerinden “Tropyglot”a tıkla. Ders kendiliğinden açılır.
+„Tropyglot“ in der Leiste klicken. Die Lektion öffnet sich.
+Pulsa “Tropyglot” en tus marcadores. La lección se abre sola.
+点书签栏中的“Tropyglot”，课程自动打开。
+Нажми «Tropyglot» на панели. Урок откроется сам.
+
+Need help?
+Hulp nodig?
+Yardım mı lazım?
+Brauchst du Hilfe?
+¿Necesitas ayuda?
+需要帮助？
+Нужна помощь?
+
+Or paste the transcript yourself:
+Of plak het transcript zelf:
+Ya da dökümü kendin yapıştır:
+Oder Transkript selbst einfügen:
+O pega tú la transcripción:
+或自己粘贴文字稿：
+Или вставь транскрипт сам:
+
+These subtitles are in {x}, but the video is spoken in {x1}. In YouTube’s transcript panel, switch the language to {x1} and click the Tropyglot button again. (Click the language name above if it was detected wrongly.)
+Deze ondertitels zijn in {x}, maar de video is in {x1}. Zet in het transcriptvenster van YouTube de taal op {x1} en klik opnieuw op de Tropyglot-knop. (Klik op de taalnaam hierboven als die fout is.)
+Bu altyazılar {x} dilinde, video ise {x1} dilinde. YouTube döküm panelinde dili {x1} yapıp Tropyglot düğmesine tekrar tıkla. (Yanlış algılandıysa yukarıdaki dil adına tıkla.)
+Diese Untertitel sind {x}, gesprochen wird {x1}. Stelle im YouTube-Transkript auf {x1} um und klicke den Button erneut. (Falsch erkannt? Oben auf den Sprachnamen klicken.)
+Estos subtítulos están en {x}, pero el vídeo está en {x1}. Cambia la transcripción a {x1} y pulsa otra vez el botón. (Si se detectó mal, pulsa el idioma de arriba.)
+这些字幕是{x}，但视频说的是{x1}。请在 YouTube 文字稿面板切换到{x1}，再点一次按钮。（识别错了请点上方语言名。）
+Субтитры: {x}, а в видео говорят на языке {x1}. Переключи расшифровку на {x1} и нажми кнопку ещё раз. (Если язык определён неверно, нажми на него выше.)
+
+Change the video language
+Videotaal wijzigen
+Video dilini değiştir
+Videosprache ändern
+Cambiar idioma del vídeo
+更改视频语言
+Изменить язык видео
+
+Watching on YouTube?
+Kijk je op YouTube?
+YouTube'da mı izliyorsun?
+Schaust du auf YouTube?
+¿Ves YouTube?
+在看 YouTube？
+Смотришь на YouTube?
+
+Add the Tropyglot button to your browser and turn any video into a lesson with one click.
+Zet de Tropyglot-knop in je browser en maak van elke video met één klik een les.
+Tropyglot düğmesini tarayıcına ekle, her videoyu tek tıkla derse çevir.
+Tropyglot-Button in den Browser holen und jedes Video per Klick zur Lektion machen.
+Añade el botón a tu navegador y convierte cualquier vídeo en lección con un clic.
+把 Tropyglot 按钮加到浏览器，一键把视频变成课程。
+Добавь кнопку Tropyglot и превращай любое видео в урок одним кликом.
+
+Opera / Opera GX: click Easy setup (the icon with three lines, top right), scroll to “Appearance” and switch on “Show bookmarks bar”. (Ctrl+Shift+B opens the Bookmark Manager in Opera, not the bar.)
+Opera / Opera GX: klik op Easy setup (drie streepjes rechtsboven), scrol naar “Uiterlijk” en zet “Bladwijzerbalk tonen” aan. (Ctrl+Shift+B opent in Opera de bladwijzerbeheerder, niet de balk.)
+Opera / Opera GX: Kolay kurulum'a (sağ üstte üç çizgi) tıkla, “Görünüm”e in ve “Yer imleri çubuğunu göster”i aç. (Opera'da Ctrl+Shift+B çubuğu değil yöneticiyi açar.)
+Opera / Opera GX: Easy Setup (drei Linien oben rechts), zu „Darstellung“ scrollen, „Lesezeichenleiste anzeigen“ einschalten. (Ctrl+Shift+B öffnet in Opera den Manager, nicht die Leiste.)
+Opera / Opera GX: abre Configuración fácil (tres líneas arriba a la derecha), baja a “Apariencia” y activa “Mostrar barra de marcadores”. (En Opera Ctrl+Shift+B abre el gestor, no la barra.)
+Opera / Opera GX：点右上角三线图标（简易设置），滚动到“外观”，开启“显示书签栏”。（Opera 中 Ctrl+Shift+B 打开的是书签管理器。）
+Opera / Opera GX: открой «Быстрые настройки» (три линии справа вверху), в разделе «Оформление» включи панель закладок. (Ctrl+Shift+B в Opera открывает менеджер, а не панель.)
+
+Drag this button to your bookmarks bar (Opera GX: first switch on Easy setup → Appearance → “Show bookmarks bar”):
+Sleep deze knop naar je bladwijzerbalk (Opera GX: eerst Easy setup → Uiterlijk → “Bladwijzerbalk tonen”):
+Bu düğmeyi yer imleri çubuğuna sürükle (Opera GX: önce Kolay kurulum → Görünüm → “Yer imleri çubuğunu göster”):
+Button in die Leiste ziehen (Opera GX: erst Easy Setup → Darstellung → „Lesezeichenleiste anzeigen“):
+Arrastra el botón a la barra (Opera GX: antes Configuración fácil → Apariencia → “Mostrar barra de marcadores”):
+把按钮拖到书签栏（Opera GX：先在简易设置 → 外观中开启书签栏）：
+Перетащи кнопку на панель (Opera GX: сначала «Быстрые настройки» → «Оформление» → панель закладок):
+
+In Opera: press Ctrl+D on any page and save it to the Bookmarks bar. Then right-click that bookmark → Edit, rename it to Tropyglot and paste the copied code as its address.
+In Opera: druk Ctrl+D op een pagina en bewaar op de bladwijzerbalk. Dan rechtsklik → Bewerken, noem het Tropyglot en plak de code als adres.
+Opera'da: bir sayfada Ctrl+D'ye basıp yer imleri çubuğuna kaydet. Sonra sağ tık → Düzenle, adını Tropyglot yap ve kodu adres olarak yapıştır.
+In Opera: auf einer Seite Ctrl+D, in die Leiste speichern. Dann Rechtsklick → Bearbeiten, „Tropyglot“ nennen und Code als Adresse einfügen.
+En Opera: pulsa Ctrl+D y guarda en la barra. Luego clic derecho → Editar, llámalo Tropyglot y pega el código como dirección.
+Opera 中：按 Ctrl+D 收藏到书签栏，右键该书签 → 编辑，改名 Tropyglot，把代码粘贴为网址。
+В Opera: нажми Ctrl+D и сохрани на панель. Затем правый клик → Изменить, назови Tropyglot и вставь код как адрес.
+
+Alphabets
+Alfabetten
+Alfabeler
+Alphabete
+Alfabetos
+字母表
+Алфавиты
+
+Feedback
+Feedback
+Geri bildirim
+Feedback
+Comentarios
+反馈
+Отзыв
+
+Send feedback
+Feedback sturen
+Geri bildirim gönder
+Feedback senden
+Enviar comentarios
+发送反馈
+Отправить отзыв
+
+Found a mistake, have an idea or a better translation? Tell us.
+Fout gevonden, idee of betere vertaling? Laat het weten.
+Hata, fikir veya daha iyi çeviri mi var? Yaz bize.
+Fehler, Idee oder bessere Übersetzung? Sag Bescheid.
+¿Un error, una idea o mejor traducción? Cuéntanos.
+发现错误、有想法或更好的翻译？告诉我们。
+Нашёл ошибку, есть идея или лучший перевод? Напиши.
+
+Your message
+Je bericht
+Mesajın
+Deine Nachricht
+Tu mensaje
+你的留言
+Твоё сообщение
+
+Send
+Versturen
+Gönder
+Senden
+Enviar
+发送
+Отправить
+
+Thank you! Your feedback helps make Tropyglot better.
+Bedankt! Je feedback maakt Tropyglot beter.
+Teşekkürler! Geri bildirimin Tropyglot'u geliştiriyor.
+Danke! Dein Feedback macht Tropyglot besser.
+¡Gracias! Tu opinión mejora Tropyglot.
+谢谢！你的反馈让 Tropyglot 更好。
+Спасибо! Отзыв помогает улучшать Tropyglot.
+
+Problem
+Probleem
+Sorun
+Problem
+Problema
+问题
+Проблема
+
+Think you were right?
+Vind je dat je goed zat?
+Haklı olduğunu mu düşünüyorsun?
+Glaubst du, du hattest recht?
+¿Crees que acertaste?
+觉得自己答对了？
+Считаешь, что верно?
+
+My answer is correct
+Mijn antwoord is goed
+Cevabım doğru
+Meine Antwort stimmt
+Mi respuesta es correcta
+我的答案是对的
+Мой ответ верный
+
+I was right
+Ik had gelijk
+Haklıydım
+Ich hatte recht
+Tenía razón
+我答对了
+Я был прав
+
+I said it correctly
+Ik zei het goed
+Doğru söyledim
+Ich habe es richtig gesagt
+Lo dije bien
+我说对了
+Я сказал правильно
+
+Check with AI
+Check met AI
+Yapay zekâyla kontrol et
+Mit KI prüfen
+Comprobar con IA
+用 AI 检查
+Проверить с ИИ
+
+Write down the sentence you hear.
+Schrijf de zin op die je hoort.
+Duyduğun cümleyi yaz.
+Schreib den gehörten Satz auf.
+Escribe la frase que oyes.
+写下你听到的句子。
+Запиши услышанное предложение.
+
+Put the words in the right order to form the sentence.
+Zet de woorden zo dat ze een zin vormen.
+Kelimeleri cümle olacak şekilde sırala.
+Ordne die Wörter zu einem Satz.
+Ordena las palabras para formar la frase.
+把单词排成句子。
+Составь из слов предложение.
+
+The AI helper is not available right now.
+De AI-hulp is nu niet beschikbaar.
+Yapay zekâ yardımcısı şu an yok.
+KI-Hilfe derzeit nicht verfügbar.
+La ayuda con IA no está disponible.
+AI 助手暂时不可用。
+ИИ-помощник сейчас недоступен.
+
+Counted as correct ✓
+Goed gerekend ✓
+Doğru sayıldı ✓
+Als richtig gezählt ✓
+Contada como correcta ✓
+已记为正确 ✓
+Засчитано ✓
+
+Lines spoken
+Regels uitgesproken
+Söylenen satır
+Gesprochene Zeilen
+Líneas dichas
+朗读句数
+Произнесено строк
+
+Characters learned
+Tekens geleerd
+Öğrenilen karakter
+Gelernte Zeichen
+Caracteres aprendidos
+掌握字符
+Выучено знаков
+
+Alphabets & writing
+Alfabetten en schrift
+Alfabeler ve yazı
+Alphabete & Schrift
+Alfabetos y escritura
+字母与书写
+Алфавиты и письмо
+
+Learn to read and write new writing systems: hiragana, katakana, kanji, Hangul, Cyrillic, Arabic and more.
+Leer nieuwe schriften lezen en schrijven: hiragana, katakana, kanji, Hangul, Cyrillisch, Arabisch en meer.
+Yeni yazılar öğren: hiragana, katakana, kanji, Hangul, Kiril, Arap alfabesi ve daha fazlası.
+Neue Schriften lernen: Hiragana, Katakana, Kanji, Hangul, Kyrillisch, Arabisch und mehr.
+Aprende escrituras nuevas: hiragana, katakana, kanji, hangul, cirílico, árabe y más.
+学读写新文字：平假名、片假名、汉字、谚文、西里尔、阿拉伯字母等。
+Учись читать и писать: хирагана, катакана, кандзи, хангыль, кириллица, арабское письмо и др.
+
+Used for
+Gebruikt voor
+Kullanıldığı yer
+Verwendet für
+Se usa en
+用于
+Где используется
+
+Tap a character to hear it, see details and practise writing it. The bar shows how well you know it.
+Tik op een teken om het te horen, details te zien en te oefenen. De balk toont hoe goed je het kent.
+Duymak, ayrıntı görmek ve yazmayı çalışmak için karaktere dokun. Çubuk ne kadar bildiğini gösterir.
+Zeichen antippen: hören, Details, Schreiben üben. Der Balken zeigt, wie gut du es kannst.
+Toca un carácter para oírlo, ver detalles y practicar. La barra muestra cuánto lo dominas.
+点字符听发音、看详情并练写。进度条显示掌握程度。
+Нажми на знак: звук, детали, письмо. Полоска показывает, насколько ты его знаешь.
+
+Also accepted
+Ook goed
+Bunlar da kabul
+Auch akzeptiert
+También vale
+也接受
+Также принимается
+
+Practise {n} characters
+{n} tekens oefenen
+{n} karakter çalış
+{n} Zeichen üben
+Practicar {n} caracteres
+练习 {n} 个字符
+Тренировать знаки: {n}
+
+Questions
+Vragen
+Sorular
+Fragen
+Preguntas
+题数
+Вопросы
+
+Start practice
+Oefening starten
+Alıştırmaya başla
+Übung starten
+Empezar práctica
+开始练习
+Начать тренировку
+
+Practise again
+Nog eens oefenen
+Yeniden çalış
+Nochmal üben
+Practicar otra vez
+再练一次
+Ещё раз
+
+Your device has no {x} voice, so listening exercises are hidden.
+Je apparaat heeft geen stem voor {x}, dus luisteroefeningen zijn verborgen.
+Cihazında {x} sesi yok, dinleme alıştırmaları gizlendi.
+Keine Stimme für {x}, Hörübungen sind ausgeblendet.
+No hay voz para {x}; se ocultan los ejercicios de escucha.
+设备没有{x}语音，听力练习已隐藏。
+Нет голоса для языка {x}, аудирование скрыто.
+
+Type how it is read…
+Typ hoe het klinkt…
+Okunuşunu yaz…
+Tippe die Aussprache…
+Escribe cómo se lee…
+输入读音…
+Напиши, как читается…
+
+Chart
+Overzicht
+Tablo
+Tabelle
+Tabla
+总表
+Таблица
+
+Pinyin
+Pinyin
+Pinyin
+Pinyin
+Pinyin
+拼音
+Пиньинь
+
+Type it
+Typ het
+Yaz
+Tippen
+Escríbelo
+键入
+Напиши
+
+Find the character
+Zoek het teken
+Karakteri bul
+Zeichen finden
+Busca el carácter
+找字符
+Найди знак
+
+See a character and choose how it is read.
+Zie een teken en kies hoe je het leest.
+Karakteri gör, okunuşunu seç.
+Zeichen sehen, Aussprache wählen.
+Ve un carácter y elige cómo se lee.
+看字符选读音。
+Смотри на знак и выбирай чтение.
+
+See a character and choose what it means.
+Zie een teken en kies de betekenis.
+Karakteri gör, anlamını seç.
+Zeichen sehen, Bedeutung wählen.
+Ve un carácter y elige su significado.
+看字符选意思。
+Смотри на знак и выбирай значение.
+
+See a character and type its sound in Latin letters. Hardest, but best for remembering.
+Zie een teken en typ de klank in Latijnse letters. Het moeilijkst, maar beklijft het best.
+Karakteri gör, sesini Latin harfleriyle yaz. En zoru ama en kalıcısı.
+Zeichen sehen, Laut in lateinischen Buchstaben tippen. Am schwersten, aber am nachhaltigsten.
+Ve un carácter y escribe su sonido en letras latinas. Lo más difícil, pero lo que más fija.
+看字符用拉丁字母输入读音。最难，但记得最牢。
+Смотри на знак и пиши звук латиницей. Сложнее всего, но запоминается лучше.
+
+See the sound or meaning and pick the right character.
+Zie de klank of betekenis en kies het juiste teken.
+Sesi veya anlamı gör, doğru karakteri seç.
+Laut oder Bedeutung sehen, Zeichen wählen.
+Ve el sonido o significado y elige el carácter.
+看读音或意思选字符。
+По звуку или значению выбери знак.
+
+Listen and pick the character you hear.
+Luister en kies het teken dat je hoort.
+Dinle ve duyduğun karakteri seç.
+Hören und das Zeichen wählen.
+Escucha y elige el carácter.
+听音选字符。
+Слушай и выбирай знак.
+
+Trace the grey character with your mouse, finger or pen. Then hide the guide and try from memory.
+Trek het grijze teken over met muis, vinger of pen. Verberg dan het voorbeeld en probeer uit je hoofd.
+Gri karakterin üzerinden fare, parmak veya kalemle geç. Sonra rehberi gizleyip ezberden dene.
+Graues Zeichen mit Maus, Finger oder Stift nachziehen. Dann Vorlage ausblenden und auswendig probieren.
+Repasa el carácter gris con ratón, dedo o lápiz. Luego oculta la guía y hazlo de memoria.
+用鼠标、手指或笔描灰色字符，然后隐藏参考凭记忆写。
+Обведи серый знак мышью, пальцем или пером. Потом скрой образец и напиши по памяти.
+
+Writing area
+Schrijfvlak
+Yazı alanı
+Schreibfeld
+Zona de escritura
+书写区
+Поле для письма
+
+Hide guide
+Voorbeeld verbergen
+Rehberi gizle
+Vorlage ausblenden
+Ocultar guía
+隐藏参考
+Скрыть образец
+
+Show guide
+Voorbeeld tonen
+Rehberi göster
+Vorlage zeigen
+Mostrar guía
+显示参考
+Показать образец
+
+I wrote it
+Geschreven
+Yazdım
+Geschrieben
+Ya lo escribí
+写好了
+Написал
+
+Nice!
+Mooi!
+Güzel!
+Schön!
+¡Bien!
+不错！
+Отлично!
+
+Learn the alphabet
+Leer het alfabet
+Alfabeyi öğren
+Alphabet lernen
+Aprende el alfabeto
+学字母表
+Выучить алфавит
+
+Improve this translation
+Verbeter deze vertaling
+Bu çeviriyi düzelt
+Übersetzung verbessern
+Mejorar la traducción
+改进翻译
+Улучшить перевод
+
+Your version replaces it for you and is sent as feedback.
+Jouw versie vervangt hem voor jou en gaat als feedback mee.
+Senin sürümün sende bunun yerine geçer ve geri bildirim olarak gider.
+Deine Version ersetzt sie bei dir und geht als Feedback raus.
+Tu versión la sustituye para ti y se envía como comentario.
+你的版本会为你替换原文，并作为反馈发送。
+Твой вариант заменит перевод у тебя и отправится как отзыв.
+
+Wrong translation? Click ✎ next to a line to fix it.
+Foute vertaling? Klik op ✎ naast een regel.
+Yanlış çeviri mi? Satırın yanındaki ✎ ile düzelt.
+Falsch übersetzt? Auf ✎ neben der Zeile klicken.
+¿Mala traducción? Pulsa ✎ junto a la línea.
+翻译有误？点行旁的 ✎ 修改。
+Неверный перевод? Нажми ✎ у строки.
+
+Better translation (AI)
+Betere vertaling (AI)
+Daha iyi çeviri (yapay zekâ)
+Bessere Übersetzung (KI)
+Mejor traducción (IA)
+更好的翻译 (AI)
+Перевод получше (ИИ)
+
+Uses the whole video as context, e.g. he/she.
+Gebruikt de hele video als context, bv. hij/zij.
+Tüm videoyu bağlam alır, ör. kişi zamirleri.
+Nutzt das ganze Video als Kontext, z. B. er/sie.
+Usa todo el vídeo como contexto, p. ej. él/ella.
+以整段视频为上下文，如区分他/她。
+Учитывает всё видео, например он/она.
+
+Improving…
+Verbeteren…
+İyileştiriliyor…
+Wird verbessert…
+Mejorando…
+优化中…
+Улучшаем…
+
+Translation improved
+Vertaling verbeterd
+Çeviri iyileştirildi
+Übersetzung verbessert
+Traducción mejorada
+翻译已优化
+Перевод улучшен
+
+Speak
+Spreken
+Konuş
+Sprechen
+Hablar
+口语
+Говорение
+
+Repeat after the video
+Zeg de video na
+Videoyu tekrar et
+Video nachsprechen
+Repite tras el vídeo
+跟读视频
+Повторяй за видео
+
+Talk about the video
+Praat over de video
+Video hakkında konuş
+Über das Video reden
+Habla del vídeo
+聊聊视频
+Обсуди видео
+
+Speech recognition is on (free Cloudflare AI).
+Spraakherkenning staat aan (gratis Cloudflare AI).
+Konuşma tanıma açık (ücretsiz Cloudflare AI).
+Spracherkennung an (kostenlose Cloudflare-KI).
+Reconocimiento de voz activo (IA gratuita de Cloudflare).
+语音识别已开启（免费 Cloudflare AI）。
+Распознавание речи включено (бесплатный ИИ Cloudflare).
+
+Speech recognition by your browser.
+Spraakherkenning door je browser.
+Konuşmayı tarayıcın tanıyor.
+Spracherkennung durch deinen Browser.
+Reconocimiento de voz del navegador.
+由浏览器进行语音识别。
+Речь распознаёт браузер.
+
+No speech recognition here: record yourself and compare with the original. (Website owner: switch on the free Workers AI binding, README step 2.)
+Geen spraakherkenning hier: neem jezelf op en vergelijk. (Site-eigenaar: zet de gratis Workers AI-binding aan, README stap 2.)
+Burada konuşma tanıma yok: kendini kaydedip karşılaştır. (Site sahibi: ücretsiz Workers AI bağlantısını aç, README 2. adım.)
+Keine Spracherkennung: nimm dich auf und vergleiche. (Betreiber: kostenlose Workers-AI-Bindung aktivieren, README Schritt 2.)
+Sin reconocimiento de voz: grábate y compara. (Dueño: activa Workers AI gratis, README paso 2.)
+此处无语音识别：录音后与原声对比。（站长：开启免费 Workers AI 绑定，README 第 2 步。）
+Распознавания нет: запиши себя и сравни. (Владельцу: включить бесплатный Workers AI, README, шаг 2.)
+
+Record
+Opnemen
+Kaydet
+Aufnehmen
+Grabar
+录音
+Запись
+
+Tap the microphone and say the sentence
+Tik op de microfoon en zeg de zin
+Mikrofona dokun ve cümleyi söyle
+Mikrofon antippen und den Satz sagen
+Toca el micrófono y di la frase
+点麦克风并说出句子
+Нажми на микрофон и скажи фразу
+
+Recording… tap again to stop
+Opname… tik nogmaals om te stoppen
+Kaydediliyor… durdurmak için tekrar dokun
+Aufnahme… erneut tippen zum Stoppen
+Grabando… toca otra vez para parar
+录音中…再点停止
+Запись… нажми ещё раз для остановки
+
+Listening to you…
+Ik luister…
+Dinliyorum…
+Ich höre zu…
+Escuchando…
+正在听…
+Слушаю…
+
+Microphone access was blocked. Allow the microphone in your browser’s address bar.
+Microfoon geblokkeerd. Sta hem toe in de adresbalk.
+Mikrofon engellendi. Adres çubuğundan izin ver.
+Mikrofon blockiert. In der Adressleiste erlauben.
+Micrófono bloqueado. Permítelo en la barra de direcciones.
+麦克风被阻止，请在地址栏允许。
+Микрофон заблокирован. Разреши его в адресной строке.
+
+Could not start the microphone.
+Microfoon starten mislukt.
+Mikrofon başlatılamadı.
+Mikrofon konnte nicht starten.
+No se pudo iniciar el micrófono.
+无法启动麦克风。
+Не удалось включить микрофон.
+
+You said
+Je zei
+Söylediğin
+Du sagtest
+Dijiste
+你说的是
+Ты сказал
+
+Speech recognition can make mistakes.
+Spraakherkenning kan fouten maken.
+Konuşma tanıma hata yapabilir.
+Spracherkennung kann Fehler machen.
+El reconocimiento puede equivocarse.
+语音识别可能出错。
+Распознавание может ошибаться.
+
+Speech recognition did not work here. Listen to your recording and compare it with the original:
+Spraakherkenning werkte niet. Luister naar je opname en vergelijk met het origineel:
+Konuşma tanıma çalışmadı. Kaydını dinleyip aslıyla karşılaştır:
+Spracherkennung ging nicht. Aufnahme mit dem Original vergleichen:
+No funcionó. Escucha tu grabación y compárala con el original:
+语音识别未成功。听录音并与原声对比：
+Распознавание не сработало. Сравни запись с оригиналом:
+
+Listen to your recording and compare it with the original. How did it go?
+Vergelijk je opname met het origineel. Hoe ging het?
+Kaydını aslıyla karşılaştır. Nasıl gitti?
+Vergleiche Aufnahme und Original. Wie lief's?
+Compara tu grabación con el original. ¿Qué tal?
+对比你的录音和原声，感觉如何？
+Сравни запись с оригиналом. Как получилось?
+
+Needs work
+Kan beter
+Çalışmalı
+Noch üben
+Mejorable
+还需练习
+Нужно поработать
+
+Perfect
+Perfect
+Mükemmel
+Perfekt
+Perfecto
+完美
+Отлично
+
+My recording
+Mijn opname
+Kaydım
+Meine Aufnahme
+Mi grabación
+我的录音
+Моя запись
+
+The conversation partner needs the free AI setting on the Worker (README step 2). Use “Repeat after the video” in the meantime.
+De gesprekspartner heeft de gratis AI-instelling op de Worker nodig (README stap 2). Gebruik intussen “Zeg de video na”.
+Sohbet arkadaşı için Worker'da ücretsiz yapay zekâ ayarı gerekir (README 2. adım). O zamana dek “Videoyu tekrar et”i kullan.
+Der Gesprächspartner braucht die kostenlose KI-Einstellung im Worker (README Schritt 2). Nutze solange „Video nachsprechen“.
+La conversación necesita la IA gratis en el Worker (README paso 2). Mientras, usa “Repite tras el vídeo”.
+对话伙伴需要在 Worker 开启免费 AI（README 第 2 步）。暂时请用“跟读视频”。
+Собеседнику нужна бесплатная настройка ИИ в Worker (README, шаг 2). Пока используй «Повторяй за видео».
+
+Speak (mic) or type your answer…
+Spreek (microfoon) of typ je antwoord…
+Konuş (mikrofon) veya cevabını yaz…
+Sprich (Mikro) oder tippe deine Antwort…
+Habla (micro) o escribe tu respuesta…
+说出（麦克风）或输入回答…
+Скажи (микрофон) или напиши ответ…
+
+Your tutor asks about the video and corrects your sentences. Answer in the language you’re learning.
+Je tutor vraagt over de video en verbetert je zinnen. Antwoord in de taal die je leert.
+Öğretmenin videoyu sorar ve cümlelerini düzeltir. Öğrendiğin dilde cevapla.
+Dein Tutor fragt zum Video und korrigiert. Antworte in der Lernsprache.
+Tu tutor pregunta sobre el vídeo y corrige. Responde en el idioma que aprendes.
+导师就视频提问并纠正句子。请用所学语言回答。
+Репетитор спрашивает о видео и исправляет. Отвечай на изучаемом языке.
+
+Nothing was recognised. Try again a bit louder.
+Niets herkend. Probeer iets luider.
+Anlaşılmadı. Biraz daha yüksek sesle dene.
+Nichts erkannt. Etwas lauter probieren.
+No se reconoció nada. Habla un poco más alto.
+没有识别到，请大声一点。
+Ничего не распознано. Скажи погромче.
+
+Better
+Beter
+Daha iyi
+Besser
+Mejor
+更好的说法
+Лучше так
+
+Chatterbox
+Kletskous
+Geveze
+Plaudertasche
+Parlanchín
+话匣子
+Болтун
+
+Speak 25 lines out loud
+Spreek 25 regels hardop
+25 satırı sesli söyle
+25 Zeilen laut sprechen
+Di 25 líneas en voz alta
+大声朗读 25 句
+Произнеси 25 строк вслух
+
+Calligrapher
+Kalligraaf
+Hattat
+Kalligraf
+Calígrafo
+书法家
+Каллиграф
+
+Learn 50 characters of a new alphabet
+Leer 50 tekens van een nieuw alfabet
+Yeni bir alfabeden 50 karakter öğren
+50 Zeichen eines neuen Alphabets lernen
+Aprende 50 caracteres de un alfabeto nuevo
+学会新字母表的 50 个字符
+Выучи 50 знаков нового алфавита
+
+Translate to: {x}
+Vertalen naar: {x}
+Çeviri dili: {x}
+Übersetzen in: {x}
+Traducir a: {x}
+翻译为：{x}
+Переводить на: {x}
+
+{n} XP / day
+{n} XP / dag
+{n} XP / gün
+{n} XP / Tag
+{n} XP / día
+{n} XP / 天
+{n} XP / день
+
+Send to TropCards
+Naar TropCards
+TropCards'a gönder
+An TropCards senden
+Enviar a TropCards
+发送到 TropCards
+В TropCards
+
+📅 This week: {n} XP
+📅 Deze week: {n} XP
+📅 Bu hafta: {n} XP
+📅 Diese Woche: {n} XP
+📅 Esta semana: {n} XP
+📅 本周：{n} XP
+📅 За неделю: {n} XP
