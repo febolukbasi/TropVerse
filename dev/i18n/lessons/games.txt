@@ -17724,3 +17724,5101 @@ Iván el Terrible
 伊凡雷帝
 Иван Грозный
 
+# TropGames: trivia answers 3
+
+Catherine the Great
+Catharina de Grote
+Büyük Katerina
+Katharina die Große
+Catalina la Grande
+叶卡捷琳娜大帝
+Екатерина Великая
+
+Alexander I
+Alexander I
+I. Aleksandr
+Alexander I.
+Alejandro I
+亚历山大一世
+Александр I
+
+Britain
+Groot-Brittannië
+Britanya
+Großbritannien
+Gran Bretaña
+英国
+Британия
+
+Mansa Musa
+Mansa Musa
+Mansa Musa
+Mansa Musa
+Mansa Musa
+曼萨·穆萨
+Манса Муса
+
+Sundiata Keita
+Sundiata Keita
+Sundiata Keita
+Sundiata Keita
+Sundiata Keita
+松迪亚塔·凯塔
+Сундиата Кейта
+
+Askia Muhammad
+Askia Muhammad
+Askia Muhammad
+Askia Muhammad
+Askia Muhammad
+阿斯基亚·穆罕默德
+Аския Мухаммед
+
+Shaka
+Shaka
+Shaka
+Shaka
+Shaka
+恰卡
+Чака
+
+Phoenicians
+Feniciërs
+Fenikeliler
+Phönizier
+Fenicios
+腓尼基人
+Финикийцы
+
+Hittites
+Hettieten
+Hititler
+Hethiter
+Hititas
+赫梯人
+Хетты
+
+Etruscans
+Etrusken
+Etrüskler
+Etrusker
+Etruscos
+伊特鲁里亚人
+Этруски
+
+Assyrians
+Assyriërs
+Asurlular
+Assyrer
+Asirios
+亚述人
+Ассирийцы
+
+Pod
+Pod
+Sürü (pod)
+Pod
+Grupo (pod)
+鲸群（pod）
+Стая (pod)
+
+Troop
+Troop
+Sürü (troop)
+Troop
+Tropa (troop)
+猴群（troop）
+Отряд (troop)
+
+Colony
+Kolonie
+Koloni
+Kolonie
+Colonia
+群落
+Колония
+
+Wombat
+Wombat
+Vombat
+Wombat
+Wombat
+袋熊
+Вомбат
+
+Otter
+Otter
+Su samuru
+Otter
+Nutria
+水獭
+Выдра
+
+Meerkat
+Stokstaartje
+Mirket
+Erdmännchen
+Suricata
+狐獴
+Сурикат
+
+Saltwater crocodile
+Zeekrokodil
+Tuzlu su timsahı
+Leistenkrokodil
+Cocodrilo marino
+湾鳄
+Гребнистый крокодил
+
+Komodo dragon
+Komodovaraan
+Komodo ejderi
+Komodowaran
+Dragón de Komodo
+科莫多巨蜥
+Комодский варан
+
+Green anaconda
+Groene anaconda
+Yeşil anakonda
+Große Anakonda
+Anaconda verde
+绿森蚺
+Зелёная анаконда
+
+Leatherback turtle
+Lederschildpad
+Deri sırtlı kaplumbağa
+Lederschildkröte
+Tortuga laúd
+棱皮龟
+Кожистая черепаха
+
+Seahorse
+Zeepaardje
+Denizatı
+Seepferdchen
+Caballito de mar
+海马
+Морской конёк
+
+Seal
+Zeehond
+Fok
+Robbe
+Foca
+海豹
+Тюлень
+
+Dolphin
+Dolfijn
+Yunus
+Delfin
+Delfín
+海豚
+Дельфин
+
+Manatee
+Lamantijn
+Deniz ineği
+Seekuh
+Manatí
+海牛
+Ламантин
+
+Beaver
+Bever
+Kunduz
+Biber
+Castor
+河狸
+Бобр
+
+Muskrat
+Muskusrat
+Misk sıçanı
+Bisamratte
+Rata almizclera
+麝鼠
+Ондатра
+
+Badger
+Das
+Porsuk
+Dachs
+Tejón
+獾
+Барсук
+
+Butterfly
+Vlinder
+Kelebek
+Schmetterling
+Mariposa
+蝴蝶
+Бабочка
+
+Grasshopper
+Sprinkhaan
+Çekirge
+Heuschrecke
+Saltamontes
+蚱蜢
+Кузнечик
+
+Housefly
+Huisvlieg
+Karasinek
+Stubenfliege
+Mosca doméstica
+家蝇
+Комнатная муха
+
+Lizard
+Hagedis
+Kertenkele
+Eidechse
+Lagarto
+蜥蜴
+Ящерица
+
+Amphibian
+Amfibie
+Amfibi
+Amphibie
+Anfibio
+两栖动物
+Земноводное
+
+Krill
+Krill
+Kril
+Krill
+Kril
+磷虾
+Криль
+
+Squid
+Pijlinktvis
+Kalamar
+Kalmar
+Calamar
+鱿鱼
+Кальмар
+
+Seals
+Zeehonden
+Foklar
+Robben
+Focas
+海豹
+Тюлени
+
+Turtle
+Schildpad
+Kaplumbağa
+Schildkröte
+Tortuga
+龟
+Черепаха
+
+Penguin
+Pinguïn
+Penguen
+Pinguin
+Pingüino
+企鹅
+Пингвин
+
+Whale
+Walvis
+Balina
+Wal
+Ballena
+鲸
+Кит
+
+Male platypus
+Mannelijk vogelbekdier
+Erkek ornitorenk
+Männliches Schnabeltier
+Ornitorrinco macho
+雄性鸭嘴兽
+Самец утконоса
+
+Sloth
+Luiaard
+Tembel hayvan
+Faultier
+Perezoso
+树懒
+Ленивец
+
+Armadillo
+Gordeldier
+Armadillo
+Gürteltier
+Armadillo
+犰狳
+Броненосец
+
+Nightshade
+Nachtschade
+Patlıcangiller
+Nachtschatten
+Solanáceas
+茄科
+Паслёновые
+
+Rose
+Roos
+Gülgiller
+Rosen
+Rosáceas
+蔷薇科
+Розовые
+
+Daisy
+Madelief
+Papatyagiller
+Korbblütler
+Compuestas
+菊科
+Астровые
+
+Hyphae
+Hyfen
+Hifler
+Hyphen
+Hifas
+菌丝
+Гифы
+
+Cilia
+Trilharen
+Siller
+Zilien
+Cilios
+纤毛
+Реснички
+
+Rhizomes
+Wortelstokken
+Rizomlar
+Rhizome
+Rizomas
+根状茎
+Корневища
+
+Capybara
+Capibara
+Kapibara
+Wasserschwein
+Capibara
+水豚
+Капибара
+
+Porcupine
+Stekelvarken
+Oklu kirpi
+Stachelschwein
+Puercoespín
+豪猪
+Дикобраз
+
+Nutria
+Beverrat
+Su maymunu (nutria)
+Nutria
+Coipú
+河狸鼠
+Нутрия
+
+Crepuscular
+Schemeractief
+Alacakaranlıkçıl
+Dämmerungsaktiv
+Crepuscular
+晨昏性
+Сумеречные
+
+Aestivating
+In zomerslaap
+Yaz uykusuna yatan
+Im Sommerschlaf
+En estivación
+夏眠的
+Впадающие в летнюю спячку
+
+Cork oak
+Kurkeik
+Mantar meşesi
+Korkeiche
+Alcornoque
+栓皮栎
+Пробковый дуб
+
+Balsa
+Balsa
+Balsa
+Balsa
+Balsa
+轻木
+Бальса
+
+Cedar
+Ceder
+Sedir
+Zeder
+Cedro
+雪松
+Кедр
+
+Ecdysis
+Ecdysis
+Ekdisis
+Ecdysis
+Ecdisis
+蜕皮（ecdysis）
+Экдизис
+
+Osmosis
+Osmose
+Ozmoz
+Osmose
+Ósmosis
+渗透
+Осмос
+
+Mitosis
+Mitose
+Mitoz
+Mitose
+Mitosis
+有丝分裂
+Митоз
+
+Metamorphosis
+Metamorfose
+Başkalaşım
+Metamorphose
+Metamorfosis
+变态发育
+Метаморфоз
+
+Arctic tern
+Noordse stern
+Kutup sumrusu
+Küstenseeschwalbe
+Charrán ártico
+北极燕鸥
+Полярная крачка
+
+Swallow
+Zwaluw
+Kırlangıç
+Schwalbe
+Golondrina
+燕子
+Ласточка
+
+White stork
+Ooievaar
+Ak leylek
+Weißstorch
+Cigüeña blanca
+白鹳
+Белый аист
+
+Canada goose
+Canadese gans
+Kanada kazı
+Kanadagans
+Ganso del Canadá
+加拿大雁
+Канадская казарка
+
+Phobos and Deimos
+Phobos en Deimos
+Phobos ve Deimos
+Phobos und Deimos
+Fobos y Deimos
+火卫一和火卫二
+Фобос и Деймос
+
+Io and Europa
+Io en Europa
+Io ve Europa
+Io und Europa
+Ío y Europa
+木卫一和木卫二
+Ио и Европа
+
+Titan and Rhea
+Titan en Rhea
+Titan ve Rhea
+Titan und Rhea
+Titán y Rea
+土卫六和土卫五
+Титан и Рея
+
+Oberon and Titania
+Oberon en Titania
+Oberon ve Titania
+Oberon und Titania
+Oberón y Titania
+天卫四和天卫三
+Оберон и Титания
+
+Axis
+As
+Eksen
+Achse
+Eje
+轴
+Ось
+
+Eclipse
+Eclips
+Tutulma
+Finsternis
+Eclipse
+食
+Затмение
+
+Rotation
+Rotatie
+Dönme
+Rotation
+Rotación
+自转
+Вращение
+
+Solar eclipse
+Zonsverduistering
+Güneş tutulması
+Sonnenfinsternis
+Eclipse solar
+日食
+Солнечное затмение
+
+Lunar eclipse
+Maansverduistering
+Ay tutulması
+Mondfinsternis
+Eclipse lunar
+月食
+Лунное затмение
+
+Transit of Venus
+Venusovergang
+Venüs geçişi
+Venusdurchgang
+Tránsito de Venus
+金星凌日
+Прохождение Венеры
+
+Equinox
+Equinox
+Ekinoks
+Tagundnachtgleiche
+Equinoccio
+分点
+Равноденствие
+
+Ice and dust
+IJs en stof
+Buz ve toz
+Eis und Staub
+Hielo y polvo
+冰和尘埃
+Лёд и пыль
+
+Molten iron
+Gesmolten ijzer
+Erimiş demir
+Geschmolzenes Eisen
+Hierro fundido
+熔融的铁
+Расплавленное железо
+
+Pure gas
+Zuiver gas
+Saf gaz
+Reines Gas
+Gas puro
+纯气体
+Чистый газ
+
+Solid rock only
+Alleen vast gesteente
+Yalnızca katı kaya
+Nur festes Gestein
+Solo roca sólida
+只有固体岩石
+Только твёрдая порода
+
+Copernicus
+Copernicus
+Kopernik
+Kopernikus
+Copérnico
+哥白尼
+Коперник
+
+Ptolemy
+Ptolemaeus
+Batlamyus
+Ptolemäus
+Ptolomeo
+托勒密
+Птолемей
+
+Edmond Halley
+Edmond Halley
+Edmond Halley
+Edmond Halley
+Edmond Halley
+爱德蒙·哈雷
+Эдмунд Галлей
+
+William Herschel
+William Herschel
+William Herschel
+Wilhelm Herschel
+William Herschel
+威廉·赫歇尔
+Уильям Гершель
+
+Tycho Brahe
+Tycho Brahe
+Tycho Brahe
+Tycho Brahe
+Tycho Brahe
+第谷·布拉赫
+Тихо Браге
+
+Mars and Jupiter
+Mars en Jupiter
+Mars ve Jüpiter
+Mars und Jupiter
+Marte y Júpiter
+火星和木星
+Марсом и Юпитером
+
+Earth and Mars
+Aarde en Mars
+Dünya ve Mars
+Erde und Mars
+La Tierra y Marte
+地球和火星
+Землёй и Марсом
+
+Jupiter and Saturn
+Jupiter en Saturnus
+Jüpiter ve Satürn
+Jupiter und Saturn
+Júpiter y Saturno
+木星和土星
+Юпитером и Сатурном
+
+Venus and Earth
+Venus en de aarde
+Venüs ve Dünya
+Venus und Erde
+Venus y la Tierra
+金星和地球
+Венерой и Землёй
+
+Ganymede
+Ganymedes
+Ganymede
+Ganymed
+Ganímedes
+木卫三
+Ганимед
+
+Callisto
+Callisto
+Callisto
+Kallisto
+Calisto
+木卫四
+Каллисто
+
+Earth's Moon
+De maan van de aarde
+Dünya'nın Ay'ı
+Der Erdmond
+La Luna
+月球
+Луна (спутник Земли)
+
+Johann Galle
+Johann Galle
+Johann Galle
+Johann Galle
+Johann Galle
+约翰·伽勒
+Иоганн Галле
+
+Clyde Tombaugh
+Clyde Tombaugh
+Clyde Tombaugh
+Clyde Tombaugh
+Clyde Tombaugh
+克莱德·汤博
+Клайд Томбо
+
+Giovanni Cassini
+Giovanni Cassini
+Giovanni Cassini
+Giovanni Cassini
+Giovanni Cassini
+乔瓦尼·卡西尼
+Джованни Кассини
+
+Percival Lowell
+Percival Lowell
+Percival Lowell
+Percival Lowell
+Percival Lowell
+帕西瓦尔·洛厄尔
+Персиваль Лоуэлл
+
+Edwin Hubble
+Edwin Hubble
+Edwin Hubble
+Edwin Hubble
+Edwin Hubble
+埃德温·哈勃
+Эдвин Хаббл
+
+Gerard Kuiper
+Gerard Kuiper
+Gerard Kuiper
+Gerard Kuiper
+Gerard Kuiper
+杰拉德·柯伊伯
+Джерард Койпер
+
+Olympus Mons
+Olympus Mons
+Olympus Mons
+Olympus Mons
+Monte Olimpo
+奥林帕斯山
+Олимп
+
+Mauna Kea
+Mauna Kea
+Mauna Kea
+Mauna Kea
+Mauna Kea
+莫纳克亚山
+Мауна-Кеа
+
+Maxwell Montes
+Maxwell Montes
+Maxwell Montes
+Maxwell Montes
+Montes Maxwell
+麦克斯韦山脉
+Горы Максвелла
+
+Valles Marineris
+Valles Marineris
+Valles Marineris
+Valles Marineris
+Valles Marineris
+水手号峡谷
+Долины Маринер
+
+Johannes Kepler
+Johannes Kepler
+Johannes Kepler
+Johannes Kepler
+Johannes Kepler
+约翰内斯·开普勒
+Иоганн Кеплер
+
+Galileo
+Galileo
+Galileo
+Galileo
+Galileo
+伽利略
+Галилей
+
+Red dwarf
+Rode dwerg
+Kırmızı cüce
+Roter Zwerg
+Enana roja
+红矮星
+Красный карлик
+
+Salyut 1
+Saljoet 1
+Salyut 1
+Saljut 1
+Salyut 1
+礼炮1号
+«Салют-1»
+
+Mir
+Mir
+Mir
+Mir
+Mir
+和平号
+«Мир»
+
+Tiangong-1
+Tiangong-1
+Tiangong-1
+Tiangong-1
+Tiangong-1
+天宫一号
+«Тяньгун-1»
+
+Perihelion
+Perihelium
+Günberi
+Perihel
+Perihelio
+近日点
+Перигелий
+
+Aphelion
+Aphelium
+Günöte
+Aphel
+Afelio
+远日点
+Афелий
+
+Perigee
+Perigeum
+Yerberi
+Perigäum
+Perigeo
+近地点
+Перигей
+
+Zenith
+Zenit
+Başucu
+Zenit
+Cénit
+天顶
+Зенит
+
+Huygens
+Huygens
+Huygens
+Huygens
+Huygens
+惠更斯号
+«Гюйгенс»
+
+Philae
+Philae
+Philae
+Philae
+Philae
+菲莱号
+«Филы»
+
+Juno
+Juno
+Juno
+Juno
+Juno
+朱诺号
+«Юнона»
+
+Alexei Leonov
+Aleksej Leonov
+Aleksey Leonov
+Alexei Leonow
+Alekséi Leónov
+阿列克谢·列昂诺夫
+Алексей Леонов
+
+Ed White
+Ed White
+Ed White
+Ed White
+Ed White
+爱德华·怀特
+Эдвард Уайт
+
+A ring of icy bodies beyond Neptune
+Een ring van ijzige objecten voorbij Neptunus
+Neptün'ün ötesinde buzlu cisimler halkası
+Ein Ring eisiger Körper jenseits des Neptun
+Un anillo de cuerpos helados más allá de Neptuno
+海王星外的冰质天体带
+Пояс ледяных тел за Нептуном
+
+A band of asteroids inside Mercury
+Een asteroïdengordel binnen Mercurius
+Merkür'ün içinde bir asteroit kuşağı
+Ein Asteroidengürtel innerhalb der Merkurbahn
+Una banda de asteroides dentro de Mercurio
+水星以内的小行星带
+Пояс астероидов внутри орбиты Меркурия
+
+The rings of Saturn
+De ringen van Saturnus
+Satürn'ün halkaları
+Die Ringe des Saturn
+Los anillos de Saturno
+土星环
+Кольца Сатурна
+
+A cloud of gas around the Sun's surface
+Een gaswolk rond het oppervlak van de zon
+Güneş yüzeyi çevresinde bir gaz bulutu
+Eine Gaswolke um die Sonnenoberfläche
+Una nube de gas en torno a la superficie del Sol
+环绕太阳表面的气体云
+Облако газа вокруг поверхности Солнца
+
+Weightlifting
+Gewichtheffen
+Halter
+Gewichtheben
+Halterofilia
+举重
+Тяжёлая атлетика
+
+Wrestling
+Worstelen
+Güreş
+Ringen
+Lucha
+摔跤
+Борьба
+
+Gymnastics
+Turnen
+Jimnastik
+Turnen
+Gimnasia
+体操
+Гимнастика
+
+Rowing
+Roeien
+Kürek
+Rudern
+Remo
+赛艇
+Гребля
+
+Hat-trick
+Hattrick
+Hat-trick
+Hattrick
+Triplete
+帽子戏法
+Хет-трик
+
+Treble clef
+G-sleutel
+Sol anahtarı
+Violinschlüssel
+Clave de sol
+高音谱号
+Скрипичный ключ
+
+Triple double
+Triple-double
+Triple double
+Triple-Double
+Triple doble
+三双
+Трипл-дабл
+
+Turkey
+Kalkoen (turkey)
+Turkey
+Turkey
+Turkey
+火鸡（turkey）
+Индейка (turkey)
+
+Diving
+Schoonspringen
+Atlama (dalış)
+Wasserspringen
+Saltos
+跳水
+Прыжки в воду
+
+Croquet
+Croquet
+Kroket
+Krocket
+Cróquet
+槌球
+Крокет
+
+Rugby league
+Rugby league
+Ragbi ligi
+Rugby League
+Rugby league
+联盟式橄榄球
+Регбилиг
+
+Water polo
+Waterpolo
+Sutopu
+Wasserball
+Waterpolo
+水球
+Водное поло
+
+10 km
+10 km
+10 km
+10 km
+10 km
+10公里
+10 км
+
+5 km
+5 km
+5 km
+5 km
+5 km
+5公里
+5 км
+
+21 km
+21 km
+21 km
+21 km
+21 km
+21公里
+21 км
+
+15 km
+15 km
+15 km
+15 km
+15 km
+15公里
+15 км
+
+Birdie
+Birdie
+Birdie
+Birdie
+Birdie
+小鸟球
+Бёрди
+
+3.05 metres
+3,05 meter
+3,05 metre
+3,05 Meter
+3,05 metros
+3.05米
+3,05 метра
+
+2.50 metres
+2,50 meter
+2,50 metre
+2,50 Meter
+2,50 metros
+2.50米
+2,50 метра
+
+3.50 metres
+3,50 meter
+3,50 metre
+3,50 Meter
+3,50 metros
+3.50米
+3,50 метра
+
+2.85 metres
+2,85 meter
+2,85 metre
+2,85 Meter
+2,85 metros
+2.85米
+2,85 метра
+
+Rapier
+Rapier
+Meç
+Rapier
+Estoque
+刺剑（rapier）
+Рапира
+
+Cutlass
+Kortelas
+Pala
+Entermesser
+Alfanje
+水手弯刀
+Абордажная сабля
+
+Claymore
+Claymore
+Claymore
+Claymore
+Claymore
+苏格兰大剑
+Клеймор
+
+Pierre de Coubertin
+Pierre de Coubertin
+Pierre de Coubertin
+Pierre de Coubertin
+Pierre de Coubertin
+皮埃尔·德·顾拜旦
+Пьер де Кубертен
+
+Jules Rimet
+Jules Rimet
+Jules Rimet
+Jules Rimet
+Jules Rimet
+朱尔斯·雷米特
+Жюль Римэ
+
+Avery Brundage
+Avery Brundage
+Avery Brundage
+Avery Brundage
+Avery Brundage
+艾弗里·布伦戴奇
+Эйвери Брендедж
+
+Henri Delaunay
+Henri Delaunay
+Henri Delaunay
+Henri Delaunay
+Henri Delaunay
+亨利·德劳内
+Анри Делоне
+
+Tomatillos
+Tomatillo's
+Tomatillo
+Tomatillos
+Tomatillos
+绿番茄（tomatillo）
+Томатильо
+
+Green bell peppers
+Groene paprika's
+Yeşil dolmalık biber
+Grüne Paprika
+Pimientos verdes
+青甜椒
+Зелёный болгарский перец
+
+Rice bran
+Rijstzemelen
+Pirinç kepeği
+Reiskleie
+Salvado de arroz
+米糠
+Рисовые отруби
+
+Seaweed
+Zeewier
+Deniz yosunu
+Algen
+Algas
+海藻
+Водоросли
+
+Ricotta
+Ricotta
+Ricotta
+Ricotta
+Ricotta
+里科塔奶酪
+Рикотта
+
+Gouda
+Goudse kaas
+Gouda
+Gouda
+Gouda
+高达奶酪
+Гауда
+
+Wasabi
+Wasabi
+Vasabi
+Wasabi
+Wasabi
+山葵（wasabi）
+Васаби
+
+Daikon
+Daikon
+Daikon
+Daikon-Rettich
+Daikon
+白萝卜
+Дайкон
+
+Shiso
+Shiso
+Şiso
+Shiso
+Shiso
+紫苏
+Шисо
+
+Gari
+Gari
+Gari
+Gari
+Gari
+腌姜片
+Гари
+
+Pine nut
+Pijnboompit
+Çam fıstığı
+Pinienkern
+Piñón
+松子
+Кедровый орех
+
+Pecan
+Pecannoot
+Pekan cevizi
+Pekannuss
+Pacana
+碧根果
+Пекан
+
+Durum wheat semolina
+Griesmeel van durumtarwe
+Durum buğdayı irmiği
+Hartweizengrieß
+Sémola de trigo duro
+杜兰小麦粗粉
+Манка из твёрдой пшеницы
+
+Barley malt
+Gerstemout
+Arpa maltı
+Gerstenmalz
+Malta de cebada
+大麦芽
+Ячменный солод
+
+Maize
+Maïs
+Mısır
+Mais
+Maíz
+玉米
+Кукуруза
+
+Peach
+Perzik
+Şeftali
+Pfirsich
+Melocotón
+桃子
+Персик
+
+Cherry
+Kers
+Kiraz
+Kirsche
+Cereza
+樱桃
+Вишня
+
+Fig
+Vijg
+İncir
+Feige
+Higo
+无花果
+Инжир
+
+A tandoor
+Een tandoor
+Tandır
+Ein Tandur
+Un tandur
+馕坑（tandoor）
+В тандыре
+
+A wok
+Een wok
+Wok
+Ein Wok
+Un wok
+炒锅
+В воке
+
+A steamer
+Een stomer
+Buharlı pişirici
+Ein Dampfgarer
+Una vaporera
+蒸锅
+В пароварке
+
+A smoker
+Een rookoven
+Tütsüleme fırını
+Ein Räucherofen
+Un ahumador
+熏炉
+В коптильне
+
+Roasted barley
+Geroosterde gerst
+Kavrulmuş arpa
+Röstgerste
+Cebada tostada
+烘烤大麦
+Жжёный ячмень
+
+Caramel
+Karamel
+Karamel
+Karamell
+Caramelo
+焦糖
+Карамель
+
+Black pepper
+Zwarte peper
+Karabiber
+Schwarzer Pfeffer
+Pimienta negra
+黑胡椒
+Чёрный перец
+
+Liquorice
+Drop
+Meyan
+Lakritz
+Regaliz
+甘草
+Лакрица
+
+An orchid
+Een orchidee
+Orkide
+Eine Orchidee
+Una orquídea
+兰花
+Орхидея
+
+A lily
+Een lelie
+Zambak
+Eine Lilie
+Un lirio
+百合
+Лилия
+
+A palm
+Een palm
+Palmiye
+Eine Palme
+Una palmera
+棕榈
+Пальма
+
+A laurel
+Een laurier
+Defne
+Ein Lorbeer
+Un laurel
+月桂
+Лавр
+
+Nutmeg
+Nootmuskaat
+Muskat
+Muskatnuss
+Nuez moscada
+肉豆蔻
+Мускатный орех
+
+Clove
+Kruidnagel
+Karanfil
+Nelke
+Clavo
+丁香
+Гвоздика
+
+Hollandaise
+Hollandaisesaus
+Hollandez sos
+Hollandaise
+Salsa holandesa
+荷兰酱
+Голландский соус
+
+Béchamel
+Bechamelsaus
+Beşamel
+Béchamel
+Bechamel
+白酱
+Бешамель
+
+Velouté
+Velouté
+Velouté
+Velouté
+Velouté
+天鹅绒酱
+Велюте
+
+Vinaigrette
+Vinaigrette
+Vinegret sos
+Vinaigrette
+Vinagreta
+油醋汁
+Винегретная заправка
+
+Stigmas
+Stempels
+Tepecikler
+Narben
+Estigmas
+柱头
+Рыльца
+
+Teff
+Teff
+Teff
+Teff
+Teff
+苔麸
+Тефф
+
+Sorghum
+Sorghum
+Süpürge darısı
+Sorghum
+Sorgo
+高粱
+Сорго
+
+Kefir
+Kefir
+Kefir
+Kefir
+Kéfir
+开菲尔
+Кефир
+
+Lassi
+Lassi
+Lassi
+Lassi
+Lassi
+拉西
+Ласси
+
+Ayran
+Ayran
+Ayran
+Ayran
+Ayran
+咸酸奶（ayran）
+Айран
+
+Buttermilk
+Karnemelk
+Yayık ayranı
+Buttermilch
+Suero de leche
+酪乳
+Пахта
+
+Palindrome
+Palindroom
+Palindrom
+Palindrom
+Palíndromo
+回文
+Палиндром
+
+Acrostic
+Acrostichon
+Akrostiş
+Akrostichon
+Acróstico
+藏头诗
+Акростих
+
+Seize the day
+Pluk de dag
+Günü yaşa
+Nutze den Tag
+Aprovecha el día
+及时行乐
+Лови мгновение
+
+Buyer beware
+Koper, wees gewaarschuwd
+Alıcı dikkat etsin
+Der Käufer sei wachsam
+Que el comprador tenga cuidado
+买者自慎
+Пусть покупатель будет осторожен
+
+Know yourself
+Ken uzelf
+Kendini bil
+Erkenne dich selbst
+Conócete a ti mismo
+认识你自己
+Познай себя
+
+Time flies
+De tijd vliegt
+Zaman uçup gidiyor
+Die Zeit fliegt
+El tiempo vuela
+光阴似箭
+Время летит
+
+Romanian
+Roemeens
+Romence
+Rumänisch
+Rumano
+罗马尼亚语
+Румынский
+
+Mandarin
+Mandarijn
+Mandarin Çincesi
+Mandarin
+Mandarín
+普通话
+Мандаринский
+
+Adverb
+Bijwoord
+Zarf
+Adverb
+Adverbio
+副词
+Наречие
+
+Adjective
+Bijvoeglijk naamwoord
+Sıfat
+Adjektiv
+Adjetivo
+形容词
+Прилагательное
+
+Pronoun
+Voornaamwoord
+Zamir
+Pronomen
+Pronombre
+代词
+Местоимение
+
+Conjunction
+Voegwoord
+Bağlaç
+Konjunktion
+Conjunción
+连词
+Союз
+
+Personification
+Personificatie
+Kişileştirme
+Personifikation
+Personificación
+拟人
+Олицетворение
+
+Hyperbole
+Hyperbool
+Abartma
+Hyperbel
+Hipérbole
+夸张
+Гипербола
+
+Polish
+Pools
+Lehçe
+Polnisch
+Polaco
+波兰语
+Польский
+
+Icelandic
+IJslands
+İzlandaca
+Isländisch
+Islandés
+冰岛语
+Исландский
+
+Understatement
+Understatement
+Hafifseme
+Untertreibung
+Lítote
+轻描淡写
+Преуменьшение
+
+Irony
+Ironie
+İroni
+Ironie
+Ironía
+反讽
+Ирония
+
+Euphemism
+Eufemisme
+Örtmece
+Euphemismus
+Eufemismo
+委婉语
+Эвфемизм
+
+The other way round
+Andersom
+Tam tersi
+Andersherum
+Al revés
+反之亦然
+Наоборот
+
+Against the rules
+Tegen de regels
+Kurallara aykırı
+Gegen die Regeln
+Contra las reglas
+违反规则
+Против правил
+
+In my opinion
+Naar mijn mening
+Bence
+Meiner Meinung nach
+En mi opinión
+依我看
+По моему мнению
+
+Right to left
+Van rechts naar links
+Sağdan sola
+Von rechts nach links
+De derecha a izquierda
+从右到左
+Справа налево
+
+Left to right
+Van links naar rechts
+Soldan sağa
+Von links nach rechts
+De izquierda a derecha
+从左到右
+Слева направо
+
+Top to bottom
+Van boven naar beneden
+Yukarıdan aşağıya
+Von oben nach unten
+De arriba abajo
+从上到下
+Сверху вниз
+
+Bottom to top
+Van beneden naar boven
+Aşağıdan yukarıya
+Von unten nach oben
+De abajo arriba
+从下到上
+Снизу вверх
+
+Hangul
+Hangul
+Hangıl
+Hangeul
+Hangul
+谚文
+Хангыль
+
+Kanji
+Kanji
+Kanji
+Kanji
+Kanji
+日文汉字
+Кандзи
+
+Katakana
+Katakana
+Katakana
+Katakana
+Katakana
+片假名
+Катакана
+
+Serif
+Schreef
+Serif
+Serife
+Serifa
+衬线
+Засечка
+
+Cedilla
+Cedille
+Sedil
+Cedille
+Cedilla
+软音符
+Седиль
+
+Umlaut
+Umlaut
+Umlaut
+Umlaut
+Diéresis
+变音符
+Умлаут
+
+Pangram
+Pangram
+Pangram
+Pangramm
+Pangrama
+全字母句
+Панграмма
+
+Lipogram
+Lipogram
+Lipogram
+Leipogramm
+Lipograma
+漏字文
+Липограмма
+
+Basque
+Baskisch
+Baskça
+Baskisch
+Euskera
+巴斯克语
+Баскский
+
+Catalan
+Catalaans
+Katalanca
+Katalanisch
+Catalán
+加泰罗尼亚语
+Каталанский
+
+Welsh
+Welsh
+Galce
+Walisisch
+Galés
+威尔士语
+Валлийский
+
+Finnish
+Fins
+Fince
+Finnisch
+Finés
+芬兰语
+Финский
+
+Fear
+Angst
+Korku
+Furcht
+Miedo
+恐惧
+Страх
+
+Esperanto
+Esperanto
+Esperanto
+Esperanto
+Esperanto
+世界语
+Эсперанто
+
+Volapük
+Volapük
+Volapük
+Volapük
+Volapük
+沃拉普克语
+Волапюк
+
+Klingon
+Klingon
+Klingonca
+Klingonisch
+Klingon
+克林贡语
+Клингонский
+
+Interlingua
+Interlingua
+Interlingua
+Interlingua
+Interlingua
+国际语
+Интерлингва
+
+Epithet
+Epitheton
+Sıfat (epitet)
+Epitheton
+Epíteto
+称号
+Эпитет
+
+Aphorism
+Aforisme
+Aforizma
+Aphorismus
+Aforismo
+格言
+Афоризм
+
+Idiom
+Uitdrukking
+Deyim
+Redewendung
+Modismo
+习语
+Идиома
+
+Armenian
+Armeens
+Ermenice
+Armenisch
+Armenio
+亚美尼亚语
+Армянский
+
+Assonance
+Assonantie
+Asonans
+Assonanz
+Asonancia
+元韵
+Ассонанс
+
+Rhyme
+Rijm
+Uyak
+Reim
+Rima
+押韵
+Рифма
+
+Connect to a network without cables
+Zonder kabels verbinding maken met een netwerk
+Kablosuz ağa bağlanmak
+Sich kabellos mit einem Netzwerk verbinden
+Conectarse a una red sin cables
+无线连接网络
+Подключаться к сети без проводов
+
+Charge without cables
+Zonder kabels opladen
+Kablosuz şarj olmak
+Kabellos laden
+Cargarse sin cables
+无线充电
+Заряжаться без проводов
+
+Print in colour
+In kleur afdrukken
+Renkli yazdırmak
+Farbig drucken
+Imprimir en color
+彩色打印
+Печатать в цвете
+
+Store files offline
+Bestanden offline bewaren
+Dosyaları çevrimdışı saklamak
+Dateien offline speichern
+Guardar archivos sin conexión
+离线存储文件
+Хранить файлы офлайн
+
+Operating system
+Besturingssysteem
+İşletim sistemi
+Betriebssystem
+Sistema operativo
+操作系统
+Операционная система
+
+Online service
+Onlinedienst
+Çevrimiçi hizmet
+Onlinedienst
+Servicio en línea
+在线服务
+Онлайн-сервис
+
+Open software
+Open software
+Açık yazılım
+Offene Software
+Software abierto
+开放软件
+Открытое ПО
+
+Output signal
+Uitvoersignaal
+Çıkış sinyali
+Ausgangssignal
+Señal de salida
+输出信号
+Выходной сигнал
+
+Tricking people into giving away secrets
+Mensen misleiden om geheimen prijs te geven
+İnsanları kandırıp sırlarını almak
+Menschen zur Preisgabe von Geheimnissen verleiten
+Engañar a la gente para que revele secretos
+诱骗他人交出机密
+Выманивать у людей секреты
+
+Speeding up a processor
+Een processor versnellen
+İşlemciyi hızlandırmak
+Einen Prozessor beschleunigen
+Acelerar un procesador
+给处理器提速
+Разгонять процессор
+
+Blocking adverts
+Advertenties blokkeren
+Reklamları engellemek
+Werbung blockieren
+Bloquear anuncios
+屏蔽广告
+Блокировать рекламу
+
+Grace Hopper
+Grace Hopper
+Grace Hopper
+Grace Hopper
+Grace Hopper
+格蕾丝·霍珀
+Грейс Хоппер
+
+Alan Turing
+Alan Turing
+Alan Turing
+Alan Turing
+Alan Turing
+艾伦·图灵
+Алан Тьюринг
+
+Charles Babbage
+Charles Babbage
+Charles Babbage
+Charles Babbage
+Charles Babbage
+查尔斯·巴贝奇
+Чарлз Бэббидж
+
+Databases
+Databases
+Veritabanları
+Datenbanken
+Bases de datos
+数据库
+Базы данных
+
+3D models
+3D-modellen
+3B modeller
+3D-Modelle
+Modelos 3D
+三维模型
+3D-модели
+
+Internet Protocol
+Internet Protocol
+Internet Protocol
+Internet Protocol
+Internet Protocol
+网际协议（Internet Protocol）
+Интернет-протокол (Internet Protocol)
+
+A kernel
+Een kernel
+Bir çekirdek
+Ein Kernel
+Un núcleo
+内核
+Ядро
+
+A web browser
+Een webbrowser
+Web tarayıcısı
+Ein Webbrowser
+Un navegador web
+网页浏览器
+Браузер
+
+A word processor
+Een tekstverwerker
+Kelime işlemci
+Eine Textverarbeitung
+Un procesador de textos
+文字处理软件
+Текстовый редактор
+
+A database
+Een database
+Veritabanı
+Eine Datenbank
+Una base de datos
+数据库
+База данных
+
+Blaise Pascal
+Blaise Pascal
+Blaise Pascal
+Blaise Pascal
+Blaise Pascal
+布莱兹·帕斯卡
+Блез Паскаль
+
+Herman Hollerith
+Herman Hollerith
+Herman Hollerith
+Herman Hollerith
+Herman Hollerith
+赫尔曼·何乐礼
+Герман Холлерит
+
+John von Neumann
+John von Neumann
+John von Neumann
+John von Neumann
+John von Neumann
+约翰·冯·诺伊曼
+Джон фон Нейман
+
+Richard Stallman
+Richard Stallman
+Richard Stallman
+Richard Stallman
+Richard Stallman
+理查德·斯托曼
+Ричард Столлман
+
+Ken Thompson
+Ken Thompson
+Ken Thompson
+Ken Thompson
+Ken Thompson
+肯·汤普逊
+Кен Томпсон
+
+James Gosling
+James Gosling
+James Gosling
+James Gosling
+James Gosling
+詹姆斯·高斯林
+Джеймс Гослинг
+
+Brendan Eich
+Brendan Eich
+Brendan Eich
+Brendan Eich
+Brendan Eich
+布兰登·艾克
+Брендан Эйх
+
+Anders Hejlsberg
+Anders Hejlsberg
+Anders Hejlsberg
+Anders Hejlsberg
+Anders Hejlsberg
+安德斯·海尔斯伯格
+Андерс Хейлсберг
+
+Larry Wall
+Larry Wall
+Larry Wall
+Larry Wall
+Larry Wall
+拉里·沃尔
+Ларри Уолл
+
+Domain names into IP addresses
+Domeinnamen naar IP-adressen
+Alan adlarını IP adreslerine
+Domainnamen in IP-Adressen
+Nombres de dominio a direcciones IP
+域名到 IP 地址
+Доменные имена в IP-адреса
+
+Source code into machine code
+Broncode naar machinecode
+Kaynak kodu makine koduna
+Quellcode in Maschinencode
+Código fuente a código máquina
+源代码到机器码
+Исходный код в машинный
+
+Analogue sound into digital
+Analoog geluid naar digitaal
+Analog sesi dijitale
+Analogen Ton in digitalen
+Sonido analógico a digital
+模拟声音到数字信号
+Аналоговый звук в цифровой
+
+Passwords into hashes
+Wachtwoorden naar hashes
+Parolaları özetlere
+Passwörter in Hashes
+Contraseñas a hashes
+密码到哈希值
+Пароли в хеши
+
+Vacuum tubes
+Vacuümbuizen
+Vakum tüpleri
+Elektronenröhren
+Tubos de vacío
+真空管
+Электронные лампы
+
+Punched cards
+Ponskaarten
+Delikli kartlar
+Lochkarten
+Tarjetas perforadas
+打孔卡
+Перфокарты
+
+Magnetic tape
+Magneetband
+Manyetik bant
+Magnetband
+Cinta magnética
+磁带
+Магнитная лента
+
+Batteries
+Batterijen
+Piller
+Batterien
+Pilas
+电池
+Батарейки
+
+Diego Rivera
+Diego Rivera
+Diego Rivera
+Diego Rivera
+Diego Rivera
+迭戈·里维拉
+Диего Ривера
+
+Édouard Manet
+Édouard Manet
+Édouard Manet
+Édouard Manet
+Édouard Manet
+爱德华·马奈
+Эдуар Мане
+
+Paul Cézanne
+Paul Cézanne
+Paul Cézanne
+Paul Cézanne
+Paul Cézanne
+保罗·塞尚
+Поль Сезанн
+
+Pierre-Auguste Renoir
+Pierre-Auguste Renoir
+Pierre-Auguste Renoir
+Pierre-Auguste Renoir
+Pierre-Auguste Renoir
+雷诺阿
+Пьер Огюст Ренуар
+
+Vermeer
+Vermeer
+Vermeer
+Vermeer
+Vermeer
+维米尔
+Вермеер
+
+Rubens
+Rubens
+Rubens
+Rubens
+Rubens
+鲁本斯
+Рубенс
+
+Sandro Botticelli
+Sandro Botticelli
+Sandro Botticelli
+Sandro Botticelli
+Sandro Botticelli
+桑德罗·波提切利
+Сандро Боттичелли
+
+Frida Kahlo
+Frida Kahlo
+Frida Kahlo
+Frida Kahlo
+Frida Kahlo
+弗里达·卡罗
+Фрида Кало
+
+Georgia O'Keeffe
+Georgia O'Keeffe
+Georgia O'Keeffe
+Georgia O'Keeffe
+Georgia O'Keeffe
+乔治亚·欧姬芙
+Джорджия О’Кифф
+
+Tamara de Lempicka
+Tamara de Lempicka
+Tamara de Lempicka
+Tamara de Lempicka
+Tamara de Lempicka
+塔玛拉·德·莱姆皮卡
+Тамара Лемпицка
+
+Remedios Varo
+Remedios Varo
+Remedios Varo
+Remedios Varo
+Remedios Varo
+雷梅迪奥斯·瓦罗
+Ремедиос Варо
+
+Origami
+Origami
+Origami
+Origami
+Origami
+折纸
+Оригами
+
+Ikebana
+Ikebana
+İkebana
+Ikebana
+Ikebana
+插花（花道）
+Икебана
+
+Bonsai
+Bonsai
+Bonsai
+Bonsai
+Bonsái
+盆景
+Бонсай
+
+Kintsugi
+Kintsugi
+Kintsugi
+Kintsugi
+Kintsugi
+金缮
+Кинцуги
+
+Florence
+Florence
+Floransa
+Florenz
+Florencia
+佛罗伦萨
+Флоренция
+
+Venice
+Venetië
+Venedik
+Venedig
+Venecia
+威尼斯
+Венеция
+
+Milan
+Milaan
+Milano
+Mailand
+Milán
+米兰
+Милан
+
+Auguste Rodin
+Auguste Rodin
+Auguste Rodin
+Auguste Rodin
+Auguste Rodin
+奥古斯特·罗丹
+Огюст Роден
+
+Constantin Brâncuși
+Constantin Brâncuși
+Constantin Brâncuși
+Constantin Brâncuși
+Constantin Brâncuși
+布朗库西
+Константин Бранкузи
+
+Henry Moore
+Henry Moore
+Henry Moore
+Henry Moore
+Henry Moore
+亨利·摩尔
+Генри Мур
+
+Antonio Canova
+Antonio Canova
+Antonio Canova
+Antonio Canova
+Antonio Canova
+安东尼奥·卡诺瓦
+Антонио Канова
+
+Antoni Gaudí
+Antoni Gaudí
+Antoni Gaudí
+Antoni Gaudí
+Antoni Gaudí
+安东尼·高迪
+Антонио Гауди
+
+Le Corbusier
+Le Corbusier
+Le Corbusier
+Le Corbusier
+Le Corbusier
+勒·柯布西耶
+Ле Корбюзье
+
+Santiago Calatrava
+Santiago Calatrava
+Santiago Calatrava
+Santiago Calatrava
+Santiago Calatrava
+圣地亚哥·卡拉特拉瓦
+Сантьяго Калатрава
+
+Frank Gehry
+Frank Gehry
+Frank Gehry
+Frank Gehry
+Frank Gehry
+弗兰克·盖里
+Фрэнк Гери
+
+Blue and yellow
+Blauw en geel
+Mavi ve sarı
+Blau und Gelb
+Azul y amarillo
+蓝色和黄色
+Синий и жёлтый
+
+Red and yellow
+Rood en geel
+Kırmızı ve sarı
+Rot und Gelb
+Rojo y amarillo
+红色和黄色
+Красный и жёлтый
+
+Red and blue
+Rood en blauw
+Kırmızı ve mavi
+Rot und Blau
+Rojo y azul
+红色和蓝色
+Красный и синий
+
+Blue and white
+Blauw en wit
+Mavi ve beyaz
+Blau und Weiß
+Azul y blanco
+蓝色和白色
+Синий и белый
+
+Diego Velázquez
+Diego Velázquez
+Diego Velázquez
+Diego Velázquez
+Diego Velázquez
+迭戈·委拉斯开兹
+Диего Веласкес
+
+El Greco
+El Greco
+El Greco
+El Greco
+El Greco
+埃尔·格列柯
+Эль Греко
+
+Bartolomé Murillo
+Bartolomé Murillo
+Bartolomé Murillo
+Bartolomé Murillo
+Bartolomé Murillo
+穆里罗
+Бартоломе Мурильо
+
+Fresco
+Fresco
+Fresk
+Fresko
+Fresco
+湿壁画
+Фреска
+
+Tempera
+Tempera
+Tempera
+Tempera
+Temple
+蛋彩画
+Темпера
+
+Encaustic
+Encaustiek
+Enkaustik
+Enkaustik
+Encáustica
+蜡画
+Энкаустика
+
+Gouache
+Gouache
+Guaş
+Gouache
+Gouache
+水粉画
+Гуашь
+
+Piet Mondrian
+Piet Mondrian
+Piet Mondrian
+Piet Mondrian
+Piet Mondrian
+皮特·蒙德里安
+Пит Мондриан
+
+M. C. Escher
+M. C. Escher
+M. C. Escher
+M. C. Escher
+M. C. Escher
+埃舍尔
+М. К. Эшер
+
+Karel Appel
+Karel Appel
+Karel Appel
+Karel Appel
+Karel Appel
+卡雷尔·阿佩尔
+Карел Аппел
+
+Gustav Klimt
+Gustav Klimt
+Gustav Klimt
+Gustav Klimt
+Gustav Klimt
+古斯塔夫·克里姆特
+Густав Климт
+
+Egon Schiele
+Egon Schiele
+Egon Schiele
+Egon Schiele
+Egon Schiele
+埃贡·席勒
+Эгон Шиле
+
+Alphonse Mucha
+Alphonse Mucha
+Alphonse Mucha
+Alphonse Mucha
+Alphonse Mucha
+阿尔丰斯·穆夏
+Альфонс Муха
+
+Hokusai
+Hokusai
+Hokusai
+Hokusai
+Hokusai
+葛饰北斋
+Хокусай
+
+Hiroshige
+Hiroshige
+Hiroshige
+Hiroshige
+Hiroshige
+歌川广重
+Хиросигэ
+
+Utamaro
+Utamaro
+Utamaro
+Utamaro
+Utamaro
+喜多川歌麿
+Утамаро
+
+Sharaku
+Sharaku
+Sharaku
+Sharaku
+Sharaku
+东洲斋写乐
+Сяраку
+
+Frank Lloyd Wright
+Frank Lloyd Wright
+Frank Lloyd Wright
+Frank Lloyd Wright
+Frank Lloyd Wright
+弗兰克·劳埃德·赖特
+Фрэнк Ллойд Райт
+
+Mies van der Rohe
+Mies van der Rohe
+Mies van der Rohe
+Mies van der Rohe
+Mies van der Rohe
+密斯·凡德罗
+Мис ван дер Роэ
+
+Walter Gropius
+Walter Gropius
+Walter Gropius
+Walter Gropius
+Walter Gropius
+瓦尔特·格罗皮乌斯
+Вальтер Гропиус
+
+Louis Sullivan
+Louis Sullivan
+Louis Sullivan
+Louis Sullivan
+Louis Sullivan
+路易斯·沙利文
+Луис Салливан
+
+Raku
+Raku
+Raku
+Raku
+Rakú
+乐烧
+Раку
+
+Sumi-e
+Sumi-e
+Sumi-e
+Sumi-e
+Sumi-e
+水墨画
+Суми-э
+
+Shibori
+Shibori
+Şibori
+Shibori
+Shibori
+绞染
+Сибори
+
+Expressionism
+Expressionisme
+Dışavurumculuk
+Expressionismus
+Expresionismo
+表现主义
+Экспрессионизм
+
+Fauvism
+Fauvisme
+Fovizm
+Fauvismus
+Fovismo
+野兽派
+Фовизм
+
+Enid Blyton
+Enid Blyton
+Enid Blyton
+Enid Blyton
+Enid Blyton
+伊妮德·布莱顿
+Энид Блайтон
+
+Beatrix Potter
+Beatrix Potter
+Beatrix Potter
+Beatrix Potter
+Beatrix Potter
+毕翠克丝·波特
+Беатрис Поттер
+
+Winnie-the-Pooh
+Winnie de Poeh
+Winnie-the-Pooh
+Pu der Bär
+Winnie-the-Pooh
+小熊维尼
+Винни-Пух
+
+Paddington
+Beertje Paddington
+Ayı Paddington
+Paddington Bär
+El oso Paddington
+帕丁顿熊
+Медвежонок Паддингтон
+
+Baloo
+Baloe
+Baloo
+Balu
+Baloo
+巴鲁
+Балу
+
+Rupert
+Rupert
+Rupert
+Rupert
+Rupert
+鲁珀特熊
+Медвежонок Руперт
+
+Peter Pan
+Peter Pan
+Peter Pan
+Peter Pan
+Peter Pan
+彼得·潘
+Питер Пэн
+
+Pinocchio
+Pinokkio
+Pinokyo
+Pinocchio
+Pinocho
+匹诺曹
+Пиноккио
+
+Oliver Twist
+Oliver Twist
+Oliver Twist
+Oliver Twist
+Oliver Twist
+雾都孤儿奥利弗
+Оливер Твист
+
+Tom Thumb
+Klein Duimpje
+Parmak Çocuk
+Däumling
+Pulgarcito
+拇指汤姆
+Мальчик-с-пальчик
+
+Gulliver
+Gulliver
+Gulliver
+Gulliver
+Gulliver
+格列佛
+Гулливер
+
+Aladdin
+Aladin
+Alaaddin
+Aladin
+Aladino
+阿拉丁
+Аладдин
+
+Rumpelstiltskin
+Repelsteeltje
+Rumpelstiltskin
+Rumpelstilzchen
+El enano saltarín
+侏儒怪
+Румпельштильцхен
+
+Alice
+Alice
+Alice
+Alice
+Alicia
+爱丽丝
+Алиса
+
+Dorothy
+Dorothy
+Dorothy
+Dorothy
+Dorothy
+多萝西
+Дороти
+
+Wendy
+Wendy
+Wendy
+Wendy
+Wendy
+温迪
+Венди
+
+Lucy
+Lucy
+Lucy
+Lucy
+Lucy
+露西
+Люси
+
+Moby-Dick
+Moby-Dick
+Moby-Dick
+Moby-Dick
+Moby-Dick
+白鲸莫比·迪克
+Моби Дик
+
+Monstro
+Monstro
+Monstro
+Monstro
+Monstruo
+鲸鱼怪兽 Monstro
+Монстро
+
+Willy
+Willy
+Willy
+Willy
+Willy
+威利
+Вилли
+
+Jonah
+Jona
+Yunus Peygamber
+Jona
+Jonás
+约拿
+Иона
+
+Bram Stoker
+Bram Stoker
+Bram Stoker
+Bram Stoker
+Bram Stoker
+布莱姆·斯托克
+Брэм Стокер
+
+Robert Louis Stevenson
+Robert Louis Stevenson
+Robert Louis Stevenson
+Robert Louis Stevenson
+Robert Louis Stevenson
+罗伯特·路易斯·史蒂文森
+Роберт Льюис Стивенсон
+
+John Steinbeck
+John Steinbeck
+John Steinbeck
+John Steinbeck
+John Steinbeck
+约翰·斯坦贝克
+Джон Стейнбек
+
+William Faulkner
+William Faulkner
+William Faulkner
+William Faulkner
+William Faulkner
+威廉·福克纳
+Уильям Фолкнер
+
+William Golding
+William Golding
+William Golding
+William Golding
+William Golding
+威廉·戈尔丁
+Уильям Голдинг
+
+Harper Lee
+Harper Lee
+Harper Lee
+Harper Lee
+Harper Lee
+哈珀·李
+Харпер Ли
+
+Truman Capote
+Truman Capote
+Truman Capote
+Truman Capote
+Truman Capote
+杜鲁门·卡波特
+Трумен Капоте
+
+Flannery O'Connor
+Flannery O'Connor
+Flannery O'Connor
+Flannery O'Connor
+Flannery O'Connor
+弗兰纳里·奥康纳
+Фланнери О’Коннор
+
+J. D. Salinger
+J. D. Salinger
+J. D. Salinger
+J. D. Salinger
+J. D. Salinger
+J·D·塞林格
+Дж. Д. Сэлинджер
+
+F. Scott Fitzgerald
+F. Scott Fitzgerald
+F. Scott Fitzgerald
+F. Scott Fitzgerald
+F. Scott Fitzgerald
+菲茨杰拉德
+Фрэнсис Скотт Фицджеральд
+
+Henry James
+Henry James
+Henry James
+Henry James
+Henry James
+亨利·詹姆斯
+Генри Джеймс
+
+John Dos Passos
+John Dos Passos
+John Dos Passos
+John Dos Passos
+John Dos Passos
+约翰·多斯·帕索斯
+Джон Дос Пассос
+
+Anne Brontë
+Anne Brontë
+Anne Brontë
+Anne Brontë
+Anne Brontë
+安妮·勃朗特
+Энн Бронте
+
+George Eliot
+George Eliot
+George Eliot
+George Eliot
+George Eliot
+乔治·艾略特
+Джордж Элиот
+
+T. H. White
+T. H. White
+T. H. White
+T. H. White
+T. H. White
+T·H·怀特
+Т. Х. Уайт
+
+Daniel Defoe
+Daniel Defoe
+Daniel Defoe
+Daniel Defoe
+Daniel Defoe
+丹尼尔·笛福
+Даниель Дефо
+
+Jules Verne
+Jules Verne
+Jules Verne
+Jules Verne
+Julio Verne
+儒勒·凡尔纳
+Жюль Верн
+
+Jonathan Swift
+Jonathan Swift
+Jonathan Swift
+Jonathan Swift
+Jonathan Swift
+乔纳森·斯威夫特
+Джонатан Свифт
+
+Alexandre Dumas
+Alexandre Dumas
+Alexandre Dumas
+Alexandre Dumas
+Alejandro Dumas
+大仲马
+Александр Дюма
+
+Victor Hugo
+Victor Hugo
+Victor Hugo
+Victor Hugo
+Víctor Hugo
+维克多·雨果
+Виктор Гюго
+
+Émile Zola
+Émile Zola
+Émile Zola
+Émile Zola
+Émile Zola
+左拉
+Эмиль Золя
+
+Gustave Flaubert
+Gustave Flaubert
+Gustave Flaubert
+Gustave Flaubert
+Gustave Flaubert
+福楼拜
+Гюстав Флобер
+
+Honoré de Balzac
+Honoré de Balzac
+Honoré de Balzac
+Honoré de Balzac
+Honoré de Balzac
+巴尔扎克
+Оноре де Бальзак
+
+Antoine de Saint-Exupéry
+Antoine de Saint-Exupéry
+Antoine de Saint-Exupéry
+Antoine de Saint-Exupéry
+Antoine de Saint-Exupéry
+圣埃克苏佩里
+Антуан де Сент-Экзюпери
+
+Albert Camus
+Albert Camus
+Albert Camus
+Albert Camus
+Albert Camus
+阿尔贝·加缪
+Альбер Камю
+
+Jules Renard
+Jules Renard
+Jules Renard
+Jules Renard
+Jules Renard
+儒勒·列那尔
+Жюль Ренар
+
+Marcel Proust
+Marcel Proust
+Marcel Proust
+Marcel Proust
+Marcel Proust
+马塞尔·普鲁斯特
+Марсель Пруст
+
+Narnia
+Narnia
+Narnia
+Narnia
+Narnia
+纳尼亚
+Нарния
+
+Neverland
+Nooitgedachtland
+Neverland
+Nimmerland
+Nunca Jamás
+梦幻岛
+Неверленд
+
+Oz
+Oz
+Oz
+Oz
+Oz
+奥兹国
+Страна Оз
+
+Middle-earth
+Midden-aarde
+Orta Dünya
+Mittelerde
+Tierra Media
+中土世界
+Средиземье
+
+Franz Kafka
+Franz Kafka
+Franz Kafka
+Franz Kafka
+Franz Kafka
+弗朗茨·卡夫卡
+Франц Кафка
+
+Thomas Mann
+Thomas Mann
+Thomas Mann
+Thomas Mann
+Thomas Mann
+托马斯·曼
+Томас Манн
+
+Hermann Hesse
+Hermann Hesse
+Hermann Hesse
+Hermann Hesse
+Hermann Hesse
+赫尔曼·黑塞
+Герман Гессе
+
+Yevgeny Zamyatin
+Yevgeny Zamyatin
+Yevgeny Zamyatin
+Yevgeny Zamyatin
+Yevgeny Zamyatin
+扎米亚京
+Евгений Замятин
+
+Anthony Burgess
+Anthony Burgess
+Anthony Burgess
+Anthony Burgess
+Anthony Burgess
+安东尼·伯吉斯
+Энтони Бёрджесс
+
+Murasaki Shikibu
+Murasaki Shikibu
+Murasaki Shikibu
+Murasaki Shikibu
+Murasaki Shikibu
+紫式部
+Мурасаки Сикибу
+
+Sei Shōnagon
+Sei Shōnagon
+Sei Shōnagon
+Sei Shōnagon
+Sei Shōnagon
+清少纳言
+Сэй-Сёнагон
+
+Matsuo Bashō
+Matsuo Bashō
+Matsuo Bashō
+Matsuo Bashō
+Matsuo Bashō
+松尾芭蕉
+Мацуо Басё
+
+Yukio Mishima
+Yukio Mishima
+Yukio Mishima
+Yukio Mishima
+Yukio Mishima
+三岛由纪夫
+Юкио Мисима
+
+Dante Alighieri
+Dante Alighieri
+Dante Alighieri
+Dante Alighieri
+Dante Alighieri
+但丁·阿利吉耶里
+Данте Алигьери
+
+Petrarch
+Petrarca
+Petrarca
+Petrarca
+Petrarca
+彼特拉克
+Петрарка
+
+Boccaccio
+Boccaccio
+Boccaccio
+Boccaccio
+Boccaccio
+薄伽丘
+Боккаччо
+
+Geoffrey Chaucer
+Geoffrey Chaucer
+Geoffrey Chaucer
+Geoffrey Chaucer
+Geoffrey Chaucer
+杰弗雷·乔叟
+Джеффри Чосер
+
+John Milton
+John Milton
+John Milton
+John Milton
+John Milton
+约翰·弥尔顿
+Джон Мильтон
+
+Thomas Malory
+Thomas Malory
+Thomas Malory
+Thomas Malory
+Thomas Malory
+托马斯·马洛里
+Томас Мэлори
+
+Edmund Spenser
+Edmund Spenser
+Edmund Spenser
+Edmund Spenser
+Edmund Spenser
+埃德蒙·斯宾塞
+Эдмунд Спенсер
+
+John Donne
+John Donne
+John Donne
+John Donne
+John Donne
+约翰·多恩
+Джон Донн
+
+William Blake
+William Blake
+William Blake
+William Blake
+William Blake
+威廉·布莱克
+Уильям Блейк
+
+Alexander Pope
+Alexander Pope
+Alexander Pope
+Alexander Pope
+Alexander Pope
+亚历山大·蒲柏
+Александр Поуп
+
+Chinua Achebe
+Chinua Achebe
+Chinua Achebe
+Chinua Achebe
+Chinua Achebe
+钦努阿·阿契贝
+Чинуа Ачебе
+
+Wole Soyinka
+Wole Soyinka
+Wole Soyinka
+Wole Soyinka
+Wole Soyinka
+沃莱·索因卡
+Воле Шойинка
+
+Ngũgĩ wa Thiong'o
+Ngũgĩ wa Thiong'o
+Ngũgĩ wa Thiong'o
+Ngũgĩ wa Thiong'o
+Ngũgĩ wa Thiong'o
+恩古吉·瓦·提安哥
+Нгуги ва Тхионго
+
+Ben Okri
+Ben Okri
+Ben Okri
+Ben Okri
+Ben Okri
+本·奥克瑞
+Бен Окри
+
+Epic of Gilgamesh
+Gilgamesj-epos
+Gılgamış Destanı
+Gilgamesch-Epos
+Epopeya de Gilgamesh
+《吉尔伽美什史诗》
+Эпос о Гильгамеше
+
+Ramayana
+Ramayana
+Ramayana
+Ramayana
+Ramayana
+《罗摩衍那》
+«Рамаяна»
+
+Beowulf
+Beowulf
+Beowulf
+Beowulf
+Beowulf
+《贝奥武夫》
+«Беовульф»
+
+Aeneid
+Aeneis
+Aeneis
+Aeneis
+La Eneida
+《埃涅阿斯纪》
+«Энеида»
+
+Stendhal
+Stendhal
+Stendhal
+Stendhal
+Stendhal
+司汤达
+Стендаль
+
+Guy de Maupassant
+Guy de Maupassant
+Guy de Maupassant
+Guy de Maupassant
+Guy de Maupassant
+莫泊桑
+Ги де Мопассан
+
+Ishmael
+Ismaël
+İsmail
+Ismael
+Ismael
+以实玛利
+Измаил
+
+Starbuck
+Starbuck
+Starbuck
+Starbuck
+Starbuck
+斯塔巴克
+Старбек
+
+Queequeg
+Queequeg
+Queequeg
+Queequeg
+Queequeg
+魁魁格
+Квикег
+
+Pip
+Pip
+Pip
+Pip
+Pip
+皮普
+Пип
+
+Pixar
+Pixar
+Pixar
+Pixar
+Pixar
+皮克斯
+Pixar
+
+DreamWorks
+DreamWorks
+DreamWorks
+DreamWorks
+DreamWorks
+梦工厂
+DreamWorks
+
+Aardman
+Aardman
+Aardman
+Aardman
+Aardman
+阿德曼动画
+Aardman
+
+Illumination
+Illumination
+Illumination
+Illumination
+Illumination
+照明娱乐
+Illumination
+
+Harry Potter
+Harry Potter
+Harry Potter
+Harry Potter
+Harry Potter
+哈利·波特
+Гарри Поттер
+
+Star Wars
+Star Wars
+Star Wars
+Star Wars
+Star Wars
+星球大战
+«Звёздные войны»
+
+Percy Jackson
+Percy Jackson
+Percy Jackson
+Percy Jackson
+Percy Jackson
+波西·杰克逊
+Перси Джексон
+
+Shrek
+Shrek
+Şrek
+Shrek
+Shrek
+史瑞克
+Шрек
+
+Clownfish
+Clownvis
+Palyaço balığı
+Clownfisch
+Pez payaso
+小丑鱼
+Рыба-клоун
+
+Goldfish
+Goudvis
+Japon balığı
+Goldfisch
+Pez dorado
+金鱼
+Золотая рыбка
+
+Angelfish
+Maanvis
+Melek balığı
+Skalar
+Pez ángel
+神仙鱼
+Скалярия
+
+Pufferfish
+Kogelvis
+Balon balığı
+Kugelfisch
+Pez globo
+河豚
+Рыба-фугу
+
+The Simpsons
+De Simpsons
+Simpsonlar
+Die Simpsons
+Los Simpson
+辛普森一家
+Симпсоны
+
+The Griffins
+De Griffins
+Griffin Ailesi
+Die Griffins
+Los Griffin
+格里芬一家
+Гриффины
+
+The Flintstones
+De Flintstones
+Taş Devri
+Familie Feuerstein
+Los Picapiedra
+摩登原始人
+Флинтстоуны
+
+The Jetsons
+The Jetsons
+Jetgiller
+Die Jetsons
+Los Supersónicos
+杰森一家
+Джетсоны
+
+Ron Howard
+Ron Howard
+Ron Howard
+Ron Howard
+Ron Howard
+朗·霍华德
+Рон Ховард
+
+Alfred Hitchcock
+Alfred Hitchcock
+Alfred Hitchcock
+Alfred Hitchcock
+Alfred Hitchcock
+阿尔弗雷德·希区柯克
+Альфред Хичкок
+
+Orson Welles
+Orson Welles
+Orson Welles
+Orson Welles
+Orson Welles
+奥逊·威尔斯
+Орсон Уэллс
+
+Billy Wilder
+Billy Wilder
+Billy Wilder
+Billy Wilder
+Billy Wilder
+比利·怀尔德
+Билли Уайлдер
+
+Stanley Kubrick
+Stanley Kubrick
+Stanley Kubrick
+Stanley Kubrick
+Stanley Kubrick
+斯坦利·库布里克
+Стэнли Кубрик
+
+Johnny Depp
+Johnny Depp
+Johnny Depp
+Johnny Depp
+Johnny Depp
+约翰尼·德普
+Джонни Депп
+
+Orlando Bloom
+Orlando Bloom
+Orlando Bloom
+Orlando Bloom
+Orlando Bloom
+奥兰多·布鲁姆
+Орландо Блум
+
+Brad Pitt
+Brad Pitt
+Brad Pitt
+Brad Pitt
+Brad Pitt
+布拉德·皮特
+Брэд Питт
+
+Hugh Jackman
+Hugh Jackman
+Hugh Jackman
+Hugh Jackman
+Hugh Jackman
+休·杰克曼
+Хью Джекман
+
+Star Trek
+Star Trek
+Uzay Yolu
+Star Trek
+Star Trek
+星际迷航
+«Звёздный путь»
+
+Dune
+Dune
+Dune
+Dune
+Dune
+沙丘
+«Дюна»
+
+Blade Runner
+Blade Runner
+Blade Runner
+Blade Runner
+Blade Runner
+银翼杀手
+«Бегущий по лезвию»
+
+Hayao Miyazaki
+Hayao Miyazaki
+Hayao Miyazaki
+Hayao Miyazaki
+Hayao Miyazaki
+宫崎骏
+Хаяо Миядзаки
+
+Isao Takahata
+Isao Takahata
+Isao Takahata
+Isao Takahata
+Isao Takahata
+高畑勋
+Исао Такахата
+
+Satoshi Kon
+Satoshi Kon
+Satoshi Kon
+Satoshi Kon
+Satoshi Kon
+今敏
+Сатоси Кон
+
+Makoto Shinkai
+Makoto Shinkai
+Makoto Shinkai
+Makoto Shinkai
+Makoto Shinkai
+新海诚
+Макото Синкай
+
+James Bond
+James Bond
+James Bond
+James Bond
+James Bond
+詹姆斯·邦德
+Джеймс Бонд
+
+Jason Bourne
+Jason Bourne
+Jason Bourne
+Jason Bourne
+Jason Bourne
+杰森·伯恩
+Джейсон Борн
+
+Ethan Hunt
+Ethan Hunt
+Ethan Hunt
+Ethan Hunt
+Ethan Hunt
+伊森·亨特
+Итан Хант
+
+Jack Ryan
+Jack Ryan
+Jack Ryan
+Jack Ryan
+Jack Ryan
+杰克·瑞安
+Джек Райан
+
+Indiana Jones
+Indiana Jones
+Indiana Jones
+Indiana Jones
+Indiana Jones
+印第安纳·琼斯
+Индиана Джонс
+
+Rick O'Connell
+Rick O'Connell
+Rick O'Connell
+Rick O'Connell
+Rick O'Connell
+里克·奥康奈尔
+Рик О’Коннелл
+
+Allan Quatermain
+Allan Quatermain
+Allan Quatermain
+Allan Quatermain
+Allan Quatermain
+艾伦·夸特梅因
+Аллан Квотермейн
+
+Benjamin Gates
+Benjamin Gates
+Benjamin Gates
+Benjamin Gates
+Benjamin Gates
+本杰明·盖茨
+Бенджамин Гейтс
+
+Jaws
+Jaws
+Jaws
+Der weiße Hai
+Tiburón
+《大白鲨》
+«Челюсти»
+
+Wings
+Wings
+Wings
+Wings
+Alas
+《翼》
+«Крылья»
+
+Seventh Heaven
+Seventh Heaven
+Seventh Heaven
+Das Glück in der Mansarde
+El séptimo cielo
+《第七天堂》
+«Седьмое небо»
+
+The Jazz Singer
+The Jazz Singer
+The Jazz Singer
+Der Jazzsänger
+El cantor de jazz
+《爵士歌手》
+«Певец джаза»
+
+Metropolis
+Metropolis
+Metropolis
+Metropolis
+Metrópolis
+《大都会》
+«Метрополис»
+
+Andrei Tarkovsky
+Andrei Tarkovsky
+Andrei Tarkovsky
+Andrei Tarkovsky
+Andrei Tarkovsky
+安德烈·塔可夫斯基
+Андрей Тарковский
+
+Arthur C. Clarke
+Arthur C. Clarke
+Arthur C. Clarke
+Arthur C. Clarke
+Arthur C. Clarke
+阿瑟·克拉克
+Артур Кларк
+
+Snow White and the Seven Dwarfs
+Sneeuwwitje en de zeven dwergen
+Pamuk Prenses ve Yedi Cüceler
+Schneewittchen und die sieben Zwerge
+Blancanieves y los siete enanitos
+《白雪公主和七个小矮人》
+«Белоснежка и семь гномов»
+
+Fantasia
+Fantasia
+Fantasia
+Fantasia
+Fantasía
+《幻想曲》
+«Фантазия»
+
+Bambi
+Bambi
+Bambi
+Bambi
+Bambi
+《小鹿斑比》
+«Бэмби»
+
+Quentin Tarantino
+Quentin Tarantino
+Quentin Tarantino
+Quentin Tarantino
+Quentin Tarantino
+昆汀·塔伦蒂诺
+Квентин Тарантино
+
+Martin Scorsese
+Martin Scorsese
+Martin Scorsese
+Martin Scorsese
+Martin Scorsese
+马丁·斯科塞斯
+Мартин Скорсезе
+
+David Fincher
+David Fincher
+David Fincher
+David Fincher
+David Fincher
+大卫·芬奇
+Дэвид Финчер
+
+Joel Coen
+Joel Coen
+Joel Coen
+Joel Coen
+Joel Coen
+乔尔·科恩
+Джоэл Коэн
+
+Fritz Lang
+Fritz Lang
+Fritz Lang
+Fritz Lang
+Fritz Lang
+弗里茨·朗
+Фриц Ланг
+
+F. W. Murnau
+F. W. Murnau
+F. W. Murnau
+F. W. Murnau
+F. W. Murnau
+F·W·茂瑙
+Ф. В. Мурнау
+
+Sergei Eisenstein
+Sergei Eisenstein
+Sergei Eisenstein
+Sergei Eisenstein
+Serguéi Eisenstein
+爱森斯坦
+Сергей Эйзенштейн
+
+Robert Wiene
+Robert Wiene
+Robert Wiene
+Robert Wiene
+Robert Wiene
+罗伯特·威恩
+Роберт Вине
+
+John Williams
+John Williams
+John Williams
+John Williams
+John Williams
+约翰·威廉姆斯
+Джон Уильямс
+
+Hans Zimmer
+Hans Zimmer
+Hans Zimmer
+Hans Zimmer
+Hans Zimmer
+汉斯·季默
+Ханс Циммер
+
+Ennio Morricone
+Ennio Morricone
+Ennio Morricone
+Ennio Morricone
+Ennio Morricone
+埃尼奥·莫里科内
+Эннио Морриконе
+
+Howard Shore
+Howard Shore
+Howard Shore
+Howard Shore
+Howard Shore
+霍华德·肖
+Говард Шор
+
+Flute
+Dwarsfluit
+Flüt
+Flöte
+Flauta
+长笛
+Флейта
+
+Trumpet
+Trompet
+Trompet
+Trompete
+Trompeta
+小号
+Труба
+
+Drums and cymbals
+Trommels en bekkens
+Davullar ve ziller
+Trommeln und Becken
+Tambores y platillos
+鼓和镲
+Барабаны и тарелки
+
+Strings
+Snaren
+Teller
+Saiten
+Cuerdas
+琴弦
+Струны
+
+Reeds
+Rieten
+Kamışlar
+Rohrblätter
+Lengüetas
+簧片
+Трости
+
+Valves
+Ventielen
+Valfler
+Ventile
+Pistones
+活塞
+Вентили
+
+The Who
+The Who
+The Who
+The Who
+The Who
+谁人乐队
+The Who
+
+Elton John
+Elton John
+Elton John
+Elton John
+Elton John
+埃尔顿·约翰
+Элтон Джон
+
+David Bowie
+David Bowie
+David Bowie
+David Bowie
+David Bowie
+大卫·鲍伊
+Дэвид Боуи
+
+Mick Jagger
+Mick Jagger
+Mick Jagger
+Mick Jagger
+Mick Jagger
+米克·贾格尔
+Мик Джаггер
+
+Xylophone
+Xylofoon
+Ksilofon
+Xylofon
+Xilófono
+木琴
+Ксилофон
+
+Glockenspiel
+Klokkenspel
+Glockenspiel
+Glockenspiel
+Carillón
+钟琴
+Колокольчики
+
+Vibraphone
+Vibrafoon
+Vibrafon
+Vibraphon
+Vibráfono
+颤音琴
+Вибрафон
+
+Timpani
+Pauken
+Timpani
+Pauken
+Timbales
+定音鼓
+Литавры
+
+Loud
+Luid
+Yüksek sesle
+Laut
+Fuerte
+响亮
+Громко
+
+Fast
+Snel
+Hızlı
+Schnell
+Rápido
+快
+Быстро
+
+Smooth
+Vloeiend
+Pürüzsüz
+Fließend
+Suave
+流畅
+Плавно
+
+Río de la Plata
+Río de la Plata
+Río de la Plata
+Río de la Plata
+Río de la Plata
+拉普拉塔河
+Ла-Плата
+
+Ebro
+Ebro
+Ebro
+Ebro
+Ebro
+埃布罗河
+Эбро
+
+Beethoven
+Beethoven
+Beethoven
+Beethoven
+Beethoven
+贝多芬
+Бетховен
+
+Mozart
+Mozart
+Mozart
+Mozart
+Mozart
+莫扎特
+Моцарт
+
+Haydn
+Haydn
+Haydn
+Haydn
+Haydn
+海顿
+Гайдн
+
+Brahms
+Brahms
+Brahms
+Brahms
+Brahms
+勃拉姆斯
+Брамс
+
+Clarinet
+Klarinet
+Klarnet
+Klarinette
+Clarinete
+单簧管
+Кларнет
+
+Trombone
+Trombone
+Trombon
+Posaune
+Trombón
+长号
+Тромбон
+
+Reggae
+Reggae
+Reggae
+Reggae
+Reggae
+雷鬼
+Регги
+
+Calypso
+Calypso
+Kalipso
+Calypso
+Calipso
+卡利普索
+Калипсо
+
+Salsa
+Salsa
+Salsa
+Salsa
+Salsa
+萨尔萨
+Сальса
+
+Soca
+Soca
+Soca
+Soca
+Soca
+索卡
+Сока
+
+Soprano
+Sopraan
+Soprano
+Sopran
+Soprano
+女高音
+Сопрано
+
+Alto
+Alt
+Alto
+Alt
+Contralto (alto)
+女低音（alto）
+Альт
+
+Tenor
+Tenor
+Tenor
+Tenor
+Tenor
+男高音
+Тенор
+
+Contralto
+Contralto
+Kontralto
+Kontra-Alt
+Contralto
+女低音（contralto）
+Контральто
+
+Pink Floyd
+Pink Floyd
+Pink Floyd
+Pink Floyd
+Pink Floyd
+平克·弗洛伊德乐队
+Pink Floyd
+
+Led Zeppelin
+Led Zeppelin
+Led Zeppelin
+Led Zeppelin
+Led Zeppelin
+齐柏林飞艇乐队
+Led Zeppelin
+
+Genesis
+Genesis
+Genesis
+Genesis
+Genesis
+创世纪乐队
+Genesis
+
+Play slowly
+Langzaam spelen
+Yavaş çal
+Langsam spielen
+Tocar despacio
+慢速演奏
+Играть медленно
+
+Play very fast
+Heel snel spelen
+Çok hızlı çal
+Sehr schnell spielen
+Tocar muy rápido
+极快演奏
+Играть очень быстро
+
+Play loudly
+Luid spelen
+Yüksek sesle çal
+Laut spielen
+Tocar fuerte
+大声演奏
+Играть громко
+
+Play with short notes
+Met korte noten spelen
+Kısa notalarla çal
+Mit kurzen Tönen spielen
+Tocar con notas cortas
+用短促的音符演奏
+Играть отрывисто
+
+Tchaikovsky
+Tsjaikovski
+Çaykovski
+Tschaikowsky
+Chaikovski
+柴可夫斯基
+Чайковский
+
+Stravinsky
+Stravinsky
+Stravinski
+Strawinsky
+Stravinski
+斯特拉文斯基
+Стравинский
+
+Prokofiev
+Prokofjev
+Prokofyev
+Prokofjew
+Prokófiev
+普罗科菲耶夫
+Прокофьев
+
+Delibes
+Delibes
+Delibes
+Delibes
+Delibes
+德利布
+Делиб
+
+Georges Bizet
+Georges Bizet
+Georges Bizet
+Georges Bizet
+Georges Bizet
+乔治·比才
+Жорж Бизе
+
+Giuseppe Verdi
+Giuseppe Verdi
+Giuseppe Verdi
+Giuseppe Verdi
+Giuseppe Verdi
+朱塞佩·威尔第
+Джузеппе Верди
+
+Giacomo Puccini
+Giacomo Puccini
+Giacomo Puccini
+Giacomo Puccini
+Giacomo Puccini
+贾科莫·普契尼
+Джакомо Пуччини
+
+Gioachino Rossini
+Gioachino Rossini
+Gioachino Rossini
+Gioachino Rossini
+Gioachino Rossini
+罗西尼
+Джоаккино Россини
+
+Maurice Ravel
+Maurice Ravel
+Maurice Ravel
+Maurice Ravel
+Maurice Ravel
+莫里斯·拉威尔
+Морис Равель
+
+Claude Debussy
+Claude Debussy
+Claude Debussy
+Claude Debussy
+Claude Debussy
+克劳德·德彪西
+Клод Дебюсси
+
+Erik Satie
+Erik Satie
+Erik Satie
+Erik Satie
+Erik Satie
+埃里克·萨蒂
+Эрик Сати
+
+Gabriel Fauré
+Gabriel Fauré
+Gabriel Fauré
+Gabriel Fauré
+Gabriel Fauré
+加布里埃尔·福雷
+Габриэль Форе
+
+Bass clef
+F-sleutel
+Fa anahtarı
+Bassschlüssel
+Clave de fa
+低音谱号
+Басовый ключ
+
+Alto clef
+Altsleutel
+Alto anahtarı
+Altschlüssel
+Clave de do en tercera
+中音谱号
+Альтовый ключ
+
+Tenor clef
+Tenorsleutel
+Tenor anahtarı
+Tenorschlüssel
+Clave de do en cuarta
+次中音谱号
+Теноровый ключ
+
+J. S. Bach
+J. S. Bach
+J. S. Bach
+J. S. Bach
+J. S. Bach
+J·S·巴赫
+И. С. Бах
+
+Handel
+Handel
+Handel
+Händel
+Handel
+亨德尔
+Гендель
+
+Vivaldi
+Vivaldi
+Vivaldi
+Vivaldi
+Vivaldi
+维瓦尔第
+Вивальди
+
+Telemann
+Telemann
+Telemann
+Telemann
+Telemann
+泰勒曼
+Телеман
+
+Sitar
+Sitar
+Sitar
+Sitar
+Sitar
+西塔尔琴
+Ситар
+
+Tabla
+Tabla
+Tabla
+Tabla
+Tabla
+塔布拉鼓
+Табла
+
+Veena
+Veena
+Veena
+Vina
+Vina
+维纳琴
+Вина
+
+Sarod
+Sarod
+Sarod
+Sarod
+Sarod
+萨罗德琴
+Сарод
+
+Ares
+Ares
+Ares
+Ares
+Ares
+阿瑞斯
+Арес
+
+Achilles
+Achilles
+Aşil
+Achilles
+Aquiles
+阿喀琉斯
+Ахиллес
+
+Hercules
+Hercules
+Herkül
+Herkules
+Hércules
+赫拉克勒斯
+Геракл
+
+Odysseus
+Odysseus
+Odysseus
+Odysseus
+Odiseo
+奥德修斯
+Одиссей
+
+Perseus
+Perseus
+Perseus
+Perseus
+Perseo
+珀尔修斯
+Персей
+
+Unicorn
+Eenhoorn
+Tek boynuzlu at
+Einhorn
+Unicornio
+独角兽
+Единорог
+
+Pegasus
+Pegasus
+Pegasus
+Pegasus
+Pegaso
+飞马
+Пегас
+
+Centaur
+Centaur
+Sentor
+Zentaur
+Centauro
+半人马
+Кентавр
+
+Griffin
+Griffioen
+Grifon
+Greif
+Grifo
+狮鹫
+Грифон
+
+A horse
+Een paard
+At
+Ein Pferd
+Un caballo
+马
+Конь
+
+A ship
+Een schip
+Gemi
+Ein Schiff
+Un barco
+船
+Корабль
+
+A tower
+Een toren
+Kule
+Ein Turm
+Una torre
+塔
+Башня
+
+A bull
+Een stier
+Boğa
+Ein Stier
+Un toro
+公牛
+Бык
+
+Thor
+Thor
+Thor
+Thor
+Thor
+托尔
+Тор
+
+Odin
+Odin
+Odin
+Odin
+Odín
+奥丁
+Один
+
+Loki
+Loki
+Loki
+Loki
+Loki
+洛基
+Локи
+
+Freyr
+Freyr
+Freyr
+Freyr
+Frey
+弗雷
+Фрейр
+
+Medusa
+Medusa
+Medusa
+Medusa
+Medusa
+美杜莎
+Медуза Горгона
+
+The Sphinx
+De Sfinx
+Sfenks
+Die Sphinx
+La Esfinge
+斯芬克斯
+Сфинкс
+
+Scylla
+Scylla
+Skylla
+Skylla
+Escila
+斯库拉
+Сцилла
+
+A harpy
+Een harpij
+Harpi
+Eine Harpyie
+Una arpía
+鹰身女妖
+Гарпия
+
+Icarus
+Icarus
+İkarus
+Ikarus
+Ícaro
+伊卡洛斯
+Икар
+
+Daedalus
+Daedalus
+Daidalos
+Dädalus
+Dédalo
+代达罗斯
+Дедал
+
+Phaethon
+Phaëthon
+Phaethon
+Phaethon
+Faetón
+法厄同
+Фаэтон
+
+Bellerophon
+Bellerophon
+Bellerophontes
+Bellerophon
+Belerofonte
+柏勒洛丰
+Беллерофонт
+
+Minotaur
+Minotaurus
+Minotor
+Minotaurus
+Minotauro
+弥诺陶洛斯
+Минотавр
+
+Cyclops
+Cycloop
+Tepegöz
+Zyklop
+Cíclope
+独眼巨人
+Циклоп
+
+Chimera
+Chimaera
+Kimera
+Chimäre
+Quimera
+喀迈拉
+Химера
+
+Hydra
+Hydra
+Hidra
+Hydra
+Hidra
+九头蛇海德拉
+Гидра
+
+Anubis
+Anubis
+Anubis
+Anubis
+Anubis
+阿努比斯
+Анубис
+
+Horus
+Horus
+Horus
+Horus
+Horus
+荷鲁斯
+Гор
+
+Ra
+Ra
+Ra
+Ra
+Ra
+拉（Ra）
+Ра
+
+Thoth
+Thoth
+Thot
+Thot
+Tot
+托特
+Тот
+
+Phoenix
+Feniks
+Anka kuşu
+Phönix
+Fénix
+凤凰（菲尼克斯）
+Феникс
+
+Roc
+Roc
+Roc
+Roch
+Roc
+大鹏（Roc）
+Птица Рух
+
+Thunderbird
+Thunderbird
+Thunderbird
+Donnervogel
+Ave del trueno
+雷鸟
+Птица-гром
+
+Athena
+Athena
+Athena
+Athene
+Atenea
+雅典娜
+Афина
+
+Hera
+Hera
+Hera
+Hera
+Hera
+赫拉
+Гера
+
+Aphrodite
+Aphrodite
+Afrodit
+Aphrodite
+Afrodita
+阿佛洛狄忒
+Афродита
+
+Artemis
+Artemis
+Artemis
+Artemis
+Artemisa
+阿尔忒弥斯
+Артемида
+
+Excalibur
+Excalibur
+Excalibur
+Excalibur
+Excalibur
+王者之剑
+Экскалибур
+
+Durendal
+Durendal
+Durendal
+Durendal
+Durandal
+杜兰德尔
+Дюрандаль
+
+Gram
+Gram
+Gram
+Gram
+Gram
+格拉墨
+Грам
+
+Joyeuse
+Joyeuse
+Joyeuse
+Joyeuse
+Joyeuse
+咎瓦尤斯（Joyeuse）
+Жуайёз
+
+A jar
+Een vat (kruik)
+Bir küp
+Ein Krug
+Una vasija
+罐子
+Сосуд
+
+A door
+Een deur
+Bir kapı
+Eine Tür
+Una puerta
+门
+Дверь
+
+A scroll
+Een boekrol
+Bir tomar
+Eine Schriftrolle
+Un pergamino
+卷轴
+Свиток
+
+A chest of gold
+Een kist goud
+Bir altın sandığı
+Eine Goldtruhe
+Un cofre de oro
+一箱黄金
+Сундук с золотом
+
+Valhalla
+Walhalla
+Valhalla
+Walhall
+Valhalla
+英灵殿
+Вальхалла
+
+Asgard
+Asgard
+Asgard
+Asgard
+Asgard
+阿斯加德
+Асгард
+
+Helheim
+Helheim
+Helheim
+Helheim
+Helheim
+海姆冥界
+Хельхейм
+
+Midgard
+Midgard
+Midgard
+Midgard
+Midgard
+米德加尔德
+Мидгард
+
+Charon
+Charon
+Kharon
+Charon
+Caronte
+卡戎
+Харон
+
+Cerberus
+Cerberus
+Cerberus
+Zerberus
+Cerbero
+刻耳柏洛斯
+Цербер
+
+Minos
+Minos
+Minos
+Minos
+Minos
+米诺斯
+Минос
+
+Thanatos
+Thanatos
+Thanatos
+Thanatos
+Tánatos
+塔纳托斯
+Танатос
+
+Yggdrasil
+Yggdrasil
+Yggdrasil
+Yggdrasil
+Yggdrasil
+世界树尤克特拉希尔
+Иггдрасиль
+
+Bifröst
+Bifröst
+Bifröst
+Bifröst
+Bifröst
+彩虹桥
+Биврёст
+
+Mjölnir
+Mjölnir
+Mjölnir
+Mjölnir
+Mjölnir
+雷神之锤
+Мьёльнир
+
+Ragnarök
+Ragnarök
+Ragnarök
+Ragnarök
+Ragnarök
+诸神黄昏
+Рагнарёк
+
+Prometheus
+Prometheus
+Prometheus
+Prometheus
+Prometeo
+普罗米修斯
+Прометей
+
+Epimetheus
+Epimetheus
+Epimetheus
+Epimetheus
+Epimeteo
+厄庇米修斯
+Эпиметей
+
+Hephaestus
+Hephaistos
+Hephaistos
+Hephaistos
+Hefesto
+赫菲斯托斯
+Гефест
+
+Hermes
+Hermes
+Hermes
+Hermes
+Hermes
+赫尔墨斯
+Гермес
+
+Typhon
+Typhon
+Typhon
+Typhon
+Tifón
+堤丰
+Тифон
+
+Ladon
+Ladon
+Ladon
+Ladon
+Ladón
+拉冬
+Ладон
+
+Osiris
+Osiris
+Osiris
+Osiris
+Osiris
+欧西里斯
+Осирис
+
+Seth
+Seth
+Seth
+Seth
+Seth
+赛特
+Сет
+
+Ptah
+Ptah
+Ptah
+Ptah
+Ptah
+普塔
+Птах
+
+Geb
+Geb
+Geb
+Geb
+Geb
+盖布
+Геб
+
+Penelope
+Penelope
+Penelope
+Penelope
+Penélope
+珀涅罗珀
+Пенелопа
+
+Circe
+Circe
+Kirke
+Kirke
+Circe
+喀耳刻
+Цирцея
+
+Ariadne
+Ariadne
+Ariadne
+Ariadne
+Ariadne
+阿里阿德涅
+Ариадна
+
+Amaterasu
+Amaterasu
+Amaterasu
+Amaterasu
+Amaterasu
+天照大神
+Аматэрасу
+
+Izanami
+Izanami
+Izanami
+Izanami
+Izanami
+伊邪那美
+Идзанами
+
+Inari
+Inari
+Inari
+Inari
+Inari
+稻荷神
+Инари
+
+Benzaiten
+Benzaiten
+Benzaiten
+Benzaiten
+Benzaiten
+弁财天
+Бэндзайтэн
+
+Equilateral
+Gelijkzijdig
+Eşkenar
+Gleichseitig
+Equilátero
+等边
+Равносторонний
+
+Isosceles
+Gelijkbenig
+İkizkenar
+Gleichschenklig
+Isósceles
+等腰
+Равнобедренный
+
+Scalene
+Ongelijkzijdig
+Çeşitkenar
+Ungleichseitig
+Escaleno
+不等边
+Разносторонний
+
+Right-angled
+Rechthoekig
+Dik açılı
+Rechtwinklig
+Rectángulo
+直角
+Прямоугольный
+
+Median
+Mediaan
+Medyan
+Median
+Mediana
+中位数
+Медиана
+
+Mean
+Gemiddelde
+Ortalama
+Mittelwert
+Media
+平均数
+Среднее
+
+Mode
+Modus
+Mod
+Modus
+Moda
+众数
+Мода
+
+Range
+Spreidingsbreedte
+Açıklık
+Spannweite
+Rango
+极差
+Размах
+
+Octagon
+Achthoek
+Sekizgen
+Achteck
+Octógono
+八边形
+Восьмиугольник
+
+Heptagon
+Zevenhoek
+Yedigen
+Siebeneck
+Heptágono
+七边形
+Семиугольник
+
+Nonagon
+Negenhoek
+Dokuzgen
+Neuneck
+Eneágono
+九边形
+Девятиугольник
+
+Decagon
+Tienhoek
+Ongen
+Zehneck
+Decágono
+十边形
+Десятиугольник
+
+Hypotenuse
+Hypotenusa
+Hipotenüs
+Hypotenuse
+Hipotenusa
+斜边
+Гипотенуза
+
+Diameter
+Diameter
+Çap
+Durchmesser
+Diámetro
+直径
+Диаметр
+
+Tangent
+Raaklijn
+Teğet
+Tangente
+Tangente
+切线
+Касательная
+
+Undefined
+Niet gedefinieerd
+Tanımsız
+Nicht definiert
+Indefinido
+无定义
+Не определено
+
