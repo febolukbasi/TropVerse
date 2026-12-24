@@ -6090,3 +6090,237 @@ Muy al norte de Noruega.
 挪威以北很远处。
 Далеко к северу от Норвегии.
 
+# TravelTropia: trivia
+
+May–Sep · Dec markets
+mei–sep · kerstmarkten in dec
+May–Eyl · Aralıkta pazarlar
+Mai–Sep · Märkte im Dez
+may–sep · mercados en dic
+5–9 月 · 12 月集市
+май–сен · ярмарки в декабре
+
+Jun–Sep · Dec–Mar (ski)
+jun–sep · dec–mrt (ski)
+Haz–Eyl · Ara–Mar (kayak)
+Jun–Sep · Dez–Mär (Ski)
+jun–sep · dic–mar (esquí)
+6–9 月 · 12–3 月（滑雪）
+июн–сен · дек–мар (лыжи)
+
+Jun–Aug · Oct–Mar (aurora)
+jun–aug · okt–mrt (noorderlicht)
+Haz–Ağu · Eki–Mar (kutup ışıkları)
+Jun–Aug · Okt–Mär (Polarlicht)
+jun–ago · oct–mar (auroras)
+6–8 月 · 10–3 月（极光）
+июн–авг · окт–мар (сияние)
+
+Jun–Aug · Jan–Mar (aurora)
+jun–aug · jan–mrt (noorderlicht)
+Haz–Ağu · Oca–Mar (kutup ışıkları)
+Jun–Aug · Jan–Mär (Polarlicht)
+jun–ago · ene–mar (auroras)
+6–8 月 · 1–3 月（极光）
+июн–авг · янв–мар (сияние)
+
+Oct–Apr (Cape) · May–Sep (safari)
+okt–apr (Kaap) · mei–sep (safari)
+Eki–Nis (Cape) · May–Eyl (safari)
+Okt–Apr (Kap) · Mai–Sep (Safari)
+oct–abr (El Cabo) · may–sep (safari)
+10–4 月（开普）· 5–9 月（游猎）
+окт–апр (Кейп) · май–сен (сафари)
+
+Feb–Apr (whole country) · Sep–Nov (north)
+feb–apr (hele land) · sep–nov (noorden)
+Şub–Nis (tüm ülke) · Eyl–Kas (kuzey)
+Feb–Apr (ganzes Land) · Sep–Nov (Norden)
+feb–abr (todo el país) · sep–nov (norte)
+2–4 月（全国）· 9–11 月（北部）
+фев–апр (вся страна) · сен–ноя (север)
+
+Mar–Oct (west)
+mrt–okt (westen)
+Mar–Eki (batı)
+Mär–Okt (Westen)
+mar–oct (oeste)
+3–10 月（西部）
+мар–окт (запад)
+
+Dec–Apr (south/west)
+dec–apr (zuid/west)
+Ara–Nis (güney/batı)
+Dez–Apr (Süden/Westen)
+dic–abr (sur/oeste)
+12–4 月（南部/西部）
+дек–апр (юг/запад)
+
+Dec–Mar · Jun–Sep (ski)
+dec–mrt · jun–sep (ski)
+Ara–Mar · Haz–Eyl (kayak)
+Dez–Mär · Jun–Sep (Ski)
+dic–mar · jun–sep (esquí)
+12–3 月 · 6–9 月（滑雪）
+дек–мар · июн–сен (лыжи)
+
+Depends on region
+Verschilt per regio
+Bölgeye göre değişir
+Je nach Region
+Depende de la región
+视地区而定
+Зависит от региона
+
+Nov–Mar (only season)
+nov–mrt (enige seizoen)
+Kas–Mar (tek sezon)
+Nov–Mär (einzige Saison)
+nov–mar (única temporada)
+11–3 月（唯一季节）
+ноя–мар (единственный сезон)
+
+Jun–Sep (Naadam 11–15 Jul)
+jun–sep (Naadam 11–15 jul)
+Haz–Eyl (Naadam 11–15 Tem)
+Jun–Sep (Naadam 11.–15. Jul)
+jun–sep (Naadam 11–15 jul)
+6–9 月（那达慕 7 月 11–15 日）
+июн–сен (Наадам 11–15 июля)
+
+Online authorisation
+Online toestemming
+Çevrim içi izin
+Online-Genehmigung
+Autorización en línea
+在线授权
+Онлайн-разрешение
+
+e-Visa needed
+e-Visum nodig
+e-Vize gerekli
+E-Visum nötig
+Se necesita e-Visa
+需电子签证
+Нужна электронная виза
+
+Visa on arrival
+Visum bij aankomst
+Kapıda vize
+Visum bei Ankunft
+Visado a la llegada
+落地签
+Виза по прибытии
+
+Visa required
+Visum vereist
+Vize gerekli
+Visum erforderlich
+Visado obligatorio
+需要签证
+Нужна виза
+
+Permit via operator
+Vergunning via touroperator
+Tur operatörü üzerinden izin
+Genehmigung über den Veranstalter
+Permiso a través de operador
+通过旅行社办许可
+Разрешение через туроператора
+
+Check requirements
+Controleer de eisen
+Koşulları kontrol edin
+Anforderungen prüfen
+Consulta los requisitos
+请核实要求
+Проверьте требования
+
+10 days · temples & neon
+10 dagen · tempels & neon
+10 gün · tapınaklar ve neon
+10 Tage · Tempel & Neon
+10 días · templos y neón
+10 天 · 寺庙与霓虹
+10 дней · храмы и неон
+
+8 days · pasta & piazzas
+8 dagen · pasta & pleinen
+8 gün · makarna ve meydanlar
+8 Tage · Pasta & Piazzas
+8 días · pasta y plazas
+8 天 · 意面与广场
+8 дней · паста и площади
+
+7 days · ring-road wonders
+7 dagen · wonderen langs de ringweg
+7 gün · çevre yolu harikaları
+7 Tage · Wunder der Ringstraße
+7 días · maravillas de la carretera circular
+7 天 · 环岛公路奇观
+7 дней · чудеса кольцевой дороги
+
+Swiss Alps
+Zwitserse Alpen
+İsviçre Alpleri
+Schweizer Alpen
+Alpes suizos
+瑞士阿尔卑斯
+Швейцарские Альпы
+
+6 days · peaks & powder
+6 dagen · toppen & poedersneeuw
+6 gün · zirveler ve toz kar
+6 Tage · Gipfel & Pulverschnee
+6 días · cumbres y nieve polvo
+6 天 · 山峰与粉雪
+6 дней · вершины и пухляк
+
+9 days · beaches & yoga
+9 dagen · stranden & yoga
+9 gün · plajlar ve yoga
+9 Tage · Strände & Yoga
+9 días · playas y yoga
+9 天 · 海滩与瑜伽
+9 дней · пляжи и йога
+
+10 days · Andes adventure
+10 dagen · avontuur in de Andes
+10 gün · And macerası
+10 Tage · Anden-Abenteuer
+10 días · aventura andina
+10 天 · 安第斯探险
+10 дней · приключения в Андах
+
+12 days · Iberian loop
+12 dagen · rondje Iberië
+12 gün · İber turu
+12 Tage · Iberien-Rundreise
+12 días · ruta ibérica
+12 天 · 伊比利亚环线
+12 дней · кольцо по Иберии
+
+14 days · islands & temples
+14 dagen · eilanden & tempels
+14 gün · adalar ve tapınaklar
+14 Tage · Inseln & Tempel
+14 días · islas y templos
+14 天 · 海岛与寺庙
+14 дней · острова и храмы
+
+Photo walk
+Fotowandeling
+Fotoğraf yürüyüşü
+Fotospaziergang
+Paseo fotográfico
+摄影漫步
+Фотопрогулка
+
+Food & drink
+Eten & drinken
+Yeme içme
+Essen & Trinken
+Comida y bebida
+美食美饮
+Еда и напитки
+
