@@ -1,0 +1,5252 @@
+# TropChef: recipes (loaded only on TropChef)
+
+Tomato and basil spaghetti
+Spaghetti met tomaat en basilicum
+Domatesli fesleğenli spagetti
+Spaghetti mit Tomate und Basilikum
+Espaguetis con tomate y albahaca
+番茄罗勒意面
+Спагетти с томатами и базиликом
+
+Mushroom risotto
+Champignonrisotto
+Mantarlı risotto
+Pilzrisotto
+Risotto de champiñones
+蘑菇烩饭
+Ризотто с грибами
+
+Chicken cacciatore
+Kip cacciatore
+Tavuk cacciatore
+Hähnchen Cacciatore
+Pollo a la cazadora
+意式猎人烩鸡
+Курица качаторе
+
+Minestrone
+Minestrone
+Minestrone çorbası
+Minestrone
+Minestrone
+意式蔬菜汤
+Минестроне
+
+Margherita flatbread pizza
+Flatbreadpizza margherita
+Margherita lavaş pizza
+Margherita-Fladenpizza
+Pizza margarita de pan plano
+玛格丽特薄饼披萨
+Пицца «Маргарита» на лепёшке
+
+Spaghetti aglio e olio
+Spaghetti aglio e olio
+Sarımsaklı zeytinyağlı spagetti
+Spaghetti aglio e olio
+Espaguetis al ajo y aceite
+蒜香橄榄油意面
+Спагетти альо э олио
+
+Sausage and fennel pasta
+Pasta met worst en venkel
+Sosisli rezeneli makarna
+Pasta mit Wurst und Fenchel
+Pasta con salchicha e hinojo
+香肠茴香意面
+Паста с колбасками и фенхелем
+
+Caprese salad
+Caprese salade
+Caprese salatası
+Caprese-Salat
+Ensalada caprese
+卡普雷塞沙拉
+Салат капрезе
+
+Black bean tacos
+Taco's met zwarte bonen
+Siyah fasulyeli taco
+Tacos mit schwarzen Bohnen
+Tacos de frijoles negros
+黑豆塔可
+Тако с чёрной фасолью
+
+Chicken enchiladas
+Kipenchilada's
+Tavuklu enchilada
+Hähnchen-Enchiladas
+Enchiladas de pollo
+鸡肉恩奇拉达卷
+Энчиладас с курицей
+
+Vegetable quesadillas
+Groentequesadilla's
+Sebzeli quesadilla
+Gemüse-Quesadillas
+Quesadillas de verduras
+蔬菜芝士饼
+Овощные кесадильи
+
+Guacamole
+Guacamole
+Guacamole
+Guacamole
+Guacamole
+牛油果酱
+Гуакамоле
+
+Huevos rancheros
+Huevos rancheros
+Meksika usulü yumurta
+Huevos rancheros
+Huevos rancheros
+墨西哥农场蛋
+Уэвос ранчерос
+
+Carnitas-style pulled pork
+Pulled pork op carnitas-wijze
+Carnitas usulü didiklenmiş et
+Pulled Pork nach Carnitas-Art
+Cerdo desmenuzado estilo carnitas
+墨西哥风味手撕猪肉
+Рваная свинина в стиле карнитас
+
+Chana masala
+Chana masala
+Chana masala (nohut yemeği)
+Chana Masala
+Chana masala
+香料鹰嘴豆
+Чана масала
+
+Red lentil dal
+Dal van rode linzen
+Kırmızı mercimek dal
+Rote-Linsen-Dal
+Dal de lentejas rojas
+红扁豆糊
+Дал из красной чечевицы
+
+Chicken tikka skewers
+Kip tikka-spiezen
+Tavuk tikka şiş
+Chicken-Tikka-Spieße
+Brochetas de pollo tikka
+印度烤鸡串
+Шашлычки из курицы тикка
+
+Butter chicken
+Butter chicken
+Tereyağlı tavuk
+Butter Chicken
+Pollo a la mantequilla
+黄油鸡
+Курица в масляном соусе
+
+Aloo gobi
+Aloo gobi
+Patatesli karnabahar (aloo gobi)
+Aloo Gobi
+Aloo gobi
+土豆花菜咖喱
+Алу гоби
+
+Vegetable biryani
+Groentebiryani
+Sebzeli biryani
+Gemüse-Biryani
+Biryani de verduras
+蔬菜香饭
+Овощной бирьяни
+
+Saag paneer
+Saag paneer
+Ispanaklı paneer
+Saag Paneer
+Saag paneer
+菠菜奶酪咖喱
+Саг панир
+
+Egg fried rice
+Gebakken rijst met ei
+Yumurtalı kızarmış pilav
+Eier-Bratreis
+Arroz frito con huevo
+蛋炒饭
+Жареный рис с яйцом
+
+Ginger chicken stir-fry
+Roerbak van kip en gember
+Zencefilli tavuk sote
+Ingwer-Hähnchen aus dem Wok
+Salteado de pollo con jengibre
+姜炒鸡肉
+Курица с имбирём стир-фрай
+
+Mapo tofu
+Mapo tofu
+Mapo tofu
+Mapo Tofu
+Tofu mapo
+麻婆豆腐
+Мапо тофу
+
+Beef and broccoli
+Rundvlees met broccoli
+Brokolili dana eti
+Rindfleisch mit Brokkoli
+Ternera con brócoli
+西兰花炒牛肉
+Говядина с брокколи
+
+Tomato egg drop soup
+Tomatensoep met ei
+Yumurtalı domates çorbası
+Tomaten-Eierflockensuppe
+Sopa de tomate con huevo
+番茄蛋花汤
+Томатный суп с яйцом
+
+Vegetable miso soup
+Misosoep met groenten
+Sebzeli miso çorbası
+Gemüse-Misosuppe
+Sopa miso de verduras
+蔬菜味噌汤
+Мисо-суп с овощами
+
+Chicken teriyaki bowl
+Kommetje kip teriyaki
+Teriyaki tavuk kasesi
+Teriyaki-Hähnchen-Bowl
+Bol de pollo teriyaki
+照烧鸡饭
+Боул с курицей терияки
+
+Salmon rice bowl
+Rijstkom met zalm
+Somonlu pirinç kasesi
+Lachs-Reis-Bowl
+Bol de arroz con salmón
+三文鱼饭
+Рис с лососем
+
+Vegetable yaki udon
+Yaki udon met groenten
+Sebzeli yaki udon
+Gemüse-Yaki-Udon
+Yaki udon de verduras
+蔬菜炒乌冬
+Якиудон с овощами
+
+Thai green vegetable curry
+Thaise groene groentecurry
+Tayland usulü yeşil sebze körisi
+Grünes Thai-Gemüsecurry
+Curry verde tailandés de verduras
+泰式绿咖喱蔬菜
+Тайское зелёное карри с овощами
+
+Chicken pad krapow
+Pad krapow met kip
+Fesleğenli Tay tavuğu
+Pad Krapow mit Hähnchen
+Pollo pad krapow
+打抛鸡肉
+Пад крапао с курицей
+
+Peanut noodles
+Noedels met pinda
+Fıstık soslu erişte
+Erdnussnudeln
+Fideos con cacahuete
+花生酱拌面
+Лапша в арахисовом соусе
+
+Tom yum prawn soup
+Tom yum-soep met garnalen
+Karidesli tom yum çorbası
+Tom-Yum-Suppe mit Garnelen
+Sopa tom yum de gambas
+冬阴功虾汤
+Том ям с креветками
+
+Lentil soup (mercimek)
+Linzensoep (mercimek)
+Mercimek çorbası
+Linsensuppe (Mercimek)
+Sopa de lentejas (mercimek)
+土耳其扁豆汤
+Чечевичный суп (мерджимек)
+
+Menemen
+Menemen
+Menemen
+Menemen
+Menemen
+土耳其番茄炒蛋
+Менемен
+
+Chicken shish
+Kipshish
+Tavuk şiş
+Hähnchen-Şiş
+Shish de pollo
+土耳其烤鸡串
+Куриный шиш-кебаб
+
+Lamb kofta
+Lamskofta
+Kuzu köfte
+Lamm-Köfte
+Kofta de cordero
+羊肉丸串
+Кофта из ягнёнка
+
+Shepherd's salad
+Herderssalade
+Çoban salatası
+Hirtensalat
+Ensalada del pastor
+牧羊人沙拉
+Пастуший салат
+
+Baked falafel
+Falafel uit de oven
+Fırında falafel
+Gebackene Falafel
+Falafel al horno
+烤法拉费
+Запечённый фалафель
+
+Tabbouleh
+Tabouleh
+Tabbule
+Taboulé
+Tabulé
+塔布勒沙拉
+Табуле
+
+Shakshuka
+Shakshuka
+Şakşuka
+Schakschuka
+Shakshuka
+北非蛋
+Шакшука
+
+Mujadara
+Mujadara
+Mücedere
+Mujadara
+Mujadara
+扁豆焖饭
+Муджадара
+
+Greek salad
+Griekse salade
+Yunan salatası
+Griechischer Salat
+Ensalada griega
+希腊沙拉
+Греческий салат
+
+Lemon chicken traybake
+Citroenkip uit de oven
+Fırında limonlu tavuk
+Zitronenhähnchen vom Blech
+Pollo al limón al horno
+柠檬烤鸡
+Курица с лимоном на противне
+
+Spanakopita pie
+Spanakopita
+Ispanaklı börek
+Spanakopita
+Pastel spanakopita
+希腊菠菜派
+Спанакопита
+
+Tzatziki
+Tzatziki
+Cacık (tzatziki)
+Tzatziki
+Tzatziki
+酸奶黄瓜酱
+Дзадзики
+
+Ratatouille
+Ratatouille
+Ratatouille
+Ratatouille
+Pisto francés (ratatouille)
+法式炖菜
+Рататуй
+
+French onion soup
+Franse uiensoep
+Fransız soğan çorbası
+Französische Zwiebelsuppe
+Sopa de cebolla francesa
+法式洋葱汤
+Французский луковый суп
+
+Herb omelette
+Kruidenomelet
+Otlu omlet
+Kräuteromelett
+Tortilla a las finas hierbas
+香草煎蛋卷
+Омлет с зеленью
+
+Quiche with leek and cheese
+Quiche met prei en kaas
+Pırasalı peynirli kiş
+Quiche mit Lauch und Käse
+Quiche de puerro y queso
+韭葱芝士咸派
+Киш с пореем и сыром
+
+Potato tortilla
+Aardappeltortilla
+Patatesli İspanyol omleti
+Kartoffeltortilla
+Tortilla de patatas
+西班牙土豆蛋饼
+Картофельная тортилья
+
+Vegetable paella
+Groentepaella
+Sebzeli paella
+Gemüsepaella
+Paella de verduras
+蔬菜海鲜饭
+Овощная паэлья
+
+Gazpacho
+Gazpacho
+Gazpacho
+Gazpacho
+Gazpacho
+西班牙冷汤
+Гаспачо
+
+Cottage pie
+Cottage pie
+Kıymalı patates graten
+Cottage Pie
+Pastel de carne con puré
+农舍派
+Картофельная запеканка с фаршем
+
+Fish and potato traybake
+Vis en aardappel uit de oven
+Fırında balık ve patates
+Fisch und Kartoffeln vom Blech
+Pescado con patatas al horno
+烤鱼配土豆
+Рыба с картофелем на противне
+
+Leek and potato soup
+Preisoep met aardappel
+Pırasalı patates çorbası
+Kartoffel-Lauch-Suppe
+Sopa de puerro y patata
+韭葱土豆汤
+Суп из порея и картофеля
+
+Overnight oats
+Overnight oats
+Gece bekletilmiş yulaf
+Overnight Oats
+Avena de la noche a la mañana
+隔夜燕麦
+Ленивая овсянка
+
+Porridge with banana
+Havermoutpap met banaan
+Muzlu yulaf lapası
+Porridge mit Banane
+Gachas con plátano
+香蕉燕麦粥
+Овсяная каша с бананом
+
+Fluffy pancakes
+Luchtige pannenkoeken
+Kabarık pankek
+Fluffige Pancakes
+Tortitas esponjosas
+松软松饼
+Пышные панкейки
+
+Beef burgers
+Runderburgers
+Dana burger
+Rindfleischburger
+Hamburguesas de ternera
+牛肉汉堡
+Бургеры из говядины
+
+Turkey chilli
+Chili met kalkoen
+Hindili chili
+Puten-Chili
+Chili de pavo
+火鸡辣豆酱
+Чили с индейкой
+
+Three-bean chilli
+Chili met drie soorten bonen
+Üç fasulyeli chili
+Drei-Bohnen-Chili
+Chili de tres frijoles
+三豆辣酱
+Чили из трёх видов фасоли
+
+Mac and cheese
+Macaroni met kaas
+Peynirli makarna
+Mac and Cheese
+Macarrones con queso
+芝士通心粉
+Макароны с сыром
+
+Caesar-style chicken salad
+Kipsalade in Caesar-stijl
+Sezar usulü tavuk salatası
+Hähnchensalat Caesar-Art
+Ensalada de pollo estilo César
+凯撒鸡肉沙拉
+Салат с курицей «Цезарь»
+
+Banana bread
+Bananenbrood
+Muzlu ekmek
+Bananenbrot
+Pan de plátano
+香蕉面包
+Банановый хлеб
+
+Chocolate chip cookies
+Chocoladekoekjes
+Damla çikolatalı kurabiye
+Schokostückchen-Cookies
+Galletas con pepitas de chocolate
+巧克力豆曲奇
+Печенье с шоколадной крошкой
+
+Kimchi fried rice
+Gebakken rijst met kimchi
+Kimchili kızarmış pilav
+Kimchi-Bratreis
+Arroz frito con kimchi
+泡菜炒饭
+Жареный рис с кимчи
+
+Beef bulgogi
+Bulgogi van rund
+Dana bulgogi
+Rinder-Bulgogi
+Bulgogi de ternera
+韩式烤牛肉
+Пулькоги из говядины
+
+Vegetable bibimbap
+Groentebibimbap
+Sebzeli bibimbap
+Gemüse-Bibimbap
+Bibimbap de verduras
+蔬菜拌饭
+Овощной пибимпап
+
+Tofu summer rolls
+Zomerrolletjes met tofu
+Tofulu yaz rulosu
+Sommerrollen mit Tofu
+Rollitos de verano con tofu
+豆腐夏卷
+Спринг-роллы с тофу
+
+Lemongrass chicken
+Citroengraskip
+Limon otlu tavuk
+Zitronengrashähnchen
+Pollo con hierba limón
+香茅鸡
+Курица с лемонграссом
+
+Vegetable tagine
+Groentetajine
+Sebze tajini
+Gemüsetajine
+Tajín de verduras
+蔬菜塔吉锅
+Овощной тажин
+
+Couscous salad
+Couscoussalade
+Kuskus salatası
+Couscoussalat
+Ensalada de cuscús
+北非小米沙拉
+Салат с кускусом
+
+Stamppot with kale
+Boerenkoolstamppot
+Kara lahanalı patates püresi
+Grünkohlstampf
+Puré holandés con col rizada
+羽衣甘蓝土豆泥
+Стампот с кале
+
+Dutch split pea soup
+Erwtensoep
+Hollanda bezelye çorbası
+Holländische Erbsensuppe
+Sopa holandesa de guisantes
+荷兰豌豆汤
+Голландский гороховый суп
+
+Pan-fried pork schnitzel
+Gebakken varkensschnitzel
+Tavada domuz şnitzel
+Schweineschnitzel aus der Pfanne
+Escalope de cerdo a la sartén
+煎炸猪排
+Свиной шницель на сковороде
+
+German potato salad
+Duitse aardappelsalade
+Alman patates salatası
+Deutscher Kartoffelsalat
+Ensalada de patata alemana
+德式土豆沙拉
+Немецкий картофельный салат
+
+Borscht
+Borsjt
+Borş çorbası
+Borschtsch
+Borsch
+罗宋汤
+Борщ
+
+Syrniki cheese pancakes
+Syrniki (kwarkpannenkoekjes)
+Syrniki (lor pankeki)
+Syrniki (Quarkküchlein)
+Syrniki (tortitas de requesón)
+俄式奶渣饼
+Сырники
+
+Jollof rice
+Jollofrijst
+Jollof pilavı
+Jollof-Reis
+Arroz jollof
+西非红米饭
+Рис джолоф
+
+Peanut stew
+Pindastoofpot
+Fıstıklı yahni
+Erdnusseintopf
+Guiso de cacahuete
+花生炖菜
+Арахисовое рагу
+
+Jerk chicken
+Jerk chicken
+Jerk tavuk
+Jerk Chicken
+Pollo jerk
+牙买加烟熏辣鸡
+Курица джерк
+
+Garlic butter prawns
+Garnalen in knoflookboter
+Sarımsaklı tereyağlı karides
+Garnelen in Knoblauchbutter
+Gambas a la mantequilla de ajo
+蒜香黄油虾
+Креветки в чесночном масле
+
+Tuna bean salad
+Tonijn-bonensalade
+Ton balıklı fasulye salatası
+Thunfisch-Bohnen-Salat
+Ensalada de atún y alubias
+金枪鱼豆子沙拉
+Салат с тунцом и фасолью
+
+Sardine tomato pasta
+Pasta met sardines en tomaat
+Sardalyalı domatesli makarna
+Tomatenpasta mit Sardinen
+Pasta con sardinas y tomate
+沙丁鱼番茄意面
+Паста с сардинами и томатами
+
+Lentil bolognese
+Linzenbolognese
+Mercimekli bolonez
+Linsenbolognese
+Boloñesa de lentejas
+扁豆肉酱
+Болоньезе из чечевицы
+
+Sweet potato and black bean bowl
+Kom met zoete aardappel en zwarte bonen
+Tatlı patatesli siyah fasulye kasesi
+Süßkartoffel-Bohnen-Bowl
+Bol de boniato y frijoles negros
+红薯黑豆碗
+Боул с бататом и чёрной фасолью
+
+Chickpea tuna-style sandwich
+Sandwich met kikkererwtensalade
+Nohutlu sandviç
+Kichererbsen-„Thunfisch“-Sandwich
+Sándwich de garbanzos tipo atún
+鹰嘴豆“金枪鱼”三明治
+Сэндвич с нутом под «тунец»
+
+Roast vegetable and halloumi tray
+Geroosterde groenten met halloumi
+Fırında sebze ve hellim
+Ofengemüse mit Halloumi
+Verduras asadas con halloumi
+烤蔬菜哈罗米奶酪
+Запечённые овощи с халуми
+
+Energy oat bites
+Energieballetjes van havermout
+Yulaflı enerji topları
+Hafer-Energiebällchen
+Bolitas energéticas de avena
+燕麦能量球
+Энергетические шарики из овсянки
+
+Fruit yogurt pots
+Potjes yoghurt met fruit
+Meyveli yoğurt kapları
+Frucht-Joghurt-Becher
+Vasitos de yogur con fruta
+水果酸奶杯
+Йогурт с фруктами в стаканчиках
+
+Mango sticky rice
+Kleefrijst met mango
+Mangolu yapışkan pirinç
+Klebreis mit Mango
+Arroz glutinoso con mango
+芒果糯米饭
+Клейкий рис с манго
+
+gluten
+gluten
+gluten
+Gluten
+gluten
+麸质
+глютен
+
+celery
+selderij
+kereviz
+Sellerie
+apio
+芹菜
+сельдерей
+
+egg
+ei
+yumurta
+Ei
+huevo
+鸡蛋
+яйцо
+
+nuts
+noten
+sert kabuklu yemiş
+Nüsse
+frutos secos
+坚果
+орехи
+
+soy
+soja
+soya
+Soja
+soja
+大豆
+соя
+
+sesame
+sesam
+susam
+Sesam
+sésamo
+芝麻
+кунжут
+
+molluscs
+weekdieren
+yumuşakçalar
+Weichtiere
+moluscos
+软体动物
+моллюски
+
+fish
+vis
+balık
+Fisch
+pescado
+鱼
+рыба
+
+peanuts
+pinda's
+yer fıstığı
+Erdnüsse
+cacahuetes
+花生
+арахис
+
+crustaceans
+schaaldieren
+kabuklular
+Krebstiere
+crustáceos
+甲壳类
+ракообразные
+
+mustard
+mosterd
+hardal
+Senf
+mostaza
+芥末
+горчица
+
+Salt and pepper
+Zout en peper
+Tuz ve karabiber
+Salz und Pfeffer
+Sal y pimienta
+盐和胡椒
+Соль и перец
+
+Salt
+Zout
+Tuz
+Salz
+Sal
+盐
+Соль
+
+spaghetti
+spaghetti
+spagetti
+Spaghetti
+espaguetis
+意面
+спагетти
+
+olive oil
+olijfolie
+zeytinyağı
+Olivenöl
+aceite de oliva
+橄榄油
+оливковое масло
+
+garlic, sliced
+knoflook, in plakjes
+sarımsak, dilimlenmiş
+Knoblauch, in Scheiben
+ajo, en láminas
+大蒜（切片）
+чеснок, ломтиками
+
+chopped tomatoes (400 g each)
+tomatenblokjes (400 g per blik)
+doğranmış domates (her biri 400 g)
+gehackte Tomaten (je 400 g)
+tomate troceado (400 g cada una)
+番茄丁（每罐 400 g）
+рубленые томаты (по 400 г)
+
+basil
+basilicum
+fesleğen
+Basilikum
+albahaca
+罗勒
+базилик
+
+risotto rice
+risottorijst
+risotto pirinci
+Risottoreis
+arroz para risotto
+意式烩饭米
+рис для ризотто
+
+mushrooms, sliced
+champignons, in plakjes
+mantar, dilimlenmiş
+Champignons, in Scheiben
+champiñones, en láminas
+蘑菇（切片）
+шампиньоны, ломтиками
+
+onion, chopped
+ui, gesnipperd
+soğan, doğranmış
+Zwiebel, gehackt
+cebolla picada
+洋葱（切碎）
+лук, рубленый
+
+garlic
+knoflook
+sarımsak
+Knoblauch
+ajo
+大蒜
+чеснок
+
+hot vegetable stock
+hete groentebouillon
+sıcak sebze suyu
+heiße Gemüsebrühe
+caldo de verduras caliente
+热蔬菜高汤
+горячий овощной бульон
+
+grated vegetarian hard cheese
+geraspte vegetarische harde kaas
+rendelenmiş vejetaryen sert peynir
+geriebener vegetarischer Hartkäse
+queso curado vegetariano rallado
+素食硬奶酪碎
+тёртый вегетарианский твёрдый сыр
+
+chicken thighs, boneless and skinless
+kippendijen, zonder bot en vel
+tavuk but, kemiksiz derisiz
+Hähnchenschenkel ohne Knochen und Haut
+muslos de pollo sin hueso ni piel
+去骨去皮鸡腿肉
+куриные бёдра без костей и кожи
+
+onion, sliced
+ui, in ringen
+soğan, dilimlenmiş
+Zwiebel, in Scheiben
+cebolla en rodajas
+洋葱（切片）
+лук, полукольцами
+
+peppers, sliced
+paprika's, in reepjes
+biber, dilimlenmiş
+Paprika, in Streifen
+pimientos en tiras
+甜椒（切片）
+перцы, ломтиками
+
+chopped tomatoes (400 g)
+tomatenblokjes (400 g)
+doğranmış domates (400 g)
+gehackte Tomaten (400 g)
+tomate troceado (400 g)
+番茄丁（400 g）
+рубленые томаты (400 г)
+
+chicken stock without celery
+kippenbouillon zonder selderij
+kerevizsiz tavuk suyu
+Hühnerbrühe ohne Sellerie
+caldo de pollo sin apio
+不含芹菜的鸡高汤
+куриный бульон без сельдерея
+
+dried oregano
+gedroogde oregano
+kuru kekik
+getrockneter Oregano
+orégano seco
+干牛至
+сушёный орегано
+
+olives
+olijven
+zeytin
+Oliven
+aceitunas
+橄榄
+оливки
+
+onion
+ui
+soğan
+Zwiebel
+cebolla
+洋葱
+луковица
+
+carrots
+wortels
+havuç
+Karotten
+zanahorias
+胡萝卜
+моркови
+
+celery sticks
+stengels bleekselderij
+kereviz sapı
+Selleriestangen
+ramas de apio
+芹菜茎
+стебля сельдерея
+
+vegetable stock
+groentebouillon
+sebze suyu
+Gemüsebrühe
+caldo de verduras
+蔬菜高汤
+овощной бульон
+
+white beans (400 g), drained
+witte bonen (400 g), uitgelekt
+beyaz fasulye (400 g), süzülmüş
+weiße Bohnen (400 g), abgetropft
+alubias blancas (400 g), escurridas
+白豆（400 g，沥干）
+белая фасоль (400 г), без жидкости
+
+small pasta
+kleine pasta
+küçük makarna
+kleine Nudeln
+pasta pequeña
+小型意面
+мелкая паста
+
+green beans
+sperziebonen
+taze fasulye
+grüne Bohnen
+judías verdes
+四季豆
+стручковая фасоль
+
+large flatbreads
+grote flatbreads
+büyük lavaş
+große Fladenbrote
+panes planos grandes
+大薄饼
+большие лепёшки
+
+passata
+passata
+domates püresi (passata)
+passierte Tomaten
+tomate triturado
+番茄泥
+пассата
+
+mozzarella
+mozzarella
+mozzarella
+Mozzarella
+mozzarella
+马苏里拉奶酪
+моцарелла
+
+chilli flakes
+chilivlokken
+pul biber
+Chiliflocken
+copos de chile
+辣椒碎
+хлопья чили
+
+parsley
+peterselie
+maydanoz
+Petersilie
+perejil
+欧芹
+петрушка
+
+penne
+penne
+penne makarna
+Penne
+macarrones penne
+通心笔管面
+пенне
+
+pork sausages
+varkensworstjes
+domuz sosisi
+Schweinswürste
+salchichas de cerdo
+猪肉香肠
+свиные колбаски
+
+fennel seeds
+venkelzaad
+rezene tohumu
+Fenchelsamen
+semillas de hinojo
+茴香籽
+семена фенхеля
+
+parmesan
+parmezaan
+parmesan
+Parmesan
+parmesano
+帕玛森奶酪
+пармезан
+
+ripe tomatoes
+rijpe tomaten
+olgun domates
+reife Tomaten
+tomates maduros
+熟番茄
+спелые помидоры
+
+black beans (400 g each), drained
+zwarte bonen (400 g per blik), uitgelekt
+siyah fasulye (her biri 400 g), süzülmüş
+schwarze Bohnen (je 400 g), abgetropft
+frijoles negros (400 g cada lata), escurridos
+黑豆（每罐 400 g，沥干）
+чёрная фасоль (по 400 г), без жидкости
+
+cumin
+komijn
+kimyon
+Kreuzkümmel
+comino
+孜然
+зира
+
+smoked paprika
+gerookt paprikapoeder
+tütsülenmiş toz biber
+geräuchertes Paprikapulver
+pimentón ahumado
+烟熏红椒粉
+копчёная паприка
+
+small wheat tortillas
+kleine tarwetortilla's
+küçük buğday tortilla
+kleine Weizentortillas
+tortillas de trigo pequeñas
+小号小麦饼
+маленькие пшеничные тортильи
+
+avocado
+avocado
+avokado
+Avocado
+aguacate
+牛油果
+авокадо
+
+lime
+limoen
+misket limonu
+Limette
+lima
+青柠
+лайм
+
+tomatoes, chopped
+tomaten, in blokjes
+domates, doğranmış
+Tomaten, gehackt
+tomates picados
+番茄（切块）
+помидоры, рубленые
+
+coriander
+koriander
+taze kişniş
+Koriander
+cilantro
+香菜
+кинза
+
+chicken breast
+kipfilet
+tavuk göğsü
+Hähnchenbrust
+pechuga de pollo
+鸡胸肉
+куриная грудка
+
+pepper
+paprika
+biber
+Paprika
+pimiento
+甜椒
+сладкий перец
+
+paprika
+paprikapoeder
+toz kırmızı biber
+Paprikapulver
+pimentón
+红椒粉
+паприка
+
+cheddar
+cheddar
+çedar peyniri
+Cheddar
+cheddar
+切达奶酪
+чеддер
+
+wheat tortillas
+tarwetortilla's
+buğday tortilla
+Weizentortillas
+tortillas de trigo
+小麦饼
+пшеничные тортильи
+
+pepper, thinly sliced
+paprika, in dunne reepjes
+biber, ince dilimlenmiş
+Paprika, dünn geschnitten
+pimiento en tiras finas
+甜椒（切细丝）
+перец, тонко нарезанный
+
+sweetcorn
+maïs
+mısır
+Mais
+maíz dulce
+甜玉米
+кукуруза
+
+spring onions
+lente-uitjes
+taze soğan
+Frühlingszwiebeln
+cebolletas
+小葱
+зелёный лук
+
+ripe avocados
+rijpe avocado's
+olgun avokado
+reife Avocados
+aguacates maduros
+熟牛油果
+спелые авокадо
+
+small red onion
+kleine rode ui
+küçük kırmızı soğan
+kleine rote Zwiebel
+cebolla morada pequeña
+小红洋葱
+маленькая красная луковица
+
+tomato
+tomaat
+domates
+Tomate
+tomate
+番茄
+помидор
+
+eggs
+eieren
+yumurta
+Eier
+huevos
+鸡蛋
+яйца
+
+pork shoulder
+procureur
+domuz omuz eti
+Schweineschulter
+paleta de cerdo
+猪肩肉
+свиная лопатка
+
+oregano
+oregano
+kekik
+Oregano
+orégano
+牛至
+орегано
+
+orange juice
+sinaasappelsap
+portakal suyu
+Orangensaft
+zumo de naranja
+橙汁
+апельсиновый сок
+
+grated ginger
+geraspte gember
+rendelenmiş zencefil
+geriebener Ingwer
+jengibre rallado
+姜蓉
+тёртый имбирь
+
+ground coriander
+gemalen koriander
+öğütülmüş kişniş
+gemahlener Koriander
+cilantro molido
+香菜粉
+молотый кориандр
+
+turmeric
+kurkuma
+zerdeçal
+Kurkuma
+cúrcuma
+姜黄
+куркума
+
+garam masala
+garam masala
+garam masala
+Garam Masala
+garam masala
+印度综合香料
+гарам масала
+
+chickpeas (400 g each), drained
+kikkererwten (400 g per blik), uitgelekt
+nohut (her biri 400 g), süzülmüş
+Kichererbsen (je 400 g), abgetropft
+garbanzos (400 g cada lata), escurridos
+鹰嘴豆（每罐 400 g，沥干）
+нут (по 400 г), без жидкости
+
+red lentils, rinsed
+rode linzen, gespoeld
+kırmızı mercimek, yıkanmış
+rote Linsen, gespült
+lentejas rojas, lavadas
+红扁豆（洗净）
+красная чечевица, промытая
+
+cumin seeds
+komijnzaad
+kimyon tohumu
+Kreuzkümmelsamen
+semillas de comino
+孜然籽
+семена зиры
+
+lemon
+citroen
+limon
+Zitrone
+limón
+柠檬
+лимон
+
+chicken breast, cubed
+kipfilet, in blokjes
+tavuk göğsü, kuşbaşı
+Hähnchenbrust, gewürfelt
+pechuga de pollo en dados
+鸡胸肉（切块）
+куриная грудка, кубиками
+
+tikka spice
+tikkakruiden
+tikka baharatı
+Tikka-Gewürz
+especias tikka
+提卡香料
+приправа тикка
+
+lemon juice
+citroensap
+limon suyu
+Zitronensaft
+zumo de limón
+柠檬汁
+лимонный сок
+
+chilli powder
+chilipoeder
+acı toz biber
+Chilipulver
+chile en polvo
+辣椒粉
+чили порошок
+
+cauliflower, in florets
+bloemkool, in roosjes
+karnabahar, çiçeklerine ayrılmış
+Blumenkohl, in Röschen
+coliflor en ramilletes
+花菜（掰小朵）
+цветная капуста, соцветиями
+
+potatoes, cubed
+aardappels, in blokjes
+patates, küp doğranmış
+Kartoffeln, gewürfelt
+patatas en dados
+土豆（切块）
+картофель, кубиками
+
+tomatoes
+tomaten
+domates
+Tomaten
+tomates
+番茄
+помидоры
+
+basmati rice
+basmatirijst
+basmati pirinci
+Basmatireis
+arroz basmati
+印度香米
+рис басмати
+
+mixed vegetables
+gemengde groenten
+karışık sebze
+gemischtes Gemüse
+verduras variadas
+什锦蔬菜
+овощная смесь
+
+biryani spice
+biryanikruiden
+biryani baharatı
+Biryani-Gewürz
+especias para biryani
+香饭香料
+приправа для бирьяни
+
+cashews
+cashewnoten
+kaju
+Cashewkerne
+anacardos
+腰果
+кешью
+
+mint
+munt
+nane
+Minze
+menta
+薄荷
+мята
+
+paneer, cubed
+paneer, in blokjes
+paneer, küp doğranmış
+Paneer, gewürfelt
+paneer en dados
+印度奶酪（切块）
+панир, кубиками
+
+spinach
+spinazie
+ıspanak
+Spinat
+espinacas
+菠菜
+шпинат
+
+cold cooked rice
+koude gekookte rijst
+soğuk pişmiş pirinç
+kalter gekochter Reis
+arroz cocido frío
+冷米饭
+холодный варёный рис
+
+frozen peas
+diepvrieserwten
+dondurulmuş bezelye
+TK-Erbsen
+guisantes congelados
+冷冻豌豆
+замороженный горошек
+
+soy sauce
+sojasaus
+soya sosu
+Sojasoße
+salsa de soja
+酱油
+соевый соус
+
+sesame oil
+sesamolie
+susam yağı
+Sesamöl
+aceite de sésamo
+香油
+кунжутное масло
+
+chicken breast, sliced
+kipfilet, in reepjes
+tavuk göğsü, dilimlenmiş
+Hähnchenbrust, in Streifen
+pechuga de pollo en tiras
+鸡胸肉（切片）
+куриная грудка, ломтиками
+
+peppers
+paprika's
+biber
+Paprikaschoten
+pimientos
+甜椒
+перцы
+
+broccoli
+broccoli
+brokoli
+Brokkoli
+brócoli
+西兰花
+брокколи
+
+cornflour
+maizena
+mısır nişastası
+Speisestärke
+maicena
+玉米淀粉
+кукурузный крахмал
+
+firm tofu, cubed
+stevige tofu, in blokjes
+sert tofu, küp doğranmış
+fester Tofu, gewürfelt
+tofu firme en dados
+老豆腐（切块）
+твёрдый тофу, кубиками
+
+mushrooms, finely chopped
+champignons, fijngehakt
+mantar, ince doğranmış
+Champignons, fein gehackt
+champiñones muy picados
+蘑菇（切末）
+грибы, мелко рубленные
+
+chilli bean paste
+chilibonenpasta
+acılı fasulye ezmesi
+Chilibohnenpaste
+pasta de alubias con chile
+豆瓣酱
+паста из фасоли с чили
+
+beef sirloin, thinly sliced
+biefstuk, in dunne reepjes
+dana bonfile, ince dilimlenmiş
+Rinderlende, dünn geschnitten
+solomillo de ternera en láminas finas
+牛里脊（切薄片）
+говяжья вырезка, тонкими ломтиками
+
+oyster sauce
+oestersaus
+istiridye sosu
+Austernsoße
+salsa de ostras
+蚝油
+устричный соус
+
+strip dried kombu
+reepje gedroogde kombu
+parça kurutulmuş kombu
+Streifen getrocknete Kombu
+tira de alga kombu seca
+条干昆布
+полоска сушёной комбу
+
+mushrooms
+champignons
+mantar
+Champignons
+champiñones
+蘑菇
+грибы
+
+soft tofu, cubed
+zachte tofu, in blokjes
+yumuşak tofu, küp doğranmış
+Seidentofu, gewürfelt
+tofu blando en dados
+嫩豆腐（切块）
+мягкий тофу, кубиками
+
+white miso
+witte miso
+beyaz miso
+weißes Miso
+miso blanco
+白味噌
+белая мисо
+
+mirin
+mirin
+mirin
+Mirin
+mirin
+味醂
+мирин
+
+sesame seeds
+sesamzaad
+susam
+Sesamsamen
+semillas de sésamo
+芝麻
+семена кунжута
+
+salmon fillets (about 130 g each)
+zalmfilets (ca. 130 g per stuk)
+somon fileto (her biri yaklaşık 130 g)
+Lachsfilets (je ca. 130 g)
+filetes de salmón (unos 130 g cada uno)
+三文鱼排（每块约 130 g）
+филе лосося (около 130 г каждое)
+
+cucumber
+komkommer
+salatalık
+Gurke
+pepino
+黄瓜
+огурец
+
+cooked udon noodles
+gekookte udonnoedels
+pişmiş udon eriştesi
+gekochte Udon-Nudeln
+fideos udon cocidos
+熟乌冬面
+отварная лапша удон
+
+cabbage
+kool
+lahana
+Kohl
+col
+卷心菜
+капуста
+
+carrot
+wortel
+havuç
+Karotte
+zanahoria
+胡萝卜
+морковь
+
+vegan green curry paste
+vegan groene currypasta
+vegan yeşil köri ezmesi
+vegane grüne Currypaste
+pasta de curry verde vegana
+纯素绿咖喱酱
+веганская зелёная паста карри
+
+coconut milk (400 ml)
+kokosmelk (400 ml)
+hindistan cevizi sütü (400 ml)
+Kokosmilch (400 ml)
+leche de coco (400 ml)
+椰奶（400 ml）
+кокосовое молоко (400 мл)
+
+aubergine, cubed
+aubergine, in blokjes
+patlıcan, küp doğranmış
+Aubergine, gewürfelt
+berenjena en dados
+茄子（切块）
+баклажан, кубиками
+
+courgette
+courgette
+kabak
+Zucchini
+calabacín
+西葫芦
+кабачок
+
+minced chicken
+kipgehakt
+tavuk kıyması
+Hähnchenhack
+pollo picado
+鸡肉末
+куриный фарш
+
+chillies
+chilipepers
+acı biber
+Chilischoten
+guindillas
+辣椒
+перцы чили
+
+fish sauce
+vissaus
+balık sosu
+Fischsauce
+salsa de pescado
+鱼露
+рыбный соус
+
+Thai basil
+Thaise basilicum
+Tay fesleğeni
+Thai-Basilikum
+albahaca tailandesa
+泰国罗勒
+тайский базилик
+
+jasmine rice
+jasmijnrijst
+yasemin pirinci
+Jasminreis
+arroz jazmín
+茉莉香米
+жасминовый рис
+
+wheat noodles
+tarwenoedels
+buğday eriştesi
+Weizennudeln
+fideos de trigo
+小麦面条
+пшеничная лапша
+
+peanut butter
+pindakaas
+fıstık ezmesi
+Erdnussbutter
+crema de cacahuete
+花生酱
+арахисовая паста
+
+lime juice
+limoensap
+misket limonu suyu
+Limettensaft
+zumo de lima
+青柠汁
+сок лайма
+
+stalks lemongrass
+stengels citroengras
+limon otu sapı
+Stängel Zitronengras
+tallos de hierba limón
+根香茅
+стебля лемонграсса
+
+ginger
+gember
+zencefil
+Ingwer
+jengibre
+姜
+имбирь
+
+lime leaves
+limoenblaadjes
+misket limonu yaprağı
+Limettenblätter
+hojas de lima kaffir
+青柠叶
+листья лайма
+
+raw peeled prawns
+rauwe gepelde garnalen
+çiğ ayıklanmış karides
+rohe geschälte Garnelen
+gambas crudas peladas
+生虾仁
+сырые очищенные креветки
+
+chilli
+chilipeper
+acı biber
+Chilischote
+guindilla
+辣椒
+перец чили
+
+tomato purée
+tomatenpuree
+domates salçası
+Tomatenmark
+concentrado de tomate
+番茄膏
+томатная паста
+
+red lentils
+rode linzen
+kırmızı mercimek
+rote Linsen
+lentejas rojas
+红扁豆
+красная чечевица
+
+green peppers
+groene paprika's
+yeşil biber
+grüne Paprika
+pimientos verdes
+青椒
+зелёные перцы
+
+minced lamb
+lamsgehakt
+kuzu kıyma
+Lammhack
+cordero picado
+羊肉末
+фарш из ягнёнка
+
+small onion, grated
+kleine ui, geraspt
+küçük soğan, rendelenmiş
+kleine Zwiebel, gerieben
+cebolla pequeña rallada
+小洋葱（擦碎）
+небольшая луковица, тёртая
+
+green pepper
+groene paprika
+yeşil biber
+grüne Paprika
+pimiento verde
+青椒
+зелёный перец
+
+red onion
+rode ui
+kırmızı soğan
+rote Zwiebel
+cebolla morada
+红洋葱
+красный лук
+
+chickpeas (400 g), drained
+kikkererwten (400 g), uitgelekt
+nohut (400 g), süzülmüş
+Kichererbsen (400 g), abgetropft
+garbanzos (400 g), escurridos
+鹰嘴豆（400 g，沥干）
+нут (400 г), без жидкости
+
+tahini
+tahin
+tahin
+Tahin
+tahini
+芝麻酱
+тахини
+
+cold water
+koud water
+soğuk su
+kaltes Wasser
+agua fría
+冷水
+холодная вода
+
+dried chickpeas, soaked overnight
+gedroogde kikkererwten, een nacht geweekt
+kuru nohut, gece ıslatılmış
+getrocknete Kichererbsen, über Nacht eingeweicht
+garbanzos secos, en remojo toda la noche
+干鹰嘴豆（泡一夜）
+сухой нут, замоченный на ночь
+
+small onion
+kleine ui
+küçük soğan
+kleine Zwiebel
+cebolla pequeña
+小洋葱
+небольшая луковица
+
+bulgur
+bulgur
+bulgur
+Bulgur
+bulgur
+碾碎小麦
+булгур
+
+large bunches parsley
+grote bossen peterselie
+büyük demet maydanoz
+große Bund Petersilie
+manojos grandes de perejil
+大把欧芹
+больших пучка петрушки
+
+green lentils
+groene linzen
+yeşil mercimek
+grüne Linsen
+lentejas verdes
+绿扁豆
+зелёная чечевица
+
+onions, sliced
+uien, in ringen
+soğan, dilimlenmiş
+Zwiebeln, in Ringen
+cebollas en rodajas
+洋葱（切片）
+луковицы, кольцами
+
+feta
+feta
+beyaz peynir (feta)
+Feta
+feta
+菲达奶酪
+фета
+
+chicken thighs, bone in
+kippendijen, met bot
+tavuk but, kemikli
+Hähnchenschenkel mit Knochen
+muslos de pollo con hueso
+带骨鸡腿
+куриные бёдра на кости
+
+potatoes, in wedges
+aardappels, in partjes
+patates, elma dilimi
+Kartoffeln, in Spalten
+patatas en gajos
+土豆（切角）
+картофель дольками
+
+dill
+dille
+dereotu
+Dill
+eneldo
+莳萝
+укроп
+
+filo pastry
+filodeeg
+yufka
+Filoteig
+masa filo
+酥皮（filo）
+тесто фило
+
+butter, melted
+boter, gesmolten
+tereyağı, eritilmiş
+Butter, geschmolzen
+mantequilla derretida
+黄油（融化）
+сливочное масло, растопленное
+
+Greek yogurt
+Griekse yoghurt
+süzme yoğurt
+griechischer Joghurt
+yogur griego
+希腊酸奶
+греческий йогурт
+
+aubergine
+aubergine
+patlıcan
+Aubergine
+berenjena
+茄子
+баклажан
+
+courgettes
+courgettes
+kabak
+Zucchini
+calabacines
+西葫芦
+кабачки
+
+thyme
+tijm
+kekik (timus)
+Thymian
+tomillo
+百里香
+тимьян
+
+baguette
+stokbrood
+baget
+Baguette
+baguette
+法棍
+багет
+
+vegetarian Gruyère-style cheese
+vegetarische gruyèrekaas
+vejetaryen gravyer tipi peynir
+vegetarischer Käse nach Gruyère-Art
+queso vegetariano tipo gruyer
+素食格鲁耶尔型奶酪
+вегетарианский сыр типа грюйер
+
+chopped chives
+gehakte bieslook
+doğranmış frenk soğanı
+gehackter Schnittlauch
+cebollino picado
+细香葱末
+рубленый шнитт-лук
+
+chopped parsley
+gehakte peterselie
+doğranmış maydanoz
+gehackte Petersilie
+perejil picado
+欧芹末
+рубленая петрушка
+
+sheet shortcrust pastry
+vel kruimeldeeg
+yaprak tart hamuru
+Rolle Mürbeteig
+lámina de masa quebrada
+张油酥面皮
+пласт песочного теста
+
+leeks
+preien
+pırasa
+Lauchstangen
+puerros
+根韭葱
+стебля порея
+
+potatoes, thinly sliced
+aardappels, in dunne plakjes
+patates, ince dilimlenmiş
+Kartoffeln, dünn geschnitten
+patatas en láminas finas
+土豆（切薄片）
+картофель тонкими ломтиками
+
+paella rice
+paellarijst
+paella pirinci
+Paellareis
+arroz para paella
+海鲜饭米
+рис для паэльи
+
+saffron
+saffraan
+safran
+Safran
+azafrán
+藏红花
+шафран
+
+stale bread
+oud brood
+bayat ekmek
+altbackenes Brot
+pan duro
+陈面包
+чёрствый хлеб
+
+sherry vinegar
+sherryazijn
+şeri sirkesi
+Sherryessig
+vinagre de Jerez
+雪利醋
+хересный уксус
+
+minced beef
+rundergehakt
+dana kıyma
+Rinderhack
+carne de ternera picada
+牛肉末
+говяжий фарш
+
+beef stock without celery or gluten
+runderbouillon zonder selderij of gluten
+kerevizsiz ve glutensiz et suyu
+Rinderbrühe ohne Sellerie und Gluten
+caldo de ternera sin apio ni gluten
+不含芹菜和麸质的牛肉高汤
+говяжий бульон без сельдерея и глютена
+
+potatoes
+aardappels
+patates
+Kartoffeln
+patatas
+土豆
+картофель
+
+potatoes, in chunks
+aardappels, in stukken
+patates, iri doğranmış
+Kartoffeln, in Stücken
+patatas en trozos
+土豆（切大块）
+картофель кусочками
+
+cod fillets
+kabeljauwfilets
+morina fileto
+Kabeljaufilets
+filetes de bacalao
+鳕鱼排
+филе трески
+
+cherry tomatoes
+cherrytomaten
+çeri domates
+Kirschtomaten
+tomates cherry
+圣女果
+помидоры черри
+
+berries
+bessen
+orman meyveleri
+Beeren
+frutos rojos
+莓果
+ягоды
+
+oat drink
+haverdrank
+yulaf sütü
+Haferdrink
+bebida de avena
+燕麦奶
+овсяный напиток
+
+bananas
+bananen
+muz
+Bananen
+plátanos
+香蕉
+бананы
+
+cinnamon
+kaneel
+tarçın
+Zimt
+canela
+肉桂
+корица
+
+melted butter
+gesmolten boter
+eritilmiş tereyağı
+geschmolzene Butter
+mantequilla derretida
+融化黄油
+растопленное масло
+
+burger buns
+hamburgerbroodjes
+hamburger ekmeği
+Burgerbrötchen
+panes de hamburguesa
+汉堡胚
+булочки для бургеров
+
+lettuce
+sla
+marul
+Blattsalat
+lechuga
+生菜
+салат латук
+
+onions
+uien
+soğan
+Zwiebeln
+cebollas
+洋葱
+луковицы
+
+minced turkey
+kalkoengehakt
+hindi kıyması
+Putenhack
+pavo picado
+火鸡肉末
+фарш из индейки
+
+kidney beans (400 g each), drained
+kidneybonen (400 g per blik), uitgelekt
+barbunya (her biri 400 g), süzülmüş
+Kidneybohnen (je 400 g), abgetropft
+alubias rojas (400 g cada lata), escurridas
+红腰豆（每罐 400 g，沥干）
+красная фасоль (по 400 г), без жидкости
+
+black beans (400 g)
+zwarte bonen (400 g)
+siyah fasulye (400 g)
+schwarze Bohnen (400 g)
+frijoles negros (400 g)
+黑豆（400 g）
+чёрная фасоль (400 г)
+
+kidney beans (400 g)
+kidneybonen (400 g)
+barbunya (400 g)
+Kidneybohnen (400 g)
+alubias rojas (400 g)
+红腰豆（400 g）
+красная фасоль (400 г)
+
+pinto beans (400 g)
+pintobonen (400 g)
+pinto fasulye (400 g)
+Pintobohnen (400 g)
+alubias pintas (400 g)
+花豆（400 g）
+фасоль пинто (400 г)
+
+macaroni
+macaroni
+dirsek makarna
+Makkaroni
+macarrones
+通心粉
+макароны
+
+nutmeg
+nootmuskaat
+muskat
+Muskatnuss
+nuez moscada
+肉豆蔻
+мускатный орех
+
+romaine lettuce
+romainesla
+romaine marul
+Römersalat
+lechuga romana
+罗马生菜
+салат ромэн
+
+bread
+brood
+ekmek
+Brot
+pan
+面包
+хлеб
+
+mayonnaise
+mayonaise
+mayonez
+Mayonnaise
+mayonesa
+蛋黄酱
+майонез
+
+anchovy fillets
+ansjovisfilets
+ançüez fileto
+Sardellenfilets
+filetes de anchoa
+凤尾鱼柳
+филе анчоусов
+
+very ripe bananas
+zeer rijpe bananen
+çok olgun muz
+sehr reife Bananen
+plátanos muy maduros
+熟透的香蕉
+очень спелые бананы
+
+baking soda
+zuiveringszout
+karbonat
+Natron
+bicarbonato
+小苏打
+пищевая сода
+
+soft butter
+zachte boter
+yumuşak tereyağı
+weiche Butter
+mantequilla blanda
+软化黄油
+мягкое сливочное масло
+
+vegan kimchi
+vegan kimchi
+vegan kimchi
+veganes Kimchi
+kimchi vegano
+纯素泡菜
+веганское кимчи
+
+gochujang
+gochujang
+gochujang
+Gochujang
+gochujang
+韩式辣酱
+кочхуджан
+
+beef sirloin, very thinly sliced
+biefstuk, flinterdun gesneden
+dana bonfile, çok ince dilimlenmiş
+Rinderlende, hauchdünn geschnitten
+solomillo de ternera en láminas muy finas
+牛里脊（切极薄片）
+говяжья вырезка, очень тонко нарезанная
+
+pear, grated
+peer, geraspt
+armut, rendelenmiş
+Birne, gerieben
+pera rallada
+梨（擦碎）
+груша, тёртая
+
+rice paper sheets
+vellen rijstpapier
+yaprak pirinç kâğıdı
+Blätter Reispapier
+láminas de papel de arroz
+张米纸
+листов рисовой бумаги
+
+firm tofu
+stevige tofu
+sert tofu
+fester Tofu
+tofu firme
+老豆腐
+твёрдый тофу
+
+rice vermicelli
+rijstvermicelli
+pirinç şehriyesi
+Reisnudeln (dünn)
+fideos de arroz finos
+米粉
+рисовая вермишель
+
+stalks lemongrass, minced
+stengels citroengras, fijngehakt
+limon otu sapı, ince doğranmış
+Stängel Zitronengras, fein gehackt
+tallos de hierba limón picados
+根香茅（切末）
+стебля лемонграсса, мелко рубленных
+
+butternut squash
+flespompoen
+balkabağı
+Butternusskürbis
+calabaza cacahuete
+奶油南瓜
+мускатная тыква
+
+chickpeas (400 g)
+kikkererwten (400 g)
+nohut (400 g)
+Kichererbsen (400 g)
+garbanzos (400 g)
+鹰嘴豆（400 g）
+нут (400 г)
+
+dried apricots
+gedroogde abrikozen
+kuru kayısı
+getrocknete Aprikosen
+orejones
+杏干
+курага
+
+couscous
+couscous
+kuskus
+Couscous
+cuscús
+北非小米
+кускус
+
+boiling water
+kokend water
+kaynar su
+kochendes Wasser
+agua hirviendo
+开水
+кипяток
+
+chopped kale
+gesneden boerenkool
+doğranmış kara lahana
+gehackter Grünkohl
+col rizada picada
+切碎的羽衣甘蓝
+нарезанная капуста кале
+
+smoked sausage (about 400 g)
+rookworst (ca. 400 g)
+tütsülenmiş sosis (yaklaşık 400 g)
+Räucherwurst (ca. 400 g)
+salchicha ahumada (unos 400 g)
+熏肠（约 400 g）
+копчёная колбаса (около 400 г)
+
+warm milk
+warme melk
+ılık süt
+warme Milch
+leche templada
+温牛奶
+тёплое молоко
+
+split peas
+spliterwten
+kırık bezelye
+Schälerbsen
+guisantes partidos
+去皮干豌豆
+колотый горох
+
+pork chop, boneless
+varkenskotelet, zonder bot
+domuz pirzolası, kemiksiz
+Schweinekotelett ohne Knochen
+chuleta de cerdo sin hueso
+无骨猪排
+свиная отбивная без кости
+
+celeriac
+knolselderij
+kök kereviz
+Knollensellerie
+apionabo
+根芹
+корневой сельдерей
+
+smoked sausage
+rookworst
+tütsülenmiş sosis
+Räucherwurst
+salchicha ahumada
+熏肠
+копчёная колбаса
+
+pork loin steaks
+varkenshaaskarbonades
+domuz bonfile dilimleri
+Schweinerückensteaks
+filetes de lomo de cerdo
+猪里脊排
+стейки из свиной корейки
+
+waxy potatoes
+vastkokende aardappels
+sıkı dokulu patates
+festkochende Kartoffeln
+patatas firmes
+蜡质土豆
+плотный (неразваристый) картофель
+
+vinegar
+azijn
+sirke
+Essig
+vinagre
+醋
+уксус
+
+chives
+bieslook
+frenk soğanı
+Schnittlauch
+cebollino
+细香葱
+шнитт-лук
+
+beetroots
+rode bieten
+pancar
+Rote Bete
+remolachas
+甜菜根
+свёклы
+
+dry quark or farmer's cheese
+droge kwark of boerenkaas
+süzme lor peyniri
+trockener Quark oder Schichtkäse
+requesón seco o queso fresco
+干奶渣或农家奶酪
+сухой творог
+
+long-grain rice
+langkorrelige rijst
+uzun taneli pirinç
+Langkornreis
+arroz de grano largo
+长粒米
+длиннозёрный рис
+
+red pepper
+rode paprika
+kırmızı biber
+rote Paprika
+pimiento rojo
+红椒
+красный перец
+
+curry powder
+kerriepoeder
+köri tozu
+Currypulver
+curry en polvo
+咖喱粉
+порошок карри
+
+sweet potatoes
+zoete aardappels
+tatlı patates
+Süßkartoffeln
+boniatos
+红薯
+бататы
+
+chicken drumsticks
+kippenpootjes
+tavuk baget
+Hähnchenunterkeulen
+muslitos de pollo
+鸡小腿
+куриные голени
+
+scotch bonnet chilli
+scotch bonnet-peper
+scotch bonnet biberi
+Scotch-Bonnet-Chili
+chile scotch bonnet
+苏格兰帽椒
+перец скотч-боннет
+
+allspice
+piment
+yenibahar
+Piment
+pimienta de Jamaica
+多香果
+душистый перец
+
+tuna (110 g each), drained
+tonijn (110 g per blik), uitgelekt
+ton balığı (her biri 110 g), süzülmüş
+Thunfisch (je 110 g), abgetropft
+atún (110 g cada lata), escurrido
+金枪鱼（每罐 110 g，沥干）
+тунец (по 110 г), без жидкости
+
+pasta
+pasta
+makarna
+Nudeln
+pasta
+意面
+паста
+
+sardines (120 g)
+sardines (120 g)
+sardalya (120 g)
+Sardinen (120 g)
+sardinas (120 g)
+沙丁鱼（120 g）
+сардины (120 г)
+
+green or brown lentils
+groene of bruine linzen
+yeşil veya kahverengi mercimek
+grüne oder braune Linsen
+lentejas verdes o pardinas
+绿扁豆或褐扁豆
+зелёная или коричневая чечевица
+
+sweet potatoes, cubed
+zoete aardappels, in blokjes
+tatlı patates, küp doğranmış
+Süßkartoffeln, gewürfelt
+boniatos en dados
+红薯（切块）
+батат, кубиками
+
+vegan mayonnaise
+vegan mayonaise
+vegan mayonez
+vegane Mayonnaise
+mayonesa vegana
+纯素蛋黄酱
+веганский майонез
+
+celery stick
+stengel bleekselderij
+kereviz sapı
+Selleriestange
+rama de apio
+根芹菜茎
+стебель сельдерея
+
+halloumi
+halloumi
+hellim
+Halloumi
+halloumi
+哈罗米奶酪
+халуми
+
+dark chocolate chips
+pure chocoladedruppels
+bitter damla çikolata
+Zartbitter-Schokotropfen
+pepitas de chocolate negro
+黑巧克力豆
+капли тёмного шоколада
+
+ground flaxseed
+gemalen lijnzaad
+öğütülmüş keten tohumu
+gemahlene Leinsamen
+linaza molida
+亚麻籽粉
+молотое льняное семя
+
+granola
+granola
+granola
+Granola
+granola
+格兰诺拉麦片
+гранола
+
+flaked almonds
+amandelschaafsel
+file badem
+Mandelblättchen
+almendras laminadas
+杏仁片
+миндальные хлопья
+
+glutinous rice
+kleefrijst
+yapışkan pirinç
+Klebreis
+arroz glutinoso
+糯米
+клейкий рис
+
+ripe mangoes
+rijpe mango's
+olgun mango
+reife Mangos
+mangos maduros
+熟芒果
+спелые манго
+
+Fry the garlic gently in the oil for 1 minute.
+Fruit de knoflook 1 minuut zachtjes in de olie.
+Sarımsağı yağda 1 dakika hafifçe kavurun.
+Knoblauch 1 Minute sanft im Öl anbraten.
+Sofríe el ajo suavemente en el aceite 1 minuto.
+用油小火炒蒜 1 分钟。
+Обжаривайте чеснок в масле на слабом огне 1 минуту.
+
+Add the tomatoes and sugar and simmer for 15 minutes.
+Voeg de tomaten en suiker toe en laat 15 minuten pruttelen.
+Domates ve şekeri ekleyip 15 dakika pişirin.
+Tomaten und Zucker zugeben und 15 Minuten köcheln.
+Añade el tomate y el azúcar y cuece a fuego lento 15 minutos.
+加番茄和糖，小火煮 15 分钟。
+Добавьте томаты и сахар и томите 15 минут.
+
+Boil the spaghetti in salted water for the time on the packet.
+Kook de spaghetti in gezouten water volgens de tijd op het pak.
+Spagettiyi tuzlu suda paketteki süre kadar haşlayın.
+Spaghetti in Salzwasser nach Packungsangabe kochen.
+Cuece los espaguetis en agua con sal según el paquete.
+按包装时间用盐水煮意面。
+Отварите спагетти в подсоленной воде по инструкции на упаковке.
+
+Toss with the sauce and basil.
+Schep om met de saus en basilicum.
+Sos ve fesleğenle karıştırın.
+Mit Sauce und Basilikum mischen.
+Mezcla con la salsa y la albahaca.
+拌入酱汁和罗勒。
+Перемешайте с соусом и базиликом.
+
+Fry the mushrooms in the oil until golden and set aside.
+Bak de champignons in de olie goudbruin en zet apart.
+Mantarları yağda altın rengi olana dek kavurup kenara alın.
+Champignons im Öl goldbraun braten und beiseitestellen.
+Dora los champiñones en el aceite y reserva.
+用油把蘑菇煎至金黄，盛出。
+Обжарьте грибы в масле до золотистого цвета и отложите.
+
+Soften the onion and garlic in half the butter.
+Fruit de ui en knoflook zacht in de helft van de boter.
+Soğan ve sarımsağı tereyağının yarısında yumuşatın.
+Zwiebel und Knoblauch in der Hälfte der Butter glasig dünsten.
+Pocha la cebolla y el ajo en la mitad de la mantequilla.
+用一半黄油把洋葱和蒜炒软。
+Спассеруйте лук и чеснок в половине сливочного масла.
+
+Stir in the rice for 1 minute.
+Roer de rijst er 1 minuut door.
+Pirinci ekleyip 1 dakika karıştırın.
+Reis 1 Minute mitrühren.
+Añade el arroz y remueve 1 minuto.
+下米翻炒 1 分钟。
+Всыпьте рис и помешивайте 1 минуту.
+
+Add the hot stock a ladle at a time, stirring, for about 20 minutes.
+Voeg al roerend de hete bouillon schep voor schep toe, ongeveer 20 minuten.
+Sıcak suyu kepçe kepçe, karıştırarak yaklaşık 20 dakika ekleyin.
+Die heiße Brühe kellenweise unter Rühren zugeben, etwa 20 Minuten.
+Añade el caldo caliente a cucharones, removiendo, unos 20 minutos.
+分次加入热高汤并搅拌，约 20 分钟。
+Подливайте горячий бульон по половнику, помешивая, около 20 минут.
+
+Stir in the mushrooms, cheese and remaining butter. Eat straight away.
+Roer de champignons, kaas en resterende boter erdoor. Meteen opeten.
+Mantar, peynir ve kalan tereyağını karıştırın. Hemen yiyin.
+Pilze, Käse und restliche Butter unterrühren. Sofort essen.
+Incorpora los champiñones, el queso y el resto de la mantequilla. Sirve enseguida.
+拌入蘑菇、奶酪和剩下的黄油，趁热吃。
+Вмешайте грибы, сыр и остальное масло. Подавайте сразу.
+
+Brown the chicken in the oil and set aside.
+Braad de kip bruin in de olie en zet apart.
+Tavuğu yağda kızartıp kenara alın.
+Hähnchen im Öl anbräunen und beiseitestellen.
+Dora el pollo en el aceite y reserva.
+用油把鸡肉煎至上色，盛出。
+Подрумяньте курицу в масле и отложите.
+
+Soften the onion, peppers and garlic.
+Fruit de ui, paprika en knoflook zacht.
+Soğan, biber ve sarımsağı yumuşatın.
+Zwiebel, Paprika und Knoblauch andünsten.
+Pocha la cebolla, los pimientos y el ajo.
+把洋葱、甜椒和蒜炒软。
+Спассеруйте лук, перец и чеснок.
+
+Add tomatoes, stock, oregano and chicken.
+Voeg tomaten, bouillon, oregano en kip toe.
+Domates, et suyu, kekik ve tavuğu ekleyin.
+Tomaten, Brühe, Oregano und Hähnchen zugeben.
+Añade tomate, caldo, orégano y el pollo.
+加番茄、高汤、牛至和鸡肉。
+Добавьте томаты, бульон, орегано и курицу.
+
+Cover and simmer for 30 minutes, until the thickest piece reaches 74°C.
+Dek af en laat 30 minuten pruttelen, tot het dikste stuk 74°C is.
+Kapağı kapatıp en kalın parça 74°C olana dek 30 dakika pişirin.
+Zugedeckt 30 Minuten köcheln, bis das dickste Stück 74°C hat.
+Tapa y cuece 30 minutos, hasta que la pieza más gruesa alcance 74°C.
+加盖小火煮 30 分钟，至最厚处达 74°C。
+Накройте и тушите 30 минут, пока самый толстый кусок не прогреется до 74°C.
+
+Stir in the olives.
+Roer de olijven erdoor.
+Zeytinleri karıştırın.
+Oliven unterrühren.
+Incorpora las aceitunas.
+拌入橄榄。
+Вмешайте оливки.
+
+Chop the vegetables and soften them in the oil for 10 minutes.
+Snijd de groenten en bak ze 10 minuten zacht in de olie.
+Sebzeleri doğrayıp yağda 10 dakika yumuşatın.
+Gemüse schneiden und 10 Minuten im Öl andünsten.
+Trocea las verduras y póchalas en el aceite 10 minutos.
+蔬菜切碎，用油炒软 10 分钟。
+Нарежьте овощи и тушите в масле 10 минут.
+
+Add tomatoes and stock and simmer for 15 minutes.
+Voeg tomaten en bouillon toe en laat 15 minuten pruttelen.
+Domates ve et suyunu ekleyip 15 dakika pişirin.
+Tomaten und Brühe zugeben und 15 Minuten köcheln.
+Añade tomate y caldo y cuece 15 minutos.
+加番茄和高汤煮 15 分钟。
+Добавьте томаты и бульон и варите 15 минут.
+
+Add beans, pasta and green beans and cook for 10 minutes.
+Voeg bonen, pasta en sperziebonen toe en kook 10 minuten.
+Fasulye, makarna ve taze fasulyeyi ekleyip 10 dakika pişirin.
+Bohnen, Nudeln und grüne Bohnen zugeben und 10 Minuten kochen.
+Añade las alubias, la pasta y las judías verdes y cuece 10 minutos.
+加豆子、意面和四季豆煮 10 分钟。
+Добавьте фасоль, пасту и стручковую фасоль и варите 10 минут.
+
+Heat the oven to 220°C (200°C fan).
+Verwarm de oven voor op 220°C (hetelucht 200°C).
+Fırını 220°C'ye (fanlı 200°C) ısıtın.
+Ofen auf 220°C (Umluft 200°C) vorheizen.
+Precalienta el horno a 220°C (200°C con ventilador).
+烤箱预热至 220°C（风扇 200°C）。
+Разогрейте духовку до 220°C (с конвекцией 200°C).
+
+Spread the flatbreads with passata and top with torn mozzarella and oregano.
+Bestrijk de flatbreads met passata en beleg met stukjes mozzarella en oregano.
+Lavaşlara domates püresi sürüp mozzarella parçaları ve kekik serpin.
+Fladen mit passierten Tomaten bestreichen, mit Mozzarella und Oregano belegen.
+Unta los panes con tomate y cubre con mozzarella en trozos y orégano.
+饼上抹番茄泥，放撕碎的马苏里拉和牛至。
+Смажьте лепёшки пассатой, выложите кусочки моцареллы и орегано.
+
+Bake for 8–10 minutes until the cheese bubbles.
+Bak 8–10 minuten tot de kaas borrelt.
+Peynir fokurdayana dek 8–10 dakika pişirin.
+8–10 Minuten backen, bis der Käse blubbert.
+Hornea 8–10 minutos hasta que el queso burbujee.
+烤 8–10 分钟至奶酪冒泡。
+Запекайте 8–10 минут, пока сыр не запузырится.
+
+Add basil and oil.
+Voeg basilicum en olie toe.
+Fesleğen ve yağ ekleyin.
+Basilikum und Öl zugeben.
+Añade albahaca y aceite.
+加罗勒和油。
+Добавьте базилик и масло.
+
+Boil the spaghetti, keeping a cup of the water.
+Kook de spaghetti en bewaar een kopje kookwater.
+Spagettiyi haşlayın, bir fincan suyunu ayırın.
+Spaghetti kochen und eine Tasse Kochwasser aufheben.
+Cuece los espaguetis y reserva una taza del agua.
+煮意面，留一杯面汤。
+Отварите спагетти, сохранив чашку воды.
+
+Fry the garlic and chilli gently in the oil until pale gold.
+Bak de knoflook en chili zachtjes in de olie tot lichtgoud.
+Sarımsak ve pul biberi yağda açık altın rengine dek hafifçe kavurun.
+Knoblauch und Chili sanft im Öl hellgolden braten.
+Sofríe el ajo y el chile en el aceite hasta dorar ligeramente.
+用油小火把蒜和辣椒炒至浅金色。
+Обжарьте чеснок и чили в масле на слабом огне до светло-золотистого цвета.
+
+Toss in the pasta, parsley and a splash of pasta water.
+Schep de pasta, peterselie en een scheutje kookwater erdoor.
+Makarnayı, maydanozu ve biraz haşlama suyunu ekleyip karıştırın.
+Nudeln, Petersilie und einen Schuss Kochwasser unterschwenken.
+Añade la pasta, el perejil y un chorrito del agua de cocción.
+下意面、欧芹和少许面汤拌匀。
+Добавьте пасту, петрушку и немного воды от варки.
+
+Squeeze the sausage meat from the skins and brown it with the onion and fennel.
+Knijp het worstvlees uit het vel en bak het bruin met de ui en venkel.
+Sosis içini kılıfından çıkarıp soğan ve rezeneyle kavurun.
+Wurstbrät aus der Haut drücken und mit Zwiebel und Fenchel anbraten.
+Saca la carne de las salchichas y dórala con la cebolla y el hinojo.
+把香肠肉挤出肠衣，与洋葱和茴香籽一起炒至上色。
+Выдавите фарш из колбасок и обжарьте с луком и фенхелем.
+
+Add tomatoes and simmer for 15 minutes, until the meat reaches 71°C.
+Voeg tomaten toe en laat 15 minuten pruttelen, tot het vlees 71°C is.
+Domatesleri ekleyip et 71°C olana dek 15 dakika pişirin.
+Tomaten zugeben und 15 Minuten köcheln, bis das Fleisch 71°C hat.
+Añade el tomate y cuece 15 minutos, hasta que la carne llegue a 71°C.
+加番茄煮 15 分钟，至肉达 71°C。
+Добавьте томаты и тушите 15 минут, пока мясо не достигнет 71°C.
+
+Stir in the cream.
+Roer de room erdoor.
+Kremayı karıştırın.
+Sahne unterrühren.
+Incorpora la nata.
+拌入奶油。
+Вмешайте сливки.
+
+Toss with the cooked penne and top with parmesan.
+Schep om met de gekookte penne en bestrooi met parmezaan.
+Haşlanmış penne ile karıştırıp parmesan serpin.
+Mit den gekochten Penne mischen und Parmesan darüberstreuen.
+Mezcla con los penne cocidos y corona con parmesano.
+拌入煮好的通心管面，撒帕玛森奶酪。
+Перемешайте с отваренными пенне и посыпьте пармезаном.
+
+Slice the tomatoes and mozzarella.
+Snijd de tomaten en mozzarella in plakken.
+Domates ve mozzarellayı dilimleyin.
+Tomaten und Mozzarella in Scheiben schneiden.
+Corta en rodajas los tomates y la mozzarella.
+番茄和马苏里拉切片。
+Нарежьте помидоры и моцареллу ломтиками.
+
+Layer with basil, then add oil and seasoning.
+Leg om en om met basilicum en voeg olie en kruiden toe.
+Fesleğenle dizip yağ ve baharat ekleyin.
+Mit Basilikum schichten, dann Öl und Würze zugeben.
+Alterna con albahaca y aliña.
+与罗勒叠放，淋油调味。
+Выложите слоями с базиликом, полейте маслом и приправьте.
+
+Fry the onion in the oil, add the spices and beans and mash lightly for 5 minutes.
+Fruit de ui in de olie, voeg kruiden en bonen toe en prak 5 minuten licht.
+Soğanı yağda kavurun, baharat ve fasulyeyi ekleyip 5 dakika hafifçe ezin.
+Zwiebel im Öl braten, Gewürze und Bohnen zugeben und 5 Minuten leicht zerdrücken.
+Sofríe la cebolla, añade las especias y los frijoles y machaca un poco 5 minutos.
+用油炒洋葱，加香料和豆子，略压 5 分钟。
+Обжарьте лук в масле, добавьте специи и фасоль и слегка разминайте 5 минут.
+
+Warm the tortillas.
+Warm de tortilla's op.
+Tortillaları ısıtın.
+Tortillas erwärmen.
+Calienta las tortillas.
+把饼加热。
+Подогрейте тортильи.
+
+Fill with beans, avocado, tomato, coriander and lime juice.
+Vul met bonen, avocado, tomaat, koriander en limoensap.
+Fasulye, avokado, domates, kişniş ve misket limonu suyuyla doldurun.
+Mit Bohnen, Avocado, Tomate, Koriander und Limettensaft füllen.
+Rellena con frijoles, aguacate, tomate, cilantro y zumo de lima.
+夹入豆子、牛油果、番茄、香菜和青柠汁。
+Начините фасолью, авокадо, помидором, кинзой и соком лайма.
+
+Heat the oven to 200°C (180°C fan).
+Verwarm de oven voor op 200°C (hetelucht 180°C).
+Fırını 200°C'ye (fanlı 180°C) ısıtın.
+Ofen auf 200°C (Umluft 180°C) vorheizen.
+Precalienta el horno a 200°C (180°C con ventilador).
+烤箱预热至 200°C（风扇 180°C）。
+Разогрейте духовку до 200°C (с конвекцией 180°C).
+
+Dice the chicken and fry with onion, pepper and spices for 10 minutes, until it reaches 74°C.
+Snijd de kip in blokjes en bak met ui, paprika en kruiden 10 minuten, tot 74°C.
+Tavuğu küp doğrayıp soğan, biber ve baharatla 74°C olana dek 10 dakika kavurun.
+Hähnchen würfeln und mit Zwiebel, Paprika und Gewürzen 10 Minuten braten, bis 74°C.
+Corta el pollo en dados y saltéalo con cebolla, pimiento y especias 10 minutos, hasta 74°C.
+鸡肉切丁，与洋葱、甜椒和香料炒 10 分钟至 74°C。
+Нарежьте курицу кубиками и жарьте с луком, перцем и специями 10 минут, до 74°C.
+
+Mix in a third of the passata and roll into the tortillas.
+Meng er een derde van de passata door en rol in de tortilla's.
+Püresinin üçte birini karıştırıp tortillalara sarın.
+Ein Drittel der passierten Tomaten untermischen und in die Tortillas rollen.
+Mezcla con un tercio del tomate y enrolla en las tortillas.
+拌入三分之一番茄泥，卷进饼里。
+Вмешайте треть пассаты и заверните в тортильи.
+
+Put in a dish, cover with the rest of the passata and the cheese.
+Leg in een schaal en bedek met de rest van de passata en de kaas.
+Bir kaba dizip kalan püre ve peynirle kaplayın.
+In eine Form legen, mit restlicher Passata und Käse bedecken.
+Colócalos en una fuente y cubre con el resto del tomate y el queso.
+放入烤盘，盖上剩下的番茄泥和奶酪。
+Уложите в форму, покройте остатком пассаты и сыром.
+
+Bake for 20 minutes.
+Bak 20 minuten.
+20 dakika pişirin.
+20 Minuten backen.
+Hornea 20 minutos.
+烤 20 分钟。
+Запекайте 20 минут.
+
+Divide cheese and vegetables over 2 tortillas and top with the others.
+Verdeel kaas en groenten over 2 tortilla's en leg de andere erop.
+Peynir ve sebzeleri 2 tortillaya paylaştırıp diğerlerini üstüne kapatın.
+Käse und Gemüse auf 2 Tortillas verteilen und die anderen darauflegen.
+Reparte queso y verduras sobre 2 tortillas y tapa con las otras.
+把奶酪和蔬菜铺在 2 张饼上，盖上另外的饼。
+Разложите сыр и овощи на 2 тортильи и накройте остальными.
+
+Cook in a lightly oiled pan for 3 minutes per side, until the cheese melts.
+Bak in een licht ingevette pan 3 minuten per kant, tot de kaas smelt.
+Hafif yağlı tavada her yüzünü 3 dakika, peynir eriyene dek pişirin.
+In leicht geölter Pfanne je Seite 3 Minuten braten, bis der Käse schmilzt.
+Cocina en sartén con poco aceite 3 minutos por lado, hasta que funda el queso.
+在薄油锅里每面煎 3 分钟至奶酪融化。
+Жарьте на слегка смазанной сковороде по 3 минуты с каждой стороны, пока сыр не расплавится.
+
+Cut into wedges.
+Snijd in punten.
+Üçgen dilimler kesin.
+In Spalten schneiden.
+Corta en triángulos.
+切成角块。
+Нарежьте треугольниками.
+
+Mash the avocados with lime juice and salt.
+Prak de avocado's met limoensap en zout.
+Avokadoları limon suyu ve tuzla ezin.
+Avocados mit Limettensaft und Salz zerdrücken.
+Machaca los aguacates con lima y sal.
+牛油果加青柠汁和盐压成泥。
+Разомните авокадо с соком лайма и солью.
+
+Stir in the finely chopped onion, tomato and coriander.
+Roer de fijngesnipperde ui, tomaat en koriander erdoor.
+İnce doğranmış soğan, domates ve kişnişi karıştırın.
+Fein gehackte Zwiebel, Tomate und Koriander unterrühren.
+Incorpora la cebolla muy picada, el tomate y el cilantro.
+拌入洋葱末、番茄和香菜。
+Вмешайте мелко нарезанный лук, помидор и кинзу.
+
+Soften the onion, add tomatoes and spices and simmer for 10 minutes.
+Fruit de ui zacht, voeg tomaten en kruiden toe en laat 10 minuten pruttelen.
+Soğanı yumuşatın, domates ve baharat ekleyip 10 dakika pişirin.
+Zwiebel andünsten, Tomaten und Gewürze zugeben und 10 Minuten köcheln.
+Pocha la cebolla, añade tomate y especias y cuece 10 minutos.
+炒软洋葱，加番茄和香料煮 10 分钟。
+Спассеруйте лук, добавьте томаты и специи и тушите 10 минут.
+
+Make 4 wells, crack in the eggs, cover and cook until whites and yolks are firm.
+Maak 4 kuiltjes, breek de eieren erin, dek af en gaar tot wit en dooier stevig zijn.
+4 çukur açıp yumurtaları kırın, kapağı kapatıp akı ve sarısı katılaşana dek pişirin.
+4 Mulden formen, Eier hineinschlagen, zugedeckt garen, bis Eiweiß und Eigelb fest sind.
+Haz 4 huecos, casca los huevos, tapa y cuece hasta que clara y yema cuajen.
+挖 4 个窝打入鸡蛋，加盖煮至蛋白蛋黄凝固。
+Сделайте 4 углубления, вбейте яйца, накройте и готовьте, пока белки и желтки не схватятся.
+
+Serve on warm tortillas with avocado.
+Serveer op warme tortilla's met avocado.
+Sıcak tortilla üzerinde avokadoyla servis edin.
+Auf warmen Tortillas mit Avocado servieren.
+Sirve sobre tortillas calientes con aguacate.
+放在热饼上配牛油果食用。
+Подавайте на тёплых тортильях с авокадо.
+
+Heat the oven to 160°C (140°C fan).
+Verwarm de oven voor op 160°C (hetelucht 140°C).
+Fırını 160°C'ye (fanlı 140°C) ısıtın.
+Ofen auf 160°C (Umluft 140°C) vorheizen.
+Precalienta el horno a 160°C (140°C con ventilador).
+烤箱预热至 160°C（风扇 140°C）。
+Разогрейте духовку до 160°C (с конвекцией 140°C).
+
+Rub the pork with salt and spices and put it in a lidded pot with onion, garlic and juices.
+Wrijf het vlees in met zout en kruiden en doe het met ui, knoflook en sappen in een pan met deksel.
+Eti tuz ve baharatla ovup soğan, sarımsak ve meyve sularıyla kapaklı tencereye koyun.
+Fleisch mit Salz und Gewürzen einreiben und mit Zwiebel, Knoblauch und Säften in einen Topf mit Deckel geben.
+Frota la carne con sal y especias y ponla en una olla con tapa con cebolla, ajo y zumos.
+猪肉抹盐和香料，与洋葱、蒜和果汁放入带盖锅。
+Натрите свинину солью и специями и положите в кастрюлю с крышкой с луком, чесноком и соками.
+
+Cover and cook for about 3½ hours, until it pulls apart easily (around 90°C inside).
+Dek af en gaar ongeveer 3½ uur, tot het makkelijk uit elkaar valt (van binnen ca. 90°C).
+Kapağı kapatıp kolayca ayrılana dek yaklaşık 3½ saat pişirin (içi yaklaşık 90°C).
+Zugedeckt etwa 3½ Stunden garen, bis es leicht zerfällt (innen ca. 90°C).
+Tapa y cocina unas 3½ horas, hasta que se deshaga (unos 90°C dentro).
+加盖烹约 3.5 小时，至能轻松撕开（内部约 90°C）。
+Накройте и готовьте около 3½ часов, пока мясо легко не разделится (внутри около 90°C).
+
+Shred and crisp under a hot grill for a few minutes.
+Trek uit elkaar en maak krokant onder een hete grill, een paar minuten.
+Didikleyip kızgın ızgara altında birkaç dakika kızartın.
+Zerzupfen und unter heißem Grill kurz knusprig werden lassen.
+Desmenúzala y dórala unos minutos bajo el grill.
+撕成丝，在高温烤架下烤几分钟至酥脆。
+Разберите на волокна и подрумяньте несколько минут под грилем.
+
+Fry the onion until golden.
+Bak de ui goudbruin.
+Soğanı altın rengine dek kavurun.
+Zwiebel goldbraun braten.
+Sofríe la cebolla hasta que se dore.
+把洋葱炒至金黄。
+Обжарьте лук до золотистого цвета.
+
+Add garlic, ginger and spices for 1 minute.
+Voeg knoflook, gember en kruiden 1 minuut toe.
+Sarımsak, zencefil ve baharatı ekleyip 1 dakika kavurun.
+Knoblauch, Ingwer und Gewürze 1 Minute mitbraten.
+Añade ajo, jengibre y especias 1 minuto.
+加蒜、姜和香料炒 1 分钟。
+Добавьте чеснок, имбирь и специи на 1 минуту.
+
+Add tomatoes, chickpeas and water and simmer for 20 minutes.
+Voeg tomaten, kikkererwten en water toe en laat 20 minuten pruttelen.
+Domates, nohut ve suyu ekleyip 20 dakika pişirin.
+Tomaten, Kichererbsen und Wasser zugeben und 20 Minuten köcheln.
+Añade tomate, garbanzos y agua y cuece 20 minutos.
+加番茄、鹰嘴豆和水煮 20 分钟。
+Добавьте помидоры, нут и воду и тушите 20 минут.
+
+Simmer the lentils with water and turmeric for 20 minutes, skimming the foam.
+Laat de linzen met water en kurkuma 20 minuten pruttelen en schuim af.
+Mercimeği su ve zerdeçalla köpüğünü alarak 20 dakika pişirin.
+Linsen mit Wasser und Kurkuma 20 Minuten köcheln, Schaum abschöpfen.
+Cuece las lentejas con agua y cúrcuma 20 minutos, espumando.
+红扁豆加水和姜黄煮 20 分钟，撇去浮沫。
+Варите чечевицу с водой и куркумой 20 минут, снимая пену.
+
+Fry cumin seeds, onion, garlic and ginger in the oil until golden.
+Bak komijnzaad, ui, knoflook en gember in de olie goudbruin.
+Kimyon tohumu, soğan, sarımsak ve zencefili yağda altın rengine dek kavurun.
+Kreuzkümmel, Zwiebel, Knoblauch und Ingwer im Öl goldbraun braten.
+Sofríe el comino, la cebolla, el ajo y el jengibre hasta dorar.
+用油把孜然、洋葱、蒜和姜炒至金黄。
+Обжарьте зиру, лук, чеснок и имбирь в масле до золотистого цвета.
+
+Stir into the lentils with salt and lemon juice.
+Roer door de linzen met zout en citroensap.
+Tuz ve limon suyuyla mercimeğe karıştırın.
+Mit Salz und Zitronensaft unter die Linsen rühren.
+Incorpora a las lentejas con sal y limón.
+加盐和柠檬汁拌入扁豆。
+Вмешайте в чечевицу с солью и лимонным соком.
+
+Mix everything and chill for at least 20 minutes, or overnight.
+Meng alles en zet minstens 20 minuten koud, of een nacht.
+Hepsini karıştırıp en az 20 dakika ya da gece boyu buzdolabında bekletin.
+Alles mischen und mindestens 20 Minuten oder über Nacht kühlen.
+Mezcla todo y enfría al menos 20 minutos o toda la noche.
+全部拌匀，冷藏至少 20 分钟或过夜。
+Всё перемешайте и охладите минимум 20 минут или на ночь.
+
+Thread onto skewers.
+Rijg aan spiezen.
+Şişlere dizin.
+Auf Spieße stecken.
+Ensarta en brochetas.
+串到签子上。
+Нанижите на шпажки.
+
+Grill on high for 12–15 minutes, turning, until the chicken reaches 74°C.
+Gril 12–15 minuten op hoog, draai om, tot de kip 74°C is.
+Tavuk 74°C olana dek çevirerek yüksek ızgarada 12–15 dakika pişirin.
+Auf hoher Stufe 12–15 Minuten grillen und wenden, bis das Hähnchen 74°C hat.
+Asa al grill fuerte 12–15 minutos, girando, hasta que el pollo llegue a 74°C.
+大火烤 12–15 分钟并翻面，至鸡肉达 74°C。
+Жарьте на сильном гриле 12–15 минут, переворачивая, до 74°C.
+
+Do not reuse the raw marinade as a sauce.
+Gebruik de rauwe marinade niet opnieuw als saus.
+Çiğ marineyi sos olarak tekrar kullanmayın.
+Die rohe Marinade nicht als Sauce wiederverwenden.
+No reutilices la marinada cruda como salsa.
+生腌料不要再当酱汁用。
+Не используйте сырой маринад повторно как соус.
+
+Brown the chicken pieces in the oil and set aside.
+Braad de stukken kip bruin in de olie en zet apart.
+Tavuk parçalarını yağda kızartıp kenara alın.
+Hähnchenstücke im Öl anbraten und beiseitestellen.
+Dora los trozos de pollo en el aceite y reserva.
+用油把鸡块煎至上色，盛出。
+Подрумяньте кусочки курицы в масле и отложите.
+
+Soften onion, garlic and ginger in the butter and add the spices.
+Fruit ui, knoflook en gember zacht in de boter en voeg de kruiden toe.
+Soğan, sarımsak ve zencefili tereyağında yumuşatıp baharatı ekleyin.
+Zwiebel, Knoblauch und Ingwer in Butter andünsten und Gewürze zugeben.
+Pocha cebolla, ajo y jengibre en la mantequilla y añade las especias.
+用黄油炒软洋葱、蒜和姜，加香料。
+Спассеруйте лук, чеснок и имбирь на сливочном масле и добавьте специи.
+
+Add passata and chicken and simmer for 20 minutes, until the chicken reaches 74°C.
+Voeg passata en kip toe en laat 20 minuten pruttelen, tot de kip 74°C is.
+Domates püresi ve tavuğu ekleyip tavuk 74°C olana dek 20 dakika pişirin.
+Passierte Tomaten und Hähnchen zugeben, 20 Minuten köcheln, bis das Hähnchen 74°C hat.
+Añade el tomate y el pollo y cuece 20 minutos, hasta que el pollo llegue a 74°C.
+加番茄泥和鸡肉煮 20 分钟，至鸡肉达 74°C。
+Добавьте пассату и курицу и тушите 20 минут, пока курица не достигнет 74°C.
+
+Fry the cumin seeds, then the onion and ginger.
+Bak het komijnzaad, daarna de ui en gember.
+Önce kimyonu, sonra soğan ve zencefili kavurun.
+Kreuzkümmel anrösten, dann Zwiebel und Ingwer.
+Sofríe el comino y después la cebolla y el jengibre.
+先炒孜然，再炒洋葱和姜。
+Обжарьте зиру, затем лук и имбирь.
+
+Add potatoes, cauliflower and spices and stir for 3 minutes.
+Voeg aardappel, bloemkool en kruiden toe en roer 3 minuten.
+Patates, karnabahar ve baharatı ekleyip 3 dakika karıştırın.
+Kartoffeln, Blumenkohl und Gewürze zugeben und 3 Minuten rühren.
+Añade patatas, coliflor y especias y remueve 3 minutos.
+加土豆、花菜和香料翻炒 3 分钟。
+Добавьте картофель, цветную капусту и специи и помешивайте 3 минуты.
+
+Add tomatoes and water, cover and cook for 20–25 minutes until tender.
+Voeg tomaten en water toe, dek af en gaar 20–25 minuten tot zacht.
+Domates ve su ekleyip kapağı kapatın, 20–25 dakika yumuşayana dek pişirin.
+Tomaten und Wasser zugeben, zugedeckt 20–25 Minuten weich garen.
+Añade tomate y agua, tapa y cuece 20–25 minutos hasta que estén tiernas.
+加番茄和水，加盖焖 20–25 分钟至软。
+Добавьте помидоры и воду, накройте и тушите 20–25 минут до мягкости.
+
+Rinse the rice.
+Spoel de rijst.
+Pirinci yıkayın.
+Reis waschen.
+Lava el arroz.
+淘米。
+Промойте рис.
+
+Fry the onion until brown, add vegetables, spice and yogurt.
+Bak de ui bruin en voeg groenten, kruiden en yoghurt toe.
+Soğanı kahverengileşene dek kavurun, sebze, baharat ve yoğurdu ekleyin.
+Zwiebel braun braten, Gemüse, Gewürz und Joghurt zugeben.
+Dora la cebolla y añade verduras, especias y yogur.
+把洋葱炒成棕色，加蔬菜、香料和酸奶。
+Обжарьте лук до коричневого цвета, добавьте овощи, специи и йогурт.
+
+Add rice and water, bring to a boil, cover tightly and cook on low for 15 minutes.
+Voeg rijst en water toe, breng aan de kook, dek goed af en gaar 15 minuten op laag vuur.
+Pirinç ve suyu ekleyip kaynatın, sıkıca kapatıp kısık ateşte 15 dakika pişirin.
+Reis und Wasser zugeben, aufkochen, fest zudecken und 15 Minuten sanft garen.
+Añade arroz y agua, lleva a ebullición, tapa bien y cuece a fuego bajo 15 minutos.
+加米和水煮开，盖严小火焖 15 分钟。
+Добавьте рис и воду, доведите до кипения, плотно накройте и варите на слабом огне 15 минут.
+
+Rest for 10 minutes and top with cashews and mint.
+Laat 10 minuten rusten en bestrooi met cashewnoten en munt.
+10 dakika dinlendirip kaju ve nane serpin.
+10 Minuten ruhen lassen, mit Cashews und Minze bestreuen.
+Deja reposar 10 minutos y corona con anacardos y menta.
+静置 10 分钟，撒腰果和薄荷。
+Дайте постоять 10 минут и посыпьте кешью и мятой.
+
+Fry the paneer until golden and set aside.
+Bak de paneer goudbruin en zet apart.
+Paneeri altın rengine dek kızartıp kenara alın.
+Paneer goldbraun braten und beiseitestellen.
+Dora el paneer y reserva.
+把印度奶酪煎至金黄，盛出。
+Обжарьте панир до золотистого цвета и отложите.
+
+Soften onion, garlic and ginger, add the spice and spinach until wilted.
+Fruit ui, knoflook en gember zacht, voeg kruiden en spinazie toe tot die slinkt.
+Soğan, sarımsak ve zencefili yumuşatın, baharat ve ıspanağı ekleyip solana dek pişirin.
+Zwiebel, Knoblauch und Ingwer andünsten, Gewürz und Spinat zugeben, bis er zusammenfällt.
+Pocha cebolla, ajo y jengibre, añade la especia y las espinacas hasta que se ablanden.
+炒软洋葱、蒜和姜，加香料和菠菜炒至变软。
+Спассеруйте лук, чеснок и имбирь, добавьте специи и шпинат, пока он не осядет.
+
+Blend roughly, then stir in cream and paneer and heat through.
+Pureer grof, roer room en paneer erdoor en verwarm door.
+Kabaca blenderdan geçirin, krema ve paneeri katıp ısıtın.
+Grob pürieren, Sahne und Paneer unterrühren und erhitzen.
+Tritura sin afinar, añade nata y paneer y calienta.
+粗略打碎，拌入奶油和奶酪加热。
+Грубо измельчите, вмешайте сливки и панир и прогрейте.
+
+Only use rice that was cooled quickly and kept in the fridge for no more than 1 day.
+Gebruik alleen rijst die snel is afgekoeld en hooguit 1 dag in de koelkast stond.
+Yalnızca hızla soğutulmuş ve en fazla 1 gün buzdolabında kalmış pirinci kullanın.
+Nur Reis verwenden, der schnell abgekühlt wurde und höchstens 1 Tag im Kühlschrank war.
+Usa solo arroz enfriado rápido y guardado en la nevera no más de 1 día.
+只用快速冷却、冷藏不超过 1 天的米饭。
+Берите только быстро охлаждённый рис, пролежавший в холодильнике не более 1 дня.
+
+Scramble the eggs in the oil until set and set aside.
+Roerbak de eieren in de olie tot ze gestold zijn en zet apart.
+Yumurtaları yağda katılaşana dek çırparak pişirip kenara alın.
+Eier im Öl stocken lassen und beiseitestellen.
+Revuelve los huevos en el aceite hasta que cuajen y reserva.
+用油把鸡蛋炒至凝固，盛出。
+Приготовьте яичницу-болтунью в масле и отложите.
+
+Fry the rice and peas until steaming hot all through (74°C).
+Bak rijst en erwten tot ze overal dampend heet zijn (74°C).
+Pirinç ve bezelyeyi her yeri buharı tütecek kadar ısınana dek kavurun (74°C).
+Reis und Erbsen braten, bis alles dampfend heiß ist (74°C).
+Saltea el arroz y los guisantes hasta que humeen por completo (74°C).
+把米饭和豌豆炒至全部热透冒气（74°C）。
+Жарьте рис с горошком, пока всё не станет обжигающе горячим (74°C).
+
+Add eggs, soy sauce, spring onions and sesame oil.
+Voeg ei, sojasaus, lente-ui en sesamolie toe.
+Yumurta, soya sosu, taze soğan ve susam yağını ekleyin.
+Eier, Sojasoße, Frühlingszwiebeln und Sesamöl zugeben.
+Añade el huevo, la soja, las cebolletas y el aceite de sésamo.
+加鸡蛋、酱油、小葱和香油。
+Добавьте яйца, соевый соус, зелёный лук и кунжутное масло.
+
+Mix soy, honey, cornflour and 4 tbsp water.
+Meng soja, honing, maizena en 4 el water.
+Soya, bal, mısır nişastası ve 4 yk suyu karıştırın.
+Soja, Honig, Stärke und 4 EL Wasser verrühren.
+Mezcla soja, miel, maicena y 4 cdas de agua.
+把酱油、蜂蜜、淀粉和 4 汤匙水调匀。
+Смешайте соевый соус, мёд, крахмал и 4 ст. л. воды.
+
+Stir-fry the chicken until it reaches 74°C and set aside.
+Roerbak de kip tot 74°C en zet apart.
+Tavuğu 74°C olana dek soteleyip kenara alın.
+Hähnchen pfannenrühren, bis 74°C, und beiseitestellen.
+Saltea el pollo hasta 74°C y reserva.
+把鸡肉爆炒至 74°C，盛出。
+Обжаривайте курицу, помешивая, до 74°C и отложите.
+
+Stir-fry vegetables, garlic and ginger for 4 minutes.
+Roerbak groenten, knoflook en gember 4 minuten.
+Sebze, sarımsak ve zencefili 4 dakika soteleyin.
+Gemüse, Knoblauch und Ingwer 4 Minuten pfannenrühren.
+Saltea las verduras, el ajo y el jengibre 4 minutos.
+爆炒蔬菜、蒜和姜 4 分钟。
+Обжаривайте овощи, чеснок и имбирь 4 минуты.
+
+Return the chicken, add the sauce and bubble until thick. Finish with sesame oil.
+Doe de kip terug, voeg de saus toe en laat indikken. Maak af met sesamolie.
+Tavuğu geri koyup sosu ekleyin, koyulaşana dek kaynatın. Susam yağıyla bitirin.
+Hähnchen zurückgeben, Sauce zugeben und dicklich einkochen. Mit Sesamöl abrunden.
+Devuelve el pollo, añade la salsa y deja espesar. Termina con aceite de sésamo.
+放回鸡肉，倒入酱汁煮至浓稠，最后淋香油。
+Верните курицу, влейте соус и уварите до густоты. Добавьте кунжутное масло.
+
+Fry the mushrooms until browned.
+Bak de champignons bruin.
+Mantarları kızarana dek kavurun.
+Pilze anbraten, bis sie braun sind.
+Dora los champiñones.
+把蘑菇炒至上色。
+Обжарьте грибы до румяности.
+
+Add garlic, ginger and bean paste for 1 minute.
+Voeg knoflook, gember en bonenpasta 1 minuut toe.
+Sarımsak, zencefil ve fasulye ezmesini ekleyip 1 dakika kavurun.
+Knoblauch, Ingwer und Bohnenpaste 1 Minute mitbraten.
+Añade ajo, jengibre y pasta de alubias 1 minuto.
+加蒜、姜和豆瓣酱炒 1 分钟。
+Добавьте чеснок, имбирь и бобовую пасту на 1 минуту.
+
+Add water, soy and tofu and simmer for 5 minutes.
+Voeg water, soja en tofu toe en laat 5 minuten pruttelen.
+Su, soya ve tofuyu ekleyip 5 dakika pişirin.
+Wasser, Soja und Tofu zugeben und 5 Minuten köcheln.
+Añade agua, soja y tofu y cuece 5 minutos.
+加水、酱油和豆腐煮 5 分钟。
+Добавьте воду, соевый соус и тофу и тушите 5 минут.
+
+Thicken with cornflour mixed in cold water and top with spring onions.
+Bind met maizena in koud water en bestrooi met lente-ui.
+Soğuk suda açılmış nişastayla koyulaştırıp taze soğan serpin.
+Mit in kaltem Wasser angerührter Stärke binden, Frühlingszwiebeln darauf.
+Espesa con maicena disuelta en agua fría y corona con cebolleta.
+用冷水调开的淀粉勾芡，撒小葱。
+Загустите крахмалом, разведённым в холодной воде, и посыпьте зелёным луком.
+
+Toss the beef with cornflour.
+Schep het rundvlees om met maizena.
+Eti nişastaya bulayın.
+Rindfleisch in Stärke wenden.
+Reboza la ternera en maicena.
+牛肉裹上淀粉。
+Обваляйте говядину в крахмале.
+
+Sear in a very hot pan until browned on all sides and set aside.
+Schroei rondom dicht in een zeer hete pan en zet apart.
+Çok sıcak tavada her yüzü kızarana dek mühürleyip kenara alın.
+In sehr heißer Pfanne rundum scharf anbraten und beiseitestellen.
+Sella en sartén muy caliente por todos lados y reserva.
+热锅大火煎至四面上色，盛出。
+Обжарьте на очень горячей сковороде со всех сторон и отложите.
+
+Stir-fry broccoli and garlic with a splash of water for 4 minutes.
+Roerbak broccoli en knoflook met een scheutje water 4 minuten.
+Brokoli ve sarımsağı biraz suyla 4 dakika soteleyin.
+Brokkoli und Knoblauch mit etwas Wasser 4 Minuten pfannenrühren.
+Saltea brócoli y ajo con un chorrito de agua 4 minutos.
+西兰花和蒜加少许水翻炒 4 分钟。
+Обжаривайте брокколи и чеснок с ложкой воды 4 минуты.
+
+Add sauces, water and beef and cook until the beef reaches 63°C; rest 3 minutes.
+Voeg sauzen, water en vlees toe en gaar tot 63°C; 3 minuten rusten.
+Sosları, suyu ve eti ekleyip 63°C olana dek pişirin; 3 dakika dinlendirin.
+Saucen, Wasser und Fleisch zugeben, garen bis 63°C; 3 Minuten ruhen.
+Añade salsas, agua y ternera y cocina hasta 63°C; reposa 3 minutos.
+加酱料、水和牛肉煮至 63°C，静置 3 分钟。
+Добавьте соусы, воду и говядину и готовьте до 63°C; дайте отдохнуть 3 минуты.
+
+Soften the tomatoes in the oil.
+Laat de tomaten zacht worden in de olie.
+Domatesleri yağda yumuşatın.
+Tomaten im Öl weich dünsten.
+Ablanda los tomates en el aceite.
+用油把番茄炒软。
+Потушите помидоры в масле до мягкости.
+
+Add water and salt and simmer for 5 minutes, then thicken with cornflour mixed in cold water.
+Voeg water en zout toe, laat 5 minuten pruttelen en bind met maizena in koud water.
+Su ve tuz ekleyip 5 dakika kaynatın, soğuk suda açılmış nişastayla koyulaştırın.
+Wasser und Salz zugeben, 5 Minuten köcheln, mit angerührter Stärke binden.
+Añade agua y sal, cuece 5 minutos y espesa con maicena en agua fría.
+加水和盐煮 5 分钟，用水淀粉勾芡。
+Добавьте воду и соль, варите 5 минут и загустите крахмалом в холодной воде.
+
+Pour in beaten eggs in a thin stream, stirring, and boil until set.
+Giet al roerend losgeklopt ei in een dun straaltje en kook tot gestold.
+Çırpılmış yumurtayı karıştırarak ince akıtın, katılaşana dek kaynatın.
+Verquirlte Eier unter Rühren im dünnen Strahl eingießen und stocken lassen.
+Vierte huevo batido en hilo, removiendo, y hierve hasta que cuaje.
+边搅边把蛋液细细倒入，煮至凝固。
+Влейте взбитые яйца тонкой струйкой, помешивая, и кипятите, пока не схватятся.
+
+Add spring onions and sesame oil.
+Voeg lente-ui en sesamolie toe.
+Taze soğan ve susam yağı ekleyin.
+Frühlingszwiebeln und Sesamöl zugeben.
+Añade cebolleta y aceite de sésamo.
+加小葱和香油。
+Добавьте зелёный лук и кунжутное масло.
+
+Warm the water with kombu, removing it just before it boils.
+Verwarm het water met de kombu en haal die eruit vlak voor het kookt.
+Suyu kombu ile ısıtın, kaynamadan hemen önce çıkarın.
+Wasser mit Kombu erhitzen und sie kurz vor dem Kochen herausnehmen.
+Calienta el agua con la kombu y retírala justo antes de que hierva.
+昆布放水中加热，快沸前取出。
+Нагрейте воду с комбу и выньте её перед самым кипением.
+
+Simmer the mushrooms for 3 minutes, add tofu.
+Laat de champignons 3 minuten pruttelen en voeg de tofu toe.
+Mantarları 3 dakika kaynatıp tofuyu ekleyin.
+Pilze 3 Minuten köcheln, Tofu zugeben.
+Cuece los champiñones 3 minutos y añade el tofu.
+蘑菇煮 3 分钟，加豆腐。
+Проварите грибы 3 минуты и добавьте тофу.
+
+Off the boil, stir in the miso and top with spring onions.
+Haal van het vuur, roer de miso erdoor en bestrooi met lente-ui.
+Ocaktan alıp misoyu karıştırın, taze soğan serpin.
+Vom Herd nehmen, Miso einrühren und Frühlingszwiebeln darauf.
+Fuera del fuego, disuelve el miso y corona con cebolleta.
+离火后拌入味噌，撒小葱。
+Сняв с огня, вмешайте мисо и посыпьте зелёным луком.
+
+Cook the rice.
+Kook de rijst.
+Pirinci pişirin.
+Reis kochen.
+Cuece el arroz.
+煮米饭。
+Сварите рис.
+
+Fry the chicken in the oil for 6 minutes per side, until it reaches 74°C.
+Bak de kip 6 minuten per kant in de olie, tot 74°C.
+Tavuğu yağda her yüzünü 6 dakika, 74°C olana dek kızartın.
+Hähnchen je Seite 6 Minuten im Öl braten, bis 74°C.
+Fríe el pollo 6 minutos por lado, hasta 74°C.
+鸡肉每面煎 6 分钟，至 74°C。
+Жарьте курицу в масле по 6 минут с каждой стороны, до 74°C.
+
+Add soy, mirin and sugar and bubble until glossy.
+Voeg soja, mirin en suiker toe en laat glanzend inkoken.
+Soya, mirin ve şekeri ekleyip parlayana dek kaynatın.
+Soja, Mirin und Zucker zugeben und glänzend einkochen.
+Añade soja, mirin y azúcar y reduce hasta que brille.
+加酱油、味醂和糖收至发亮。
+Добавьте соевый соус, мирин и сахар и уварите до блеска.
+
+Steam the broccoli and serve with sesame seeds.
+Stoom de broccoli en serveer met sesamzaad.
+Brokoliyi buharda pişirip susamla servis edin.
+Brokkoli dämpfen und mit Sesam servieren.
+Cuece el brócoli al vapor y sirve con sésamo.
+蒸西兰花，撒芝麻上桌。
+Приготовьте брокколи на пару и подайте с кунжутом.
+
+Bake the salmon at 200°C (180°C fan) for 12–15 minutes, until it reaches 63°C.
+Bak de zalm op 200°C (hetelucht 180°C) 12–15 minuten, tot 63°C.
+Somonu 200°C'de (fanlı 180°C) 63°C olana dek 12–15 dakika pişirin.
+Lachs bei 200°C (Umluft 180°C) 12–15 Minuten garen, bis 63°C.
+Hornea el salmón a 200°C (180°C con ventilador) 12–15 minutos, hasta 63°C.
+三文鱼 200°C（风扇 180°C）烤 12–15 分钟，至 63°C。
+Запекайте лосось при 200°C (с конвекцией 180°C) 12–15 минут, до 63°C.
+
+Flake over the rice with sliced cucumber and avocado.
+Verdeel in vlokken over de rijst met komkommer en avocado.
+Parçalayıp salatalık ve avokado ile pirincin üzerine koyun.
+Zerpflückt mit Gurke und Avocado auf den Reis geben.
+Desmiga sobre el arroz con pepino y aguacate.
+掰碎铺在饭上，配黄瓜和牛油果。
+Разберите на кусочки и выложите на рис с огурцом и авокадо.
+
+Add soy, sesame oil and seeds.
+Voeg soja, sesamolie en sesamzaad toe.
+Soya, susam yağı ve susam ekleyin.
+Soja, Sesamöl und Sesam zugeben.
+Añade soja, aceite y semillas de sésamo.
+加酱油、香油和芝麻。
+Добавьте соевый соус, кунжутное масло и кунжут.
+
+Stir-fry the sliced vegetables for 5 minutes.
+Roerbak de gesneden groenten 5 minuten.
+Doğranmış sebzeleri 5 dakika soteleyin.
+Geschnittenes Gemüse 5 Minuten pfannenrühren.
+Saltea las verduras cortadas 5 minutos.
+蔬菜切好翻炒 5 分钟。
+Обжаривайте нарезанные овощи 5 минут.
+
+Add noodles, soy and mirin and toss until hot.
+Voeg noedels, soja en mirin toe en schep om tot heet.
+Erişte, soya ve mirini ekleyip ısınana dek karıştırın.
+Nudeln, Soja und Mirin zugeben und schwenken, bis alles heiß ist.
+Añade fideos, soja y mirin y saltea hasta que estén calientes.
+加面条、酱油和味醂拌炒至热。
+Добавьте лапшу, соевый соус и мирин и перемешивайте до горячего.
+
+Finish with sesame oil.
+Maak af met sesamolie.
+Susam yağıyla bitirin.
+Mit Sesamöl abrunden.
+Termina con aceite de sésamo.
+最后淋香油。
+Добавьте кунжутное масло.
+
+Fry the paste in the oil for 1 minute.
+Bak de pasta 1 minuut in de olie.
+Ezmeyi yağda 1 dakika kavurun.
+Currypaste 1 Minute im Öl anbraten.
+Sofríe la pasta en el aceite 1 minuto.
+用油把咖喱酱炒 1 分钟。
+Обжаривайте пасту в масле 1 минуту.
+
+Add coconut milk, water and aubergine and simmer for 10 minutes.
+Voeg kokosmelk, water en aubergine toe en laat 10 minuten pruttelen.
+Hindistan cevizi sütü, su ve patlıcanı ekleyip 10 dakika pişirin.
+Kokosmilch, Wasser und Aubergine zugeben und 10 Minuten köcheln.
+Añade leche de coco, agua y berenjena y cuece 10 minutos.
+加椰奶、水和茄子煮 10 分钟。
+Добавьте кокосовое молоко, воду и баклажан и тушите 10 минут.
+
+Add courgette and beans for 6 minutes.
+Voeg courgette en bonen 6 minuten toe.
+Kabak ve fasulyeyi ekleyip 6 dakika pişirin.
+Zucchini und Bohnen 6 Minuten mitgaren.
+Añade calabacín y judías 6 minutos.
+加西葫芦和豆角煮 6 分钟。
+Добавьте кабачок и фасоль на 6 минут.
+
+Finish with lime and basil.
+Maak af met limoen en basilicum.
+Misket limonu ve fesleğenle bitirin.
+Mit Limette und Basilikum abschmecken.
+Termina con lima y albahaca.
+最后加青柠和罗勒。
+Добавьте лайм и базилик.
+
+Fry garlic and chilli, add the chicken and cook until it reaches 74°C.
+Bak knoflook en chili, voeg de kip toe en gaar tot 74°C.
+Sarımsak ve biberi kavurun, tavuğu ekleyip 74°C olana dek pişirin.
+Knoblauch und Chili anbraten, Hähnchen zugeben und bis 74°C garen.
+Sofríe ajo y guindilla, añade el pollo y cocina hasta 74°C.
+爆香蒜和辣椒，加鸡肉炒至 74°C。
+Обжарьте чеснок и чили, добавьте курицу и готовьте до 74°C.
+
+Add the sauces and sugar, then the basil.
+Voeg de sauzen en suiker toe, dan de basilicum.
+Sosları ve şekeri, sonra fesleğeni ekleyin.
+Saucen und Zucker zugeben, dann das Basilikum.
+Añade las salsas y el azúcar, después la albahaca.
+加酱汁和糖，再下罗勒。
+Добавьте соусы и сахар, затем базилик.
+
+Fry the eggs until the yolks are firm and serve on top.
+Bak de eieren tot de dooiers stevig zijn en serveer erbovenop.
+Yumurtaları sarısı katılaşana dek pişirip üstüne koyun.
+Eier braten, bis das Eigelb fest ist, und obenauf servieren.
+Fríe los huevos con la yema cuajada y ponlos encima.
+煎蛋至蛋黄凝固，放在上面。
+Пожарьте яйца до плотных желтков и подайте сверху.
+
+Cook the noodles and rinse in cold water.
+Kook de noedels en spoel koud.
+Erişteyi haşlayıp soğuk sudan geçirin.
+Nudeln kochen und kalt abspülen.
+Cuece los fideos y enjuágalos en frío.
+面条煮熟后过凉水。
+Отварите лапшу и промойте холодной водой.
+
+Whisk peanut butter, soy, lime, syrup, oil and a little warm water.
+Klop pindakaas, soja, limoen, siroop, olie en een beetje warm water los.
+Fıstık ezmesi, soya, misket limonu, şurup, yağ ve biraz ılık suyu çırpın.
+Erdnussbutter, Soja, Limette, Sirup, Öl und etwas warmes Wasser verquirlen.
+Bate crema de cacahuete, soja, lima, sirope, aceite y un poco de agua tibia.
+把花生酱、酱油、青柠、糖浆、油和少许温水搅匀。
+Взбейте арахисовую пасту, соевый соус, лайм, сироп, масло и немного тёплой воды.
+
+Toss with noodles and shredded vegetables and top with peanuts.
+Schep om met noedels en geraspte groenten en bestrooi met pinda's.
+Erişte ve rendelenmiş sebzelerle karıştırıp fıstık serpin.
+Mit Nudeln und Gemüsestreifen mischen, Erdnüsse darüber.
+Mezcla con los fideos y verduras en tiras y corona con cacahuetes.
+与面条和蔬菜丝拌匀，撒花生。
+Перемешайте с лапшой и шинкованными овощами, посыпьте арахисом.
+
+Simmer lemongrass, ginger and lime leaves in the water for 10 minutes.
+Laat citroengras, gember en limoenblad 10 minuten in het water pruttelen.
+Limon otu, zencefil ve misket limonu yaprağını suda 10 dakika kaynatın.
+Zitronengras, Ingwer und Limettenblätter 10 Minuten im Wasser köcheln.
+Cuece hierba limón, jengibre y hojas de lima en el agua 10 minutos.
+香茅、姜和青柠叶在水中煮 10 分钟。
+Проварите лемонграсс, имбирь и листья лайма в воде 10 минут.
+
+Add mushrooms and tomatoes for 3 minutes.
+Voeg champignons en tomaten 3 minuten toe.
+Mantar ve domatesi ekleyip 3 dakika pişirin.
+Pilze und Tomaten 3 Minuten mitgaren.
+Añade champiñones y tomates 3 minutos.
+加蘑菇和番茄煮 3 分钟。
+Добавьте грибы и помидоры на 3 минуты.
+
+Add prawns and cook until pink and opaque all through.
+Voeg de garnalen toe en gaar tot ze helemaal roze en ondoorzichtig zijn.
+Karidesleri ekleyip tamamen pembe ve mat olana dek pişirin.
+Garnelen zugeben und garen, bis sie durchgehend rosa und undurchsichtig sind.
+Añade las gambas y cuece hasta que estén rosadas y opacas por dentro.
+下虾煮至通体变红不透明。
+Добавьте креветки и варите, пока не станут полностью розовыми и непрозрачными.
+
+Season with fish sauce, lime and chilli.
+Breng op smaak met vissaus, limoen en chili.
+Balık sosu, misket limonu ve biberle tatlandırın.
+Mit Fischsauce, Limette und Chili abschmecken.
+Sazona con salsa de pescado, lima y guindilla.
+用鱼露、青柠和辣椒调味。
+Приправьте рыбным соусом, лаймом и чили.
+
+Soften onion and carrot in the oil.
+Fruit ui en wortel zacht in de olie.
+Soğan ve havucu yağda yumuşatın.
+Zwiebel und Karotte im Öl andünsten.
+Pocha cebolla y zanahoria en el aceite.
+用油炒软洋葱和胡萝卜。
+Спассеруйте лук и морковь в масле.
+
+Add cumin, purée, lentils and water and simmer for 25 minutes.
+Voeg komijn, puree, linzen en water toe en laat 25 minuten pruttelen.
+Kimyon, salça, mercimek ve suyu ekleyip 25 dakika pişirin.
+Kreuzkümmel, Mark, Linsen und Wasser zugeben und 25 Minuten köcheln.
+Añade comino, concentrado, lentejas y agua y cuece 25 minutos.
+加孜然、番茄膏、扁豆和水煮 25 分钟。
+Добавьте зиру, пасту, чечевицу и воду и варите 25 минут.
+
+Blend, season, and serve with paprika and lemon.
+Pureer, breng op smaak en serveer met paprikapoeder en citroen.
+Blenderdan geçirip tatlandırın; toz biber ve limonla servis edin.
+Pürieren, würzen und mit Paprikapulver und Zitrone servieren.
+Tritura, sazona y sirve con pimentón y limón.
+打碎调味，配红椒粉和柠檬上桌。
+Пюрируйте, приправьте и подайте с паприкой и лимоном.
+
+Soften the chopped peppers in the oil.
+Laat de gesneden paprika zacht worden in de olie.
+Doğranmış biberleri yağda yumuşatın.
+Gehackte Paprika im Öl weich dünsten.
+Ablanda los pimientos picados en el aceite.
+青椒切碎用油炒软。
+Потушите нарезанный перец в масле до мягкости.
+
+Add tomatoes and cook down for 8 minutes.
+Voeg tomaten toe en laat 8 minuten inkoken.
+Domatesleri ekleyip 8 dakika pişirin.
+Tomaten zugeben und 8 Minuten einkochen.
+Añade el tomate y reduce 8 minutos.
+加番茄煮收 8 分钟。
+Добавьте помидоры и уваривайте 8 минут.
+
+Stir in beaten eggs and cook gently until fully set (71°C).
+Roer losgeklopt ei erdoor en gaar zachtjes tot helemaal gestold (71°C).
+Çırpılmış yumurtayı ekleyip tamamen katılaşana dek kısık ateşte pişirin (71°C).
+Verquirlte Eier einrühren und sanft ganz stocken lassen (71°C).
+Añade huevo batido y cuaja del todo a fuego suave (71°C).
+倒入蛋液，小火煮至完全凝固（71°C）。
+Вмешайте взбитые яйца и готовьте на слабом огне, пока полностью не схватятся (71°C).
+
+Marinate the chicken in everything except the peppers for at least 15 minutes.
+Marineer de kip minstens 15 minuten in alles behalve de paprika.
+Tavuğu biber dışındaki her şeyle en az 15 dakika marine edin.
+Hähnchen mindestens 15 Minuten in allem außer der Paprika marinieren.
+Marina el pollo con todo menos los pimientos al menos 15 minutos.
+鸡肉用除青椒外的所有材料腌至少 15 分钟。
+Маринуйте курицу во всём, кроме перца, минимум 15 минут.
+
+Thread onto skewers with pepper chunks.
+Rijg aan spiezen met stukken paprika.
+Biber parçalarıyla şişlere dizin.
+Mit Paprikastücken auf Spieße stecken.
+Ensarta en brochetas con trozos de pimiento.
+与青椒块串在签子上。
+Нанижите на шампуры вместе с кусочками перца.
+
+Grill for 12–15 minutes, turning, until the chicken reaches 74°C.
+Gril 12–15 minuten, draai om, tot de kip 74°C is.
+Tavuk 74°C olana dek çevirerek 12–15 dakika ızgara yapın.
+12–15 Minuten grillen und wenden, bis das Hähnchen 74°C hat.
+Asa 12–15 minutos, girando, hasta que el pollo llegue a 74°C.
+烤 12–15 分钟并翻面，至鸡肉达 74°C。
+Жарьте на гриле 12–15 минут, переворачивая, до 74°C.
+
+Knead everything well and shape around skewers.
+Kneed alles goed en vorm om spiezen.
+Her şeyi iyice yoğurup şişlere sarın.
+Alles gut verkneten und um Spieße formen.
+Amasa bien y moldea alrededor de brochetas.
+充分揉匀，裹在签子上成形。
+Хорошо вымесите и сформуйте на шампурах.
+
+Grill or griddle for 12 minutes, turning, until the centre reaches 71°C.
+Gril 12 minuten, draai om, tot het midden 71°C is.
+Ortası 71°C olana dek çevirerek 12 dakika ızgara yapın.
+12 Minuten grillen und wenden, bis die Mitte 71°C hat.
+Asa o pasa por la plancha 12 minutos, girando, hasta 71°C en el centro.
+烤或煎 12 分钟并翻面，至中心达 71°C。
+Жарьте на гриле 12 минут, переворачивая, пока в центре не будет 71°C.
+
+Dice everything small.
+Snijd alles klein.
+Her şeyi küçük doğrayın.
+Alles klein würfeln.
+Pica todo en daditos.
+全部切小丁。
+Нарежьте всё мелкими кубиками.
+
+Toss with oil, lemon and salt just before eating.
+Schep vlak voor het eten om met olie, citroen en zout.
+Yemeden hemen önce yağ, limon ve tuzla karıştırın.
+Kurz vor dem Essen mit Öl, Zitrone und Salz mischen.
+Aliña con aceite, limón y sal justo antes de comer.
+吃前加油、柠檬和盐拌匀。
+Перед подачей заправьте маслом, лимоном и солью.
+
+Blend everything except the oil for 3 minutes, adding water until smooth.
+Mix alles behalve de olie 3 minuten en voeg water toe tot glad.
+Yağ hariç her şeyi 3 dakika, pürüzsüz olana dek su ekleyerek blenderdan geçirin.
+Alles außer dem Öl 3 Minuten mixen, Wasser zugeben, bis es glatt ist.
+Tritura todo menos el aceite 3 minutos, añadiendo agua hasta que quede suave.
+除油外全部搅打 3 分钟，加水至顺滑。
+Взбивайте всё, кроме масла, 3 минуты, подливая воду до гладкости.
+
+Spoon into a bowl and top with the oil.
+Schep in een kom en giet de olie erover.
+Kaseye alıp üzerine yağ gezdirin.
+In eine Schüssel füllen und das Öl darübergeben.
+Sirve en un bol y riega con el aceite.
+盛入碗中淋油。
+Выложите в миску и полейте маслом.
+
+Drain the soaked chickpeas well. Do not use canned ones.
+Laat de geweekte kikkererwten goed uitlekken. Gebruik geen blik.
+Islatılmış nohudu iyice süzün. Konserve kullanmayın.
+Eingeweichte Kichererbsen gut abtropfen. Keine aus der Dose nehmen.
+Escurre bien los garbanzos remojados. No uses de bote.
+泡好的鹰嘴豆沥干。不要用罐装的。
+Хорошо обсушите замоченный нут. Консервированный не подходит.
+
+Blend with the rest except the oil to a coarse paste.
+Maal met de rest behalve de olie tot een grove pasta.
+Yağ dışındaki malzemelerle kaba bir macun olana dek öğütün.
+Mit dem Rest außer Öl zu grober Paste mixen.
+Tritura con el resto salvo el aceite hasta una pasta gruesa.
+与除油外的其余材料打成粗糊。
+Измельчите с остальным, кроме масла, в крупную пасту.
+
+Shape 16 flat patties and brush with oil.
+Vorm 16 platte koekjes en bestrijk met olie.
+16 yassı köfte şekillendirip yağ sürün.
+16 flache Bratlinge formen und mit Öl bepinseln.
+Forma 16 tortitas planas y píntalas con aceite.
+做成 16 个扁饼，刷油。
+Сформуйте 16 плоских котлеток и смажьте маслом.
+
+Bake at 200°C (180°C fan) for 25 minutes, turning once, until crisp and cooked through.
+Bak op 200°C (hetelucht 180°C) 25 minuten, keer een keer, tot krokant en gaar.
+200°C'de (fanlı 180°C) bir kez çevirerek 25 dakika, çıtır ve pişmiş olana dek pişirin.
+Bei 200°C (Umluft 180°C) 25 Minuten backen, einmal wenden, knusprig und durchgegart.
+Hornea a 200°C (180°C con ventilador) 25 minutos, dando la vuelta una vez, hasta que estén crujientes y hechas.
+200°C（风扇 180°C）烤 25 分钟，翻面一次，至酥脆熟透。
+Запекайте при 200°C (с конвекцией 180°C) 25 минут, перевернув раз, до хруста и готовности.
+
+Soak the bulgur in boiling water for 15 minutes and drain.
+Week de bulgur 15 minuten in kokend water en giet af.
+Bulguru kaynar suda 15 dakika bekletip süzün.
+Bulgur 15 Minuten in kochendem Wasser quellen lassen und abgießen.
+Remoja el bulgur en agua hirviendo 15 minutos y escurre.
+碾碎小麦用开水泡 15 分钟后沥干。
+Замочите булгур в кипятке на 15 минут и слейте воду.
+
+Chop herbs and vegetables finely.
+Hak kruiden en groenten fijn.
+Otları ve sebzeleri ince doğrayın.
+Kräuter und Gemüse fein hacken.
+Pica fino las hierbas y las verduras.
+香草和蔬菜切细。
+Мелко нарежьте зелень и овощи.
+
+Mix everything together.
+Meng alles door elkaar.
+Hepsini karıştırın.
+Alles vermischen.
+Mezcla todo.
+全部拌匀。
+Всё перемешайте.
+
+Soften onion, pepper and garlic, then add spices and tomatoes.
+Fruit ui, paprika en knoflook zacht en voeg kruiden en tomaten toe.
+Soğan, biber ve sarımsağı yumuşatıp baharat ve domatesi ekleyin.
+Zwiebel, Paprika und Knoblauch andünsten, dann Gewürze und Tomaten zugeben.
+Pocha cebolla, pimiento y ajo y añade especias y tomate.
+炒软洋葱、甜椒和蒜，加香料和番茄。
+Спассеруйте лук, перец и чеснок, затем добавьте специи и помидоры.
+
+Simmer for 10 minutes.
+Laat 10 minuten pruttelen.
+10 dakika pişirin.
+10 Minuten köcheln.
+Cuece 10 minutos.
+小火煮 10 分钟。
+Тушите 10 минут.
+
+Crack in the eggs, cover and cook until whites and yolks are firm.
+Breek de eieren erin, dek af en gaar tot wit en dooier stevig zijn.
+Yumurtaları kırın, kapatıp akı ve sarısı katılaşana dek pişirin.
+Eier hineinschlagen, zugedeckt garen, bis Eiweiß und Eigelb fest sind.
+Casca los huevos, tapa y cuece hasta que clara y yema cuajen.
+打入鸡蛋，加盖煮至蛋白蛋黄凝固。
+Вбейте яйца, накройте и готовьте, пока белки и желтки не схватятся.
+
+Fry the onions slowly in the oil until deep brown.
+Bak de uien langzaam in de olie tot diepbruin.
+Soğanları yağda koyu kahverengi olana dek yavaşça kavurun.
+Zwiebeln langsam im Öl dunkelbraun braten.
+Fríe la cebolla despacio hasta un marrón oscuro.
+小火把洋葱煎至深棕色。
+Медленно жарьте лук в масле до тёмно-коричневого цвета.
+
+Simmer lentils in the water for 15 minutes.
+Laat de linzen 15 minuten in het water pruttelen.
+Mercimeği suda 15 dakika kaynatın.
+Linsen 15 Minuten im Wasser köcheln.
+Cuece las lentejas en el agua 15 minutos.
+扁豆在水中煮 15 分钟。
+Варите чечевицу в воде 15 минут.
+
+Add rice, cumin, salt and half the onions, cover and cook for 18 minutes.
+Voeg rijst, komijn, zout en de helft van de ui toe, dek af en gaar 18 minuten.
+Pirinç, kimyon, tuz ve soğanın yarısını ekleyip kapağı kapalı 18 dakika pişirin.
+Reis, Kreuzkümmel, Salz und die Hälfte der Zwiebeln zugeben, zugedeckt 18 Minuten garen.
+Añade arroz, comino, sal y la mitad de la cebolla, tapa y cuece 18 minutos.
+加米、孜然、盐和一半洋葱，加盖煮 18 分钟。
+Добавьте рис, зиру, соль и половину лука, накройте и варите 18 минут.
+
+Top with the rest of the onions.
+Bestrooi met de rest van de ui.
+Üstüne kalan soğanı koyun.
+Mit den restlichen Zwiebeln bestreuen.
+Corona con el resto de la cebolla.
+撒上剩下的洋葱。
+Сверху выложите остальной лук.
+
+Cut the vegetables into chunks.
+Snijd de groenten in stukken.
+Sebzeleri iri doğrayın.
+Gemüse in Stücke schneiden.
+Trocea las verduras.
+蔬菜切块。
+Нарежьте овощи кусочками.
+
+Add olives, feta, oil and oregano.
+Voeg olijven, feta, olie en oregano toe.
+Zeytin, beyaz peynir, yağ ve kekik ekleyin.
+Oliven, Feta, Öl und Oregano zugeben.
+Añade aceitunas, feta, aceite y orégano.
+加橄榄、菲达奶酪、油和牛至。
+Добавьте оливки, фету, масло и орегано.
+
+Toss everything in a large tray with the chicken on top.
+Schep alles om op een grote bakplaat met de kip bovenop.
+Her şeyi büyük bir tepside, tavuk üstte olacak şekilde karıştırın.
+Alles auf einem großen Blech mischen, das Hähnchen obenauf.
+Mezcla todo en una bandeja grande con el pollo encima.
+在大烤盘中拌匀，鸡肉放上面。
+Перемешайте всё на большом противне, курицу положите сверху.
+
+Roast for 45–55 minutes, until the chicken reaches 74°C by the bone and the potatoes are soft.
+Rooster 45–55 minuten, tot de kip bij het bot 74°C is en de aardappels zacht zijn.
+Tavuk kemik yanında 74°C olana ve patatesler yumuşayana dek 45–55 dakika pişirin.
+45–55 Minuten rösten, bis das Hähnchen am Knochen 74°C hat und die Kartoffeln weich sind.
+Asa 45–55 minutos, hasta 74°C junto al hueso y patatas tiernas.
+烤 45–55 分钟，至鸡肉近骨处 74°C、土豆变软。
+Запекайте 45–55 минут, пока у кости не будет 74°C, а картофель не станет мягким.
+
+Heat the oven to 190°C (170°C fan).
+Verwarm de oven voor op 190°C (hetelucht 170°C).
+Fırını 190°C'ye (fanlı 170°C) ısıtın.
+Ofen auf 190°C (Umluft 170°C) vorheizen.
+Precalienta el horno a 190°C (170°C con ventilador).
+烤箱预热至 190°C（风扇 170°C）。
+Разогрейте духовку до 190°C (с конвекцией 170°C).
+
+Wilt the spinach with the onion and squeeze very dry.
+Laat de spinazie met de ui slinken en knijp goed droog.
+Ispanağı soğanla soldurup suyunu iyice sıkın.
+Spinat mit der Zwiebel zusammenfallen lassen und sehr gut ausdrücken.
+Saltea las espinacas con la cebolla y escúrrelas muy bien.
+菠菜与洋葱炒软后挤干水分。
+Припустите шпинат с луком и хорошо отожмите.
+
+Mix with feta, eggs and dill.
+Meng met feta, eieren en dille.
+Beyaz peynir, yumurta ve dereotuyla karıştırın.
+Mit Feta, Eiern und Dill mischen.
+Mezcla con feta, huevos y eneldo.
+与菲达奶酪、鸡蛋和莳萝拌匀。
+Смешайте с фетой, яйцами и укропом.
+
+Layer half the buttered filo in a tin, add the filling, top with the rest.
+Leg de helft van de beboterde filo in een vorm, vul en dek af met de rest.
+Yağlanmış yufkanın yarısını kalıba serin, harcı koyup kalanla örtün.
+Die Hälfte des gebutterten Filos in die Form legen, füllen, mit dem Rest bedecken.
+Pon la mitad de la filo pintada en un molde, rellena y cubre con el resto.
+烤盘铺一半刷过黄油的酥皮，放馅，盖上剩下的。
+Уложите половину смазанного фило в форму, выложите начинку и накройте остальным.
+
+Bake for 35–40 minutes until golden and the filling is set (71°C).
+Bak 35–40 minuten tot goudbruin en de vulling gestold is (71°C).
+Altın rengi alana ve iç harç katılaşana dek 35–40 dakika pişirin (71°C).
+35–40 Minuten backen, bis goldbraun und die Füllung fest ist (71°C).
+Hornea 35–40 minutos hasta que esté dorada y el relleno cuajado (71°C).
+烤 35–40 分钟至金黄、馅料凝固（71°C）。
+Выпекайте 35–40 минут до золотистого цвета, пока начинка не схватится (71°C).
+
+Grate the cucumber, salt it and squeeze out the water.
+Rasp de komkommer, zout hem en knijp het water eruit.
+Salatalığı rendeleyip tuzlayın ve suyunu sıkın.
+Gurke raspeln, salzen und das Wasser ausdrücken.
+Ralla el pepino, sálalo y exprime el agua.
+黄瓜擦丝，加盐后挤出水分。
+Натрите огурец, посолите и отожмите воду.
+
+Mix with everything else and chill.
+Meng met de rest en zet koud.
+Diğer her şeyle karıştırıp soğutun.
+Mit allem anderen mischen und kühlen.
+Mezcla con lo demás y enfría.
+与其余材料拌匀后冷藏。
+Смешайте с остальным и охладите.
+
+Brown the aubergine and courgettes in batches and set aside.
+Bak aubergine en courgette in porties bruin en zet apart.
+Patlıcan ve kabakları parti parti kızartıp kenara alın.
+Aubergine und Zucchini portionsweise anbraten und beiseitestellen.
+Dora berenjena y calabacín por tandas y reserva.
+茄子和西葫芦分批煎至上色，盛出。
+Порциями подрумяньте баклажан и кабачки и отложите.
+
+Soften onion, peppers and garlic.
+Fruit ui, paprika en knoflook zacht.
+Soğan, biber ve sarımsağı yumuşatın.
+Zwiebel, Paprika und Knoblauch andünsten.
+Pocha cebolla, pimientos y ajo.
+炒软洋葱、甜椒和蒜。
+Спассеруйте лук, перец и чеснок.
+
+Add tomatoes, thyme and the browned vegetables and simmer for 30 minutes.
+Voeg tomaten, tijm en de gebakken groenten toe en laat 30 minuten pruttelen.
+Domates, kekik ve kızaran sebzeleri ekleyip 30 dakika pişirin.
+Tomaten, Thymian und das Gemüse zugeben und 30 Minuten köcheln.
+Añade tomate, tomillo y las verduras doradas y cuece 30 minutos.
+加番茄、百里香和煎过的蔬菜煮 30 分钟。
+Добавьте помидоры, тимьян и обжаренные овощи и тушите 30 минут.
+
+Finish with basil.
+Maak af met basilicum.
+Fesleğenle bitirin.
+Mit Basilikum abschließen.
+Termina con albahaca.
+最后撒罗勒。
+Добавьте базилик.
+
+Cook the onions in butter with sugar over low heat for 40 minutes, until deep brown.
+Bak de uien 40 minuten met suiker in boter op laag vuur tot diepbruin.
+Soğanları tereyağı ve şekerle kısık ateşte 40 dakika, koyu kahverengi olana dek pişirin.
+Zwiebeln mit Zucker in Butter 40 Minuten bei kleiner Hitze dunkelbraun schmoren.
+Carameliza la cebolla en mantequilla con azúcar a fuego bajo 40 minutos, hasta que quede oscura.
+洋葱加糖用黄油小火炒 40 分钟至深棕色。
+Томите лук с сахаром в сливочном масле на слабом огне 40 минут до тёмного цвета.
+
+Stir in the flour, add stock and simmer for 20 minutes.
+Roer de bloem erdoor, voeg bouillon toe en laat 20 minuten pruttelen.
+Unu karıştırın, et suyu ekleyip 20 dakika kaynatın.
+Mehl einrühren, Brühe zugeben und 20 Minuten köcheln.
+Añade la harina, luego el caldo y cuece 20 minutos.
+拌入面粉，加高汤煮 20 分钟。
+Вмешайте муку, влейте бульон и варите 20 минут.
+
+Toast baguette slices with cheese and float them on top.
+Rooster sneetjes stokbrood met kaas en laat ze erop drijven.
+Baget dilimlerini peynirle kızartıp üstünde yüzdürün.
+Baguettescheiben mit Käse überbacken und obenauf legen.
+Tuesta rebanadas de baguette con queso y ponlas encima.
+法棍片铺奶酪烤脆，浮在汤上。
+Поджарьте ломтики багета с сыром и положите сверху.
+
+Beat the eggs with herbs and seasoning.
+Klop de eieren met kruiden en smaakmakers.
+Yumurtaları otlar ve baharatla çırpın.
+Eier mit Kräutern und Würze verquirlen.
+Bate los huevos con hierbas y sazón.
+鸡蛋加香草和调料打匀。
+Взбейте яйца с зеленью и приправами.
+
+Cook in the butter over medium heat, drawing in the edges.
+Bak in de boter op middelhoog vuur en trek de randen naar binnen.
+Tereyağında orta ateşte kenarlarını içe çekerek pişirin.
+In Butter bei mittlerer Hitze braten und die Ränder zur Mitte ziehen.
+Cuaja en mantequilla a fuego medio, llevando los bordes al centro.
+用黄油中火煎，边缘往中间拨。
+Готовьте на сливочном масле на среднем огне, сдвигая края к центру.
+
+Add cheese, fold and cook until no runny egg is left (71°C).
+Voeg kaas toe, vouw en gaar tot er geen vloeibaar ei meer is (71°C).
+Peyniri ekleyip katlayın, akışkan yumurta kalmayana dek pişirin (71°C).
+Käse zugeben, falten und garen, bis kein flüssiges Ei mehr da ist (71°C).
+Añade queso, dobla y cocina hasta que no quede huevo líquido (71°C).
+加奶酪对折，煎至无流动蛋液（71°C）。
+Добавьте сыр, сложите и готовьте, пока не останется жидкого яйца (71°C).
+
+Line a tin with pastry and bake blind for 15 minutes.
+Bekleed een vorm met deeg en bak 15 minuten blind.
+Kalıba hamuru serip 15 dakika boş pişirin.
+Eine Form mit Teig auslegen und 15 Minuten blindbacken.
+Forra un molde con la masa y hornéala en blanco 15 minutos.
+模具铺面皮，盲烤 15 分钟。
+Выложите форму тестом и выпекайте вслепую 15 минут.
+
+Soften the leeks in butter.
+Stoof de prei zacht in boter.
+Pırasaları tereyağında yumuşatın.
+Lauch in Butter weich dünsten.
+Pocha los puerros en mantequilla.
+用黄油把韭葱炒软。
+Потушите порей в сливочном масле.
+
+Fill with leeks, cheese and the beaten eggs, cream and milk.
+Vul met prei, kaas en de losgeklopte eieren, room en melk.
+Pırasa, peynir ve çırpılmış yumurta, krema, sütle doldurun.
+Mit Lauch, Käse und den verquirlten Eiern, Sahne und Milch füllen.
+Rellena con puerro, queso y los huevos batidos con nata y leche.
+填入韭葱、奶酪和蛋奶液。
+Наполните пореем, сыром и смесью яиц, сливок и молока.
+
+Bake for 30 minutes, until set in the middle (71°C).
+Bak 30 minuten, tot het midden gestold is (71°C).
+Ortası katılaşana dek 30 dakika pişirin (71°C).
+30 Minuten backen, bis die Mitte fest ist (71°C).
+Hornea 30 minutos, hasta que cuaje en el centro (71°C).
+烤 30 分钟至中心凝固（71°C）。
+Выпекайте 30 минут, пока середина не схватится (71°C).
+
+Cook potatoes and onion gently in the oil for 20 minutes until soft, then drain.
+Gaar aardappel en ui 20 minuten zachtjes in de olie en laat uitlekken.
+Patates ve soğanı yağda 20 dakika yumuşayana dek pişirip süzün.
+Kartoffeln und Zwiebel 20 Minuten sanft im Öl garen, dann abtropfen.
+Pocha patatas y cebolla en el aceite 20 minutos y escurre.
+土豆和洋葱小火油焖 20 分钟至软，沥油。
+Готовьте картофель и лук в масле 20 минут до мягкости, затем слейте масло.
+
+Mix with beaten eggs and salt.
+Meng met losgeklopte eieren en zout.
+Çırpılmış yumurta ve tuzla karıştırın.
+Mit verquirlten Eiern und Salz mischen.
+Mezcla con huevo batido y sal.
+与蛋液和盐拌匀。
+Смешайте со взбитыми яйцами и солью.
+
+Cook in a small pan on low for 8 minutes, flip using a plate and cook 6 minutes more, until set in the middle (71°C).
+Bak 8 minuten op laag vuur in een kleine pan, keer met een bord en bak nog 6 minuten, tot het midden gestold is (71°C).
+Küçük tavada kısık ateşte 8 dakika pişirin, tabakla çevirip 6 dakika daha, ortası katılaşana dek (71°C).
+In kleiner Pfanne 8 Minuten bei kleiner Hitze braten, mit Teller wenden, 6 Minuten weiter, bis die Mitte fest ist (71°C).
+Cuaja en sartén pequeña a fuego bajo 8 minutos, dale la vuelta con un plato y 6 minutos más, hasta cuajar el centro (71°C).
+小锅小火煎 8 分钟，借盘子翻面再煎 6 分钟至中心凝固（71°C）。
+Жарьте в маленькой сковороде на слабом огне 8 минут, переверните с помощью тарелки и ещё 6 минут, пока середина не схватится (71°C).
+
+Stir in rice, paprika, saffron and grated tomatoes.
+Roer rijst, paprikapoeder, saffraan en geraspte tomaat erdoor.
+Pirinç, toz biber, safran ve rendelenmiş domatesi karıştırın.
+Reis, Paprikapulver, Safran und geriebene Tomaten einrühren.
+Añade arroz, pimentón, azafrán y tomate rallado.
+拌入米、红椒粉、藏红花和番茄泥。
+Вмешайте рис, паприку, шафран и тёртые помидоры.
+
+Add stock and beans and simmer for 18–20 minutes without stirring.
+Voeg bouillon en bonen toe en laat 18–20 minuten pruttelen zonder te roeren.
+Et suyu ve fasulyeyi ekleyip karıştırmadan 18–20 dakika pişirin.
+Brühe und Bohnen zugeben und 18–20 Minuten ohne Rühren köcheln.
+Añade caldo y judías y cuece 18–20 minutos sin remover.
+加高汤和豆角，不搅拌煮 18–20 分钟。
+Добавьте бульон и фасоль и варите 18–20 минут, не мешая.
+
+Rest 5 minutes and serve with lemon.
+Laat 5 minuten rusten en serveer met citroen.
+5 dakika dinlendirip limonla servis edin.
+5 Minuten ruhen lassen und mit Zitrone servieren.
+Deja reposar 5 minutos y sirve con limón.
+静置 5 分钟，配柠檬上桌。
+Дайте постоять 5 минут и подайте с лимоном.
+
+Blend everything until very smooth, adding cold water if thick.
+Mix alles zeer glad en voeg koud water toe als het dik is.
+Her şeyi çok pürüzsüz olana dek çekin; koyuysa soğuk su ekleyin.
+Alles sehr glatt mixen, bei Bedarf kaltes Wasser zugeben.
+Tritura muy fino, añadiendo agua fría si queda espeso.
+全部打至顺滑，太稠加冷水。
+Взбейте всё до гладкости; если густо, добавьте холодной воды.
+
+Chill for at least 1 hour before serving.
+Zet minstens 1 uur koud voor het serveren.
+Servisten önce en az 1 saat soğutun.
+Vor dem Servieren mindestens 1 Stunde kühlen.
+Enfría al menos 1 hora antes de servir.
+冷藏至少 1 小时再吃。
+Перед подачей охладите минимум 1 час.
+
+Brown the mince with onion and carrots.
+Bak het gehakt bruin met ui en wortel.
+Kıymayı soğan ve havuçla kavurun.
+Hackfleisch mit Zwiebel und Karotten anbraten.
+Dora la carne picada con cebolla y zanahoria.
+肉末与洋葱和胡萝卜炒至变色。
+Обжарьте фарш с луком и морковью.
+
+Add purée and stock and simmer for 30 minutes, until the mince reaches 71°C. Thicken with cornflour mixed in water.
+Voeg puree en bouillon toe en laat 30 minuten pruttelen, tot het gehakt 71°C is. Bind met maizena in water.
+Salça ve et suyu ekleyip kıyma 71°C olana dek 30 dakika pişirin. Suda açılmış nişastayla koyulaştırın.
+Mark und Brühe zugeben, 30 Minuten köcheln, bis das Hack 71°C hat. Mit angerührter Stärke binden.
+Añade concentrado y caldo y cuece 30 minutos, hasta 71°C. Espesa con maicena en agua.
+加番茄膏和高汤煮 30 分钟，至肉达 71°C。用水淀粉勾芡。
+Добавьте пасту и бульон и тушите 30 минут, пока фарш не достигнет 71°C. Загустите крахмалом в воде.
+
+Boil and mash the potatoes with butter and milk.
+Kook de aardappels en stamp ze met boter en melk.
+Patatesleri haşlayıp tereyağı ve sütle ezin.
+Kartoffeln kochen und mit Butter und Milch stampfen.
+Cuece las patatas y haz puré con mantequilla y leche.
+土豆煮熟，加黄油和牛奶压成泥。
+Отварите картофель и разомните с маслом и молоком.
+
+Spread over the meat and bake at 200°C (180°C fan) for 25 minutes.
+Verdeel over het vlees en bak 25 minuten op 200°C (hetelucht 180°C).
+Etin üzerine yayıp 200°C'de (fanlı 180°C) 25 dakika pişirin.
+Auf dem Fleisch verteilen und bei 200°C (Umluft 180°C) 25 Minuten backen.
+Extiende sobre la carne y hornea a 200°C (180°C con ventilador) 25 minutos.
+铺在肉上，200°C（风扇 180°C）烤 25 分钟。
+Распределите по мясу и запекайте при 200°C (с конвекцией 180°C) 25 минут.
+
+Roast the potatoes with oil at 200°C (180°C fan) for 25 minutes.
+Rooster de aardappels met olie 25 minuten op 200°C (hetelucht 180°C).
+Patatesleri yağla 200°C'de (fanlı 180°C) 25 dakika pişirin.
+Kartoffeln mit Öl 25 Minuten bei 200°C (Umluft 180°C) rösten.
+Asa las patatas con aceite a 200°C (180°C con ventilador) 25 minutos.
+土豆拌油，200°C（风扇 180°C）烤 25 分钟。
+Запекайте картофель с маслом при 200°C (с конвекцией 180°C) 25 минут.
+
+Add fish, tomatoes and lemon slices.
+Voeg vis, tomaten en schijfjes citroen toe.
+Balık, domates ve limon dilimlerini ekleyin.
+Fisch, Tomaten und Zitronenscheiben zugeben.
+Añade el pescado, los tomates y rodajas de limón.
+加鱼、番茄和柠檬片。
+Добавьте рыбу, помидоры и ломтики лимона.
+
+Roast for 12–15 minutes more, until the fish reaches 63°C and flakes.
+Rooster nog 12–15 minuten, tot de vis 63°C is en uit elkaar valt.
+Balık 63°C olana ve lime lime ayrılana dek 12–15 dakika daha pişirin.
+Weitere 12–15 Minuten garen, bis der Fisch 63°C hat und zerfällt.
+Asa 12–15 minutos más, hasta que el pescado llegue a 63°C y se separe en lascas.
+再烤 12–15 分钟，至鱼达 63°C、可分成片。
+Запекайте ещё 12–15 минут, пока рыба не достигнет 63°C и не станет расслаиваться.
+
+Soften the sliced leeks in the oil.
+Stoof de gesneden prei zacht in de olie.
+Doğranmış pırasaları yağda yumuşatın.
+Geschnittenen Lauch im Öl weich dünsten.
+Pocha el puerro cortado en el aceite.
+韭葱切片用油炒软。
+Потушите нарезанный порей в масле.
+
+Add diced potatoes and stock and simmer for 20 minutes.
+Voeg aardappelblokjes en bouillon toe en laat 20 minuten pruttelen.
+Küp patates ve et suyunu ekleyip 20 dakika pişirin.
+Kartoffelwürfel und Brühe zugeben und 20 Minuten köcheln.
+Añade patata en dados y caldo y cuece 20 minutos.
+加土豆丁和高汤煮 20 分钟。
+Добавьте кубики картофеля и бульон и варите 20 минут.
+
+Blend and season.
+Pureer en breng op smaak.
+Blenderdan geçirip tatlandırın.
+Pürieren und abschmecken.
+Tritura y sazona.
+打碎调味。
+Пюрируйте и приправьте.
+
+Mix everything except the berries in a jar.
+Meng alles behalve de bessen in een pot.
+Meyveler dışındaki her şeyi kavanozda karıştırın.
+Alles außer den Beeren in einem Glas mischen.
+Mezcla todo menos los frutos rojos en un tarro.
+除莓果外全部装罐拌匀。
+Смешайте всё, кроме ягод, в банке.
+
+Chill overnight and top with berries. Eat within 2 days.
+Zet een nacht koud en leg de bessen erop. Binnen 2 dagen opeten.
+Gece buzdolabında bekletip meyveleri üstüne koyun. 2 gün içinde tüketin.
+Über Nacht kühlen, mit Beeren toppen. Innerhalb von 2 Tagen essen.
+Enfría toda la noche y corona con frutos rojos. Consume en 2 días.
+冷藏过夜，放上莓果。2 天内吃完。
+Охладите на ночь и выложите ягоды. Съешьте за 2 дня.
+
+Simmer oats, drink and salt for 5 minutes, stirring.
+Laat havervlokken, haverdrank en zout 5 minuten al roerend pruttelen.
+Yulaf, yulaf sütü ve tuzu karıştırarak 5 dakika pişirin.
+Haferflocken, Haferdrink und Salz 5 Minuten unter Rühren köcheln.
+Cuece avena, bebida y sal 5 minutos removiendo.
+燕麦、燕麦奶和盐边搅边煮 5 分钟。
+Варите овсяные хлопья с напитком и солью 5 минут, помешивая.
+
+Top with banana, syrup and cinnamon.
+Beleg met banaan, siroop en kaneel.
+Üzerine muz, şurup ve tarçın koyun.
+Mit Banane, Sirup und Zimt toppen.
+Corona con plátano, sirope y canela.
+放上香蕉、糖浆和肉桂。
+Сверху банан, сироп и корица.
+
+Whisk the dry ingredients, then add milk, eggs and butter without overmixing.
+Klop de droge ingrediënten, voeg melk, eieren en boter toe zonder te lang te mixen.
+Kuru malzemeleri çırpın, süt, yumurta ve tereyağını fazla karıştırmadan ekleyin.
+Trockene Zutaten verrühren, Milch, Eier und Butter zugeben, nicht zu lange rühren.
+Mezcla los secos y añade leche, huevos y mantequilla sin batir de más.
+干料搅匀，加牛奶、鸡蛋和黄油，别过度搅拌。
+Смешайте сухое, добавьте молоко, яйца и масло, не перемешивая лишнего.
+
+Cook ladlefuls on a medium-hot greased pan until bubbles form, then flip and cook through.
+Bak schepjes in een ingevette pan op middelhoog vuur tot er belletjes komen, keer en bak gaar.
+Yağlı tavada orta-yüksek ateşte kepçeyle döküp kabarcıklar çıkınca çevirin ve pişirin.
+Kellenweise in gefetteter Pfanne braten, bis Bläschen entstehen, wenden und durchbacken.
+Cuece cucharones en sartén engrasada a fuego medio-alto hasta que salgan burbujas, dales la vuelta y termina.
+热锅抹油舀面糊，起泡后翻面煎熟。
+Выливайте по половнику на смазанную сковороду; как появятся пузырьки, переверните и доведите до готовности.
+
+Shape 4 patties, handling them as little as possible.
+Vorm 4 burgers en kneed ze zo min mogelijk.
+Olabildiğince az yoğurarak 4 köfte şekillendirin.
+4 Patties formen und dabei so wenig wie möglich kneten.
+Forma 4 hamburguesas manipulando lo mínimo.
+做成 4 个肉饼，尽量少揉捏。
+Сформуйте 4 котлеты, как можно меньше разминая.
+
+Cook on a hot pan or grill for 5–6 minutes per side, until the centre reaches 71°C.
+Bak in een hete pan of op de grill 5–6 minuten per kant, tot het midden 71°C is.
+Sıcak tava ya da ızgarada her yüzünü 5–6 dakika, ortası 71°C olana dek pişirin.
+In heißer Pfanne oder auf dem Grill je Seite 5–6 Minuten, bis die Mitte 71°C hat.
+Cocina en sartén o parrilla 5–6 minutos por lado, hasta 71°C en el centro.
+热锅或烤架每面 5–6 分钟，至中心 71°C。
+Жарьте на горячей сковороде или гриле по 5–6 минут с каждой стороны, пока в центре не будет 71°C.
+
+Serve in toasted buns with salad.
+Serveer in geroosterde broodjes met salade.
+Kızarmış ekmekte salatayla servis edin.
+In getoasteten Brötchen mit Salat servieren.
+Sirve en pan tostado con ensalada.
+夹在烤过的面包里配沙拉。
+Подавайте в поджаренных булочках с салатом.
+
+Soften onions and peppers.
+Fruit uien en paprika zacht.
+Soğan ve biberleri yumuşatın.
+Zwiebeln und Paprika andünsten.
+Pocha cebollas y pimientos.
+炒软洋葱和甜椒。
+Спассеруйте лук и перец.
+
+Brown the turkey and add the spices.
+Bak de kalkoen bruin en voeg de kruiden toe.
+Hindiyi kavurup baharatı ekleyin.
+Pute anbraten und Gewürze zugeben.
+Dora el pavo y añade las especias.
+火鸡肉炒至变色，加香料。
+Обжарьте индейку и добавьте специи.
+
+Add tomatoes and beans and simmer for 30 minutes, until the turkey reaches 74°C.
+Voeg tomaten en bonen toe en laat 30 minuten pruttelen, tot de kalkoen 74°C is.
+Domates ve fasulyeyi ekleyip hindi 74°C olana dek 30 dakika pişirin.
+Tomaten und Bohnen zugeben, 30 Minuten köcheln, bis die Pute 74°C hat.
+Añade tomate y alubias y cuece 30 minutos, hasta 74°C.
+加番茄和豆子煮 30 分钟，至火鸡达 74°C。
+Добавьте помидоры и фасоль и тушите 30 минут, пока индейка не достигнет 74°C.
+
+Soften onion and garlic and add the spices.
+Fruit ui en knoflook zacht en voeg de kruiden toe.
+Soğan ve sarımsağı yumuşatıp baharatı ekleyin.
+Zwiebel und Knoblauch andünsten und Gewürze zugeben.
+Pocha cebolla y ajo y añade las especias.
+炒软洋葱和蒜，加香料。
+Спассеруйте лук и чеснок и добавьте специи.
+
+Add drained beans and tomatoes.
+Voeg uitgelekte bonen en tomaten toe.
+Süzülmüş fasulye ve domatesi ekleyin.
+Abgetropfte Bohnen und Tomaten zugeben.
+Añade las alubias escurridas y el tomate.
+加沥干的豆子和番茄。
+Добавьте фасоль без жидкости и помидоры.
+
+Simmer for 30 minutes until thick.
+Laat 30 minuten pruttelen tot dik.
+Koyulaşana dek 30 dakika pişirin.
+30 Minuten köcheln, bis es dick ist.
+Cuece 30 minutos hasta que espese.
+煮 30 分钟至浓稠。
+Тушите 30 минут до густоты.
+
+Boil the macaroni 2 minutes less than the packet says.
+Kook de macaroni 2 minuten korter dan op het pak staat.
+Makarnayı pakette yazandan 2 dakika az haşlayın.
+Makkaroni 2 Minuten kürzer als auf der Packung kochen.
+Cuece los macarrones 2 minutos menos de lo que indica el paquete.
+通心粉比包装说明少煮 2 分钟。
+Варите макароны на 2 минуты меньше, чем указано на упаковке.
+
+Make a sauce: melt butter, stir in flour, then whisk in milk until thick.
+Maak een saus: smelt boter, roer bloem erdoor en klop melk erbij tot dik.
+Sos yapın: tereyağını eritin, unu karıştırın, sütü koyulaşana dek çırparak ekleyin.
+Sauce: Butter schmelzen, Mehl einrühren, Milch einschlagen, bis sie dick ist.
+Haz una salsa: funde mantequilla, añade harina y bate leche hasta espesar.
+做酱：黄油融化，拌入面粉，边搅边加牛奶至浓稠。
+Сделайте соус: растопите масло, вмешайте муку и взбейте с молоком до густоты.
+
+Add cheese, mustard and nutmeg, then the pasta.
+Voeg kaas, mosterd en nootmuskaat toe, dan de pasta.
+Peynir, hardal ve muskatı, sonra makarnayı ekleyin.
+Käse, Senf und Muskat zugeben, dann die Nudeln.
+Añade queso, mostaza y nuez moscada, y luego la pasta.
+加奶酪、芥末和肉豆蔻，再拌入意面。
+Добавьте сыр, горчицу и мускатный орех, затем пасту.
+
+Bake at 200°C (180°C fan) for 15 minutes.
+Bak 15 minuten op 200°C (hetelucht 180°C).
+200°C'de (fanlı 180°C) 15 dakika pişirin.
+Bei 200°C (Umluft 180°C) 15 Minuten backen.
+Hornea a 200°C (180°C con ventilador) 15 minutos.
+200°C（风扇 180°C）烤 15 分钟。
+Запекайте при 200°C (с конвекцией 180°C) 15 минут.
+
+Fry the chicken for 6–8 minutes per side, until it reaches 74°C.
+Bak de kip 6–8 minuten per kant, tot 74°C.
+Tavuğu her yüzünü 6–8 dakika, 74°C olana dek kızartın.
+Hähnchen je Seite 6–8 Minuten braten, bis 74°C.
+Fríe el pollo 6–8 minutos por lado, hasta 74°C.
+鸡肉每面煎 6–8 分钟至 74°C。
+Жарьте курицу по 6–8 минут с каждой стороны, до 74°C.
+
+Toast the bread in cubes.
+Rooster het brood in blokjes.
+Ekmeği küp küp kızartın.
+Brot in Würfeln rösten.
+Tuesta el pan en dados.
+面包切丁烤脆。
+Подсушите хлеб кубиками.
+
+Mash anchovies into mayonnaise, mustard and lemon.
+Prak de ansjovis door mayonaise, mosterd en citroen.
+Ançüezi mayonez, hardal ve limonla ezin.
+Sardellen mit Mayonnaise, Senf und Zitrone zerdrücken.
+Machaca las anchoas con mayonesa, mostaza y limón.
+凤尾鱼压碎，拌入蛋黄酱、芥末和柠檬。
+Разотрите анчоусы с майонезом, горчицей и лимоном.
+
+Toss with lettuce, sliced chicken, croutons and parmesan.
+Schep om met sla, gesneden kip, croutons en parmezaan.
+Marul, dilimlenmiş tavuk, kruton ve parmesanla karıştırın.
+Mit Salat, Hähnchenscheiben, Croutons und Parmesan mischen.
+Mezcla con lechuga, pollo en tiras, picatostes y parmesano.
+与生菜、鸡肉片、面包丁和帕玛森拌匀。
+Перемешайте с салатом, ломтиками курицы, гренками и пармезаном.
+
+Heat the oven to 175°C (155°C fan) and line a loaf tin.
+Verwarm de oven voor op 175°C (hetelucht 155°C) en bekleed een cakevorm.
+Fırını 175°C'ye (fanlı 155°C) ısıtıp baton kalıbı kaplayın.
+Ofen auf 175°C (Umluft 155°C) vorheizen, Kastenform auslegen.
+Precalienta el horno a 175°C (155°C con ventilador) y forra un molde alargado.
+烤箱预热至 175°C（风扇 155°C），长条模铺纸。
+Разогрейте духовку до 175°C (с конвекцией 155°C) и застелите форму для кекса.
+
+Mash the bananas and mix in butter, sugar and eggs.
+Prak de bananen en meng met boter, suiker en eieren.
+Muzları ezip tereyağı, şeker ve yumurtayla karıştırın.
+Bananen zerdrücken und Butter, Zucker und Eier unterrühren.
+Machaca los plátanos y mezcla con mantequilla, azúcar y huevos.
+香蕉压泥，拌入黄油、糖和鸡蛋。
+Разомните бананы и смешайте с маслом, сахаром и яйцами.
+
+Fold in the dry ingredients.
+Spatel de droge ingrediënten erdoor.
+Kuru malzemeleri yavaşça katlayın.
+Trockene Zutaten unterheben.
+Incorpora los ingredientes secos.
+轻轻拌入干料。
+Вмешайте сухие ингредиенты.
+
+Bake for 55–65 minutes, until a skewer comes out clean.
+Bak 55–65 minuten, tot een prikker er schoon uitkomt.
+Kürdan temiz çıkana dek 55–65 dakika pişirin.
+55–65 Minuten backen, bis ein Spieß sauber herauskommt.
+Hornea 55–65 minutos, hasta que un palillo salga limpio.
+烤 55–65 分钟，至插签取出干净。
+Выпекайте 55–65 минут, пока шпажка не выйдет сухой.
+
+Heat the oven to 180°C (160°C fan).
+Verwarm de oven voor op 180°C (hetelucht 160°C).
+Fırını 180°C'ye (fanlı 160°C) ısıtın.
+Ofen auf 180°C (Umluft 160°C) vorheizen.
+Precalienta el horno a 180°C (160°C con ventilador).
+烤箱预热至 180°C（风扇 160°C）。
+Разогрейте духовку до 180°C (с конвекцией 160°C).
+
+Beat butter and sugars, add the egg, then the dry ingredients and chocolate.
+Klop boter en suikers, voeg het ei toe, dan de droge ingrediënten en chocolade.
+Tereyağı ve şekerleri çırpın, yumurtayı, sonra kuru malzeme ve çikolatayı ekleyin.
+Butter und Zucker schlagen, Ei zugeben, dann trockene Zutaten und Schokolade.
+Bate mantequilla y azúcares, añade el huevo y después los secos y el chocolate.
+黄油加糖打发，加蛋，再加干料和巧克力。
+Взбейте масло с сахаром, добавьте яйцо, затем сухое и шоколад.
+
+Bake spoonfuls for 10–12 minutes. Don't eat the raw dough.
+Bak lepels deeg 10–12 minuten. Eet het rauwe deeg niet.
+Kaşıkla koyup 10–12 dakika pişirin. Çiğ hamuru yemeyin.
+Teighäufchen 10–12 Minuten backen. Rohen Teig nicht essen.
+Hornea cucharadas 10–12 minutos. No comas la masa cruda.
+舀成小团烤 10–12 分钟。不要吃生面团。
+Выпекайте ложками 10–12 минут. Не ешьте сырое тесто.
+
+Fry the chopped kimchi in the oil for 3 minutes.
+Bak de gehakte kimchi 3 minuten in de olie.
+Doğranmış kimchiyi yağda 3 dakika kavurun.
+Gehacktes Kimchi 3 Minuten im Öl braten.
+Saltea el kimchi picado en el aceite 3 minutos.
+泡菜切碎用油炒 3 分钟。
+Обжаривайте нарезанное кимчи в масле 3 минуты.
+
+Add rice, gochujang and soy and fry until steaming hot all through (74°C).
+Voeg rijst, gochujang en soja toe en bak tot overal dampend heet (74°C).
+Pirinç, gochujang ve soyayı ekleyip her yeri dumanı tütecek kadar kavurun (74°C).
+Reis, Gochujang und Soja zugeben und braten, bis alles dampfend heiß ist (74°C).
+Añade arroz, gochujang y soja y saltea hasta que humee por completo (74°C).
+加米饭、韩式辣酱和酱油炒至热透冒气（74°C）。
+Добавьте рис, кочхуджан и соевый соус и жарьте, пока всё не станет обжигающе горячим (74°C).
+
+Top with sesame oil, spring onions and eggs fried until firm.
+Werk af met sesamolie, lente-ui en stevig gebakken eieren.
+Susam yağı, taze soğan ve sarısı pişmiş yumurtayla süsleyin.
+Mit Sesamöl, Frühlingszwiebeln und durchgebratenen Eiern toppen.
+Corona con aceite de sésamo, cebolleta y huevos fritos cuajados.
+淋香油，放小葱和煎熟的蛋。
+Сверху кунжутное масло, зелёный лук и яйца, пожаренные до плотности.
+
+Marinate the beef in soy, sugar, sesame oil, garlic and pear for 20 minutes in the fridge.
+Marineer het vlees 20 minuten in de koelkast met soja, suiker, sesamolie, knoflook en peer.
+Eti soya, şeker, susam yağı, sarımsak ve armutla buzdolabında 20 dakika marine edin.
+Fleisch 20 Minuten im Kühlschrank in Soja, Zucker, Sesamöl, Knoblauch und Birne marinieren.
+Marina la ternera con soja, azúcar, aceite de sésamo, ajo y pera 20 minutos en la nevera.
+牛肉用酱油、糖、香油、蒜和梨在冰箱腌 20 分钟。
+Маринуйте говядину в соевом соусе, сахаре, кунжутном масле, чесноке и груше 20 минут в холодильнике.
+
+Sear with sliced onion in a very hot pan in batches, until the beef reaches 63°C. Rest 3 minutes.
+Schroei met ui in porties in een zeer hete pan tot 63°C. 3 minuten rusten.
+Soğanla çok sıcak tavada parti parti 63°C olana dek mühürleyin. 3 dakika dinlendirin.
+Mit Zwiebel portionsweise sehr heiß anbraten, bis 63°C. 3 Minuten ruhen.
+Saltea con cebolla en tandas en sartén muy caliente hasta 63°C. Reposa 3 minutos.
+与洋葱分批大火煎至 63°C。静置 3 分钟。
+Обжаривайте порциями с луком на очень горячей сковороде до 63°C. Дайте отдохнуть 3 минуты.
+
+Top with spring onions.
+Bestrooi met lente-ui.
+Taze soğan serpin.
+Mit Frühlingszwiebeln bestreuen.
+Corona con cebolleta.
+撒小葱。
+Посыпьте зелёным луком.
+
+Cook each vegetable separately and season with soy and sesame oil.
+Bereid elke groente apart en breng op smaak met soja en sesamolie.
+Her sebzeyi ayrı pişirip soya ve susam yağıyla tatlandırın.
+Jedes Gemüse einzeln garen und mit Soja und Sesamöl würzen.
+Cocina cada verdura por separado y aliña con soja y aceite de sésamo.
+每种蔬菜分开烹调，用酱油和香油调味。
+Приготовьте каждый овощ отдельно и приправьте соевым соусом и кунжутным маслом.
+
+Fry the eggs until the yolks are firm.
+Bak de eieren tot de dooiers stevig zijn.
+Yumurtaları sarısı katılaşana dek pişirin.
+Eier braten, bis das Eigelb fest ist.
+Fríe los huevos hasta que cuajen las yemas.
+煎蛋至蛋黄凝固。
+Жарьте яйца до плотных желтков.
+
+Arrange over rice and serve with gochujang.
+Schik over de rijst en serveer met gochujang.
+Pirincin üstüne dizip gochujangla servis edin.
+Auf dem Reis anrichten und mit Gochujang servieren.
+Coloca sobre el arroz y sirve con gochujang.
+摆在饭上，配韩式辣酱。
+Разложите поверх риса и подавайте с кочхуджаном.
+
+Cook the vermicelli and slice the vegetables and tofu.
+Kook de vermicelli en snijd de groenten en tofu.
+Şehriyeyi pişirip sebze ve tofuyu doğrayın.
+Reisnudeln garen, Gemüse und Tofu schneiden.
+Cuece los fideos y corta las verduras y el tofu.
+米粉煮熟，蔬菜和豆腐切好。
+Отварите вермишель и нарежьте овощи и тофу.
+
+Dip each sheet in warm water, fill and roll tightly.
+Doop elk vel in warm water, vul en rol strak op.
+Her yaprağı ılık suya batırın, doldurup sıkıca sarın.
+Jedes Blatt in warmes Wasser tauchen, füllen und fest rollen.
+Moja cada lámina en agua tibia, rellena y enrolla bien.
+米纸逐张蘸温水，放馅卷紧。
+Обмакните каждый лист в тёплую воду, положите начинку и туго сверните.
+
+Whisk peanut butter, soy, lime and a little water as a dip.
+Klop pindakaas, soja, limoen en een beetje water tot een dipsaus.
+Fıstık ezmesi, soya, misket limonu ve biraz suyu sos olarak çırpın.
+Erdnussbutter, Soja, Limette und etwas Wasser zu einem Dip verrühren.
+Bate crema de cacahuete, soja, lima y un poco de agua para la salsa.
+花生酱、酱油、青柠加少许水调成蘸料。
+Взбейте арахисовую пасту, соевый соус, лайм и немного воды в соус для макания.
+
+Marinate the chicken in lemongrass, garlic, fish sauce and sugar for 15 minutes.
+Marineer de kip 15 minuten in citroengras, knoflook, vissaus en suiker.
+Tavuğu limon otu, sarımsak, balık sosu ve şekerle 15 dakika marine edin.
+Hähnchen 15 Minuten in Zitronengras, Knoblauch, Fischsauce und Zucker marinieren.
+Marina el pollo 15 minutos con hierba limón, ajo, salsa de pescado y azúcar.
+鸡肉用香茅、蒜、鱼露和糖腌 15 分钟。
+Маринуйте курицу в лемонграссе, чесноке, рыбном соусе и сахаре 15 минут.
+
+Cook in the oil for 6–7 minutes per side, until it reaches 74°C.
+Bak 6–7 minuten per kant in de olie, tot 74°C.
+Yağda her yüzünü 6–7 dakika, 74°C olana dek pişirin.
+Im Öl je Seite 6–7 Minuten braten, bis 74°C.
+Cocina en el aceite 6–7 minutos por lado, hasta 74°C.
+用油每面煎 6–7 分钟，至 74°C。
+Жарьте в масле по 6–7 минут с каждой стороны, до 74°C.
+
+Serve with lime.
+Serveer met limoen.
+Misket limonuyla servis edin.
+Mit Limette servieren.
+Sirve con lima.
+配青柠上桌。
+Подавайте с лаймом.
+
+Add everything else.
+Voeg al het andere toe.
+Kalan her şeyi ekleyin.
+Alles andere zugeben.
+Añade todo lo demás.
+加入其余所有材料。
+Добавьте всё остальное.
+
+Cover and simmer for 35–40 minutes until the squash is tender.
+Dek af en laat 35–40 minuten pruttelen tot de pompoen zacht is.
+Kapatıp kabak yumuşayana dek 35–40 dakika pişirin.
+Zugedeckt 35–40 Minuten köcheln, bis der Kürbis weich ist.
+Tapa y cuece 35–40 minutos hasta que la calabaza esté tierna.
+加盖小火煮 35–40 分钟至南瓜软。
+Накройте и тушите 35–40 минут, пока тыква не станет мягкой.
+
+Cover the couscous with the water and oil for 5 minutes, then fluff.
+Laat de couscous met water en olie 5 minuten afgedekt staan en maak los.
+Kuskusun üzerine su ve yağ döküp 5 dakika kapatın, sonra havalandırın.
+Couscous mit Wasser und Öl 5 Minuten zugedeckt quellen lassen und auflockern.
+Cubre el cuscús con el agua y el aceite 5 minutos y suéltalo.
+小米加水和油盖 5 分钟，再拨松。
+Залейте кускус водой с маслом, накройте на 5 минут и взрыхлите.
+
+Cool and mix with lemon, chopped vegetables, mint and feta.
+Laat afkoelen en meng met citroen, gesneden groenten, munt en feta.
+Soğutup limon, doğranmış sebze, nane ve beyaz peynirle karıştırın.
+Abkühlen lassen und mit Zitrone, Gemüse, Minze und Feta mischen.
+Deja enfriar y mezcla con limón, verduras picadas, menta y feta.
+放凉后拌入柠檬、蔬菜丁、薄荷和菲达奶酪。
+Остудите и смешайте с лимоном, нарезанными овощами, мятой и фетой.
+
+Boil the potatoes with the kale on top for 20 minutes.
+Kook de aardappels 20 minuten met de boerenkool erbovenop.
+Patatesleri üstüne kara lahana koyarak 20 dakika haşlayın.
+Kartoffeln mit dem Grünkohl obenauf 20 Minuten kochen.
+Cuece las patatas con la col encima 20 minutos.
+土豆上铺羽衣甘蓝煮 20 分钟。
+Варите картофель 20 минут, положив сверху кале.
+
+Heat the sausage in simmering water as the packet says, to 74°C.
+Verwarm de worst in zacht kokend water volgens het pak, tot 74°C.
+Sosisi paketteki gibi hafif kaynayan suda 74°C olana dek ısıtın.
+Wurst nach Packung in siedendem Wasser auf 74°C erhitzen.
+Calienta la salchicha en agua a fuego suave según el paquete, hasta 74°C.
+按包装说明在微沸水中把香肠加热至 74°C。
+Прогрейте колбасу в слабо кипящей воде по инструкции, до 74°C.
+
+Drain and mash with milk, butter and mustard.
+Giet af en stamp met melk, boter en mosterd.
+Süzüp süt, tereyağı ve hardalla ezin.
+Abgießen und mit Milch, Butter und Senf stampfen.
+Escurre y haz puré con leche, mantequilla y mostaza.
+沥干，加牛奶、黄油和芥末捣成泥。
+Слейте воду и разомните с молоком, маслом и горчицей.
+
+Serve with the sliced sausage.
+Serveer met de worst in plakken.
+Dilimlenmiş sosisle servis edin.
+Mit der Wurst in Scheiben servieren.
+Sirve con la salchicha en rodajas.
+配切片香肠上桌。
+Подавайте с нарезанной колбасой.
+
+Simmer peas and pork in the water for 45 minutes, skimming.
+Laat erwten en vlees 45 minuten in het water pruttelen en schuim af.
+Bezelye ve eti suda köpüğünü alarak 45 dakika pişirin.
+Erbsen und Fleisch 45 Minuten im Wasser köcheln, abschäumen.
+Cuece los guisantes y el cerdo en el agua 45 minutos, espumando.
+干豌豆和猪肉在水中煮 45 分钟，撇沫。
+Варите горох и свинину в воде 45 минут, снимая пену.
+
+Take out the pork (at least 63°C inside), slice it and return it with the vegetables.
+Haal het vlees eruit (van binnen minstens 63°C), snijd het en doe het terug met de groenten.
+Eti (içi en az 63°C) çıkarıp dilimleyin ve sebzelerle geri koyun.
+Fleisch herausnehmen (innen mind. 63°C), schneiden und mit dem Gemüse zurückgeben.
+Saca el cerdo (mínimo 63°C dentro), córtalo y devuélvelo con las verduras.
+取出猪肉（内部至少 63°C），切片后与蔬菜放回。
+Выньте свинину (внутри не менее 63°C), нарежьте и верните вместе с овощами.
+
+Simmer for 45 minutes until thick, adding the sausage for the last 15.
+Laat 45 minuten pruttelen tot dik; voeg de worst de laatste 15 toe.
+Koyulaşana dek 45 dakika pişirin, sosisi son 15 dakikada ekleyin.
+45 Minuten dick einköcheln, die Wurst in den letzten 15 zugeben.
+Cuece 45 minutos hasta que espese, añadiendo la salchicha los últimos 15.
+煮 45 分钟至浓稠，最后 15 分钟加香肠。
+Варите 45 минут до густоты, колбасу добавьте за 15 минут до конца.
+
+Serve piping hot.
+Serveer gloeiend heet.
+Çok sıcak servis edin.
+Kochend heiß servieren.
+Sirve muy caliente.
+趁热食用。
+Подавайте очень горячим.
+
+Flatten the pork to 5 mm and season.
+Sla het vlees plat tot 5 mm en kruid het.
+Eti 5 mm olana dek dövüp baharatlayın.
+Fleisch auf 5 mm klopfen und würzen.
+Aplana el cerdo a 5 mm y sazona.
+猪肉拍至 5 毫米厚，调味。
+Отбейте свинину до 5 мм и приправьте.
+
+Dip in flour, beaten egg, then crumbs.
+Haal door bloem, losgeklopt ei en paneermeel.
+Una, çırpılmış yumurtaya, sonra galeta ununa bulayın.
+In Mehl, verquirltem Ei und Bröseln wenden.
+Pasa por harina, huevo batido y pan rallado.
+依次裹面粉、蛋液、面包糠。
+Обваляйте в муке, взбитом яйце и сухарях.
+
+Fry in hot oil for 3–4 minutes per side, until the meat reaches 63°C.
+Bak 3–4 minuten per kant in hete olie, tot het vlees 63°C is.
+Kızgın yağda her yüzünü 3–4 dakika, et 63°C olana dek kızartın.
+In heißem Öl je Seite 3–4 Minuten braten, bis das Fleisch 63°C hat.
+Fríe en aceite caliente 3–4 minutos por lado, hasta 63°C.
+热油每面煎 3–4 分钟，至肉达 63°C。
+Жарьте в горячем масле по 3–4 минуты с каждой стороны, до 63°C.
+
+Rest 3 minutes and serve with lemon.
+Laat 3 minuten rusten en serveer met citroen.
+3 dakika dinlendirip limonla servis edin.
+3 Minuten ruhen lassen und mit Zitrone servieren.
+Reposa 3 minutos y sirve con limón.
+静置 3 分钟，配柠檬上桌。
+Дайте отдохнуть 3 минуты и подайте с лимоном.
+
+Boil the potatoes, peel and slice while warm.
+Kook de aardappels, pel en snijd ze warm.
+Patatesleri haşlayıp sıcakken soyup dilimleyin.
+Kartoffeln kochen, warm pellen und schneiden.
+Cuece las patatas, pélalas y córtalas en caliente.
+土豆煮熟，趁热去皮切片。
+Отварите картофель, очистите и нарежьте тёплым.
+
+Pour over the onion, stock, vinegar and mustard.
+Giet ui, bouillon, azijn en mosterd erover.
+Üzerine soğan, et suyu, sirke ve hardalı dökün.
+Zwiebel, Brühe, Essig und Senf darübergeben.
+Vierte encima la cebolla, el caldo, el vinagre y la mostaza.
+浇上洋葱、高汤、醋和芥末。
+Залейте луком, бульоном, уксусом и горчицей.
+
+Leave 15 minutes, then add oil and chives.
+Laat 15 minuten staan en voeg olie en bieslook toe.
+15 dakika bekletip yağ ve frenk soğanı ekleyin.
+15 Minuten ziehen lassen, dann Öl und Schnittlauch zugeben.
+Deja 15 minutos y añade aceite y cebollino.
+静置 15 分钟，加油和细香葱。
+Оставьте на 15 минут, затем добавьте масло и шнитт-лук.
+
+Soften onion, carrots and grated beetroot with the purée.
+Fruit ui, wortel en geraspte biet zacht met de puree.
+Soğan, havuç ve rendelenmiş pancarı salçayla yumuşatın.
+Zwiebel, Karotten und geraspelte Bete mit dem Mark andünsten.
+Pocha cebolla, zanahoria y remolacha rallada con el concentrado.
+洋葱、胡萝卜和甜菜丝加番茄膏炒软。
+Спассеруйте лук, морковь и тёртую свёклу с томатной пастой.
+
+Add stock and potatoes and simmer for 20 minutes.
+Voeg bouillon en aardappels toe en laat 20 minuten pruttelen.
+Et suyu ve patatesleri ekleyip 20 dakika pişirin.
+Brühe und Kartoffeln zugeben und 20 Minuten köcheln.
+Añade caldo y patatas y cuece 20 minutos.
+加高汤和土豆煮 20 分钟。
+Добавьте бульон и картофель и варите 20 минут.
+
+Add cabbage and vinegar and simmer 20 minutes more.
+Voeg kool en azijn toe en laat nog 20 minuten pruttelen.
+Lahana ve sirkeyi ekleyip 20 dakika daha pişirin.
+Kohl und Essig zugeben, weitere 20 Minuten köcheln.
+Añade col y vinagre y cuece 20 minutos más.
+加卷心菜和醋再煮 20 分钟。
+Добавьте капусту и уксус и варите ещё 20 минут.
+
+Serve with dill.
+Serveer met dille.
+Dereotuyla servis edin.
+Mit Dill servieren.
+Sirve con eneldo.
+撒莳萝上桌。
+Подавайте с укропом.
+
+Mix everything except the oil.
+Meng alles behalve de olie.
+Yağ hariç her şeyi karıştırın.
+Alles außer dem Öl mischen.
+Mezcla todo menos el aceite.
+除油外全部拌匀。
+Смешайте всё, кроме масла.
+
+Shape small thick patties and dust with a little of the flour.
+Vorm kleine dikke koekjes en bestuif met wat van de bloem.
+Küçük kalın köfteler yapıp biraz un serpin.
+Kleine dicke Küchlein formen und mit etwas Mehl bestäuben.
+Forma tortitas pequeñas y gruesas y espolvorea un poco de harina.
+做成小厚饼，撒少许面粉。
+Сформуйте небольшие толстые лепёшки и слегка обваляйте в муке.
+
+Fry on medium-low for 4–5 minutes per side, until cooked through (71°C).
+Bak 4–5 minuten per kant op matig laag vuur, tot gaar (71°C).
+Orta-kısık ateşte her yüzünü 4–5 dakika, pişene dek kızartın (71°C).
+Bei mittelkleiner Hitze je Seite 4–5 Minuten braten, bis durch (71°C).
+Fríe a fuego medio-bajo 4–5 minutos por lado, hasta que estén hechas (71°C).
+中小火每面煎 4–5 分钟至熟（71°C）。
+Жарьте на умеренно слабом огне по 4–5 минут с каждой стороны до готовности (71°C).
+
+Blend passata, pepper, chilli, garlic, ginger and 1 onion.
+Mix passata, paprika, chili, knoflook, gember en 1 ui.
+Domates püresi, biber, acı biber, sarımsak, zencefil ve 1 soğanı blenderdan geçirin.
+Passata, Paprika, Chili, Knoblauch, Ingwer und 1 Zwiebel mixen.
+Tritura tomate, pimiento, chile, ajo, jengibre y 1 cebolla.
+把番茄泥、甜椒、辣椒、蒜、姜和 1 个洋葱打碎。
+Измельчите пассату, перец, чили, чеснок, имбирь и 1 луковицу.
+
+Fry the other onion with purée and spices, then cook the blend down for 10 minutes.
+Fruit de andere ui met puree en kruiden en kook het mengsel 10 minuten in.
+Diğer soğanı salça ve baharatla kavurup karışımı 10 dakika pişirin.
+Die andere Zwiebel mit Mark und Gewürzen braten und die Mischung 10 Minuten einkochen.
+Sofríe la otra cebolla con concentrado y especias y reduce el triturado 10 minutos.
+另一个洋葱与番茄膏和香料炒香，加入打好的酱煮收 10 分钟。
+Обжарьте вторую луковицу с пастой и специями и уваривайте смесь 10 минут.
+
+Stir in rinsed rice and stock.
+Roer gespoelde rijst en bouillon erdoor.
+Yıkanmış pirinç ve et suyunu karıştırın.
+Gewaschenen Reis und Brühe einrühren.
+Añade arroz lavado y caldo.
+拌入淘好的米和高汤。
+Вмешайте промытый рис и бульон.
+
+Cover tightly and cook on low for 25–30 minutes.
+Dek goed af en gaar 25–30 minuten op laag vuur.
+Sıkıca kapatıp kısık ateşte 25–30 dakika pişirin.
+Fest zudecken und 25–30 Minuten sanft garen.
+Tapa bien y cuece a fuego bajo 25–30 minutos.
+盖严小火焖 25–30 分钟。
+Плотно накройте и готовьте на слабом огне 25–30 минут.
+
+Soften onion, garlic and ginger.
+Fruit ui, knoflook en gember zacht.
+Soğan, sarımsak ve zencefili yumuşatın.
+Zwiebel, Knoblauch und Ingwer andünsten.
+Pocha cebolla, ajo y jengibre.
+炒软洋葱、蒜和姜。
+Спассеруйте лук, чеснок и имбирь.
+
+Add cubed sweet potato, tomatoes, peanut butter and stock.
+Voeg zoete aardappel, tomaten, pindakaas en bouillon toe.
+Tatlı patates, domates, fıstık ezmesi ve et suyunu ekleyin.
+Süßkartoffelwürfel, Tomaten, Erdnussbutter und Brühe zugeben.
+Añade boniato en dados, tomate, crema de cacahuete y caldo.
+加红薯丁、番茄、花生酱和高汤。
+Добавьте кубики батата, помидоры, арахисовую пасту и бульон.
+
+Simmer for 25 minutes and stir in spinach.
+Laat 25 minuten pruttelen en roer de spinazie erdoor.
+25 dakika pişirip ıspanağı karıştırın.
+25 Minuten köcheln und den Spinat unterrühren.
+Cuece 25 minutos e incorpora las espinacas.
+煮 25 分钟后拌入菠菜。
+Тушите 25 минут и вмешайте шпинат.
+
+Blend everything except the chicken.
+Mix alles behalve de kip.
+Tavuk dışındaki her şeyi blenderdan geçirin.
+Alles außer dem Hähnchen mixen.
+Tritura todo menos el pollo.
+除鸡肉外全部打碎。
+Измельчите всё, кроме курицы.
+
+Marinate the drumsticks in the fridge for at least 30 minutes.
+Marineer de drumsticks minstens 30 minuten in de koelkast.
+Butları en az 30 dakika buzdolabında marine edin.
+Keulen mindestens 30 Minuten im Kühlschrank marinieren.
+Marina los muslitos en la nevera al menos 30 minutos.
+鸡腿在冰箱腌至少 30 分钟。
+Маринуйте голени в холодильнике минимум 30 минут.
+
+Roast at 200°C (180°C fan) for 40 minutes, turning once, until they reach 74°C.
+Rooster 40 minuten op 200°C (hetelucht 180°C), keer een keer, tot 74°C.
+200°C'de (fanlı 180°C) bir kez çevirerek 40 dakika, 74°C olana dek pişirin.
+Bei 200°C (Umluft 180°C) 40 Minuten rösten, einmal wenden, bis 74°C.
+Asa a 200°C (180°C con ventilador) 40 minutos, girando una vez, hasta 74°C.
+200°C（风扇 180°C）烤 40 分钟，翻面一次，至 74°C。
+Запекайте при 200°C (с конвекцией 180°C) 40 минут, перевернув раз, до 74°C.
+
+Fry garlic and chilli gently in oil and butter.
+Bak knoflook en chili zachtjes in olie en boter.
+Sarımsak ve biberi yağ ve tereyağında hafifçe kavurun.
+Knoblauch und Chili sanft in Öl und Butter anbraten.
+Sofríe ajo y guindilla suavemente en aceite y mantequilla.
+用油和黄油小火炒蒜和辣椒。
+Слегка обжарьте чеснок и чили в смеси масел.
+
+Finish with lemon and parsley.
+Maak af met citroen en peterselie.
+Limon ve maydanozla bitirin.
+Mit Zitrone und Petersilie abschmecken.
+Termina con limón y perejil.
+最后加柠檬和欧芹。
+Добавьте лимон и петрушку.
+
+Slice the onion thinly.
+Snijd de ui in dunne ringen.
+Soğanı ince dilimleyin.
+Zwiebel in dünne Scheiben schneiden.
+Corta la cebolla en láminas finas.
+洋葱切薄片。
+Тонко нарежьте лук.
+
+Toss everything together and season.
+Schep alles om en breng op smaak.
+Hepsini karıştırıp tatlandırın.
+Alles vermengen und abschmecken.
+Mezcla todo y sazona.
+全部拌匀调味。
+Всё перемешайте и приправьте.
+
+Fry the garlic, add tomatoes and simmer 10 minutes.
+Bak de knoflook, voeg tomaten toe en laat 10 minuten pruttelen.
+Sarımsağı kavurup domatesi ekleyin, 10 dakika pişirin.
+Knoblauch anbraten, Tomaten zugeben, 10 Minuten köcheln.
+Sofríe el ajo, añade tomate y cuece 10 minutos.
+爆香蒜，加番茄煮 10 分钟。
+Обжарьте чеснок, добавьте помидоры и тушите 10 минут.
+
+Break in the sardines and heat through.
+Breek de sardines erin en warm door.
+Sardalyaları parçalayıp ekleyin ve ısıtın.
+Sardinen hineinzupfen und erwärmen.
+Desmenuza las sardinas dentro y calienta.
+掰入沙丁鱼并加热。
+Добавьте сардины кусочками и прогрейте.
+
+Toss with the cooked pasta and parsley.
+Schep om met de gekookte pasta en peterselie.
+Haşlanmış makarna ve maydanozla karıştırın.
+Mit den gekochten Nudeln und Petersilie mischen.
+Mezcla con la pasta cocida y el perejil.
+与煮好的意面和欧芹拌匀。
+Перемешайте с отваренной пастой и петрушкой.
+
+Soften the finely chopped vegetables.
+Fruit de fijngehakte groenten zacht.
+İnce doğranmış sebzeleri yumuşatın.
+Das fein gehackte Gemüse andünsten.
+Pocha las verduras muy picadas.
+蔬菜切末炒软。
+Спассеруйте мелко нарезанные овощи.
+
+Add lentils, tomatoes, purée and water.
+Voeg linzen, tomaten, puree en water toe.
+Mercimek, domates, salça ve suyu ekleyin.
+Linsen, Tomaten, Mark und Wasser zugeben.
+Añade lentejas, tomate, concentrado y agua.
+加扁豆、番茄、番茄膏和水。
+Добавьте чечевицу, помидоры, пасту и воду.
+
+Simmer for 30–35 minutes until the lentils are soft.
+Laat 30–35 minuten pruttelen tot de linzen zacht zijn.
+Mercimek yumuşayana dek 30–35 dakika pişirin.
+30–35 Minuten köcheln, bis die Linsen weich sind.
+Cuece 30–35 minutos hasta que las lentejas estén tiernas.
+煮 30–35 分钟至扁豆软。
+Тушите 30–35 минут, пока чечевица не станет мягкой.
+
+Serve over cooked spaghetti.
+Serveer over gekookte spaghetti.
+Haşlanmış spagettinin üzerinde servis edin.
+Auf gekochten Spaghetti servieren.
+Sirve sobre espaguetis cocidos.
+浇在煮好的意面上。
+Подавайте на отваренных спагетти.
+
+Roast the sweet potato with oil and paprika at 200°C (180°C fan) for 30 minutes.
+Rooster de zoete aardappel met olie en paprikapoeder 30 minuten op 200°C (hetelucht 180°C).
+Tatlı patatesi yağ ve toz biberle 200°C'de (fanlı 180°C) 30 dakika pişirin.
+Süßkartoffel mit Öl und Paprikapulver 30 Minuten bei 200°C (Umluft 180°C) rösten.
+Asa el boniato con aceite y pimentón a 200°C (180°C con ventilador) 30 minutos.
+红薯拌油和红椒粉，200°C（风扇 180°C）烤 30 分钟。
+Запекайте батат с маслом и паприкой при 200°C (с конвекцией 180°C) 30 минут.
+
+Cook the rice and warm the beans and corn.
+Kook de rijst en warm de bonen en maïs.
+Pirinci pişirip fasulye ve mısırı ısıtın.
+Reis kochen, Bohnen und Mais erwärmen.
+Cuece el arroz y calienta frijoles y maíz.
+煮米饭，加热豆子和玉米。
+Сварите рис и подогрейте фасоль с кукурузой.
+
+Divide into bowls with avocado and lime.
+Verdeel over kommen met avocado en limoen.
+Avokado ve misket limonuyla kaselere paylaştırın.
+Mit Avocado und Limette auf Schüsseln verteilen.
+Reparte en boles con aguacate y lima.
+分装入碗，配牛油果和青柠。
+Разложите по мискам с авокадо и лаймом.
+
+Mash the chickpeas roughly.
+Prak de kikkererwten grof.
+Nohutları kabaca ezin.
+Kichererbsen grob zerdrücken.
+Machaca los garbanzos toscamente.
+鹰嘴豆粗略压碎。
+Грубо разомните нут.
+
+Mix with mayonnaise, mustard, chopped celery and lemon.
+Meng met mayonaise, mosterd, gehakte bleekselderij en citroen.
+Mayonez, hardal, doğranmış kereviz sapı ve limonla karıştırın.
+Mit Mayonnaise, Senf, gehacktem Sellerie und Zitrone mischen.
+Mezcla con mayonesa, mostaza, apio picado y limón.
+拌入蛋黄酱、芥末、芹菜丁和柠檬。
+Смешайте с майонезом, горчицей, рубленым сельдереем и лимоном.
+
+Fill the sandwiches with lettuce.
+Beleg de sandwiches met sla.
+Sandviçleri marulla doldurun.
+Sandwiches mit Salat belegen.
+Rellena los sándwiches con lechuga.
+三明治夹上生菜。
+Наполните сэндвичи с салатом.
+
+Roast vegetables and chickpeas with oil and cumin at 200°C (180°C fan) for 20 minutes.
+Rooster groenten en kikkererwten met olie en komijn 20 minuten op 200°C (hetelucht 180°C).
+Sebze ve nohudu yağ ve kimyonla 200°C'de (fanlı 180°C) 20 dakika pişirin.
+Gemüse und Kichererbsen mit Öl und Kreuzkümmel 20 Minuten bei 200°C (Umluft 180°C) rösten.
+Asa verduras y garbanzos con aceite y comino a 200°C (180°C con ventilador) 20 minutos.
+蔬菜和鹰嘴豆拌油和孜然，200°C（风扇 180°C）烤 20 分钟。
+Запекайте овощи и нут с маслом и зирой при 200°C (с конвекцией 180°C) 20 минут.
+
+Add halloumi slices and roast 12 minutes more.
+Voeg plakken halloumi toe en rooster nog 12 minuten.
+Hellim dilimlerini ekleyip 12 dakika daha pişirin.
+Halloumischeiben zugeben und weitere 12 Minuten rösten.
+Añade lonchas de halloumi y asa 12 minutos más.
+放上哈罗米奶酪片再烤 12 分钟。
+Добавьте ломтики халуми и запекайте ещё 12 минут.
+
+Mix everything well and chill for 30 minutes.
+Meng alles goed en zet 30 minuten koud.
+Hepsini iyice karıştırıp 30 dakika soğutun.
+Alles gut mischen und 30 Minuten kühlen.
+Mezcla bien y enfría 30 minutos.
+充分拌匀，冷藏 30 分钟。
+Хорошо перемешайте и охладите 30 минут.
+
+Roll into 12 balls and keep in the fridge. Don't give honey to babies under 1.
+Rol 12 balletjes en bewaar in de koelkast. Geef geen honing aan baby's onder 1 jaar.
+12 top yuvarlayıp buzdolabında saklayın. 1 yaş altı bebeklere bal vermeyin.
+12 Bällchen rollen und im Kühlschrank aufbewahren. Keinen Honig an Babys unter 1 Jahr.
+Forma 12 bolas y guárdalas en la nevera. No des miel a menores de 1 año.
+搓成 12 个球，冷藏保存。1 岁以下婴儿不要吃蜂蜜。
+Скатайте 12 шариков и храните в холодильнике. Не давайте мёд детям до 1 года.
+
+Layer yogurt, berries and honey in 4 glasses.
+Verdeel yoghurt, bessen en honing in laagjes over 4 glazen.
+Yoğurt, meyve ve balı 4 bardağa kat kat koyun.
+Joghurt, Beeren und Honig in 4 Gläser schichten.
+Alterna yogur, frutos rojos y miel en 4 vasos.
+酸奶、莓果和蜂蜜分层装入 4 个杯子。
+Выложите йогурт, ягоды и мёд слоями в 4 стакана.
+
+Top with granola and almonds just before eating.
+Bestrooi vlak voor het eten met granola en amandelen.
+Yemeden hemen önce granola ve badem serpin.
+Kurz vor dem Essen Granola und Mandeln darübergeben.
+Corona con granola y almendras justo antes de comer.
+吃前撒格兰诺拉和杏仁。
+Перед едой посыпьте гранолой и миндалём.
+
+Soak the rice for at least 30 minutes, then steam for 20–25 minutes.
+Week de rijst minstens 30 minuten en stoom 20–25 minuten.
+Pirinci en az 30 dakika ıslatıp 20–25 dakika buharda pişirin.
+Reis mindestens 30 Minuten einweichen, dann 20–25 Minuten dämpfen.
+Remoja el arroz al menos 30 minutos y cuécelo al vapor 20–25 minutos.
+糯米泡至少 30 分钟，蒸 20–25 分钟。
+Замочите рис минимум на 30 минут, затем готовьте на пару 20–25 минут.
+
+Warm coconut milk with sugar and salt.
+Verwarm kokosmelk met suiker en zout.
+Hindistan cevizi sütünü şeker ve tuzla ısıtın.
+Kokosmilch mit Zucker und Salz erwärmen.
+Calienta la leche de coco con azúcar y sal.
+椰奶加糖和盐加热。
+Подогрейте кокосовое молоко с сахаром и солью.
+
+Stir most of it into the rice and rest 10 minutes.
+Roer het meeste door de rijst en laat 10 minuten rusten.
+Çoğunu pirince karıştırıp 10 dakika dinlendirin.
+Das meiste in den Reis rühren und 10 Minuten ruhen lassen.
+Mezcla la mayor parte con el arroz y deja reposar 10 minutos.
+大部分拌入糯米，静置 10 分钟。
+Вмешайте большую часть в рис и оставьте на 10 минут.
+
+Serve with mango, the rest of the milk and seeds. Glutinous rice contains no gluten.
+Serveer met mango, de rest van de melk en sesamzaad. Kleefrijst bevat geen gluten.
+Mango, kalan süt ve susamla servis edin. Yapışkan pirinç gluten içermez.
+Mit Mango, restlicher Milch und Sesam servieren. Klebreis enthält kein Gluten.
+Sirve con mango, el resto de la leche y semillas. El arroz glutinoso no contiene gluten.
+配芒果、剩下的椰奶和芝麻上桌。糯米不含麸质。
+Подавайте с манго, остатком молока и семенами. Клейкий рис не содержит глютена.
+
+unit tsp
+tl
+çk
+TL
+cdta
+茶匙
+ч. л.
+
+unit tbsp
+el
+yk
+EL
+cda
+汤匙
+ст. л.
+
+unit cup
+kop
+su bardağı
+Tasse
+taza
+杯
+стакан
+
+unit cups
+koppen
+su bardağı
+Tassen
+tazas
+杯
+стакана
+
+unit can
+blik
+kutu
+Dose
+lata
+罐
+банка
+
+unit cans
+blikken
+kutu
+Dosen
+latas
+罐
+банки
+
+unit clove
+teen
+diş
+Zehe
+diente
+瓣
+зубчик
+
+unit cloves
+tenen
+diş
+Zehen
+dientes
+瓣
+зубчика
+
+unit handful
+handvol
+avuç
+Handvoll
+puñado
+把
+горсть
+
+unit handfuls
+handvollen
+avuç
+Handvoll
+puñados
+把
+горсти
+
+unit pinch
+snufje
+tutam
+Prise
+pizca
+撮
+щепотка
+
+unit pinches
+snufjes
+tutam
+Prisen
+pizcas
+撮
+щепотки
+
+unit slice
+plak
+dilim
+Scheibe
+rebanada
+片
+ломтик
+
+unit slices
+plakken
+dilim
+Scheiben
+rebanadas
+片
+ломтика
+
+unit bunch
+bos
+demet
+Bund
+manojo
+把
+пучок
+
+unit bunches
+bossen
+demet
+Bund
+manojos
+把
+пучка
+
+# TropChef: scaler placeholder
+
+One ingredient per line, for example:
+Eén ingrediënt per regel, bijvoorbeeld:
+Her satıra bir malzeme, örneğin:
+Eine Zutat pro Zeile, zum Beispiel:
+Un ingrediente por línea, por ejemplo:
+每行一种食材，例如：
+По одному продукту в строке, например:
+

@@ -49,6 +49,10 @@
   const DENSITY_KEYS = Object.keys(DENSITY).sort((a, b) => b.length - a.length);
   const guessDensity = (text) => { const t = text.toLowerCase(); const k = DENSITY_KEYS.find((d) => t.includes(d)) || (t.includes("icing sugar") ? "powdered sugar" : null); return k ? DENSITY[k] : null; };
 
+  /* ---- the site language (recipes and measures are kept in English underneath) ---- */
+  const T = (s) => (window.TropI18n ? window.TropI18n.t(s) : s);
+  const unitName = (w) => { const k = "unit " + w, r = T(k); return r === k ? w : r; };
+
   /* ---- numbers ---- */
   const VULGAR = { "½": 0.5, "¼": 0.25, "¾": 0.75, "⅓": 1 / 3, "⅔": 2 / 3, "⅛": 0.125, "⅜": 0.375, "⅝": 0.625, "⅞": 0.875, "⅕": 0.2 };
   const NUM = "(?:\\d+\\s+\\d+\\/\\d+|\\d+\\/\\d+|\\d+(?:[.,]\\d+)?\\s*[½¼¾⅓⅔⅛⅜⅝⅞⅕]?|[½¼¾⅓⅔⅛⅜⅝⅞⅕])";
@@ -114,6 +118,14 @@
   const PLURAL = { cup: "cups", pinch: "pinches", clove: "cloves", can: "cans", slice: "slices", handful: "handfuls", bunch: "bunches" };
   const unitWord = (u, n) => (n > 1.05 && PLURAL[u]) || u;
 
+  // an ingredient line as it is shown: same amount, translated measure and food
+  function showLine(line) {
+    const p = parseLine(line);
+    if (p.plain != null || !p.rest || !line.endsWith(p.rest)) return T(line);
+    const head = line.slice(0, -p.rest.length).replace(/[a-z]+(?= )/gi, (w) => unitName(w.toLowerCase()) === w.toLowerCase() ? w : unitName(w.toLowerCase()));
+    return head + T(p.rest);
+  }
+
   /* ---- scale ---- */
   let scaled = [];
   function renderScale() {
@@ -124,7 +136,7 @@
     const lines = $("rText").value.split("\n").map((l) => l.trim()).filter(Boolean);
     scaled = lines.map((line) => {
       const p = parseLine(line);
-      if (p.plain != null) return { text: p.plain, q: "", plain: true };
+      if (p.plain != null) return { text: T(p.plain), q: "", plain: true };
       let q = p.q * k, q2 = p.q2 != null ? p.q2 * k : null, unit = p.unit;
       if ($("metric").checked && unit) {
         const [mq, mu] = toMetric(q, unit, p.rest);
@@ -133,8 +145,8 @@
       }
       const isCount = !unit;
       const qs = isCount && q < 20 ? nice(Math.round(q * 2) / 2 || q) : nice(q, unit);
-      const qty = `${qs}${q2 != null ? "–" + nice(q2, unit) : ""}${unit ? " " + unitWord(unit, q2 != null ? q2 : q) : ""}`;
-      return { q: qty, text: p.rest, plain: false };
+      const qty = `${qs}${q2 != null ? "–" + nice(q2, unit) : ""}${unit ? " " + unitName(unitWord(unit, q2 != null ? q2 : q)) : ""}`;
+      return { q: qty, text: T(p.rest), plain: false };
     });
     $("out").innerHTML = scaled.map((s) => s.plain ? `<li class="plain" translate="no">${esc(s.text)}</li>` : `<li><span class="q">${esc(s.q)}</span><span translate="no">${esc(s.text)}</span></li>`).join("");
     $("outEmpty").hidden = scaled.length > 0;
@@ -209,19 +221,19 @@
   });
   const PAGE = 24;
   let libShown = PAGE, libLoaded = "";
-  $("libCuisine").innerHTML = `<option value="">Any cuisine</option>` + [...new Set(LIB.map((r) => r.cuisine))].sort().map((c) => `<option>${esc(c)}</option>`).join("");
+  $("libCuisine").innerHTML = `<option value="">Any cuisine</option>` + [...new Set(LIB.map((r) => r.cuisine))].sort().map((c) => `<option value="${esc(c)}">${esc(c)}</option>`).join("");
   function libMatches() {
     const q = $("libQ").value.trim().toLowerCase(), c = $("libCuisine").value, d = $("libDiet").value, t = +$("libTime").value, cost = +$("libCost").value;
-    return LIB.map((r, i) => [r, i]).filter(([r]) => (!c || r.cuisine === c) && (!d || r.diet === d || (d === "veg" && r.diet === "vegan")) && (!t || r.mins <= t) && (!cost || r.cost <= cost) && (!q || `${r.name} ${r.cuisine} ${r.ing.join(" ")}`.toLowerCase().includes(q)));
+    return LIB.map((r, i) => [r, i]).filter(([r]) => (!c || r.cuisine === c) && (!d || r.diet === d || (d === "veg" && r.diet === "vegan")) && (!t || r.mins <= t) && (!cost || r.cost <= cost) && (!q || `${r.name} ${r.cuisine} ${r.ing.join(" ")} ${T(r.name)} ${T(r.cuisine)} ${r.ing.map(showLine).join(" ")}`.toLowerCase().includes(q)));
   }
   function renderLib() {
     const list = libMatches();
     $("libCount").textContent = `${list.length} recipes`;
     $("lib").innerHTML = list.slice(0, libShown).map(([r, i]) => `<details class="tv-card" data-i="${i}">
-      <summary><b translate="no">${esc(r.name)}</b><span class="tv-small"><span translate="no">${esc(r.cuisine)}</span> · <span>${DIET[r.diet]}</span> · <span>${r.mins} min</span> · <span translate="no">${"€".repeat(r.cost)}</span> · <span>Serves ${r.servings}</span></span></summary>
-      <p class="tv-small" style="margin:10px 0 0">${r.allergens.length ? `<span>Contains:</span> <span translate="no">${r.allergens.join(", ")}</span>` : "No common allergens in the ingredients as listed."}</p>
-      <ul translate="no">${r.ing.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
-      <ol translate="no">${r.steps.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>
+      <summary><b translate="no">${esc(T(r.name))}</b><span class="tv-small"><span translate="no">${esc(T(r.cuisine))}</span> · <span>${DIET[r.diet]}</span> · <span>${r.mins} min</span> · <span translate="no">${"€".repeat(r.cost)}</span> · <span>Serves ${r.servings}</span></span></summary>
+      <p class="tv-small" style="margin:10px 0 0">${r.allergens.length ? `<span>Contains:</span> <span translate="no">${r.allergens.map(T).join(", ")}</span>` : "No common allergens in the ingredients as listed."}</p>
+      <ul translate="no">${r.ing.map((x) => `<li>${esc(showLine(x))}</li>`).join("")}</ul>
+      <ol translate="no">${r.steps.map((x) => `<li>${esc(T(x))}</li>`).join("")}</ol>
       <div class="tv-row"><button class="tv-btn tv-btn--sm tv-btn--primary" type="button" data-act="scale">Scale this recipe</button><button class="tv-btn tv-btn--sm" type="button" data-act="shop">Add to shopping list</button></div></details>`).join("") || `<p class="tv-small">No recipes match. Try fewer filters.</p>`;
     $("libMore").hidden = list.length <= libShown;
   }
@@ -231,22 +243,22 @@
     const b = e.target.closest("[data-act]"); if (!b) return;
     const r = LIB[b.closest("[data-i]").dataset.i];
     if (b.dataset.act === "shop") {
-      r.ing.forEach((t) => state.shop.push({ id: uid(), text: t, done: false }));
+      r.ing.forEach((t) => state.shop.push({ id: uid(), text: showLine(t), done: false }));
       save(); renderShop();
       return TV.toast(`${r.ing.length} items added to your shopping list`);
     }
     const typed = $("rText").value.trim();
     if (typed && typed !== libLoaded && !state.recipes.some((x) => x.text.trim() === typed) && !confirm("Replace the ingredients you have in the scaler? They are not saved.")) return;
     libLoaded = r.ing.join("\n");
-    $("rName").value = r.name; $("rText").value = libLoaded; $("from").value = r.servings; $("to").value = r.servings;
+    $("rName").value = T(r.name); $("rText").value = libLoaded; $("from").value = r.servings; $("to").value = r.servings;
     renderScale(); showTab("scale"); window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
   /* ---- convert ---- */
   const CONV = ["tsp", "tbsp", "cup", "fl oz", "ml", "l", "g", "kg", "oz", "lb"];
-  $("cFrom").innerHTML = CONV.map((u) => `<option ${u === "cup" ? "selected" : ""}>${u}</option>`).join("");
-  $("cTo").innerHTML = CONV.map((u) => `<option ${u === "g" ? "selected" : ""}>${u}</option>`).join("");
-  $("cIng").innerHTML = Object.keys(DENSITY).map((k) => `<option ${k === "flour" ? "selected" : ""}>${k}</option>`).join("");
+  $("cFrom").innerHTML = CONV.map((u) => `<option value="${u}" ${u === "cup" ? "selected" : ""}>${u}</option>`).join("");
+  $("cTo").innerHTML = CONV.map((u) => `<option value="${u}" ${u === "g" ? "selected" : ""}>${u}</option>`).join("");
+  $("cIng").innerHTML = Object.keys(DENSITY).map((k) => `<option value="${k}" ${k === "flour" ? "selected" : ""}>${k}</option>`).join("");
   function renderConvert() {
     const a = parseFloat($("cAmt").value);
     const f = UNITS[$("cFrom").value], t = UNITS[$("cTo").value];
@@ -319,6 +331,8 @@
   }
   $("tabs").addEventListener("click", (e) => { const b = e.target.closest("[data-tab]"); if (b) showTab(b.dataset.tab); });
 
+  // the example amounts stay in English, which is what the scaler reads
+  $("rText").placeholder = T("One ingredient per line, for example:") + "\n2 cups flour\n1 1/2 tsp baking powder\n3 eggs\n200 g butter\n½ cup sugar";
   $("rText").value = state.text; $("rName").value = state.name;
   $("from").value = state.from; $("to").value = state.to; $("metric").checked = state.metric;
   renderScale(); renderRecipes(); renderConvert(); renderShop(); renderLib();
