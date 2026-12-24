@@ -1,0 +1,1657 @@
+# TropCards: help text, messages and deck names (loaded only on TropCards)
+
+Add {x}
+{x} toevoegen
+{x} ekle
+{x} hinzufügen
+Añadir {x}
+添加 {x}
+Добавить: {x}
+
+Preview {x}
+{x} bekijken
+{x} önizle
+Vorschau: {x}
+Vista previa: {x}
+预览 {x}
+Просмотр: {x}
+
+Capitals: {x}
+Hoofdsteden: {x}
+Başkentler: {x}
+Hauptstädte: {x}
+Capitales: {x}
+首都：{x}
+Столицы: {x}
+
+Flags: {x}
+Vlaggen: {x}
+Bayraklar: {x}
+Flaggen: {x}
+Banderas: {x}
+国旗：{x}
+Флаги: {x}
+
+Mandarin: {x}
+Mandarijn: {x}
+Mandarin: {x}
+Mandarin: {x}
+Mandarín: {x}
+普通话：{x}
+Китайский: {x}
+
+Japanese: {x}
+Japans: {x}
+Japonca: {x}
+Japanisch: {x}
+Japonés: {x}
+日语：{x}
+Японский: {x}
+
+Korean: {x}
+Koreaans: {x}
+Korece: {x}
+Koreanisch: {x}
+Coreano: {x}
+韩语：{x}
+Корейский: {x}
+
+Spanish: {x}
+Spaans: {x}
+İspanyolca: {x}
+Spanisch: {x}
+Español: {x}
+西班牙语：{x}
+Испанский: {x}
+
+French: {x}
+Frans: {x}
+Fransızca: {x}
+Französisch: {x}
+Francés: {x}
+法语：{x}
+Французский: {x}
+
+German: {x}
+Duits: {x}
+Almanca: {x}
+Deutsch: {x}
+Alemán: {x}
+德语：{x}
+Немецкий: {x}
+
+Italian: {x}
+Italiaans: {x}
+İtalyanca: {x}
+Italienisch: {x}
+Italiano: {x}
+意大利语：{x}
+Итальянский: {x}
+
+Portuguese: {x}
+Portugees: {x}
+Portekizce: {x}
+Portugiesisch: {x}
+Portugués: {x}
+葡萄牙语：{x}
+Португальский: {x}
+
+Dutch: {x}
+Nederlands: {x}
+Felemenkçe: {x}
+Niederländisch: {x}
+Neerlandés: {x}
+荷兰语：{x}
+Нидерландский: {x}
+
+Turkish: {x}
+Turks: {x}
+Türkçe: {x}
+Türkisch: {x}
+Turco: {x}
+土耳其语：{x}
+Турецкий: {x}
+
+Russian: {x}
+Russisch: {x}
+Rusça: {x}
+Russisch: {x}
+Ruso: {x}
+俄语：{x}
+Русский: {x}
+
+{x} travel phrases
+{x}: reiszinnen
+{x} seyahat ifadeleri
+{x}: Reisesätze
+{x}: frases de viaje
+{x}旅行用语
+{x}: фразы для поездок
+
+Mandarin
+Mandarijn
+Mandarin
+Mandarin
+Mandarín
+普通话
+Китайский (путунхуа)
+
+Portuguese
+Portugees
+Portekizce
+Portugiesisch
+Portugués
+葡萄牙语
+Португальский
+
+Brazilian Portuguese
+Braziliaans-Portugees
+Brezilya Portekizcesi
+Brasilianisches Portugiesisch
+Portugués de Brasil
+巴西葡萄牙语
+Бразильский португальский
+
+Mandarin (Taiwan)
+Mandarijn (Taiwan)
+Mandarin (Tayvan)
+Mandarin (Taiwan)
+Mandarín (Taiwán)
+台湾国语
+Китайский (Тайвань)
+
+Cantonese
+Kantonees
+Kantonca
+Kantonesisch
+Cantonés
+粤语
+Кантонский
+
+Swedish
+Zweeds
+İsveççe
+Schwedisch
+Sueco
+瑞典语
+Шведский
+
+Norwegian
+Noors
+Norveççe
+Norwegisch
+Noruego
+挪威语
+Норвежский
+
+Danish
+Deens
+Danca
+Dänisch
+Danés
+丹麦语
+Датский
+
+Finnish
+Fins
+Fince
+Finnisch
+Finés
+芬兰语
+Финский
+
+Icelandic
+IJslands
+İzlandaca
+Isländisch
+Islandés
+冰岛语
+Исландский
+
+Polish
+Pools
+Lehçe
+Polnisch
+Polaco
+波兰语
+Польский
+
+Czech
+Tsjechisch
+Çekçe
+Tschechisch
+Checo
+捷克语
+Чешский
+
+Hungarian
+Hongaars
+Macarca
+Ungarisch
+Húngaro
+匈牙利语
+Венгерский
+
+Croatian
+Kroatisch
+Hırvatça
+Kroatisch
+Croata
+克罗地亚语
+Хорватский
+
+Bosnian
+Bosnisch
+Boşnakça
+Bosnisch
+Bosnio
+波斯尼亚语
+Боснийский
+
+Montenegrin
+Montenegrijns
+Karadağca
+Montenegrinisch
+Montenegrino
+黑山语
+Черногорский
+
+Serbian
+Servisch
+Sırpça
+Serbisch
+Serbio
+塞尔维亚语
+Сербский
+
+Romanian
+Roemeens
+Rumence
+Rumänisch
+Rumano
+罗马尼亚语
+Румынский
+
+Bulgarian
+Bulgaars
+Bulgarca
+Bulgarisch
+Búlgaro
+保加利亚语
+Болгарский
+
+Ukrainian
+Oekraïens
+Ukraynaca
+Ukrainisch
+Ucraniano
+乌克兰语
+Украинский
+
+Arabic
+Arabisch
+Arapça
+Arabisch
+Árabe
+阿拉伯语
+Арабский
+
+Swahili
+Swahili
+Svahili
+Swahili
+Suajili
+斯瓦希里语
+Суахили
+
+Indonesian
+Indonesisch
+Endonezce
+Indonesisch
+Indonesio
+印尼语
+Индонезийский
+
+Malay
+Maleis
+Malayca
+Malaiisch
+Malayo
+马来语
+Малайский
+
+Hindi
+Hindi
+Hintçe
+Hindi
+Hindi
+印地语
+Хинди
+
+Filipino
+Filipijns
+Filipince
+Filipino
+Filipino
+菲律宾语
+Филиппинский
+
+Sinhala
+Singalees
+Seylanca
+Singhalesisch
+Cingalés
+僧伽罗语
+Сингальский
+
+Nepali
+Nepalees
+Nepalce
+Nepali
+Nepalí
+尼泊尔语
+Непальский
+
+Mongolian
+Mongools
+Moğolca
+Mongolisch
+Mongol
+蒙古语
+Монгольский
+
+Kazakh
+Kazachs
+Kazakça
+Kasachisch
+Kazajo
+哈萨克语
+Казахский
+
+greetings & manners
+begroetingen en manieren
+selamlaşma ve görgü
+Grüße und Höflichkeit
+saludos y modales
+问候与礼貌
+приветствия и вежливость
+
+getting to know people
+mensen leren kennen
+insanlarla tanışma
+Leute kennenlernen
+conocer gente
+认识新朋友
+знакомство
+
+question words
+vraagwoorden
+soru sözcükleri
+Fragewörter
+palabras interrogativas
+疑问词
+вопросительные слова
+
+core verbs
+basiswerkwoorden
+temel fiiller
+Grundverben
+verbos básicos
+核心动词
+основные глаголы
+
+little words & describing
+kleine woorden en beschrijven
+küçük sözcükler ve niteleme
+kleine Wörter und Beschreiben
+palabras cortas y descripciones
+虚词与描述
+служебные и описательные слова
+
+time & numbers
+tijd en getallen
+zaman ve sayılar
+Zeit und Zahlen
+tiempo y números
+时间与数字
+время и числа
+
+eating, shopping & getting around
+eten, winkelen en onderweg
+yemek, alışveriş ve ulaşım
+Essen, Einkaufen und Unterwegs
+comer, comprar y moverse
+吃饭、购物与出行
+еда, покупки и дорога
+
+people & family
+mensen en familie
+insanlar ve aile
+Menschen und Familie
+personas y familia
+人与家庭
+люди и семья
+
+body & health
+lichaam en gezondheid
+beden ve sağlık
+Körper und Gesundheit
+cuerpo y salud
+身体与健康
+тело и здоровье
+
+food & drink
+eten en drinken
+yiyecek ve içecek
+Essen und Trinken
+comida y bebida
+食物与饮料
+еда и напитки
+
+home & things
+huis en spullen
+ev ve eşyalar
+Haus und Dinge
+casa y objetos
+家居与物品
+дом и вещи
+
+places & positions
+plaatsen en posities
+yerler ve konumlar
+Orte und Positionen
+lugares y posiciones
+地点与方位
+места и положения
+
+transport & travel
+vervoer en reizen
+ulaşım ve seyahat
+Verkehr und Reisen
+transporte y viajes
+交通与旅行
+транспорт и поездки
+
+weather, nature & colours
+weer, natuur en kleuren
+hava, doğa ve renkler
+Wetter, Natur und Farben
+tiempo, naturaleza y colores
+天气、自然与颜色
+погода, природа и цвета
+
+verbs 1
+werkwoorden 1
+fiiller 1
+Verben 1
+verbos 1
+动词 1
+глаголы 1
+
+verbs 2
+werkwoorden 2
+fiiller 2
+Verben 2
+verbos 2
+动词 2
+глаголы 2
+
+describing words
+beschrijvende woorden
+niteleme sözcükleri
+Eigenschaftswörter
+palabras descriptivas
+描述词
+слова-признаки
+
+adverbs & linking words
+bijwoorden en verbindingswoorden
+zarflar ve bağlaçlar
+Adverbien und Bindewörter
+adverbios y conectores
+副词与连接词
+наречия и союзы
+
+measure words
+telwoorden (maatwoorden)
+ölçü sözcükleri
+Zählwörter
+clasificadores
+量词
+счётные слова
+
+everyday phrases
+alledaagse zinnen
+günlük ifadeler
+Alltagssätze
+frases cotidianas
+日常用语
+повседневные фразы
+
+study, work & ideas
+studie, werk en ideeën
+okul, iş ve fikirler
+Lernen, Arbeit und Ideen
+estudios, trabajo e ideas
+学习、工作与想法
+учёба, работа и идеи
+
+countries & extras
+landen en extra's
+ülkeler ve ekler
+Länder und Extras
+países y extras
+国家及其他
+страны и прочее
+
+greetings
+begroetingen
+selamlaşma
+Begrüßungen
+saludos
+问候
+приветствия
+
+useful phrases
+handige zinnen
+yararlı ifadeler
+nützliche Sätze
+frases útiles
+实用短语
+полезные фразы
+
+people
+mensen
+insanlar
+Menschen
+personas
+人物
+люди
+
+questions, this & that
+vragen, dit en dat
+sorular, bu ve şu
+Fragen, dies und das
+preguntas, esto y aquello
+疑问与指代
+вопросы, это и то
+
+numbers & counting
+getallen en tellen
+sayılar ve sayma
+Zahlen und Zählen
+números y contar
+数字与计数
+числа и счёт
+
+places & directions
+plaatsen en richtingen
+yerler ve yönler
+Orte und Richtungen
+lugares y direcciones
+地点与方向
+места и направления
+
+things, study & work
+spullen, studie en werk
+eşyalar, okul ve iş
+Dinge, Lernen und Arbeit
+cosas, estudio y trabajo
+物品、学习与工作
+вещи, учёба и работа
+
+nature & body
+natuur en lichaam
+doğa ve beden
+Natur und Körper
+naturaleza y cuerpo
+自然与身体
+природа и тело
+
+describing words & colours
+beschrijvende woorden en kleuren
+niteleme sözcükleri ve renkler
+Eigenschaftswörter und Farben
+palabras descriptivas y colores
+描述词与颜色
+признаки и цвета
+
+particles & linking words
+partikels en verbindingswoorden
+edatlar ve bağlaçlar
+Partikeln und Bindewörter
+partículas y conectores
+助词与连接词
+частицы и союзы
+
+greetings & introductions
+begroeten en voorstellen
+selamlaşma ve tanışma
+Begrüßen und Vorstellen
+saludos y presentaciones
+问候与自我介绍
+приветствия и знакомство
+
+things
+spullen
+eşyalar
+Dinge
+cosas
+物品
+вещи
+
+places & travel
+plaatsen en reizen
+yerler ve seyahat
+Orte und Reisen
+lugares y viajes
+地点与旅行
+места и поездки
+
+time & days
+tijd en dagen
+zaman ve günler
+Zeit und Tage
+tiempo y días
+时间与星期
+время и дни
+
+everyday verbs
+alledaagse werkwoorden
+günlük fiiller
+Alltagsverben
+verbos cotidianos
+常用动词
+повседневные глаголы
+
+at home
+thuis
+evde
+zu Hause
+en casa
+在家
+дома
+
+clothes & shopping
+kleding en winkelen
+giysi ve alışveriş
+Kleidung und Einkaufen
+ropa y compras
+衣服与购物
+одежда и покупки
+
+weather, nature & animals
+weer, natuur en dieren
+hava, doğa ve hayvanlar
+Wetter, Natur und Tiere
+tiempo, naturaleza y animales
+天气、自然与动物
+погода, природа и животные
+
+colours
+kleuren
+renkler
+Farben
+colores
+颜色
+цвета
+
+more verbs
+meer werkwoorden
+daha fazla fiil
+mehr Verben
+más verbos
+更多动词
+ещё глаголы
+
+more describing words
+meer beschrijvende woorden
+daha fazla niteleme sözcüğü
+mehr Eigenschaftswörter
+más palabras descriptivas
+更多描述词
+ещё слова-признаки
+
+meeting someone
+iemand ontmoeten
+biriyle tanışma
+jemanden treffen
+conocer a alguien
+认识新朋友
+знакомство
+
+at the café
+in het café
+kafede
+im Café
+en la cafetería
+在咖啡店
+в кафе
+
+asking the way
+de weg vragen
+yol sorma
+nach dem Weg fragen
+preguntar el camino
+问路
+как пройти
+
+buying clothes
+kleren kopen
+giysi alma
+Kleidung kaufen
+comprar ropa
+买衣服
+покупка одежды
+
+at the doctor
+bij de dokter
+doktorda
+beim Arzt
+en el médico
+看医生
+у врача
+
+booking a table by phone
+telefonisch reserveren
+telefonla masa ayırtma
+telefonisch reservieren
+reservar mesa por teléfono
+电话订位
+бронь столика по телефону
+
+at the hotel
+in het hotel
+otelde
+im Hotel
+en el hotel
+在酒店
+в отеле
+
+making plans
+afspraken maken
+plan yapma
+Pläne machen
+hacer planes
+约时间
+планируем встречу
+
+Europe
+Europa
+Avrupa
+Europa
+Europa
+欧洲
+Европа
+
+Asia
+Azië
+Asya
+Asien
+Asia
+亚洲
+Азия
+
+Africa
+Afrika
+Afrika
+Afrika
+África
+非洲
+Африка
+
+North America
+Noord-Amerika
+Kuzey Amerika
+Nordamerika
+Norteamérica
+北美洲
+Северная Америка
+
+South America
+Zuid-Amerika
+Güney Amerika
+Südamerika
+Sudamérica
+南美洲
+Южная Америка
+
+Oceania
+Oceanië
+Okyanusya
+Ozeanien
+Oceanía
+大洋洲
+Океания
+
+The planets
+De planeten
+Gezegenler
+Die Planeten
+Los planetas
+行星
+Планеты
+
+Chemical elements 21–36
+Chemische elementen 21–36
+Kimyasal elementler 21–36
+Chemische Elemente 21–36
+Elementos químicos 21–36
+化学元素 21–36
+Химические элементы 21–36
+
+Chemical elements 1–20
+Chemische elementen 1–20
+Kimyasal elementler 1–20
+Chemische Elemente 1–20
+Elementos químicos 1–20
+化学元素 1–20
+Химические элементы 1–20
+
+World capitals
+Hoofdsteden van de wereld
+Dünya başkentleri
+Hauptstädte der Welt
+Capitales del mundo
+世界首都
+Столицы мира
+
+NATO phonetic alphabet
+NAVO-spelalfabet
+NATO fonetik alfabesi
+NATO-Alphabet
+Alfabeto fonético OTAN
+北约音标字母
+Фонетический алфавит НАТО
+
+Capitals & flags
+Hoofdsteden en vlaggen
+Başkentler ve bayraklar
+Hauptstädte und Flaggen
+Capitales y banderas
+首都与国旗
+Столицы и флаги
+
+Science & more
+Wetenschap en meer
+Bilim ve dahası
+Wissenschaft und mehr
+Ciencia y más
+科学及其他
+Наука и другое
+
+Travel phrases
+Reiszinnen
+Seyahat ifadeleri
+Reisesätze
+Frases de viaje
+旅行用语
+Фразы для поездок
+
+Russian Cyrillic
+Russisch cyrillisch
+Rus Kiril alfabesi
+Russisches Kyrillisch
+Cirílico ruso
+俄语西里尔字母
+Русская кириллица
+
+Korean Hangul basics
+Basis Koreaans Hangul
+Temel Korece Hangul
+Koreanisches Hangul: Grundlagen
+Hangul básico
+韩文字母基础
+Основы хангыля
+
+Country, then its capital
+Land, dan de hoofdstad
+Ülke, sonra başkenti
+Land, dann Hauptstadt
+País y su capital
+国家及其首都
+Страна и столица
+
+Flag emoji (Windows shows letters instead)
+Vlag-emoji (Windows toont letters)
+Bayrak emojisi (Windows harf gösterir)
+Flaggen-Emoji (Windows zeigt Buchstaben)
+Emoji de bandera (Windows muestra letras)
+国旗表情（Windows 显示字母）
+Эмодзи флагов (в Windows – буквы)
+
+In order from the Sun
+Op volgorde vanaf de zon
+Güneş'ten uzaklık sırasıyla
+Der Reihe nach ab der Sonne
+En orden desde el Sol
+按距太阳远近
+По порядку от Солнца
+
+Symbol, then name
+Symbool, dan naam
+Sembol, sonra ad
+Symbol, dann Name
+Símbolo y nombre
+符号和名称
+Символ и название
+
+Numeral, then number
+Cijfer, dan getal
+Rakam, sonra sayı
+Zahlzeichen, dann Zahl
+Numeral y número
+数字符号和数值
+Запись и число
+
+For your next trip
+Voor je volgende reis
+Bir sonraki gezin için
+Für die nächste Reise
+Para tu próximo viaje
+为下次旅行准备
+Для следующей поездки
+
+Essentials
+Basis
+Temel
+Grundlagen
+Básico
+基础
+Основы
+
+500 words
+500 woorden
+500 sözcük
+500 Wörter
+500 palabras
+500 词
+500 слов
+
+Starter words
+Beginwoorden
+Başlangıç sözcükleri
+Einstiegswörter
+Primeras palabras
+入门词汇
+Первые слова
+
+Conversation
+Gesprek
+Konuşma
+Gespräch
+Conversación
+对话
+Разговор
+
+{n} decks
+{n} set|{n} sets
+{n} deste
+{n} Stapel
+{n} mazo|{n} mazos
+{n} 个卡组
+{n} колода|{n} колоды|{n} колод
+
+Mandarin Chinese
+Mandarijn
+Mandarin Çincesi
+Mandarin-Chinesisch
+Chino mandarín
+汉语普通话
+Китайский (мандарин)
+
+hello
+hallo
+merhaba
+hallo
+hola
+你好（问候语）
+привет
+
+One card per line, for example: 你好 | nǐ hǎo | hello 谢谢 | xièxie | thank you Also works: word - meaning, word = meaning, tabs from a spreadsheet, CSV, or Q: / A: blocks.
+Eén kaart per regel, bijvoorbeeld: 你好 | nǐ hǎo | hallo 谢谢 | xièxie | dank je Ook goed: woord - betekenis, woord = betekenis, tabs uit een spreadsheet, CSV of Q: / A:-blokken.
+Her satıra bir kart, örneğin: 你好 | nǐ hǎo | merhaba 谢谢 | xièxie | teşekkürler Bunlar da olur: sözcük - anlam, sözcük = anlam, tablodan sekmeler, CSV veya Q: / A: blokları.
+Eine Karte pro Zeile, zum Beispiel: 你好 | nǐ hǎo | hallo 谢谢 | xièxie | danke Geht auch: Wort - Bedeutung, Wort = Bedeutung, Tabs aus Tabellen, CSV oder Q: / A:-Blöcke.
+Una tarjeta por línea, por ejemplo: 你好 | nǐ hǎo | hola 谢谢 | xièxie | gracias También vale: palabra - significado, palabra = significado, tabulaciones de una hoja, CSV o bloques Q: / A:.
+每行一张卡片，例如：你好 | nǐ hǎo | 问候　谢谢 | xièxie | 道谢　也支持：词 - 意思、词 = 意思、表格制表符、CSV 或 Q: / A: 段落。
+Одна карточка на строку, например: 你好 | nǐ hǎo | привет 谢谢 | xièxie | спасибо Также подходят: слово - значение, слово = значение, табуляция из таблиц, CSV или блоки Q: / A:.
+
+| (pipe)
+| (verticale streep)
+| (dikey çizgi)
+| (senkrechter Strich)
+| (barra vertical)
+| （竖线）
+| (вертикальная черта)
+
+Tab (from a spreadsheet)
+Tab (uit een spreadsheet)
+Sekme (hesap tablosundan)
+Tab (aus einer Tabelle)
+Tabulador (de una hoja de cálculo)
+制表符（来自表格）
+Табуляция (из таблицы)
+
+- (dash)
+- (streepje)
+- (tire)
+- (Bindestrich)
+- (guion)
+-（短横线）
+- (дефис)
+
+, (CSV)
+, (CSV)
+, (CSV)
+, (CSV)
+, (CSV)
+,（CSV）
+, (CSV)
+
+3 columns mean
+3 kolommen betekenen
+3 sütun şu demek
+3 Spalten bedeuten
+3 columnas significan
+三列表示
+3 столбца означают
+
+Front | Reading | Back
+Voorkant | Lezing | Achterkant
+Ön | Okunuş | Arka
+Vorderseite | Lesung | Rückseite
+Anverso | Lectura | Reverso
+正面 | 读音 | 背面
+Лицо | Чтение | Оборот
+
+Front | Back | Note
+Voorkant | Achterkant | Notitie
+Ön | Arka | Not
+Vorderseite | Rückseite | Notiz
+Anverso | Reverso | Nota
+正面 | 背面 | 备注
+Лицо | Оборот | Заметка
+
+Kana
+Kana
+Kana
+Kana
+Kana
+假名
+Кана
+
+Type with numbers: ni3 hao3, lv4, xie4xie5
+Typ met cijfers: ni3 hao3, lv4, xie4xie5
+Rakamlarla yaz: ni3 hao3, lv4, xie4xie5
+Mit Zahlen tippen: ni3 hao3, lv4, xie4xie5
+Escribe con números: ni3 hao3, lv4, xie4xie5
+用数字标调输入：ni3 hao3, lv4, xie4xie5
+Вводите с цифрами: ni3 hao3, lv4, xie4xie5
+
+Pinyin with tone numbers
+Pinyin met toonnummers
+Ton numaralı pinyin
+Pinyin mit Tonnummern
+Pinyin con números de tono
+数字标调拼音
+Пиньинь с номерами тонов
+
+Turns numbers into tone marks in the field you last clicked
+Zet cijfers om in toontekens in het laatst aangeklikte veld
+Son tıklanan alanda rakamları ton işaretine çevirir
+Wandelt Zahlen im zuletzt angeklickten Feld in Tonzeichen um
+Convierte los números en tildes de tono en el último campo pulsado
+把上次点击的输入框中的数字变成声调符号
+Заменяет цифры знаками тонов в последнем выбранном поле
+
+Fix numbers in my field
+Cijfers in mijn veld omzetten
+Alanımdaki rakamları düzelt
+Zahlen in meinem Feld umwandeln
+Convertir números del campo
+转换输入框中的数字
+Преобразовать цифры в поле
+
+1 = flat ā · 2 = rising á · 3 = dip ǎ · 4 = falling à · 5 = neutral. Use v for ü (lv4 → lǜ).
+1 = vlak ā · 2 = stijgend á · 3 = duik ǎ · 4 = dalend à · 5 = neutraal. Typ v voor ü (lv4 → lǜ).
+1 = düz ā · 2 = yükselen á · 3 = inip çıkan ǎ · 4 = düşen à · 5 = nötr. ü için v yaz (lv4 → lǜ).
+1 = eben ā · 2 = steigend á · 3 = tief ǎ · 4 = fallend à · 5 = neutral. v für ü (lv4 → lǜ).
+1 = plano ā · 2 = ascendente á · 3 = bajo ǎ · 4 = descendente à · 5 = neutro. Usa v para ü (lv4 → lǜ).
+1 = 平声 ā · 2 = 升调 á · 3 = 降升 ǎ · 4 = 降调 à · 5 = 轻声。用 v 代替 ü（lv4 → lǜ）。
+1 = ровный ā · 2 = восходящий á · 3 = низкий ǎ · 4 = нисходящий à · 5 = нейтральный. v вместо ü (lv4 → lǜ).
+
+Type romaji: konnichiwa, arigatou, kitte
+Typ romaji: konnichiwa, arigatou, kitte
+Romaji yaz: konnichiwa, arigatou, kitte
+Romaji tippen: konnichiwa, arigatou, kitte
+Escribe romaji: konnichiwa, arigatou, kitte
+输入罗马字：konnichiwa, arigatou, kitte
+Вводите ромадзи: konnichiwa, arigatou, kitte
+
+Insert あ
+あ invoegen
+あ ekle
+あ einfügen
+Insertar あ
+插入 あ
+Вставить あ
+
+Insert ア
+ア invoegen
+ア ekle
+ア einfügen
+Insertar ア
+插入 ア
+Вставить ア
+
+Double letters give っ (kitte → きって), nn or n' gives ん, a dash gives ー. For the particle は type ha (konnichiha → こんにちは).
+Dubbele letters geven っ (kitte → きって), nn of n' geeft ん, een streepje geeft ー. Voor het partikel は typ je ha (konnichiha → こんにちは).
+Çift harf っ verir (kitte → きって), nn veya n' ん verir, tire ー verir. は edatı için ha yaz (konnichiha → こんにちは).
+Doppelte Buchstaben ergeben っ (kitte → きって), nn oder n' ergibt ん, ein Bindestrich ー. Für die Partikel は tippe ha (konnichiha → こんにちは).
+Las letras dobles dan っ (kitte → きって), nn o n' dan ん y un guion, ー. Para la partícula は escribe ha (konnichiha → こんにちは).
+双写字母得 っ（kitte → きって），nn 或 n' 得 ん，短横线得 ー。助词 は 请输入 ha（konnichiha → こんにちは）。
+Двойные буквы дают っ (kitte → きって), nn или n' – ん, дефис – ー. Для частицы は пишите ha (konnichiha → こんにちは).
+
+Coming week
+Komende week
+Önümüzdeki hafta
+Kommende Woche
+Próxima semana
+未来一周
+Ближайшая неделя
+
+reviews due
+herhalingen gepland
+yapılacak tekrar
+fällige Wiederholungen
+repasos pendientes
+待复习
+повторений к сроку
+
+Tmrw
+Morgen
+Yarın
+Morgen
+Mañ.
+明天
+Завтра
+
+All done for now ✓
+Voor nu klaar ✓
+Şimdilik bitti ✓
+Für jetzt fertig ✓
+Listo por ahora ✓
+暂时全部完成 ✓
+Пока всё ✓
+
+Suggested for you
+Voor jou aanbevolen
+Sana önerilenler
+Für dich empfohlen
+Sugerencias para ti
+为你推荐
+Рекомендуем вам
+
+Good to start with
+Goed om mee te beginnen
+Başlamak için iyi
+Gut zum Anfangen
+Buenas para empezar
+适合入门
+С чего начать
+
+Study everything due ({n})
+Alles wat klaarstaat leren ({n})
+Bekleyenlerin hepsini çalış ({n})
+Alles Fällige lernen ({n})
+Estudiar todo lo pendiente ({n})
+学习全部到期卡片（{n}）
+Учить всё по сроку ({n})
+
+{n} new
+{n} nieuw
+{n} yeni
+{n} neu
+{n} nuevas
+{n} 张新卡
+новых: {n}
+
+Name of the new deck:
+Naam van de nieuwe set:
+Yeni destenin adı:
+Name des neuen Stapels:
+Nombre del nuevo mazo:
+新卡组名称：
+Название новой колоды:
+
+My deck
+Mijn set
+Destem
+Mein Stapel
+Mi mazo
+我的卡组
+Моя колода
+
+Replace all your decks and progress with this backup?
+Al je sets en voortgang vervangen door deze back-up?
+Tüm destelerin ve ilerlemen bu yedekle değiştirilsin mi?
+Alle Stapel und den Fortschritt durch dieses Backup ersetzen?
+¿Reemplazar todos tus mazos y progreso con esta copia?
+用此备份替换所有卡组和进度？
+Заменить все колоды и прогресс этой копией?
+
+Restored {n} decks
+{n} sets hersteld
+{n} deste geri yüklendi
+{n} Stapel wiederhergestellt
+{n} mazos restaurados
+已恢复 {n} 个卡组
+Восстановлено колод: {n}
+
+That isn't a TropCards backup.
+Dat is geen TropCards-back-up.
+Bu bir TropCards yedeği değil.
+Das ist kein TropCards-Backup.
+Eso no es una copia de TropCards.
+这不是 TropCards 备份。
+Это не копия TropCards.
+
+learning
+aan het leren
+öğreniliyor
+wird gelernt
+aprendiendo
+学习中
+изучаются
+
+{n} cards · {n1} to review · {n2} new today · {n3} known well
+{n} kaarten · {n1} te herhalen · {n2} nieuw vandaag · {n3} goed gekend
+{n} kart · {n1} tekrar · bugün {n2} yeni · {n3} iyi biliniyor
+{n} Karten · {n1} zu wiederholen · {n2} neu heute · {n3} gut gekonnt
+{n} tarjetas · {n1} por repasar · {n2} nuevas hoy · {n3} dominadas
+{n} 张卡 · {n1} 待复习 · 今日新卡 {n2} · 已掌握 {n3}
+карточек: {n} · повторить: {n1} · новых сегодня: {n2} · выучено: {n3}
+
+Study ({n})
+Leren ({n})
+Çalış ({n})
+Lernen ({n})
+Estudiar ({n})
+学习（{n}）
+Учить ({n})
+
+Practice anyway
+Toch oefenen
+Yine de çalış
+Trotzdem üben
+Practicar igualmente
+仍要练习
+Всё равно повторить
+
+Add some cards first
+Voeg eerst kaarten toe
+Önce kart ekle
+Füge zuerst Karten hinzu
+Primero añade tarjetas
+请先添加卡片
+Сначала добавьте карточки
+
+{n} of {n1} cards
+{n} van {n1} kaarten
+{n}/{n1} kart
+{n} von {n1} Karten
+{n} de {n1} tarjetas
+{n}/{n1} 张卡
+{n} из {n1} карточек
+
+Card saved
+Kaart opgeslagen
+Kart kaydedildi
+Karte gespeichert
+Tarjeta guardada
+卡片已保存
+Карточка сохранена
+
+That card is already in this deck
+Die kaart zit al in deze set
+Bu kart zaten bu destede
+Diese Karte ist schon im Stapel
+Esa tarjeta ya está en el mazo
+这张卡已在卡组中
+Эта карточка уже в колоде
+
+Edit card
+Kaart bewerken
+Kartı düzenle
+Karte bearbeiten
+Editar tarjeta
+编辑卡片
+Изменить карточку
+
+Save card
+Kaart opslaan
+Kartı kaydet
+Karte speichern
+Guardar tarjeta
+保存卡片
+Сохранить карточку
+
+{n} cards · split by {x}
+{n} kaarten · gesplitst op {x}
+{n} kart · ayırıcı: {x}
+{n} Karten · getrennt durch {x}
+{n} tarjetas · separadas por {x}
+{n} 张卡 · 分隔方式：{x}
+карточек: {n} · разделитель: {x}
+
+{n} already in the deck
+{n} al in de set
+{n} tanesi zaten destede
+{n} schon im Stapel
+{n} ya en el mazo
+{n} 张已在卡组中
+уже в колоде: {n}
+
+comma
+komma
+virgül
+Komma
+coma
+逗号
+запятая
+
+dash
+streepje
+tire
+Bindestrich
+guion
+短横线
+дефис
+
+Q: / A: blocks
+Q: / A:-blokken
+Q: / A: blokları
+Q: / A:-Blöcke
+bloques Q: / A:
+Q: / A: 段落
+блоки Q: / A:
+
+front and back on separate lines
+voor- en achterkant op aparte regels
+ön ve arka ayrı satırlarda
+Vorder- und Rückseite in eigenen Zeilen
+anverso y reverso en líneas separadas
+正反面分行
+лицо и оборот на отдельных строках
+
+Added {n} cards to {x}
+{n} kaarten toegevoegd aan {x}
+{x} destesine {n} kart eklendi
+{n} Karten zu {x} hinzugefügt
+{n} tarjetas añadidas a {x}
+已向 {x} 添加 {n} 张卡
+Добавлено в «{x}»: {n}
+
+Added {n} card to {x}
+{n} kaart toegevoegd aan {x}
+{x} destesine {n} kart eklendi
+{n} Karte zu {x} hinzugefügt
+{n} tarjeta añadida a {x}
+已向 {x} 添加 {n} 张卡
+Добавлено в «{x}»: {n}
+
+Couldn't copy here. Select the prompt and copy it.
+Kopiëren lukt hier niet. Selecteer de prompt en kopieer hem.
+Burada kopyalanamadı. Metni seçip kopyala.
+Kopieren ging nicht. Markiere den Prompt und kopiere ihn.
+No se pudo copiar. Selecciona el texto y cópialo.
+此处无法复制。请选中提示词后复制。
+Не удалось скопировать. Выделите запрос и скопируйте.
+
+Copied. Pick Haiku, then paste it in the chat.
+Gekopieerd. Kies Haiku en plak het in de chat.
+Kopyalandı. Haiku'yu seç, sohbete yapıştır.
+Kopiert. Wähle Haiku und füge es in den Chat ein.
+Copiado. Elige Haiku y pégalo en el chat.
+已复制。选择 Haiku，然后粘贴到聊天中。
+Скопировано. Выберите Haiku и вставьте в чат.
+
+Prompt copied
+Prompt gekopieerd
+İstem kopyalandı
+Prompt kopiert
+Texto copiado
+提示词已复制
+Запрос скопирован
+
+Start “{x}” from zero? Your cards stay, your progress is reset.
+“{x}” opnieuw beginnen? De kaarten blijven, de voortgang wordt gewist.
+“{x}” sıfırdan başlasın mı? Kartlar kalır, ilerleme sıfırlanır.
+„{x}“ bei null beginnen? Karten bleiben, Fortschritt wird gelöscht.
+¿Empezar “{x}” de cero? Las tarjetas quedan, el progreso se borra.
+让“{x}”从零开始？卡片保留，进度清零。
+Начать «{x}» с нуля? Карточки останутся, прогресс сбросится.
+
+Delete “{x}” and its {n} cards? This can't be undone.
+“{x}” en de {n} kaarten verwijderen? Dit kan niet ongedaan worden.
+“{x}” ve {n} kartı silinsin mi? Bu geri alınamaz.
+„{x}“ mit {n} Karten löschen? Nicht rückgängig zu machen.
+¿Borrar “{x}” y sus {n} tarjetas? No se puede deshacer.
+删除“{x}”及其 {n} 张卡？无法撤销。
+Удалить «{x}» и карточки ({n})? Это необратимо.
+
+· practice, doesn't change your schedule
+· oefenen, verandert je planning niet
+· alıştırma, programını değiştirmez
+· Übung, ändert deinen Plan nicht
+· práctica, no cambia tu calendario
+· 练习，不影响复习计划
+· тренировка, расписание не меняется
+
+New card
+Nieuwe kaart
+Yeni kart
+Neue Karte
+Tarjeta nueva
+新卡片
+Новая карточка
+
+{n} left
+nog {n}
+{n} kaldı
+noch {n}
+quedan {n}
+剩 {n}
+осталось {n}
+
+I was right, count it
+Ik had gelijk, tel het mee
+Haklıydım, doğru say
+Ich hatte recht, zählen
+Tenía razón, cuéntala
+我答对了，算上
+Я был прав, засчитать
+
+✦ Hard one? Ask Claude for a memory trick
+✦ Lastig? Vraag Claude om een ezelsbruggetje
+✦ Zor mu? Claude'dan akılda tutma ipucu iste
+✦ Schwer? Frag Claude nach einer Eselsbrücke
+✦ ¿Difícil? Pide a Claude un truco para recordarlo
+✦ 记不住？让 Claude 给个记忆窍门
+✦ Трудно? Попросите у Claude мнемонику
+
+Type the answer…
+Typ het antwoord…
+Yanıtı yaz…
+Antwort eingeben…
+Escribe la respuesta…
+输入答案…
+Введите ответ…
+
+Accents, tone marks and capitals don't matter. The reading counts too.
+Accenten, toontekens en hoofdletters tellen niet. De lezing telt ook.
+Aksan, ton işareti ve büyük harf önemsiz. Okunuş da sayılır.
+Akzente, Tonzeichen und Großschreibung sind egal. Die Lesung zählt auch.
+No importan acentos, tonos ni mayúsculas. La lectura también vale.
+不区分重音、声调符号和大小写，写读音也算对。
+Акценты, тоны и регистр не важны. Чтение тоже засчитывается.
+
+I don't know
+Ik weet het niet
+Bilmiyorum
+Ich weiß nicht
+No lo sé
+不知道
+Не знаю
+
+Learn 10 more new cards
+Nog 10 nieuwe kaarten leren
+10 yeni kart daha öğren
+10 neue Karten mehr
+Aprender 10 tarjetas nuevas más
+再学 10 张新卡
+Ещё 10 новых карточек
+
+Practise all cards
+Alle kaarten oefenen
+Tüm kartları çalış
+Alle Karten üben
+Practicar todas
+练习全部卡片
+Повторить все карточки
+
+Click in a field first
+Klik eerst in een veld
+Önce bir alana tıkla
+Klicke zuerst in ein Feld
+Primero haz clic en un campo
+请先点击一个输入框
+Сначала щёлкните в поле
+
+Couldn't load that deck. Check your connection.
+Die set kon niet laden. Controleer je verbinding.
+Deste yüklenemedi. Bağlantını kontrol et.
+Stapel nicht geladen. Prüfe die Verbindung.
+No se pudo cargar el mazo. Revisa la conexión.
+无法加载卡组，请检查网络。
+Колода не загрузилась. Проверьте соединение.
+
+You already have all of these cards in your other decks.
+Al deze kaarten heb je al in andere sets.
+Bu kartların hepsi diğer destelerinde var.
+Alle diese Karten hast du schon in anderen Stapeln.
+Ya tienes todas estas tarjetas en otros mazos.
+这些卡片你在其他卡组里都有了。
+Все эти карточки уже есть в других колодах.
+
+Your decks are nearly too big to sync. Delete one you're done with first.
+Je sets zijn bijna te groot om te synchroniseren. Verwijder er eerst een die klaar is.
+Destelerin eşitlenemeyecek kadar büyüdü. Önce bitirdiğin birini sil.
+Deine Stapel sind fast zu groß zum Synchronisieren. Lösche zuerst einen fertigen.
+Tus mazos casi superan el límite de sincronización. Borra antes uno terminado.
+卡组快超出同步上限了，请先删掉学完的一个。
+Колоды почти не помещаются в синхронизацию. Сначала удалите пройденную.
+
+Added “{x}” · {n} cards
+“{x}” toegevoegd · {n} kaarten
+“{x}” eklendi · {n} kart
+„{x}“ hinzugefügt · {n} Karten
+“{x}” añadido · {n} tarjetas
+已添加“{x}” · {n} 张卡
+Добавлено «{x}» · карточек: {n}
+
+Added “{x}” · {n} cards ({n1} you already had left out)
+“{x}” toegevoegd · {n} kaarten ({n1} had je al)
+“{x}” eklendi · {n} kart ({n1} tanesi zaten vardı)
+„{x}“ hinzugefügt · {n} Karten ({n1} hattest du schon)
+“{x}” añadido · {n} tarjetas ({n1} ya las tenías)
+已添加“{x}” · {n} 张卡（{n1} 张已有，未添加）
+Добавлено «{x}» · карточек: {n} (уже были: {n1})
+
+No deck matches that. You can make your own with “New deck” and paste a list into it.
+Geen set gevonden. Maak zelf een met “Nieuwe set” en plak er een lijst in.
+Eşleşen deste yok. “Yeni deste” ile kendin yapıp liste yapıştırabilirsin.
+Kein passender Stapel. Erstelle mit „Neuer Stapel“ einen und füge eine Liste ein.
+No hay ningún mazo así. Crea uno con “Mazo nuevo” y pega una lista.
+没有匹配的卡组。可用“新建卡组”自己做，并粘贴列表。
+Такой колоды нет. Создайте свою через «Новая колода» и вставьте список.
+
+Open my deck
+Mijn set openen
+Destemi aç
+Meinen Stapel öffnen
+Abrir mi mazo
+打开我的卡组
+Открыть мою колоду
+
+Add deck
+Set toevoegen
+Deste ekle
+Stapel hinzufügen
+Añadir mazo
+添加卡组
+Добавить колоду
+
+Couldn't load the cards. Check your connection.
+Kaarten konden niet laden. Controleer je verbinding.
+Kartlar yüklenemedi. Bağlantını kontrol et.
+Karten nicht geladen. Prüfe die Verbindung.
+No se pudieron cargar las tarjetas. Revisa la conexión.
+无法加载卡片，请检查网络。
+Карточки не загрузились. Проверьте соединение.
+
+{n} already in your decks, so they're left out
+{n} heb je al, die worden overgeslagen
+{n} tanesi destelerinde var, atlanacak
+{n} schon in deinen Stapeln, werden ausgelassen
+{n} ya están en tus mazos y se omiten
+{n} 张已在你的卡组中，不再添加
+уже есть в колодах: {n}, они пропущены
+
+Cyrillic
+Cyrillisch
+Kiril
+Kyrillisch
+Cirílico
+西里尔字母
+Кириллица
+
+Hiragana
+Hiragana
+Hiragana
+Hiragana
+Hiragana
+平假名
+Хирагана
+
+Katakana
+Katakana
+Katakana
+Katakana
+Katakana
+片假名
+Катакана
+
+Open {x}
+{x} openen
+{x} aç
+{x} öffnen
+Abrir {x}
+打开 {x}
+Открыть: {x}
+
+Next in {x}
+Volgende in {x}
+{x}: sırada
+Als Nächstes in {x}
+Siguiente en {x}
+{x}：下一组
+Дальше: {x}
+
+new
+nieuw
+yeni
+neu
+nuevas
+新
+новые
