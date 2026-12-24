@@ -23872,3 +23872,1741 @@ Neues Spiel ({x}) starten? Dieses geht verloren.
 开始新的{x}游戏吗？当前这局将丢失。
 Начать новую игру ({x})? Эта будет потеряна.
 
+# TropGames: daily games and boss screens
+
+Every game of today done. Wow!
+Alle spellen van vandaag gedaan. Wauw!
+Bugünün tüm oyunları bitti. Vay!
+Alle Spiele von heute geschafft. Wow!
+¡Todos los juegos de hoy completados! ¡Guau!
+今天的游戏全部完成，厉害！
+Все игры на сегодня пройдены. Ого!
+
+Done for today. Streak: {n} days
+Klaar voor vandaag. Reeks: {n} dagen
+Bugünlük tamam. Seri: {n} gün
+Für heute fertig. Serie: {n} Tage
+Hecho por hoy. Racha: {n} días
+今天完成。连续 {n} 天
+На сегодня всё. Серия: {n} дн.
+
+Done for today. Streak: {n} day
+Klaar voor vandaag. Reeks: {n} dag
+Bugünlük tamam. Seri: {n} gün
+Für heute fertig. Serie: {n} Tag
+Hecho por hoy. Racha: {n} día
+今天完成。连续 {n} 天
+На сегодня всё. Серия: {n} дн.
+
+Daily challenge done
+Dagelijkse uitdaging gedaan
+Günlük meydan okuma tamam
+Tagesaufgabe geschafft
+Reto diario completado
+每日挑战完成
+Задание дня выполнено
+
+Past days are for fun: they don't count for your streak.
+Eerdere dagen zijn voor de lol: ze tellen niet voor je reeks.
+Geçmiş günler eğlence için: serine sayılmaz.
+Vergangene Tage sind nur zum Spaß: Sie zählen nicht zur Serie.
+Los días pasados son por diversión: no cuentan para la racha.
+往日题目仅供娱乐，不计入连续记录。
+Прошлые дни — для удовольствия: в серию не идут.
+
+{n} days in a row. See you tomorrow, or keep going.
+{n} dagen op rij. Tot morgen, of ga nog even door.
+Art arda {n} gün. Yarın görüşürüz ya da devam et.
+{n} Tage in Folge. Bis morgen, oder mach weiter.
+{n} días seguidos. Hasta mañana, o sigue jugando.
+连续 {n} 天。明天见，或继续玩。
+{n} дней подряд. До завтра — или продолжайте.
+
+Today counts. Come back tomorrow for day two.
+Vandaag telt. Kom morgen terug voor dag twee.
+Bugün sayıldı. İkinci gün için yarın gel.
+Heute zählt. Komm morgen für Tag zwei wieder.
+Hoy cuenta. Vuelve mañana para el segundo día.
+今天算数。明天再来，迎接第二天。
+Сегодня засчитано. Возвращайтесь завтра за вторым днём.
+
+{n} more to keep your {n1}-day streak
+Nog {n} om je reeks van {n1} dagen te houden
+{n1} günlük serini korumak için {n} tane daha
+Noch {n}, um deine {n1}-Tage-Serie zu halten
+{n} más para mantener tu racha de {n1} días
+再完成 {n} 个以保持 {n1} 天连续记录
+Ещё {n}, чтобы сохранить серию из {n1} дн.
+
+{n} more to start a streak
+Nog {n} om een reeks te starten
+Seri başlatmak için {n} tane daha
+Noch {n}, um eine Serie zu starten
+{n} más para empezar una racha
+再完成 {n} 个开始连续记录
+Ещё {n}, чтобы начать серию
+
+Beaten! A new one comes on Monday.
+Verslagen! Maandag komt er een nieuwe.
+Yenildi! Pazartesi yenisi gelir.
+Besiegt! Montag kommt ein neuer.
+¡Vencido! El lunes llega uno nuevo.
+已击败！周一会有新的。
+Повержен! В понедельник появится новый.
+
+You're in the middle of a fight.
+Je zit midden in een gevecht.
+Bir dövüşün ortasındasın.
+Du steckst mitten im Kampf.
+Estás en plena pelea.
+你正在战斗中。
+Вы в разгаре боя.
+
+Trivia, chess, map and reaction.
+Quiz, schaak, kaart en reactie.
+Bilgi, satranç, harita ve tepki.
+Quiz, Schach, Karte und Reaktion.
+Preguntas, ajedrez, mapa y reflejos.
+问答、国际象棋、地图和反应。
+Викторина, шахматы, карта и реакция.
+
+Out of tries, best {n}
+Geen pogingen meer, beste {n}
+Hak kalmadı, en iyi {n}
+Keine Versuche mehr, Bestwert {n}
+Sin intentos, mejor {n}
+机会用完，最佳 {n}
+Попытки кончились, лучший результат {n}
+
+Go on
+Ga door
+Devam et
+Weiter
+Adelante
+继续
+Дальше
+
+Beat the boss
+Versla de eindbaas
+Patronu yen
+Besiege den Boss
+Vence al jefe
+击败 Boss
+Победите босса
+
+{x} is beaten
+{x} is verslagen
+{x} yenildi
+{x} ist besiegt
+{x} ha sido vencido
+{x} 已被击败
+{x} повержен
+
+Flawless!
+Foutloos!
+Kusursuz!
+Makellos!
+¡Impecable!
+完美无缺！
+Безупречно!
+
+You did it!
+Gelukt!
+Başardın!
+Geschafft!
+¡Lo lograste!
+你做到了！
+Получилось!
+
+Perfect, or as good as.
+Perfect, of zo goed als.
+Mükemmel, ya da neredeyse.
+Perfekt, oder so gut wie.
+Perfecto, o casi.
+完美，或几乎完美。
+Идеально или почти.
+
+Very strong.
+Heel sterk.
+Çok güçlü.
+Sehr stark.
+Muy bien.
+非常厉害。
+Очень сильно.
+
+Nicely done.
+Mooi gedaan.
+Güzel iş.
+Schön gemacht.
+Bien hecho.
+做得不错。
+Отлично сделано.
+
+Not bad at all.
+Helemaal niet slecht.
+Hiç fena değil.
+Gar nicht schlecht.
+Nada mal.
+相当不错。
+Совсем неплохо.
+
+A tough one today.
+Een lastige vandaag.
+Bugün zordu.
+Heute war es knifflig.
+Hoy fue difícil.
+今天这题很难。
+Сегодня было непросто.
+
+{n} days in a row on this one.
+{n} dagen op rij bij dit spel.
+Bu oyunda art arda {n} gün.
+{n} Tage in Folge bei diesem Spiel.
+{n} días seguidos en este juego.
+这个游戏连续 {n} 天。
+{n} дней подряд в этой игре.
+
+Your answers from this day aren't kept any more, only the score.
+Je antwoorden van die dag zijn niet bewaard, alleen de score.
+O günün cevapları artık saklanmıyor, yalnızca skor.
+Deine Antworten von diesem Tag sind nicht mehr gespeichert, nur der Punktestand.
+Tus respuestas de ese día ya no se guardan, solo la puntuación.
+当天的答案已不保存，只保留分数。
+Ответы за тот день не сохранены, только счёт.
+
+Daily · TropGames · Eighteen little challenges a day
+Dagelijks · TropGames · Achttien kleine uitdagingen per dag
+Günlük · TropGames · Günde on sekiz küçük meydan okuma
+Täglich · TropGames · Achtzehn kleine Aufgaben pro Tag
+Diario · TropGames · Dieciocho retos al día
+每日 · TropGames · 每天十八个小挑战
+Ежедневно · TropGames · Восемнадцать заданий в день
+
+Guess any country. You see how far away the hidden one is and in which direction, measured from middle to middle. The redder it gets, the closer you are. Six guesses.
+Raad een land. Je ziet hoe ver het verborgen land is en in welke richting, van midden tot midden. Hoe roder, hoe dichterbij. Zes pogingen.
+Herhangi bir ülke tahmin et. Gizli ülkenin ne kadar uzakta ve hangi yönde olduğunu (merkezden merkeze) görürsün. Ne kadar kırmızıysa o kadar yakınsın. Altı hak.
+Rate ein Land. Du siehst, wie weit das gesuchte entfernt ist und in welcher Richtung, von Mitte zu Mitte. Je röter, desto näher. Sechs Versuche.
+Adivina un país. Verás a qué distancia está el oculto y en qué dirección, de centro a centro. Cuanto más rojo, más cerca. Seis intentos.
+猜任意国家。会显示目标国家的距离和方向（按中心点计算）。越红越近。共六次机会。
+Называйте любую страну. Вы увидите расстояние и направление до загаданной (от центра к центру). Чем краснее, тем ближе. Шесть попыток.
+
+World map with your guesses coloured by distance
+Wereldkaart met je pogingen gekleurd op afstand
+Tahminlerin uzaklığa göre renklendirildiği dünya haritası
+Weltkarte mit deinen Versuchen, nach Entfernung eingefärbt
+Mapa mundial con tus intentos coloreados según la distancia
+按距离给猜测着色的世界地图
+Карта мира: попытки окрашены по расстоянию
+
+right next door
+vlak ernaast
+hemen yan komşu
+direkt nebenan
+justo al lado
+就在隔壁
+совсем рядом
+
+Guess {n} of 6…
+Poging {n} van 6…
+Tahmin {n}/6…
+Versuch {n} von 6…
+Intento {n} de 6…
+第 {n}/6 次猜测…
+Попытка {n} из 6…
+
+You're standing by a road somewhere. Name the country from as few clues as you can. A wrong guess gives you the next clue.
+Je staat ergens langs een weg. Noem het land met zo min mogelijk aanwijzingen. Bij een foute gok krijg je de volgende.
+Bir yerde yol kenarındasın. Ülkeyi olabildiğince az ipucuyla bil. Yanlış tahminde sıradaki ipucu gelir.
+Du stehst irgendwo an einer Straße. Nenne das Land mit möglichst wenigen Hinweisen. Falsch geraten gibt den nächsten.
+Estás junto a una carretera en algún lugar. Di el país con las menos pistas posibles. Si fallas, aparece la siguiente.
+你站在某处路边。用尽量少的线索说出国家。猜错会给出下一条线索。
+Вы стоите где-то у дороги. Назовите страну как можно раньше. Ошибка открывает следующую подсказку.
+
+Cars drive on the left
+Auto's rijden links
+Araçlar soldan gider
+Es herrscht Linksverkehr
+Se conduce por la izquierda
+车辆靠左行驶
+Движение левостороннее
+
+Cars drive on the right
+Auto's rijden rechts
+Araçlar sağdan gider
+Es herrscht Rechtsverkehr
+Se conduce por la derecha
+车辆靠右行驶
+Движение правостороннее
+
+You're in {x}
+Je bent in {x}
+Konum: {x}
+Du bist in {x}
+Estás en {x}
+你身处{x}
+Вы в регионе: {x}
+
+The capital starts with “{x}” and the country with “{x1}”
+De hoofdstad begint met “{x}” en het land met “{x1}”
+Başkent “{x}”, ülke “{x1}” harfiyle başlıyor
+Die Hauptstadt beginnt mit „{x}“, das Land mit „{x1}“
+La capital empieza por “{x}” y el país por “{x1}”
+首都以“{x}”开头，国家以“{x1}”开头
+Столица на «{x}», страна на «{x1}»
+
+Clue {n}
+Aanwijzing {n}
+İpucu {n}
+Hinweis {n}
+Pista {n}
+线索 {n}
+Подсказка {n}
+
+Show the next clue
+Toon de volgende aanwijzing
+Sıradaki ipucunu göster
+Nächsten Hinweis zeigen
+Mostrar la siguiente pista
+显示下一条线索
+Следующая подсказка
+
+Tried: {x}
+Geprobeerd: {x}
+Denenen: {x}
+Versucht: {x}
+Probados: {x}
+已试：{x}
+Пробовали: {x}
+
+Type a country
+Typ een land
+Bir ülke yaz
+Land eingeben
+Escribe un país
+输入国家
+Введите страну
+
+Type a country…
+Typ een land…
+Bir ülke yaz…
+Land eingeben…
+Escribe un país…
+输入国家…
+Введите страну…
+
+Outline of a country
+Omtrek van een land
+Bir ülkenin dış hattı
+Umriss eines Landes
+Silueta de un país
+某国轮廓
+Контур страны
+
+One country, cut out of the map with north at the top. Four tries, and a hint after each wrong one.
+Eén land, uit de kaart geknipt met het noorden boven. Vier pogingen en na elke fout een hint.
+Haritadan kesilmiş tek bir ülke, kuzey yukarıda. Dört hak ve her yanlıştan sonra ipucu.
+Ein Land, aus der Karte geschnitten, Norden oben. Vier Versuche und nach jedem Fehler ein Tipp.
+Un país recortado del mapa, con el norte arriba. Cuatro intentos y una pista tras cada fallo.
+从地图上剪下的一个国家，上方为北。四次机会，每次答错给一条提示。
+Страна, вырезанная из карты, север сверху. Четыре попытки и подсказка после каждой ошибки.
+
+It borders {n} countries, one of them {x}
+Het grenst aan {n} landen, waaronder {x}
+{n} ülkeye komşu, biri {x}
+Es grenzt an {n} Länder, darunter {x}
+Limita con {n} países, entre ellos {x}
+它与 {n} 国接壤，其中有 {x}
+Граничит с {n} странами, среди них {x}
+
+It has no land borders
+Het heeft geen landgrenzen
+Kara sınırı yok
+Es hat keine Landgrenzen
+No tiene fronteras terrestres
+它没有陆地边界
+Сухопутных границ нет
+
+The capital is {x}
+De hoofdstad is {x}
+Başkenti {x}
+Die Hauptstadt ist {x}
+La capital es {x}
+首都是 {x}
+Столица — {x}
+
+Skip this try for a hint
+Sla deze poging over voor een hint
+İpucu için bu hakkı geç
+Versuch für einen Tipp auslassen
+Saltar este intento a cambio de una pista
+放弃本次换提示
+Пропустить попытку ради подсказки
+
+Plan a trip there
+Plan er een reis heen
+Oraya bir gezi planla
+Reise dorthin planen
+Planea un viaje allí
+规划去那里的旅行
+Спланируйте поездку туда
+
+Where did it happen, or where is it? Tap the map to drop a pin. You can move it and zoom in before you lock it.
+Waar gebeurde het, of waar ligt het? Tik op de kaart om een speld te zetten. Je kunt hem verplaatsen en inzoomen voor je vastlegt.
+Nerede oldu ya da nerede? İğne koymak için haritaya dokun. Kilitlemeden önce taşıyabilir ve yakınlaştırabilirsin.
+Wo geschah es, oder wo liegt es? Tippe auf die Karte, um eine Nadel zu setzen. Vor dem Bestätigen kannst du sie verschieben und zoomen.
+¿Dónde ocurrió o dónde está? Toca el mapa para poner un marcador. Puedes moverlo y ampliar antes de confirmarlo.
+它发生在哪里，或位于哪里？点按地图放置图钉。确认前可移动和缩放。
+Где это произошло или находится? Нажмите на карту, чтобы поставить метку. До подтверждения её можно двигать и приближать карту.
+
+spot on
+precies raak
+tam isabet
+Volltreffer
+en el clavo
+正中目标
+в яблочко
+
+you were {x} away
+je zat er {x} naast
+{x} uzaktaydın
+du lagst {x} daneben
+te quedaste a {x}
+你偏离了 {x}
+промах: {x}
+
+World map. Tap to drop a pin, or use the arrow keys
+Wereldkaart. Tik om een speld te zetten of gebruik de pijltoetsen
+Dünya haritası. İğne koymak için dokun ya da ok tuşlarını kullan
+Weltkarte. Tippen setzt eine Nadel, oder Pfeiltasten nutzen
+Mapa mundial. Toca para poner un marcador o usa las flechas
+世界地图。点按放置图钉，或用方向键
+Карта мира. Нажмите, чтобы поставить метку, или используйте стрелки
+
+Next one
+Volgende
+Sıradaki
+Nächste
+Siguiente
+下一题
+Следующий
+
+Which country has more people?
+Welk land heeft meer inwoners?
+Hangi ülkenin nüfusu daha çok?
+Welches Land hat mehr Einwohner?
+¿Qué país tiene más habitantes?
+哪个国家人口更多？
+В какой стране больше людей?
+
+Which country is bigger on the map?
+Welk land is groter op de kaart?
+Hangi ülke haritada daha büyük?
+Welches Land ist auf der Karte größer?
+¿Qué país es más grande en el mapa?
+哪个国家面积更大？
+Какая страна больше по площади?
+
+Which country is more crowded?
+Welk land is dichter bevolkt?
+Hangi ülke daha kalabalık?
+Welches Land ist dichter besiedelt?
+¿Qué país está más densamente poblado?
+哪个国家人口更稠密？
+Какая страна населена плотнее?
+
+Which country has more neighbours by land?
+Welk land heeft meer buurlanden over land?
+Hangi ülkenin karadan komşusu daha çok?
+Welches Land hat mehr Nachbarn an Land?
+¿Qué país tiene más vecinos por tierra?
+哪个国家陆地邻国更多？
+У какой страны больше соседей по суше?
+
+{n} million people
+{n} miljoen inwoners
+{n} milyon kişi
+{n} Millionen Menschen
+{n} millones de habitantes
+{n} 百万人
+{n} млн человек
+
+{n} people per km²
+{n} mensen per km²
+km² başına {n} kişi
+{n} Menschen pro km²
+{n} hab. por km²
+每平方公里 {n} 人
+{n} чел. на км²
+
+{n} neighbour
+{n} buurland
+{n} komşu
+{n} Nachbar
+{n} vecino
+{n} 个邻国
+соседей: {n}
+
+{n} neighbours
+{n} buurlanden
+{n} komşu
+{n} Nachbarn
+{n} vecinos
+{n} 个邻国
+соседей: {n}
+
+Look up countries in TravelTropia
+Zoek landen op in TravelTropia
+TravelTropia'da ülkelere bak
+Länder in TravelTropia nachschlagen
+Consulta países en TravelTropia
+在 TravelTropia 查询国家
+Посмотрите страны в TravelTropia
+
+Two countries, one question, ten times. Tap the one you think wins.
+Twee landen, één vraag, tien keer. Tik op het land dat volgens jou wint.
+İki ülke, bir soru, on kez. Kazanacağını düşündüğüne dokun.
+Zwei Länder, eine Frage, zehnmal. Tippe auf den Sieger.
+Dos países, una pregunta, diez veces. Toca el que creas que gana.
+两个国家、一个问题，共十轮。点你认为胜出的。
+Две страны, один вопрос, десять раз. Нажмите на ту, что, по-вашему, победит.
+
+Practise typing in TropType
+Oefen typen in TropType
+TropType'ta yazma pratiği yap
+Tippen in TropType üben
+Practica mecanografía en TropType
+在 TropType 练打字
+Тренируйте печать в TropType
+
+right place
+juiste plek
+doğru yer
+richtige Stelle
+lugar correcto
+位置正确
+верное место
+
+somewhere else
+ergens anders
+başka yerde
+woanders
+en otro sitio
+位置不对
+в другом месте
+
+More questions in Trivia
+Meer vragen in Trivia
+Trivia'da daha fazla soru
+Mehr Fragen im Quiz
+Más preguntas en Trivial
+问答里有更多题目
+Ещё вопросы в викторине
+
+Every group of four has something in common. Some words seem to fit in two places. Four mistakes and it's over.
+Elke groep van vier heeft iets gemeen. Sommige woorden lijken op twee plekken te passen. Vier fouten en het is voorbij.
+Her dörtlünün ortak bir yanı var. Bazı kelimeler iki yere uyuyor gibi. Dört hatada biter.
+Jede Vierergruppe hat etwas gemeinsam. Manche Wörter scheinen doppelt zu passen. Vier Fehler und Schluss.
+Cada grupo de cuatro tiene algo en común. Algunas palabras parecen encajar en dos. Cuatro fallos y se acaba.
+每组四个都有共同点。有些词似乎能放两处。错四次结束。
+В каждой четвёрке есть общее. Некоторые слова подходят сразу в две. Четыре ошибки — конец.
+
+{n} mistakes left
+Nog {n} fouten over
+{n} hata hakkı kaldı
+Noch {n} Fehler übrig
+Quedan {n} fallos
+还可错 {n} 次
+Осталось ошибок: {n}
+
+So close: one is wrong
+Bijna: één is fout
+Çok yakın: biri yanlış
+Knapp: eins ist falsch
+Casi: uno está mal
+差一点：错了一个
+Почти: одно лишнее
+
+Not a group
+Geen groep
+Grup değil
+Keine Gruppe
+No es un grupo
+不是一组
+Это не группа
+
+Turn the first word into the last one. Change one letter each step, and every step has to be a real word.
+Maak van het eerste woord het laatste. Verander per stap één letter; elke stap moet een echt woord zijn.
+İlk kelimeyi son kelimeye dönüştür. Her adımda bir harf değiştir; her adım gerçek bir kelime olmalı.
+Verwandle das erste Wort ins letzte. Ändere pro Schritt einen Buchstaben; jeder Schritt muss ein echtes Wort sein.
+Convierte la primera palabra en la última. Cambia una letra en cada paso; cada paso debe ser una palabra real (en inglés).
+把第一个词变成最后一个词。每步改一个字母，且每步都要是真实的英文单词。
+Превратите первое слово в последнее. Меняйте по одной букве; каждый шаг — настоящее английское слово.
+
+A shortest route: {x}
+Een kortste route: {x}
+En kısa yollardan biri: {x}
+Ein kürzester Weg: {x}
+Una ruta más corta: {x}
+一条最短路线：{x}
+Кратчайший путь: {x}
+
+{n} steps
+{n} stappen
+{n} adım
+{n} Schritte
+{n} pasos
+{n} 步
+Шагов: {n}
+
+best route: {n}
+beste route: {n}
+en iyi yol: {n}
+bester Weg: {n}
+mejor ruta: {n}
+最短路线：{n}
+лучший путь: {n}
+
+Five questions with lots of right answers, {n} seconds each. The less obvious yours is, the more it's worth. How rare an answer is, is our own estimate.
+Vijf vragen met veel goede antwoorden, elk {n} seconden. Hoe minder voor de hand liggend, hoe meer punten. Hoe zeldzaam een antwoord is, schatten we zelf.
+Birçok doğru cevabı olan beş soru, her biri {n} saniye. Cevabın ne kadar az akla geliyorsa o kadar değerli. Nadirlik bizim tahminimiz.
+Fünf Fragen mit vielen richtigen Antworten, je {n} Sekunden. Je ausgefallener, desto mehr Punkte. Wie selten eine Antwort ist, schätzen wir selbst.
+Cinco preguntas con muchas respuestas correctas, {n} segundos cada una. Cuanto menos obvia, más vale. La rareza es una estimación nuestra.
+五道有很多正确答案的题，每题 {n} 秒。越冷门分越高。稀有度为我们自己的估计。
+Пять вопросов с множеством верных ответов, по {n} секунд. Чем неочевиднее ответ, тем дороже. Редкость — наша оценка.
+
+a real rarity
+echt zeldzaam
+gerçek bir nadir
+eine echte Rarität
+una verdadera rareza
+非常冷门
+настоящая редкость
+
+a good catch
+een mooie vangst
+iyi yakaladın
+ein guter Fang
+buena captura
+好眼力
+хороший улов
+
+fairly common
+vrij gewoon
+oldukça yaygın
+ziemlich häufig
+bastante común
+比较常见
+довольно частый
+
+most people say that
+dat zeggen de meesten
+çoğu kişi bunu der
+das sagen die meisten
+es lo que dice la mayoría
+大多数人都这么答
+так отвечает большинство
+
+No answer
+Geen antwoord
+Cevap yok
+Keine Antwort
+Sin respuesta
+未作答
+Нет ответа
+
+rarest: {x}
+zeldzaamste: {x}
+en nadiri: {x}
+seltenste: {x}
+la más rara: {x}
+最冷门：{x}
+самый редкий: {x}
+
+The rarest was {x}
+Het zeldzaamste was {x}
+En nadiri {x} idi
+Am seltensten war {x}
+La más rara era {x}
+最冷门的是 {x}
+Самый редкий — {x}
+
+Next question
+Volgende vraag
+Sıradaki soru
+Nächste Frage
+Siguiente pregunta
+下一题
+Следующий вопрос
+
+Start the clock
+Start de klok
+Süreyi başlat
+Uhr starten
+Poner en marcha el reloj
+开始计时
+Запустить таймер
+
+“{x}” isn't on the list. Try another.
+“{x}” staat niet op de lijst. Probeer een ander.
+“{x}” listede yok. Başka dene.
+„{x}“ steht nicht auf der Liste. Versuch etwas anderes.
+“{x}” no está en la lista. Prueba otra.
+“{x}”不在列表中，换一个。
+«{x}» нет в списке. Попробуйте другое.
+
+Name a country in Africa.
+Noem een land in Afrika.
+Afrika'da bir ülke söyle.
+Nenne ein Land in Afrika.
+Nombra un país de África.
+说出一个非洲国家。
+Назовите страну в Африке.
+
+Name a country in Asia.
+Noem een land in Azië.
+Asya'da bir ülke söyle.
+Nenne ein Land in Asien.
+Nombra un país de Asia.
+说出一个亚洲国家。
+Назовите страну в Азии.
+
+Name a country in Europe.
+Noem een land in Europa.
+Avrupa'da bir ülke söyle.
+Nenne ein Land in Europa.
+Nombra un país de Europa.
+说出一个欧洲国家。
+Назовите страну в Европе.
+
+Name a country in South America.
+Noem een land in Zuid-Amerika.
+Güney Amerika'da bir ülke söyle.
+Nenne ein Land in Südamerika.
+Nombra un país de Sudamérica.
+说出一个南美国家。
+Назовите страну в Южной Америке.
+
+Name a country in North America (with Central America and the Caribbean).
+Noem een land in Noord-Amerika (incl. Midden-Amerika en de Caraïben).
+Kuzey Amerika'da bir ülke söyle (Orta Amerika ve Karayipler dahil).
+Nenne ein Land in Nordamerika (mit Mittelamerika und Karibik).
+Nombra un país de Norteamérica (con Centroamérica y el Caribe).
+说出一个北美国家（含中美洲和加勒比）。
+Назовите страну в Северной Америке (вместе с Центральной Америкой и Карибами).
+
+Name a country in Oceania.
+Noem een land in Oceanië.
+Okyanusya'da bir ülke söyle.
+Nenne ein Land in Ozeanien.
+Nombra un país de Oceanía.
+说出一个大洋洲国家。
+Назовите страну в Океании.
+
+Name a country that starts with {x}.
+Noem een land dat met {x} begint.
+{x} ile başlayan bir ülke söyle (İngilizce).
+Nenne ein Land mit {x} am Anfang (englisch).
+Nombra un país que empiece por {x} (en inglés).
+说出一个英文名以 {x} 开头的国家。
+Назовите страну на букву {x} (по-английски).
+
+Name a country that ends in {x}.
+Noem een land dat eindigt op {x} (Engels).
+{x} ile biten bir ülke söyle (İngilizce).
+Nenne ein Land, das auf {x} endet (englisch).
+Nombra un país que termine en {x} (en inglés).
+说出一个英文名以 {x} 结尾的国家。
+Назовите страну, чьё английское название кончается на {x}.
+
+the letter O
+de letter O
+O harfi
+den Buchstaben O
+la letra O
+字母 O
+букву O
+
+the letter N
+de letter N
+N harfi
+den Buchstaben N
+la letra N
+字母 N
+букву N
+
+the letter E
+de letter E
+E harfi
+den Buchstaben E
+la letra E
+字母 E
+букву E
+
+the letter Y
+de letter Y
+Y harfi
+den Buchstaben Y
+la letra Y
+字母 Y
+букву Y
+
+the letter I
+de letter I
+I harfi
+den Buchstaben I
+la letra I
+字母 I
+букву I
+
+Name a country with exactly four letters.
+Noem een land van precies vier letters (Engels).
+Tam dört harfli bir ülke söyle (İngilizce).
+Nenne ein Land mit genau vier Buchstaben (englisch).
+Nombra un país de exactamente cuatro letras (en inglés).
+说出一个英文名恰好四个字母的国家。
+Назовите страну ровно из четырёх букв (по-английски).
+
+Name a country with exactly five letters.
+Noem een land van precies vijf letters (Engels).
+Tam beş harfli bir ülke söyle (İngilizce).
+Nenne ein Land mit genau fünf Buchstaben (englisch).
+Nombra un país de exactamente cinco letras (en inglés).
+说出一个英文名恰好五个字母的国家。
+Назовите страну ровно из пяти букв (по-английски).
+
+Name a country with exactly six letters.
+Noem een land van precies zes letters (Engels).
+Tam altı harfli bir ülke söyle (İngilizce).
+Nenne ein Land mit genau sechs Buchstaben (englisch).
+Nombra un país de exactamente seis letras (en inglés).
+说出一个英文名恰好六个字母的国家。
+Назовите страну ровно из шести букв (по-английски).
+
+Name a country with two or more words in its name.
+Noem een land met twee of meer woorden in de naam.
+Adında iki veya daha fazla kelime olan bir ülke söyle.
+Nenne ein Land, dessen Name aus zwei oder mehr Wörtern besteht.
+Nombra un país cuyo nombre tenga dos o más palabras.
+说出一个英文名含两个以上单词的国家。
+Назовите страну, чьё название из двух и более слов.
+
+Name a country with more than 80 million people.
+Noem een land met meer dan 80 miljoen inwoners.
+80 milyondan fazla nüfuslu bir ülke söyle.
+Nenne ein Land mit über 80 Millionen Einwohnern.
+Nombra un país con más de 80 millones de habitantes.
+说出一个人口超过 8000 万的国家。
+Назовите страну с населением больше 80 миллионов.
+
+Name a country with fewer than 500,000 people.
+Noem een land met minder dan 500.000 inwoners.
+500.000'den az nüfuslu bir ülke söyle.
+Nenne ein Land mit weniger als 500.000 Einwohnern.
+Nombra un país con menos de 500 000 habitantes.
+说出一个人口少于 50 万的国家。
+Назовите страну с населением меньше 500 000.
+
+Name a country with no land borders.
+Noem een land zonder landgrenzen.
+Kara sınırı olmayan bir ülke söyle.
+Nenne ein Land ohne Landgrenzen.
+Nombra un país sin fronteras terrestres.
+说出一个没有陆地边界的国家。
+Назовите страну без сухопутных границ.
+
+Name a country that borders {x}.
+Noem een land dat aan {x} grenst.
+{x} ile sınırı olan bir ülke söyle.
+Nenne ein Nachbarland von {x}.
+Nombra un país que limite con {x}.
+说出一个与 {x} 接壤的国家。
+Назовите соседа страны {x}.
+
+Name a country with a king, queen, prince, emperor or other monarch as head of state.
+Noem een land met een koning, koningin, prins, keizer of andere vorst als staatshoofd.
+Devlet başkanı kral, kraliçe, prens, imparator ya da başka bir hükümdar olan bir ülke söyle.
+Nenne ein Land mit König, Königin, Fürst, Kaiser oder anderem Monarchen als Staatsoberhaupt.
+Nombra un país con un rey, reina, príncipe, emperador u otro monarca como jefe de Estado.
+说出一个以国王、女王、亲王、天皇等君主为元首的国家。
+Назовите страну с королём, королевой, князем, императором или иным монархом во главе.
+
+Name a country in the European Union.
+Noem een land in de Europese Unie.
+Avrupa Birliği'nde bir ülke söyle.
+Nenne ein EU-Land.
+Nombra un país de la Unión Europea.
+说出一个欧盟国家。
+Назовите страну Евросоюза.
+
+Name a European Union country that pays with the euro.
+Noem een EU-land dat met de euro betaalt.
+Avro kullanan bir AB ülkesi söyle.
+Nenne ein EU-Land, das mit dem Euro zahlt.
+Nombra un país de la UE que use el euro.
+说出一个使用欧元的欧盟国家。
+Назовите страну ЕС с евро.
+
+Name a country on the equator, on land or at sea.
+Noem een land op de evenaar, op land of op zee.
+Ekvator üzerinde (karada ya da denizde) bir ülke söyle.
+Nenne ein Land am Äquator, an Land oder auf See.
+Nombra un país en el ecuador, en tierra o en el mar.
+说出一个赤道穿过（陆地或海域）的国家。
+Назовите страну на экваторе (по суше или морю).
+
+Name a country where Spanish is an official or national language.
+Noem een land waar Spaans officiële of nationale taal is.
+İspanyolcanın resmî veya ulusal dil olduğu bir ülke söyle.
+Nenne ein Land mit Spanisch als Amts- oder Nationalsprache.
+Nombra un país donde el español sea lengua oficial o nacional.
+说出一个以西班牙语为官方或国语的国家。
+Назовите страну, где испанский — официальный или национальный язык.
+
+Name a country where Portuguese is an official language.
+Noem een land waar Portugees een officiële taal is.
+Portekizcenin resmî dil olduğu bir ülke söyle.
+Nenne ein Land mit Portugiesisch als Amtssprache.
+Nombra un país donde el portugués sea oficial.
+说出一个以葡萄牙语为官方语言的国家。
+Назовите страну с португальским как официальным.
+
+Place each event before, between or after the ones that are already there.
+Zet elke gebeurtenis voor, tussen of na de gebeurtenissen die er al staan.
+Her olayı mevcut olayların öncesine, arasına ya da sonrasına yerleştir.
+Ordne jedes Ereignis vor, zwischen oder nach den vorhandenen ein.
+Coloca cada suceso antes, entre o después de los que ya están.
+把每个事件放到已有事件之前、之间或之后。
+Ставьте каждое событие до, между или после уже расставленных.
+
+Before this
+Hiervóór
+Bundan önce
+Davor
+Antes de esto
+在此之前
+До этого
+
+After this
+Hierna
+Bundan sonra
+Danach
+Después de esto
+在此之后
+После этого
+
+In between
+Ertussen
+Arada
+Dazwischen
+En medio
+在两者之间
+Между ними
+
+{n} of 7 placed
+{n} van 7 geplaatst
+7'den {n} yerleştirildi
+{n} von 7 eingeordnet
+{n} de 7 colocados
+已放置 {n}/7
+Расставлено {n} из 7
+
+{n} right
+{n} goed
+{n} doğru
+{n} richtig
+{n} aciertos
+答对 {n}
+Верно: {n}
+
+Convert units in TropUnits
+Eenheden omrekenen in TropUnits
+TropUnits'te birim çevir
+Einheiten in TropUnits umrechnen
+Convierte unidades en TropUnits
+在 TropUnits 换算单位
+Переводите единицы в TropUnits
+
+Slide to your best guess. You don't need to be exact: close already scores well.
+Schuif naar je beste schatting. Je hoeft niet precies te zijn: dichtbij levert al veel op.
+En iyi tahminine kaydır. Tam olmasına gerek yok: yakın olmak da iyi puan.
+Schiebe zu deiner besten Schätzung. Genau muss es nicht sein: Nah dran zählt auch.
+Desliza hasta tu mejor estimación. No hace falta ser exacto: acercarse ya puntúa.
+滑动到你的最佳估计。不必完全精确：接近就能得高分。
+Двигайте ползунок к догадке. Точность не обязательна: близко — уже хорошо.
+
+you said {x}
+jij zei {x}
+senin cevabın {x}
+du sagtest {x}
+dijiste {x}
+你猜的是 {x}
+ваш ответ: {x}
+
+More logic in Sudoku
+Meer logica in Sudoku
+Sudoku'da daha çok mantık
+Mehr Logik beim Sudoku
+Más lógica en Sudoku
+数独里有更多逻辑题
+Больше логики в судоку
+
+Place seven lanterns: one in every row, every column and every colour. They may not touch, not even at the corners. Tap once for a dot, twice for a lantern. There's always exactly one solution.
+Plaats zeven lantaarns: één in elke rij, kolom en kleur. Ze mogen elkaar niet raken, ook niet op de hoeken. Eén tik is een stip, twee is een lantaarn. Er is altijd precies één oplossing.
+Yedi fener yerleştir: her satır, sütun ve renkte birer tane. Köşeden bile değemezler. Bir dokunuş nokta, iki dokunuş fener. Her zaman tek çözüm var.
+Setze sieben Laternen: je eine pro Zeile, Spalte und Farbe. Sie dürfen sich nicht berühren, auch nicht an den Ecken. Einmal tippen: Punkt, zweimal: Laterne. Es gibt immer genau eine Lösung.
+Coloca siete faroles: uno en cada fila, columna y color. No pueden tocarse, ni siquiera en las esquinas. Un toque pone un punto, dos un farol. Siempre hay una única solución.
+放七盏灯笼：每行、每列、每种颜色各一盏。不能相邻，连对角也不行。点一下是圆点，点两下是灯笼。总有唯一解。
+Расставьте семь фонарей: по одному в каждой строке, столбце и цвете. Они не должны касаться даже углами. Один тап — точка, два — фонарь. Решение всегда одно.
+
+lantern
+lantaarn
+fener
+Laterne
+farol
+灯笼
+фонарь
+
+dot
+stip
+nokta
+Punkt
+punto
+圆点
+точка
+
+clashes
+botst
+çakışıyor
+Konflikt
+choca
+冲突
+конфликт
+
+More maths in TropUnits
+Meer rekenen in TropUnits
+TropUnits'te daha çok matematik
+Mehr Rechnen in TropUnits
+Más cálculo en TropUnits
+TropUnits 里有更多数学
+Больше математики в TropUnits
+
+Tap a number, then + − × ÷, then another number. Reach the target, or get as close as you can. You don't have to use all six. No fractions and nothing below zero.
+Tik een getal, dan + − × ÷, dan nog een getal. Haal het doel of kom zo dicht mogelijk. Je hoeft niet alle zes te gebruiken. Geen breuken en niets onder nul.
+Bir sayıya, sonra + − × ÷'ye, sonra başka bir sayıya dokun. Hedefe ulaş ya da olabildiğince yaklaş. Altısını da kullanman gerekmez. Kesir ve sıfır altı yok.
+Tippe eine Zahl, dann + − × ÷, dann eine weitere. Erreiche das Ziel oder komme möglichst nah. Du musst nicht alle sechs nutzen. Keine Brüche, nichts unter null.
+Toca un número, luego + − × ÷ y otro número. Alcanza el objetivo o acércate todo lo posible. No hace falta usar los seis. Sin fracciones ni negativos.
+点一个数，再点 + − × ÷，再点另一个数。达到目标或尽量接近。不必用完六个数。不能有分数和负数。
+Нажмите число, затем + − × ÷, затем другое число. Получите цель или подойдите ближе. Все шесть использовать не обязательно. Без дробей и чисел ниже нуля.
+
+nothing yet
+nog niets
+henüz yok
+noch nichts
+nada aún
+暂无
+пока ничего
+
+Yours:
+Die van jou:
+Seninki:
+Deins:
+Lo tuyo:
+你的解法：
+Ваше:
+
+One way: {x}
+Eén manier: {x}
+Bir yol: {x}
+Ein Weg: {x}
+Una forma: {x}
+一种解法：{x}
+Один способ: {x}
+
+plus
+plus
+artı
+plus
+más
+加
+плюс
+
+minus
+min
+eksi
+minus
+menos
+减
+минус
+
+times
+keer
+çarpı
+mal
+por
+乘
+умножить
+
+divided by
+gedeeld door
+bölü
+geteilt durch
+entre
+除以
+разделить на
+
+Stop with {n}
+Stoppen met {n}
+{n} ile bitir
+Mit {n} aufhören
+Terminar con {n}
+以 {n} 结束
+Остановиться на {n}
+
+Make
+Maak
+Hedef
+Erreiche
+Consigue
+目标
+Получите
+
+That isn't a whole number
+Dat is geen geheel getal
+Bu tam sayı değil
+Das ist keine ganze Zahl
+Eso no es un número entero
+那不是整数
+Это не целое число
+
+That goes to zero or below
+Dat wordt nul of lager
+Sıfır ya da altı olur
+Das ergibt null oder weniger
+Eso da cero o menos
+结果为零或更小
+Получится ноль или меньше
+
+How many dots? You get two seconds.
+Hoeveel stippen? Je krijgt twee seconden.
+Kaç nokta? İki saniyen var.
+Wie viele Punkte? Du hast zwei Sekunden.
+¿Cuántos puntos? Tienes dos segundos.
+有多少个点？给你两秒。
+Сколько точек? У вас две секунды.
+
+Dots
+Stippen
+Noktalar
+Punkte
+Puntos
+圆点
+Точки
+
+Number of dots
+Aantal stippen
+Nokta sayısı
+Anzahl der Punkte
+Número de puntos
+点的数量
+Число точек
+
+{n} dots, you said {n1}
+{n} stippen, jij zei {n1}
+{n} nokta, sen {n1} dedin
+{n} Punkte, du sagtest {n1}
+{n} puntos, dijiste {n1}
+实际 {n} 个点，你说 {n1}
+Точек {n}, вы сказали {n1}
+
+{n}°, yours was {n1}°
+{n}°, jij had {n1}°
+{n}°, seninki {n1}°
+{n}°, deins war {n1}°
+{n}°, el tuyo fue {n1}°
+实际 {n}°，你的是 {n1}°
+{n}°, у вас {n1}°
+
+Put the mark at {n}% of the line
+Zet de markering op {n}% van de lijn
+İşareti çizginin %{n} noktasına koy
+Setze die Marke auf {n} % der Linie
+Pon la marca en el {n} % de la línea
+把标记放在线段的 {n}% 处
+Поставьте метку на {n}% линии
+
+{n}%, yours was {n1}%
+{n}%, jij had {n1}%
+%{n}, seninki %{n1}
+{n} %, deins war {n1} %
+{n} %, el tuyo fue {n1} %
+实际 {n}%，你的是 {n1}%
+{n}%, у вас {n1}%
+
+Remember this colour, then mix it again
+Onthoud deze kleur en meng hem opnieuw
+Bu rengi aklında tut, sonra yeniden karıştır
+Merk dir diese Farbe und mische sie neu
+Memoriza este color y vuelve a mezclarlo
+记住这个颜色，然后重新调出它
+Запомните цвет и смешайте его снова
+
+left is the original, right is yours
+links het origineel, rechts die van jou
+solda orijinal, sağda seninki
+links das Original, rechts deins
+izquierda el original, derecha el tuyo
+左为原色，右为你的
+слева оригинал, справа ваш
+
+Where will the ball land? Tap the ground.
+Waar komt de bal neer? Tik op de grond.
+Top nereye düşecek? Yere dokun.
+Wo landet der Ball? Tippe auf den Boden.
+¿Dónde caerá la pelota? Toca el suelo.
+球会落在哪里？点地面。
+Куда упадёт мяч? Нажмите на землю.
+
+right on the spot
+precies goed
+tam yerinde
+genau getroffen
+justo en el sitio
+正中落点
+точно в цель
+
+{n}% of the field too far
+{n}% van het veld te ver
+sahanın %{n}'i kadar uzak
+{n} % des Felds zu weit
+{n} % del campo de más
+偏远场地的 {n}%
+перелёт на {n}% поля
+
+{n}% of the field too short
+{n}% van het veld te kort
+sahanın %{n}'i kadar kısa
+{n} % des Felds zu kurz
+{n} % del campo de menos
+偏近场地的 {n}%
+недолёт на {n}% поля
+
+Four beats, then keep the same rhythm for eight taps
+Vier tellen, houd dan hetzelfde ritme aan voor acht tikken
+Dört vuruş, sonra sekiz dokunuşta aynı ritmi sürdür
+Vier Schläge, dann halte den Takt für acht Tipper
+Cuatro pulsos; después mantén el ritmo con ocho toques
+先听四拍，再按同样节奏点八下
+Четыре удара, затем повторите ритм восемью тапами
+
+Now you, 8 taps
+Nu jij, 8 tikken
+Sıra sende, 8 dokunuş
+Jetzt du, 8 Tipper
+Ahora tú, 8 toques
+轮到你，点 8 下
+Теперь вы, 8 тапов
+
+{n} beats a minute, you kept {n1}
+{n} tellen per minuut, jij hield {n1} aan
+dakikada {n} vuruş, sen {n1} tuttun
+{n} Schläge pro Minute, du hattest {n1}
+{n} pulsos por minuto; llevaste {n1}
+每分钟 {n} 拍，你保持了 {n1}
+{n} ударов в минуту, у вас {n1}
+
+Five quick tests of your eye and your timing: things like counting dots, judging an angle or keeping a beat.
+Vijf snelle tests van je oog en timing: stippen tellen, een hoek schatten of een ritme aanhouden.
+Göz ve zamanlama için beş hızlı test: nokta saymak, açı tahmin etmek, ritim tutmak gibi.
+Fünf schnelle Tests für Auge und Timing: Punkte zählen, Winkel schätzen oder den Takt halten.
+Cinco pruebas rápidas de ojo y ritmo: contar puntos, calcular un ángulo o llevar el compás.
+五个快速的眼力和节奏测试：数点、估角度、打拍子等。
+Пять быстрых тестов на глазомер и чувство ритма: считать точки, оценивать угол, держать темп.
+
+More tests in TropBench
+Meer tests in TropBench
+TropBench'te daha çok test
+Mehr Tests in TropBench
+Más pruebas en TropBench
+TropBench 里有更多测试
+Больше тестов в TropBench
+
+Five hard questions, {n} seconds each.
+Vijf lastige vragen, elk {n} seconden.
+Beş zor soru, her biri {n} saniye.
+Fünf schwere Fragen, je {n} Sekunden.
+Cinco preguntas difíciles, {n} segundos cada una.
+五道难题，每题 {n} 秒。
+Пять трудных вопросов по {n} секунд.
+
+Two puzzles. One wrong move and the boss strikes.
+Twee puzzels. Eén foute zet en de eindbaas slaat toe.
+İki bulmaca. Bir yanlış hamlede patron vurur.
+Zwei Rätsel. Ein falscher Zug und der Boss schlägt zu.
+Dos problemas. Un movimiento erróneo y el jefe ataca.
+两道残局。走错一步 Boss 就出手。
+Две задачи. Один неверный ход — и босс бьёт.
+
+Three pins. Each has to land within {n} km.
+Drie spelden. Elk moet binnen {n} km landen.
+Üç iğne. Her biri {n} km içinde olmalı.
+Drei Nadeln. Jede muss innerhalb von {n} km landen.
+Tres marcadores. Cada uno debe caer a menos de {n} km.
+三枚图钉。每枚须落在 {n} 公里内。
+Три метки. Каждая — не дальше {n} км.
+
+Reaction
+Reactie
+Tepki
+Reaktion
+Reflejos
+反应
+Реакция
+
+Tap the target the moment it shows up. Too early or too slow costs a heart.
+Tik het doel aan zodra het verschijnt. Te vroeg of te laat kost een hart.
+Hedef belirir belirmez dokun. Erken ya da geç kalmak bir kalp götürür.
+Tippe das Ziel an, sobald es erscheint. Zu früh oder zu spät kostet ein Herz.
+Toca el objetivo en cuanto aparezca. Demasiado pronto o lento cuesta un corazón.
+目标一出现就点。太早或太慢扣一颗心。
+Нажмите на цель, как только она появится. Рано или поздно — минус сердце.
+
+{n} hearts left
+{n} harten over
+{n} kalp kaldı
+{n} Herzen übrig
+quedan {n} corazones
+剩 {n} 颗心
+Осталось сердец: {n}
+
+And without losing a heart.
+En zonder een hart te verliezen.
+Hem de hiç kalp kaybetmeden.
+Und ohne ein Herz zu verlieren.
+Y sin perder un corazón.
+而且一颗心都没丢。
+И без потери сердец.
+
+Beaten! “{x}”
+Verslagen! “{x}”
+Yenildi! “{x}”
+Besiegt! „{x}“
+¡Vencido! “{x}”
+已击败！“{x}”
+Повержен! «{x}»
+
+A new boss moves in on Monday.
+Maandag trekt er een nieuwe eindbaas in.
+Pazartesi yeni bir patron gelir.
+Montag zieht ein neuer Boss ein.
+El lunes llega un jefe nuevo.
+周一会有新 Boss。
+В понедельник придёт новый босс.
+
+Start the fight
+Begin het gevecht
+Dövüşü başlat
+Kampf beginnen
+Empezar la pelea
+开战
+Начать бой
+
+Your best: {x}
+Jouw beste: {x}
+En iyin: {x}
+Dein Bestwert: {x}
+Tu mejor: {x}
+你的最佳：{x}
+Ваш рекорд: {x}
+
+{n} tries left, until {x}. Every try has new questions.
+Nog {n} pogingen, tot {x}. Elke poging heeft nieuwe vragen.
+{x} tarihine kadar {n} hak kaldı. Her denemede yeni sorular var.
+Noch {n} Versuche bis {x}. Jeder Versuch hat neue Fragen.
+Quedan {n} intentos hasta el {x}. Cada intento trae preguntas nuevas.
+还剩 {n} 次机会，截止 {x}。每次都有新题。
+Осталось попыток: {n}, до {x}. Каждый раз новые вопросы.
+
+{n} wins this week.
+{n} zeges deze week.
+Bu hafta {n} zafer.
+{n} Siege diese Woche.
+{n} victorias esta semana.
+本周胜 {n} 次。
+Побед на этой неделе: {n}.
+
+You're out of tries. Your best was {n} hits. A new boss moves in on Monday.
+Je pogingen zijn op. Je beste was {n} treffers. Maandag komt er een nieuwe eindbaas.
+Hakkın kalmadı. En iyin {n} isabetti. Pazartesi yeni patron gelir.
+Keine Versuche mehr. Dein Bestwert: {n} Treffer. Montag kommt ein neuer Boss.
+No te quedan intentos. Tu mejor marca fueron {n} golpes. El lunes llega un jefe nuevo.
+机会用完了。最好成绩 {n} 击。周一会有新 Boss。
+Попытки кончились. Лучший результат — {n} ударов. В понедельник новый босс.
+
+The boss has {n} of {n1} health left
+De eindbaas heeft nog {n} van {n1} levens
+Patronun {n1} canından {n} kaldı
+Der Boss hat noch {n} von {n1} Leben
+Al jefe le quedan {n} de {n1} de vida
+Boss 剩余生命 {n}/{n1}
+У босса осталось здоровья {n} из {n1}
+
+Hit!
+Raak!
+Vurdun!
+Treffer!
+¡Golpe!
+命中！
+Удар!
+
+Ouch, you lose a heart.
+Au, je verliest een hart.
+Ah, bir kalp kaybettin.
+Autsch, du verlierst ein Herz.
+Ay, pierdes un corazón.
+哎呀，丢了一颗心。
+Ой, минус сердце.
+
+See how it ended
+Bekijk de afloop
+Sonucu gör
+Ende ansehen
+Ver cómo acabó
+查看结局
+Чем всё кончилось
+
+Next round
+Volgende ronde
+Sıradaki tur
+Nächste Runde
+Siguiente ronda
+下一轮
+Следующий раунд
+
+{x} got you after {n} hits
+{x} had je te pakken na {n} treffers
+{x} seni {n} isabetten sonra yakaladı
+{x} hat dich nach {n} Treffern erwischt
+{x} te atrapó tras {n} golpes
+{x} 在你打出 {n} 击后击败了你
+{x} одолел вас после {n} ударов
+
+Time's up. It's {x}.
+De tijd is om. Het is {x}.
+Süre doldu. Cevap {x}.
+Zeit abgelaufen. Es ist {x}.
+Se acabó el tiempo. Es {x}.
+时间到。答案是 {x}。
+Время вышло. Это {x}.
+
+White to play. Find the best move.
+Wit aan zet. Vind de beste zet.
+Sıra beyazda. En iyi hamleyi bul.
+Weiß am Zug. Finde den besten Zug.
+Juegan las blancas. Encuentra la mejor jugada.
+白方走。找出最佳着法。
+Ход белых. Найдите лучший ход.
+
+Black to play. Find the best move.
+Zwart aan zet. Vind de beste zet.
+Sıra siyahta. En iyi hamleyi bul.
+Schwarz am Zug. Finde den besten Zug.
+Juegan las negras. Encuentra la mejor jugada.
+黑方走。找出最佳着法。
+Ход чёрных. Найдите лучший ход.
+
+The move was {x} to {x1}.
+De zet was {x} naar {x1}.
+Hamle {x} → {x1} idi.
+Der Zug war {x} nach {x1}.
+La jugada era {x} a {x1}.
+正确着法是 {x} 到 {x1}。
+Ход был: {x} — {x1}.
+
+Solved.
+Opgelost.
+Çözüldü.
+Gelöst.
+Resuelto.
+已解出。
+Решено.
+
+Next target
+Volgend doel
+Sıradaki hedef
+Nächstes Ziel
+Siguiente objetivo
+下一个目标
+Следующая цель
+
+I'm ready
+Ik ben er klaar voor
+Hazırım
+Ich bin bereit
+Estoy listo
+准备好了
+Я готов
+
+Wait for it…
+Wacht even…
+Bekle…
+Warte…
+Espera…
+等一下…
+Ждите…
+
+Too slow. You had {n} ms.
+Te langzaam. Je had {n} ms.
+Çok yavaş. {n} ms'n vardı.
+Zu langsam. Du hattest {n} ms.
+Demasiado lento. Tenías {n} ms.
+太慢了。限时 {n} 毫秒。
+Слишком медленно. Было {n} мс.
+
+Too early.
+Te vroeg.
+Çok erken.
+Zu früh.
+Demasiado pronto.
+太早了。
+Слишком рано.
+
+Beginner's luck.
+Beginnersgeluk.
+Acemi şansı.
+Anfängerglück.
+La suerte del principiante.
+新手的运气。
+Везение новичка.
+
+I knew that one, too.
+Die wist ik ook.
+Onu ben de biliyordum.
+Das wusste ich auch.
+Esa también la sabía.
+这个我也知道。
+Это я тоже знал.
+
+You moved my king!
+Je hebt mijn koning verzet!
+Şahımı oynattın!
+Du hast meinen König bewegt!
+¡Has movido mi rey!
+你动了我的王！
+Вы сдвинули моего короля!
+
+I was lost anyway.
+Ik was toch al verdwaald.
+Zaten kaybolmuştum.
+Ich war sowieso verloren.
+Ya estaba perdido de todos modos.
+反正我早就迷路了。
+Я и так заблудился.
+
+I blinked. It happens.
+Ik knipperde. Kan gebeuren.
+Göz kırptım. Olur böyle.
+Ich hab geblinzelt. Passiert.
+Parpadeé. Pasa.
+我眨了下眼，难免的。
+Я моргнул. Бывает.
+
+Ask me again next week.
+Vraag het me volgende week weer.
+Haftaya tekrar sor.
+Frag mich nächste Woche nochmal.
+Pregúntame otra vez la semana que viene.
+下周再来问我。
+Спросите на следующей неделе.
+
+Wait… is it over?
+Wacht… is het voorbij?
+Bir dakika… bitti mi?
+Moment… ist es vorbei?
+Espera… ¿ya terminó?
+等等……结束了？
+Погодите… уже всё?
+
+A fair result, sadly.
+Een eerlijke uitslag, helaas.
+Ne yazık ki adil bir sonuç.
+Leider ein gerechtes Ergebnis.
+Un resultado justo, por desgracia.
+可惜，结果很公平。
+Увы, всё честно.
+
+My head hurts.
+Mijn hoofd doet pijn.
+Başım ağrıyor.
+Mein Kopf tut weh.
+Me duele la cabeza.
+我头疼。
+У меня болит голова.
+
+The office is closed.
+Het kantoor is gesloten.
+Ofis kapalı.
+Das Büro ist geschlossen.
+La oficina está cerrada.
+办公室关门了。
+Контора закрыта.
+
+You knocked my toof out!
+Je sloeg m'n tand eruit!
+Dişimi kırdın!
+Du hast mir den Zahn ausgeschlagen!
+¡Me has saltado el diente!
+你把我的牙打掉了！
+Вы выбили мне зуб!
+
+I'm all crumbs.
+Ik lig in kruimels.
+Kırıntılara döndüm.
+Ich bin nur noch Krümel.
+Estoy hecha migas.
+我碎成渣了。
+Я вся в крошках.
+
+has water
+met water
+su var
+mit Wasser
+con agua
+有水
+с водой
+
+dry
+droog
+kuru
+trocken
+seco
+干
+сухо
+
+crossed out
+doorgestreept
+üstü çizili
+durchgestrichen
+tachado
+已划掉
+зачёркнуто
+
+empty
+leeg
+boş
+leer
+vacío
+空
+пусто
+
+on the line
+op de lijn
+çizgide
+auf der Linie
+en la línea
+在线上
+на линии
+
+comes later
+komt later
+sonra gelir
+kommt später
+viene después
+稍后出现
+позже
+
+Real codes in TropSecret
+Echte codes in TropSecret
+TropSecret'te gerçek şifreler
+Echte Codes in TropSecret
+Códigos reales en TropSecret
+TropSecret 里有真正的密码
+Настоящие шифры в TropSecret
+
+right place, right colour
+juiste plek, juiste kleur
+doğru yer, doğru renk
+richtige Stelle, richtige Farbe
+sitio y color correctos
+位置和颜色都对
+верные место и цвет
+
+wrong place
+verkeerde plek
+yanlış yer
+falsche Stelle
+lugar incorrecto
+位置不对
+не то место
+
+tap to remove
+tik om te verwijderen
+kaldırmak için dokun
+zum Entfernen tippen
+toca para quitar
+点按移除
+нажмите, чтобы убрать
+
+Solved the daily puzzle
+Dagpuzzel opgelost
+Günlük bulmaca çözüldü
+Tagesrätsel gelöst
+Puzle diario resuelto
+今日谜题已解出
+Головоломка дня решена
+
+red
+rood
+kırmızı
+rot
+rojo
+红
+красный
+
+orange
+oranje
+turuncu
+orange
+naranja
+橙
+оранжевый
+
+yellow
+geel
+sarı
+gelb
+amarillo
+黄
+жёлтый
+
+green
+groen
+yeşil
+grün
+verde
+绿
+зелёный
+
+blue
+blauw
+mavi
+blau
+azul
+蓝
+синий
+
+purple
+paars
+mor
+lila
+morado
+紫
+фиолетовый
+
+Row {n}, column {n1}, {x}
+Rij {n}, kolom {n1}, {x}
+{n}. satır, {n1}. sütun, {x}
+Zeile {n}, Spalte {n1}, {x}
+Fila {n}, columna {n1}, {x}
+第 {n} 行第 {n1} 列，{x}
+Строка {n}, столбец {n1}, {x}
+
