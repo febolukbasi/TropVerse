@@ -13494,3 +13494,805 @@ Los cambios se guardan solos.
 更改自动保存。
 Изменения сохраняются сами.
 
+# TravelTropia: planner screens 3
+
+Meet-ups can't be reached right now – showing what we have.
+Ontmoetingen zijn nu niet bereikbaar; we tonen wat we hebben.
+Buluşmalara şu an ulaşılamıyor; eldekiler gösteriliyor.
+Treffen sind gerade nicht erreichbar – wir zeigen, was da ist.
+No se puede acceder a los encuentros: mostramos lo que hay.
+暂时无法连接聚会数据，显示已有内容。
+Встречи сейчас недоступны — показываем то, что есть.
+
+You can view meet-ups but not post here – ask the owner for Contributor access.
+Je kunt hier ontmoetingen bekijken maar niet plaatsen; vraag de eigenaar om bijdragerstoegang.
+Buluşmaları görebilirsin ama burada paylaşamazsın; sahibinden Katkıcı erişimi iste.
+Du kannst Treffen ansehen, aber nicht posten – bitte den Inhaber um Mitwirkenden-Zugriff.
+Puedes ver encuentros pero no publicar: pide al propietario acceso de colaborador.
+这里只能查看聚会，不能发布；请向所有者申请贡献者权限。
+Можно смотреть встречи, но не публиковать: попросите у владельца доступ участника.
+
+Live board.
+Live prikbord.
+Canlı pano.
+Live-Pinnwand.
+Tablón en vivo.
+实时公告板。
+Живая доска.
+
+Shared board.
+Gedeeld prikbord.
+Ortak pano.
+Gemeinsame Pinnwand.
+Tablón compartido.
+共享公告板。
+Общая доска.
+
+(you can view only)
+(alleen bekijken)
+(yalnız görüntüleyebilirsin)
+(nur ansehen)
+(solo lectura)
+（仅可查看）
+(только просмотр)
+
+Your trip cities:
+Steden van je reis:
+Gezi şehirlerin:
+Städte deiner Reise:
+Ciudades de tu viaje:
+你的行程城市：
+Города поездки:
+
+Loading meet-ups…
+Ontmoetingen laden…
+Buluşmalar yükleniyor…
+Treffen werden geladen…
+Cargando encuentros…
+正在加载聚会…
+Загрузка встреч…
+
+Hosted by
+Georganiseerd door
+Düzenleyen
+Veranstaltet von
+Organizado por
+发起人
+Организатор
+
+a traveller
+een reiziger
+bir gezgin
+einem Reisenden
+un viajero
+一位旅行者
+путешественник
+
+Contact:
+Contact:
+İletişim:
+Kontakt:
+Contacto:
+联系方式：
+Контакт:
+
+Join
+Meedoen
+Katıl
+Mitmachen
+Unirme
+加入
+Присоединиться
+
+Invite
+Uitnodigen
+Davet et
+Einladen
+Invitar
+邀请
+Пригласить
+
+Pick from my trips
+Kies uit mijn reizen
+Gezilerimden seç
+Aus meinen Reisen wählen
+Elegir de mis viajes
+从我的行程中选择
+Выбрать из моих поездок
+
+— choose a day of a trip —
+— kies een dag van een reis —
+— bir gezi günü seç —
+— Reisetag wählen —
+— elige un día de un viaje —
+— 选择行程中的一天 —
+— выберите день поездки —
+
+Max people
+Max. aantal mensen
+En fazla kişi
+Max. Personen
+Máx. personas
+人数上限
+Макс. человек
+
+Meeting point
+Trefpunt
+Buluşma noktası
+Treffpunkt
+Punto de encuentro
+集合地点
+Место встречи
+
+(a public place)
+(een openbare plek)
+(herkese açık bir yer)
+(ein öffentlicher Ort)
+(un lugar público)
+（公共场所）
+(общественное место)
+
+(optional – only shown to people who join, e.g. Instagram handle)
+(optioneel, alleen zichtbaar voor deelnemers, bijv. Instagram-naam)
+(isteğe bağlı; yalnız katılanlar görür, ör. Instagram adı)
+(optional – nur für Teilnehmende sichtbar, z. B. Instagram)
+(opcional, solo lo ven quienes se unen, p. ej., Instagram)
+（选填，仅参加者可见，如 Instagram 账号）
+(необязательно, видят только участники, напр. ник в Instagram)
+
+You'll appear as
+Je verschijnt als
+Şu adla görünürsün:
+Du erscheinst als
+Aparecerás como
+你将显示为
+Вас увидят как
+
+. Avoid sharing your hotel or room number.
+. Deel liever niet je hotel of kamernummer.
+. Otel veya oda numaranı paylaşma.
+. Teile lieber nicht dein Hotel oder die Zimmernummer.
+. Evita compartir tu hotel o número de habitación.
+。请勿透露酒店或房间号。
+. Не сообщайте отель и номер комнаты.
+
+Post meet-up
+Ontmoeting plaatsen
+Buluşmayı paylaş
+Treffen posten
+Publicar encuentro
+发布聚会
+Опубликовать встречу
+
+Mark as visited
+Markeer als bezocht
+Gezildi olarak işaretle
+Als besucht markieren
+Marcar como visitado
+标记为去过
+Отметить посещённым
+
+On wishlist
+Op verlanglijst
+İstek listesinde
+Auf der Wunschliste
+En deseos
+已在愿望清单
+В списке желаний
+
+Add to wishlist
+Op verlanglijst zetten
+İstek listesine ekle
+Auf die Wunschliste
+Añadir a deseos
+加入愿望清单
+В список желаний
+
+Build your own itinerary
+Stel je eigen reisplan samen
+Kendi gezi planını oluştur
+Eigenen Reiseplan bauen
+Crea tu propio itinerario
+自定义你的行程
+Составьте свой маршрут
+
+e.g. Summer in Scandinavia
+bijv. Zomer in Scandinavië
+ör. İskandinavya'da yaz
+z. B. Sommer in Skandinavien
+p. ej., Verano en Escandinavia
+例如：北欧之夏
+напр. Лето в Скандинавии
+
+You can add more countries and co-travellers afterwards.
+Landen en reisgenoten kun je later toevoegen.
+Daha sonra ülke ve yol arkadaşı ekleyebilirsin.
+Weitere Länder und Mitreisende kannst du später hinzufügen.
+Luego puedes añadir países y acompañantes.
+之后可添加更多国家和同行者。
+Страны и спутников можно добавить позже.
+
+…or number of days
+…of aantal dagen
+…veya gün sayısı
+…oder Anzahl Tage
+…o número de días
+……或天数
+…или число дней
+
+Settings & profile
+Instellingen & profiel
+Ayarlar ve profil
+Einstellungen & Profil
+Ajustes y perfil
+设置与资料
+Настройки и профиль
+
+Looking up
+Opzoeken
+Aranıyor
+Suche
+Buscando
+正在查找
+Поиск
+
+Couldn't find that place – try a nearby bigger city
+Plek niet gevonden; probeer een grotere stad in de buurt
+Yer bulunamadı; yakındaki büyük bir şehri dene
+Ort nicht gefunden – probiere eine größere Stadt in der Nähe
+No encontramos el lugar: prueba una ciudad grande cercana
+找不到该地点，请试试附近较大的城市
+Место не найдено — попробуйте крупный город рядом
+
+Already in your comparison
+Staat al in je vergelijking
+Zaten karşılaştırmada
+Schon im Vergleich
+Ya está en la comparación
+已在对比中
+Уже в сравнении
+
+Comparing
+In vergelijking
+Karşılaştırılıyor
+Im Vergleich
+Comparando
+对比中
+В сравнении
+
+You can compare up to 4 places
+Je kunt maximaal 4 plekken vergelijken
+En çok 4 yer karşılaştırabilirsin
+Du kannst bis zu 4 Orte vergleichen
+Puedes comparar hasta 4 lugares
+最多可对比 4 个地点
+Можно сравнить до 4 мест
+
+You can compare up to 4 places – remove one first
+Maximaal 4 plekken; haal er eerst een weg
+En çok 4 yer; önce birini çıkar
+Maximal 4 Orte – entferne zuerst einen
+Máximo 4 lugares: quita uno primero
+最多 4 个地点，请先移除一个
+Не больше 4 мест — сначала уберите одно
+
+Couldn't find “{x}”
+“{x}” niet gevonden
+“{x}” bulunamadı
+„{x}“ nicht gefunden
+No se encontró «{x}»
+找不到“{x}”
+«{x}» не найдено
+
+Your account has been deleted
+Je account is verwijderd
+Hesabın silindi
+Dein Konto wurde gelöscht
+Se eliminó tu cuenta
+你的账户已删除
+Ваш аккаунт удалён
+
+For safety, sign out, sign in again, and then delete your account.
+Log voor de veiligheid uit, weer in en verwijder dan je account.
+Güvenlik için çıkış yap, tekrar gir ve sonra hesabı sil.
+Zur Sicherheit ab- und wieder anmelden, dann das Konto löschen.
+Por seguridad, cierra sesión, vuelve a entrar y elimina la cuenta.
+为安全起见，请退出后重新登录，再删除账户。
+Для безопасности выйдите, войдите снова и удалите аккаунт.
+
+Link copied
+Link gekopieerd
+Bağlantı kopyalandı
+Link kopiert
+Enlace copiado
+链接已复制
+Ссылка скопирована
+
+You left the trip
+Je hebt de reis verlaten
+Geziden ayrıldın
+Du hast die Reise verlassen
+Saliste del viaje
+你已退出行程
+Вы вышли из поездки
+
+You're now travel friends!
+Jullie zijn nu reisvrienden!
+Artık gezi arkadaşısınız!
+Ihr seid jetzt Reisefreunde!
+¡Ya sois amigos de viaje!
+你们现在是旅伴了！
+Теперь вы друзья по путешествиям!
+
+{x} is in your group – pick a destination!
+{x} zit in je groep: kies een bestemming!
+{x} grubunda; bir hedef seç!
+{x} ist in deiner Gruppe – wählt ein Ziel!
+{x} está en tu grupo: ¡elegid destino!
+{x} 已加入队伍，挑个目的地吧！
+{x} в вашей группе — выберите направление!
+
+Handles need 3+ letters or numbers
+Een gebruikersnaam heeft 3+ letters of cijfers nodig
+Kullanıcı adı en az 3 harf veya rakam olmalı
+Handles brauchen 3+ Buchstaben oder Ziffern
+El usuario necesita 3 o más letras o números
+用户名需至少 3 个字母或数字
+Нужно минимум 3 буквы или цифры
+
+That handle is taken – try another
+Die naam is bezet; kies een andere
+Bu ad alınmış; başkasını dene
+Handle vergeben – probiere einen anderen
+Ese usuario está ocupado: prueba otro
+该用户名已被占用
+Имя занято — попробуйте другое
+
+Couldn't change handle
+Naam wijzigen mislukt
+Kullanıcı adı değiştirilemedi
+Handle konnte nicht geändert werden
+No se pudo cambiar el usuario
+无法更改用户名
+Не удалось изменить имя
+
+Result copied – challenge your friends!
+Resultaat gekopieerd; daag je vrienden uit!
+Sonuç kopyalandı; arkadaşlarına meydan oku!
+Ergebnis kopiert – fordere deine Freunde heraus!
+Resultado copiado: ¡reta a tus amigos!
+结果已复制，去挑战好友吧！
+Результат скопирован — бросьте вызов друзьям!
+
+Couldn't find that city – pick one from the list
+Stad niet gevonden; kies er een uit de lijst
+Şehir bulunamadı; listeden seç
+Stadt nicht gefunden – aus der Liste wählen
+No encontramos la ciudad: elige de la lista
+找不到该城市，请从列表中选择
+Город не найден — выберите из списка
+
+Type a city first
+Typ eerst een stad
+Önce bir şehir yaz
+Zuerst eine Stadt eingeben
+Escribe primero una ciudad
+请先输入城市
+Сначала введите город
+
+The globe landed on {x} – dare to go?
+De wereldbol stopte op {x}: durf je?
+Küre {x} üzerinde durdu; gitmeye var mısın?
+Der Globus landete auf {x} – traust du dich?
+El globo cayó en {x}: ¿te atreves?
+地球仪停在{x}，敢去吗？
+Глобус остановился на {x} — рискнёте?
+
+Couldn't find “{x}” – check the spelling or try a nearby town
+“{x}” niet gevonden; controleer de spelling of probeer een plaats in de buurt
+“{x}” bulunamadı; yazımı kontrol et veya yakın bir kasaba dene
+„{x}“ nicht gefunden – Schreibweise prüfen oder Nachbarort probieren
+No se encontró «{x}»: revisa la ortografía o prueba un pueblo cercano
+找不到“{x}”，请检查拼写或换个附近城镇
+«{x}» не найдено — проверьте написание или соседний город
+
+Every country needs at least 1 day – make the trip longer first
+Elk land vraagt minstens 1 dag; maak de reis eerst langer
+Her ülkeye en az 1 gün gerek; önce geziyi uzat
+Jedes Land braucht mindestens 1 Tag – Reise zuerst verlängern
+Cada país necesita al menos 1 día: alarga el viaje
+每个国家至少 1 天，请先延长行程
+Каждой стране нужен хотя бы 1 день — сначала удлините поездку
+
+Saved to My trips
+Opgeslagen bij Mijn reizen
+Gezilerime kaydedildi
+Unter Meine Reisen gespeichert
+Guardado en Mis viajes
+已保存到我的行程
+Сохранено в Мои поездки
+
+They'll stay listed on trips they're already part of.
+Die blijft vermeld bij reizen waar die al in zit.
+Zaten dahil olduğu gezilerde listede kalır.
+Bei bestehenden Reisen bleibt die Person aufgeführt.
+Seguirá apareciendo en los viajes en los que ya está.
+此人仍会保留在已参与的行程中。
+Этот человек останется в поездках, где уже участвует.
+
+Trip duplicated
+Reis gedupliceerd
+Gezi kopyalandı
+Reise dupliziert
+Viaje duplicado
+行程已复制
+Поездка скопирована
+
+Leave this trip?
+Deze reis verlaten?
+Bu geziden ayrılınsın mı?
+Diese Reise verlassen?
+¿Salir de este viaje?
+退出该行程？
+Выйти из поездки?
+
+It will disappear from your trips. The owner keeps it.
+Hij verdwijnt uit jouw reizen. De eigenaar houdt hem.
+Gezilerinden kaybolur. Sahibinde kalır.
+Sie verschwindet aus deinen Reisen. Der Inhaber behält sie.
+Desaparecerá de tus viajes. El propietario lo conserva.
+它会从你的行程中消失，所有者仍保留。
+Поездка исчезнет у вас, но останется у владельца.
+
+Leave trip
+Reis verlaten
+Geziden ayrıl
+Reise verlassen
+Salir del viaje
+退出行程
+Выйти из поездки
+
+“{x}” will be removed from your collection.
+“{x}” wordt uit je verzameling verwijderd.
+“{x}” koleksiyonundan kaldırılacak.
+„{x}“ wird aus deiner Sammlung entfernt.
+«{x}» se quitará de tu colección.
+“{x}”将从你的收藏中移除。
+«{x}» будет удалено из коллекции.
+
+Trip deleted
+Reis verwijderd
+Gezi silindi
+Reise gelöscht
+Viaje eliminado
+行程已删除
+Поездка удалена
+
+Trip completed!
+Reis voltooid!
+Gezi tamamlandı!
+Reise abgeschlossen!
+¡Viaje completado!
+行程完成！
+Поездка завершена!
+
+Welcome back! +100 XP and another great memory in your collection.
+Welkom terug! +100 XP en weer een mooie herinnering erbij.
+Hoş geldin! +100 XP ve koleksiyonuna bir güzel anı daha.
+Willkommen zurück! +100 XP und eine tolle Erinnerung mehr.
+¡Bienvenido! +100 XP y otro gran recuerdo.
+欢迎回来！+100 XP，又添一段美好回忆。
+С возвращением! +100 XP и ещё одно отличное воспоминание.
+
+Save as image
+Opslaan als afbeelding
+Görsel olarak kaydet
+Als Bild speichern
+Guardar como imagen
+保存为图片
+Сохранить как картинку
+
+See my passport
+Mijn paspoort bekijken
+Pasaportumu gör
+Meinen Pass ansehen
+Ver mi pasaporte
+查看我的护照
+Мой паспорт
+
+Trip set back to planning (countries stay crossed off)
+Reis weer op plannen gezet (landen blijven afgevinkt)
+Gezi yeniden planlamaya alındı (ülkeler işaretli kalır)
+Reise wieder in Planung (Länder bleiben abgehakt)
+Viaje de nuevo en planificación (los países siguen marcados)
+行程已回到规划状态（国家仍保持打卡）
+Поездка снова в планах (страны остаются отмеченными)
+
+Changes saved
+Wijzigingen opgeslagen
+Değişiklikler kaydedildi
+Änderungen gespeichert
+Cambios guardados
+更改已保存
+Изменения сохранены
+
+Itinerary copied as text
+Reisplan als tekst gekopieerd
+Plan metin olarak kopyalandı
+Plan als Text kopiert
+Itinerario copiado como texto
+行程已复制为文本
+Маршрут скопирован текстом
+
+Printing isn't available here
+Afdrukken kan hier niet
+Burada yazdırma yapılamıyor
+Drucken hier nicht möglich
+Aquí no se puede imprimir
+此处无法打印
+Здесь нельзя печатать
+
+Day removed
+Dag verwijderd
+Gün silindi
+Tag entfernt
+Día eliminado
+已删除该天
+День удалён
+
+Added:
+Toegevoegd:
+Eklendi:
+Hinzugefügt:
+Añadido:
+已添加：
+Добавлено:
+
+You've got them all at this level!
+Op dit niveau heb je ze allemaal!
+Bu seviyede hepsini topladın!
+Auf diesem Level hast du alle!
+¡Ya las tienes todas en este nivel!
+本级挑战已全部拿下！
+На этом уровне у вас всё!
+
+You're in! Have fun.
+Je doet mee! Veel plezier.
+Katıldın! İyi eğlenceler.
+Du bist dabei! Viel Spaß.
+¡Dentro! Pásalo bien.
+加入成功！玩得开心。
+Вы участвуете! Приятно провести время.
+
+You left the meet-up
+Je hebt de ontmoeting verlaten
+Buluşmadan ayrıldın
+Du hast das Treffen verlassen
+Saliste del encuentro
+你已退出聚会
+Вы покинули встречу
+
+Cancel meet-up?
+Ontmoeting annuleren?
+Buluşma iptal edilsin mi?
+Treffen absagen?
+¿Cancelar el encuentro?
+取消聚会？
+Отменить встречу?
+
+It will be removed for everyone.
+Ze wordt voor iedereen verwijderd.
+Herkes için kaldırılacak.
+Es wird für alle entfernt.
+Se eliminará para todos.
+将对所有人移除。
+Встреча удалится у всех.
+
+Cancel meet-up
+Ontmoeting annuleren
+Buluşmayı iptal et
+Treffen absagen
+Cancelar encuentro
+取消聚会
+Отменить встречу
+
+Invite copied
+Uitnodiging gekopieerd
+Davet kopyalandı
+Einladung kopiert
+Invitación copiada
+邀请已复制
+Приглашение скопировано
+
+Backup copied – paste it in a .json file to keep it
+Back-up gekopieerd; plak hem in een .json-bestand
+Yedek kopyalandı; saklamak için .json dosyasına yapıştır
+Backup kopiert – zum Aufbewahren in eine .json-Datei einfügen
+Copia copiada: pégala en un archivo .json
+备份已复制，粘贴到 .json 文件中保存
+Копия скопирована — вставьте в файл .json
+
+Reset everything?
+Alles resetten?
+Her şey sıfırlansın mı?
+Alles zurücksetzen?
+¿Restablecer todo?
+重置全部？
+Сбросить всё?
+
+All trips, friends, visited countries and settings will be erased from this browser. This can't be undone.
+Alle reizen, vrienden, bezochte landen en instellingen worden uit deze browser gewist. Niet terug te draaien.
+Tüm geziler, arkadaşlar, gezilen ülkeler ve ayarlar bu tarayıcıdan silinecek. Geri alınamaz.
+Alle Reisen, Freunde, besuchten Länder und Einstellungen werden aus diesem Browser gelöscht. Unwiderruflich.
+Se borrarán de este navegador viajes, amigos, países y ajustes. No se puede deshacer.
+所有行程、好友、去过的国家和设置都将从此浏览器删除，无法撤销。
+Все поездки, друзья, страны и настройки удалятся из этого браузера. Это необратимо.
+
+Erase all data
+Alle gegevens wissen
+Tüm verileri sil
+Alle Daten löschen
+Borrar todos los datos
+清除所有数据
+Стереть все данные
+
+All data erased
+Alle gegevens gewist
+Tüm veriler silindi
+Alle Daten gelöscht
+Datos borrados
+数据已全部清除
+Все данные стёрты
+
+Curated city
+Uitgelichte stad
+Seçilmiş şehir
+Kuratierte Stadt
+Ciudad seleccionada
+精选城市
+Город из подборки
+
+Find “{x}” on the map
+Zoek “{x}” op de kaart
+“{x}” haritada bul
+„{x}“ auf der Karte suchen
+Buscar «{x}» en el mapa
+在地图上查找“{x}”
+Найти «{x}» на карте
+
+Any town, village or island
+Elke stad, elk dorp of eiland
+Herhangi bir kasaba, köy veya ada
+Jede Stadt, jedes Dorf, jede Insel
+Cualquier pueblo, aldea o isla
+任意城镇、村庄或岛屿
+Любой город, деревня или остров
+
+Trip shortened to
+Reis ingekort tot
+Gezi şu kadara kısaldı:
+Reise gekürzt auf
+Viaje acortado a
+行程缩短为
+Поездка сокращена до
+
+The return date has to be after you leave
+De terugreisdatum moet na vertrek liggen
+Dönüş tarihi gidişten sonra olmalı
+Die Rückreise muss nach der Abreise liegen
+La vuelta debe ser posterior a la salida
+返程日期必须晚于出发日期
+Дата возвращения должна быть позже отъезда
+
+End date must be after the start date
+De einddatum moet na de startdatum liggen
+Bitiş tarihi başlangıçtan sonra olmalı
+Enddatum muss nach dem Startdatum liegen
+La fecha final debe ser posterior a la inicial
+结束日期必须晚于开始日期
+Дата конца должна быть позже начала
+
+Profile picture updated
+Profielfoto bijgewerkt
+Profil fotoğrafı güncellendi
+Profilbild aktualisiert
+Foto de perfil actualizada
+头像已更新
+Фото профиля обновлено
+
+Please choose a JPG, PNG or other image file
+Kies een JPG, PNG of ander afbeeldingsbestand
+JPG, PNG veya başka bir görsel seç
+Bitte eine JPG-, PNG- oder andere Bilddatei wählen
+Elige un archivo JPG, PNG u otra imagen
+请选择 JPG、PNG 等图片文件
+Выберите JPG, PNG или другое изображение
+
+That file isn't a TravelTropia backup
+Dat bestand is geen TravelTropia-back-up
+Bu dosya bir TravelTropia yedeği değil
+Diese Datei ist kein TravelTropia-Backup
+Ese archivo no es una copia de TravelTropia
+该文件不是 TravelTropia 备份
+Это не резервная копия TravelTropia
+
+Sign in to add friends
+Log in om vrienden toe te voegen
+Arkadaş eklemek için giriş yap
+Zum Hinzufügen von Freunden anmelden
+Inicia sesión para añadir amigos
+登录后可添加好友
+Войдите, чтобы добавлять друзей
+
+That's you!
+Dat ben jij!
+Bu sensin!
+Das bist du!
+¡Ese eres tú!
+这是你自己！
+Это вы!
+
+Friend request sent to
+Vriendschapsverzoek verstuurd aan
+Arkadaşlık isteği gönderildi:
+Freundschaftsanfrage gesendet an
+Solicitud enviada a
+好友请求已发送给
+Заявка отправлена:
+
+Friend updated
+Vriend bijgewerkt
+Arkadaş güncellendi
+Freund aktualisiert
+Amigo actualizado
+好友已更新
+Данные друга обновлены
+
+Friend added
+Vriend toegevoegd
+Arkadaş eklendi
+Freund hinzugefügt
+Amigo añadido
+已添加好友
+Друг добавлен
+
+Meet-up posted!
+Ontmoeting geplaatst!
+Buluşma paylaşıldı!
+Treffen gepostet!
+¡Encuentro publicado!
+聚会已发布！
+Встреча опубликована!
+
+Explore {x}
+Verken {x}
+{x} keşfi
+{x} erkunden
+Explorar {x}
+探索{x}
+Исследовать {x}
+
+{x} old town walk
+Wandeling door de oude stad van {x}
+{x} eski şehir yürüyüşü
+Altstadtspaziergang in {x}
+Paseo por el casco antiguo de {x}
+{x}老城漫步
+Прогулка по старому городу {x}
+
+Local food in {x}
+Lokaal eten in {x}
+{x} yerel lezzetleri
+Lokale Küche in {x}
+Comida local en {x}
+{x}当地美食
+Местная еда в {x}
+
+Best viewpoint in {x}
+Mooiste uitzicht van {x}
+{x} en iyi manzara noktası
+Bester Aussichtspunkt in {x}
+Mejor mirador de {x}
+{x}最佳观景点
+Лучшая смотровая в {x}
+
