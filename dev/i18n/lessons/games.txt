@@ -26692,3 +26692,2047 @@ Reabre Notre-Dame
 巴黎圣母院重新开放
 Нотр-Дам вновь открыт
 
+# TropGames: map pin questions
+
+Where was the Titanic built?
+Waar werd de Titanic gebouwd?
+Titanik nerede yapıldı?
+Wo wurde die Titanic gebaut?
+¿Dónde se construyó el Titanic?
+泰坦尼克号在哪里建造？
+Где построили «Титаник»?
+
+Where did the Titanic sink?
+Waar zonk de Titanic?
+Titanik nerede battı?
+Wo sank die Titanic?
+¿Dónde se hundió el Titanic?
+泰坦尼克号在哪里沉没？
+Где затонул «Титаник»?
+
+Where is Machu Picchu?
+Waar ligt Machu Picchu?
+Machu Picchu nerede?
+Wo liegt Machu Picchu?
+¿Dónde está Machu Picchu?
+马丘比丘在哪里？
+Где находится Мачу-Пикчу?
+
+Where did the Wright brothers first fly?
+Waar vlogen de gebroeders Wright voor het eerst?
+Wright kardeşler ilk nerede uçtu?
+Wo flogen die Brüder Wright zuerst?
+¿Dónde volaron por primera vez los hermanos Wright?
+莱特兄弟首次飞行在哪里？
+Где впервые взлетели братья Райт?
+
+Where were the first modern Olympics held, in 1896?
+Waar waren de eerste moderne Olympische Spelen, in 1896?
+1896'daki ilk modern Olimpiyatlar nerede yapıldı?
+Wo waren die ersten modernen Olympischen Spiele 1896?
+¿Dónde fueron los primeros Juegos modernos, en 1896?
+1896 年首届现代奥运会在哪里举行？
+Где прошли первые современные Игры 1896 года?
+
+Where is the Taj Mahal?
+Waar staat de Taj Mahal?
+Tac Mahal nerede?
+Wo steht das Taj Mahal?
+¿Dónde está el Taj Mahal?
+泰姬陵在哪里？
+Где находится Тадж-Махал?
+
+Where did Napoleon lose his last battle, in 1815?
+Waar verloor Napoleon zijn laatste slag, in 1815?
+Napolyon 1815'teki son savaşını nerede kaybetti?
+Wo verlor Napoleon 1815 seine letzte Schlacht?
+¿Dónde perdió Napoleón su última batalla, en 1815?
+拿破仑 1815 年在哪里输掉最后一战？
+Где Наполеон проиграл последнюю битву в 1815 году?
+
+Where is the lowest place on dry land?
+Waar ligt het laagste punt op het land?
+Karadaki en alçak yer nerede?
+Wo liegt der tiefste Punkt an Land?
+¿Dónde está el punto más bajo en tierra firme?
+陆地最低处在哪里？
+Где самое низкое место суши?
+
+Where is the deepest point in the ocean?
+Waar is het diepste punt van de oceaan?
+Okyanusun en derin noktası nerede?
+Wo ist die tiefste Stelle im Ozean?
+¿Dónde está el punto más profundo del océano?
+海洋最深处在哪里？
+Где самая глубокая точка океана?
+
+Where did Vasco da Gama land when he first reached India by sea?
+Waar ging Vasco da Gama aan land toen hij over zee India bereikte?
+Vasco da Gama denizden Hindistan'a ilk vardığında nereye ayak bastı?
+Wo ging Vasco da Gama an Land, als er erstmals Indien erreichte?
+¿Dónde desembarcó Vasco da Gama al llegar por mar a la India?
+达·伽马首次经海路抵达印度时在哪里登陆？
+Где высадился Васко да Гама, впервые достигнув Индии морем?
+
+Where is Angkor Wat?
+Waar ligt Angkor Wat?
+Angkor Vat nerede?
+Wo liegt Angkor Wat?
+¿Dónde está Angkor Wat?
+吴哥窟在哪里？
+Где находится Ангкор-Ват?
+
+Where was Mozart born?
+Waar werd Mozart geboren?
+Mozart nerede doğdu?
+Wo wurde Mozart geboren?
+¿Dónde nació Mozart?
+莫扎特出生在哪里？
+Где родился Моцарт?
+
+Where was Leonardo da Vinci born?
+Waar werd Leonardo da Vinci geboren?
+Leonardo da Vinci nerede doğdu?
+Wo wurde Leonardo da Vinci geboren?
+¿Dónde nació Leonardo da Vinci?
+达·芬奇出生在哪里？
+Где родился Леонардо да Винчи?
+
+Where is the Mona Lisa?
+Waar hangt de Mona Lisa?
+Mona Lisa nerede?
+Wo hängt die Mona Lisa?
+¿Dónde está la Mona Lisa?
+《蒙娜丽莎》在哪里？
+Где находится «Мона Лиза»?
+
+Where did Usain Bolt grow up?
+Waar groeide Usain Bolt op?
+Usain Bolt nerede büyüdü?
+Wo wuchs Usain Bolt auf?
+¿Dónde se crió Usain Bolt?
+博尔特在哪里长大？
+Где вырос Усэйн Болт?
+
+Where was Freddie Mercury born?
+Waar werd Freddie Mercury geboren?
+Freddie Mercury nerede doğdu?
+Wo wurde Freddie Mercury geboren?
+¿Dónde nació Freddie Mercury?
+弗雷迪·默丘里出生在哪里？
+Где родился Фредди Меркьюри?
+
+Where is Easter Island?
+Waar ligt Paaseiland?
+Paskalya Adası nerede?
+Wo liegt die Osterinsel?
+¿Dónde está la isla de Pascua?
+复活节岛在哪里？
+Где находится остров Пасхи?
+
+Where did Darwin study his famous finches?
+Waar bestudeerde Darwin zijn beroemde vinken?
+Darwin ünlü ispinozlarını nerede inceledi?
+Wo studierte Darwin seine berühmten Finken?
+¿Dónde estudió Darwin sus famosos pinzones?
+达尔文在哪里研究著名的雀鸟？
+Где Дарвин изучал своих знаменитых вьюрков?
+
+Where is Mount Everest?
+Waar ligt de Mount Everest?
+Everest Dağı nerede?
+Wo liegt der Mount Everest?
+¿Dónde está el Everest?
+珠穆朗玛峰在哪里？
+Где находится Эверест?
+
+Where is Mount Kilimanjaro?
+Waar ligt de Kilimanjaro?
+Kilimanjaro nerede?
+Wo liegt der Kilimandscharo?
+¿Dónde está el Kilimanjaro?
+乞力马扎罗山在哪里？
+Где находится Килиманджаро?
+
+Where is the Great Pyramid?
+Waar staat de Grote Piramide?
+Büyük Piramit nerede?
+Wo steht die Große Pyramide?
+¿Dónde está la Gran Pirámide?
+大金字塔在哪里？
+Где находится Великая пирамида?
+
+Where is Petra, the city cut into pink rock?
+Waar ligt Petra, de stad uitgehouwen in roze rots?
+Pembe kayaya oyulmuş Petra nerede?
+Wo liegt Petra, die in rosa Fels gehauene Stadt?
+¿Dónde está Petra, la ciudad tallada en roca rosa?
+凿在粉色岩石中的佩特拉在哪里？
+Где находится Петра, высеченная в розовой скале?
+
+Where is the Great Zimbabwe ruin?
+Waar is de ruïne van Groot-Zimbabwe?
+Büyük Zimbabve harabesi nerede?
+Wo liegt die Ruinenstadt Groß-Simbabwe?
+¿Dónde están las ruinas del Gran Zimbabue?
+大津巴布韦遗址在哪里？
+Где находятся руины Большого Зимбабве?
+
+Where does the Amazon river reach the sea?
+Waar mondt de Amazone uit in zee?
+Amazon nehri denize nerede dökülür?
+Wo mündet der Amazonas ins Meer?
+¿Dónde desemboca el Amazonas?
+亚马孙河在哪里入海？
+Где Амазонка впадает в океан?
+
+Where does the Danube reach the sea?
+Waar mondt de Donau uit in zee?
+Tuna denize nerede dökülür?
+Wo mündet die Donau ins Meer?
+¿Dónde desemboca el Danubio?
+多瑙河在哪里入海？
+Где Дунай впадает в море?
+
+Where is Victoria Falls?
+Waar zijn de Victoriawatervallen?
+Victoria Şelalesi nerede?
+Wo sind die Victoriafälle?
+¿Dónde están las cataratas Victoria?
+维多利亚瀑布在哪里？
+Где находится водопад Виктория?
+
+Where is Angel Falls, the tallest waterfall?
+Waar is de Angelwaterval, de hoogste waterval?
+En yüksek şelale Angel nerede?
+Wo ist der Salto Ángel, der höchste Wasserfall?
+¿Dónde está el Salto Ángel, la cascada más alta?
+最高的安赫尔瀑布在哪里？
+Где водопад Анхель, самый высокий?
+
+Where is Uluru?
+Waar ligt Uluru?
+Uluru nerede?
+Wo liegt der Uluru?
+¿Dónde está Uluru?
+乌鲁鲁在哪里？
+Где находится Улуру?
+
+Where was the 1986 nuclear disaster?
+Waar was de kernramp van 1986?
+1986 nükleer faciası nerede oldu?
+Wo war die Atomkatastrophe von 1986?
+¿Dónde fue el desastre nuclear de 1986?
+1986 年核事故发生在哪里？
+Где случилась ядерная катастрофа 1986 года?
+
+Where did the first atomic bomb used in war fall?
+Waar viel de eerste in een oorlog gebruikte atoombom?
+Savaşta kullanılan ilk atom bombası nereye atıldı?
+Wo fiel die erste im Krieg eingesetzte Atombombe?
+¿Dónde cayó la primera bomba atómica usada en guerra?
+战争中首颗原子弹落在哪里？
+Где упала первая боевая атомная бомба?
+
+Where was Nelson Mandela imprisoned for 18 years?
+Waar zat Nelson Mandela 18 jaar gevangen?
+Nelson Mandela 18 yıl nerede hapis yattı?
+Wo war Nelson Mandela 18 Jahre inhaftiert?
+¿Dónde estuvo preso Nelson Mandela 18 años?
+曼德拉在哪里被关押了 18 年？
+Где Нельсон Мандела просидел 18 лет?
+
+Where was Anne Frank's hiding place?
+Waar was de schuilplaats van Anne Frank?
+Anne Frank'ın saklandığı yer neredeydi?
+Wo war Anne Franks Versteck?
+¿Dónde estaba el escondite de Ana Frank?
+安妮·弗兰克的藏身处在哪里？
+Где было убежище Анны Франк?
+
+Where was Archduke Franz Ferdinand shot in 1914?
+Waar werd aartshertog Frans Ferdinand in 1914 doodgeschoten?
+Arşidük Franz Ferdinand 1914'te nerede vuruldu?
+Wo wurde Erzherzog Franz Ferdinand 1914 erschossen?
+¿Dónde dispararon al archiduque Francisco Fernando en 1914?
+斐迪南大公 1914 年在哪里遇刺？
+Где в 1914 году застрелили эрцгерцога Франца Фердинанда?
+
+Where did Rosa Parks refuse to give up her bus seat?
+Waar weigerde Rosa Parks haar zitplaats in de bus af te staan?
+Rosa Parks otobüste yerini vermeyi nerede reddetti?
+Wo weigerte sich Rosa Parks, ihren Sitzplatz im Bus zu räumen?
+¿Dónde se negó Rosa Parks a ceder su asiento en el autobús?
+罗莎·帕克斯在哪里拒绝让座？
+Где Роза Паркс отказалась уступить место в автобусе?
+
+Where was President Kennedy shot?
+Waar werd president Kennedy doodgeschoten?
+Başkan Kennedy nerede vuruldu?
+Wo wurde Präsident Kennedy erschossen?
+¿Dónde dispararon al presidente Kennedy?
+肯尼迪总统在哪里遇刺？
+Где застрелили президента Кеннеди?
+
+Where is the Burj Khalifa?
+Waar staat de Burj Khalifa?
+Burj Halife nerede?
+Wo steht der Burj Khalifa?
+¿Dónde está el Burj Khalifa?
+哈利法塔在哪里？
+Где находится Бурдж-Халифа?
+
+Where is the Blue Lagoon hot spring?
+Waar is de warmwaterbron Blue Lagoon?
+Blue Lagoon kaplıcası nerede?
+Wo liegt die Blaue Lagune?
+¿Dónde está la Laguna Azul?
+蓝湖温泉在哪里？
+Где находится источник «Голубая лагуна»?
+
+Where is Stonehenge?
+Waar staat Stonehenge?
+Stonehenge nerede?
+Wo steht Stonehenge?
+¿Dónde está Stonehenge?
+巨石阵在哪里？
+Где находится Стоунхендж?
+
+Where is Loch Ness?
+Waar ligt Loch Ness?
+Loch Ness nerede?
+Wo liegt Loch Ness?
+¿Dónde está el lago Ness?
+尼斯湖在哪里？
+Где находится озеро Лох-Несс?
+
+Where were the Beatles formed?
+Waar werden de Beatles opgericht?
+Beatles nerede kuruldu?
+Wo wurden die Beatles gegründet?
+¿Dónde se formaron los Beatles?
+披头士乐队在哪里组建？
+Где образовались The Beatles?
+
+Where is the Acropolis?
+Waar staat de Akropolis?
+Akropolis nerede?
+Wo steht die Akropolis?
+¿Dónde está la Acrópolis?
+雅典卫城在哪里？
+Где находится Акрополь?
+
+Where is the Alhambra?
+Waar staat het Alhambra?
+Elhamra nerede?
+Wo steht die Alhambra?
+¿Dónde está la Alhambra?
+阿尔罕布拉宫在哪里？
+Где находится Альгамбра?
+
+Where is the Sagrada Família?
+Waar staat de Sagrada Família?
+Sagrada Família nerede?
+Wo steht die Sagrada Família?
+¿Dónde está la Sagrada Familia?
+圣家堂在哪里？
+Где находится Саграда Фамилия?
+
+Where does the Camino de Santiago end?
+Waar eindigt de Camino de Santiago?
+Santiago Yolu nerede biter?
+Wo endet der Jakobsweg?
+¿Dónde termina el Camino de Santiago?
+圣地亚哥朝圣之路终点在哪里？
+Где заканчивается Путь Святого Иакова?
+
+Where was Christopher Columbus's first landfall in the Americas?
+Waar zette Columbus voor het eerst voet aan wal in Amerika?
+Kolomb Amerika'da ilk nereye ayak bastı?
+Wo landete Kolumbus zuerst in Amerika?
+¿Dónde tocó tierra Colón por primera vez en América?
+哥伦布在美洲首次登陆何处？
+Где Колумб впервые высадился в Америке?
+
+Where did Columbus set sail from in 1492?
+Waarvandaan vertrok Columbus in 1492?
+Kolomb 1492'de nereden yelken açtı?
+Von wo segelte Kolumbus 1492 los?
+¿Desde dónde zarpó Colón en 1492?
+哥伦布 1492 年从哪里启航？
+Откуда Колумб отплыл в 1492 году?
+
+Where is the southern end of the Suez Canal?
+Waar is het zuidelijke eind van het Suezkanaal?
+Süveyş Kanalı'nın güney ucu nerede?
+Wo ist das Südende des Suezkanals?
+¿Dónde está el extremo sur del canal de Suez?
+苏伊士运河南端在哪里？
+Где южный конец Суэцкого канала?
+
+Where is the Panama Canal?
+Waar ligt het Panamakanaal?
+Panama Kanalı nerede?
+Wo liegt der Panamakanal?
+¿Dónde está el canal de Panamá?
+巴拿马运河在哪里？
+Где находится Панамский канал?
+
+Where is Mount Vesuvius?
+Waar ligt de Vesuvius?
+Vezüv nerede?
+Wo liegt der Vesuv?
+¿Dónde está el Vesubio?
+维苏威火山在哪里？
+Где находится Везувий?
+
+Where is Mount Fuji?
+Waar ligt de Fuji?
+Fuji Dağı nerede?
+Wo liegt der Fuji?
+¿Dónde está el monte Fuji?
+富士山在哪里？
+Где находится Фудзи?
+
+Where is Krakatoa?
+Waar ligt de Krakatau?
+Krakatoa nerede?
+Wo liegt der Krakatau?
+¿Dónde está el Krakatoa?
+喀拉喀托火山在哪里？
+Где находится Кракатау?
+
+Where is the Terracotta Army?
+Waar is het terracottaleger?
+Toprak Ordu nerede?
+Wo ist die Terrakotta-Armee?
+¿Dónde está el ejército de terracota?
+兵马俑在哪里？
+Где находится терракотовая армия?
+
+Where is the Forbidden City?
+Waar is de Verboden Stad?
+Yasak Şehir nerede?
+Wo ist die Verbotene Stadt?
+¿Dónde está la Ciudad Prohibida?
+紫禁城在哪里？
+Где находится Запретный город?
+
+Where is the Potala Palace?
+Waar staat het Potalapaleis?
+Potala Sarayı nerede?
+Wo steht der Potala-Palast?
+¿Dónde está el palacio de Potala?
+布达拉宫在哪里？
+Где находится дворец Потала?
+
+Where was the Buddha born, by tradition?
+Waar is de Boeddha volgens de overlevering geboren?
+Geleneğe göre Buda nerede doğdu?
+Wo wurde Buddha der Überlieferung nach geboren?
+¿Dónde nació Buda, según la tradición?
+传说中佛陀出生在哪里？
+Где, по преданию, родился Будда?
+
+Where is Mecca?
+Waar ligt Mekka?
+Mekke nerede?
+Wo liegt Mekka?
+¿Dónde está La Meca?
+麦加在哪里？
+Где находится Мекка?
+
+Where is the Hagia Sophia?
+Waar staat de Hagia Sophia?
+Ayasofya nerede?
+Wo steht die Hagia Sophia?
+¿Dónde está Santa Sofía?
+圣索菲亚大教堂在哪里？
+Где находится собор Святой Софии?
+
+Where are the balloon rides over Cappadocia?
+Waar zijn de ballonvaarten boven Cappadocië?
+Kapadokya balon turları nerede?
+Wo sind die Ballonfahrten über Kappadokien?
+¿Dónde son los vuelos en globo de Capadocia?
+卡帕多奇亚热气球在哪里？
+Где летают на шарах над Каппадокией?
+
+Where is the northernmost capital city?
+Wat is de noordelijkste hoofdstad en waar ligt die?
+En kuzeydeki başkent nerede?
+Wo liegt die nördlichste Hauptstadt?
+¿Dónde está la capital más septentrional?
+最北的首都在哪里？
+Где самая северная столица?
+
+Where is the southernmost capital city?
+Waar ligt de zuidelijkste hoofdstad?
+En güneydeki başkent nerede?
+Wo liegt die südlichste Hauptstadt?
+¿Dónde está la capital más austral?
+最南的首都在哪里？
+Где самая южная столица?
+
+Where is La Paz, the highest seat of government in the world?
+Waar ligt La Paz, de hoogste regeringszetel ter wereld?
+Dünyanın en yüksek hükümet merkezi La Paz nerede?
+Wo liegt La Paz, der höchste Regierungssitz der Welt?
+¿Dónde está La Paz, la sede de gobierno más alta?
+世界海拔最高的政府所在地拉巴斯在哪里？
+Где Ла-Пас — самая высокогорная резиденция правительства?
+
+Where is the world's largest salt flat?
+Waar is de grootste zoutvlakte ter wereld?
+Dünyanın en büyük tuz düzlüğü nerede?
+Wo ist die größte Salzpfanne der Welt?
+¿Dónde está el mayor salar del mundo?
+世界最大盐沼在哪里？
+Где самый большой солончак в мире?
+
+Where are the Nazca Lines?
+Waar zijn de Nazcalijnen?
+Nazca Çizgileri nerede?
+Wo sind die Nazca-Linien?
+¿Dónde están las líneas de Nazca?
+纳斯卡线条在哪里？
+Где находятся линии Наски?
+
+Where is the statue of Christ the Redeemer?
+Waar staat het beeld van Christus de Verlosser?
+Kurtarıcı İsa heykeli nerede?
+Wo steht die Christusstatue?
+¿Dónde está el Cristo Redentor?
+救世基督像在哪里？
+Где стоит статуя Христа-Искупителя?
+
+Where do people dance the tango on Caminito street?
+Waar danst men de tango in de straat Caminito?
+Caminito sokağında tango nerede yapılır?
+Wo tanzt man Tango in der Straße Caminito?
+¿Dónde se baila tango en la calle Caminito?
+人们在哪里的卡米尼托街跳探戈？
+Где танцуют танго на улице Каминито?
+
+Where is Cape Horn?
+Waar ligt Kaap Hoorn?
+Horn Burnu nerede?
+Wo liegt Kap Hoorn?
+¿Dónde está el cabo de Hornos?
+合恩角在哪里？
+Где находится мыс Горн?
+
+Where is Chichén Itzá?
+Waar ligt Chichén Itzá?
+Chichén Itzá nerede?
+Wo liegt Chichén Itzá?
+¿Dónde está Chichén Itzá?
+奇琴伊察在哪里？
+Где находится Чичен-Ица?
+
+Where was Frida Kahlo born?
+Waar werd Frida Kahlo geboren?
+Frida Kahlo nerede doğdu?
+Wo wurde Frida Kahlo geboren?
+¿Dónde nació Frida Kahlo?
+弗里达·卡罗出生在哪里？
+Где родилась Фрида Кало?
+
+Where is the Golden Gate Bridge?
+Waar staat de Golden Gate Bridge?
+Golden Gate Köprüsü nerede?
+Wo steht die Golden Gate Bridge?
+¿Dónde está el puente Golden Gate?
+金门大桥在哪里？
+Где находится мост Золотые Ворота?
+
+Where is the Grand Canyon?
+Waar ligt de Grand Canyon?
+Büyük Kanyon nerede?
+Wo liegt der Grand Canyon?
+¿Dónde está el Gran Cañón?
+大峡谷在哪里？
+Где находится Гранд-Каньон?
+
+Where is Mount Rushmore?
+Waar is Mount Rushmore?
+Rushmore Dağı nerede?
+Wo ist der Mount Rushmore?
+¿Dónde está el monte Rushmore?
+拉什莫尔山在哪里？
+Где находится гора Рашмор?
+
+Where do NASA's Moon rockets launch?
+Waarvandaan lanceert NASA haar maanraketten?
+NASA'nın Ay roketleri nereden fırlatılır?
+Von wo starten die Mondraketen der NASA?
+¿Desde dónde despegan los cohetes lunares de la NASA?
+NASA 的登月火箭在哪里发射？
+Откуда запускают лунные ракеты NASA?
+
+Where is the Space Needle?
+Waar staat de Space Needle?
+Space Needle nerede?
+Wo steht die Space Needle?
+¿Dónde está la Space Needle?
+太空针塔在哪里？
+Где находится башня Спейс-Нидл?
+
+Where is Old Faithful?
+Waar is de geiser Old Faithful?
+Old Faithful gayzeri nerede?
+Wo ist der Geysir Old Faithful?
+¿Dónde está el géiser Old Faithful?
+老忠实间歇泉在哪里？
+Где гейзер «Старый служака»?
+
+Where was Elvis Presley's home, Graceland?
+Waar stond Graceland, het huis van Elvis Presley?
+Elvis Presley'nin evi Graceland nerede?
+Wo steht Elvis Presleys Haus Graceland?
+¿Dónde está Graceland, la casa de Elvis?
+猫王的雅园在哪里？
+Где находится Грейсленд, дом Элвиса?
+
+Where is the birthplace of jazz?
+Waar is de bakermat van de jazz?
+Cazın doğduğu yer nerede?
+Wo ist die Wiege des Jazz?
+¿Dónde nació el jazz?
+爵士乐的发源地在哪里？
+Где родина джаза?
+
+Where is Niagara Falls?
+Waar zijn de Niagarawatervallen?
+Niagara Şelalesi nerede?
+Wo sind die Niagarafälle?
+¿Dónde están las cataratas del Niágara?
+尼亚加拉瀑布在哪里？
+Где находится Ниагарский водопад?
+
+Where was the 1988 Winter Olympics, with the Jamaican bobsled team?
+Waar waren de Winterspelen van 1988, met het Jamaicaanse bobsleeteam?
+Jamaika kızak takımının yarıştığı 1988 Kış Olimpiyatları neredeydi?
+Wo waren die Winterspiele 1988 mit dem jamaikanischen Bobteam?
+¿Dónde fueron los Juegos de Invierno de 1988, con el bobsleigh jamaicano?
+牙买加雪橇队参加的 1988 年冬奥会在哪里？
+Где прошли зимние Игры 1988 года с ямайскими бобслеистами?
+
+Where did Vikings settle in North America?
+Waar vestigden de Vikingen zich in Noord-Amerika?
+Vikingler Kuzey Amerika'da nereye yerleşti?
+Wo siedelten die Wikinger in Nordamerika?
+¿Dónde se asentaron los vikingos en Norteamérica?
+维京人在北美哪里定居？
+Где викинги поселились в Северной Америке?
+
+Where is the northernmost point of mainland Africa?
+Waar is het noordelijkste punt van het Afrikaanse vasteland?
+Afrika anakarasının en kuzey noktası nerede?
+Wo ist der nördlichste Punkt des afrikanischen Festlands?
+¿Dónde está el punto más al norte del África continental?
+非洲大陆最北端在哪里？
+Где самая северная точка материковой Африки?
+
+Where is the southernmost point of Africa?
+Waar is het zuidelijkste punt van Afrika?
+Afrika'nın en güney noktası nerede?
+Wo ist der südlichste Punkt Afrikas?
+¿Dónde está el punto más al sur de África?
+非洲最南端在哪里？
+Где самая южная точка Африки?
+
+Where was the ancient city of Carthage?
+Waar lag de oude stad Carthago?
+Antik Kartaca şehri neredeydi?
+Wo lag die antike Stadt Karthago?
+¿Dónde estaba la antigua Cartago?
+古城迦太基在哪里？
+Где находился древний Карфаген?
+
+Where is Timbuktu?
+Waar ligt Timboektoe?
+Timbuktu nerede?
+Wo liegt Timbuktu?
+¿Dónde está Tombuctú?
+廷巴克图在哪里？
+Где находится Тимбукту?
+
+Where are the rock churches of Lalibela?
+Waar zijn de rotskerken van Lalibela?
+Lalibela kaya kiliseleri nerede?
+Wo sind die Felsenkirchen von Lalibela?
+¿Dónde están las iglesias excavadas de Lalibela?
+拉利贝拉岩石教堂在哪里？
+Где находятся скальные церкви Лалибэлы?
+
+Where is Table Mountain?
+Waar ligt de Tafelberg?
+Masa Dağı nerede?
+Wo liegt der Tafelberg?
+¿Dónde está la montaña de la Mesa?
+桌山在哪里？
+Где находится Столовая гора?
+
+Where do lemurs live in the wild?
+Waar leven lemuren in het wild?
+Lemurlar doğada nerede yaşar?
+Wo leben Lemuren in freier Wildbahn?
+¿Dónde viven los lémures en libertad?
+野生狐猴生活在哪里？
+Где в дикой природе живут лемуры?
+
+Where is the island where the dodo lived?
+Waar is het eiland waar de dodo leefde?
+Dodonun yaşadığı ada nerede?
+Wo ist die Insel, auf der der Dodo lebte?
+¿Dónde está la isla donde vivía el dodo?
+渡渡鸟生活过的岛在哪里？
+Где остров, на котором жил дронт?
+
+Where do Komodo dragons live?
+Waar leven komodovaranen?
+Komodo ejderleri nerede yaşar?
+Wo leben Komodowarane?
+¿Dónde viven los dragones de Komodo?
+科莫多巨蜥生活在哪里？
+Где обитают комодские вараны?
+
+Where is the island of Bali?
+Waar ligt het eiland Bali?
+Bali adası nerede?
+Wo liegt die Insel Bali?
+¿Dónde está la isla de Bali?
+巴厘岛在哪里？
+Где находится остров Бали?
+
+Where is the Sydney Opera House?
+Waar staat het operahuis van Sydney?
+Sidney Opera Binası nerede?
+Wo steht das Opernhaus Sydney?
+¿Dónde está la Ópera de Sídney?
+悉尼歌剧院在哪里？
+Где находится Сиднейская опера?
+
+Where was Hobbiton filmed?
+Waar werd Hobbiton gefilmd?
+Hobbiton nerede filme çekildi?
+Wo wurde Hobbingen gedreht?
+¿Dónde se filmó Hobbiton?
+霍比屯在哪里拍摄？
+Где снимали Хоббитон?
+
+Where is Bora Bora?
+Waar ligt Bora Bora?
+Bora Bora nerede?
+Wo liegt Bora Bora?
+¿Dónde está Bora Bora?
+波拉波拉岛在哪里？
+Где находится Бора-Бора?
+
+Where is Pearl Harbor?
+Waar ligt Pearl Harbor?
+Pearl Harbor nerede?
+Wo liegt Pearl Harbor?
+¿Dónde está Pearl Harbor?
+珍珠港在哪里？
+Где находится Пёрл-Харбор?
+
+Where is the coldest town where people live all year?
+Waar is de koudste plaats waar het hele jaar mensen wonen?
+İnsanların yıl boyu yaşadığı en soğuk yerleşim nerede?
+Wo ist der kälteste ganzjährig bewohnte Ort?
+¿Dónde está el pueblo habitado más frío?
+常年有人居住的最冷小镇在哪里？
+Где самое холодное постоянно обитаемое поселение?
+
+Where is Lake Baikal, the deepest lake?
+Waar ligt het Baikalmeer, het diepste meer?
+En derin göl Baykal nerede?
+Wo liegt der Baikalsee, der tiefste See?
+¿Dónde está el Baikal, el lago más profundo?
+最深的湖泊贝加尔湖在哪里？
+Где находится Байкал, самое глубокое озеро?
+
+Where is Red Square?
+Waar is het Rode Plein?
+Kızıl Meydan nerede?
+Wo ist der Rote Platz?
+¿Dónde está la Plaza Roja?
+红场在哪里？
+Где находится Красная площадь?
+
+Where does the Trans-Siberian Railway end?
+Waar eindigt de Trans-Siberische spoorlijn?
+Trans-Sibirya Demiryolu nerede biter?
+Wo endet die Transsibirische Eisenbahn?
+¿Dónde termina el Transiberiano?
+西伯利亚大铁路终点在哪里？
+Где заканчивается Транссиб?
+
+Where is the Hermitage museum?
+Waar is de Hermitage?
+Ermitaj müzesi nerede?
+Wo ist die Eremitage?
+¿Dónde está el museo del Hermitage?
+冬宫博物馆在哪里？
+Где находится Эрмитаж?
+
+Where is the Global Seed Vault?
+Waar is de wereldzaadbank?
+Küresel Tohum Deposu nerede?
+Wo ist der globale Saatguttresor?
+¿Dónde está la Bóveda Mundial de Semillas?
+全球种子库在哪里？
+Где находится Всемирное семенохранилище?
+
+Where was LEGO invented?
+Waar werd LEGO uitgevonden?
+LEGO nerede icat edildi?
+Wo wurde LEGO erfunden?
+¿Dónde se inventó LEGO?
+乐高在哪里发明？
+Где придумали LEGO?
+
+Where was IKEA founded?
+Waar werd IKEA opgericht?
+IKEA nerede kuruldu?
+Wo wurde IKEA gegründet?
+¿Dónde se fundó IKEA?
+宜家在哪里创立？
+Где основали IKEA?
+
+Where does Santa have his official office?
+Waar heeft de Kerstman zijn officiële kantoor?
+Noel Baba'nın resmî ofisi nerede?
+Wo hat der Weihnachtsmann sein offizielles Büro?
+¿Dónde tiene Papá Noel su oficina oficial?
+圣诞老人的官方办公室在哪里？
+Где официальный офис Санты?
+
+Where was the Berlin Wall?
+Waar stond de Berlijnse Muur?
+Berlin Duvarı neredeydi?
+Wo stand die Berliner Mauer?
+¿Dónde estaba el Muro de Berlín?
+柏林墙在哪里？
+Где стояла Берлинская стена?
+
+Where is Neuschwanstein, the fairy-tale castle?
+Waar staat Neuschwanstein, het sprookjeskasteel?
+Masal şatosu Neuschwanstein nerede?
+Wo steht das Märchenschloss Neuschwanstein?
+¿Dónde está Neuschwanstein, el castillo de cuento?
+童话城堡新天鹅堡在哪里？
+Где сказочный замок Нойшванштайн?
+
+Where is the Oktoberfest held?
+Waar wordt het Oktoberfest gehouden?
+Oktoberfest nerede düzenlenir?
+Wo findet das Oktoberfest statt?
+¿Dónde se celebra la Oktoberfest?
+慕尼黑啤酒节在哪里举行？
+Где проходит Октоберфест?
+
+Where was Marie Curie born?
+Waar werd Marie Curie geboren?
+Marie Curie nerede doğdu?
+Wo wurde Marie Curie geboren?
+¿Dónde nació Marie Curie?
+居里夫人出生在哪里？
+Где родилась Мария Кюри?
+
+Where is Dracula's Bran Castle?
+Waar staat Dracula's kasteel Bran?
+Drakula'nın Bran Kalesi nerede?
+Wo steht Draculas Schloss Bran?
+¿Dónde está el castillo de Bran, el de Drácula?
+“德古拉”的布朗城堡在哪里？
+Где замок Бран, «замок Дракулы»?
+
+Where is the Matterhorn?
+Waar ligt de Matterhorn?
+Matterhorn nerede?
+Wo liegt das Matterhorn?
+¿Dónde está el Cervino?
+马特洪峰在哪里？
+Где находится Маттерхорн?
+
+Where is CERN, home of the Large Hadron Collider and the first web page?
+Waar is CERN, thuis van de Large Hadron Collider en de eerste webpagina?
+Büyük Hadron Çarpıştırıcısı ve ilk web sayfasının evi CERN nerede?
+Wo ist das CERN, Heimat des LHC und der ersten Webseite?
+¿Dónde está el CERN, hogar del LHC y la primera web?
+拥有大型强子对撞机和首个网页的 CERN 在哪里？
+Где ЦЕРН — дом коллайдера и первой веб-страницы?
+
+Where is the Sistine Chapel?
+Waar is de Sixtijnse Kapel?
+Sistina Şapeli nerede?
+Wo ist die Sixtinische Kapelle?
+¿Dónde está la Capilla Sixtina?
+西斯廷礼拜堂在哪里？
+Где находится Сикстинская капелла?
+
+Where did the pizza Margherita come from?
+Waar komt de pizza Margherita vandaan?
+Margherita pizza nereden çıktı?
+Woher stammt die Pizza Margherita?
+¿De dónde viene la pizza Margarita?
+玛格丽特披萨起源于哪里？
+Откуда родом пицца «Маргарита»?
+
+Where is the Leaning Tower?
+Waar staat de scheve toren?
+Eğik Kule nerede?
+Wo steht der Schiefe Turm?
+¿Dónde está la torre inclinada?
+斜塔在哪里？
+Где стоит Падающая башня?
+
+Where did D-Day take place?
+Waar was D-Day?
+D-Day nerede gerçekleşti?
+Wo fand der D-Day statt?
+¿Dónde tuvo lugar el Día D?
+诺曼底登陆日发生在哪里？
+Где происходил День Д?
+
+Where is the Pont du Gard?
+Waar is de Pont du Gard?
+Pont du Gard nerede?
+Wo ist der Pont du Gard?
+¿Dónde está el Pont du Gard?
+加尔桥在哪里？
+Где находится Пон-дю-Гар?
+
+Where was Napoleon born?
+Waar werd Napoleon geboren?
+Napolyon nerede doğdu?
+Wo wurde Napoleon geboren?
+¿Dónde nació Napoleón?
+拿破仑出生在哪里？
+Где родился Наполеон?
+
+Where did Napoleon die?
+Waar stierf Napoleon?
+Napolyon nerede öldü?
+Wo starb Napoleon?
+¿Dónde murió Napoleón?
+拿破仑在哪里去世？
+Где умер Наполеон?
+
+Where is the Rock of Gibraltar?
+Waar is de rots van Gibraltar?
+Cebelitarık Kayası nerede?
+Wo ist der Felsen von Gibraltar?
+¿Dónde está el peñón de Gibraltar?
+直布罗陀巨岩在哪里？
+Где находится Гибралтарская скала?
+
+Where is the Blue City, Chefchaouen?
+Waar ligt de blauwe stad Chefchaouen?
+Mavi şehir Şafşavan nerede?
+Wo liegt die blaue Stadt Chefchaouen?
+¿Dónde está la ciudad azul de Chauen?
+蓝色之城舍夫沙万在哪里？
+Где голубой город Шефшауэн?
+
+Where is the Marina Bay Sands hotel?
+Waar is het hotel Marina Bay Sands?
+Marina Bay Sands oteli nerede?
+Wo ist das Hotel Marina Bay Sands?
+¿Dónde está el hotel Marina Bay Sands?
+滨海湾金沙酒店在哪里？
+Где отель Marina Bay Sands?
+
+Where are the Petronas Towers?
+Waar staan de Petronas Towers?
+Petronas Kuleleri nerede?
+Wo stehen die Petronas Towers?
+¿Dónde están las torres Petronas?
+双子塔在哪里？
+Где находятся башни Петронас?
+
+Where is Ha Long Bay?
+Waar is de Ha Long-baai?
+Ha Long Körfezi nerede?
+Wo ist die Halong-Bucht?
+¿Dónde está la bahía de Ha Long?
+下龙湾在哪里？
+Где находится бухта Халонг?
+
+Where is the heart of K-pop, the Gangnam district?
+Waar is Gangnam, het hart van de K-pop?
+K-pop'un kalbi Gangnam bölgesi nerede?
+Wo ist Gangnam, das Herz des K-Pop?
+¿Dónde está Gangnam, el corazón del K-pop?
+K-pop 的心脏江南区在哪里？
+Где Каннам — сердце K-pop?
+
+Where is the tallest building in Taiwan, Taipei 101?
+Waar staat het hoogste gebouw van Taiwan, Taipei 101?
+Tayvan'ın en yüksek binası Taipei 101 nerede?
+Wo steht Taipei 101, Taiwans höchstes Gebäude?
+¿Dónde está Taipei 101, el edificio más alto de Taiwán?
+台湾最高建筑台北 101 在哪里？
+Где самое высокое здание Тайваня, Тайбэй 101?
+
+Where are the Banaue rice terraces?
+Waar zijn de rijstterrassen van Banaue?
+Banaue pirinç terasları nerede?
+Wo sind die Reisterrassen von Banaue?
+¿Dónde están los arrozales de Banaue?
+巴纳韦梯田在哪里？
+Где рисовые террасы Банауэ?
+
+Where is the Registan, the Silk Road square?
+Waar is de Registan, het plein aan de Zijderoute?
+İpek Yolu meydanı Registan nerede?
+Wo ist der Registan an der Seidenstraße?
+¿Dónde está el Registán, la plaza de la Ruta de la Seda?
+丝路上的雷吉斯坦广场在哪里？
+Где Регистан — площадь Шёлкового пути?
+
+Where did Yuri Gagarin take off for space?
+Waarvandaan vertrok Joeri Gagarin naar de ruimte?
+Yuri Gagarin uzaya nereden havalandı?
+Von wo startete Juri Gagarin ins All?
+¿Desde dónde despegó Gagarin al espacio?
+加加林从哪里飞向太空？
+Откуда Гагарин стартовал в космос?
+
+Where is the Golden Temple of the Sikhs?
+Waar is de Gouden Tempel van de sikhs?
+Sihlerin Altın Tapınağı nerede?
+Wo ist der Goldene Tempel der Sikhs?
+¿Dónde está el Templo Dorado de los sijs?
+锡克教金庙在哪里？
+Где Золотой храм сикхов?
+
+Where is Bollywood?
+Waar is Bollywood?
+Bollywood nerede?
+Wo ist Bollywood?
+¿Dónde está Bollywood?
+宝莱坞在哪里？
+Где находится Болливуд?
+
+Where was the ancient city of Babylon?
+Waar lag de oude stad Babylon?
+Antik Babil şehri neredeydi?
+Wo lag das antike Babylon?
+¿Dónde estaba la antigua Babilonia?
+古城巴比伦在哪里？
+Где находился древний Вавилон?
+
+Where is the ancient Persian capital Persepolis?
+Waar ligt Persepolis, de oude Perzische hoofdstad?
+Antik Pers başkenti Persepolis nerede?
+Wo liegt Persepolis, die alte persische Hauptstadt?
+¿Dónde está Persépolis, la antigua capital persa?
+古波斯首都波斯波利斯在哪里？
+Где древняя персидская столица Персеполь?
+
+Where is the southernmost city of over 50,000 people?
+Waar is de zuidelijkste stad met meer dan 50.000 inwoners?
+50.000'den fazla nüfuslu en güneydeki şehir nerede?
+Wo liegt die südlichste Stadt mit über 50.000 Einwohnern?
+¿Dónde está la ciudad de más de 50 000 habitantes más austral?
+人口超 5 万的最南城市在哪里？
+Где самый южный город с населением свыше 50 000?
+
+# TropGames: map pin answers
+
+Belfast, Northern Ireland
+Belfast, Noord-Ierland
+Belfast, Kuzey İrlanda
+Belfast, Nordirland
+Belfast, Irlanda del Norte
+北爱尔兰贝尔法斯特
+Белфаст, Северная Ирландия
+
+The North Atlantic, about 600 km off Newfoundland
+De Noord-Atlantische Oceaan, zo'n 600 km voor Newfoundland
+Kuzey Atlantik, Newfoundland'ın yaklaşık 600 km açığı
+Der Nordatlantik, etwa 600 km vor Neufundland
+El Atlántico Norte, a unos 600 km de Terranova
+北大西洋，距纽芬兰约 600 公里
+Северная Атлантика, около 600 км от Ньюфаундленда
+
+Near Cusco, Peru
+Bij Cuzco, Peru
+Cusco yakınları, Peru
+Bei Cusco, Peru
+Cerca de Cuzco, Perú
+秘鲁库斯科附近
+Близ Куско, Перу
+
+Kill Devil Hills, North Carolina
+Kill Devil Hills, North Carolina
+Kill Devil Hills, Kuzey Carolina
+Kill Devil Hills, North Carolina
+Kill Devil Hills, Carolina del Norte
+北卡罗来纳州斩魔山
+Килл-Девил-Хиллс, Северная Каролина
+
+Athens, Greece
+Athene, Griekenland
+Atina, Yunanistan
+Athen, Griechenland
+Atenas, Grecia
+希腊雅典
+Афины, Греция
+
+Agra, India
+Agra, India
+Agra, Hindistan
+Agra, Indien
+Agra, India
+印度阿格拉
+Агра, Индия
+
+Waterloo, Belgium
+Waterloo, België
+Waterloo, Belçika
+Waterloo, Belgien
+Waterloo, Bélgica
+比利时滑铁卢
+Ватерлоо, Бельгия
+
+The shore of the Dead Sea, Jordan and Israel
+De oever van de Dode Zee, Jordanië en Israël
+Lut Gölü kıyısı, Ürdün ve İsrail
+Das Ufer des Toten Meers, Jordanien und Israel
+La orilla del mar Muerto, Jordania e Israel
+死海之滨，约旦与以色列
+Берег Мёртвого моря, Иордания и Израиль
+
+The Challenger Deep in the Mariana Trench
+De Challengerdiepte in de Marianentrog
+Mariana Çukuru'ndaki Challenger Çukuru
+Das Challengertief im Marianengraben
+El abismo Challenger, en la fosa de las Marianas
+马里亚纳海沟的挑战者深渊
+Бездна Челленджера в Марианском жёлобе
+
+Near Calicut (Kozhikode)
+Bij Calicut (Kozhikode)
+Kalikut (Kozhikode) yakınları
+Bei Calicut (Kozhikode)
+Cerca de Calicut (Kozhikode)
+卡利卡特（科泽科德）附近
+Близ Каликута (Кожикоде)
+
+Siem Reap, Cambodia
+Siem Reap, Cambodja
+Siem Reap, Kamboçya
+Siem Reap, Kambodscha
+Siem Riep, Camboya
+柬埔寨暹粒
+Сиемреап, Камбоджа
+
+Salzburg, Austria
+Salzburg, Oostenrijk
+Salzburg, Avusturya
+Salzburg, Österreich
+Salzburgo, Austria
+奥地利萨尔茨堡
+Зальцбург, Австрия
+
+Vinci, near Florence, Italy
+Vinci, bij Florence, Italië
+Vinci, Floransa yakını, İtalya
+Vinci bei Florenz, Italien
+Vinci, cerca de Florencia, Italia
+意大利佛罗伦萨附近的芬奇镇
+Винчи близ Флоренции, Италия
+
+The Louvre, Paris
+Het Louvre, Parijs
+Louvre, Paris
+Der Louvre, Paris
+El Louvre, París
+巴黎卢浮宫
+Лувр, Париж
+
+Sherwood Content, Jamaica
+Sherwood Content, Jamaica
+Sherwood Content, Jamaika
+Sherwood Content, Jamaika
+Sherwood Content, Jamaica
+牙买加舍伍德康坦特
+Шервуд-Контент, Ямайка
+
+Stone Town, Zanzibar
+Stone Town, Zanzibar
+Stone Town, Zanzibar
+Stone Town, Sansibar
+Stone Town, Zanzíbar
+桑给巴尔石头城
+Стоун-Таун, Занзибар
+
+The Pacific, 3,500 km west of Chile
+De Stille Oceaan, 3.500 km ten westen van Chili
+Pasifik, Şili'nin 3.500 km batısı
+Der Pazifik, 3.500 km westlich von Chile
+El Pacífico, 3500 km al oeste de Chile
+太平洋，智利以西 3500 公里
+Тихий океан, 3500 км к западу от Чили
+
+The Galápagos Islands, Ecuador
+De Galápagoseilanden, Ecuador
+Galapagos Adaları, Ekvador
+Die Galápagos-Inseln, Ecuador
+Las islas Galápagos, Ecuador
+厄瓜多尔加拉帕戈斯群岛
+Галапагосские острова, Эквадор
+
+The border of Nepal and China
+De grens van Nepal en China
+Nepal–Çin sınırı
+Die Grenze zwischen Nepal und China
+La frontera entre Nepal y China
+尼泊尔与中国边境
+Граница Непала и Китая
+
+Northern Tanzania
+Noord-Tanzania
+Kuzey Tanzanya
+Nordtansania
+Norte de Tanzania
+坦桑尼亚北部
+Север Танзании
+
+Giza, near Cairo
+Gizeh, bij Caïro
+Gize, Kahire yakını
+Gizeh bei Kairo
+Guiza, cerca de El Cairo
+开罗附近的吉萨
+Гиза близ Каира
+
+Southern Jordan
+Zuid-Jordanië
+Güney Ürdün
+Südjordanien
+Sur de Jordania
+约旦南部
+Юг Иордании
+
+Near Masvingo, Zimbabwe
+Bij Masvingo, Zimbabwe
+Masvingo yakını, Zimbabve
+Bei Masvingo, Simbabwe
+Cerca de Masvingo, Zimbabue
+津巴布韦马斯温戈附近
+Близ Масвинго, Зимбабве
+
+Near Belém and Macapá, Brazil
+Bij Belém en Macapá, Brazilië
+Belém ve Macapá yakını, Brezilya
+Bei Belém und Macapá, Brasilien
+Cerca de Belém y Macapá, Brasil
+巴西贝伦与马卡帕附近
+Близ Белена и Макапы, Бразилия
+
+The Black Sea coast of Romania and Ukraine
+De Zwarte Zeekust van Roemenië en Oekraïne
+Romanya ve Ukrayna'nın Karadeniz kıyısı
+Die Schwarzmeerküste Rumäniens und der Ukraine
+La costa del mar Negro de Rumanía y Ucrania
+罗马尼亚与乌克兰的黑海沿岸
+Черноморское побережье Румынии и Украины
+
+The border of Zambia and Zimbabwe
+De grens van Zambia en Zimbabwe
+Zambiya–Zimbabve sınırı
+Die Grenze zwischen Sambia und Simbabwe
+La frontera entre Zambia y Zimbabue
+赞比亚与津巴布韦边境
+Граница Замбии и Зимбабве
+
+Canaima, Venezuela
+Canaima, Venezuela
+Canaima, Venezuela
+Canaima, Venezuela
+Canaima, Venezuela
+委内瑞拉卡奈马
+Канайма, Венесуэла
+
+The middle of Australia
+Het midden van Australië
+Avustralya'nın ortası
+Die Mitte Australiens
+El centro de Australia
+澳大利亚中部
+Центр Австралии
+
+Chernobyl, Ukraine
+Tsjernobyl, Oekraïne
+Çernobil, Ukrayna
+Tschernobyl, Ukraine
+Chernóbil, Ucrania
+乌克兰切尔诺贝利
+Чернобыль, Украина
+
+Hiroshima, Japan
+Hiroshima, Japan
+Hiroşima, Japonya
+Hiroshima, Japan
+Hiroshima, Japón
+日本广岛
+Хиросима, Япония
+
+Robben Island, near Cape Town
+Robbeneiland, bij Kaapstad
+Robben Adası, Cape Town yakını
+Robben Island bei Kapstadt
+La isla Robben, cerca de Ciudad del Cabo
+开普敦附近的罗本岛
+Остров Роббен близ Кейптауна
+
+Amsterdam, Netherlands
+Amsterdam, Nederland
+Amsterdam, Hollanda
+Amsterdam, Niederlande
+Ámsterdam, Países Bajos
+荷兰阿姆斯特丹
+Амстердам, Нидерланды
+
+Sarajevo, Bosnia and Herzegovina
+Sarajevo, Bosnië en Herzegovina
+Saraybosna, Bosna Hersek
+Sarajevo, Bosnien und Herzegowina
+Sarajevo, Bosnia y Herzegovina
+波黑萨拉热窝
+Сараево, Босния и Герцеговина
+
+Montgomery, Alabama
+Montgomery, Alabama
+Montgomery, Alabama
+Montgomery, Alabama
+Montgomery, Alabama
+阿拉巴马州蒙哥马利
+Монтгомери, Алабама
+
+Dallas, Texas
+Dallas, Texas
+Dallas, Teksas
+Dallas, Texas
+Dallas, Texas
+得克萨斯州达拉斯
+Даллас, Техас
+
+Dubai, United Arab Emirates
+Dubai, Verenigde Arabische Emiraten
+Dubai, Birleşik Arap Emirlikleri
+Dubai, Vereinigte Arabische Emirate
+Dubái, Emiratos Árabes Unidos
+阿联酋迪拜
+Дубай, ОАЭ
+
+Near Grindavík, Iceland
+Bij Grindavík, IJsland
+Grindavík yakını, İzlanda
+Bei Grindavík, Island
+Cerca de Grindavík, Islandia
+冰岛格林达维克附近
+Близ Гриндавика, Исландия
+
+Wiltshire, England
+Wiltshire, Engeland
+Wiltshire, İngiltere
+Wiltshire, England
+Wiltshire, Inglaterra
+英格兰威尔特郡
+Уилтшир, Англия
+
+The Scottish Highlands
+De Schotse Hooglanden
+İskoç Yaylaları
+Die schottischen Highlands
+Las Tierras Altas de Escocia
+苏格兰高地
+Шотландское высокогорье
+
+Liverpool, England
+Liverpool, Engeland
+Liverpool, İngiltere
+Liverpool, England
+Liverpool, Inglaterra
+英格兰利物浦
+Ливерпуль, Англия
+
+Granada, Spain
+Granada, Spanje
+Granada, İspanya
+Granada, Spanien
+Granada, España
+西班牙格拉纳达
+Гранада, Испания
+
+Barcelona, Spain
+Barcelona, Spanje
+Barselona, İspanya
+Barcelona, Spanien
+Barcelona, España
+西班牙巴塞罗那
+Барселона, Испания
+
+Santiago de Compostela, Spain
+Santiago de Compostela, Spanje
+Santiago de Compostela, İspanya
+Santiago de Compostela, Spanien
+Santiago de Compostela, España
+西班牙圣地亚哥-德孔波斯特拉
+Сантьяго-де-Компостела, Испания
+
+The Bahamas
+De Bahama's
+Bahamalar
+Die Bahamas
+Las Bahamas
+巴哈马群岛
+Багамы
+
+Palos de la Frontera, Spain
+Palos de la Frontera, Spanje
+Palos de la Frontera, İspanya
+Palos de la Frontera, Spanien
+Palos de la Frontera, España
+西班牙帕洛斯港
+Палос-де-ла-Фронтера, Испания
+
+Suez, Egypt
+Suez, Egypte
+Süveyş, Mısır
+Suez, Ägypten
+Suez, Egipto
+埃及苏伊士
+Суэц, Египет
+
+Central Panama
+Midden-Panama
+Panama'nın orta kesimi
+Zentralpanama
+Centro de Panamá
+巴拿马中部
+Центр Панамы
+
+Near Naples, Italy
+Bij Napels, Italië
+Napoli yakını, İtalya
+Bei Neapel, Italien
+Cerca de Nápoles, Italia
+意大利那不勒斯附近
+Близ Неаполя, Италия
+
+Honshu, Japan
+Honshu, Japan
+Honshu, Japonya
+Honshu, Japan
+Honshu, Japón
+日本本州
+Хонсю, Япония
+
+Between Java and Sumatra, Indonesia
+Tussen Java en Sumatra, Indonesië
+Java ile Sumatra arası, Endonezya
+Zwischen Java und Sumatra, Indonesien
+Entre Java y Sumatra, Indonesia
+印尼爪哇与苏门答腊之间
+Между Явой и Суматрой, Индонезия
+
+Xi'an, China
+Xi'an, China
+Xi'an, Çin
+Xi'an, China
+Xi'an, China
+中国西安
+Сиань, Китай
+
+Beijing, China
+Beijing, China
+Pekin, Çin
+Peking, China
+Pekín, China
+中国北京
+Пекин, Китай
+
+Lhasa, Tibet
+Lhasa, Tibet
+Lhasa, Tibet
+Lhasa, Tibet
+Lhasa, Tíbet
+西藏拉萨
+Лхаса, Тибет
+
+Lumbini, Nepal
+Lumbini, Nepal
+Lumbini, Nepal
+Lumbini, Nepal
+Lumbini, Nepal
+尼泊尔蓝毗尼
+Лумбини, Непал
+
+Western Saudi Arabia
+West-Saoedi-Arabië
+Suudi Arabistan'ın batısı
+Westliches Saudi-Arabien
+Oeste de Arabia Saudí
+沙特阿拉伯西部
+Запад Саудовской Аравии
+
+Istanbul, Turkey
+Istanbul, Turkije
+İstanbul, Türkiye
+Istanbul, Türkei
+Estambul, Turquía
+土耳其伊斯坦布尔
+Стамбул, Турция
+
+Göreme, Turkey
+Göreme, Turkije
+Göreme, Türkiye
+Göreme, Türkei
+Göreme, Turquía
+土耳其格雷梅
+Гёреме, Турция
+
+Reykjavík, Iceland
+Reykjavik, IJsland
+Reykjavík, İzlanda
+Reykjavík, Island
+Reikiavik, Islandia
+冰岛雷克雅未克
+Рейкьявик, Исландия
+
+Wellington, New Zealand
+Wellington, Nieuw-Zeeland
+Wellington, Yeni Zelanda
+Wellington, Neuseeland
+Wellington, Nueva Zelanda
+新西兰惠灵顿
+Веллингтон, Новая Зеландия
+
+La Paz, Bolivia
+La Paz, Bolivia
+La Paz, Bolivya
+La Paz, Bolivien
+La Paz, Bolivia
+玻利维亚拉巴斯
+Ла-Пас, Боливия
+
+Salar de Uyuni, Bolivia
+Salar de Uyuni, Bolivia
+Salar de Uyuni, Bolivya
+Salar de Uyuni, Bolivien
+Salar de Uyuni, Bolivia
+玻利维亚乌尤尼盐沼
+Солончак Уюни, Боливия
+
+Southern Peru
+Zuid-Peru
+Güney Peru
+Südperu
+Sur de Perú
+秘鲁南部
+Юг Перу
+
+Rio de Janeiro, Brazil
+Rio de Janeiro, Brazilië
+Rio de Janeiro, Brezilya
+Rio de Janeiro, Brasilien
+Río de Janeiro, Brasil
+巴西里约热内卢
+Рио-де-Жанейро, Бразилия
+
+Buenos Aires, Argentina
+Buenos Aires, Argentinië
+Buenos Aires, Arjantin
+Buenos Aires, Argentinien
+Buenos Aires, Argentina
+阿根廷布宜诺斯艾利斯
+Буэнос-Айрес, Аргентина
+
+The southern tip of Chile
+De zuidpunt van Chili
+Şili'nin güney ucu
+Die Südspitze Chiles
+El extremo sur de Chile
+智利最南端
+Южная оконечность Чили
+
+Yucatán, Mexico
+Yucatán, Mexico
+Yucatán, Meksika
+Yucatán, Mexiko
+Yucatán, México
+墨西哥尤卡坦
+Юкатан, Мексика
+
+Coyoacán, Mexico City
+Coyoacán, Mexico-Stad
+Coyoacán, Meksiko
+Coyoacán, Mexiko-Stadt
+Coyoacán, Ciudad de México
+墨西哥城科约阿坎
+Койоакан, Мехико
+
+San Francisco
+San Francisco
+San Francisco
+San Francisco
+San Francisco
+旧金山
+Сан-Франциско
+
+Arizona, USA
+Arizona, VS
+Arizona, ABD
+Arizona, USA
+Arizona, EE. UU.
+美国亚利桑那州
+Аризона, США
+
+South Dakota, USA
+South Dakota, VS
+Güney Dakota, ABD
+South Dakota, USA
+Dakota del Sur, EE. UU.
+美国南达科他州
+Южная Дакота, США
+
+Cape Canaveral, Florida
+Cape Canaveral, Florida
+Cape Canaveral, Florida
+Cape Canaveral, Florida
+Cabo Cañaveral, Florida
+佛罗里达州卡纳维拉尔角
+Мыс Канаверал, Флорида
+
+Seattle, USA
+Seattle, VS
+Seattle, ABD
+Seattle, USA
+Seattle, EE. UU.
+美国西雅图
+Сиэтл, США
+
+Yellowstone, Wyoming
+Yellowstone, Wyoming
+Yellowstone, Wyoming
+Yellowstone, Wyoming
+Yellowstone, Wyoming
+怀俄明州黄石
+Йеллоустон, Вайоминг
+
+Memphis, Tennessee
+Memphis, Tennessee
+Memphis, Tennessee
+Memphis, Tennessee
+Memphis, Tennessee
+田纳西州孟菲斯
+Мемфис, Теннесси
+
+New Orleans, Louisiana
+New Orleans, Louisiana
+New Orleans, Louisiana
+New Orleans, Louisiana
+Nueva Orleans, Luisiana
+路易斯安那州新奥尔良
+Новый Орлеан, Луизиана
+
+The border of Canada and the USA
+De grens van Canada en de VS
+Kanada–ABD sınırı
+Die Grenze zwischen Kanada und den USA
+La frontera entre Canadá y EE. UU.
+加拿大与美国边境
+Граница Канады и США
+
+Calgary, Canada
+Calgary, Canada
+Calgary, Kanada
+Calgary, Kanada
+Calgary, Canadá
+加拿大卡尔加里
+Калгари, Канада
+
+L'Anse aux Meadows, Newfoundland
+L'Anse aux Meadows, Newfoundland
+L'Anse aux Meadows, Newfoundland
+L'Anse aux Meadows, Neufundland
+L'Anse aux Meadows, Terranova
+纽芬兰兰塞奥兹牧草地
+Л’Анс-о-Медоуз, Ньюфаундленд
+
+Ras Angela, Tunisia
+Ras Angela, Tunesië
+Ras Angela, Tunus
+Ras Angela, Tunesien
+Ras Angela, Túnez
+突尼斯安吉拉角
+Рас-Анжела, Тунис
+
+Cape Agulhas, South Africa
+Kaap Agulhas, Zuid-Afrika
+Agulhas Burnu, Güney Afrika
+Kap Agulhas, Südafrika
+Cabo de las Agujas, Sudáfrica
+南非厄加勒斯角
+Мыс Игольный, ЮАР
+
+Near Tunis, Tunisia
+Bij Tunis, Tunesië
+Tunus şehri yakını, Tunus
+Bei Tunis, Tunesien
+Cerca de Túnez, Túnez
+突尼斯市附近
+Близ города Тунис
+
+Northern Ethiopia
+Noord-Ethiopië
+Kuzey Etiyopya
+Nordäthiopien
+Norte de Etiopía
+埃塞俄比亚北部
+Север Эфиопии
+
+Cape Town, South Africa
+Kaapstad, Zuid-Afrika
+Cape Town, Güney Afrika
+Kapstadt, Südafrika
+Ciudad del Cabo, Sudáfrica
+南非开普敦
+Кейптаун, ЮАР
+
+Komodo, Indonesia
+Komodo, Indonesië
+Komodo, Endonezya
+Komodo, Indonesien
+Komodo, Indonesia
+印尼科莫多岛
+Комодо, Индонезия
+
+Sydney, Australia
+Sydney, Australië
+Sidney, Avustralya
+Sydney, Australien
+Sídney, Australia
+澳大利亚悉尼
+Сидней, Австралия
+
+Matamata, New Zealand
+Matamata, Nieuw-Zeeland
+Matamata, Yeni Zelanda
+Matamata, Neuseeland
+Matamata, Nueva Zelanda
+新西兰马塔马塔
+Матамата, Новая Зеландия
+
+French Polynesia
+Frans-Polynesië
+Fransız Polinezyası
+Französisch-Polynesien
+Polinesia Francesa
+法属波利尼西亚
+Французская Полинезия
+
+Oʻahu, Hawaii
+Oʻahu, Hawaï
+Oahu, Hawaii
+Oʻahu, Hawaii
+Oʻahu, Hawái
+夏威夷瓦胡岛
+Оаху, Гавайи
+
+Oymyakon, Russia
+Ojmjakon, Rusland
+Oymyakon, Rusya
+Oimjakon, Russland
+Oimiakón, Rusia
+俄罗斯奥伊米亚康
+Оймякон, Россия
+
+Siberia, Russia
+Siberië, Rusland
+Sibirya, Rusya
+Sibirien, Russland
+Siberia, Rusia
+俄罗斯西伯利亚
+Сибирь, Россия
+
+Moscow, Russia
+Moskou, Rusland
+Moskova, Rusya
+Moskau, Russland
+Moscú, Rusia
+俄罗斯莫斯科
+Москва, Россия
+
+Vladivostok, Russia
+Vladivostok, Rusland
+Vladivostok, Rusya
+Wladiwostok, Russland
+Vladivostok, Rusia
+俄罗斯符拉迪沃斯托克
+Владивосток, Россия
+
+St Petersburg, Russia
+Sint-Petersburg, Rusland
+St. Petersburg, Rusya
+Sankt Petersburg, Russland
+San Petersburgo, Rusia
+俄罗斯圣彼得堡
+Санкт-Петербург, Россия
+
+Svalbard, Norway
+Spitsbergen, Noorwegen
+Svalbard, Norveç
+Spitzbergen, Norwegen
+Svalbard, Noruega
+挪威斯瓦尔巴
+Шпицберген, Норвегия
+
+Billund, Denmark
+Billund, Denemarken
+Billund, Danimarka
+Billund, Dänemark
+Billund, Dinamarca
+丹麦比隆
+Биллунн, Дания
+
+Älmhult, Sweden
+Älmhult, Zweden
+Älmhult, İsveç
+Älmhult, Schweden
+Älmhult, Suecia
+瑞典艾尔姆胡尔特
+Эльмхульт, Швеция
+
+Rovaniemi, Finland
+Rovaniemi, Finland
+Rovaniemi, Finlandiya
+Rovaniemi, Finnland
+Rovaniemi, Finlandia
+芬兰罗瓦涅米
+Рованиеми, Финляндия
+
+Berlin, Germany
+Berlijn, Duitsland
+Berlin, Almanya
+Berlin, Deutschland
+Berlín, Alemania
+德国柏林
+Берлин, Германия
+
+Bavaria, Germany
+Beieren, Duitsland
+Bavyera, Almanya
+Bayern, Deutschland
+Baviera, Alemania
+德国巴伐利亚
+Бавария, Германия
+
+Munich, Germany
+München, Duitsland
+Münih, Almanya
+München, Deutschland
+Múnich, Alemania
+德国慕尼黑
+Мюнхен, Германия
+
+Warsaw, Poland
+Warschau, Polen
+Varşova, Polonya
+Warschau, Polen
+Varsovia, Polonia
+波兰华沙
+Варшава, Польша
+
+Transylvania, Romania
+Transsylvanië, Roemenië
+Transilvanya, Romanya
+Siebenbürgen, Rumänien
+Transilvania, Rumanía
+罗马尼亚特兰西瓦尼亚
+Трансильвания, Румыния
+
+The border of Switzerland and Italy
+De grens van Zwitserland en Italië
+İsviçre–İtalya sınırı
+Die Grenze zwischen der Schweiz und Italien
+La frontera entre Suiza e Italia
+瑞士与意大利边境
+Граница Швейцарии и Италии
+
+Near Geneva, Switzerland
+Bij Genève, Zwitserland
+Cenevre yakını, İsviçre
+Bei Genf, Schweiz
+Cerca de Ginebra, Suiza
+瑞士日内瓦附近
+Близ Женевы, Швейцария
+
+Naples, Italy
+Napels, Italië
+Napoli, İtalya
+Neapel, Italien
+Nápoles, Italia
+意大利那不勒斯
+Неаполь, Италия
+
+Pisa, Italy
+Pisa, Italië
+Pisa, İtalya
+Pisa, Italien
+Pisa, Italia
+意大利比萨
+Пиза, Италия
+
+Normandy, France
+Normandië, Frankrijk
+Normandiya, Fransa
+Normandie, Frankreich
+Normandía, Francia
+法国诺曼底
+Нормандия, Франция
+
+Near Nîmes, France
+Bij Nîmes, Frankrijk
+Nîmes yakını, Fransa
+Bei Nîmes, Frankreich
+Cerca de Nimes, Francia
+法国尼姆附近
+Близ Нима, Франция
+
+Ajaccio, Corsica
+Ajaccio, Corsica
+Ajaccio, Korsika
+Ajaccio, Korsika
+Ajaccio, Córcega
+科西嘉阿雅克肖
+Аяччо, Корсика
+
+The island of Saint Helena
+Het eiland Sint-Helena
+Saint Helena adası
+Die Insel St. Helena
+La isla de Santa Elena
+圣赫勒拿岛
+Остров Святой Елены
+
+The southern tip of Spain
+De zuidpunt van Spanje
+İspanya'nın güney ucu
+Die Südspitze Spaniens
+El extremo sur de España
+西班牙最南端
+Южная оконечность Испании
+
+Northern Morocco
+Noord-Marokko
+Kuzey Fas
+Nordmarokko
+Norte de Marruecos
+摩洛哥北部
+Север Марокко
+
+Kuala Lumpur, Malaysia
+Kuala Lumpur, Maleisië
+Kuala Lumpur, Malezya
+Kuala Lumpur, Malaysia
+Kuala Lumpur, Malasia
+马来西亚吉隆坡
+Куала-Лумпур, Малайзия
+
+Northern Vietnam
+Noord-Vietnam
+Kuzey Vietnam
+Nordvietnam
+Norte de Vietnam
+越南北部
+Север Вьетнама
+
+Seoul, South Korea
+Seoel, Zuid-Korea
+Seul, Güney Kore
+Seoul, Südkorea
+Seúl, Corea del Sur
+韩国首尔
+Сеул, Южная Корея
+
+Taipei, Taiwan
+Taipei, Taiwan
+Taipei, Tayvan
+Taipeh, Taiwan
+Taipéi, Taiwán
+台湾台北
+Тайбэй, Тайвань
+
+Luzon, Philippines
+Luzon, Filipijnen
+Luzon, Filipinler
+Luzon, Philippinen
+Luzón, Filipinas
+菲律宾吕宋岛
+Лусон, Филиппины
+
+Samarkand, Uzbekistan
+Samarkand, Oezbekistan
+Semerkant, Özbekistan
+Samarkand, Usbekistan
+Samarcanda, Uzbekistán
+乌兹别克斯坦撒马尔罕
+Самарканд, Узбекистан
+
+Baikonur, Kazakhstan
+Bajkonoer, Kazachstan
+Baykonur, Kazakistan
+Baikonur, Kasachstan
+Baikonur, Kazajistán
+哈萨克斯坦拜科努尔
+Байконур, Казахстан
+
+Amritsar, India
+Amritsar, India
+Amritsar, Hindistan
+Amritsar, Indien
+Amritsar, India
+印度阿姆利则
+Амритсар, Индия
+
+Mumbai, India
+Mumbai, India
+Mumbai, Hindistan
+Mumbai, Indien
+Bombay, India
+印度孟买
+Мумбаи, Индия
+
+Near Hillah, Iraq
+Bij Hillah, Irak
+Hille yakını, Irak
+Bei Hilla, Irak
+Cerca de Hilla, Irak
+伊拉克希拉附近
+Близ Хиллы, Ирак
+
+Near Shiraz, Iran
+Bij Shiraz, Iran
+Şiraz yakını, İran
+Bei Schiras, Iran
+Cerca de Shiraz, Irán
+伊朗设拉子附近
+Близ Шираза, Иран
+
+Ushuaia, Argentina
+Ushuaia, Argentinië
+Ushuaia, Arjantin
+Ushuaia, Argentinien
+Ushuaia, Argentina
+阿根廷乌斯怀亚
+Ушуая, Аргентина
+
