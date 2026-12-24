@@ -11674,3 +11674,973 @@ Ruinas de la antigua Sauran
 苏兰古城遗址
 Руины древнего Саурана
 
+# TravelTropia: planner screens 1
+
+Signing out…
+Uitloggen…
+Çıkış yapılıyor…
+Abmelden…
+Cerrando sesión…
+正在退出…
+Выход…
+
+Add cities to your days to see the route on the map.
+Voeg steden toe aan je dagen om de route op de kaart te zien.
+Rotayı haritada görmek için günlere şehir ekle.
+Füge deinen Tagen Städte hinzu, um die Route auf der Karte zu sehen.
+Añade ciudades a tus días para ver la ruta en el mapa.
+给每天添加城市即可在地图上看到路线。
+Добавьте города в дни, чтобы увидеть маршрут на карте.
+
+Try the local food
+Proef het lokale eten
+Yerel yemekleri dene
+Probier das lokale Essen
+Prueba la comida local
+尝尝当地美食
+Попробуйте местную кухню
+
+Ask locals for their favourite viewpoint or park
+Vraag locals naar hun favoriete uitzichtpunt of park
+Yerlilere en sevdikleri manzara noktasını veya parkı sor
+Frag Einheimische nach ihrem liebsten Aussichtspunkt oder Park
+Pregunta a la gente local por su mirador o parque favorito
+向当地人打听他们最爱的观景点或公园
+Спросите местных о любимой смотровой или парке
+
+Expedition ship
+Expeditieschip
+Keşif gemisi
+Expeditionsschiff
+Barco de expedición
+探险船
+Экспедиционное судно
+
+Local bus / taxi
+Lokale bus / taxi
+Yerel otobüs / taksi
+Lokaler Bus / Taxi
+Autobús local / taxi
+当地公交 / 出租车
+Местный автобус / такси
+
+Driver / bus
+Chauffeur / bus
+Şoför / otobüs
+Fahrer / Bus
+Conductor / autobús
+包车 / 巴士
+Водитель / автобус
+
+Usually 1 stop (e.g. via Istanbul, Seoul or Beijing) – few airlines fly here, so fares run higher than the distance suggests.
+Meestal 1 tussenstop (bijv. via Istanbul, Seoel of Peking); weinig maatschappijen vliegen hierheen, dus tickets zijn duurder dan de afstand doet vermoeden.
+Genellikle 1 aktarma (ör. İstanbul, Seul veya Pekin üzerinden); az havayolu uçtuğu için biletler mesafeye göre pahalıdır.
+Meist 1 Zwischenstopp (z. B. über Istanbul, Seoul oder Peking) – wenige Airlines fliegen hierher, daher sind Tickets teurer als die Entfernung vermuten lässt.
+Suele haber 1 escala (p. ej., Estambul, Seúl o Pekín); vuelan pocas aerolíneas y los billetes son más caros de lo que sugiere la distancia.
+通常中转 1 次（如经伊斯坦布尔、首尔或北京）——航司少，票价高于按距离估算的水平。
+Обычно 1 пересадка (например, через Стамбул, Сеул или Пекин): авиакомпаний мало, поэтому билеты дороже, чем можно ждать по расстоянию.
+
+Between stops
+Tussen de stops
+Duraklar arasında
+Zwischen den Stopps
+Entre paradas
+站点之间
+Между остановками
+
+Groceries & water
+Boodschappen & water
+Market alışverişi ve su
+Lebensmittel & Wasser
+Comestibles y agua
+食品与饮水
+Продукты и вода
+
+Barebones itinerary
+Kaal reisplan
+Yalın gezi planı
+Minimal-Reiseplan
+Itinerario básico
+极简行程
+Минимальный маршрут
+
+Just flights and a place to sleep – every day is free to fill in. Use it as a template, or as the cheapest base price.
+Alleen vluchten en een slaapplek; elke dag vul je zelf in. Gebruik het als sjabloon of als goedkoopste basisprijs.
+Sadece uçuş ve yatacak yer; her gün boş, sen doldur. Şablon veya en ucuz taban fiyat olarak kullan.
+Nur Flüge und ein Schlafplatz – jeder Tag ist frei planbar. Als Vorlage oder günstigster Grundpreis.
+Solo vuelos y dónde dormir: cada día queda libre. Úsalo como plantilla o como precio base más barato.
+只含机票和住宿，每天自由安排。可当模板或最低基础价。
+Только перелёты и жильё — дни свободны. Используйте как шаблон или как минимальную цену.
+
+Include basic food & water
+Basiseten & water meetellen
+Temel yiyecek ve suyu ekle
+Einfaches Essen & Wasser einrechnen
+Incluir comida básica y agua
+计入基本餐饮和饮水
+Учитывать простую еду и воду
+
+guesthouse / budget hotel
+pension / budgethotel
+pansiyon / ekonomik otel
+Pension / Budgethotel
+pensión / hotel económico
+民宿 / 经济型酒店
+гостевой дом / бюджетный отель
+
+expedition ship, all-in
+expeditieschip, all-in
+keşif gemisi, her şey dahil
+Expeditionsschiff, all inclusive
+barco de expedición, todo incluido
+探险船，全包
+экспедиционное судно, всё включено
+
+Sightseeing & entry fees
+Bezienswaardigheden & entree
+Gezi ve giriş ücretleri
+Sightseeing & Eintritte
+Visitas y entradas
+观光与门票
+Достопримечательности и билеты
+
+museums, parks & small extras
+musea, parken & kleine extra's
+müzeler, parklar ve küçük ekstralar
+Museen, Parks & Kleinkram
+museos, parques y pequeños extras
+博物馆、公园及小额支出
+музеи, парки и мелочи
+
+Local transport & taxis
+Lokaal vervoer & taxi's
+Yerel ulaşım ve taksi
+Nahverkehr & Taxis
+Transporte local y taxis
+市内交通与出租车
+Местный транспорт и такси
+
+city buses, metro and short taxi rides
+stadsbussen, metro en korte taxiritten
+şehir otobüsü, metro ve kısa taksi yolculukları
+Stadtbusse, Metro und kurze Taxifahrten
+autobuses, metro y trayectos cortos en taxi
+公交、地铁和短途打车
+автобусы, метро и короткие поездки на такси
+
+Luggage fees
+Bagagekosten
+Bagaj ücretleri
+Gepäckgebühren
+Coste del equipaje
+行李费
+Плата за багаж
+
+Basic food & water
+Basiseten & water
+Temel yiyecek ve su
+Einfaches Essen & Wasser
+Comida básica y agua
+基本餐饮与饮水
+Простая еда и вода
+
+Local transport
+Lokaal vervoer
+Yerel ulaşım
+Nahverkehr
+Transporte local
+当地交通
+Местный транспорт
+
+Trains & transfers
+Treinen & transfers
+Tren ve transferler
+Züge & Transfers
+Trenes y traslados
+火车与接送
+Поезда и трансферы
+
+Antarctic season is Nov–Mar
+Het Antarctica-seizoen is nov–mrt
+Antarktika sezonu Kas–Mar
+Antarktissaison ist Nov–Mär
+La temporada antártica es nov–mar
+南极季节为 11–3 月
+Сезон в Антарктиде — ноя–мар
+
+Off-season for skiing
+Buiten het skiseizoen
+Kayak sezonu dışı
+Keine Skisaison
+Fuera de temporada de esquí
+非滑雪季
+Не лыжный сезон
+
+Snow season
+Sneeuwseizoen
+Kar sezonu
+Schneesaison
+Temporada de nieve
+雪季
+Снежный сезон
+
+Warm all year
+Het hele jaar warm
+Yıl boyu sıcak
+Ganzjährig warm
+Cálido todo el año
+全年温暖
+Тепло круглый год
+
+Chilly beach season
+Frisse strandtijd
+Serin plaj sezonu
+Kühle Strandzeit
+Temporada de playa fresca
+海滩偏凉
+Прохладный пляжный сезон
+
+Perfect beach weather
+Perfect strandweer
+Mükemmel plaj havası
+Perfektes Strandwetter
+Tiempo perfecto de playa
+绝佳海滩天气
+Идеальная пляжная погода
+
+Winter conditions – pack warm
+Winterse omstandigheden: warm inpakken
+Kış koşulları: kalın giyin
+Winterbedingungen – warm packen
+Condiciones invernales: lleva abrigo
+冬季条件，请带保暖衣物
+Зимние условия — берите тёплое
+
+Early family dinner
+Vroeg gezinsdiner
+Erken aile yemeği
+Frühes Familienessen
+Cena familiar temprana
+全家早晚餐
+Ранний семейный ужин
+
+Ice-cream walk
+IJsjeswandeling
+Dondurma yürüyüşü
+Eisspaziergang
+Paseo con helado
+冰淇淋散步
+Прогулка с мороженым
+
+Playground before bedtime
+Speeltuin voor bedtijd
+Yatmadan önce oyun parkı
+Spielplatz vor dem Schlafen
+Parque infantil antes de dormir
+睡前去游乐场
+Детская площадка перед сном
+
+Pizza night
+Pizza-avond
+Pizza gecesi
+Pizzaabend
+Noche de pizza
+披萨之夜
+Вечер пиццы
+
+Day trip from {x}
+Dagtrip vanuit {x}
+{x} çıkışlı günübirlik
+Tagesausflug ab {x}
+Excursión desde {x}
+从{x}出发的一日游
+Поездка на день из {x}
+
+Explore a new neighbourhood of {x}
+Ontdek een nieuwe wijk van {x}
+{x} şehrinde yeni bir semt keşfet
+Erkunde ein neues Viertel von {x}
+Descubre un barrio nuevo de {x}
+探索{x}的新街区
+Исследуйте новый район {x}
+
+Brunch at a local favourite
+Brunch bij een lokale favoriet
+Yerlilerin favori yerinde brunch
+Brunch in einem Lieblingsladen der Einheimischen
+Brunch en un sitio favorito local
+去本地人爱店吃早午餐
+Бранч в любимом месте местных
+
+Souvenir hunt at a local market
+Souvenirs zoeken op een lokale markt
+Yerel pazarda hediyelik avı
+Souvenirjagd auf einem Markt
+Caza de recuerdos en un mercado
+去当地市场淘纪念品
+Охота за сувенирами на рынке
+
+Slow morning & café hopping
+Rustige ochtend & cafés afgaan
+Sakin sabah ve kafe turu
+Gemütlicher Morgen & Café-Hopping
+Mañana tranquila y ruta de cafés
+悠闲早晨与咖啡馆巡游
+Неспешное утро и кафе
+
+Slow morning – coffee with a view
+Rustige ochtend: koffie met uitzicht
+Sakin sabah: manzaralı kahve
+Ruhiger Morgen – Kaffee mit Aussicht
+Mañana tranquila: café con vistas
+悠闲早晨：看风景喝咖啡
+Неспешное утро — кофе с видом
+
+Short walk from where you stay
+Kort wandelingetje vanaf je verblijf
+Konaklama yerinden kısa yürüyüş
+Kurzer Spaziergang ab der Unterkunft
+Paseo corto desde tu alojamiento
+从住处短暂散步
+Короткая прогулка от жилья
+
+Check in – {x}
+Inchecken – {x}
+Giriş – {x}
+Check-in – {x}
+Registro – {x}
+办理入住 – {x}
+Заселение – {x}
+
+Arrive in {x} & check in
+Aankomst in {x} & inchecken
+{x} varışı ve giriş
+Ankunft in {x} & Check-in
+Llegada a {x} y registro
+抵达{x}并入住
+Прибытие в {x} и заселение
+
+Check out & fly home
+Uitchecken & naar huis vliegen
+Çıkış ve eve uçuş
+Auschecken & Heimflug
+Salida y vuelo a casa
+退房并飞回家
+Выезд и перелёт домой
+
+Arrival – {x}
+Aankomst – {x}
+Varış – {x}
+Ankunft – {x}
+Llegada – {x}
+抵达 – {x}
+Прибытие – {x}
+
+Travel to {x}
+Reizen naar {x}
+{x} yolculuğu
+Weiter nach {x}
+Viaje a {x}
+前往{x}
+Переезд в {x}
+
+Free day
+Vrije dag
+Boş gün
+Freier Tag
+Día libre
+自由日
+Свободный день
+
+Check in to your ger camp
+Inchecken bij je gerkamp
+Ger kampına giriş
+Check-in im Jurtencamp
+Registro en tu campamento de gers
+入住蒙古包营地
+Заселение в юрточный лагерь
+
+Book tickets in advance to skip the queue
+Koop kaartjes vooraf en sla de rij over
+Sırayı atlamak için biletleri önceden al
+Tickets vorab buchen und Schlange vermeiden
+Reserva entradas con antelación para evitar colas
+提前订票免排队
+Купите билеты заранее, чтобы не стоять в очереди
+
+General idea – we don't have curated tips for this place yet, so swap in your own plans
+Algemeen idee: voor deze plek hebben we nog geen tips, dus vul je eigen plannen in
+Genel fikir: bu yer için henüz seçilmiş önerimiz yok, kendi planını ekle
+Allgemeine Idee – für diesen Ort haben wir noch keine Tipps, ersetze sie mit eigenen Plänen
+Idea general: aún no hay consejos para este lugar, pon tus propios planes
+通用建议：该地暂无精选推荐，请换成你自己的安排
+Общая идея: подборки для этого места пока нет, впишите свои планы
+
+Free time in {x} – rest or wander at your own pace
+Vrije tijd in {x}: rust uit of dwaal op je gemak rond
+{x} şehrinde serbest zaman: dinlen veya keyfince gez
+Freizeit in {x} – ausruhen oder in Ruhe bummeln
+Tiempo libre en {x}: descansa o pasea a tu ritmo
+在{x}自由活动：休息或随意闲逛
+Свободное время в {x}: отдохните или погуляйте
+
+Pack up & head home
+Inpakken & naar huis
+Toplan ve eve dön
+Packen & heimfahren
+Recoge y vuelve a casa
+收拾行李回家
+Собраться и домой
+
+Leave time for the airport transfer
+Reken tijd voor de rit naar het vliegveld
+Havalimanı transferi için zaman bırak
+Zeit für den Flughafentransfer einplanen
+Deja margen para ir al aeropuerto
+留出去机场的时间
+Оставьте время на дорогу в аэропорт
+
+Dinner at the camp & a night under the stars
+Diner in het kamp & een nacht onder de sterren
+Kampta akşam yemeği ve yıldızların altında bir gece
+Abendessen im Camp & Nacht unter Sternen
+Cena en el campamento y noche bajo las estrellas
+营地晚餐与星空之夜
+Ужин в лагере и ночь под звёздами
+
+Back in {x}
+Terug in {x}
+{x} dönüşü
+Zurück in {x}
+De vuelta en {x}
+回到{x}
+Снова в {x}
+
+Hello, {x}!
+Hallo, {x}!
+Merhaba, {x}!
+Hallo, {x}!
+¡Hola, {x}!
+你好，{x}！
+Привет, {x}!
+
+Exploring {x}
+{x} verkennen
+{x} keşfi
+{x} erkunden
+Explorando {x}
+探索{x}
+Знакомство с {x}
+
+Passport / ID
+Paspoort / ID
+Pasaport / kimlik
+Reisepass / Ausweis
+Pasaporte / DNI
+护照 / 身份证
+Паспорт / удостоверение
+
+Travel insurance
+Reisverzekering
+Seyahat sigortası
+Reiseversicherung
+Seguro de viaje
+旅行保险
+Туристическая страховка
+
+Phone charger & adapter
+Telefoonlader & adapter
+Telefon şarjı ve adaptör
+Handyladegerät & Adapter
+Cargador y adaptador
+手机充电器和转换插头
+Зарядка и переходник
+
+Medication
+Medicijnen
+İlaçlar
+Medikamente
+Medicamentos
+药品
+Лекарства
+
+Bank card + some cash
+Bankpas + wat contant geld
+Banka kartı + biraz nakit
+Bankkarte + etwas Bargeld
+Tarjeta + algo de efectivo
+银行卡和少量现金
+Банковская карта и немного наличных
+
+Booking confirmations
+Boekingsbevestigingen
+Rezervasyon onayları
+Buchungsbestätigungen
+Confirmaciones de reserva
+预订确认单
+Подтверждения бронирований
+
+Kids' snacks & entertainment
+Snacks & vermaak voor de kinderen
+Çocuklar için atıştırmalık ve oyalayıcılar
+Snacks & Unterhaltung für Kinder
+Tentempiés y entretenimiento infantil
+儿童零食与消遣
+Перекусы и развлечения для детей
+
+Children's passports / ID
+Paspoorten / ID van kinderen
+Çocukların pasaportu / kimliği
+Kinderpässe / Ausweise
+Pasaportes / DNI de los niños
+儿童护照 / 身份证
+Паспорта / документы детей
+
+Liquids ≤100 ml in a clear bag
+Vloeistoffen ≤100 ml in een doorzichtige zak
+Sıvılar ≤100 ml, şeffaf poşette
+Flüssigkeiten ≤100 ml im klaren Beutel
+Líquidos ≤100 ml en bolsa transparente
+液体 ≤100 毫升装透明袋
+Жидкости ≤100 мл в прозрачном пакете
+
+Waterproof outer layers
+Waterdichte bovenkleding
+Su geçirmez dış giysiler
+Wasserdichte Außenkleidung
+Ropa exterior impermeable
+防水外套
+Непромокаемая верхняя одежда
+
+Seasickness tablets
+Tabletten tegen zeeziekte
+Deniz tutması hapı
+Tabletten gegen Seekrankheit
+Pastillas para el mareo
+晕船药
+Таблетки от укачивания
+
+On the road
+Onderweg
+Yolda
+Unterwegs
+De viaje
+旅途中
+В пути
+
+Download isn't available here
+Downloaden kan hier niet
+Burada indirme yapılamıyor
+Download hier nicht möglich
+Aquí no se puede descargar
+此处无法下载
+Здесь нельзя скачать
+
+Dark mode
+Donkere modus
+Koyu tema
+Dunkler Modus
+Modo oscuro
+深色模式
+Тёмная тема
+
+Good morning
+Goedemorgen
+Günaydın
+Guten Morgen
+Buenos días
+早上好
+Доброе утро
+
+Good afternoon
+Goedemiddag
+İyi günler
+Guten Tag
+Buenas tardes
+下午好
+Добрый день
+
+Good evening
+Goedenavond
+İyi akşamlar
+Guten Abend
+Buenas noches
+晚上好
+Добрый вечер
+
+Countries visited
+Bezochte landen
+Gezilen ülkeler
+Besuchte Länder
+Países visitados
+去过的国家
+Посещённые страны
+
+Today!
+Vandaag!
+Bugün!
+Heute!
+¡Hoy!
+就是今天！
+Сегодня!
+
+TravelTropia friends
+TravelTropia-vrienden
+TravelTropia arkadaşları
+TravelTropia-Freunde
+Amigos de TravelTropia
+TravelTropia 好友
+Друзья в TravelTropia
+
+Kids in the group → family-friendly activities, earlier dinners, child prices.
+Kinderen erbij → gezinsactiviteiten, vroeger eten, kinderprijzen.
+Grupta çocuk var → aileye uygun etkinlikler, erken yemek, çocuk fiyatı.
+Kinder dabei → familienfreundlich, früheres Essen, Kinderpreise.
+Niños en el grupo → actividades familiares, cenas más pronto y precios infantiles.
+队伍里有小孩 → 亲子活动、更早晚餐、儿童价。
+В группе дети → семейные развлечения, ранний ужин, детские цены.
+
+Plans get a slightly gentler pace.
+Het tempo wordt iets rustiger.
+Planlar biraz daha sakin tempoda olur.
+Das Tempo wird etwas gemütlicher.
+El ritmo será algo más suave.
+行程节奏会稍微放缓。
+Темп будет чуть спокойнее.
+
+we'll fit it in
+we passen het in
+plana sığdıracağız
+wir bauen es ein
+lo encajaremos
+我们会安排进去
+мы это впишем
+
+Days per country
+Dagen per land
+Ülke başına gün
+Tage pro Land
+Días por país
+每国天数
+Дней на страну
+
+Your split
+Jouw verdeling
+Senin dağılımın
+Deine Aufteilung
+Tu reparto
+你的分配
+Ваше распределение
+
+Suggested from your picks
+Voorstel op basis van je keuzes
+Seçimlerine göre öneri
+Vorschlag aus deiner Auswahl
+Sugerido según tus elecciones
+根据你的选择推荐
+Предложено по вашему выбору
+
+– change it with − / +.
+– pas aan met − / +.
+– − / + ile değiştir.
+– mit − / + ändern.
+– cámbialo con − / +.
+—用 − / + 调整。
+— меняйте кнопками − / +.
+
+Back to the suggestion
+Terug naar het voorstel
+Öneriye dön
+Zurück zum Vorschlag
+Volver a la sugerencia
+恢复推荐
+Вернуть предложение
+
+All highlights – or pick specific cities
+Alle hoogtepunten – of kies specifieke steden
+Tüm öne çıkanlar – veya şehir seç
+Alle Highlights – oder einzelne Städte wählen
+Todo lo destacado, o elige ciudades
+全部亮点——或挑选具体城市
+Все главные места — или выберите города
+
+Show less
+Minder tonen
+Daha az göster
+Weniger anzeigen
+Ver menos
+收起
+Свернуть
+
+· set by your dates
+· bepaald door je data
+· tarihlerine göre
+· aus deinen Daten
+· según tus fechas
+· 由日期决定
+· по вашим датам
+
+Clear the end date to use the slider again.
+Wis de einddatum om de schuifregelaar weer te gebruiken.
+Kaydırıcıyı kullanmak için bitiş tarihini sil.
+Lösche das Enddatum, um den Regler wieder zu nutzen.
+Borra la fecha final para volver a usar el control.
+清除结束日期即可再次使用滑块。
+Очистите дату конца, чтобы снова пользоваться ползунком.
+
+Clear end date
+Einddatum wissen
+Bitiş tarihini sil
+Enddatum löschen
+Borrar fecha final
+清除结束日期
+Очистить дату конца
+
+Relaxed
+Relaxed
+Rahat
+Entspannt
+Relajado
+悠闲
+Спокойный
+
+Packed
+Vol programma
+Yoğun
+Vollgepackt
+Intenso
+紧凑
+Насыщенный
+
+Carry-on only
+Alleen handbagage
+Yalnız kabin bagajı
+Nur Handgepäck
+Solo equipaje de mano
+仅随身行李
+Только ручная кладь
+
+Checked bag
+Ruimbagage
+Kayıtlı bagaj
+Aufgabegepäck
+Maleta facturada
+托运行李
+Багаж
+
+Checked
+Ingecheckt
+Kayıtlı
+Aufgegeben
+Facturado
+托运
+Сдаваемый
+
+Off
+Uit
+Kapalı
+Aus
+No
+关闭
+Выкл
+
+Spicy
+Pittig
+Cesur
+Würzig
+Picante
+刺激
+Острый
+
+Wild
+Wild
+Çılgın
+Wild
+Salvaje
+疯狂
+Дикий
+
+{n} itineraries for {x}
+{n} reisplannen voor {x}
+{x} için {n} gezi planı
+{n} Reisepläne für {x}
+{n} itinerarios para {x}
+{x}的 {n} 个行程
+Маршруты ({n}) для {x}
+
+Adjust
+Aanpassen
+Düzenle
+Anpassen
+Ajustar
+调整
+Изменить
+
+Reshuffle
+Opnieuw husselen
+Yeniden karıştır
+Neu mischen
+Barajar de nuevo
+换一批
+Перемешать
+
+Template
+Sjabloon
+Şablon
+Vorlage
+Plantilla
+模板
+Шаблон
+
+Fits budget
+Past in budget
+Bütçeye uygun
+Passt ins Budget
+Entra en presupuesto
+符合预算
+В бюджете
+
+(budget stays)
+(budgetverblijf)
+(ekonomik konaklama)
+(günstige Unterkunft)
+(alojamiento económico)
+（经济住宿）
+(бюджетное жильё)
+
+Build it yourself
+Zelf samenstellen
+Kendin oluştur
+Selbst bauen
+Hazlo tú mismo
+自己定制
+Собрать самому
+
+Add your own stops.
+Voeg je eigen stops toe.
+Kendi duraklarını ekle.
+Füge eigene Stopps hinzu.
+Añade tus propias paradas.
+添加自己的站点。
+Добавьте свои остановки.
+
+Show fewer
+Minder tonen
+Daha az göster
+Weniger zeigen
+Mostrar menos
+少显示
+Показать меньше
+
+Show all {n} trip styles
+Alle {n} reisstijlen tonen
+Tüm {n} gezi tarzını göster
+Alle {n} Reisestile zeigen
+Ver los {n} estilos de viaje
+显示全部 {n} 种风格
+Показать все стили ({n})
+
+Back to options
+Terug naar de opties
+Seçeneklere dön
+Zurück zu den Optionen
+Volver a las opciones
+返回方案
+К вариантам
+
+Save to my trips
+Opslaan bij mijn reizen
+Gezilerime kaydet
+In meine Reisen speichern
+Guardar en mis viajes
+保存到我的行程
+Сохранить в мои поездки
+
+No safety summary
+Geen veiligheidsoverzicht
+Güvenlik özeti yok
+Keine Sicherheitsinfo
+Sin resumen de seguridad
+暂无安全概况
+Нет сведений о безопасности
+
+Official site
+Officiële website
+Resmî site
+Offizielle Seite
+Sitio oficial
+官方网站
+Официальный сайт
+
+No safety summary for this country yet – check official travel advice.
+Voor dit land is nog geen veiligheidsoverzicht; bekijk het officiële reisadvies.
+Bu ülke için henüz güvenlik özeti yok; resmî seyahat uyarılarına bak.
+Noch keine Sicherheitsinfo – prüfe die offiziellen Reisehinweise.
+Aún no hay resumen de seguridad: consulta los consejos oficiales.
+暂无该国安全概况，请查阅官方旅行建议。
+Сведений о безопасности пока нет — смотрите официальные рекомендации.
+
+Emergency:
+Noodnummer:
+Acil durum:
+Notruf:
+Emergencias:
+紧急电话：
+Экстренный номер:
+
+Plug:
+Stekker:
+Priz:
+Steckdose:
+Enchufe:
+插头：
+Розетка:
+
+Indicative info (checked 22 Dec 2026) – rules change. Always confirm on official sites before booking:
+Indicatieve info (gecontroleerd 22 dec 2026): regels veranderen. Bevestig altijd op officiële sites vóór je boekt:
+Bilgiler yol göstericidir (22 Ara 2026'da kontrol edildi); kurallar değişir. Rezervasyondan önce resmî sitelerden doğrula:
+Richtwerte (Stand 22. Dez. 2026) – Regeln ändern sich. Vor dem Buchen auf offiziellen Seiten prüfen:
+Información orientativa (revisada el 22 dic 2026): las normas cambian. Confírmalas en webs oficiales antes de reservar:
+参考信息（2026 年 12 月 22 日核对），规定可能变化。预订前请在官网确认：
+Ориентировочно (проверено 22 дек 2026): правила меняются. Перед бронированием сверяйтесь с официальными сайтами:
+
+Passport valid for 6+ months after you get home, with 2 blank pages
+Paspoort nog 6+ maanden geldig na thuiskomst, met 2 lege pagina's
+Pasaport dönüşten sonra 6+ ay geçerli, 2 boş sayfalı
+Pass nach der Heimkehr noch 6+ Monate gültig, 2 leere Seiten
+Pasaporte válido 6+ meses tras la vuelta, con 2 páginas libres
+护照在返家后仍有 6 个月以上有效期，且有 2 页空白
+Паспорт действует ещё 6+ месяцев после возвращения, 2 пустые страницы
+
+Travel insurance with medical cover & repatriation
+Reisverzekering met medische dekking & repatriëring
+Sağlık teminatlı ve nakilli seyahat sigortası
+Reiseversicherung mit Kranken- und Rücktransportschutz
+Seguro con cobertura médica y repatriación
+含医疗与送返的旅行保险
+Страховка с медпокрытием и репатриацией
+
+Some policies exclude horse riding or need an add-on.
+Sommige polissen sluiten paardrijden uit of vragen een aanvulling.
+Bazı poliçeler at binmeyi kapsamaz veya ek ister.
+Manche Policen schließen Reiten aus oder brauchen einen Zusatz.
+Algunas pólizas excluyen montar a caballo o piden un extra.
+部分保单不含骑马或需附加。
+Некоторые полисы не покрывают верховую езду без доплаты.
+
+Photos of passport, insurance & bookings saved offline and shared with someone at home
+Foto's van paspoort, verzekering & boekingen offline bewaard en gedeeld met iemand thuis
+Pasaport, sigorta ve rezervasyon fotoğrafları çevrimdışı kayıtlı ve evdeki biriyle paylaşılmış
+Fotos von Pass, Versicherung & Buchungen offline speichern und mit jemandem zu Hause teilen
+Fotos de pasaporte, seguro y reservas guardadas sin conexión y compartidas con alguien en casa
+护照、保险和预订的照片离线保存并发给家人
+Фото паспорта, страховки и броней сохранены офлайн и отправлены близким
+
+Documents & entry
+Documenten & inreis
+Belgeler ve giriş
+Dokumente & Einreise
+Documentos y entrada
+证件与入境
+Документы и въезд
+
