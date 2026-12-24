@@ -1,0 +1,1236 @@
+# Small tools: messages
+
+At {x} on weekdays.
+{x} op werkdagen.
+Hafta içi {x}.
+{x} an Werktagen.
+{x} entre semana.
+工作日{x}。
+{x} по будням.
+
+At {x} on weekends.
+{x} in het weekend.
+Hafta sonu {x}.
+{x} am Wochenende.
+{x} los fines de semana.
+周末{x}。
+{x} по выходным.
+
+Every minute.
+Elke minuut.
+Her dakika.
+Jede Minute.
+Cada minuto.
+每分钟。
+Каждую минуту.
+
+Every {n} minutes.
+Elke {n} minuten.
+Her {n} dakikada.
+Alle {n} Minuten.
+Cada {n} minutos.
+每 {n} 分钟。
+Каждые {n} минут.
+
+every minute
+elke minuut
+her dakika
+jede Minute
+cada minuto
+每分钟
+каждую минуту
+
+every {n} minutes
+elke {n} minuten
+her {n} dakikada
+alle {n} Minuten
+cada {n} minutos
+每 {n} 分钟
+каждые {n} минут
+
+Explain this JSON. If it is broken, show what is wrong and the fixed version.
+Leg deze JSON uit. Als hij kapot is, laat zien wat fout is en de gerepareerde versie.
+Bu JSON'u açıkla. Bozuksa neyin yanlış olduğunu ve düzeltilmiş halini göster.
+Erkläre dieses JSON. Falls fehlerhaft, zeig den Fehler und die korrigierte Version.
+Explica este JSON. Si está roto, muestra el error y la versión corregida.
+解释这段 JSON。如果有错，指出问题并给出修正版。
+Объясни этот JSON. Если он сломан, покажи ошибку и исправленную версию.
+
+Explain this regular expression piece by piece, and whether it matches what the test text suggests I want.
+Leg deze regex stuk voor stuk uit en of hij doet wat de testtekst suggereert.
+Bu düzenli ifadeyi parça parça açıkla ve test metninin ima ettiği isteğime uyup uymadığını söyle.
+Erkläre diesen regulären Ausdruck Stück für Stück und ob er zum Testtext passt.
+Explica esta expresión regular parte por parte y si hace lo que sugiere el texto de prueba.
+逐段解释这个正则表达式，并说明是否符合测试文本暗示的需求。
+Объясни это регулярное выражение по частям и подходит ли оно под тестовый текст.
+
+Explain this cron schedule in plain words and point out any surprise.
+Leg dit cronschema in gewone taal uit en wijs op verrassingen.
+Bu cron zamanlamasını sade dille açıkla ve şaşırtıcı noktaları belirt.
+Erkläre diesen Cron-Zeitplan einfach und nenne Überraschungen.
+Explica esta programación cron en palabras sencillas y señala sorpresas.
+用大白话解释这个 cron 计划，并指出意外之处。
+Объясни это расписание cron простыми словами и укажи подвохи.
+
+Odd number of hex digits
+Oneven aantal hex-cijfers
+Tek sayıda hex hanesi
+Ungerade Anzahl Hex-Ziffern
+Número impar de dígitos hex
+十六进制位数为奇数
+Нечётное число hex-цифр
+
+✓ Decoded
+✓ Gedecodeerd
+✓ Çözüldü
+✓ Dekodiert
+✓ Decodificado
+✓ 已解码
+✓ Декодировано
+
+SHA-1 is broken for security. Use SHA-256 or better for anything important.
+SHA-1 is niet meer veilig. Gebruik SHA-256 of beter voor belangrijke zaken.
+SHA-1 güvenlik için kırılmıştır. Önemli işlerde SHA-256 veya üstünü kullan.
+SHA-1 ist unsicher. Für Wichtiges SHA-256 oder besser nutzen.
+SHA-1 ya no es seguro. Usa SHA-256 o mejor para lo importante.
+SHA-1 已不安全。重要用途请用 SHA-256 或更强。
+SHA-1 небезопасен. Для важного используйте SHA-256 или лучше.
+
+Value (decoded, editable)
+Waarde (gedecodeerd, bewerkbaar)
+Değer (çözülmüş, düzenlenebilir)
+Wert (dekodiert, bearbeitbar)
+Valor (decodificado, editable)
+值（已解码，可编辑）
+Значение (декодировано, редактируемое)
+
+{"paste": "your JSON here"}
+{"paste": "je JSON hier"}
+{"paste": "JSON'un buraya"}
+{"paste": "dein JSON hier"}
+{"paste": "tu JSON aquí"}
+{"paste": "在此粘贴 JSON"}
+{"paste": "ваш JSON здесь"}
+
+Recorded a melody
+Een melodie opgenomen
+Melodi kaydedildi
+Melodie aufgenommen
+Melodía grabada
+已录制旋律
+Мелодия записана
+
+Sad pop (vi–IV–I–V)
+Droevige pop (vi–IV–I–V)
+Hüzünlü pop (vi–IV–I–V)
+Trauriger Pop (vi–IV–I–V)
+Pop triste (vi–IV–I–V)
+伤感流行（vi–IV–I–V）
+Грустный поп (vi–IV–I–V)
+
+12-bar blues
+12-matenblues
+12 ölçülük blues
+12-Takt-Blues
+Blues de 12 compases
+12 小节布鲁斯
+12-тактовый блюз
+
+Minor 2nd
+Kleine secunde
+Küçük ikili
+Kleine Sekunde
+2.ª menor
+小二度
+Малая секунда
+
+Major 2nd
+Grote secunde
+Büyük ikili
+Große Sekunde
+2.ª mayor
+大二度
+Большая секунда
+
+Minor 3rd
+Kleine terts
+Küçük üçlü
+Kleine Terz
+3.ª menor
+小三度
+Малая терция
+
+Minor 6th
+Kleine sext
+Küçük altılı
+Kleine Sexte
+6.ª menor
+小六度
+Малая секста
+
+Major 6th
+Grote sext
+Büyük altılı
+Große Sexte
+6.ª mayor
+大六度
+Большая секста
+
+Minor 7th
+Klein septiem
+Küçük yedili
+Kleine Septime
+7.ª menor
+小七度
+Малая септима
+
+Major 7th
+Groot septiem
+Büyük yedili
+Große Septime
+7.ª mayor
+大七度
+Большая септима
+
+Dominant 7th
+Dominantseptiem
+Dominant yedili
+Dominantseptakkord
+7.ª dominante
+属七和弦
+Доминантсептаккорд
+
+✓ Right!
+✓ Goed!
+✓ Doğru!
+✓ Richtig!
+✓ ¡Correcto!
+✓ 正确！
+✓ Верно!
+
+Press Space for the next one.
+Druk op spatie voor de volgende.
+Sonraki için boşluk tuşu.
+Leertaste für die nächste.
+Pulsa Espacio para el siguiente.
+按空格进入下一题。
+Пробел — следующий.
+
+✗ It was {x}.
+✗ Het was {x}.
+✗ Doğrusu {x}.
+✗ Es war {x}.
+✗ Era {x}.
+✗ 答案是{x}。
+✗ Это было: {x}.
+
+Listen again with ↻.
+Luister nog eens met ↻.
+↻ ile yeniden dinle.
+Nochmal hören mit ↻.
+Escucha otra vez con ↻.
+按 ↻ 再听一次。
+Повторить: ↻.
+
+⏳ Listening to “{x}”…
+⏳ “{x}” beluisteren…
+⏳ “{x}” dinleniyor…
+⏳ „{x}“ wird angehört…
+⏳ Escuchando «{x}»…
+⏳ 正在听“{x}”…
+⏳ Слушаем «{x}»…
+
+runner-up: {x}
+tweede keus: {x}
+ikinci aday: {x}
+Zweitbeste: {x}
+segunda opción: {x}
+次选：{x}
+второй вариант: {x}
+
+Length · loudness
+Lengte · luidheid
+Süre · ses düzeyi
+Länge · Lautstärke
+Duración · volumen
+时长 · 响度
+Длина · громкость
+
+🥁 Metronome at {n} BPM
+🥁 Metronoom op {n} BPM
+🥁 {n} BPM metronom
+🥁 Metronom bei {n} BPM
+🥁 Metrónomo a {n} BPM
+🥁 节拍器 {n} BPM
+🥁 Метроном {n} BPM
+
+🥁 Make a beat that fits
+🥁 Maak een passende beat
+🥁 Uyumlu bir beat yap
+🥁 Passenden Beat bauen
+🥁 Crear un ritmo que encaje
+🥁 做个匹配的节奏
+🥁 Сделать подходящий бит
+
+🎹 Show {x} on the piano
+🎹 Toon {x} op de piano
+🎹 {x} tonunu piyanoda göster
+🎹 {x} auf dem Klavier zeigen
+🎹 Ver {x} en el piano
+🎹 在钢琴上显示 {x}
+🎹 Показать {x} на пианино
+
+▶ Check with a drone
+▶ Controleer met een bourdon
+▶ Dem sesiyle kontrol et
+▶ Mit Bordunton prüfen
+▶ Comprobar con un pedal
+▶ 用持续音核对
+▶ Проверить бурдоном
+
+Detection is automatic and usually right, but songs that change key or tempo, or have no clear beat, can fool it. Trust your ears: play the drone along with the song.
+Herkenning is automatisch en meestal juist, maar wisselingen van toonsoort of tempo of een vage beat kunnen misleiden. Vertrouw je oren: speel de bourdon mee.
+Algılama otomatiktir ve genelde doğrudur ama ton/tempo değişen veya net ritmi olmayan şarkılar yanıltabilir. Kulağına güven: dem sesini şarkıyla çal.
+Die Erkennung ist meist richtig, aber Tonart- oder Tempowechsel oder unklarer Beat können täuschen. Vertrau deinen Ohren: Bordun mitspielen.
+La detección suele acertar, pero los cambios de tono o tempo o un ritmo difuso la confunden. Fíate del oído: toca el pedal con la canción.
+自动识别通常准确，但变调变速或节拍不清的歌会误导。相信耳朵：让持续音与歌曲一起播放。
+Определение обычно верно, но смена тональности, темпа или нечёткий бит могут обмануть. Доверяйте слуху: включите бурдон вместе с песней.
+
+Beats set to {n} BPM in {x}
+Beats ingesteld op {n} BPM in {x}
+Beat {x} tonunda {n} BPM'e ayarlandı
+Beats auf {n} BPM in {x} gesetzt
+Ritmo a {n} BPM en {x}
+节奏设为 {n} BPM，{x}
+Бит: {n} BPM, {x}
+
+Analysed a song
+Een nummer geanalyseerd
+Bir şarkı analiz edildi
+Song analysiert
+Canción analizada
+已分析歌曲
+Песня проанализирована
+
+✓ in tune
+✓ zuiver
+✓ akortlu
+✓ gestimmt
+✓ afinado
+✓ 音准
+✓ настроено
+
+↑ tune up
+↑ hoger stemmen
+↑ tizleştir
+↑ höher stimmen
+↑ sube
+↑ 调高
+↑ выше
+
+↓ tune down
+↓ lager stemmen
+↓ pesleştir
+↓ tiefer stimmen
+↓ baja
+↓ 调低
+↓ ниже
+
+{n} Hz · {x}
+{n} Hz · {x}
+{n} Hz · {x}
+{n} Hz · {x}
+{n} Hz · {x}
+{n} Hz · {x}
+{n} Гц · {x}
+
+instantly
+meteen
+anında
+sofort
+al instante
+瞬间
+мгновенно
+
+about {n} seconds
+ongeveer {n} seconden
+yaklaşık {n} saniye
+etwa {n} Sekunden
+unos {n} segundos
+约 {n} 秒
+около {n} секунд
+
+about {n} minutes
+ongeveer {n} minuten
+yaklaşık {n} dakika
+etwa {n} Minuten
+unos {n} minutos
+约 {n} 分钟
+около {n} минут
+
+about {n} hours
+ongeveer {n} uur
+yaklaşık {n} saat
+etwa {n} Stunden
+unas {n} horas
+约 {n} 小时
+около {n} часов
+
+about {n} days
+ongeveer {n} dagen
+yaklaşık {n} gün
+etwa {n} Tage
+unos {n} días
+约 {n} 天
+около {n} дней
+
+about {n} years
+ongeveer {n} jaar
+yaklaşık {n} yıl
+etwa {n} Jahre
+unos {n} años
+约 {n} 年
+около {n} лет
+
+about {n} thousand years
+ongeveer {n} duizend jaar
+yaklaşık {n} bin yıl
+etwa {n} Tausend Jahre
+unos {n} mil años
+约 {n} 千年
+около {n} тыс. лет
+
+about {n} million years
+ongeveer {n} miljoen jaar
+yaklaşık {n} milyon yıl
+etwa {n} Millionen Jahre
+unos {n} millones de años
+约 {n} 百万年
+около {n} млн лет
+
+about {n} billion years
+ongeveer {n} miljard jaar
+yaklaşık {n} milyar yıl
+etwa {n} Milliarden Jahre
+unos {n} mil millones de años
+约 {n} 十亿年
+около {n} млрд лет
+
+That's good, but strength still matters.
+Goed, maar sterkte telt nog steeds.
+Güzel, ama güç yine de önemli.
+Gut, aber Stärke zählt trotzdem.
+Bien, pero la fortaleza sigue importando.
+不错，但强度仍然重要。
+Хорошо, но надёжность всё равно важна.
+
+About us
+Over ons
+Hakkımızda
+Über uns
+Sobre nosotros
+关于我们
+О нас
+
+Typing test
+Typetest
+Yazma testi
+Tipptest
+Test de mecanografía
+打字测试
+Тест печати
+
+new best!
+nieuw record!
+yeni rekor!
+neuer Rekord!
+¡nuevo récord!
+新纪录！
+новый рекорд!
+
+keys right / wrong
+toetsen goed / fout
+doğru / yanlış tuş
+Tasten richtig / falsch
+teclas bien / mal
+按键 对 / 错
+верно / неверно
+
+Tip: keep your eyes on the screen, not the keyboard.
+Tip: kijk naar het scherm, niet naar het toetsenbord.
+İpucu: gözün klavyede değil ekranda olsun.
+Tipp: Schau auf den Bildschirm, nicht auf die Tastatur.
+Consejo: mira la pantalla, no el teclado.
+提示：眼睛看屏幕，别看键盘。
+Совет: смотрите на экран, не на клавиатуру.
+
+Nice. Try punctuation or numbers for a challenge.
+Mooi. Probeer leestekens of cijfers als uitdaging.
+Güzel. Zorluk için noktalama veya sayı dene.
+Schön. Probier Satzzeichen oder Zahlen.
+Bien. Prueba con puntuación o números.
+不错。试试标点或数字挑战一下。
+Отлично. Попробуйте знаки или цифры.
+
+Practising your weak keys:
+Je zwakke toetsen oefenen:
+Zayıf tuşlarını çalışıyorsun:
+Schwache Tasten üben:
+Practicando tus teclas débiles:
+练习薄弱按键：
+Тренируем слабые клавиши:
+
+Back to normal words
+Terug naar gewone woorden
+Normal kelimelere dön
+Zurück zu normalen Wörtern
+Volver a palabras normales
+回到普通单词
+К обычным словам
+
+Keys you miss most:
+Toetsen die je het vaakst mist:
+En çok kaçırdığın tuşlar:
+Häufigste Fehlertasten:
+Teclas que más fallas:
+最常打错的键：
+Чаще всего ошибки:
+
+Practise these
+Oefen deze
+Bunları çalış
+Diese üben
+Practicar estas
+练这些
+Отработать
+
+White {n} · Black {n1}
+Wit {n} · Zwart {n1}
+Beyaz {n} · Siyah {n1}
+Weiß {n} · Schwarz {n1}
+Blanco {n} · Negro {n1}
+白 {n} · 黑 {n1}
+Белый {n} · Чёрный {n1}
+
+# Small tools: more
+
+New trip budget
+Nieuw reisbudget
+Yeni gezi bütçesi
+Neues Reisebudget
+Nuevo presupuesto de viaje
+新旅行预算
+Новый бюджет поездки
+
+Average per period: {x}
+Gemiddeld per periode: {x}
+Dönem ortalaması: {x}
+Schnitt pro Zeitraum: {x}
+Media por periodo: {x}
+每期平均：{x}
+В среднем за период: {x}
+
+Sum of the periods: {x}
+Som van de periodes: {x}
+Dönem toplamı: {x}
+Summe der Zeiträume: {x}
+Suma de periodos: {x}
+各期合计：{x}
+Сумма периодов: {x}
+
+Deduction from total: {x}
+Aftrek van totaal: {x}
+Toplamdan kesinti: {x}
+Abzug vom Gesamt: {x}
+Deducción del total: {x}
+从总额扣除：{x}
+Вычет из итога: {x}
+
+Total margin: {x}
+Totale marge: {x}
+Toplam marj: {x}
+Gesamtmarge: {x}
+Margen total: {x}
+总利润：{x}
+Общая маржа: {x}
+
+⚠ {x} behind schedule. Catch up with a little extra this week.
+⚠ {x} achter op schema. Haal in met iets extra deze week.
+⚠ Plandan {x} geridesin. Bu hafta biraz fazla ekleyerek yetiş.
+⚠ {x} im Rückstand. Hol diese Woche etwas auf.
+⚠ {x} por detrás. Recupera con un extra esta semana.
+⚠ 落后计划 {x}。本周多存一点追上。
+⚠ Отставание {x}. Наверстайте, добавив на этой неделе.
+
+Take out
+Opnemen
+Para çek
+Abheben
+Retirar
+取出
+Снять
+
+History and settings
+Geschiedenis en instellingen
+Geçmiş ve ayarlar
+Verlauf und Einstellungen
+Historial y ajustes
+历史与设置
+История и настройки
+
+Mark paid
+Als betaald markeren
+Ödendi işaretle
+Als bezahlt markieren
+Marcar pagado
+标记已付
+Отметить оплаченным
+
+Settle in
+Vereffenen in
+Şu para biriminde kapat
+Abrechnen in
+Liquidar en
+结算币种
+Расчёт в
+
+Use today's rate
+Koers van vandaag
+Bugünkü kuru kullan
+Heutigen Kurs nutzen
+Usar cambio de hoy
+用今日汇率
+Курс на сегодня
+
+Expenses already logged are converted with this rate.
+Al ingevoerde uitgaven worden met deze koers omgerekend.
+Kayıtlı harcamalar bu kurla çevrilir.
+Erfasste Ausgaben werden mit diesem Kurs umgerechnet.
+Los gastos registrados se convierten con este cambio.
+已记录的支出按此汇率换算。
+Уже внесённые расходы пересчитаны по этому курсу.
+
+Add an expense first.
+Voeg eerst een uitgave toe.
+Önce harcama ekle.
+Erst eine Ausgabe hinzufügen.
+Primero añade un gasto.
+请先添加支出。
+Сначала добавьте расход.
+
+If Tally is already open in another tab, reload it after sending.
+Staat Tally al open in een ander tabblad, herlaad het na het versturen.
+Tally başka sekmede açıksa gönderdikten sonra yenile.
+Ist Tally in einem anderen Tab offen, danach neu laden.
+Si Tally está abierto en otra pestaña, recárgalo tras enviar.
+如果 Tally 已在其他标签页打开，发送后请刷新。
+Если Tally открыт в другой вкладке, обновите его после отправки.
+
+Payment to {x}
+Betaling aan {x}
+{x} kişisine ödeme
+Zahlung an {x}
+Pago a {x}
+付款给 {x}
+Платёж: {x}
+
+Someone shared a group with {n} people and {n1} expenses. You already have a copy of it.
+Iemand deelde een groep met {n} mensen en {n1} uitgaven. Je hebt al een kopie.
+Biri {n} kişilik ve {n1} harcamalı bir grup paylaştı. Sende zaten bir kopyası var.
+Jemand teilte eine Gruppe mit {n} Personen und {n1} Ausgaben. Du hast schon eine Kopie.
+Alguien compartió un grupo de {n} personas y {n1} gastos. Ya tienes una copia.
+有人分享了一个 {n} 人、{n1} 笔支出的小组。你已有副本。
+С вами поделились группой: {n} чел., {n1} расходов. Копия у вас уже есть.
+
+Import from TravelTropia
+Importeren uit TravelTropia
+TravelTropia'dan içe aktar
+Aus TravelTropia importieren
+Importar de TravelTropia
+从 TravelTropia 导入
+Импорт из TravelTropia
+
+Airport taxi
+Taxi van de luchthaven
+Havalimanı taksisi
+Flughafentaxi
+Taxi al aeropuerto
+机场出租车
+Такси из аэропорта
+
+Dinner at the tasca
+Diner in de tasca
+Tasca'da akşam yemeği
+Abendessen in der Tasca
+Cena en la tasca
+小酒馆晚餐
+Ужин в таверне
+
+Tram 28 day passes
+Dagkaarten tram 28
+Tramvay 28 günlük biletleri
+Tageskarten Tram 28
+Abonos del tranvía 28
+28 路电车日票
+Дневные билеты на трамвай 28
+
+Fado show tickets
+Kaartjes fadoshow
+Fado gösterisi biletleri
+Fado-Konzertkarten
+Entradas de fado
+法多演出门票
+Билеты на фаду
+
+Boat tour (booked in USD)
+Boottocht (geboekt in USD)
+Tekne turu (USD ile)
+Bootstour (in USD gebucht)
+Paseo en barco (reservado en USD)
+游船（美元预订）
+Прогулка на лодке (в USD)
+
+There's no group called “{x}”.
+Er is geen groep “{x}”.
+“{x}” adlı grup yok.
+Keine Gruppe namens „{x}“.
+No hay un grupo llamado «{x}».
+没有名为“{x}”的小组。
+Нет группы «{x}».
+
+Say who you split it with, or make a group in TropSplit first.
+Zeg met wie je deelt, of maak eerst een groep in TropSplit.
+Kiminle bölüştüğünü yaz veya önce TropSplit'te grup kur.
+Sag, mit wem du teilst, oder lege erst eine Gruppe in TropSplit an.
+Di con quién lo divides o crea un grupo en TropSplit.
+说明和谁分摊，或先在 TropSplit 建组。
+Укажите, с кем делите, или создайте группу в TropSplit.
+
+Over budget by {x} ({n}%)
+{x} boven budget ({n}%)
+Bütçe {x} aşıldı (%{n})
+{x} über Budget ({n} %)
+{x} sobre presupuesto ({n} %)
+超预算 {x}（{n}%）
+Перерасход {x} ({n}%)
+
+Save changes
+Wijzigingen opslaan
+Değişiklikleri kaydet
+Änderungen speichern
+Guardar cambios
+保存更改
+Сохранить изменения
+
+Duplicated as “{x}”.
+Gekopieerd als “{x}”.
+“{x}” olarak çoğaltıldı.
+Dupliziert als „{x}“.
+Duplicado como «{x}».
+已复制为“{x}”。
+Создана копия «{x}».
+
+Showing {n} of {n1} — filtered subtotal
+{n} van {n1} — gefilterd subtotaal
+{n1} içinden {n} — filtrelenmiş ara toplam
+{n} von {n1} — gefilterte Zwischensumme
+{n} de {n1} — subtotal filtrado
+显示 {n}/{n1} — 筛选小计
+Показано {n} из {n1} — итог по фильтру
+
+Add to “{x}”
+Toevoegen aan “{x}”
+“{x}” listesine ekle
+Zu „{x}“ hinzufügen
+Añadir a «{x}»
+添加到“{x}”
+Добавить в «{x}»
+
+The edges were cut off. Undo brings them back
+De randen zijn afgesneden. Ongedaan maken herstelt ze
+Kenarlar kesildi. Geri al ile döner
+Ränder abgeschnitten. Rückgängig holt sie zurück
+Se cortaron los bordes. Deshacer los recupera
+边缘被裁掉了，撤销可恢复
+Края обрезаны. Отмена вернёт их
+
+Couldn't open that picture
+Kan die afbeelding niet openen
+Resim açılamadı
+Bild lässt sich nicht öffnen
+No se pudo abrir la imagen
+无法打开图片
+Не удалось открыть картинку
+
+Photo turned into pixels. Try another palette or size for a different look
+Foto omgezet naar pixels. Probeer een ander palet of formaat
+Fotoğraf piksele dönüştü. Başka palet veya boyut dene
+Foto in Pixel verwandelt. Andere Palette oder Größe probieren
+Foto convertida en píxeles. Prueba otra paleta o tamaño
+照片已像素化，换个色板或尺寸试试
+Фото превращено в пиксели. Попробуйте другую палитру или размер
+
+Draw something first
+Teken eerst iets
+Önce bir şey çiz
+Erst etwas zeichnen
+Primero dibuja algo
+先画点什么
+Сначала что-нибудь нарисуйте
+
+Saved a drawing
+Tekening opgeslagen
+Çizim kaydedildi
+Zeichnung gespeichert
+Dibujo guardado
+已保存画作
+Рисунок сохранён
+
+Saved pixel art
+Pixelart opgeslagen
+Piksel sanatı kaydedildi
+Pixelkunst gespeichert
+Pixel art guardado
+已保存像素画
+Пиксель-арт сохранён
+
+Couldn't save (storage full or blocked). Download it instead.
+Opslaan mislukt (opslag vol of geblokkeerd). Download het.
+Kaydedilemedi (depo dolu/engelli). İndir.
+Speichern fehlgeschlagen (Speicher voll/blockiert). Lade es herunter.
+No se pudo guardar (almacenamiento lleno o bloqueado). Descárgalo.
+无法保存（存储已满或被阻止），请下载。
+Не сохранено (память полна или заблокирована). Скачайте.
+
+Unsaved changes to your pixel art will be lost. Go on?
+Niet-opgeslagen wijzigingen gaan verloren. Doorgaan?
+Kaydedilmemiş değişiklikler kaybolacak. Devam?
+Ungespeicherte Änderungen gehen verloren. Weiter?
+Se perderán cambios sin guardar. ¿Seguir?
+未保存的修改将丢失。继续？
+Несохранённые изменения пропадут. Продолжить?
+
+Couldn't open that one
+Kan die niet openen
+O açılamadı
+Lässt sich nicht öffnen
+No se pudo abrir
+无法打开
+Не удалось открыть
+
+Exported a pixel animation
+Pixelanimatie geëxporteerd
+Piksel animasyonu dışa aktarıldı
+Pixelanimation exportiert
+Animación de píxeles exportada
+已导出像素动画
+Пиксельная анимация экспортирована
+
+Use a hex color such as #1A2B3C or #ABC.
+Gebruik een hexkleur zoals #1A2B3C of #ABC.
+#1A2B3C veya #ABC gibi hex renk kullan.
+Hex-Farbe wie #1A2B3C oder #ABC nutzen.
+Usa un color hex como #1A2B3C o #ABC.
+请使用 #1A2B3C 或 #ABC 这样的十六进制颜色。
+Укажите hex-цвет, напр. #1A2B3C или #ABC.
+
+Lock (keeps this color when you generate)
+Vastzetten (blijft bij genereren)
+Kilitle (üretirken korunur)
+Sperren (bleibt beim Generieren)
+Bloquear (se conserva al generar)
+锁定（生成时保留）
+Закрепить (сохраняется при генерации)
+
+Use {x} as text color in the contrast checker
+{x} als tekstkleur in de contrastcheck
+{x} rengini kontrast aracında metin yap
+{x} als Textfarbe im Kontrastprüfer
+Usar {x} como texto en el contraste
+在对比检查中用 {x} 作文字色
+{x} как цвет текста в проверке контраста
+
+Use as text color
+Als tekstkleur
+Metin rengi yap
+Als Textfarbe
+Usar como texto
+用作文字色
+Цвет текста
+
+Use {x} as background in the contrast checker
+{x} als achtergrond in de contrastcheck
+{x} rengini kontrast aracında arka plan yap
+{x} als Hintergrund im Kontrastprüfer
+Usar {x} como fondo en el contraste
+在对比检查中用 {x} 作背景
+{x} как фон в проверке контраста
+
+Use as background
+Als achtergrond
+Arka plan yap
+Als Hintergrund
+Usar como fondo
+用作背景
+Фон
+
+Use {x} as text color
+{x} als tekstkleur
+{x} rengini metin yap
+{x} als Textfarbe
+Usar {x} como texto
+用 {x} 作文字色
+{x} как цвет текста
+
+New palette
+Nieuw palet
+Yeni palet
+Neue Palette
+Nueva paleta
+新色板
+Новая палитра
+
+That spot is transparent
+Die plek is transparant
+O nokta saydam
+Diese Stelle ist transparent
+Ese punto es transparente
+该处是透明的
+Здесь прозрачно
+
+Add to palette
+Aan palet toevoegen
+Palete ekle
+Zur Palette
+Añadir a la paleta
+加入色板
+В палитру
+
+That file is not an image. Try a JPG, PNG, WebP, GIF or SVG.
+Dat is geen afbeelding. Probeer JPG, PNG, WebP, GIF of SVG.
+Bu bir görsel değil. JPG, PNG, WebP, GIF veya SVG dene.
+Keine Bilddatei. Versuch JPG, PNG, WebP, GIF oder SVG.
+No es una imagen. Prueba JPG, PNG, WebP, GIF o SVG.
+这不是图片。请用 JPG、PNG、WebP、GIF 或 SVG。
+Это не изображение. Нужен JPG, PNG, WebP, GIF или SVG.
+
+That image is over 40 MB. Please use a smaller one.
+Groter dan 40 MB. Kies een kleinere.
+Görsel 40 MB'tan büyük. Daha küçüğünü kullan.
+Über 40 MB. Bitte kleineres Bild.
+Supera 40 MB. Usa una más pequeña.
+图片超过 40 MB，请用小一些的。
+Больше 40 МБ. Возьмите поменьше.
+
+This image could not be read. Try saving it as a PNG or JPG first.
+Niet leesbaar. Sla eerst op als PNG of JPG.
+Görsel okunamadı. Önce PNG veya JPG kaydet.
+Nicht lesbar. Erst als PNG oder JPG speichern.
+No se pudo leer. Guárdala antes como PNG o JPG.
+无法读取，请先另存为 PNG 或 JPG。
+Не читается. Сохраните как PNG или JPG.
+
+Click the image to pick a color.
+Klik op de afbeelding om een kleur te kiezen.
+Renk seçmek için görsele tıkla.
+Ins Bild klicken, um eine Farbe zu wählen.
+Haz clic en la imagen para elegir un color.
+点击图片取色。
+Нажмите на картинку, чтобы взять цвет.
+
+Uploaded image {x}
+Geüploade afbeelding {x}
+Yüklenen görsel {x}
+Hochgeladenes Bild {x}
+Imagen subida {x}
+已上传图片 {x}
+Загруженное изображение {x}
+
+Uploaded image
+Geüploade afbeelding
+Yüklenen görsel
+Hochgeladenes Bild
+Imagen subida
+已上传图片
+Загруженное изображение
+
+This image could not be opened. The file may be damaged or in an unsupported format.
+Kan niet openen. Mogelijk beschadigd of niet ondersteund.
+Görsel açılamadı. Dosya bozuk veya desteklenmiyor olabilir.
+Nicht zu öffnen. Datei evtl. beschädigt oder Format nicht unterstützt.
+No se pudo abrir. Puede estar dañada o en formato no compatible.
+无法打开，文件可能损坏或格式不支持。
+Не открывается: файл повреждён или формат не поддерживается.
+
+No visible colors found. The image may be fully transparent.
+Geen zichtbare kleuren. Mogelijk helemaal transparant.
+Görünür renk yok. Görsel tamamen saydam olabilir.
+Keine sichtbaren Farben. Evtl. ganz transparent.
+No hay colores visibles. Quizá sea transparente.
+没有可见颜色，图片可能全透明。
+Видимых цветов нет, возможно всё прозрачно.
+
+The palette is full ({n} colors)
+Het palet is vol ({n} kleuren)
+Palet dolu ({n} renk)
+Palette ist voll ({n} Farben)
+Paleta llena ({n} colores)
+色板已满（{n} 色）
+Палитра заполнена ({n})
+
+Added {x} to the palette and locked it
+{x} toegevoegd en vastgezet
+{x} palete eklendi ve kilitlendi
+{x} hinzugefügt und gesperrt
+{x} añadido y bloqueado
+已将 {x} 加入色板并锁定
+{x} добавлен и закреплён
+
+Image colors added and locked. Unlock any you want to replace.
+Kleuren toegevoegd en vastgezet. Ontgrendel om te vervangen.
+Görsel renkleri eklendi ve kilitlendi. Değiştirmek için kilidi aç.
+Bildfarben hinzugefügt und gesperrt. Zum Ersetzen entsperren.
+Colores añadidos y bloqueados. Desbloquea para reemplazar.
+图片颜色已添加并锁定，要替换请解锁。
+Цвета добавлены и закреплены. Открепите для замены.
+
+Good: passes AA for all text
+Goed: voldoet aan AA voor alle tekst
+İyi: tüm metinler için AA geçer
+Gut: AA für allen Text
+Bien: cumple AA en todo el texto
+良好：所有文字通过 AA
+Хорошо: AA для любого текста
+
+Large text and UI parts only
+Alleen grote tekst en UI-onderdelen
+Yalnızca büyük metin ve arayüz
+Nur große Schrift und UI-Teile
+Solo texto grande e interfaz
+仅适合大字和界面元素
+Только крупный текст и элементы UI
+
+Fails: hard to read
+Onvoldoende: slecht leesbaar
+Geçmez: okunması zor
+Fällt durch: schwer lesbar
+No cumple: difícil de leer
+不通过：难以阅读
+Не проходит: трудно читать
+
+Closest colors that pass (same hue, adjusted lightness):
+Dichtstbijzijnde kleuren die slagen (zelfde tint, andere lichtheid):
+Geçen en yakın renkler (aynı ton, farklı açıklık):
+Nächste passende Farben (gleicher Ton, andere Helligkeit):
+Colores cercanos que cumplen (mismo tono, otra luminosidad):
+最接近的达标颜色（同色相，调亮度）：
+Ближайшие подходящие (тот же тон, другая светлота):
+
+Audio only
+Alleen audio
+Yalnızca ses
+Nur Audio
+Solo audio
+仅音频
+Только звук
+
+The converted file was empty.
+Het omgezette bestand was leeg.
+Dönüştürülen dosya boştu.
+Die konvertierte Datei war leer.
+El archivo convertido estaba vacío.
+转换后的文件为空。
+Результат оказался пустым.
+
+Unknown error
+Onbekende fout
+Bilinmeyen hata
+Unbekannter Fehler
+Error desconocido
+未知错误
+Неизвестная ошибка
+
+The file is too large to convert in the browser.
+Te groot om in de browser om te zetten.
+Dosya tarayıcıda dönüştürmek için çok büyük.
+Datei zu groß für den Browser.
+Demasiado grande para convertir en el navegador.
+文件太大，无法在浏览器中转换。
+Файл слишком большой для браузера.
+
+The converter crashed on this file. Try another output format.
+De converter crashte. Probeer een ander formaat.
+Dönüştürücü bu dosyada çöktü. Başka biçim dene.
+Der Konverter ist abgestürzt. Anderes Format versuchen.
+El conversor falló. Prueba otro formato.
+转换器处理此文件时崩溃，请换个输出格式。
+Конвертер упал. Попробуйте другой формат.
+
+Your browser can’t read this image.
+Je browser kan deze afbeelding niet lezen.
+Tarayıcın bu görseli okuyamıyor.
+Dein Browser kann das Bild nicht lesen.
+Tu navegador no puede leer la imagen.
+浏览器无法读取此图片。
+Браузер не читает это изображение.
+
+Reading image…
+Afbeelding lezen…
+Görsel okunuyor…
+Bild wird gelesen…
+Leyendo imagen…
+正在读取图片…
+Читаем изображение…
+
+Could not create a drawing canvas.
+Kon geen canvas maken.
+Çizim alanı oluşturulamadı.
+Kein Canvas möglich.
+No se pudo crear el lienzo.
+无法创建画布。
+Не удалось создать холст.
+
+The image is too large for your browser.
+De afbeelding is te groot voor je browser.
+Görsel tarayıcın için çok büyük.
+Bild zu groß für den Browser.
+La imagen es demasiado grande.
+图片超出浏览器限制。
+Изображение слишком велико.
+
+Unsupported format.
+Niet-ondersteund formaat.
+Desteklenmeyen biçim.
+Nicht unterstütztes Format.
+Formato no compatible.
+不支持的格式。
+Неподдерживаемый формат.
+
+Audio and video need FileTrop to be served over http (see the note at the top).
+Voor audio en video moet FileTrop via http draaien (zie bovenaan).
+Ses ve video için FileTrop http üzerinden sunulmalı (üstteki nota bak).
+Audio/Video brauchen FileTrop über http (siehe Hinweis oben).
+Audio y vídeo requieren servir FileTrop por http (ver nota arriba).
+音视频需要通过 http 访问 FileTrop（见顶部说明）。
+Для аудио и видео нужен доступ по http (см. выше).
+
+Loading engine
+Engine laden
+Motor yükleniyor
+Engine lädt
+Cargando motor
+正在加载引擎
+Загрузка движка
+
+Starting engine…
+Engine starten…
+Motor başlatılıyor…
+Engine startet…
+Iniciando motor…
+正在启动引擎…
+Запуск движка…
+
+Could not load the conversion engine. Check your connection and try again.
+Conversie-engine niet geladen. Controleer je verbinding.
+Dönüştürme motoru yüklenemedi. Bağlantını kontrol et.
+Konvertier-Engine nicht geladen. Verbindung prüfen.
+No se pudo cargar el motor. Revisa la conexión.
+无法加载转换引擎，请检查网络后重试。
+Движок не загрузился. Проверьте связь.
+
+This file could not be converted.
+Dit bestand kon niet worden omgezet.
+Bu dosya dönüştürülemedi.
+Datei nicht konvertierbar.
+No se pudo convertir el archivo.
+无法转换此文件。
+Файл не удалось преобразовать.
+
+This video has no audio track.
+Deze video heeft geen geluid.
+Videoda ses izi yok.
+Video ohne Tonspur.
+El vídeo no tiene audio.
+此视频没有音轨。
+В видео нет звука.
+
+No video found in this file.
+Geen video in dit bestand.
+Dosyada video yok.
+Kein Video in der Datei.
+No hay vídeo en el archivo.
+文件中没有视频。
+В файле нет видео.
+
+Too much data for one zip. Download the files one by one.
+Te veel voor één zip. Download de bestanden los.
+Tek zip için çok veri. Dosyaları tek tek indir.
+Zu viel für ein ZIP. Einzeln herunterladen.
+Demasiado para un zip. Descarga de uno en uno.
+数据太多无法打包，请逐个下载。
+Слишком много для zip. Скачайте по одному.
+
+Developer tools: JSON formatter and validator, regex tester, Base64 and URL encoding, SHA hashes, UUIDs, Unix timestamps, JWT decoder and number bases.
+Ontwikkeltools: JSON, regex, Base64 en URL, SHA-hashes, UUID's, Unix-tijd, JWT en talstelsels.
+Geliştirici araçları: JSON, regex, Base64 ve URL, SHA, UUID, Unix zamanı, JWT ve sayı tabanları.
+Entwicklertools: JSON, Regex, Base64 und URL, SHA-Hashes, UUIDs, Unix-Zeit, JWT und Zahlensysteme.
+Herramientas: JSON, regex, Base64 y URL, hashes SHA, UUID, marcas Unix, JWT y bases numéricas.
+开发工具：JSON 格式化校验、正则测试、Base64 与 URL 编码、SHA、UUID、Unix 时间戳、JWT 解码和进制转换。
+Инструменты: JSON, regex, Base64 и URL, SHA, UUID, Unix-время, JWT и системы счисления.
+
+Tick the boxes or type a number like 755 – both stay in sync.
+Vink aan of typ een getal zoals 755 – beide blijven gelijk.
+Kutuları işaretle ya da 755 gibi sayı yaz – ikisi eşlenir.
+Häkchen setzen oder Zahl wie 755 eingeben – beides bleibt synchron.
+Marca casillas o escribe un número como 755: se sincronizan.
+勾选或输入如 755 的数字，两者同步。
+Отмечайте или введите число вроде 755 — синхронно.
+
+Use now
+Nu gebruiken
+Şimdiyi kullan
+Jetzt verwenden
+Usar ahora
+用当前时间
+Сейчас
+
+Copy this part to another
+Kopieer dit deel naar een ander
+Bu bölümü başkasına kopyala
+Diesen Teil kopieren nach
+Copiar esta parte a otra
+将此段复制到另一段
+Скопировать часть в другую
+
+Copy to…
+Kopieer naar…
+Şuraya kopyala…
+Kopieren nach…
+Copiar a…
+复制到…
+Копировать в…
+
+Got a YouTube link instead?
+Liever een YouTube-link?
+YouTube bağlantın mı var?
+Lieber ein YouTube-Link?
+¿Tienes un enlace de YouTube?
+有 YouTube 链接？
+Есть ссылка YouTube?
+
+Use in metronome
+In metronoom gebruiken
+Metronomda kullan
+Im Metronom nutzen
+Usar en el metrónomo
+用于节拍器
+В метроном
+
+A piano you can play with mouse, touch or keyboard (it shows any scale or chord and records your melody), a beat maker for drums, bass and melody, a precise metronome with a speed trainer, a microphone tuner, and ear training for intervals and chords
+Een piano voor muis, aanraking of toetsenbord (toont toonladders en akkoorden en neemt op), een beatmaker voor drums, bas en melodie, een metronoom met tempotrainer, een stemapparaat en gehoortraining
+Fare, dokunma veya klavyeyle çalınan piyano (gam ve akor gösterir, kaydeder), davul-bas-melodi için beat yapıcı, hız antrenörlü metronom, mikrofonlu akort ve kulak eğitimi
+Ein Klavier für Maus, Touch oder Tastatur (zeigt Tonleitern und Akkorde, nimmt auf), ein Beatmaker für Drums, Bass und Melodie, ein Metronom mit Tempotrainer, ein Stimmgerät und Gehörtraining
+Un piano para ratón, táctil o teclado (muestra escalas y acordes y graba), un creador de ritmos, un metrónomo con entrenador de velocidad, un afinador y entrenamiento auditivo
+可用鼠标、触屏或键盘弹奏的钢琴（显示音阶和弦并录音），鼓贝斯旋律节奏器，带速度训练的节拍器，麦克风调音器，以及音程和弦听力训练
+Пианино для мыши, касаний и клавиатуры (показывает гаммы и аккорды, записывает), бит-мейкер, метроном с тренером темпа, тюнер и тренировка слуха
+
