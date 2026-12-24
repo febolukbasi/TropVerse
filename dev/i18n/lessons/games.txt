@@ -12554,3 +12554,5173 @@ Manada (pride)
 狮群（pride）
 Прайд
 
+# TropGames: trivia answers 2
+
+Pack
+Roedel
+Sürü (pack)
+Rudel
+Jauría
+狼群（pack）
+Стая
+
+Herd
+Kudde
+Sürü (herd)
+Herde
+Rebaño
+畜群（herd）
+Стадо
+
+Flock
+Zwerm
+Sürü (flock)
+Schwarm
+Bandada
+鸟群（flock）
+Стая птиц
+
+Zebra
+Zebra
+Zebra
+Zebra
+Cebra
+斑马
+Зебра
+
+Wildebeest
+Gnoe
+Öküz başlı antilop
+Gnu
+Ñu
+角马
+Гну
+
+Tapir
+Tapir
+Tapir
+Tapir
+Tapir
+貘
+Тапир
+
+Antelope
+Antilope
+Antilop
+Antilope
+Antílope
+羚羊
+Антилопа
+
+Eucalyptus leaves
+Eucalyptusbladeren
+Okaliptüs yaprakları
+Eukalyptusblätter
+Hojas de eucalipto
+桉树叶子
+Листья эвкалипта
+
+Grass
+Gras
+Ot
+Gras
+Hierba
+草
+Трава
+
+Octopus
+Octopus
+Ahtapot
+Krake
+Pulpo
+章鱼
+Осьминог
+
+Jellyfish
+Kwal
+Denizanası
+Qualle
+Medusa
+水母
+Медуза
+
+Starfish
+Zeester
+Deniz yıldızı
+Seestern
+Estrella de mar
+海星
+Морская звезда
+
+Crab
+Krab
+Yengeç
+Krabbe
+Cangrejo
+螃蟹
+Краб
+
+Chimpanzee
+Chimpansee
+Şempanze
+Schimpanse
+Chimpancé
+黑猩猩
+Шимпанзе
+
+Orangutan
+Orang-oetan
+Orangutan
+Orang-Utan
+Orangután
+红毛猩猩
+Орангутан
+
+Baboon
+Baviaan
+Babun
+Pavian
+Babuino
+狒狒
+Павиан
+
+Nocturnal
+Nachtactief
+Gececil
+Nachtaktiv
+Nocturno
+夜行性
+Ночные
+
+Diurnal
+Dagactief
+Gündüzcül
+Tagaktiv
+Diurno
+昼行性
+Дневные
+
+Migratory
+Trekkend
+Göçmen
+Wandernd
+Migratorio
+迁徙性
+Перелётные
+
+Dormant
+In rust
+Uykuda
+Ruhend
+Latente
+休眠的
+Спящие
+
+Leaves
+Bladeren
+Yapraklar
+Blätter
+Hojas
+叶
+Листья
+
+Roots
+Wortels
+Kökler
+Wurzeln
+Raíces
+根
+Корни
+
+Stem
+Stengel
+Gövde
+Stängel
+Tallo
+茎
+Стебель
+
+Flowers
+Bloemen
+Çiçekler
+Blüten
+Flores
+花
+Цветы
+
+Coast redwood
+Kustmammoetboom
+Kıyı sekoyası
+Küstenmammutbaum
+Secuoya roja
+北美红杉
+Секвойя вечнозелёная
+
+Giant sequoia
+Reuzensequoia
+Dev sekoya
+Riesenmammutbaum
+Secuoya gigante
+巨杉
+Секвойядендрон
+
+Douglas fir
+Douglasspar
+Douglas göknarı
+Douglasie
+Abeto de Douglas
+花旗松
+Псевдотсуга
+
+Baobab
+Baobab
+Baobab
+Affenbrotbaum
+Baobab
+猴面包树
+Баобаб
+
+A chrysalis
+Een pop (cocon)
+Krizalit
+Eine Puppe
+Una crisálida
+蛹
+Куколка
+
+A nest
+Een nest
+Yuva
+Ein Nest
+Un nido
+巢
+Гнездо
+
+A web
+Een web
+Ağ
+Ein Netz
+Una telaraña
+网
+Паутина
+
+A shell
+Een schelp
+Kabuk
+Eine Schale
+Un caparazón
+壳
+Раковина
+
+Sputnik 1
+Spoetnik 1
+Sputnik 1
+Sputnik 1
+Sputnik 1
+斯普特尼克1号
+Спутник-1
+
+Explorer 1
+Explorer 1
+Explorer 1
+Explorer 1
+Explorer 1
+探险者1号
+«Эксплорер-1»
+
+Vostok 1
+Vostok 1
+Vostok 1
+Wostok 1
+Vostok 1
+东方1号
+«Восток-1»
+
+Apollo 1
+Apollo 1
+Apollo 1
+Apollo 1
+Apolo 1
+阿波罗1号
+«Аполлон-1»
+
+Event horizon
+Waarnemingshorizon
+Olay ufku
+Ereignishorizont
+Horizonte de sucesos
+事件视界
+Горизонт событий
+
+Photon ring
+Fotonenring
+Foton halkası
+Photonenring
+Anillo de fotones
+光子环
+Фотонное кольцо
+
+Singularity
+Singulariteit
+Tekillik
+Singularität
+Singularidad
+奇点
+Сингулярность
+
+Accretion disc
+Accretieschijf
+Yığılma diski
+Akkretionsscheibe
+Disco de acreción
+吸积盘
+Аккреционный диск
+
+Apollo
+Apollo
+Apollo
+Apollo
+Apolo
+阿波罗
+«Аполлон»
+
+Gemini
+Gemini
+Gemini
+Gemini
+Géminis
+双子座计划
+«Джемини»
+
+Skylab
+Skylab
+Skylab
+Skylab
+Skylab
+天空实验室
+«Скайлэб»
+
+Valentina Tereshkova
+Valentina Teresjkova
+Valentina Tereşkova
+Walentina Tereschkowa
+Valentina Tereshkova
+瓦莲京娜·捷列什科娃
+Валентина Терешкова
+
+Sally Ride
+Sally Ride
+Sally Ride
+Sally Ride
+Sally Ride
+萨莉·赖德
+Салли Райд
+
+Mae Jemison
+Mae Jemison
+Mae Jemison
+Mae Jemison
+Mae Jemison
+梅·杰米森
+Мэй Джемисон
+
+Svetlana Savitskaya
+Svetlana Savitskaja
+Svetlana Savitskaya
+Swetlana Sawizkaja
+Svetlana Savítskaya
+斯韦特兰娜·萨维茨卡娅
+Светлана Савицкая
+
+A meteor burning up in the air
+Een meteoor die in de lucht verbrandt
+Havada yanan bir meteor
+Ein Meteor, der in der Luft verglüht
+Un meteoro que arde en el aire
+在大气中燃烧的流星体
+Метеор, сгорающий в атмосфере
+
+A star falling to Earth
+Een ster die op aarde valt
+Dünya'ya düşen bir yıldız
+Ein auf die Erde fallender Stern
+Una estrella que cae a la Tierra
+坠向地球的恒星
+Звезда, падающая на Землю
+
+A comet hitting Earth
+Een komeet die de aarde raakt
+Dünya'ya çarpan bir kuyruklu yıldız
+Ein Komet, der die Erde trifft
+Un cometa que choca con la Tierra
+撞击地球的彗星
+Комета, врезавшаяся в Землю
+
+A satellite exploding
+Een ontploffende satelliet
+Patlayan bir uydu
+Ein explodierender Satellit
+Un satélite que explota
+爆炸的卫星
+Взрывающийся спутник
+
+About 365 days
+Ongeveer 365 dagen
+Yaklaşık 365 gün
+Etwa 365 Tage
+Unos 365 días
+约365天
+Около 365 дней
+
+About 30 days
+Ongeveer 30 dagen
+Yaklaşık 30 gün
+Etwa 30 Tage
+Unos 30 días
+约30天
+Около 30 дней
+
+About 24 hours
+Ongeveer 24 uur
+Yaklaşık 24 saat
+Etwa 24 Stunden
+Unas 24 horas
+约24小时
+Около 24 часов
+
+About 1,000 days
+Ongeveer 1.000 dagen
+Yaklaşık 1.000 gün
+Etwa 1.000 Tage
+Unos 1000 días
+约1000天
+Около 1000 дней
+
+Sombrero
+Sombrero
+Sombrero
+Sombrero
+Sombrero
+草帽星系
+Сомбреро
+
+Hydrogen and helium
+Waterstof en helium
+Hidrojen ve helyum
+Wasserstoff und Helium
+Hidrógeno y helio
+氢和氦
+Водород и гелий
+
+Oxygen and nitrogen
+Zuurstof en stikstof
+Oksijen ve azot
+Sauerstoff und Stickstoff
+Oxígeno y nitrógeno
+氧和氮
+Кислород и азот
+
+Iron and nickel
+IJzer en nikkel
+Demir ve nikel
+Eisen und Nickel
+Hierro y níquel
+铁和镍
+Железо и никель
+
+Carbon and oxygen
+Koolstof en zuurstof
+Karbon ve oksijen
+Kohlenstoff und Sauerstoff
+Carbono y oxígeno
+碳和氧
+Углерод и кислород
+
+About 400 km
+Ongeveer 400 km
+Yaklaşık 400 km
+Etwa 400 km
+Unos 400 km
+约400公里
+Около 400 км
+
+About 40 km
+Ongeveer 40 km
+Yaklaşık 40 km
+Etwa 40 km
+Unos 40 km
+约40公里
+Около 40 км
+
+About 4,000 km
+Ongeveer 4.000 km
+Yaklaşık 4.000 km
+Etwa 4.000 km
+Unos 4000 km
+约4000公里
+Около 4000 км
+
+About 36,000 km
+Ongeveer 36.000 km
+Yaklaşık 36.000 km
+Etwa 36.000 km
+Unos 36 000 km
+约36000公里
+Около 36 000 км
+
+Apollo 11
+Apollo 11
+Apollo 11
+Apollo 11
+Apolo 11
+阿波罗11号
+«Аполлон-11»
+
+Apollo 13
+Apollo 13
+Apollo 13
+Apollo 13
+Apolo 13
+阿波罗13号
+«Аполлон-13»
+
+Gemini 4
+Gemini 4
+Gemini 4
+Gemini 4
+Géminis 4
+双子座4号
+«Джемини-4»
+
+Pulsar
+Pulsar
+Pulsar
+Pulsar
+Púlsar
+脉冲星
+Пульсар
+
+Quasar
+Quasar
+Kuasar
+Quasar
+Cuásar
+类星体
+Квазар
+
+Vesta
+Vesta
+Vesta
+Vesta
+Vesta
+灶神星
+Веста
+
+76 years
+76 jaar
+76 yıl
+76 Jahre
+76 años
+76年
+76 лет
+
+10 years
+10 jaar
+10 yıl
+10 Jahre
+10 años
+10年
+10 лет
+
+150 years
+150 jaar
+150 yıl
+150 Jahre
+150 años
+150年
+150 лет
+
+1,000 years
+1.000 jaar
+1.000 yıl
+1.000 Jahre
+1000 años
+1000年
+1000 лет
+
+Voyager 1
+Voyager 1
+Voyager 1
+Voyager 1
+Voyager 1
+旅行者1号
+«Вояджер-1»
+
+Voyager 2
+Voyager 2
+Voyager 2
+Voyager 2
+Voyager 2
+旅行者2号
+«Вояджер-2»
+
+Pioneer 10
+Pioneer 10
+Pioneer 10
+Pioneer 10
+Pioneer 10
+先驱者10号
+«Пионер-10»
+
+New Horizons
+New Horizons
+New Horizons
+New Horizons
+New Horizons
+新视野号
+«Новые горизонты»
+
+Constellation
+Sterrenbeeld
+Takımyıldız
+Sternbild
+Constelación
+星座
+Созвездие
+
+Galaxy
+Sterrenstelsel
+Galaksi
+Galaxie
+Galaxia
+星系
+Галактика
+
+Cluster
+Sterrenhoop
+Küme
+Sternhaufen
+Cúmulo
+星团
+Скопление
+
+Ice hockey
+IJshockey
+Buz hokeyi
+Eishockey
+Hockey sobre hielo
+冰球
+Хоккей
+
+Baseball
+Honkbal
+Beyzbol
+Baseball
+Béisbol
+棒球
+Бейсбол
+
+American football
+American football
+Amerikan futbolu
+American Football
+Fútbol americano
+美式橄榄球
+Американский футбол
+
+Wimbledon
+Wimbledon
+Wimbledon
+Wimbledon
+Wimbledon
+温布尔登网球公开赛
+Уимблдон
+
+Roland Garros
+Roland Garros
+Roland Garros
+Roland Garros
+Roland Garros
+法国网球公开赛
+Ролан Гаррос
+
+US Open
+US Open
+ABD Açık
+US Open
+US Open
+美国网球公开赛
+US Open
+
+Australian Open
+Australian Open
+Avustralya Açık
+Australian Open
+Abierto de Australia
+澳大利亚网球公开赛
+Australian Open
+
+Sailing
+Zeilen
+Yelken
+Segeln
+Vela
+帆船
+Парусный спорт
+
+White with red polka dots
+Wit met rode stippen
+Kırmızı benekli beyaz
+Weiß mit roten Punkten
+Blanco con lunares rojos
+白底红点
+Белая в красный горошек
+
+Muhammad Ali
+Muhammad Ali
+Muhammed Ali
+Muhammad Ali
+Muhammad Ali
+穆罕默德·阿里
+Мохаммед Али
+
+Mike Tyson
+Mike Tyson
+Mike Tyson
+Mike Tyson
+Mike Tyson
+迈克·泰森
+Майк Тайсон
+
+Joe Frazier
+Joe Frazier
+Joe Frazier
+Joe Frazier
+Joe Frazier
+乔·弗雷泽
+Джо Фрейзер
+
+George Foreman
+George Foreman
+George Foreman
+George Foreman
+George Foreman
+乔治·福尔曼
+Джордж Форман
+
+Michael Phelps
+Michael Phelps
+Michael Phelps
+Michael Phelps
+Michael Phelps
+迈克尔·菲尔普斯
+Майкл Фелпс
+
+Mark Spitz
+Mark Spitz
+Mark Spitz
+Mark Spitz
+Mark Spitz
+马克·施皮茨
+Марк Спитц
+
+Ian Thorpe
+Ian Thorpe
+Ian Thorpe
+Ian Thorpe
+Ian Thorpe
+伊恩·索普
+Ян Торп
+
+Ryan Lochte
+Ryan Lochte
+Ryan Lochte
+Ryan Lochte
+Ryan Lochte
+瑞安·罗切特
+Райан Лохте
+
+Sprinting
+Sprinten
+Sürat koşusu
+Sprint
+Carreras de velocidad
+短跑
+Спринт
+
+Marathon
+Marathon
+Maraton
+Marathon
+Maratón
+马拉松
+Марафон
+
+High jump
+Hoogspringen
+Yüksek atlama
+Hochsprung
+Salto de altura
+跳高
+Прыжки в высоту
+
+Swimming
+Zwemmen
+Yüzme
+Schwimmen
+Natación
+游泳
+Плавание
+
+Lacrosse
+Lacrosse
+Lakros
+Lacrosse
+Lacrosse
+长曲棍球
+Лакросс
+
+Polo
+Polo
+Polo
+Polo
+Polo
+马球
+Поло
+
+Curling
+Curling
+Curling
+Curling
+Curling
+冰壶
+Кёрлинг
+
+50 metres
+50 meter
+50 metre
+50 Meter
+50 metros
+50米
+50 метров
+
+25 metres
+25 meter
+25 metre
+25 Meter
+25 metros
+25米
+25 метров
+
+100 metres
+100 meter
+100 metre
+100 Meter
+100 metros
+100米
+100 метров
+
+75 metres
+75 meter
+75 metre
+75 Meter
+75 metros
+75米
+75 метров
+
+Sumo
+Sumo
+Sumo
+Sumo
+Sumo
+相扑
+Сумо
+
+Kendo
+Kendo
+Kendo
+Kendo
+Kendo
+剑道
+Кендо
+
+Karate
+Karate
+Karate
+Karate
+Kárate
+空手道
+Карате
+
+Judo
+Judo
+Judo
+Judo
+Yudo
+柔道
+Дзюдо
+
+Rugby
+Rugby
+Ragbi
+Rugby
+Rugby
+橄榄球
+Регби
+
+Football
+Voetbal
+Futbol
+Fußball
+Fútbol
+足球
+Футбол
+
+Hockey
+Hockey
+Hokey
+Hockey
+Hockey
+曲棍球
+Хоккей на траве
+
+Cheese
+Kaas
+Peynir
+Käse
+Queso
+奶酪
+Сыр
+
+Bread
+Brood
+Ekmek
+Brot
+Pan
+面包
+Хлеб
+
+Sausage
+Worst
+Sosis
+Wurst
+Salchicha
+香肠
+Колбаса
+
+Wine
+Wijn
+Şarap
+Wein
+Vino
+葡萄酒
+Вино
+
+Strawberry
+Aardbei
+Çilek
+Erdbeere
+Fresa
+草莓
+Клубника
+
+Raspberry
+Framboos
+Ahududu
+Himbeere
+Frambuesa
+覆盆子
+Малина
+
+Blueberry
+Bosbes
+Yaban mersini
+Heidelbeere
+Arándano
+蓝莓
+Черника
+
+Kiwi
+Kiwi
+Kivi
+Kiwi
+Kiwi
+猕猴桃
+Киви
+
+Cabbage
+Kool
+Lahana
+Kohl
+Col
+卷心菜
+Капуста
+
+Cucumber
+Komkommer
+Salatalık
+Gurke
+Pepino
+黄瓜
+Огурец
+
+Onion
+Ui
+Soğan
+Zwiebel
+Cebolla
+洋葱
+Лук
+
+Carrot
+Wortel
+Havuç
+Karotte
+Zanahoria
+胡萝卜
+Морковь
+
+Basil
+Basilicum
+Fesleğen
+Basilikum
+Albahaca
+罗勒
+Базилик
+
+Parsley
+Peterselie
+Maydanoz
+Petersilie
+Perejil
+欧芹
+Петрушка
+
+Mint
+Munt
+Nane
+Minze
+Menta
+薄荷
+Мята
+
+Beer
+Bier
+Bira
+Bier
+Cerveza
+啤酒
+Пиво
+
+Cider
+Cider
+Elma şarabı
+Cider
+Sidra
+苹果酒
+Сидр
+
+Mead
+Mede
+Bal likörü
+Met
+Hidromiel
+蜂蜜酒
+Медовуха
+
+Turmeric
+Kurkuma
+Zerdeçal
+Kurkuma
+Cúrcuma
+姜黄
+Куркума
+
+Paprika
+Paprikapoeder
+Toz kırmızı biber
+Paprikapulver
+Pimentón
+红椒粉
+Паприка
+
+Cumin
+Komijn
+Kimyon
+Kreuzkümmel
+Comino
+孜然
+Зира
+
+Apples
+Appels
+Elma
+Äpfel
+Manzanas
+苹果
+Яблоки
+
+Pears
+Peren
+Armut
+Birnen
+Peras
+梨
+Груши
+
+Grapes
+Druiven
+Üzüm
+Trauben
+Uvas
+葡萄
+Виноград
+
+Cherries
+Kersen
+Kiraz
+Kirschen
+Cerezas
+樱桃
+Вишня
+
+Yoghurt, cucumber and garlic
+Yoghurt, komkommer en knoflook
+Yoğurt, salatalık ve sarımsak
+Joghurt, Gurke und Knoblauch
+Yogur, pepino y ajo
+酸奶、黄瓜和大蒜
+Йогурт, огурец и чеснок
+
+Chickpeas and tahini
+Kikkererwten en tahin
+Nohut ve tahin
+Kichererbsen und Tahin
+Garbanzos y tahini
+鹰嘴豆和芝麻酱
+Нут и тахини
+
+Avocado and lime
+Avocado en limoen
+Avokado ve misket limonu
+Avocado und Limette
+Aguacate y lima
+牛油果和青柠
+Авокадо и лайм
+
+Tomato and basil
+Tomaat en basilicum
+Domates ve fesleğen
+Tomate und Basilikum
+Tomate y albahaca
+番茄和罗勒
+Помидор и базилик
+
+Maize (corn)
+Maïs
+Mısır
+Mais
+Maíz
+玉米
+Кукуруза
+
+Plums
+Pruimen
+Erik
+Pflaumen
+Ciruelas
+李子
+Сливы
+
+Figs
+Vijgen
+İncir
+Feigen
+Higos
+无花果
+Инжир
+
+Apricots
+Abrikozen
+Kayısı
+Aprikosen
+Albaricoques
+杏
+Абрикосы
+
+Coriander
+Koriander
+Kişniş
+Koriander
+Cilantro
+香菜
+Кинза
+
+Dill
+Dille
+Dereotu
+Dill
+Eneldo
+莳萝
+Укроп
+
+Yeast
+Gist
+Maya
+Hefe
+Levadura
+酵母
+Дрожжи
+
+Salt
+Zout
+Tuz
+Salz
+Sal
+盐
+Соль
+
+Sugar
+Suiker
+Şeker
+Zucker
+Azúcar
+糖
+Сахар
+
+Lasagne
+Lasagne
+Lazanya
+Lasagne
+Lasaña
+千层面
+Лазанья
+
+Risotto
+Risotto
+Risotto
+Risotto
+Risotto
+意式烩饭
+Ризотто
+
+Gnocchi
+Gnocchi
+Gnocchi
+Gnocchi
+Ñoquis
+意式团子
+Ньокки
+
+Ravioli
+Ravioli
+Ravioli
+Ravioli
+Raviolis
+意式饺子
+Равиоли
+
+Sweet potatoes
+Zoete aardappelen
+Tatlı patates
+Süßkartoffeln
+Boniatos
+红薯
+Батат
+
+Cassava
+Cassave
+Manyok
+Maniok
+Yuca
+木薯
+Маниок
+
+Turnips
+Rapen
+Şalgam
+Rüben
+Nabos
+芜菁
+Репа
+
+An antonym
+Een antoniem
+Zıt anlamlı sözcük
+Ein Antonym
+Un antónimo
+反义词
+Антоним
+
+A synonym
+Een synoniem
+Eş anlamlı sözcük
+Ein Synonym
+Un sinónimo
+同义词
+Синоним
+
+A homonym
+Een homoniem
+Eş sesli sözcük
+Ein Homonym
+Un homónimo
+同形同音异义词
+Омоним
+
+An acronym
+Een acroniem
+Akronim
+Ein Akronym
+Un acrónimo
+首字母缩略词
+Акроним
+
+A homophone
+Een homofoon
+Sesteş sözcük
+Ein Homophon
+Un homófono
+同音词
+Омофон
+
+An anagram
+Een anagram
+Anagram
+Ein Anagramm
+Un anagrama
+字母异位词
+Анаграмма
+
+Acronyms
+Acroniemen
+Akronimler
+Akronyme
+Acrónimos
+首字母缩略词
+Акронимы
+
+Palindromes
+Palindromen
+Palindromlar
+Palindrome
+Palíndromos
+回文
+Палиндромы
+
+Idioms
+Uitdrukkingen
+Deyimler
+Redewendungen
+Modismos
+习语
+Идиомы
+
+Similes
+Vergelijkingen
+Benzetmeler
+Vergleiche
+Símiles
+明喻
+Сравнения
+
+Arabic
+Arabisch
+Arapça
+Arabisch
+Árabe
+阿拉伯语
+Арабский
+
+Coptic
+Koptisch
+Kıptice
+Koptisch
+Copto
+科普特语
+Коптский
+
+A word made by rearranging another word's letters
+Een woord van de omgezette letters van een ander woord
+Bir sözcüğün harflerinin yer değiştirmesiyle oluşan sözcük
+Ein Wort aus den umgestellten Buchstaben eines anderen
+Una palabra formada reordenando las letras de otra
+打乱另一个词的字母组成的词
+Слово из переставленных букв другого слова
+
+A word that sounds like another
+Een woord dat klinkt als een ander
+Başka bir sözcükle aynı okunan sözcük
+Ein Wort, das wie ein anderes klingt
+Una palabra que suena igual que otra
+与另一个词同音的词
+Слово, звучащее как другое
+
+A short form of a phrase
+Een verkorte vorm van een zinsdeel
+Bir ifadenin kısaltılmış biçimi
+Eine Kurzform einer Wendung
+La forma abreviada de una expresión
+短语的缩写形式
+Сокращение словосочетания
+
+A word that reads the same backwards
+Een woord dat achterstevoren hetzelfde leest
+Tersten de aynı okunan sözcük
+Ein Wort, das rückwärts gleich lautet
+Una palabra que se lee igual al revés
+正读反读相同的词
+Слово, читающееся одинаково в обе стороны
+
+Cyrillic
+Cyrillisch
+Kiril
+Kyrillisch
+Cirílico
+西里尔字母
+Кириллица
+
+Hebrew
+Hebreeuws
+İbranice
+Hebräisch
+Hebreo
+希伯来语
+Иврит
+
+And so on
+Enzovoort
+Ve benzeri
+Und so weiter
+Etcétera
+等等
+И так далее
+
+For example
+Bijvoorbeeld
+Örneğin
+Zum Beispiel
+Por ejemplo
+例如
+Например
+
+That is
+Dat wil zeggen
+Yani
+Das heißt
+Es decir
+也就是说
+То есть
+
+In addition
+Daarnaast
+Ayrıca
+Außerdem
+Además
+此外
+Кроме того
+
+Exempli gratia – for example
+Exempli gratia – bijvoorbeeld
+Exempli gratia – örneğin
+Exempli gratia – zum Beispiel
+Exempli gratia – por ejemplo
+Exempli gratia——例如
+Exempli gratia – например
+
+Et cetera – and so on
+Et cetera – enzovoort
+Et cetera – ve benzeri
+Et cetera – und so weiter
+Et cetera – etcétera
+Et cetera——等等
+Et cetera – и так далее
+
+Id est – that is
+Id est – dat wil zeggen
+Id est – yani
+Id est – das heißt
+Id est – es decir
+Id est——即
+Id est – то есть
+
+Ergo – therefore
+Ergo – dus
+Ergo – dolayısıyla
+Ergo – also
+Ergo – por tanto
+Ergo——因此
+Ergo – следовательно
+
+Bengali
+Bengaals
+Bengalce
+Bengalisch
+Bengalí
+孟加拉语
+Бенгальский
+
+Tamil
+Tamil
+Tamilce
+Tamil
+Tamil
+泰米尔语
+Тамильский
+
+Austrian
+Oostenrijks
+Avusturyaca
+Österreichisch
+Austriaco
+奥地利语
+Австрийский
+
+Czech
+Tsjechisch
+Çekçe
+Tschechisch
+Checo
+捷克语
+Чешский
+
+A short three-line poem from Japan
+Een kort drieregelig gedicht uit Japan
+Japonya'dan üç dizelik kısa bir şiir
+Ein kurzes dreizeiliges Gedicht aus Japan
+Un poema breve de tres versos de Japón
+日本的三行短诗
+Короткое японское трёхстишие
+
+A Japanese dance
+Een Japanse dans
+Bir Japon dansı
+Ein japanischer Tanz
+Una danza japonesa
+一种日本舞蹈
+Японский танец
+
+A martial art
+Een vechtsport
+Bir dövüş sanatı
+Eine Kampfkunst
+Un arte marcial
+一种武术
+Боевое искусство
+
+A kind of sushi
+Een soort sushi
+Bir suşi türü
+Eine Sushisorte
+Un tipo de sushi
+一种寿司
+Вид суши
+
+Etruscan
+Etruskisch
+Etrüskçe
+Etruskisch
+Etrusco
+伊特鲁里亚语
+Этрусский
+
+A simile
+Een vergelijking
+Benzetme
+Ein Vergleich
+Un símil
+明喻
+Сравнение
+
+A metaphor
+Een metafoor
+Metafor
+Eine Metapher
+Una metáfora
+隐喻
+Метафора
+
+An idiom
+Een uitdrukking
+Deyim
+Eine Redewendung
+Un modismo
+习语
+Идиома
+
+A pun
+Een woordgrap
+Kelime oyunu
+Ein Wortspiel
+Un juego de palabras
+双关语
+Каламбур
+
+Larry Page
+Larry Page
+Larry Page
+Larry Page
+Larry Page
+拉里·佩奇
+Ларри Пейдж
+
+Mark Zuckerberg
+Mark Zuckerberg
+Mark Zuckerberg
+Mark Zuckerberg
+Mark Zuckerberg
+马克·扎克伯格
+Марк Цукерберг
+
+Jeff Bezos
+Jeff Bezos
+Jeff Bezos
+Jeff Bezos
+Jeff Bezos
+杰夫·贝索斯
+Джефф Безос
+
+Elon Musk
+Elon Musk
+Elon Musk
+Elon Musk
+Elon Musk
+埃隆·马斯克
+Илон Маск
+
+Larry Ellison
+Larry Ellison
+Larry Ellison
+Larry Ellison
+Larry Ellison
+拉里·埃里森
+Ларри Эллисон
+
+Jack Ma
+Jack Ma
+Jack Ma
+Jack Ma
+Jack Ma
+马云
+Джек Ма
+
+Blocking unwanted network traffic
+Ongewenst netwerkverkeer blokkeren
+İstenmeyen ağ trafiğini engellemek
+Unerwünschten Netzwerkverkehr blockieren
+Bloquear tráfico de red no deseado
+阻止不需要的网络流量
+Блокировать нежелательный сетевой трафик
+
+Cooling the computer
+De computer koelen
+Bilgisayarı soğutmak
+Den Computer kühlen
+Refrigerar el ordenador
+给电脑散热
+Охлаждать компьютер
+
+Speeding up downloads
+Downloads versnellen
+İndirmeleri hızlandırmak
+Downloads beschleunigen
+Acelerar las descargas
+加快下载
+Ускорять загрузки
+
+Backing up files
+Back-ups maken
+Dosyaları yedeklemek
+Dateien sichern
+Hacer copias de seguridad
+备份文件
+Делать резервные копии
+
+Sony
+Sony
+Sony
+Sony
+Sony
+索尼
+Сони
+
+Nintendo
+Nintendo
+Nintendo
+Nintendo
+Nintendo
+任天堂
+Нинтендо
+
+Sega
+Sega
+Sega
+Sega
+Sega
+世嘉
+Сега
+
+Mario
+Mario
+Mario
+Mario
+Mario
+马力欧
+Марио
+
+Sonic
+Sonic
+Sonic
+Sonic
+Sonic
+索尼克
+Соник
+
+Kirby
+Kirby
+Kirby
+Kirby
+Kirby
+卡比
+Кирби
+
+Carbon copy
+Carbon copy (kopie)
+Karbon kopya (CC)
+Carbon Copy (Kopie)
+Copia de carbón
+抄送（Carbon copy）
+Копия (Carbon copy)
+
+Computer copy
+Computerkopie
+Bilgisayar kopyası
+Computerkopie
+Copia de ordenador
+电脑副本
+Компьютерная копия
+
+Common contact
+Gemeenschappelijk contact
+Ortak kişi
+Gemeinsamer Kontakt
+Contacto común
+共同联系人
+Общий контакт
+
+Copy confirmed
+Kopie bevestigd
+Kopya onaylandı
+Kopie bestätigt
+Copia confirmada
+副本已确认
+Копия подтверждена
+
+Steve Wozniak
+Steve Wozniak
+Steve Wozniak
+Steve Wozniak
+Steve Wozniak
+史蒂夫·沃兹尼亚克
+Стив Возняк
+
+Tim Cook
+Tim Cook
+Tim Cook
+Tim Cook
+Tim Cook
+蒂姆·库克
+Тим Кук
+
+Virtual reality
+Virtual reality
+Sanal gerçeklik
+Virtuelle Realität
+Realidad virtual
+虚拟现实
+Виртуальная реальность
+
+Visual rendering
+Visuele weergave
+Görsel işleme
+Visuelle Darstellung
+Renderizado visual
+视觉渲染
+Визуальный рендеринг
+
+Video recording
+Video-opname
+Video kaydı
+Videoaufzeichnung
+Grabación de vídeo
+视频录制
+Видеозапись
+
+Variable resolution
+Variabele resolutie
+Değişken çözünürlük
+Variable Auflösung
+Resolución variable
+可变分辨率
+Переменное разрешение
+
+Graphics
+Grafische taken
+Grafik
+Grafik
+Gráficos
+图形处理
+Графика
+
+Storage
+Opslag
+Depolama
+Speicherung
+Almacenamiento
+存储
+Хранение
+
+Networking
+Netwerken
+Ağ bağlantısı
+Netzwerke
+Redes
+联网
+Сеть
+
+Charlotte Brontë
+Charlotte Brontë
+Charlotte Brontë
+Charlotte Brontë
+Charlotte Brontë
+夏洛蒂·勃朗特
+Шарлотта Бронте
+
+Emily Brontë
+Emily Brontë
+Emily Brontë
+Emily Brontë
+Emily Brontë
+艾米莉·勃朗特
+Эмили Бронте
+
+Mary Shelley
+Mary Shelley
+Mary Shelley
+Mary Shelley
+Mary Shelley
+玛丽·雪莱
+Мэри Шелли
+
+Caravaggio
+Caravaggio
+Caravaggio
+Caravaggio
+Caravaggio
+卡拉瓦乔
+Караваджо
+
+The Beatles
+The Beatles
+The Beatles
+The Beatles
+The Beatles
+披头士乐队
+The Beatles
+
+The Rolling Stones
+The Rolling Stones
+The Rolling Stones
+The Rolling Stones
+The Rolling Stones
+滚石乐队
+The Rolling Stones
+
+The Beach Boys
+The Beach Boys
+The Beach Boys
+The Beach Boys
+The Beach Boys
+海滩男孩
+The Beach Boys
+
+J. K. Rowling
+J. K. Rowling
+J. K. Rowling
+J. K. Rowling
+J. K. Rowling
+J·K·罗琳
+Дж. К. Роулинг
+
+J. R. R. Tolkien
+J. R. R. Tolkien
+J. R. R. Tolkien
+J. R. R. Tolkien
+J. R. R. Tolkien
+J·R·R·托尔金
+Дж. Р. Р. Толкин
+
+Roald Dahl
+Roald Dahl
+Roald Dahl
+Roald Dahl
+Roald Dahl
+罗尔德·达尔
+Роальд Даль
+
+C. S. Lewis
+C. S. Lewis
+C. S. Lewis
+C. S. Lewis
+C. S. Lewis
+C·S·路易斯
+К. С. Льюис
+
+George R. R. Martin
+George R. R. Martin
+George R. R. Martin
+George R. R. Martin
+George R. R. Martin
+乔治·R·R·马丁
+Джордж Р. Р. Мартин
+
+Terry Pratchett
+Terry Pratchett
+Terry Pratchett
+Terry Pratchett
+Terry Pratchett
+特里·普拉切特
+Терри Пратчетт
+
+Pablo Picasso
+Pablo Picasso
+Pablo Picasso
+Pablo Picasso
+Pablo Picasso
+巴勃罗·毕加索
+Пабло Пикассо
+
+Salvador Dalí
+Salvador Dalí
+Salvador Dalí
+Salvador Dalí
+Salvador Dalí
+萨尔瓦多·达利
+Сальвадор Дали
+
+Joan Miró
+Joan Miró
+Joan Miró
+Joan Miró
+Joan Miró
+胡安·米罗
+Жоан Миро
+
+Francisco Goya
+Francisco Goya
+Francisco Goya
+Francisco Goya
+Francisco Goya
+弗朗西斯科·戈雅
+Франсиско Гойя
+
+Swan Lake
+Het Zwanenmeer
+Kuğu Gölü
+Schwanensee
+El lago de los cisnes
+《天鹅湖》
+«Лебединое озеро»
+
+The Nutcracker
+De Notenkraker
+Fındıkkıran
+Der Nussknacker
+El cascanueces
+《胡桃夹子》
+«Щелкунчик»
+
+Giselle
+Giselle
+Giselle
+Giselle
+Giselle
+《吉赛尔》
+«Жизель»
+
+Sleeping Beauty
+Doornroosje
+Uyuyan Güzel
+Dornröschen
+La bella durmiente
+《睡美人》
+«Спящая красавица»
+
+Bernini
+Bernini
+Bernini
+Bernini
+Bernini
+贝尼尼
+Бернини
+
+Rodin
+Rodin
+Rodin
+Rodin
+Rodin
+罗丹
+Роден
+
+Ben Jonson
+Ben Jonson
+Ben Jonson
+Ben Jonson
+Ben Jonson
+本·琼生
+Бен Джонсон
+
+Arthur Conan Doyle
+Arthur Conan Doyle
+Arthur Conan Doyle
+Arthur Conan Doyle
+Arthur Conan Doyle
+阿瑟·柯南·道尔
+Артур Конан Дойл
+
+Agatha Christie
+Agatha Christie
+Agatha Christie
+Agatha Christie
+Agatha Christie
+阿加莎·克里斯蒂
+Агата Кристи
+
+Edgar Allan Poe
+Edgar Allan Poe
+Edgar Allan Poe
+Edgar Allan Poe
+Edgar Allan Poe
+埃德加·爱伦·坡
+Эдгар Аллан По
+
+Leo Tolstoy
+Leo Tolstoj
+Lev Tolstoy
+Leo Tolstoi
+León Tolstói
+列夫·托尔斯泰
+Лев Толстой
+
+Fyodor Dostoevsky
+Fjodor Dostojevski
+Fyodor Dostoyevski
+Fjodor Dostojewski
+Fiódor Dostoyevski
+陀思妥耶夫斯基
+Фёдор Достоевский
+
+Anton Chekhov
+Anton Tsjechov
+Anton Çehov
+Anton Tschechow
+Antón Chéjov
+安东·契诃夫
+Антон Чехов
+
+Ivan Turgenev
+Ivan Toergenjev
+İvan Turgenyev
+Iwan Turgenew
+Iván Turguénev
+伊万·屠格涅夫
+Иван Тургенев
+
+Michael Jackson
+Michael Jackson
+Michael Jackson
+Michael Jackson
+Michael Jackson
+迈克尔·杰克逊
+Майкл Джексон
+
+Elvis Presley
+Elvis Presley
+Elvis Presley
+Elvis Presley
+Elvis Presley
+猫王埃尔维斯·普雷斯利
+Элвис Пресли
+
+Prince
+Prince
+Prince
+Prince
+Prince
+普林斯（Prince）
+Принс
+
+Freddie Mercury
+Freddie Mercury
+Freddie Mercury
+Freddie Mercury
+Freddie Mercury
+弗雷迪·默丘里
+Фредди Меркьюри
+
+Chuck Berry
+Chuck Berry
+Chuck Berry
+Chuck Berry
+Chuck Berry
+查克·贝里
+Чак Берри
+
+Little Richard
+Little Richard
+Little Richard
+Little Richard
+Little Richard
+小理查德
+Литл Ричард
+
+Buddy Holly
+Buddy Holly
+Buddy Holly
+Buddy Holly
+Buddy Holly
+巴迪·霍利
+Бадди Холли
+
+René Magritte
+René Magritte
+René Magritte
+René Magritte
+René Magritte
+勒内·马格利特
+Рене Магритт
+
+Sydney Opera House
+Operahuis van Sydney
+Sidney Opera Binası
+Opernhaus Sydney
+Ópera de Sídney
+悉尼歌剧院
+Сиднейский оперный театр
+
+La Scala
+La Scala
+La Scala
+La Scala
+La Scala
+斯卡拉歌剧院
+Ла Скала
+
+Royal Albert Hall
+Royal Albert Hall
+Royal Albert Hall
+Royal Albert Hall
+Royal Albert Hall
+皇家阿尔伯特音乐厅
+Альберт-холл
+
+Burj Khalifa
+Burj Khalifa
+Burj Halife
+Burj Khalifa
+Burj Khalifa
+哈利法塔
+Бурдж-Халифа
+
+Mark Twain
+Mark Twain
+Mark Twain
+Mark Twain
+Mark Twain
+马克·吐温
+Марк Твен
+
+Oscar Wilde
+Oscar Wilde
+Oscar Wilde
+Oscar Wilde
+Oscar Wilde
+奥斯卡·王尔德
+Оскар Уайльд
+
+Thomas Hardy
+Thomas Hardy
+Thomas Hardy
+Thomas Hardy
+Thomas Hardy
+托马斯·哈代
+Томас Харди
+
+Steven Spielberg
+Steven Spielberg
+Steven Spielberg
+Steven Spielberg
+Steven Spielberg
+史蒂文·斯皮尔伯格
+Стивен Спилберг
+
+James Cameron
+James Cameron
+James Cameron
+James Cameron
+James Cameron
+詹姆斯·卡梅隆
+Джеймс Кэмерон
+
+George Lucas
+George Lucas
+George Lucas
+George Lucas
+George Lucas
+乔治·卢卡斯
+Джордж Лукас
+
+Ridley Scott
+Ridley Scott
+Ridley Scott
+Ridley Scott
+Ridley Scott
+雷德利·斯科特
+Ридли Скотт
+
+Zeus
+Zeus
+Zeus
+Zeus
+Zeus
+宙斯
+Зевс
+
+Poseidon
+Poseidon
+Poseidon
+Poseidon
+Poseidón
+波塞冬
+Посейдон
+
+Hades
+Hades
+Hades
+Hades
+Hades
+哈迪斯
+Аид
+
+Franz Liszt
+Franz Liszt
+Franz Liszt
+Franz Liszt
+Franz Liszt
+弗朗茨·李斯特
+Ференц Лист
+
+Jack London
+Jack London
+Jack London
+Jack London
+Jack London
+杰克·伦敦
+Джек Лондон
+
+Herman Melville
+Herman Melville
+Herman Melville
+Herman Melville
+Herman Melville
+赫尔曼·梅尔维尔
+Герман Мелвилл
+
+Ernest Hemingway
+Ernest Hemingway
+Ernest Hemingway
+Ernest Hemingway
+Ernest Hemingway
+欧内斯特·海明威
+Эрнест Хемингуэй
+
+Rabat
+Rabat
+Rabat
+Rabat
+Rabat
+拉巴特
+Рабат
+
+Casablanca
+Casablanca
+Kazablanka
+Casablanca
+Casablanca
+卡萨布兰卡
+Касабланка
+
+Fez
+Fez
+Fes
+Fès
+Fez
+非斯
+Фес
+
+Tangier
+Tanger
+Tanca
+Tanger
+Tánger
+丹吉尔
+Танжер
+
+Bern
+Bern
+Bern
+Bern
+Berna
+伯尔尼
+Берн
+
+Zurich
+Zürich
+Zürih
+Zürich
+Zúrich
+苏黎世
+Цюрих
+
+Geneva
+Genève
+Cenevre
+Genf
+Ginebra
+日内瓦
+Женева
+
+Basel
+Bazel
+Basel
+Basel
+Basilea
+巴塞尔
+Базель
+
+Naypyidaw
+Naypyidaw
+Naypyidaw
+Naypyidaw
+Naipyidó
+内比都
+Нейпьидо
+
+Yangon
+Yangon
+Yangon
+Yangon
+Rangún
+仰光
+Янгон
+
+Mandalay
+Mandalay
+Mandalay
+Mandalay
+Mandalay
+曼德勒
+Мандалай
+
+Bago
+Bago
+Bago
+Bago
+Bago
+勃固
+Баго
+
+Lake Baikal
+Baikalmeer
+Baykal Gölü
+Baikalsee
+Lago Baikal
+贝加尔湖
+Озеро Байкал
+
+Caspian Sea
+Kaspische Zee
+Hazar Denizi
+Kaspisches Meer
+Mar Caspio
+里海
+Каспийское море
+
+Lake Superior
+Bovenmeer
+Superior Gölü
+Oberer See
+Lago Superior
+苏必利尔湖
+Озеро Верхнее
+
+Sicily
+Sicilië
+Sicilya
+Sizilien
+Sicilia
+西西里岛
+Сицилия
+
+Sardinia
+Sardinië
+Sardinya
+Sardinien
+Cerdeña
+撒丁岛
+Сардиния
+
+Corsica
+Corsica
+Korsika
+Korsika
+Córcega
+科西嘉岛
+Корсика
+
+Crete
+Kreta
+Girit
+Kreta
+Creta
+克里特岛
+Крит
+
+Lima
+Lima
+Lima
+Lima
+Lima
+利马
+Лима
+
+Cusco
+Cusco
+Cusco
+Cusco
+Cuzco
+库斯科
+Куско
+
+Arequipa
+Arequipa
+Arequipa
+Arequipa
+Arequipa
+阿雷基帕
+Арекипа
+
+Quito
+Quito
+Quito
+Quito
+Quito
+基多
+Кито
+
+Spain and Portugal
+Spanje en Portugal
+İspanya ve Portekiz
+Spanien und Portugal
+España y Portugal
+西班牙和葡萄牙
+Испания и Португалия
+
+Spain and France
+Spanje en Frankrijk
+İspanya ve Fransa
+Spanien und Frankreich
+España y Francia
+西班牙和法国
+Испания и Франция
+
+Italy and Spain
+Italië en Spanje
+İtalya ve İspanya
+Italien und Spanien
+Italia y España
+意大利和西班牙
+Италия и Испания
+
+Portugal and Morocco
+Portugal en Marokko
+Portekiz ve Fas
+Portugal und Marokko
+Portugal y Marruecos
+葡萄牙和摩洛哥
+Португалия и Марокко
+
+Bering Strait
+Beringstraat
+Bering Boğazı
+Beringstraße
+Estrecho de Bering
+白令海峡
+Берингов пролив
+
+Davis Strait
+Straat Davis
+Davis Boğazı
+Davisstraße
+Estrecho de Davis
+戴维斯海峡
+Девисов пролив
+
+Cook Strait
+Straat Cook
+Cook Boğazı
+Cookstraße
+Estrecho de Cook
+库克海峡
+Пролив Кука
+
+Strait of Hormuz
+Straat van Hormuz
+Hürmüz Boğazı
+Straße von Hormus
+Estrecho de Ormuz
+霍尔木兹海峡
+Ормузский пролив
+
+Zagreb
+Zagreb
+Zagreb
+Zagreb
+Zagreb
+萨格勒布
+Загреб
+
+Dubrovnik
+Dubrovnik
+Dubrovnik
+Dubrovnik
+Dubrovnik
+杜布罗夫尼克
+Дубровник
+
+Ljubljana
+Ljubljana
+Ljubljana
+Ljubljana
+Liubliana
+卢布尔雅那
+Любляна
+
+Atacama
+Atacama
+Atacama
+Atacama
+Atacama
+阿塔卡马沙漠
+Атакама
+
+Namib
+Namib
+Namib
+Namib
+Namib
+纳米布沙漠
+Намиб
+
+Sonoran
+Sonora
+Sonora
+Sonora
+Sonora
+索诺兰沙漠
+Сонора
+
+Patagonian
+Patagonische woestijn
+Patagonya Çölü
+Patagonische Wüste
+Desierto patagónico
+巴塔哥尼亚沙漠
+Патагонская пустыня
+
+Myanmar
+Myanmar
+Myanmar
+Myanmar
+Myanmar
+缅甸
+Мьянма
+
+Asmara
+Asmara
+Asmara
+Asmara
+Asmara
+阿斯马拉
+Асмэра
+
+Khartoum
+Khartoem
+Hartum
+Khartum
+Jartum
+喀土穆
+Хартум
+
+California
+Californië
+Kaliforniya
+Kalifornien
+California
+加利福尼亚
+Калифорния
+
+Bratislava
+Bratislava
+Bratislava
+Bratislava
+Bratislava
+布拉迪斯拉发
+Братислава
+
+Maribor
+Maribor
+Maribor
+Maribor
+Maribor
+马里博尔
+Марибор
+
+Rio Grande
+Rio Grande
+Rio Grande
+Rio Grande
+Río Bravo
+格兰德河
+Рио-Гранде
+
+Mississippi
+Mississippi
+Mississippi
+Mississippi
+Misisipi
+密西西比河
+Миссисипи
+
+Columbia
+Columbia
+Columbia
+Columbia
+Columbia
+哥伦比亚河
+Колумбия
+
+Missouri
+Missouri
+Missouri
+Missouri
+Misuri
+密苏里河
+Миссури
+
+Adriatic Sea
+Adriatische Zee
+Adriyatik Denizi
+Adria
+Mar Adriático
+亚得里亚海
+Адриатическое море
+
+Aegean Sea
+Egeïsche Zee
+Ege Denizi
+Ägäis
+Mar Egeo
+爱琴海
+Эгейское море
+
+Ionian Sea
+Ionische Zee
+İyon Denizi
+Ionisches Meer
+Mar Jónico
+爱奥尼亚海
+Ионическое море
+
+Ligurian Sea
+Ligurische Zee
+Ligurya Denizi
+Ligurisches Meer
+Mar de Liguria
+利古里亚海
+Лигурийское море
+
+Bogotá
+Bogotá
+Bogotá
+Bogotá
+Bogotá
+波哥大
+Богота
+
+Medellín
+Medellín
+Medellín
+Medellín
+Medellín
+麦德林
+Медельин
+
+Cali
+Cali
+Cali
+Cali
+Cali
+卡利
+Кали
+
+Caracas
+Caracas
+Caracas
+Caracas
+Caracas
+加拉加斯
+Каракас
+
+Manila
+Manila
+Manila
+Manila
+Manila
+马尼拉
+Манила
+
+Cebu
+Cebu
+Cebu
+Cebu
+Cebú
+宿务
+Себу
+
+Davao
+Davao
+Davao
+Davao
+Davao
+达沃
+Давао
+
+Jakarta
+Jakarta
+Cakarta
+Jakarta
+Yakarta
+雅加达
+Джакарта
+
+Asunción
+Asunción
+Asunción
+Asunción
+Asunción
+亚松森
+Асунсьон
+
+La Plata
+La Plata
+La Plata
+La Plata
+La Plata
+拉普拉塔
+Ла-Плата
+
+Santiago
+Santiago
+Santiago
+Santiago
+Santiago
+圣地亚哥
+Сантьяго
+
+Mount Fuji
+Fuji
+Fuji Dağı
+Fuji
+Monte Fuji
+富士山
+Фудзи
+
+Mount Aso
+Aso
+Aso Dağı
+Aso
+Monte Aso
+阿苏山
+Асо
+
+Mount Kita
+Kita
+Kita Dağı
+Kita
+Monte Kita
+北岳
+Кита
+
+Mount Tate
+Tate
+Tate Dağı
+Tate
+Monte Tate
+立山
+Татэяма
+
+Arabian Sea
+Arabische Zee
+Umman Denizi
+Arabisches Meer
+Mar Arábigo
+阿拉伯海
+Аравийское море
+
+Riyadh
+Riyad
+Riyad
+Riad
+Riad
+利雅得
+Эр-Рияд
+
+Jeddah
+Djedda
+Cidde
+Dschidda
+Yeda
+吉达
+Джидда
+
+Mecca
+Mekka
+Mekke
+Mekka
+La Meca
+麦加
+Мекка
+
+Medina
+Medina
+Medine
+Medina
+Medina
+麦地那
+Медина
+
+Thimphu
+Thimphu
+Thimphu
+Thimphu
+Timbu
+廷布
+Тхимпху
+
+Paro
+Paro
+Paro
+Paro
+Paro
+帕罗
+Паро
+
+Kathmandu
+Kathmandu
+Katmandu
+Kathmandu
+Katmandú
+加德满都
+Катманду
+
+Gangtok
+Gangtok
+Gangtok
+Gangtok
+Gangtok
+甘托克
+Гангток
+
+Massawa
+Massawa
+Massawa
+Massaua
+Masaua
+马萨瓦
+Массауа
+
+Juba
+Juba
+Cuba
+Dschuba
+Yuba
+朱巴
+Джуба
+
+Maputo
+Maputo
+Maputo
+Maputo
+Maputo
+马普托
+Мапуту
+
+Beira
+Beira
+Beira
+Beira
+Beira
+贝拉
+Бейра
+
+Harare
+Harare
+Harare
+Harare
+Harare
+哈拉雷
+Хараре
+
+Lilongwe
+Lilongwe
+Lilongwe
+Lilongwe
+Lilongüe
+利隆圭
+Лилонгве
+
+Northwest
+Noordwesten
+Kuzeybatı
+Nordwesten
+Noroeste
+西北
+Северо-запад
+
+Southeast
+Zuidoosten
+Güneydoğu
+Südosten
+Sureste
+东南
+Юго-восток
+
+Horn of Africa
+Hoorn van Afrika
+Afrika Boynuzu
+Horn von Afrika
+Cuerno de África
+非洲之角
+Африканский Рог
+
+Southwest
+Zuidwesten
+Güneybatı
+Südwesten
+Suroeste
+西南
+Юго-запад
+
+Vientiane
+Vientiane
+Vientiane
+Vientiane
+Vientián
+万象
+Вьентьян
+
+Luang Prabang
+Luang Prabang
+Luang Prabang
+Luang Prabang
+Luang Prabang
+琅勃拉邦
+Луангпхабанг
+
+Phnom Penh
+Phnom Penh
+Phnom Penh
+Phnom Penh
+Nom Pen
+金边
+Пномпень
+
+Hue
+Hue
+Hue
+Hue
+Hue
+顺化
+Хюэ
+
+The Gambia
+The Gambia
+Gambiya
+Gambia
+Gambia
+冈比亚
+Гамбия
+
+Prime meridian
+Nulmeridiaan
+Başlangıç meridyeni
+Nullmeridian
+Meridiano de Greenwich
+本初子午线
+Нулевой меридиан
+
+Equator
+Evenaar
+Ekvator
+Äquator
+Ecuador
+赤道
+Экватор
+
+Tropic of Cancer
+Kreeftskeerkring
+Yengeç Dönencesi
+Nördlicher Wendekreis
+Trópico de Cáncer
+北回归线
+Северный тропик
+
+International Date Line
+Datumgrens
+Tarih Değiştirme Çizgisi
+Datumsgrenze
+Línea de cambio de fecha
+国际日期变更线
+Линия перемены даты
+
+Baku
+Bakoe
+Bakü
+Baku
+Bakú
+巴库
+Баку
+
+Tbilisi
+Tbilisi
+Tiflis
+Tiflis
+Tiflis
+第比利斯
+Тбилиси
+
+Yerevan
+Jerevan
+Erivan
+Jerewan
+Ereván
+埃里温
+Ереван
+
+Ganja
+Ganja
+Gence
+Gəncə
+Ganyá
+占贾
+Гянджа
+
+Aswan
+Aswan
+Asvan
+Assuan
+Asuán
+阿斯旺
+Асуан
+
+Paramaribo
+Paramaribo
+Paramaribo
+Paramaribo
+Paramaribo
+帕拉马里博
+Парамарибо
+
+Georgetown
+Georgetown
+Georgetown
+Georgetown
+Georgetown
+乔治敦
+Джорджтаун
+
+Cayenne
+Cayenne
+Cayenne
+Cayenne
+Cayena
+卡宴
+Кайенна
+
+Belém
+Belém
+Belém
+Belém
+Belém
+贝伦
+Белен
+
+Aconcagua
+Aconcagua
+Aconcagua
+Aconcagua
+Aconcagua
+阿空加瓜山
+Аконкагуа
+
+Chimborazo
+Chimborazo
+Chimborazo
+Chimborazo
+Chimborazo
+钦博拉索山
+Чимборасо
+
+Huascarán
+Huascarán
+Huascarán
+Huascarán
+Huascarán
+瓦斯卡兰山
+Уаскаран
+
+Ojos del Salado
+Ojos del Salado
+Ojos del Salado
+Ojos del Salado
+Ojos del Salado
+奥霍斯-德尔萨拉多山
+Охос-дель-Саладо
+
+Helsinki
+Helsinki
+Helsinki
+Helsinki
+Helsinki
+赫尔辛基
+Хельсинки
+
+Dushanbe
+Doesjanbe
+Duşanbe
+Duschanbe
+Dusambé
+杜尚别
+Душанбе
+
+Bishkek
+Bisjkek
+Bişkek
+Bischkek
+Biskek
+比什凯克
+Бишкек
+
+Ashgabat
+Asjchabad
+Aşkabat
+Aschgabat
+Asjabad
+阿什哈巴德
+Ашхабад
+
+Samarkand
+Samarkand
+Semerkant
+Samarkand
+Samarcanda
+撒马尔罕
+Самарканд
+
+Coulomb
+Coulomb
+Coulomb
+Coulomb
+Culombio
+库仑
+Кулон
+
+Positron
+Positron
+Pozitron
+Positron
+Positrón
+正电子
+Позитрон
+
+Sublimation
+Sublimatie
+Süblimleşme
+Sublimation
+Sublimación
+升华
+Сублимация
+
+Evaporation
+Verdamping
+Buharlaşma
+Verdunstung
+Evaporación
+蒸发
+Испарение
+
+Condensation
+Condensatie
+Yoğuşma
+Kondensation
+Condensación
+凝结
+Конденсация
+
+Deposition
+Rijping
+Kırağılaşma
+Resublimation
+Deposición
+凝华
+Десублимация
+
+Francis Galton
+Francis Galton
+Francis Galton
+Francis Galton
+Francis Galton
+弗朗西斯·高尔顿
+Фрэнсис Гальтон
+
+Igneous
+Stollingsgesteente
+Magmatik
+Magmatisches Gestein
+Ígnea
+火成岩
+Магматическая
+
+Sedimentary
+Sedimentgesteente
+Tortul
+Sedimentgestein
+Sedimentaria
+沉积岩
+Осадочная
+
+Metamorphic
+Metamorf gesteente
+Başkalaşım
+Metamorphes Gestein
+Metamórfica
+变质岩
+Метаморфическая
+
+Fossil
+Fossiel
+Fosil
+Fossil
+Fósil
+化石
+Окаменелость
+
+Hertz
+Hertz
+Hertz
+Hertz
+Hercio
+赫兹
+Герц
+
+Decibel
+Decibel
+Desibel
+Dezibel
+Decibelio
+分贝
+Децибел
+
+Lumen
+Lumen
+Lümen
+Lumen
+Lumen
+流明
+Люмен
+
+Tesla
+Tesla
+Tesla
+Tesla
+Tesla
+特斯拉
+Тесла
+
+Solid carbon dioxide
+Vaste koolstofdioxide
+Katı karbondioksit
+Festes Kohlendioxid
+Dióxido de carbono sólido
+固态二氧化碳
+Твёрдый углекислый газ
+
+Frozen nitrogen
+Bevroren stikstof
+Donmuş azot
+Gefrorener Stickstoff
+Nitrógeno congelado
+冷冻氮
+Замороженный азот
+
+Very cold water ice
+Heel koud waterijs
+Çok soğuk su buzu
+Sehr kaltes Wassereis
+Hielo de agua muy frío
+极冷的水冰
+Очень холодный водяной лёд
+
+Solid oxygen
+Vaste zuurstof
+Katı oksijen
+Fester Sauerstoff
+Oxígeno sólido
+固态氧
+Твёрдый кислород
+
+Tension
+Spankracht
+Gerilim kuvveti
+Spannkraft
+Tensión
+张力
+Натяжение
+
+Buoyancy
+Opwaartse kracht
+Kaldırma kuvveti
+Auftrieb
+Empuje
+浮力
+Выталкивающая сила
+
+Troposphere
+Troposfeer
+Troposfer
+Troposphäre
+Troposfera
+对流层
+Тропосфера
+
+Stratosphere
+Stratosfeer
+Stratosfer
+Stratosphäre
+Estratosfera
+平流层
+Стратосфера
+
+Mesosphere
+Mesosfeer
+Mezosfer
+Mesosphäre
+Mesosfera
+中间层
+Мезосфера
+
+Thermosphere
+Thermosfeer
+Termosfer
+Thermosphäre
+Termosfera
+热层
+Термосфера
+
+Vacuole
+Vacuole
+Koful
+Vakuole
+Vacuola
+液泡
+Вакуоль
+
+Cell wall
+Celwand
+Hücre duvarı
+Zellwand
+Pared celular
+细胞壁
+Клеточная стенка
+
+Convex
+Bol (convex)
+Dışbükey
+Konvex
+Convexa
+凸透镜
+Выпуклая
+
+Concave
+Hol (concaaf)
+İçbükey
+Konkav
+Cóncava
+凹透镜
+Вогнутая
+
+Flat
+Vlak
+Düz
+Flach
+Plana
+平面
+Плоская
+
+Prism
+Prisma
+Prizma
+Prisma
+Prisma
+棱镜
+Призма
+
+Copper
+Koper
+Bakır
+Kupfer
+Cobre
+铜
+Медь
+
+Calcium
+Calcium
+Kalsiyum
+Calcium
+Calcio
+钙
+Кальций
+
+Silicon
+Silicium
+Silisyum
+Silizium
+Silicio
+硅
+Кремний
+
+Boron
+Boor
+Bor
+Bor
+Boro
+硼
+Бор
+
+Zirconium
+Zirkonium
+Zirkonyum
+Zirkonium
+Circonio
+锆
+Цирконий
+
+Photon
+Foton
+Foton
+Photon
+Fotón
+光子
+Фотон
+
+Gluon
+Gluon
+Gluon
+Gluon
+Gluón
+胶子
+Глюон
+
+W boson
+W-boson
+W bozonu
+W-Boson
+Bosón W
+W玻色子
+W-бозон
+
+Graviton
+Graviton
+Graviton
+Graviton
+Gravitón
+引力子
+Гравитон
+
+Weber
+Weber
+Weber
+Weber
+Weber
+韦伯
+Вебер
+
+Lithium
+Lithium
+Lityum
+Lithium
+Litio
+锂
+Литий
+
+Sodium
+Natrium
+Sodyum
+Natrium
+Sodio
+钠
+Натрий
+
+Magnesium
+Magnesium
+Magnezyum
+Magnesium
+Magnesio
+镁
+Магний
+
+J. J. Thomson
+J. J. Thomson
+J. J. Thomson
+J. J. Thomson
+J. J. Thomson
+J·J·汤姆孙
+Дж. Дж. Томсон
+
+Ernest Rutherford
+Ernest Rutherford
+Ernest Rutherford
+Ernest Rutherford
+Ernest Rutherford
+欧内斯特·卢瑟福
+Эрнест Резерфорд
+
+James Chadwick
+James Chadwick
+James Chadwick
+James Chadwick
+James Chadwick
+詹姆斯·查德威克
+Джеймс Чедвик
+
+Enrico Fermi
+Enrico Fermi
+Enrico Fermi
+Enrico Fermi
+Enrico Fermi
+恩里科·费米
+Энрико Ферми
+
+Isotopes
+Isotopen
+İzotoplar
+Isotope
+Isótopos
+同位素
+Изотопы
+
+Isomers
+Isomeren
+İzomerler
+Isomere
+Isómeros
+同分异构体
+Изомеры
+
+Ions
+Ionen
+İyonlar
+Ionen
+Iones
+离子
+Ионы
+
+Allotropes
+Allotropen
+Allotroplar
+Allotrope
+Alótropos
+同素异形体
+Аллотропы
+
+Boyle's law
+Wet van Boyle
+Boyle yasası
+Boyle-Gesetz
+Ley de Boyle
+波义耳定律
+Закон Бойля
+
+Hooke's law
+Wet van Hooke
+Hooke yasası
+Hookesches Gesetz
+Ley de Hooke
+胡克定律
+Закон Гука
+
+Ohm's law
+Wet van Ohm
+Ohm yasası
+Ohmsches Gesetz
+Ley de Ohm
+欧姆定律
+Закон Ома
+
+Charles's law
+Wet van Charles
+Charles yasası
+Gesetz von Charles
+Ley de Charles
+查理定律
+Закон Шарля
+
+Bauxite
+Bauxiet
+Boksit
+Bauxit
+Bauxita
+铝土矿
+Боксит
+
+Haematite
+Hematiet
+Hematit
+Hämatit
+Hematita
+赤铁矿
+Гематит
+
+Galena
+Galeniet
+Galen
+Galenit
+Galena
+方铅矿
+Галенит
+
+Cinnabar
+Cinnaber
+Zincifre
+Zinnober
+Cinabrio
+辰砂
+Киноварь
+
+Max Planck
+Max Planck
+Max Planck
+Max Planck
+Max Planck
+马克斯·普朗克
+Макс Планк
+
+Robert Millikan
+Robert Millikan
+Robert Millikan
+Robert Millikan
+Robert Millikan
+罗伯特·密立根
+Роберт Милликен
+
+Ionising radiation
+Ioniserende straling
+İyonlaştırıcı radyasyon
+Ionisierende Strahlung
+Radiación ionizante
+电离辐射
+Ионизирующее излучение
+
+Magnetic fields
+Magnetische velden
+Manyetik alanlar
+Magnetfelder
+Campos magnéticos
+磁场
+Магнитные поля
+
+Sound waves
+Geluidsgolven
+Ses dalgaları
+Schallwellen
+Ondas sonoras
+声波
+Звуковые волны
+
+Humidity
+Luchtvochtigheid
+Nem
+Luftfeuchtigkeit
+Humedad
+湿度
+Влажность
+
+Xenon
+Xenon
+Ksenon
+Xenon
+Xenón
+氙
+Ксенон
+
+Krypton
+Krypton
+Kripton
+Krypton
+Kriptón
+氪
+Криптон
+
+Catalyst
+Katalysator
+Katalizör
+Katalysator
+Catalizador
+催化剂
+Катализатор
+
+Reagent
+Reagens
+Reaktif
+Reagenz
+Reactivo
+试剂
+Реагент
+
+Solvent
+Oplosmiddel
+Çözücü
+Lösungsmittel
+Disolvente
+溶剂
+Растворитель
+
+Precipitate
+Neerslag
+Çökelti
+Niederschlag
+Precipitado
+沉淀物
+Осадок
+
+Spleen
+Milt
+Dalak
+Milz
+Bazo
+脾脏
+Селезёнка
+
+Skull
+Schedel
+Kafatası
+Schädel
+Cráneo
+颅骨
+Череп
+
+Ribcage
+Ribbenkast
+Göğüs kafesi
+Brustkorb
+Caja torácica
+胸廓
+Грудная клетка
+
+Pelvis
+Bekken
+Leğen kemiği
+Becken
+Pelvis
+骨盆
+Таз
+
+Spine
+Wervelkolom
+Omurga
+Wirbelsäule
+Columna vertebral
+脊柱
+Позвоночник
+
+Teeth
+Tanden
+Dişler
+Zähne
+Dientes
+牙齿
+Зубы
+
+Eyes
+Ogen
+Gözler
+Augen
+Ojos
+眼睛
+Глаза
+
+Antibodies
+Antistoffen
+Antikorlar
+Antikörper
+Anticuerpos
+抗体
+Антитела
+
+In the knee
+In de knie
+Dizde
+Im Knie
+En la rodilla
+在膝盖
+В колене
+
+In the elbow
+In de elleboog
+Dirsekte
+Im Ellbogen
+En el codo
+在肘部
+В локте
+
+In the shoulder
+In de schouder
+Omuzda
+In der Schulter
+En el hombro
+在肩部
+В плече
+
+In the ankle
+In de enkel
+Ayak bileğinde
+Im Knöchel
+En el tobillo
+在脚踝
+В лодыжке
+
+Trachea
+Luchtpijp
+Soluk borusu
+Luftröhre
+Tráquea
+气管
+Трахея
+
+Oesophagus
+Slokdarm
+Yemek borusu
+Speiseröhre
+Esófago
+食道
+Пищевод
+
+Larynx
+Strottenhoofd
+Gırtlak
+Kehlkopf
+Laringe
+喉
+Гортань
+
+Bronchus
+Luchtpijptak
+Bronş
+Bronchie
+Bronquio
+支气管
+Бронх
+
+Lymphocytes
+Lymfocyten
+Lenfositler
+Lymphozyten
+Linfocitos
+淋巴细胞
+Лимфоциты
+
+Neurons
+Zenuwcellen
+Nöronlar
+Nervenzellen
+Neuronas
+神经元
+Нейроны
+
+Clavicle
+Sleutelbeen
+Köprücük kemiği
+Schlüsselbein
+Clavícula
+锁骨
+Ключица
+
+Scapula
+Schouderblad
+Kürek kemiği
+Schulterblatt
+Escápula
+肩胛骨
+Лопатка
+
+Sternum
+Borstbeen
+Göğüs kemiği
+Brustbein
+Esternón
+胸骨
+Грудина
+
+Patella
+Knieschijf (patella)
+Patella
+Patella
+Rótula (patela)
+髌骨（patella）
+Надколенник
+
+Inner ear
+Binnenoor
+İç kulak
+Innenohr
+Oído interno
+内耳
+Внутреннее ухо
+
+Eye
+Oog
+Göz
+Auge
+Ojo
+眼
+Глаз
+
+Nose
+Neus
+Burun
+Nase
+Nariz
+鼻
+Нос
+
+Senses light
+Neemt licht waar
+Işığı algılar
+Nimmt Licht wahr
+Capta la luz
+感受光线
+Воспринимает свет
+
+Focuses the lens
+Stelt de lens scherp
+Merceği odaklar
+Stellt die Linse scharf
+Enfoca el cristalino
+调节晶状体
+Фокусирует хрусталик
+
+Makes tears
+Maakt tranen
+Gözyaşı üretir
+Bildet Tränen
+Produce lágrimas
+分泌眼泪
+Вырабатывает слёзы
+
+Moves the eyeball
+Beweegt de oogbol
+Göz küresini hareket ettirir
+Bewegt den Augapfel
+Mueve el globo ocular
+转动眼球
+Двигает глазное яблоко
+
+Colon
+Dikke darm
+Kalın bağırsak
+Dickdarm
+Colon
+结肠
+Толстая кишка
+
+Aorta
+Aorta
+Aort
+Aorta
+Aorta
+主动脉
+Аорта
+
+Carotid artery
+Halsslagader
+Şah damarı
+Halsschlagader
+Arteria carótida
+颈动脉
+Сонная артерия
+
+Femoral artery
+Dijslagader
+Uyluk atardamarı
+Oberschenkelarterie
+Arteria femoral
+股动脉
+Бедренная артерия
+
+Pulmonary vein
+Longader
+Akciğer toplardamarı
+Lungenvene
+Vena pulmonar
+肺静脉
+Лёгочная вена
+
+Haemoglobin
+Hemoglobine
+Hemoglobin
+Hämoglobin
+Hemoglobina
+血红蛋白
+Гемоглобин
+
+Insulin
+Insuline
+İnsülin
+Insulin
+Insulina
+胰岛素
+Инсулин
+
+Keratin
+Keratine
+Keratin
+Keratin
+Queratina
+角蛋白
+Кератин
+
+Collagen
+Collageen
+Kolajen
+Kollagen
+Colágeno
+胶原蛋白
+Коллаген
+
+Cerebellum
+Kleine hersenen
+Beyincik
+Kleinhirn
+Cerebelo
+小脑
+Мозжечок
+
+Cerebrum
+Grote hersenen
+Büyük beyin
+Großhirn
+Cerebro (telencéfalo)
+大脑皮层部分
+Большой мозг
+
+Hypothalamus
+Hypothalamus
+Hipotalamus
+Hypothalamus
+Hipotálamo
+下丘脑
+Гипоталамус
+
+Frontal lobe
+Frontale kwab
+Ön lob
+Frontallappen
+Lóbulo frontal
+额叶
+Лобная доля
+
+Cartilage
+Kraakbeen
+Kıkırdak
+Knorpel
+Cartílago
+软骨
+Хрящ
+
+Elastin
+Elastine
+Elastin
+Elastin
+Elastina
+弹性蛋白
+Эластин
+
+Ilium
+Darmbeen
+Kalça kemiği (ilium)
+Darmbein
+Ilion
+髂骨
+Подвздошная кость
+
+Ischium
+Zitbeen
+Oturga kemiği
+Sitzbein
+Isquion
+坐骨
+Седалищная кость
+
+Pubis
+Schaambeen
+Çatı kemiği
+Schambein
+Pubis
+耻骨
+Лобковая кость
+
+Sacrum
+Heiligbeen
+Kuyruk sokumu kemiği (sakrum)
+Kreuzbein
+Sacro
+骶骨
+Крестец
+
+Pituitary
+Hypofyse
+Hipofiz
+Hypophyse
+Hipófisis
+垂体
+Гипофиз
+
+Thyroid
+Schildklier
+Tiroit
+Schilddrüse
+Tiroides
+甲状腺
+Щитовидная железа
+
+Adrenal
+Bijnier
+Böbrek üstü bezi
+Nebenniere
+Glándula suprarrenal
+肾上腺
+Надпочечник
+
+Pineal
+Pijnappelklier
+Epifiz
+Zirbeldrüse
+Glándula pineal
+松果体
+Шишковидная железа
+
+Middle ear
+Middenoor
+Orta kulak
+Mittelohr
+Oído medio
+中耳
+Среднее ухо
+
+Ankle
+Enkel
+Ayak bileği
+Knöchel
+Tobillo
+脚踝
+Лодыжка
+
+Wrist
+Pols
+El bileği
+Handgelenk
+Muñeca
+手腕
+Запястье
+
+Jaw
+Kaak
+Çene
+Kiefer
+Mandíbula
+颌
+Челюсть
+
+Vitamin B1
+Vitamine B1
+B1 vitamini
+Vitamin B1
+Vitamina B1
+维生素B1
+Витамин B1
+
+Vitamin E
+Vitamine E
+E vitamini
+Vitamin E
+Vitamina E
+维生素E
+Витамин E
+
+Alveoli
+Longblaasjes
+Alveoller
+Lungenbläschen
+Alvéolos
+肺泡
+Альвеолы
+
+Villi
+Darmvlokken
+Villuslar
+Darmzotten
+Vellosidades
+绒毛
+Ворсинки
+
+Nephrons
+Nefronen
+Nefronlar
+Nephrone
+Nefronas
+肾单位群
+Нефроны
+
+Bronchioles
+Bronchiolen
+Bronşiyoller
+Bronchiolen
+Bronquiolos
+细支气管
+Бронхиолы
+
+Nephron
+Nefron
+Nefron
+Nephron
+Nefrona
+肾单位
+Нефрон
+
+Neuron
+Zenuwcel
+Nöron
+Nervenzelle
+Neurona
+神经元
+Нейрон
+
+Alveolus
+Longblaasje
+Alveol
+Lungenbläschen
+Alvéolo
+肺泡
+Альвеола
+
+Hepatocyte
+Levercel
+Karaciğer hücresi
+Leberzelle
+Hepatocito
+肝细胞
+Гепатоцит
+
+Melatonin
+Melatonine
+Melatonin
+Melatonin
+Melatonina
+褪黑素
+Мелатонин
+
+Adrenaline
+Adrenaline
+Adrenalin
+Adrenalin
+Adrenalina
+肾上腺素
+Адреналин
+
+Oestrogen
+Oestrogeen
+Östrojen
+Östrogen
+Estrógeno
+雌激素
+Эстроген
+
+Gallbladder
+Galblaas
+Safra kesesi
+Gallenblase
+Vesícula biliar
+胆囊
+Желчный пузырь
+
+Berlin
+Berlijn
+Berlin
+Berlin
+Berlín
+柏林
+Берлин
+
+Vienna
+Wenen
+Viyana
+Wien
+Viena
+维也纳
+Вена
+
+Prague
+Praag
+Prag
+Prag
+Praga
+布拉格
+Прага
+
+Warsaw
+Warschau
+Varşova
+Warschau
+Varsovia
+华沙
+Варшава
+
+Marco Polo
+Marco Polo
+Marco Polo
+Marco Polo
+Marco Polo
+马可·波罗
+Марко Поло
+
+Amerigo Vespucci
+Amerigo Vespucci
+Amerigo Vespucci
+Amerigo Vespucci
+Américo Vespucio
+亚美利哥·韦斯普奇
+Америго Веспуччи
+
+John Cabot
+John Cabot
+John Cabot
+John Cabot
+Juan Caboto
+约翰·卡伯特
+Джон Кабот
+
+Martin Luther
+Maarten Luther
+Martin Luther
+Martin Luther
+Martín Lutero
+马丁·路德
+Мартин Лютер
+
+John Calvin
+Johannes Calvijn
+Jean Calvin
+Johannes Calvin
+Juan Calvino
+约翰·加尔文
+Жан Кальвин
+
+Henry VIII
+Hendrik VIII
+VIII. Henry
+Heinrich VIII.
+Enrique VIII
+亨利八世
+Генрих VIII
+
+Erasmus
+Erasmus
+Erasmus
+Erasmus
+Erasmo
+伊拉斯谟
+Эразм
+
+Bartolomeu Dias
+Bartolomeu Dias
+Bartolomeu Dias
+Bartolomeu Dias
+Bartolomé Díaz
+迪亚士
+Бартоломеу Диаш
+
+Henry the Navigator
+Hendrik de Zeevaarder
+Denizci Henrique
+Heinrich der Seefahrer
+Enrique el Navegante
+航海家亨利
+Генрих Мореплаватель
+
+Andrew Johnson
+Andrew Johnson
+Andrew Johnson
+Andrew Johnson
+Andrew Johnson
+安德鲁·约翰逊
+Эндрю Джонсон
+
+James Buchanan
+James Buchanan
+James Buchanan
+James Buchanan
+James Buchanan
+詹姆斯·布坎南
+Джеймс Бьюкенен
+
+The Vikings
+De Vikingen
+Vikingler
+Die Wikinger
+Los vikingos
+维京人
+Викинги
+
+The Huns
+De Hunnen
+Hunlar
+Die Hunnen
+Los hunos
+匈人
+Гунны
+
+The Moors
+De Moren
+Mağribiler
+Die Mauren
+Los moros
+摩尔人
+Мавры
+
+The Goths
+De Goten
+Gotlar
+Die Goten
+Los godos
+哥特人
+Готы
+
+Hannibal
+Hannibal
+Hannibal
+Hannibal
+Aníbal
+汉尼拔
+Ганнибал
+
+Hamilcar
+Hamilcar
+Hamilcar
+Hamilkar
+Amílcar
+哈米尔卡
+Гамилькар
+
+Hasdrubal
+Hasdrubal
+Hasdrubal
+Hasdrubal
+Asdrúbal
+哈斯德鲁巴
+Гасдрубал
+
+Scipio
+Scipio
+Scipio
+Scipio
+Escipión
+西庇阿
+Сципион
+
+Alexander the Great
+Alexander de Grote
+Büyük İskender
+Alexander der Große
+Alejandro Magno
+亚历山大大帝
+Александр Македонский
+
+Philip II
+Filips II
+II. Filip
+Philipp II.
+Filipo II
+腓力二世
+Филипп II
+
+Darius III
+Darius III
+III. Darius
+Dareios III.
+Darío III
+大流士三世
+Дарий III
+
+Pyrrhus
+Pyrrhus
+Pirus
+Pyrrhos
+Pirro
+皮洛士
+Пирр
+
+Industrial Revolution
+Industriële Revolutie
+Sanayi Devrimi
+Industrielle Revolution
+Revolución Industrial
+工业革命
+Промышленная революция
+
+Glorious Revolution
+Glorieuze Revolutie
+Muhteşem Devrim
+Glorious Revolution
+Revolución Gloriosa
+光荣革命
+Славная революция
+
+Green Revolution
+Groene Revolutie
+Yeşil Devrim
+Grüne Revolution
+Revolución Verde
+绿色革命
+Зелёная революция
+
+Digital Revolution
+Digitale revolutie
+Dijital Devrim
+Digitale Revolution
+Revolución Digital
+数字革命
+Цифровая революция
+
+Mustafa Kemal Atatürk
+Mustafa Kemal Atatürk
+Mustafa Kemal Atatürk
+Mustafa Kemal Atatürk
+Mustafa Kemal Atatürk
+穆斯塔法·凯末尔·阿塔图尔克
+Мустафа Кемаль Ататюрк
+
+İsmet İnönü
+İsmet İnönü
+İsmet İnönü
+İsmet İnönü
+İsmet İnönü
+伊斯麦特·伊诺努
+Исмет Инёню
+
+Enver Pasha
+Enver Pasja
+Enver Paşa
+Enver Pascha
+Enver Bajá
+恩维尔帕夏
+Энвер-паша
+
+Adnan Menderes
+Adnan Menderes
+Adnan Menderes
+Adnan Menderes
+Adnan Menderes
+阿德南·曼德列斯
+Аднан Мендерес
+
+Edith Cavell
+Edith Cavell
+Edith Cavell
+Edith Cavell
+Edith Cavell
+伊迪丝·卡维尔
+Эдит Кэвелл
+
+Emmeline Pankhurst
+Emmeline Pankhurst
+Emmeline Pankhurst
+Emmeline Pankhurst
+Emmeline Pankhurst
+艾米琳·潘克赫斯特
+Эммелин Панкхёрст
+
+Byzantine
+Byzantijnse
+Bizans
+Byzantinisch
+Bizantino
+拜占庭
+Византийская
+
+Ottoman
+Ottomaanse
+Osmanlı
+Osmanisch
+Otomano
+奥斯曼
+Османская
+
+Persian
+Perzische
+Pers
+Persisch
+Persa
+波斯
+Персидская
+
+Carolingian
+Karolingische
+Karolenj
+Karolingisch
+Carolingio
+加洛林
+Каролингская
+
+Mary II
+Maria II
+II. Mary
+Maria II.
+María II
+玛丽二世
+Мария II
+
+Elizabeth II
+Elizabeth II
+II. Elizabeth
+Elisabeth II.
+Isabel II
+伊丽莎白二世
+Елизавета II
+
+Manhattan Project
+Manhattanproject
+Manhattan Projesi
+Manhattan-Projekt
+Proyecto Manhattan
+曼哈顿计划
+Манхэттенский проект
+
+Apollo Program
+Apolloprogramma
+Apollo Programı
+Apollo-Programm
+Programa Apolo
+阿波罗计划
+Программа «Аполлон»
+
+Marshall Plan
+Marshallplan
+Marshall Planı
+Marshallplan
+Plan Marshall
+马歇尔计划
+План Маршалла
+
+Operation Overlord
+Operatie Overlord
+Overlord Harekâtı
+Operation Overlord
+Operación Overlord
+霸王行动
+Операция «Оверлорд»
+
+The Moche
+De Moche
+Moçeler
+Die Moche
+Los mochicas
+莫切人
+Мочика
+
+Clovis
+Clovis
+Clovis
+Chlodwig
+Clodoveo
+克洛维
+Хлодвиг
+
+Charles Martel
+Karel Martel
+Charles Martel
+Karl Martell
+Carlos Martel
+查理·马特
+Карл Мартелл
+
+Otto I
+Otto I
+I. Otto
+Otto I.
+Otón I
+奥托一世
+Оттон I
+
+Sparta
+Sparta
+Sparta
+Sparta
+Esparta
+斯巴达
+Спарта
+
+Corinth
+Korinthe
+Korint
+Korinth
+Corinto
+科林斯
+Коринф
+
+Delphi
+Delphi
+Delfi
+Delphi
+Delfos
+德尔斐
+Дельфы
+
+Kublai Khan
+Koeblai Khan
+Kubilay Han
+Kublai Khan
+Kublai Kan
+忽必烈
+Хубилай
+
+Genghis Khan
+Dzjengis Khan
+Cengiz Han
+Dschingis Khan
+Gengis Kan
+成吉思汗
+Чингисхан
+
+Ögedei Khan
+Ögedei Khan
+Ögeday Han
+Ögedei Khan
+Ogodei Kan
+窝阔台汗
+Угэдэй
+
+Tamerlane
+Timoer Lenk
+Timur
+Timur Lenk
+Tamerlán
+帖木儿
+Тамерлан
+
+Operation Barbarossa
+Operatie Barbarossa
+Barbarossa Harekâtı
+Unternehmen Barbarossa
+Operación Barbarroja
+巴巴罗萨行动
+Операция «Барбаросса»
+
+Operation Torch
+Operatie Torch
+Meşale Harekâtı
+Operation Torch
+Operación Antorcha
+火炬行动
+Операция «Факел»
+
+Operation Market Garden
+Operatie Market Garden
+Market Garden Harekâtı
+Operation Market Garden
+Operación Market Garden
+市场花园行动
+Операция «Маркет Гарден»
+
+Henry VII
+Hendrik VII
+VII. Henry
+Heinrich VII.
+Enrique VII
+亨利七世
+Генрих VII
+
+Edward VI
+Eduard VI
+VI. Edward
+Eduard VI.
+Eduardo VI
+爱德华六世
+Эдуард VI
+
+Charles II
+Karel II
+II. Charles
+Karl II.
+Carlos II
+查理二世
+Карл II
+
+490 BC
+490 v.Chr.
+MÖ 490
+490 v. Chr.
+490 a. C.
+公元前490年
+490 год до н. э.
+
+480 BC
+480 v.Chr.
+MÖ 480
+480 v. Chr.
+480 a. C.
+公元前480年
+480 год до н. э.
+
+404 BC
+404 v.Chr.
+MÖ 404
+404 v. Chr.
+404 a. C.
+公元前404年
+404 год до н. э.
+
+338 BC
+338 v.Chr.
+MÖ 338
+338 v. Chr.
+338 a. C.
+公元前338年
+338 год до н. э.
+
+Ming
+Ming
+Ming
+Ming
+Ming
+明朝
+Мин
+
+Qin
+Qin
+Qin
+Qin
+Qin
+秦朝
+Цинь
+
+Han
+Han
+Han
+Han
+Han
+汉朝
+Хань
+
+Tang
+Tang
+Tang
+Tang
+Tang
+唐朝
+Тан
+
+Mehmed II
+Mehmet II
+II. Mehmed
+Mehmed II.
+Mehmed II
+穆罕默德二世
+Мехмед II
+
+Osman I
+Osman I
+I. Osman
+Osman I.
+Osmán I
+奥斯曼一世
+Осман I
+
+Suleiman I
+Süleyman I
+I. Süleyman
+Süleyman I.
+Solimán I
+苏莱曼一世
+Сулейман I
+
+Selim I
+Selim I
+I. Selim
+Selim I.
+Selim I
+塞利姆一世
+Селим I
+
+The Netherlands
+Nederland
+Hollanda
+Die Niederlande
+Países Bajos
+荷兰
+Нидерланды
+
+Hammurabi
+Hammurabi
+Hammurabi
+Hammurapi
+Hammurabi
+汉谟拉比
+Хаммурапи
+
+Nebuchadnezzar II
+Nebukadnezar II
+II. Nebukadnezar
+Nebukadnezar II.
+Nabucodonosor II
+尼布甲尼撒二世
+Навуходоносор II
+
+Sargon
+Sargon
+Sargon
+Sargon
+Sargón
+萨尔贡
+Саргон
+
+Ashurbanipal
+Assurbanipal
+Asurbanipal
+Assurbanipal
+Asurbanipal
+亚述巴尼拔
+Ашшурбанипал
+
+Treaty of Tordesillas
+Verdrag van Tordesillas
+Tordesillas Antlaşması
+Vertrag von Tordesillas
+Tratado de Tordesillas
+《托尔德西里亚斯条约》
+Тордесильясский договор
+
+Treaty of Utrecht
+Vrede van Utrecht
+Utrecht Antlaşması
+Frieden von Utrecht
+Tratado de Utrecht
+《乌得勒支和约》
+Утрехтский мир
+
+Peace of Augsburg
+Godsdienstvrede van Augsburg
+Augsburg Barışı
+Augsburger Religionsfrieden
+Paz de Augsburgo
+《奥格斯堡和约》
+Аугсбургский мир
+
+Treaty of Paris
+Vrede van Parijs
+Paris Antlaşması
+Frieden von Paris
+Tratado de París
+《巴黎条约》
+Парижский мир
+
+Ieyasu
+Ieyasu
+Ieyasu
+Ieyasu
+Ieyasu
+德川家康
+Иэясу
+
+Hideyoshi
+Hideyoshi
+Hideyoshi
+Hideyoshi
+Hideyoshi
+丰臣秀吉
+Хидэёси
+
+Nobunaga
+Nobunaga
+Nobunaga
+Nobunaga
+Nobunaga
+织田信长
+Нобунага
+
+Yoritomo
+Yoritomo
+Yoritomo
+Yoritomo
+Yoritomo
+源赖朝
+Ёритомо
+
+Diocletian
+Diocletianus
+Diocletianus
+Diokletian
+Diocleciano
+戴克里先
+Диоклетиан
+
+Justinian
+Justinianus
+Justinianus
+Justinian
+Justiniano
+查士丁尼
+Юстиниан
+
+Hadrian
+Hadrianus
+Hadrianus
+Hadrian
+Adriano
+哈德良
+Адриан
+
+Boudica
+Boudica
+Boudica
+Boudicca
+Boudica
+布狄卡
+Боудикка
+
+Cartimandua
+Cartimandua
+Cartimandua
+Cartimandua
+Cartimandua
+卡蒂曼杜亚
+Картимандуя
+
+Zenobia
+Zenobia
+Zenobia
+Zenobia
+Zenobia
+芝诺比娅
+Зенобия
+
+Matilda
+Mathilde
+Matilda
+Matilda
+Matilde
+玛蒂尔达
+Матильда
+
+Tenochtitlan
+Tenochtitlan
+Tenochtitlan
+Tenochtitlan
+Tenochtitlan
+特诺奇蒂特兰
+Теночтитлан
+
+Tikal
+Tikal
+Tikal
+Tikal
+Tikal
+蒂卡尔
+Тикаль
+
+Teotihuacan
+Teotihuacan
+Teotihuacan
+Teotihuacan
+Teotihuacán
+特奥蒂瓦坎
+Теотиуакан
+
+Lepanto
+Lepanto
+İnebahtı
+Lepanto
+Lepanto
+勒班陀
+Лепанто
+
+Actium
+Actium
+Aktium
+Actium
+Accio
+亚克兴
+Акциум
+
+Salamis
+Salamis
+Salamis
+Salamis
+Salamina
+萨拉米斯
+Саламин
+
+Trafalgar
+Trafalgar
+Trafalgar
+Trafalgar
+Trafalgar
+特拉法尔加
+Трафальгар
+
+Peter the Great
+Peter de Grote
+Büyük Petro
+Peter der Große
+Pedro el Grande
+彼得大帝
+Пётр I
+
+Ivan the Terrible
+Ivan de Verschrikkelijke
+Korkunç İvan
+Iwan der Schreckliche
+Iván el Terrible
+伊凡雷帝
+Иван Грозный
+
