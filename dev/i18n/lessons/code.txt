@@ -37910,6 +37910,7 @@ Gibt jede Punktzahl mit Note aus
 Imprime cada puntuación con su letra
 输出每个分数和等级
 Выводит каждый балл с оценкой
+
 # TropCode learn screens
 
 {n}/{n1} lessons read
