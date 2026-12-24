@@ -34688,3 +34688,159 @@ Diógenes
 第欧根尼
 Диоген
 
+# TropGames: last screen strings
+
+Tap Start, then type here
+Tik op Start en typ dan hier
+Başlat'a dokun, sonra buraya yaz
+Tippe auf Start und schreib dann hier
+Toca Empezar y escribe aquí
+点“开始”，然后在此输入
+Нажмите «Старт» и печатайте здесь
+
+Type the text here
+Typ hier de tekst
+Metni buraya yaz
+Tippe den Text hier ein
+Escribe el texto aquí
+在这里输入文字
+Введите текст здесь
+
+Americas
+Amerika
+Amerika kıtaları
+Amerika
+América
+美洲
+Америка
+
+Oceania
+Oceanië
+Okyanusya
+Ozeanien
+Oceanía
+大洋洲
+Океания
+
+{n1} of 18
+{n1} van 18
+18 üzerinden {n1}
+{n1} von 18
+{n1} de 18
+{n1}/18
+{n1} из 18
+
+Four rounds: trivia, chess, the map and your reactions. Land all the hits you can before your three hearts are gone. You win if you're still standing at the end.
+Vier rondes: quiz, schaken, de kaart en je reactie. Raak zo vaak als je kunt voordat je drie harten op zijn. Sta je aan het eind nog overeind, dan win je.
+Dört tur: bilgi, satranç, harita ve refleks. Üç canın bitmeden olabildiğince çok vur. Sonunda hâlâ ayaktaysan kazanırsın.
+Vier Runden: Quiz, Schach, Karte und Reaktion. Triff so oft du kannst, bevor deine drei Herzen weg sind. Stehst du am Ende noch, gewinnst du.
+Cuatro rondas: preguntas, ajedrez, mapa y reflejos. Golpea todo lo que puedas antes de perder tus tres corazones. Si sigues en pie al final, ganas.
+四个回合：知识问答、国际象棋、地图和反应。在三颗心用完前尽量多打中。撑到最后就赢了。
+Четыре раунда: викторина, шахматы, карта и реакция. Нанесите как можно больше ударов, пока не кончились три сердца. Устоите до конца — победа.
+
+Trivia.
+Quiz.
+Bilgi.
+Quiz.
+Preguntas.
+知识问答。
+Викторина.
+
+Chess.
+Schaken.
+Satranç.
+Schach.
+Ajedrez.
+国际象棋。
+Шахматы.
+
+Map.
+Kaart.
+Harita.
+Karte.
+Mapa.
+地图。
+Карта.
+
+Reaction.
+Reactie.
+Refleks.
+Reaktion.
+Reflejos.
+反应。
+Реакция.
+
+Flat, dry savanna
+Vlakke, droge savanne
+Düz, kurak savan
+Flache, trockene Savanne
+Sabana llana y seca
+平坦干燥的稀树草原
+Плоская сухая саванна
+
+Place {n}: empty
+Plek {n}: leeg
+{n}. sıra: boş
+Platz {n}: leer
+Puesto {n}: vacío
+第 {n} 位：空
+Место {n}: пусто
+
+Enter
+Invoeren
+Giriş
+Eingabe
+Intro
+确认
+Ввод
+
+# TropGames: result lines
+
+It's
+Antwoord:
+Cevap:
+Antwort:
+Respuesta:
+答案是
+Ответ:
+
+{n} points.
+{n} punten.
+{n} puan.
+{n} Punkte.
+{n} puntos.
+{n} 分。
+Очки: {n}.
+
+{n} km²
+{n} km²
+{n} km²
+{n} km²
+{n} km²
+{n} 平方公里
+{n} км²
+
+{n} km/h
+{n} km/u
+{n} km/sa
+{n} km/h
+{n} km/h
+{n} 公里/小时
+{n} км/ч
+
+{n} hits
+{n} treffers
+{n} isabet
+{n} Treffer
+{n} aciertos
+命中 {n} 次
+Попаданий: {n}
+
+{n} of {n1} hearts left
+nog {n} van {n1} harten
+{n1} candan {n} kaldı
+noch {n} von {n1} Herzen
+quedan {n} de {n1} corazones
+剩 {n}/{n1} 颗心
+Осталось сердец: {n} из {n1}
+

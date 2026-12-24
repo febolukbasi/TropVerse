@@ -173,7 +173,7 @@ window.TD_GAMES = (() => {
     make: (day) => ({ w: deal(A5, 1, day, "five")[0] }),
     play(el, q, p, api) {
       p.g = p.g || []; let cur = "";
-      el.innerHTML = `<div class="five" id="rows"></div>${api.done ? "" : `<div class="keys" id="keys">${["qwertyuiop", "asdfghjkl", "zxcvbnm"].map((r, i) => `<div>${i === 2 ? '<button type="button" class="w" data-k="Enter">Enter</button>' : ""}${[...r].map((c) => `<button type="button" data-k="${c}">${c}</button>`).join("")}${i === 2 ? '<button type="button" class="w" data-k="Backspace" aria-label="Delete the last letter">⌫</button>' : ""}</div>`).join("")}</div>`}`;
+      el.innerHTML = `<div class="five" id="rows" translate="no"></div>${api.done ? "" : `<div class="keys" id="keys">${["qwertyuiop", "asdfghjkl", "zxcvbnm"].map((r, i) => `<div>${i === 2 ? '<button type="button" class="w" data-k="Enter">Enter</button>' : ""}${[...r].map((c) => `<button type="button" data-k="${c}">${c}</button>`).join("")}${i === 2 ? '<button type="button" class="w" data-k="Backspace" aria-label="Delete the last letter">⌫</button>' : ""}</div>`).join("")}</div>`}`;
       const NAME = { g: "right place", y: "somewhere else", x: "not in the word" };
       const draw = () => {
         const rows = p.g.map((g) => { const c = colours(g, q.w); return `<div>${[...g].map((l, i) => `<i class="${c[i]}" aria-label="${l}, ${NAME[c[i]]}">${l}</i>`).join("")}</div>`; });
@@ -195,7 +195,7 @@ window.TD_GAMES = (() => {
       el.querySelector("#keys").addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (b) { b.blur(); key(b.dataset.k); } });
       api.onKey((e) => { const k = e.key.length === 1 ? e.key.toLowerCase() : e.key; if (k === "Enter" || k === "Backspace" || /^[a-z]$/.test(k)) { e.preventDefault(); key(k); } });
     },
-    answer: (q) => `The word was <b>${q.w}</b>.`
+    answer: (q) => `The word was <b translate="no">${q.w}</b>.`
   });
 
   G.push({
@@ -207,7 +207,7 @@ window.TD_GAMES = (() => {
       p.s = p.s || []; p.h = p.h || []; p.m = p.m || 0; let sel = [], order = q.w.map((_, i) => i);
       const draw = () => {
         const solved = api.done ? p.s.concat([0, 1, 2, 3].filter((i) => !p.s.includes(i))) : p.s;
-        el.innerHTML = `<div class="four">${solved.map((i) => `<div class="set c${i}"><b>${esc(q.g[i].n)}</b>${q.g[i].w.map(esc).join(", ")}</div>`).join("")}${api.done ? "" : order.filter((i) => !p.s.includes(q.w[i][1])).map((i) => `<button type="button" data-i="${i}" aria-pressed="${sel.includes(i)}">${esc(q.w[i][0])}</button>`).join("")}</div>
+        el.innerHTML = `<div class="four" translate="no">${solved.map((i) => `<div class="set c${i}"><b>${esc(q.g[i].n)}</b>${q.g[i].w.map(esc).join(", ")}</div>`).join("")}${api.done ? "" : order.filter((i) => !p.s.includes(q.w[i][1])).map((i) => `<button type="button" data-i="${i}" aria-pressed="${sel.includes(i)}">${esc(q.w[i][0])}</button>`).join("")}</div>
           ${api.done ? "" : `<div class="tv-row" style="margin-top:14px;align-items:center"><button class="tv-btn tv-btn--primary" type="button" id="go" ${sel.length === 4 ? "" : "disabled"}>Submit</button><button class="tv-btn" type="button" id="mix">Shuffle</button><span class="lives" role="img" aria-label="${plural(4 - p.m, "mistake")} left">${[0, 1, 2, 3].map((i) => `<i class="${i < 4 - p.m ? "" : "off"}"></i>`).join("")}</span></div>`}`;
       };
       draw(); if (api.done) return;
@@ -243,8 +243,8 @@ window.TD_GAMES = (() => {
     play(el, q, p, api) {
       p.w = p.w || [q.a]; p.h = p.h || 0; const par = q.r.length - 1, cur = p.w[p.w.length - 1];
       const row = (w, before, cls) => `<div class="${cls || ""}">${[...w].map((c, i) => `<i class="${before && before[i] !== c ? "ch" : ""}">${c}</i>`).join("")}</div>`;
-      el.innerHTML = `<div class="g-count"><span>${plural(p.w.length - 1, "step")}</span><span>best route: ${par}</span></div><div class="lad">${p.w.map((w, i) => row(w, p.w[i - 1], api.done && w === q.b ? "won" : "")).join("")}${cur === q.b ? "" : row(q.b, null, "goal")}</div>
-        ${api.done ? `<p class="tv-small" style="text-align:center">A shortest route: ${q.r.join(" → ")}</p>` : `<form class="g-form"><input class="tv-input" id="w" maxlength="4" aria-label="Next word" placeholder="Next word" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="go"><button class="tv-btn tv-btn--primary">Add</button></form><div class="tv-row" style="margin-top:10px"><button class="tv-btn" type="button" id="undo" ${p.w.length < 2 ? "disabled" : ""}>Step back</button><button class="tv-btn" type="button" id="hint">Hint (−15)</button><button class="tv-btn tv-btn--ghost" type="button" id="stop">Give up</button></div>`}`;
+      el.innerHTML = `<div class="g-count"><span>${plural(p.w.length - 1, "step")}</span><span>best route: ${par}</span></div><div class="lad" translate="no">${p.w.map((w, i) => row(w, p.w[i - 1], api.done && w === q.b ? "won" : "")).join("")}${cur === q.b ? "" : row(q.b, null, "goal")}</div>
+        ${api.done ? `<p class="tv-small" style="text-align:center">A shortest route: <span translate="no">${q.r.join(" → ")}</span></p>` : `<form class="g-form"><input class="tv-input" id="w" maxlength="4" aria-label="Next word" placeholder="Next word" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="go"><button class="tv-btn tv-btn--primary">Add</button></form><div class="tv-row" style="margin-top:10px"><button class="tv-btn" type="button" id="undo" ${p.w.length < 2 ? "disabled" : ""}>Step back</button><button class="tv-btn" type="button" id="hint">Hint (−15)</button><button class="tv-btn tv-btn--ghost" type="button" id="stop">Give up</button></div>`}`;
       if (api.done) return;
       const inp = el.querySelector("#w"), again = (focus) => { api.save(); G[7].play(el, q, p, api); if (focus) el.querySelector("#w").focus({ preventScroll: true }); };
       const add = (w, focus) => { p.w.push(w); if (w !== q.b) return again(focus); const over = Math.max(0, p.w.length - 1 - par); api.save(); api.finish(Math.max(20, 100 - 10 * over - 15 * p.h), "🪜".repeat(Math.min(12, p.w.length - 1)) + (p.h ? "💡".repeat(Math.min(5, p.h)) : "")); };
