@@ -28736,3 +28736,1579 @@ Ushuaia, Argentina
 阿根廷乌斯怀亚
 Ушуая, Аргентина
 
+# TropGames: size questions
+
+How tall is the Eiffel Tower?
+Hoe hoog is de Eiffeltoren?
+Eyfel Kulesi ne kadar yüksek?
+Wie hoch ist der Eiffelturm?
+¿Cuánto mide la Torre Eiffel?
+埃菲尔铁塔有多高？
+Какова высота Эйфелевой башни?
+
+How tall is the Burj Khalifa?
+Hoe hoog is de Burj Khalifa?
+Burj Halife ne kadar yüksek?
+Wie hoch ist der Burj Khalifa?
+¿Cuánto mide el Burj Khalifa?
+哈利法塔有多高？
+Какова высота Бурдж-Халифы?
+
+How high is Mount Everest?
+Hoe hoog is de Mount Everest?
+Everest ne kadar yüksek?
+Wie hoch ist der Mount Everest?
+¿Qué altura tiene el Everest?
+珠穆朗玛峰有多高？
+Какова высота Эвереста?
+
+How high is Mount Fuji?
+Hoe hoog is de Fuji?
+Fuji Dağı ne kadar yüksek?
+Wie hoch ist der Fuji?
+¿Qué altura tiene el monte Fuji?
+富士山有多高？
+Какова высота Фудзи?
+
+How high is Kilimanjaro?
+Hoe hoog is de Kilimanjaro?
+Kilimanjaro ne kadar yüksek?
+Wie hoch ist der Kilimandscharo?
+¿Qué altura tiene el Kilimanjaro?
+乞力马扎罗山有多高？
+Какова высота Килиманджаро?
+
+How deep is the Mariana Trench?
+Hoe diep is de Marianentrog?
+Mariana Çukuru ne kadar derin?
+Wie tief ist der Marianengraben?
+¿Qué profundidad tiene la fosa de las Marianas?
+马里亚纳海沟有多深？
+Какова глубина Марианского жёлоба?
+
+How deep does the wreck of the Titanic lie?
+Hoe diep ligt het wrak van de Titanic?
+Titanik enkazı ne kadar derinde?
+Wie tief liegt das Wrack der Titanic?
+¿A qué profundidad está el pecio del Titanic?
+泰坦尼克号残骸在多深处？
+На какой глубине лежит «Титаник»?
+
+How long was the Titanic?
+Hoe lang was de Titanic?
+Titanik ne kadar uzundu?
+Wie lang war die Titanic?
+¿Cuánto medía de largo el Titanic?
+泰坦尼克号有多长？
+Какой длины был «Титаник»?
+
+How long is the Great Wall of China, all parts together?
+Hoe lang is de Chinese Muur, alle delen samen?
+Çin Seddi tüm parçalarıyla ne kadar uzun?
+Wie lang ist die Chinesische Mauer, alle Teile zusammen?
+¿Cuánto mide la Gran Muralla, sumando todos los tramos?
+长城各段加起来有多长？
+Какова длина Великой Китайской стены со всеми участками?
+
+How long is the Amazon river?
+Hoe lang is de Amazone?
+Amazon nehri ne kadar uzun?
+Wie lang ist der Amazonas?
+¿Cuánto mide el río Amazonas?
+亚马孙河有多长？
+Какова длина Амазонки?
+
+How long is the Danube?
+Hoe lang is de Donau?
+Tuna ne kadar uzun?
+Wie lang ist die Donau?
+¿Cuánto mide el Danubio?
+多瑙河有多长？
+Какова длина Дуная?
+
+How long is the Thames?
+Hoe lang is de Theems?
+Thames ne kadar uzun?
+Wie lang ist die Themse?
+¿Cuánto mide el Támesis?
+泰晤士河有多长？
+Какова длина Темзы?
+
+How far away is the Moon, on average?
+Hoe ver is de maan, gemiddeld?
+Ay ortalama ne kadar uzakta?
+Wie weit ist der Mond im Schnitt entfernt?
+¿A qué distancia media está la Luna?
+月球平均距离有多远？
+Каково среднее расстояние до Луны?
+
+How wide is the Moon?
+Hoe breed is de maan?
+Ay'ın çapı ne kadar?
+Wie breit ist der Mond?
+¿Qué diámetro tiene la Luna?
+月球直径是多少？
+Каков диаметр Луны?
+
+How wide is the Earth at the equator?
+Hoe breed is de aarde bij de evenaar?
+Dünya'nın ekvatordaki çapı ne kadar?
+Wie breit ist die Erde am Äquator?
+¿Qué diámetro tiene la Tierra en el ecuador?
+地球赤道直径是多少？
+Каков диаметр Земли по экватору?
+
+How wide is Jupiter?
+Hoe breed is Jupiter?
+Jüpiter'in çapı ne kadar?
+Wie breit ist der Jupiter?
+¿Qué diámetro tiene Júpiter?
+木星直径是多少？
+Каков диаметр Юпитера?
+
+How long does sunlight take to reach Earth?
+Hoe lang doet zonlicht erover om de aarde te bereiken?
+Güneş ışığı Dünya'ya ne kadar sürede ulaşır?
+Wie lange braucht Sonnenlicht bis zur Erde?
+¿Cuánto tarda la luz del Sol en llegar a la Tierra?
+阳光到达地球要多久？
+За сколько свет Солнца долетает до Земли?
+
+How high above the Earth does the International Space Station fly?
+Hoe hoog boven de aarde vliegt het internationale ruimtestation?
+Uluslararası Uzay İstasyonu Dünya'nın ne kadar üstünde uçar?
+Wie hoch über der Erde fliegt die ISS?
+¿A qué altura vuela la Estación Espacial Internacional?
+国际空间站飞行高度是多少？
+На какой высоте летает МКС?
+
+How fast does the International Space Station go?
+Hoe snel gaat het internationale ruimtestation?
+Uluslararası Uzay İstasyonu ne kadar hızlı?
+Wie schnell ist die ISS?
+¿A qué velocidad va la Estación Espacial Internacional?
+国际空间站速度有多快？
+С какой скоростью летит МКС?
+
+How fast does the Earth travel around the Sun?
+Hoe snel reist de aarde rond de zon?
+Dünya Güneş çevresinde ne hızla döner?
+Wie schnell umkreist die Erde die Sonne?
+¿A qué velocidad gira la Tierra alrededor del Sol?
+地球绕太阳的速度是多少？
+С какой скоростью Земля летит вокруг Солнца?
+
+How fast does sound travel in air?
+Hoe snel gaat geluid door de lucht?
+Ses havada ne hızla yayılır?
+Wie schnell ist der Schall in der Luft?
+¿A qué velocidad viaja el sonido en el aire?
+声音在空气中传播多快？
+Какова скорость звука в воздухе?
+
+How fast did Concorde cruise?
+Hoe snel vloog de Concorde op kruishoogte?
+Concorde seyir hızı neydi?
+Wie schnell flog die Concorde im Reiseflug?
+¿A qué velocidad de crucero volaba el Concorde?
+协和飞机巡航速度是多少？
+С какой крейсерской скоростью летал «Конкорд»?
+
+What speed did a French TGV reach in 2007, the record for a train on wheels?
+Welke snelheid haalde een Franse TGV in 2007, het record voor een trein op wielen?
+Bir Fransız TGV'si 2007'de tekerlekli tren rekoru olarak kaç hıza ulaştı?
+Welche Geschwindigkeit erreichte ein TGV 2007 – Rekord für Züge auf Rädern?
+¿Qué velocidad alcanzó un TGV en 2007, récord de un tren sobre ruedas?
+2007 年法国 TGV 创下的轮轨列车速度纪录是多少？
+Какой скорости достиг TGV в 2007 году — рекорд для колёсных поездов?
+
+How fast can a cheetah run?
+Hoe snel kan een jachtluipaard rennen?
+Çita ne kadar hızlı koşar?
+Wie schnell kann ein Gepard laufen?
+¿A qué velocidad corre un guepardo?
+猎豹能跑多快？
+С какой скоростью бегает гепард?
+
+What was Usain Bolt's top speed?
+Wat was de topsnelheid van Usain Bolt?
+Usain Bolt'un en yüksek hızı neydi?
+Was war Usain Bolts Höchstgeschwindigkeit?
+¿Cuál fue la velocidad máxima de Usain Bolt?
+博尔特的最高速度是多少？
+Какой была максимальная скорость Усэйна Болта?
+
+How wide is a football goal?
+Hoe breed is een voetbaldoel?
+Futbol kalesi ne kadar geniş?
+Wie breit ist ein Fußballtor?
+¿Cuánto mide de ancho una portería de fútbol?
+足球球门有多宽？
+Какова ширина футбольных ворот?
+
+How high is a basketball hoop?
+Hoe hoog hangt een basketbalring?
+Basketbol potası ne kadar yüksek?
+Wie hoch hängt ein Basketballkorb?
+¿A qué altura está una canasta?
+篮筐有多高？
+На какой высоте баскетбольное кольцо?
+
+What is the men's long jump world record?
+Wat is het wereldrecord verspringen bij de mannen?
+Erkekler uzun atlama dünya rekoru kaç?
+Wie lautet der Weitsprung-Weltrekord der Männer?
+¿Cuál es el récord mundial masculino de salto de longitud?
+男子跳远世界纪录是多少？
+Каков мировой рекорд в прыжках в длину у мужчин?
+
+What is the men's high jump world record?
+Wat is het wereldrecord hoogspringen bij de mannen?
+Erkekler yüksek atlama dünya rekoru kaç?
+Wie lautet der Hochsprung-Weltrekord der Männer?
+¿Cuál es el récord mundial masculino de salto de altura?
+男子跳高世界纪录是多少？
+Каков мировой рекорд в прыжках в высоту у мужчин?
+
+How many bones does an adult have?
+Hoeveel botten heeft een volwassene?
+Bir yetişkinde kaç kemik vardır?
+Wie viele Knochen hat ein Erwachsener?
+¿Cuántos huesos tiene un adulto?
+成年人有多少块骨头？
+Сколько костей у взрослого человека?
+
+How many keys does a full piano have?
+Hoeveel toetsen heeft een volledige piano?
+Tam bir piyanoda kaç tuş vardır?
+Wie viele Tasten hat ein volles Klavier?
+¿Cuántas teclas tiene un piano completo?
+标准钢琴有多少个琴键？
+Сколько клавиш у полноразмерного пианино?
+
+How many days does Mars take to go around the Sun?
+Hoeveel dagen doet Mars over een rondje om de zon?
+Mars Güneş çevresini kaç günde döner?
+Wie viele Tage braucht der Mars um die Sonne?
+¿Cuántos días tarda Marte en dar la vuelta al Sol?
+火星绕太阳一圈要多少天？
+За сколько дней Марс обходит Солнце?
+
+How many days does Mercury take to go around the Sun?
+Hoeveel dagen doet Mercurius over een rondje om de zon?
+Merkür Güneş çevresini kaç günde döner?
+Wie viele Tage braucht der Merkur um die Sonne?
+¿Cuántos días tarda Mercurio en dar la vuelta al Sol?
+水星绕太阳一圈要多少天？
+За сколько дней Меркурий обходит Солнце?
+
+How many years does Neptune take to go around the Sun?
+Hoeveel jaar doet Neptunus over een rondje om de zon?
+Neptün Güneş çevresini kaç yılda döner?
+Wie viele Jahre braucht der Neptun um die Sonne?
+¿Cuántos años tarda Neptuno en dar la vuelta al Sol?
+海王星绕太阳一圈要多少年？
+За сколько лет Нептун обходит Солнце?
+
+How many countries are in Africa (UN members)?
+Hoeveel landen zijn er in Afrika (VN-leden)?
+Afrika'da kaç ülke var (BM üyesi)?
+Wie viele Länder gibt es in Afrika (UN-Mitglieder)?
+¿Cuántos países hay en África (miembros de la ONU)?
+非洲有多少个国家（联合国成员）？
+Сколько стран в Африке (членов ООН)?
+
+How many languages are spoken in the world, roughly?
+Hoeveel talen worden er ongeveer in de wereld gesproken?
+Dünyada yaklaşık kaç dil konuşulur?
+Wie viele Sprachen werden etwa auf der Welt gesprochen?
+¿Cuántos idiomas se hablan en el mundo, más o menos?
+世界上大约有多少种语言？
+Сколько примерно языков в мире?
+
+How many steps go to the top of the Eiffel Tower?
+Hoeveel treden leiden naar de top van de Eiffeltoren?
+Eyfel Kulesi'nin tepesine kaç basamak çıkar?
+Wie viele Stufen führen auf die Spitze des Eiffelturms?
+¿Cuántos escalones hay hasta la cima de la Torre Eiffel?
+到埃菲尔铁塔顶有多少级台阶？
+Сколько ступеней до вершины Эйфелевой башни?
+
+How many floors does the Empire State Building have?
+Hoeveel verdiepingen heeft het Empire State Building?
+Empire State Binası kaç katlı?
+Wie viele Stockwerke hat das Empire State Building?
+¿Cuántas plantas tiene el Empire State?
+帝国大厦有多少层？
+Сколько этажей в Эмпайр-стейт-билдинг?
+
+How tall is the Statue of Liberty, with its pedestal?
+Hoe hoog is het Vrijheidsbeeld, met sokkel?
+Özgürlük Anıtı kaidesiyle ne kadar yüksek?
+Wie hoch ist die Freiheitsstatue mit Sockel?
+¿Cuánto mide la Estatua de la Libertad, con pedestal?
+自由女神像连底座有多高？
+Какова высота статуи Свободы с постаментом?
+
+How tall is Christ the Redeemer, without its pedestal?
+Hoe hoog is Christus de Verlosser, zonder sokkel?
+Kurtarıcı İsa kaidesiz ne kadar yüksek?
+Wie hoch ist die Christusstatue ohne Sockel?
+¿Cuánto mide el Cristo Redentor, sin pedestal?
+救世基督像不含底座有多高？
+Какова высота Христа-Искупителя без постамента?
+
+How tall was the Great Pyramid when it was new?
+Hoe hoog was de Grote Piramide toen ze nieuw was?
+Büyük Piramit yeniyken ne kadar yüksekti?
+Wie hoch war die Große Pyramide, als sie neu war?
+¿Cuánto medía la Gran Pirámide cuando era nueva?
+大金字塔刚建成时有多高？
+Какой высоты была новая Великая пирамида?
+
+How tall is the Leaning Tower of Pisa?
+Hoe hoog is de toren van Pisa?
+Pisa Kulesi ne kadar yüksek?
+Wie hoch ist der Schiefe Turm von Pisa?
+¿Cuánto mide la torre de Pisa?
+比萨斜塔有多高？
+Какова высота Пизанской башни?
+
+How tall is Cologne Cathedral?
+Hoe hoog is de Dom van Keulen?
+Köln Katedrali ne kadar yüksek?
+Wie hoch ist der Kölner Dom?
+¿Cuánto mide la catedral de Colonia?
+科隆大教堂有多高？
+Какова высота Кёльнского собора?
+
+How tall is the tower of Big Ben?
+Hoe hoog is de toren van de Big Ben?
+Big Ben'in kulesi ne kadar yüksek?
+Wie hoch ist der Turm des Big Ben?
+¿Cuánto mide la torre del Big Ben?
+大本钟的钟楼有多高？
+Какова высота башни Биг-Бена?
+
+How heavy is the bell called Big Ben?
+Hoe zwaar is de klok die Big Ben heet?
+Big Ben adlı çan ne kadar ağır?
+Wie schwer ist die Glocke namens Big Ben?
+¿Cuánto pesa la campana llamada Big Ben?
+名为大本钟的那口钟有多重？
+Сколько весит колокол Биг-Бен?
+
+How tall is Michelangelo's David?
+Hoe hoog is de David van Michelangelo?
+Michelangelo'nun Davut heykeli ne kadar yüksek?
+Wie groß ist Michelangelos David?
+¿Cuánto mide el David de Miguel Ángel?
+米开朗基罗的大卫像有多高？
+Какова высота «Давида» Микеланджело?
+
+How tall is the Mona Lisa painting?
+Hoe hoog is het schilderij de Mona Lisa?
+Mona Lisa tablosu ne kadar yüksek?
+Wie hoch ist das Gemälde der Mona Lisa?
+¿Cuánto mide de alto el cuadro de la Mona Lisa?
+《蒙娜丽莎》画作有多高？
+Какова высота картины «Мона Лиза»?
+
+How long is the main span of the Golden Gate Bridge?
+Hoe lang is de hoofdoverspanning van de Golden Gate Bridge?
+Golden Gate'in ana açıklığı ne kadar uzun?
+Wie lang ist die Hauptspannweite der Golden Gate Bridge?
+¿Cuánto mide el vano principal del Golden Gate?
+金门大桥主跨有多长？
+Какова длина главного пролёта Золотых Ворот?
+
+How long is the Channel Tunnel?
+Hoe lang is de Kanaaltunnel?
+Manş Tüneli ne kadar uzun?
+Wie lang ist der Eurotunnel?
+¿Cuánto mide el túnel del Canal de la Mancha?
+英吉利海峡隧道有多长？
+Какова длина тоннеля под Ла-Маншем?
+
+How long is the Panama Canal?
+Hoe lang is het Panamakanaal?
+Panama Kanalı ne kadar uzun?
+Wie lang ist der Panamakanal?
+¿Cuánto mide el canal de Panamá?
+巴拿马运河有多长？
+Какова длина Панамского канала?
+
+How long is the Suez Canal?
+Hoe lang is het Suezkanaal?
+Süveyş Kanalı ne kadar uzun?
+Wie lang ist der Suezkanal?
+¿Cuánto mide el canal de Suez?
+苏伊士运河有多长？
+Какова длина Суэцкого канала?
+
+How long is the Trans-Siberian Railway?
+Hoe lang is de Trans-Siberische spoorlijn?
+Trans-Sibirya Demiryolu ne kadar uzun?
+Wie lang ist die Transsibirische Eisenbahn?
+¿Cuánto mide el Transiberiano?
+西伯利亚大铁路有多长？
+Какова длина Транссиба?
+
+How long was Route 66?
+Hoe lang was Route 66?
+Route 66 ne kadar uzundu?
+Wie lang war die Route 66?
+¿Cuánto medía la Ruta 66?
+66 号公路有多长？
+Какой длины было шоссе 66?
+
+How long was the Berlin Wall?
+Hoe lang was de Berlijnse Muur?
+Berlin Duvarı ne kadar uzundu?
+Wie lang war die Berliner Mauer?
+¿Cuánto medía el Muro de Berlín?
+柏林墙有多长？
+Какой длины была Берлинская стена?
+
+How many years did the Berlin Wall stand?
+Hoeveel jaar stond de Berlijnse Muur?
+Berlin Duvarı kaç yıl ayakta kaldı?
+Wie viele Jahre stand die Berliner Mauer?
+¿Cuántos años estuvo en pie el Muro de Berlín?
+柏林墙存在了多少年？
+Сколько лет простояла Берлинская стена?
+
+How many years did the Hundred Years' War last?
+Hoeveel jaar duurde de Honderdjarige Oorlog?
+Yüz Yıl Savaşları kaç yıl sürdü?
+Wie viele Jahre dauerte der Hundertjährige Krieg?
+¿Cuántos años duró la guerra de los Cien Años?
+百年战争打了多少年？
+Сколько лет длилась Столетняя война?
+
+How many years was Elizabeth II queen?
+Hoeveel jaar was Elizabeth II koningin?
+II. Elizabeth kaç yıl kraliçeydi?
+Wie viele Jahre war Elisabeth II. Königin?
+¿Cuántos años reinó Isabel II?
+伊丽莎白二世在位多少年？
+Сколько лет правила Елизавета II?
+
+How long is the Great Barrier Reef?
+Hoe lang is het Groot Barrièrerif?
+Büyük Set Resifi ne kadar uzun?
+Wie lang ist das Great Barrier Reef?
+¿Cuánto mide la Gran Barrera de Coral?
+大堡礁有多长？
+Какова длина Большого Барьерного рифа?
+
+How big is Monaco?
+Hoe groot is Monaco?
+Monako ne kadar büyük?
+Wie groß ist Monaco?
+¿Qué superficie tiene Mónaco?
+摩纳哥面积多大？
+Какова площадь Монако?
+
+How big is the Netherlands?
+Hoe groot is Nederland?
+Hollanda ne kadar büyük?
+Wie groß sind die Niederlande?
+¿Qué superficie tienen los Países Bajos?
+荷兰面积多大？
+Какова площадь Нидерландов?
+
+How big is Iceland?
+Hoe groot is IJsland?
+İzlanda ne kadar büyük?
+Wie groß ist Island?
+¿Qué superficie tiene Islandia?
+冰岛面积多大？
+Какова площадь Исландии?
+
+How big is the Sahara?
+Hoe groot is de Sahara?
+Sahra ne kadar büyük?
+Wie groß ist die Sahara?
+¿Qué superficie tiene el Sáhara?
+撒哈拉沙漠面积多大？
+Какова площадь Сахары?
+
+How big is Russia?
+Hoe groot is Rusland?
+Rusya ne kadar büyük?
+Wie groß ist Russland?
+¿Qué superficie tiene Rusia?
+俄罗斯面积多大？
+Какова площадь России?
+
+How deep is Lake Baikal?
+Hoe diep is het Baikalmeer?
+Baykal Gölü ne kadar derin?
+Wie tief ist der Baikalsee?
+¿Qué profundidad tiene el lago Baikal?
+贝加尔湖有多深？
+Какова глубина Байкала?
+
+How high is Angel Falls?
+Hoe hoog is de Angelwaterval?
+Angel Şelalesi ne kadar yüksek?
+Wie hoch ist der Salto Ángel?
+¿Qué altura tiene el Salto Ángel?
+安赫尔瀑布有多高？
+Какова высота водопада Анхель?
+
+How high up is Machu Picchu?
+Hoe hoog ligt Machu Picchu?
+Machu Picchu ne kadar yüksekte?
+Wie hoch liegt Machu Picchu?
+¿A qué altitud está Machu Picchu?
+马丘比丘海拔多高？
+На какой высоте Мачу-Пикчу?
+
+How high up is Everest Base Camp in Nepal?
+Hoe hoog ligt het basiskamp van de Everest in Nepal?
+Nepal'deki Everest Ana Kampı ne kadar yüksekte?
+Wie hoch liegt das Everest-Basislager in Nepal?
+¿A qué altitud está el campamento base del Everest en Nepal?
+尼泊尔一侧珠峰大本营海拔多高？
+На какой высоте базовый лагерь Эвереста в Непале?
+
+How deep is the deepest hole ever drilled (Kola, Russia)?
+Hoe diep is het diepste gat ooit geboord (Kola, Rusland)?
+Delinmiş en derin kuyu (Kola, Rusya) ne kadar derin?
+Wie tief ist das tiefste je gebohrte Loch (Kola, Russland)?
+¿Qué profundidad tiene el pozo más hondo jamás perforado (Kola, Rusia)?
+史上最深钻孔（俄罗斯科拉）有多深？
+Какова глубина самой глубокой скважины (Кольская, Россия)?
+
+How old is the Earth?
+Hoe oud is de aarde?
+Dünya kaç yaşında?
+Wie alt ist die Erde?
+¿Qué edad tiene la Tierra?
+地球多少岁？
+Каков возраст Земли?
+
+How old is the universe?
+Hoe oud is het heelal?
+Evren kaç yaşında?
+Wie alt ist das Universum?
+¿Qué edad tiene el universo?
+宇宙多少岁？
+Каков возраст Вселенной?
+
+How long ago did the big dinosaurs die out?
+Hoe lang geleden stierven de grote dinosauriërs uit?
+Büyük dinozorlar ne kadar önce yok oldu?
+Vor wie langer Zeit starben die großen Dinosaurier aus?
+¿Hace cuánto se extinguieron los grandes dinosaurios?
+大型恐龙多久以前灭绝？
+Как давно вымерли крупные динозавры?
+
+How hot is the surface of the Sun?
+Hoe heet is het oppervlak van de zon?
+Güneş'in yüzeyi ne kadar sıcak?
+Wie heiß ist die Oberfläche der Sonne?
+¿Qué temperatura tiene la superficie del Sol?
+太阳表面温度多高？
+Какова температура поверхности Солнца?
+
+How hot is the surface of Venus?
+Hoe heet is het oppervlak van Venus?
+Venüs'ün yüzeyi ne kadar sıcak?
+Wie heiß ist die Oberfläche der Venus?
+¿Qué temperatura tiene la superficie de Venus?
+金星表面温度多高？
+Какова температура поверхности Венеры?
+
+At what temperature does iron melt?
+Bij welke temperatuur smelt ijzer?
+Demir kaç derecede erir?
+Bei welcher Temperatur schmilzt Eisen?
+¿A qué temperatura se funde el hierro?
+铁在多少度熔化？
+При какой температуре плавится железо?
+
+At what temperature does gold melt?
+Bij welke temperatuur smelt goud?
+Altın kaç derecede erir?
+Bei welcher Temperatur schmilzt Gold?
+¿A qué temperatura se funde el oro?
+金在多少度熔化？
+При какой температуре плавится золото?
+
+How long is an elephant pregnant?
+Hoe lang is een olifant drachtig?
+Filin gebeliği ne kadar sürer?
+Wie lange ist ein Elefant trächtig?
+¿Cuánto dura la gestación de un elefante?
+大象怀孕多久？
+Сколько длится беременность у слона?
+
+How long is a dog pregnant?
+Hoe lang is een hond drachtig?
+Köpeğin gebeliği ne kadar sürer?
+Wie lange ist ein Hund trächtig?
+¿Cuánto dura la gestación de un perro?
+狗怀孕多久？
+Сколько длится беременность у собаки?
+
+How often does a heart beat in a day?
+Hoe vaak klopt een hart op een dag?
+Kalp günde kaç kez atar?
+Wie oft schlägt ein Herz am Tag?
+¿Cuántas veces late un corazón al día?
+心脏一天跳多少次？
+Сколько раз в день бьётся сердце?
+
+How much blood does an adult have?
+Hoeveel bloed heeft een volwassene?
+Bir yetişkinde ne kadar kan vardır?
+Wie viel Blut hat ein Erwachsener?
+¿Cuánta sangre tiene un adulto?
+成年人有多少血液？
+Сколько крови у взрослого?
+
+How many hairs are on a human head?
+Hoeveel haren zitten er op een mensenhoofd?
+İnsan başında kaç saç teli vardır?
+Wie viele Haare hat ein menschlicher Kopf?
+¿Cuántos pelos hay en una cabeza humana?
+人头上有多少根头发？
+Сколько волос на голове человека?
+
+How much does a big male African elephant weigh?
+Hoeveel weegt een grote mannetjesolifant uit Afrika?
+Büyük bir erkek Afrika fili ne kadar ağır?
+Wie viel wiegt ein großer afrikanischer Elefantenbulle?
+¿Cuánto pesa un gran elefante africano macho?
+大型雄性非洲象有多重？
+Сколько весит крупный самец африканского слона?
+
+How long can a blue whale get?
+Hoe lang kan een blauwe vinvis worden?
+Mavi balina ne kadar uzayabilir?
+Wie lang kann ein Blauwal werden?
+¿Cuánto puede medir una ballena azul?
+蓝鲸最长能有多长？
+Какой длины достигает синий кит?
+
+How tall is a big male giraffe?
+Hoe groot is een grote mannetjesgiraffe?
+Büyük bir erkek zürafa ne kadar uzun?
+Wie groß ist ein großer Giraffenbulle?
+¿Cuánto mide una gran jirafa macho?
+大型雄性长颈鹿有多高？
+Какой рост у крупного самца жирафа?
+
+What is the wingspan of an Airbus A380?
+Wat is de spanwijdte van een Airbus A380?
+Airbus A380'in kanat açıklığı ne kadar?
+Welche Spannweite hat ein Airbus A380?
+¿Qué envergadura tiene un Airbus A380?
+空客 A380 翼展多长？
+Каков размах крыльев Airbus A380?
+
+How long is a Boeing 747-400?
+Hoe lang is een Boeing 747-400?
+Boeing 747-400 ne kadar uzun?
+Wie lang ist eine Boeing 747-400?
+¿Cuánto mide un Boeing 747-400?
+波音 747-400 有多长？
+Какова длина Boeing 747-400?
+
+How much water fills an Olympic pool?
+Hoeveel water gaat er in een olympisch zwembad?
+Olimpik bir havuz ne kadar su alır?
+Wie viel Wasser fasst ein olympisches Becken?
+¿Cuánta agua cabe en una piscina olímpica?
+奥运泳池装多少水？
+Сколько воды в олимпийском бассейне?
+
+How many roof tiles does the Sydney Opera House have?
+Hoeveel dakpannen heeft het operahuis van Sydney?
+Sidney Opera Binası'nda kaç çatı karosu var?
+Wie viele Dachfliesen hat das Opernhaus Sydney?
+¿Cuántas tejas tiene la Ópera de Sídney?
+悉尼歌剧院屋顶有多少块瓷砖？
+Сколько плиток на крыше Сиднейской оперы?
+
+How many glass panes does the Louvre pyramid have?
+Hoeveel glazen ruiten heeft de piramide van het Louvre?
+Louvre Piramidi'nde kaç cam panel var?
+Wie viele Glasscheiben hat die Louvre-Pyramide?
+¿Cuántos paneles de vidrio tiene la pirámide del Louvre?
+卢浮宫金字塔有多少块玻璃？
+Сколько стёкол в пирамиде Лувра?
+
+How many words are in the first Harry Potter book?
+Hoeveel woorden telt het eerste Harry Potter-boek?
+İlk Harry Potter kitabında kaç kelime var?
+Wie viele Wörter hat das erste Harry-Potter-Buch?
+¿Cuántas palabras tiene el primer libro de Harry Potter?
+第一部《哈利·波特》有多少个英文单词？
+Сколько слов в первой книге о Гарри Поттере?
+
+How many symbols does the periodic table have?
+Hoeveel symbolen heeft het periodiek systeem?
+Periyodik tabloda kaç sembol var?
+Wie viele Symbole hat das Periodensystem?
+¿Cuántos símbolos tiene la tabla periódica?
+元素周期表有多少个符号？
+Сколько символов в таблице Менделеева?
+
+How many squares of all sizes are on a chessboard?
+Hoeveel vierkanten van alle maten zitten er op een schaakbord?
+Satranç tahtasında her boyda kaç kare vardır?
+Wie viele Quadrate aller Größen hat ein Schachbrett?
+¿Cuántos cuadrados de todos los tamaños hay en un tablero de ajedrez?
+国际象棋棋盘上大小正方形共有多少个？
+Сколько квадратов всех размеров на шахматной доске?
+
+How many seconds are in a day?
+Hoeveel seconden zitten er in een dag?
+Bir günde kaç saniye var?
+Wie viele Sekunden hat ein Tag?
+¿Cuántos segundos hay en un día?
+一天有多少秒？
+Сколько секунд в сутках?
+
+# TropGames: rare-answer questions
+
+Name a planet or dwarf planet of our solar system.
+Noem een planeet of dwergplaneet van ons zonnestelsel.
+Güneş sistemimizden bir gezegen veya cüce gezegen söyle.
+Nenne einen Planeten oder Zwergplaneten unseres Sonnensystems.
+Di un planeta o planeta enano de nuestro sistema solar.
+说出太阳系的一颗行星或矮行星。
+Назовите планету или карликовую планету Солнечной системы.
+
+Name a play by Shakespeare.
+Noem een toneelstuk van Shakespeare.
+Shakespeare'in bir oyununu söyle.
+Nenne ein Theaterstück von Shakespeare.
+Di una obra de teatro de Shakespeare.
+说出一部莎士比亚的戏剧。
+Назовите пьесу Шекспира.
+
+Name a city that has hosted the Summer Olympics.
+Noem een stad die de Olympische Zomerspelen heeft georganiseerd.
+Yaz Olimpiyatları'na ev sahipliği yapmış bir şehir söyle.
+Nenne eine Stadt, die Olympische Sommerspiele ausgerichtet hat.
+Di una ciudad que haya acogido los Juegos de Verano.
+说出一个举办过夏季奥运会的城市。
+Назовите город, принимавший летние Олимпийские игры.
+
+Name a Pixar feature film.
+Noem een lange film van Pixar.
+Bir Pixar uzun metraj filmi söyle.
+Nenne einen Pixar-Spielfilm.
+Di un largometraje de Pixar.
+说出一部皮克斯动画长片。
+Назовите полнометражный фильм Pixar.
+
+Name a sign of the zodiac.
+Noem een sterrenbeeld van de dierenriem.
+Bir burç söyle.
+Nenne ein Sternzeichen.
+Di un signo del zodiaco.
+说出一个星座。
+Назовите знак зодиака.
+
+Name one of the twelve animals of the Chinese zodiac.
+Noem een van de twaalf dieren van de Chinese dierenriem.
+Çin zodyağının on iki hayvanından birini söyle.
+Nenne eines der zwölf Tiere des chinesischen Tierkreises.
+Di uno de los doce animales del zodiaco chino.
+说出十二生肖中的一个。
+Назовите одно из двенадцати животных китайского зодиака.
+
+Name a letter of the Greek alphabet.
+Noem een letter van het Griekse alfabet.
+Yunan alfabesinden bir harf söyle.
+Nenne einen Buchstaben des griechischen Alphabets.
+Di una letra del alfabeto griego.
+说出一个希腊字母。
+Назовите букву греческого алфавита.
+
+Name one of the 50 US states.
+Noem een van de 50 staten van de VS.
+ABD'nin 50 eyaletinden birini söyle.
+Nenne einen der 50 US-Bundesstaaten.
+Di uno de los 50 estados de EE. UU.
+说出美国 50 个州中的一个。
+Назовите один из 50 штатов США.
+
+Name a US state that starts with M.
+Noem een staat van de VS die met een M begint.
+M ile başlayan bir ABD eyaleti söyle.
+Nenne einen US-Bundesstaat mit M.
+Di un estado de EE. UU. que empiece por M.
+说出一个以 M 开头的美国州（英文名）。
+Назовите штат США на букву M (по-английски).
+
+Name a US state that starts with N.
+Noem een staat van de VS die met een N begint.
+N ile başlayan bir ABD eyaleti söyle.
+Nenne einen US-Bundesstaat mit N.
+Di un estado de EE. UU. que empiece por N.
+说出一个以 N 开头的美国州（英文名）。
+Назовите штат США на букву N (по-английски).
+
+Name a US state with two words in its name.
+Noem een staat van de VS met twee woorden in de naam.
+Adı iki kelimeli bir ABD eyaleti söyle.
+Nenne einen US-Bundesstaat mit zwei Wörtern im Namen.
+Di un estado de EE. UU. cuyo nombre tenga dos palabras.
+说出一个英文名由两个词组成的美国州。
+Назовите штат США, в английском названии которого два слова.
+
+Name a chemical element with a symbol of just one letter.
+Noem een chemisch element met een symbool van maar één letter.
+Sembolü tek harf olan bir element söyle.
+Nenne ein Element, dessen Symbol nur ein Buchstabe ist.
+Di un elemento cuyo símbolo sea una sola letra.
+说出一个符号只有一个字母的化学元素。
+Назовите элемент с однобуквенным символом.
+
+Name a chemical element that is a gas at room temperature.
+Noem een chemisch element dat bij kamertemperatuur een gas is.
+Oda sıcaklığında gaz olan bir element söyle.
+Nenne ein Element, das bei Raumtemperatur gasförmig ist.
+Di un elemento que sea gas a temperatura ambiente.
+说出一个常温下为气体的化学元素。
+Назовите элемент, газообразный при комнатной температуре.
+
+Name a chemical element whose symbol doesn't start with its own first letter in English.
+Noem een element waarvan het symbool niet begint met de eerste letter van zijn Engelse naam.
+Sembolü İngilizce adının ilk harfiyle başlamayan bir element söyle.
+Nenne ein Element, dessen Symbol nicht mit dem ersten Buchstaben seines englischen Namens beginnt.
+Di un elemento cuyo símbolo no empiece por la primera letra de su nombre en inglés.
+说出一个符号首字母与英文名首字母不同的元素。
+Назовите элемент, символ которого не начинается с первой буквы его английского названия.
+
+Name one of the first 36 elements of the periodic table.
+Noem een van de eerste 36 elementen van het periodiek systeem.
+Periyodik tablonun ilk 36 elementinden birini söyle.
+Nenne eines der ersten 36 Elemente des Periodensystems.
+Di uno de los primeros 36 elementos de la tabla periódica.
+说出元素周期表前 36 号元素中的一个。
+Назовите один из первых 36 элементов таблицы Менделеева.
+
+Name a James Bond film made by Eon.
+Noem een James Bond-film van Eon.
+Eon yapımı bir James Bond filmi söyle.
+Nenne einen James-Bond-Film von Eon.
+Di una película de James Bond producida por Eon.
+说出一部 Eon 出品的 007 电影。
+Назовите фильм о Джеймсе Бонде студии Eon.
+
+Name one of the 12 Olympian gods of Greek myth (Hestia and Dionysus both count).
+Noem een van de 12 Olympische goden uit de Griekse mythen (Hestia en Dionysus tellen allebei).
+Yunan mitolojisinin 12 Olimpos tanrısından birini söyle (Hestia da Dionysos da sayılır).
+Nenne einen der 12 olympischen Götter (Hestia und Dionysos zählen beide).
+Di uno de los 12 dioses olímpicos griegos (valen Hestia y Dioniso).
+说出希腊神话十二主神之一（赫斯提亚和狄俄尼索斯都算）。
+Назовите одного из 12 олимпийских богов (Гестия и Дионис оба считаются).
+
+Name one of the four big moons of Jupiter or the seven biggest of Saturn.
+Noem een van de vier grote manen van Jupiter of de zeven grootste van Saturnus.
+Jüpiter'in dört büyük uydusundan veya Satürn'ün en büyük yedisinden birini söyle.
+Nenne einen der vier großen Jupitermonde oder der sieben größten Saturnmonde.
+Di una de las cuatro grandes lunas de Júpiter o de las siete mayores de Saturno.
+说出木星四大卫星或土星最大的七颗卫星之一。
+Назовите один из четырёх крупных спутников Юпитера или семи крупнейших у Сатурна.
+
+Name one of the Seven Wonders of the Ancient World.
+Noem een van de zeven wereldwonderen van de oudheid.
+Antik Dünyanın Yedi Harikası'ndan birini söyle.
+Nenne eines der sieben Weltwunder der Antike.
+Di una de las siete maravillas del mundo antiguo.
+说出古代世界七大奇迹之一。
+Назовите одно из семи чудес Древнего мира.
+
+Name one of Snow White's dwarfs or Santa's nine reindeer.
+Noem een van de dwergen van Sneeuwwitje of de negen rendieren van de Kerstman.
+Pamuk Prenses'in cücelerinden veya Noel Baba'nın dokuz ren geyiğinden birini söyle.
+Nenne einen der Zwerge von Schneewittchen oder eines der neun Rentiere des Weihnachtsmanns.
+Di uno de los enanitos de Blancanieves o de los nueve renos de Papá Noel.
+说出白雪公主的一个小矮人或圣诞老人的九头驯鹿之一。
+Назовите гнома Белоснежки или одного из девяти оленей Санты.
+
+Name a word of the NATO alphabet.
+Noem een woord uit het NAVO-alfabet.
+NATO alfabesinden bir kelime söyle.
+Nenne ein Wort des NATO-Alphabets.
+Di una palabra del alfabeto de la OTAN.
+说出北约音标字母表中的一个词。
+Назовите слово из алфавита НАТО.
+
+Name a Canadian province or territory.
+Noem een provincie of territorium van Canada.
+Kanada'nın bir eyaletini veya bölgesini söyle.
+Nenne eine Provinz oder ein Territorium Kanadas.
+Di una provincia o un territorio de Canadá.
+说出加拿大的一个省或地区。
+Назовите провинцию или территорию Канады.
+
+Name one of Germany's 16 federal states.
+Noem een van de 16 deelstaten van Duitsland.
+Almanya'nın 16 eyaletinden birini söyle.
+Nenne eines der 16 deutschen Bundesländer.
+Di uno de los 16 estados federados de Alemania.
+说出德国 16 个联邦州之一。
+Назовите одну из 16 земель Германии.
+
+Name one of the 12 provinces of the Netherlands.
+Noem een van de 12 provincies van Nederland.
+Hollanda'nın 12 ilinden birini söyle.
+Nenne eine der 12 Provinzen der Niederlande.
+Di una de las 12 provincias de los Países Bajos.
+说出荷兰 12 个省之一。
+Назовите одну из 12 провинций Нидерландов.
+
+Name one of the 20 regions of Italy.
+Noem een van de 20 regio's van Italië.
+İtalya'nın 20 bölgesinden birini söyle.
+Nenne eine der 20 Regionen Italiens.
+Di una de las 20 regiones de Italia.
+说出意大利 20 个大区之一。
+Назовите одну из 20 областей Италии.
+
+Name a chemical element from number 92 (uranium) onwards.
+Noem een chemisch element vanaf nummer 92 (uranium).
+92 (uranyum) ve sonrasındaki bir element söyle.
+Nenne ein Element ab Nummer 92 (Uran).
+Di un elemento a partir del número 92 (uranio).
+说出一个原子序数 92（铀）及以上的元素。
+Назовите элемент начиная с номера 92 (уран).
+
+# TropGames: size units
+
+seconds
+seconden
+saniye
+Sekunden
+segundos
+秒
+секунд
+
+bones
+botten
+kemik
+Knochen
+huesos
+块骨头
+костей
+
+keys
+toetsen
+tuş
+Tasten
+teclas
+个琴键
+клавиш
+
+days
+dagen
+gün
+Tage
+días
+天
+дней
+
+years
+jaar
+yıl
+Jahre
+años
+年
+лет
+
+countries
+landen
+ülke
+Länder
+países
+个国家
+стран
+
+languages
+talen
+dil
+Sprachen
+idiomas
+种语言
+языков
+
+steps
+treden
+basamak
+Stufen
+escalones
+级台阶
+ступеней
+
+floors
+verdiepingen
+kat
+Stockwerke
+plantas
+层
+этажей
+
+tonnes
+ton
+ton
+Tonnen
+toneladas
+吨
+тонн
+
+million years
+miljoen jaar
+milyon yıl
+Millionen Jahre
+millones de años
+百万年
+млн лет
+
+beats
+slagen
+atış
+Schläge
+latidos
+次
+ударов
+
+litres
+liter
+litre
+Liter
+litros
+升
+литров
+
+hairs
+haren
+saç teli
+Haare
+pelos
+根头发
+волос
+
+tiles
+tegels
+karo
+Fliesen
+tejas
+块瓷砖
+плиток
+
+panes
+ruiten
+cam panel
+Scheiben
+paneles
+块玻璃
+стёкол
+
+elements
+elementen
+element
+Elemente
+elementos
+种元素
+элементов
+
+squares
+vierkanten
+kare
+Quadrate
+cuadrados
+个正方形
+квадратов
+
+{n} bones
+{n} botten
+{n} kemik
+{n} Knochen
+{n} huesos
+{n} 块骨头
+{n} костей
+
+{n} keys
+{n} toetsen
+{n} tuş
+{n} Tasten
+{n} teclas
+{n} 个琴键
+{n} клавиш
+
+{n} floors
+{n} verdiepingen
+{n} kat
+{n} Stockwerke
+{n} plantas
+{n} 层
+{n} этажей
+
+{n} tonnes
+{n} ton
+{n} ton
+{n} Tonnen
+{n} toneladas
+{n} 吨
+{n} тонн
+
+{n} beats
+{n} slagen
+{n} atış
+{n} Schläge
+{n} latidos
+{n} 次
+{n} ударов
+
+{n} litres
+{n} liter
+{n} litre
+{n} Liter
+{n} litros
+{n} 升
+{n} литров
+
+{n} hairs
+{n} haren
+{n} saç teli
+{n} Haare
+{n} pelos
+{n} 根头发
+{n} волос
+
+{n} tiles
+{n} tegels
+{n} karo
+{n} Fliesen
+{n} tejas
+{n} 块瓷砖
+{n} плиток
+
+{n} panes
+{n} ruiten
+{n} cam panel
+{n} Scheiben
+{n} paneles
+{n} 块玻璃
+{n} стёкол
+
+{n} elements
+{n} elementen
+{n} element
+{n} Elemente
+{n} elementos
+{n} 种元素
+{n} элементов
+
+{n} squares
+{n} vierkanten
+{n} kare
+{n} Quadrate
+{n} cuadrados
+{n} 个正方形
+{n} квадратов
+
+# TropGames: drawing prompts
+
+Your perfect breakfast
+Jouw perfecte ontbijt
+Kusursuz kahvaltın
+Dein perfektes Frühstück
+Tu desayuno perfecto
+你的完美早餐
+Ваш идеальный завтрак
+
+A cat that runs a shop
+Een kat die een winkel runt
+Dükkân işleten bir kedi
+Eine Katze, die einen Laden führt
+Un gato que lleva una tienda
+开店的猫
+Кот, который держит лавку
+
+The view from your window, but underwater
+Het uitzicht uit je raam, maar onder water
+Pencerenden manzara, ama su altında
+Der Blick aus deinem Fenster, aber unter Wasser
+La vista desde tu ventana, pero bajo el agua
+沉到水下的窗外风景
+Вид из вашего окна, но под водой
+
+A robot on holiday
+Een robot op vakantie
+Tatilde bir robot
+Ein Roboter im Urlaub
+Un robot de vacaciones
+度假的机器人
+Робот в отпуске
+
+A tiny house on a big hill
+Een piepklein huisje op een grote heuvel
+Büyük bir tepede minicik bir ev
+Ein winziges Haus auf einem großen Hügel
+Una casita en una gran colina
+大山丘上的小屋
+Крошечный дом на большом холме
+
+Your favourite food with legs
+Je lievelingseten met benen
+Bacakları olan en sevdiğin yemek
+Dein Lieblingsessen mit Beinen
+Tu comida favorita con patas
+长了腿的最爱食物
+Любимая еда с ножками
+
+A dragon that is afraid of fire
+Een draak die bang is voor vuur
+Ateşten korkan bir ejderha
+Ein Drache, der Angst vor Feuer hat
+Un dragón que teme al fuego
+怕火的龙
+Дракон, который боится огня
+
+The oldest tree in the world
+De oudste boom ter wereld
+Dünyanın en yaşlı ağacı
+Der älteste Baum der Welt
+El árbol más viejo del mundo
+世界上最老的树
+Самое старое дерево в мире
+
+A city on the back of a whale
+Een stad op de rug van een walvis
+Balina sırtında bir şehir
+Eine Stadt auf dem Rücken eines Wals
+Una ciudad a lomos de una ballena
+鲸鱼背上的城市
+Город на спине кита
+
+Your shoes, as a portrait
+Jouw schoenen, als portret
+Ayakkabılarının portresi
+Deine Schuhe als Porträt
+Tus zapatos, en forma de retrato
+给你的鞋画肖像
+Портрет ваших ботинок
+
+A monster under a very small bed
+Een monster onder een heel klein bed
+Küçücük bir yatağın altında bir canavar
+Ein Monster unter einem sehr kleinen Bett
+Un monstruo bajo una cama muy pequeña
+超小床下的怪物
+Чудище под очень маленькой кроватью
+
+Rain in a warm place
+Regen op een warme plek
+Sıcak bir yerde yağmur
+Regen an einem warmen Ort
+Lluvia en un lugar cálido
+温暖之地的雨
+Дождь в тёплом краю
+
+A bird wearing a hat
+Een vogel met een hoed
+Şapkalı bir kuş
+Ein Vogel mit Hut
+Un pájaro con sombrero
+戴帽子的鸟
+Птица в шляпе
+
+The inside of a clock
+De binnenkant van een klok
+Bir saatin içi
+Das Innere einer Uhr
+El interior de un reloj
+时钟内部
+Часы изнутри
+
+A treehouse for giants
+Een boomhut voor reuzen
+Devler için bir ağaç ev
+Ein Baumhaus für Riesen
+Una casa en el árbol para gigantes
+巨人的树屋
+Дом на дереве для великанов
+
+An animal that doesn't exist yet
+Een dier dat nog niet bestaat
+Henüz var olmayan bir hayvan
+Ein Tier, das es noch nicht gibt
+Un animal que aún no existe
+还不存在的动物
+Животное, которого ещё нет
+
+A cup of tea with weather in it
+Een kop thee met weer erin
+İçinde hava olayı olan bir fincan çay
+Eine Tasse Tee mit Wetter darin
+Una taza de té con el tiempo dentro
+装着天气的一杯茶
+Чашка чая с погодой внутри
+
+Your street in 200 years
+Jouw straat over 200 jaar
+200 yıl sonra sokağın
+Deine Straße in 200 Jahren
+Tu calle dentro de 200 años
+200 年后的你家街道
+Ваша улица через 200 лет
+
+A snowman in the desert
+Een sneeuwpop in de woestijn
+Çölde bir kardan adam
+Ein Schneemann in der Wüste
+Un muñeco de nieve en el desierto
+沙漠里的雪人
+Снеговик в пустыне
+
+The moon's front door
+De voordeur van de maan
+Ay'ın ön kapısı
+Die Haustür des Mondes
+La puerta principal de la Luna
+月亮的大门
+Парадная дверь Луны
+
+A bicycle for five
+Een fiets voor vijf
+Beş kişilik bisiklet
+Ein Fahrrad für fünf
+Una bicicleta para cinco
+五人自行车
+Велосипед на пятерых
+
+A market on another planet
+Een markt op een andere planeet
+Başka bir gezegende pazar
+Ein Markt auf einem anderen Planeten
+Un mercado en otro planeta
+外星集市
+Рынок на другой планете
+
+A fish in the sky
+Een vis in de lucht
+Gökyüzünde bir balık
+Ein Fisch am Himmel
+Un pez en el cielo
+天上的鱼
+Рыба в небе
+
+A lighthouse at night
+Een vuurtoren bij nacht
+Gece bir deniz feneri
+Ein Leuchtturm bei Nacht
+Un faro de noche
+夜晚的灯塔
+Маяк ночью
+
+The world's worst superhero
+De slechtste superheld ter wereld
+Dünyanın en kötü süper kahramanı
+Der schlechteste Superheld der Welt
+El peor superhéroe del mundo
+世界上最差劲的超级英雄
+Самый никудышный супергерой
+
+A garden in a suitcase
+Een tuin in een koffer
+Bavul içinde bir bahçe
+Ein Garten im Koffer
+Un jardín en una maleta
+手提箱里的花园
+Сад в чемодане
+
+Your hand, holding something odd
+Jouw hand met iets vreemds erin
+Tuhaf bir şey tutan elin
+Deine Hand mit etwas Seltsamem
+Tu mano sosteniendo algo raro
+你手里拿着怪东西
+Ваша рука с чем-то странным
+
+A train through the clouds
+Een trein door de wolken
+Bulutların içinden geçen tren
+Ein Zug durch die Wolken
+Un tren entre las nubes
+穿云的火车
+Поезд сквозь облака
+
+A sleepy mountain
+Een slaperige berg
+Uykulu bir dağ
+Ein schläfriger Berg
+Una montaña somnolienta
+打瞌睡的山
+Сонная гора
+
+A plant that eats homework
+Een plant die huiswerk eet
+Ödev yiyen bir bitki
+Eine Pflanze, die Hausaufgaben frisst
+Una planta que come deberes
+吃作业的植物
+Растение, которое ест домашку
+
+A knight doing the dishes
+Een ridder die de afwas doet
+Bulaşık yıkayan bir şövalye
+Ein Ritter beim Abwasch
+Un caballero fregando los platos
+洗碗的骑士
+Рыцарь моет посуду
+
+A place you'd love to travel to
+Een plek waar je graag heen wilt
+Gitmeyi çok istediğin bir yer
+Ein Ort, an den du gern reisen würdest
+Un lugar al que te encantaría viajar
+你最想去旅行的地方
+Место, куда хочется поехать
+
+Two animals that swapped homes
+Twee dieren die van huis hebben geruild
+Evlerini değiş tokuş eden iki hayvan
+Zwei Tiere, die ihr Zuhause getauscht haben
+Dos animales que han cambiado de casa
+互换家园的两只动物
+Два зверя, поменявшиеся домами
+
+A castle made of food
+Een kasteel van eten
+Yiyecekten yapılmış bir kale
+Ein Schloss aus Essen
+Un castillo hecho de comida
+食物做的城堡
+Замок из еды
+
+The sound of music, without notes
+Het geluid van muziek, zonder noten
+Notasız müzik sesi
+Der Klang von Musik, ohne Noten
+El sonido de la música, sin notas
+不用音符画出音乐
+Звучание музыки без нот
+
+An island shaped like an animal
+Een eiland in de vorm van een dier
+Hayvan şeklinde bir ada
+Eine Insel in Tierform
+Una isla con forma de animal
+动物形状的岛
+Остров в форме животного
+
+A lamp that is also a friend
+Een lamp die ook een vriend is
+Aynı zamanda arkadaş olan bir lamba
+Eine Lampe, die auch ein Freund ist
+Una lámpara que también es un amigo
+既是台灯也是朋友
+Лампа, которая ещё и друг
+
+Your day in four little pictures
+Jouw dag in vier plaatjes
+Dört küçük resimde günün
+Dein Tag in vier kleinen Bildern
+Tu día en cuatro dibujitos
+用四幅小图画你的一天
+Ваш день в четырёх картинках
+
+A very fancy snail
+Een heel chique slak
+Çok havalı bir salyangoz
+Eine sehr vornehme Schnecke
+Un caracol muy elegante
+超级华丽的蜗牛
+Очень нарядная улитка
+
+A door in the middle of a forest
+Een deur midden in het bos
+Ormanın ortasında bir kapı
+Eine Tür mitten im Wald
+Una puerta en medio del bosque
+森林中央的一扇门
+Дверь посреди леса
+
+A band of vegetables
+Een band van groenten
+Sebzelerden bir müzik grubu
+Eine Band aus Gemüse
+Un grupo musical de verduras
+蔬菜乐队
+Группа из овощей
+
+A storm in a jar
+Een storm in een pot
+Kavanozda fırtına
+Ein Sturm im Glas
+Una tormenta en un frasco
+罐子里的风暴
+Буря в банке
+
+A map of an island you made up
+Een kaart van een verzonnen eiland
+Uydurduğun bir adanın haritası
+Eine Karte einer erfundenen Insel
+El mapa de una isla inventada
+你虚构的岛屿地图
+Карта придуманного острова
+
+A bear reading the news
+Een beer die het nieuws leest
+Haber okuyan bir ayı
+Ein Bär, der die Nachrichten liest
+Un oso leyendo las noticias
+读新闻的熊
+Медведь читает новости
+
+Something from your fridge, very dramatic
+Iets uit je koelkast, heel dramatisch
+Buzdolabından bir şey, çok dramatik
+Etwas aus deinem Kühlschrank, sehr dramatisch
+Algo de tu nevera, muy dramático
+冰箱里的东西，要很有戏
+Что-то из холодильника, очень драматично
+
+A spaceship made by a child
+Een ruimteschip gemaakt door een kind
+Bir çocuğun yaptığı uzay gemisi
+Ein Raumschiff, gebaut von einem Kind
+Una nave espacial hecha por un niño
+小孩造的飞船
+Звездолёт, сделанный ребёнком
+
+The end of a rainbow
+Het einde van een regenboog
+Gökkuşağının sonu
+Das Ende eines Regenbogens
+El final de un arcoíris
+彩虹的尽头
+Конец радуги
+
+A penguin at the beach
+Een pinguïn op het strand
+Plajda bir penguen
+Ein Pinguin am Strand
+Un pingüino en la playa
+海滩上的企鹅
+Пингвин на пляже
+
+A face made only of straight lines
+Een gezicht van alleen rechte lijnen
+Sadece düz çizgilerden bir yüz
+Ein Gesicht nur aus geraden Linien
+Una cara hecha solo de líneas rectas
+只用直线画的脸
+Лицо из одних прямых линий
+
