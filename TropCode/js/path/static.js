@@ -40,7 +40,7 @@ function reward(xp, el) {
   if (window.TropVerse && TropVerse.award) TropVerse.award("tropcode", Math.max(5, Math.round(xp / 3)), "TropCode");
 }
 const notRun = name => `<p class="status">${name} can't run on this page. Your code is checked by reading it, so run it on your computer to see your own output.</p>`;
-const outputBlock = (label, text, input) => text == null ? "" : `${input ? `<div class="previewlab">Typed in</div><pre class="code">${esc(input.replace(/\n$/, ""))}</pre>` : ""}<div class="previewlab">${label}</div><div class="console"><div>${esc(text.replace(/\n$/, "")) || "(prints nothing)"}</div></div>`;
+const outputBlock = (label, text, input) => text == null ? "" : `${input ? `<div class="previewlab">Typed in</div><pre class="code">${esc(input.replace(/\n$/, ""))}</pre>` : ""}<div class="previewlab">${label}</div><div class="console"><div${text ? ' translate="no"' : ""}>${esc(text.replace(/\n$/, "")) || "(prints nothing)"}</div></div>`;
 const results = res => `<ul class="checks">${res.map(r => `<li><span class="${r.ok ? "pass" : "fail"}">${r.ok ? "✓" : "✗"}</span><div>${esc(r.label)}${r.ok ? "" : `<small>${esc(r.msg)}</small>`}</div></li>`).join("")}</ul>`;
 
 function editorHtml(lang, label) {
