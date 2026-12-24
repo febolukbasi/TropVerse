@@ -12644,3 +12644,853 @@ Documentos y entrada
 证件与入境
 Документы и въезд
 
+# TravelTropia: planner screens 2
+
+Book flights: {x}
+Vluchten boeken: {x}
+Uçak bileti al: {x}
+Flüge buchen: {x}
+Reservar vuelos: {x}
+订机票：{x}
+Забронировать перелёты: {x}
+
+Fares are usually best 2–4 months ahead.
+De prijzen zijn meestal het best 2–4 maanden vooraf.
+Fiyatlar genelde 2–4 ay önceden en iyidir.
+Meist sind Preise 2–4 Monate vorher am günstigsten.
+Las tarifas suelen ser mejores 2–4 meses antes.
+通常提前 2–4 个月票价最优。
+Обычно лучшие тарифы за 2–4 месяца.
+
+Book places to stay: {x}
+Verblijven boeken: {x}
+Konaklama ayırt: {x}
+Unterkünfte buchen: {x}
+Reservar alojamiento: {x}
+订住宿：{x}
+Забронировать жильё: {x}
+
+Ger camps ({x}) often book by e-mail or WhatsApp, include pick-up from the city and want cash on arrival.
+Gerkampen ({x}) boek je vaak per e-mail of WhatsApp, met ophalen uit de stad en contant betalen bij aankomst.
+Ger kampları ({x}) genelde e-posta veya WhatsApp ile ayırtılır, şehirden alım içerir ve varışta nakit ister.
+Jurtencamps ({x}) bucht man oft per E-Mail oder WhatsApp, mit Abholung aus der Stadt und Barzahlung bei Ankunft.
+Los campamentos de gers ({x}) se suelen reservar por correo o WhatsApp, incluyen recogida y piden efectivo al llegar.
+蒙古包营地（{x}）常通过邮件或 WhatsApp 预订，含市区接送，到达付现金。
+Юрточные лагеря ({x}) бронируют по почте или WhatsApp; встречают из города и берут наличные.
+
+Your dates overlap a big festival – book extra early.
+Je data vallen samen met een groot festival: boek extra vroeg.
+Tarihlerin büyük bir festivale denk geliyor; çok erken ayırt.
+Deine Daten fallen auf ein großes Festival – sehr früh buchen.
+Tus fechas coinciden con un gran festival: reserva muy pronto.
+日期与大型节庆重叠，请尽早预订。
+Ваши даты совпадают с большим фестивалем — бронируйте заранее.
+
+arrange through your camp, hotel or a local operator
+regel via je kamp, hotel of een lokale aanbieder
+kamp, otel veya yerel operatör aracılığıyla ayarla
+über Camp, Hotel oder lokalen Anbieter organisieren
+organízalo con tu campamento, hotel o un operador local
+通过营地、酒店或当地旅行社安排
+организуйте через лагерь, отель или местного оператора
+
+book a local tour or ask your host
+boek een lokale tour of vraag je gastheer
+yerel tur al veya ev sahibine sor
+lokale Tour buchen oder den Gastgeber fragen
+reserva un tour local o pregunta a tu anfitrión
+报当地团或问房东
+возьмите местный тур или спросите хозяина
+
+Book before you go
+Vooraf boeken
+Gitmeden ayırt
+Vor der Reise buchen
+Reserva antes de ir
+出发前预订
+Забронировать до поездки
+
+Cards work in most cities; carry a little local cash for markets, taxis and tips.
+In de meeste steden kun je pinnen; neem wat lokaal contant geld mee voor markten, taxi's en fooien.
+Çoğu şehirde kart geçer; pazar, taksi ve bahşiş için biraz yerel nakit taşı.
+In den meisten Städten geht Kartenzahlung; etwas Bargeld für Märkte, Taxis und Trinkgeld.
+En casi todas las ciudades aceptan tarjeta; lleva algo de efectivo para mercados, taxis y propinas.
+多数城市可刷卡；市场、出租车和小费备少量当地现金。
+В городах карты принимают; для рынков, такси и чаевых возьмите немного наличных.
+
+in cash for the countryside part (camps, rides, drivers).
+contant voor het plattelandsdeel (kampen, ritten, chauffeurs).
+kırsal kısım için nakit (kamplar, biniş, şoförler).
+in bar für den ländlichen Teil (Camps, Ritte, Fahrer).
+en efectivo para la zona rural (campamentos, rutas, conductores).
+现金用于乡村部分（营地、骑行、司机）。
+наличными для сельской части (лагеря, поездки, водители).
+
+Tell your bank you're travelling and bring two different cards
+Meld je reis bij je bank en neem twee verschillende passen mee
+Bankana seyahat ettiğini bildir ve iki farklı kart al
+Informiere deine Bank und nimm zwei verschiedene Karten mit
+Avisa a tu banco y lleva dos tarjetas distintas
+告知银行你要出行，并带两张不同的卡
+Предупредите банк о поездке и возьмите две разные карты
+
+Check vaccinations with your GP or a travel clinic
+Check je vaccinaties bij de huisarts of een reisvaccinatiecentrum
+Aşılarını doktoruna veya seyahat kliniğine sor
+Impfungen beim Hausarzt oder Reisemediziner prüfen
+Consulta las vacunas con tu médico o un centro de viajes
+向医生或旅行门诊确认疫苗
+Уточните прививки у врача или в клинике путешественников
+
+Go 6–8 weeks before – some vaccines need two doses.
+Ga 6–8 weken van tevoren; sommige vaccins vragen twee doses.
+6–8 hafta önce git; bazı aşılar iki doz ister.
+6–8 Wochen vorher gehen – manche Impfungen brauchen zwei Dosen.
+Ve 6–8 semanas antes: algunas vacunas requieren dos dosis.
+提前 6–8 周去，有些疫苗要打两剂。
+Идите за 6–8 недель: некоторым вакцинам нужны две дозы.
+
+Pack your medication, painkillers, rehydration salts & plasters
+Neem je medicijnen, pijnstillers, ORS & pleisters mee
+İlaçlarını, ağrı kesici, rehidrasyon tuzu ve yara bandı al
+Medikamente, Schmerzmittel, Elektrolyte & Pflaster einpacken
+Lleva tu medicación, analgésicos, sales de rehidratación y tiritas
+带上个人药品、止痛药、补液盐和创可贴
+Возьмите лекарства, обезболивающее, соли для регидратации и пластыри
+
+– same as home
+– zelfde als thuis
+– evdekiyle aynı
+– wie zu Hause
+– igual que en casa
+—与家里相同
+— как дома
+
+– bring an adapter
+– neem een adapter mee
+– adaptör getir
+– Adapter mitnehmen
+– lleva un adaptador
+—请带转换插头
+— возьмите переходник
+
+Download offline maps and a translation app
+Download offline kaarten en een vertaalapp
+Çevrimdışı haritalar ve çeviri uygulaması indir
+Offline-Karten und Übersetzungs-App laden
+Descarga mapas sin conexión y un traductor
+下载离线地图和翻译应用
+Скачайте офлайн-карты и переводчик
+
+Phone, power & local tips
+Telefoon, stroom & lokale tips
+Telefon, elektrik ve yerel ipuçları
+Handy, Strom & lokale Tipps
+Teléfono, enchufes y consejos locales
+手机、电源与当地贴士
+Телефон, розетки и советы
+
+Part of your trip falls outside the main season.
+Een deel van je reis valt buiten het hoofdseizoen.
+Gezinin bir kısmı ana sezon dışında.
+Ein Teil der Reise liegt außerhalb der Hauptsaison.
+Parte del viaje cae fuera de temporada alta.
+部分行程不在旺季。
+Часть поездки вне основного сезона.
+
+Weather & events
+Weer & evenementen
+Hava ve etkinlikler
+Wetter & Events
+Tiempo y eventos
+天气与活动
+Погода и события
+
+For your activities
+Voor je activiteiten
+Etkinliklerin için
+Für deine Aktivitäten
+Para tus actividades
+针对你的活动
+Для ваших занятий
+
+From your passports, dates, stops and activities. Add a start date to get exact “do by” dates.
+Op basis van je paspoorten, data, stops en activiteiten. Voeg een startdatum toe voor exacte deadlines.
+Pasaport, tarih, durak ve etkinliklerine göre. Kesin son tarihler için başlangıç tarihi ekle.
+Aus Pässen, Daten, Stopps und Aktivitäten. Füge ein Startdatum für genaue Fristen hinzu.
+Según pasaportes, fechas, paradas y actividades. Añade fecha de inicio para plazos exactos.
+依据护照、日期、站点和活动。添加出发日期可得到准确截止日。
+По паспортам, датам, остановкам и занятиям. Добавьте дату начала для точных сроков.
+
+Custom
+Eigen
+Özel
+Eigene
+Personalizado
+自定义
+Свой
+
+No trips match this filter.
+Geen reizen voor dit filter.
+Bu filtreye uyan gezi yok.
+Keine Reisen für diesen Filter.
+Ningún viaje coincide con el filtro.
+没有符合该筛选的行程。
+Нет поездок по этому фильтру.
+
+Map
+Kaart
+Harita
+Karte
+Mapa
+地图
+Карта
+
+Free day – nothing planned yet.
+Vrije dag: nog niets gepland.
+Boş gün: henüz plan yok.
+Freier Tag – noch nichts geplant.
+Día libre: nada planeado aún.
+自由日，暂无安排。
+Свободный день — планов нет.
+
+Last day of the trip.
+Laatste dag van de reis.
+Gezinin son günü.
+Letzter Reisetag.
+Último día del viaje.
+行程最后一天。
+Последний день поездки.
+
+Check my plan
+Controleer mijn plan
+Planımı kontrol et
+Plan prüfen
+Revisar mi plan
+检查我的行程
+Проверить план
+
+Entry rules
+Inreisregels
+Giriş kuralları
+Einreiseregeln
+Requisitos de entrada
+入境规定
+Правила въезда
+
+Real prices
+Echte prijzen
+Gerçek fiyatlar
+Echte Preise
+Precios reales
+实际价格
+Реальные цены
+
+Things to do
+Dingen om te doen
+Yapılacaklar
+Unternehmungen
+Qué hacer
+游玩项目
+Чем заняться
+
+Dates and stops
+Data en stops
+Tarihler ve duraklar
+Daten und Stopps
+Fechas y paradas
+日期与站点
+Даты и остановки
+
+How many travellers and their ages
+Aantal reizigers en hun leeftijden
+Yolcu sayısı ve yaşları
+Anzahl der Reisenden und Alter
+Número de viajeros y edades
+人数及年龄
+Число путешественников и возраст
+
+Level, luggage, where from and estimate
+Niveau, bagage, vertrekplaats en schatting
+Seviye, bagaj, kalkış yeri ve tahmin
+Niveau, Gepäck, Abflugort und Schätzung
+Nivel, equipaje, origen y estimación
+档次、行李、出发地和预估
+Уровень, багаж, откуда и оценка
+
+Day-by-day activities
+Activiteiten per dag
+Gün gün etkinlikler
+Aktivitäten Tag für Tag
+Actividades día a día
+每日活动
+Занятия по дням
+
+Ask Claude about this trip
+Vraag Claude over deze reis
+Claude'a bu geziyi sor
+Claude zu dieser Reise fragen
+Preguntar a Claude sobre el viaje
+就此行程问 Claude
+Спросить Claude о поездке
+
+Countries and stops are always included. Names, notes, expenses and chats never are.
+Landen en stops gaan altijd mee. Namen, notities, uitgaven en chats nooit.
+Ülkeler ve duraklar her zaman dahildir. İsimler, notlar, harcamalar ve sohbetler asla.
+Länder und Stopps sind immer dabei. Namen, Notizen, Ausgaben und Chats nie.
+Siempre se incluyen países y paradas. Nunca nombres, notas, gastos ni chats.
+国家和站点始终包含；姓名、备注、开销和聊天绝不包含。
+Страны и остановки включаются всегда. Имена, заметки, траты и чаты — никогда.
+
+See exactly what will be sent
+Bekijk precies wat wordt verstuurd
+Tam olarak ne gönderileceğini gör
+Genau sehen, was gesendet wird
+Ver exactamente qué se enviará
+查看将发送的确切内容
+Посмотреть, что именно отправится
+
+This copies the text and opens your own Claude chat in a new tab. Nothing is sent until you paste it and send it there. Claude can be wrong: check prices and entry rules on official sites.
+Dit kopieert de tekst en opent je eigen Claude-chat in een nieuw tabblad. Er gaat niets weg tot je het daar plakt en verstuurt. Claude kan fouten maken: controleer prijzen en inreisregels op officiële sites.
+Metni kopyalar ve kendi Claude sohbetini yeni sekmede açar. Oraya yapıştırıp göndermeden hiçbir şey gitmez. Claude yanılabilir: fiyatları ve giriş kurallarını resmî sitelerden kontrol et.
+Kopiert den Text und öffnet deinen Claude-Chat in neuem Tab. Nichts wird gesendet, bis du es dort einfügst und abschickst. Claude kann irren: Preise und Einreiseregeln offiziell prüfen.
+Copia el texto y abre tu chat de Claude en otra pestaña. No se envía nada hasta que lo pegues allí. Claude puede equivocarse: comprueba precios y requisitos en webs oficiales.
+这会复制文本并在新标签页打开你的 Claude 对话；粘贴发送前不会发出任何内容。Claude 可能出错，请在官网核对价格和入境规定。
+Текст копируется, и в новой вкладке открывается ваш чат Claude. Пока вы не вставите и не отправите, ничего не уходит. Claude может ошибаться: сверяйте цены и правила въезда на официальных сайтах.
+
+Copy & open Claude
+Kopiëren & Claude openen
+Kopyala ve Claude'u aç
+Kopieren & Claude öffnen
+Copiar y abrir Claude
+复制并打开 Claude
+Скопировать и открыть Claude
+
+It uses your own Claude usage. To use the least, pick
+Dit telt mee voor je eigen Claude-gebruik. Kies voor het minste gebruik
+Kendi Claude kullanımından harcar. En az için seç:
+Es zählt zu deinem Claude-Kontingent. Am sparsamsten ist
+Consume tu propio uso de Claude. Para gastar menos, elige
+会消耗你自己的 Claude 用量。想省用量，请选择
+Расходуется ваш лимит Claude. Чтобы тратить меньше, выберите
+
+in Claude's model menu before you send.
+in het modelmenu van Claude voordat je verstuurt.
+göndermeden önce Claude model menüsünde.
+im Modellmenü von Claude, bevor du sendest.
+en el menú de modelos antes de enviar.
+（发送前在 Claude 模型菜单中选）。
+в меню моделей Claude перед отправкой.
+
+Copy your question
+Kopieer je vraag
+Sorunu kopyala
+Frage kopieren
+Copia tu pregunta
+复制你的问题
+Скопируйте вопрос
+
+Select all, copy, then paste it into Claude.
+Selecteer alles, kopieer en plak het in Claude.
+Tümünü seç, kopyala ve Claude'a yapıştır.
+Alles markieren, kopieren, in Claude einfügen.
+Selecciona todo, copia y pégalo en Claude.
+全选、复制，然后粘贴到 Claude。
+Выделите всё, скопируйте и вставьте в Claude.
+
+Open Claude
+Claude openen
+Claude'u aç
+Claude öffnen
+Abrir Claude
+打开 Claude
+Открыть Claude
+
+Copied. Paste it in the Claude chat.
+Gekopieerd. Plak het in de Claude-chat.
+Kopyalandı. Claude sohbetine yapıştır.
+Kopiert. Im Claude-Chat einfügen.
+Copiado. Pégalo en el chat de Claude.
+已复制，请粘贴到 Claude 对话中。
+Скопировано. Вставьте в чат Claude.
+
+Add a country
+Land toevoegen
+Ülke ekle
+Land hinzufügen
+Añadir país
+添加国家
+Добавить страну
+
+Flexible dates
+Flexibele data
+Esnek tarihler
+Flexible Daten
+Fechas flexibles
+日期灵活
+Гибкие даты
+
+Change days & stops
+Dagen & stops wijzigen
+Günleri ve durakları değiştir
+Tage & Stopps ändern
+Cambiar días y paradas
+调整天数和站点
+Изменить дни и остановки
+
+Dare: {x}
+Uitdaging: {x}
+Meydan okuma: {x}
+Mutprobe: {x}
+Reto: {x}
+挑战：{x}
+Вызов: {x}
+
+No days yet.
+Nog geen dagen.
+Henüz gün yok.
+Noch keine Tage.
+Aún no hay días.
+还没有天数。
+Дней пока нет.
+
+Start editing
+Beginnen met bewerken
+Düzenlemeye başla
+Bearbeiten starten
+Empezar a editar
+开始编辑
+Начать редактировать
+
+Weather: live forecast
+Weer: actuele verwachting
+Hava: canlı tahmin
+Wetter: aktuelle Vorhersage
+Tiempo: previsión en directo
+天气：实时预报
+Погода: прогноз
+
+Weather: typical for these dates (last year)
+Weer: typisch voor deze data (vorig jaar)
+Hava: bu tarihler için tipik (geçen yıl)
+Wetter: typisch für diese Daten (letztes Jahr)
+Tiempo: típico de estas fechas (año pasado)
+天气：这些日期的典型情况（去年）
+Погода: обычная для этих дат (прошлый год)
+
+Add a start date to see the weather
+Voeg een startdatum toe om het weer te zien
+Havayı görmek için başlangıç tarihi ekle
+Startdatum hinzufügen, um das Wetter zu sehen
+Añade fecha de inicio para ver el tiempo
+添加出发日期查看天气
+Добавьте дату начала, чтобы видеть погоду
+
+approximate location
+locatie bij benadering
+yaklaşık konum
+ungefährer Ort
+ubicación aproximada
+大致位置
+примерное место
+
+Flights
+Vluchten
+Uçuşlar
+Flüge
+Vuelos
+机票
+Перелёты
+
+Accommodation
+Accommodatie
+Konaklama
+Unterkunft
+Alojamiento
+住宿
+Жильё
+
+Estimated cost
+Geschatte kosten
+Tahmini maliyet
+Geschätzte Kosten
+Coste estimado
+预估费用
+Примерная стоимость
+
+total for {n} travellers
+totaal voor {n} reizigers
+{n} yolcu için toplam
+gesamt für {n} Reisende
+total para {n} viajeros
+{n} 人合计
+всего на путешественников: {n}
+
+total for {n} traveller
+totaal voor {n} reiziger
+{n} yolcu için toplam
+gesamt für {n} Reisenden
+total para {n} viajero
+{n} 人合计
+всего на {n} путешественника
+
+per day pp
+per dag p.p.
+kişi başı günlük
+pro Tag p. P.
+por día y persona
+每人每天
+в день на человека
+
+per day
+per dag
+günlük
+pro Tag
+por día
+每天
+в день
+
+How we got this number
+Hoe we dit berekenden
+Bu rakam nasıl hesaplandı
+So kommt die Zahl zustande
+Cómo calculamos la cifra
+这个数字怎么算的
+Как посчитана сумма
+
+line by line
+regel voor regel
+satır satır
+Zeile für Zeile
+línea por línea
+逐项
+построчно
+
+– they're counted here.
+– die worden hier meegeteld.
+– burada sayılırlar.
+– sie zählen hier mit.
+– se cuentan aquí.
+—都会计入这里。
+— они учитываются здесь.
+
+Split between everyone
+Verdelen over iedereen
+Herkese bölüştür
+Auf alle aufteilen
+Repartir entre todos
+按人分摊
+Разделить на всех
+
+Log what you spend on the road.
+Houd bij wat je onderweg uitgeeft.
+Yolda harcadıklarını kaydet.
+Notiere deine Ausgaben unterwegs.
+Anota lo que gastas en el camino.
+记录旅途中的开销。
+Записывайте траты в дороге.
+
+What? e.g. Museum tickets
+Wat? bijv. museumkaartjes
+Ne? ör. müze bileti
+Was? z. B. Museumstickets
+¿Qué? p. ej., entradas de museo
+项目？如博物馆门票
+Что? напр. билеты в музей
+
+Checked bag – usually max 20–23 kg.
+Ruimbagage: meestal max. 20–23 kg.
+Kayıtlı bagaj: genelde en çok 20–23 kg.
+Aufgabegepäck – meist max. 20–23 kg.
+Maleta facturada: normalmente máx. 20–23 kg.
+托运行李通常限 20–23 公斤。
+Багаж: обычно не более 20–23 кг.
+
+Carry-on only – usually max 7–10 kg and liquids ≤100 ml.
+Alleen handbagage: meestal max. 7–10 kg en vloeistoffen ≤100 ml.
+Yalnız kabin: genelde en çok 7–10 kg ve sıvılar ≤100 ml.
+Nur Handgepäck – meist max. 7–10 kg, Flüssigkeiten ≤100 ml.
+Solo de mano: máx. 7–10 kg y líquidos ≤100 ml.
+仅随身：通常限 7–10 公斤，液体 ≤100 毫升。
+Только ручная кладь: до 7–10 кг, жидкости ≤100 мл.
+
+Warm layer for the evenings
+Warme laag voor de avonden
+Akşamlar için sıcak bir katman
+Warme Schicht für den Abend
+Abrigo para las noches
+晚上备保暖外套
+Тёплая одежда на вечер
+
+Sunscreen & sun hat
+Zonnebrand & zonnehoed
+Güneş kremi ve şapka
+Sonnencreme & Sonnenhut
+Protector solar y gorro
+防晒霜和遮阳帽
+Солнцезащита и панама
+
+Light, breathable clothes
+Lichte, ademende kleding
+İnce, nefes alan giysiler
+Leichte, atmungsaktive Kleidung
+Ropa ligera y transpirable
+轻薄透气衣物
+Лёгкая дышащая одежда
+
+Umbrella or rain jacket
+Paraplu of regenjas
+Şemsiye veya yağmurluk
+Schirm oder Regenjacke
+Paraguas o chubasquero
+雨伞或雨衣
+Зонт или дождевик
+
+Waterproof shoes
+Waterdichte schoenen
+Su geçirmez ayakkabı
+Wasserfeste Schuhe
+Calzado impermeable
+防水鞋
+Непромокаемая обувь
+
+Comfort-zone challenges
+Comfortzone-uitdagingen
+Konfor alanı meydan okumaları
+Komfortzonen-Challenges
+Retos fuera de tu zona de confort
+走出舒适区挑战
+Вызовы из зоны комфорта
+
+Small dares that turn a good trip into a great story.
+Kleine uitdagingen die van een leuke reis een mooi verhaal maken.
+İyi bir geziyi harika bir hikâyeye çeviren küçük cesaret işleri.
+Kleine Mutproben, die eine gute Reise zur tollen Geschichte machen.
+Pequeños retos que convierten un buen viaje en una gran historia.
+让好旅行变成好故事的小挑战。
+Маленькие вызовы, из которых выходят отличные истории.
+
+Brave
+Dapper
+Cesur
+Mutig
+Valiente
+勇敢
+Смело
+
+Easy dare
+Makkelijke uitdaging
+Kolay meydan okuma
+Leichte Mutprobe
+Reto fácil
+轻松挑战
+Лёгкий вызов
+
+Brave dare
+Dappere uitdaging
+Cesur meydan okuma
+Mutige Mutprobe
+Reto valiente
+勇敢挑战
+Смелый вызов
+
+Wild dare
+Wilde uitdaging
+Çılgın meydan okuma
+Wilde Mutprobe
+Reto salvaje
+疯狂挑战
+Дикий вызов
+
+Notes & bookings
+Notities & boekingen
+Notlar ve rezervasyonlar
+Notizen & Buchungen
+Notas y reservas
+备注与预订
+Заметки и брони
+
+Save this itinerary to add notes, booking codes and ideas.
+Sla dit reisplan op om notities, boekingscodes en ideeën toe te voegen.
+Not, rezervasyon kodu ve fikir eklemek için planı kaydet.
+Speichere den Plan für Notizen, Buchungscodes und Ideen.
+Guarda el itinerario para añadir notas, códigos e ideas.
+保存行程即可添加备注、预订号和想法。
+Сохраните маршрут, чтобы добавить заметки, коды и идеи.
+
+Flight numbers, hotel confirmations, restaurant ideas, phrases to learn…
+Vluchtnummers, hotelbevestigingen, restaurantideeën, zinnetjes om te leren…
+Uçuş numaraları, otel onayları, restoran fikirleri, öğrenilecek ifadeler…
+Flugnummern, Hotelbestätigungen, Restaurantideen, Sätze zum Lernen…
+Números de vuelo, hoteles, restaurantes, frases que aprender…
+航班号、酒店确认、餐厅灵感、要学的短语……
+Номера рейсов, брони отелей, рестораны, фразы для изучения…
+
+Saved automatically.
+Automatisch opgeslagen.
+Otomatik kaydedilir.
+Automatisch gespeichert.
+Se guarda solo.
+自动保存。
+Сохраняется автоматически.
+
+About this trip style
+Over deze reisstijl
+Bu gezi tarzı hakkında
+Über diesen Reisestil
+Sobre este estilo de viaje
+关于此旅行风格
+Об этом стиле
+
+Each share: {x}
+Ieders deel: {x}
+Kişi payı: {x}
+Anteil pro Person: {x}
+Parte de cada uno: {x}
+每人份额：{x}
+Доля каждого: {x}
+
+Hostel, guesthouse or 2★
+Hostel, pension of 2★
+Hostel, pansiyon veya 2★
+Hostel, Pension oder 2★
+Hostal, pensión o 2★
+青旅、民宿或二星
+Хостел, гостевой дом или 2★
+
+3–4★ hotel or boutique B&B
+3–4★ hotel of boetiek-B&B
+3–4★ otel veya butik pansiyon
+3–4★-Hotel oder Boutique-B&B
+Hotel 3–4★ o B&B boutique
+三四星酒店或精品民宿
+Отель 3–4★ или бутик-B&B
+
+5★ hotel or design boutique
+5★ hotel of designboetiek
+5★ otel veya tasarım butik
+5★-Hotel oder Designhotel
+Hotel 5★ o boutique de diseño
+五星或设计精品酒店
+Отель 5★ или дизайн-бутик
+
+ski-in/ski-out chalet
+chalet direct aan de piste
+piste açılan şale
+Chalet direkt an der Piste
+chalet a pie de pista
+滑进滑出木屋
+шале у склона
+
+B&B or small inn
+B&B of kleine herberg
+Pansiyon veya küçük han
+B&B oder kleiner Gasthof
+B&B o posada
+民宿或小客栈
+B&B или маленькая гостиница
+
+central, near the main sights or station
+centraal, bij de bezienswaardigheden of het station
+merkezî, gezilecek yerlere veya gara yakın
+zentral, nahe Sehenswürdigkeiten oder Bahnhof
+céntrico, cerca de lo principal o la estación
+市中心，靠近主要景点或车站
+в центре, у достопримечательностей или вокзала
+
+– usually included
+– meestal inbegrepen
+– genelde dahil
+– meist inklusive
+– suele estar incluido
+—通常已含
+— обычно включено
+
+Include them
+Meenemen
+Dahil et
+Mit einrechnen
+Incluirlos
+计入
+Учесть
+
+No flights needed.
+Geen vluchten nodig.
+Uçuş gerekmiyor.
+Keine Flüge nötig.
+No hacen falta vuelos.
+无需机票。
+Перелёты не нужны.
+
+Add cities to see stay suggestions.
+Voeg steden toe voor verblijfsuggesties.
+Konaklama önerileri için şehir ekle.
+Städte hinzufügen für Unterkunftstipps.
+Añade ciudades para ver alojamientos.
+添加城市查看住宿建议。
+Добавьте города, чтобы увидеть варианты жилья.
+
+Prices are typical ranges, not live quotes – the links open real-time search with your dates and group filled in.
+Prijzen zijn gebruikelijke marges, geen actuele offertes; de links openen een live zoekopdracht met je data en groep.
+Fiyatlar tipik aralıklardır, canlı teklif değil; bağlantılar tarih ve grubunla gerçek zamanlı arama açar.
+Preise sind übliche Spannen, keine Live-Angebote – die Links öffnen die Suche mit deinen Daten und Gruppe.
+Son rangos típicos, no precios en vivo: los enlaces abren la búsqueda con tus fechas y grupo.
+价格为常见区间而非实时报价；链接会带上日期和人数打开实时搜索。
+Это типичные диапазоны, а не живые цены: ссылки открывают поиск с вашими датами и составом.
+
+Day title
+Titel van de dag
+Gün başlığı
+Tagestitel
+Título del día
+当日标题
+Название дня
+
+Move up
+Omhoog
+Yukarı taşı
+Nach oben
+Subir
+上移
+Выше
+
+Move down
+Omlaag
+Aşağı taşı
+Nach unten
+Bajar
+下移
+Ниже
+
+Suggest something
+Stel iets voor
+Bir şey öner
+Etwas vorschlagen
+Sugerir algo
+推荐一个
+Предложить что-то
+
+Add a dare
+Uitdaging toevoegen
+Meydan okuma ekle
+Mutprobe hinzufügen
+Añadir reto
+添加挑战
+Добавить вызов
+
+Add day
+Dag toevoegen
+Gün ekle
+Tag hinzufügen
+Añadir día
+添加一天
+Добавить день
+
+Changes save automatically.
+Wijzigingen worden automatisch opgeslagen.
+Değişiklikler otomatik kaydedilir.
+Änderungen werden automatisch gespeichert.
+Los cambios se guardan solos.
+更改自动保存。
+Изменения сохраняются сами.
+
