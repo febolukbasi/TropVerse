@@ -1,0 +1,756 @@
+# TropFit
+
+{n} piece · about {n1} outfit combinations
+{n} stuk · ongeveer {n1} outfitcombinaties
+{n} parça · yaklaşık {n1} kombin
+{n} Teil · etwa {n1} Outfit-Kombinationen
+{n} prenda · unas {n1} combinaciones
+{n} 件 · 约 {n1} 种搭配
+{n} вещь · около {n1} сочетаний
+
+Saved an outfit
+Een outfit opgeslagen
+Bir kombin kaydedildi
+Outfit gespeichert
+Conjunto guardado
+已保存搭配
+Образ сохранён
+
+Couldn’t update your closet.
+Kast bijwerken mislukt.
+Dolap güncellenemedi.
+Schrank nicht aktualisiert.
+No se pudo actualizar el armario.
+无法更新衣橱。
+Не удалось обновить гардероб.
+
+Neutrals are the foundation
+Neutrale kleuren zijn de basis
+Temel nötr renklerdir
+Neutrale Farben sind die Basis
+Los neutros son la base
+中性色是基础
+Основа — нейтральные цвета
+
+Black, white, grey, navy, denim, cream, beige, camel and brown go with nearly everything, so they anchor most outfits.
+Zwart, wit, grijs, marine, denim, crème, beige, camel en bruin passen bijna overal bij.
+Siyah, beyaz, gri, lacivert, kot, krem, bej, taba ve kahve neredeyse her şeye uyar.
+Schwarz, Weiß, Grau, Marine, Denim, Creme, Beige, Camel und Braun passen zu fast allem.
+Negro, blanco, gris, marino, vaquero, crema, beige, camel y marrón combinan con casi todo.
+黑、白、灰、藏青、牛仔、奶油、米、驼和棕几乎百搭，是多数搭配的底色。
+Чёрный, белый, серый, тёмно-синий, деним, кремовый, бежевый, кэмел и коричневый подходят почти ко всему.
+
+One accent beats three
+Eén accent is beter dan drie
+Tek vurgu üçten iyidir
+Ein Akzent schlägt drei
+Un acento mejor que tres
+一个亮色胜过三个
+Один акцент лучше трёх
+
+A single colour against neutrals reads as intentional. Two bright colours are only paired when they harmonise; three get penalised.
+Eén kleur tegen neutraal oogt bewust. Twee felle kleuren alleen als ze harmoniëren; drie krijgt strafpunten.
+Nötrlerin üstünde tek renk bilinçli görünür. İki canlı renk ancak uyumluysa; üçü puan kaybettirir.
+Eine Farbe zu Neutraltönen wirkt gewollt. Zwei kräftige nur wenn sie harmonieren; drei werden abgewertet.
+Un color sobre neutros se ve intencionado. Dos vivos solo si armonizan; tres penalizan.
+中性色配一个颜色显得用心。两个亮色须和谐才搭；三个会扣分。
+Один цвет на нейтральном выглядит продуманно. Два ярких — только в гармонии; три штрафуются.
+
+Colour-wheel harmony
+Harmonie op het kleurenwiel
+Renk çemberi uyumu
+Harmonie im Farbkreis
+Armonía del círculo cromático
+色轮和谐
+Гармония цветового круга
+
+Neighbouring hues (analogous) and shades of one colour blend naturally. Opposites (complementary) work best when one is muted.
+Naburige tinten en schakeringen van één kleur passen vanzelf. Tegengestelden werken het best als één gedempt is.
+Komşu tonlar ve tek rengin tonları doğal uyar. Zıt renkler biri soluk olunca en iyidir.
+Benachbarte Töne und Schattierungen passen natürlich. Gegenfarben wirken am besten, wenn eine gedämpft ist.
+Tonos vecinos y matices de un color combinan solos. Los opuestos funcionan mejor si uno es apagado.
+邻近色和同色深浅自然协调。对比色在其中一个偏柔和时最好看。
+Соседние оттенки и тона одного цвета сочетаются сами. Противоположные — лучше, когда один приглушён.
+
+Light and dark contrast
+Licht-donkercontrast
+Açık-koyu kontrast
+Hell-Dunkel-Kontrast
+Contraste claro-oscuro
+明暗对比
+Контраст света и тени
+
+Some contrast between pieces looks sharper than everything at the same depth, unless it is a deliberate tonal look.
+Wat contrast oogt scherper dan alles even donker, tenzij het een bewuste tonale look is.
+Parçalar arasında biraz kontrast, bilinçli tonlu bir görünüm değilse, daha şık durur.
+Etwas Kontrast wirkt schärfer als alles gleich dunkel, außer bei bewusstem Ton-in-Ton.
+Algo de contraste se ve mejor que todo al mismo tono, salvo un look monocromo buscado.
+单品之间略有对比比全部同深浅更利落，除非刻意同色系。
+Немного контраста выглядит свежее, чем всё в одной глубине, если это не намеренный тон в тон.
+
+One print at a time
+Eén print tegelijk
+Aynı anda tek desen
+Ein Muster auf einmal
+Un estampado a la vez
+一次只用一个图案
+Один принт за раз
+
+A single pattern makes a statement. Two usually fight, so prints are paired with solids.
+Eén patroon maakt een statement. Twee botsen meestal, dus prints gaan bij effen.
+Tek desen dikkat çeker. İkisi genelde çatışır; desenler düz renklerle eşlenir.
+Ein Muster setzt ein Zeichen. Zwei streiten meist, daher Muster zu Uni.
+Un estampado destaca. Dos suelen chocar, así que van con lisos.
+一个图案很出彩，两个常打架，所以图案配纯色。
+Один узор выразителен. Два обычно спорят, поэтому принты сочетаются с однотонным.
+
+Matching dressiness
+Gelijke mate van netheid
+Uyumlu şıklık düzeyi
+Gleicher Eleganzgrad
+Misma formalidad
+正式度一致
+Одинаковая нарядность
+
+Every piece is rated from sporty to formal. Outfits keep pieces close to each other and to the occasion.
+Elk stuk krijgt een score van sportief tot formeel. Outfits houden ze dicht bij elkaar en bij de gelegenheid.
+Her parça spordan resmîye puanlanır. Kombinler parçaları birbirine ve duruma yakın tutar.
+Jedes Teil wird von sportlich bis formell bewertet. Outfits bleiben nah beieinander und am Anlass.
+Cada prenda se puntúa de deportiva a formal. Los conjuntos las mantienen cerca entre sí y de la ocasión.
+每件按从运动到正式评级，搭配让单品彼此接近并贴合场合。
+Каждая вещь оценена от спортивной до парадной. Образы держат вещи близко друг к другу и к случаю.
+
+Dressed for the weather
+Gekleed op het weer
+Havaya uygun giyim
+Passend zum Wetter
+Vestido para el tiempo
+按天气穿衣
+По погоде
+
+Coats and warm layers when it is cold, light pieces and no outer layer when it is hot.
+Jassen en warme lagen bij kou, lichte stukken zonder jas bij warmte.
+Soğukta mont ve sıcak katmanlar, sıcakta ince parçalar ve dış katman yok.
+Mäntel und warme Schichten bei Kälte, leichte Teile ohne Jacke bei Hitze.
+Abrigos y capas si hace frío, prendas ligeras sin abrigo si hace calor.
+冷天加外套和保暖层，热天穿轻薄、不加外套。
+В холод — пальто и тёплые слои, в жару — лёгкое без верхней одежды.
+
+Pieces you wore in the last few days are gently pushed back, so your whole closet gets worn.
+Wat je recent droeg schuift iets naar achteren, zodat je hele kast aan bod komt.
+Son günlerde giydiklerin biraz geriye atılır; böylece tüm dolabın giyilir.
+Kürzlich Getragenes rückt nach hinten, damit der ganze Schrank drankommt.
+Lo usado estos días se relega un poco para que uses todo el armario.
+最近穿过的会稍微靠后，让整个衣橱都轮得到。
+Недавно надетое чуть отодвигается, чтобы носился весь гардероб.
+
+{n} outfit you love.
+{n} outfit waar je van houdt.
+Sevdiğin {n} kombin.
+{n} Lieblingsoutfit.
+{n} conjunto que te encanta.
+你喜欢的 {n} 套搭配。
+{n} любимый образ.
+
+Couldn’t read {x}. HEIC photos: export them as JPG first.
+{x} niet gelezen. HEIC: eerst als JPG exporteren.
+{x} okunamadı. HEIC fotoğrafları önce JPG olarak dışa aktar.
+{x} nicht lesbar. HEIC-Fotos erst als JPG exportieren.
+No se pudo leer {x}. Exporta las fotos HEIC como JPG.
+无法读取 {x}。HEIC 照片请先导出为 JPG。
+Не прочитано: {x}. HEIC сначала экспортируйте в JPG.
+
+Something is wrong with this piece’s photo. Try adding it again.
+Er is iets mis met deze foto. Voeg hem opnieuw toe.
+Bu parçanın fotoğrafında sorun var. Yeniden ekle.
+Mit dem Foto stimmt etwas nicht. Bitte erneut hinzufügen.
+Algo falla en la foto. Vuelve a añadirla.
+这件的照片有问题，请重新添加。
+С фото что-то не так. Добавьте заново.
+
+Added {n} piece to your closet.
+{n} stuk aan je kast toegevoegd.
+Dolabına {n} parça eklendi.
+{n} Teil hinzugefügt.
+{n} prenda añadida al armario.
+已向衣橱添加 {n} 件。
+Добавлена {n} вещь.
+
+Picked {x} as the main colour.
+{x} gekozen als hoofdkleur.
+Ana renk olarak {x} seçildi.
+{x} als Hauptfarbe gewählt.
+{x} elegido como color principal.
+已选{x}为主色。
+Основной цвет: {x}.
+
+Picked {x} as the second colour.
+{x} gekozen als tweede kleur.
+İkinci renk olarak {x} seçildi.
+{x} als zweite Farbe gewählt.
+{x} elegido como segundo color.
+已选{x}为辅色。
+Второй цвет: {x}.
+
+Couldn’t load the demo — storage is unavailable.
+Demo laden mislukt: opslag niet beschikbaar.
+Demo yüklenemedi: depolama yok.
+Demo nicht geladen: Speicher nicht verfügbar.
+No se pudo cargar la demo: sin almacenamiento.
+无法加载演示：存储不可用。
+Демо не загрузилось: хранилище недоступно.
+
+Finding your weather…
+Weer zoeken…
+Hava durumun aranıyor…
+Wetter wird gesucht…
+Buscando tu tiempo…
+正在查天气…
+Ищем погоду…
+
+Feels like {n}°C / {n1}°F near you.
+Voelt als {n}°C / {n1}°F bij jou.
+Yakınında hissedilen {n}°C / {n1}°F.
+Gefühlt {n}°C / {n1}°F bei dir.
+Sensación de {n}°C / {n1}°F cerca de ti.
+你附近体感 {n}°C / {n1}°F。
+Ощущается {n}°C / {n1}°F.
+
+Navy & Camel
+Marine & camel
+Lacivert ve taba
+Marine & Camel
+Marino y camel
+藏青配驼色
+Тёмно-синий и кэмел
+
+The classic smart pairing: cool navy grounded by warm camel and cream.
+De klassieker: koel marine met warm camel en crème.
+Klasik şık ikili: serin lacivert, sıcak taba ve krem.
+Der Klassiker: kühles Marine mit warmem Camel und Creme.
+El clásico: marino frío con camel y crema cálidos.
+经典搭配：冷调藏青配暖驼和奶油色。
+Классика: холодный синий с тёплым кэмелом и кремовым.
+
+Monochrome
+Monochroom
+Tek renk
+Monochrom
+Monocromo
+黑白灰
+Монохром
+
+Black, charcoal, grey and white. Sharp, minimal and effortless.
+Zwart, antraciet, grijs en wit. Strak en moeiteloos.
+Siyah, antrasit, gri ve beyaz. Keskin, sade, zahmetsiz.
+Schwarz, Anthrazit, Grau und Weiß. Klar, minimal, mühelos.
+Negro, antracita, gris y blanco. Limpio y sin esfuerzo.
+黑、炭灰、灰、白。利落、极简、不费力。
+Чёрный, графит, серый и белый. Чётко и без усилий.
+
+Earth Tones
+Aardetinten
+Toprak tonları
+Erdtöne
+Tonos tierra
+大地色
+Земляные тона
+
+Olive, rust, brown and cream: warm, grounded and autumnal.
+Olijf, roest, bruin en crème: warm en herfstig.
+Zeytin, pas, kahve ve krem: sıcak ve sonbahar havası.
+Oliv, Rost, Braun und Creme: warm und herbstlich.
+Oliva, óxido, marrón y crema: cálido y otoñal.
+橄榄、锈红、棕和奶油：温暖的秋日感。
+Олива, ржавый, коричневый и кремовый: тепло и по-осеннему.
+
+Denim & White
+Denim & wit
+Kot ve beyaz
+Denim & Weiß
+Vaquero y blanco
+牛仔配白
+Деним и белый
+
+Fresh, easy blue-and-white for relaxed days.
+Fris blauw-wit voor relaxte dagen.
+Rahat günler için ferah mavi-beyaz.
+Frisches Blau-Weiß für entspannte Tage.
+Azul y blanco frescos para días relajados.
+清爽蓝白，适合轻松日子。
+Свежий сине-белый для спокойных дней.
+
+Soft Neutrals
+Zachte neutralen
+Yumuşak nötrler
+Sanfte Neutraltöne
+Neutros suaves
+柔和中性色
+Мягкие нейтральные
+
+Tonal cream, stone, beige and camel. Quiet luxury.
+Crème, steen, beige en camel. Stille luxe.
+Krem, taş, bej ve taba tonları. Sade lüks.
+Creme, Stein, Beige und Camel. Leiser Luxus.
+Crema, piedra, beige y camel. Lujo discreto.
+奶油、石色、米和驼。低调奢华。
+Кремовый, камень, беж и кэмел. Тихая роскошь.
+
+Burgundy & Grey
+Bordeaux & grijs
+Bordo ve gri
+Bordeaux & Grau
+Burdeos y gris
+酒红配灰
+Бордо и серый
+
+A rich jewel tone layered over cool greys and black.
+Een diepe juweeltint op koel grijs en zwart.
+Serin gri ve siyah üstünde zengin bir mücevher tonu.
+Satter Juwelenton über kühlem Grau und Schwarz.
+Un tono joya sobre grises fríos y negro.
+浓郁宝石色叠在冷灰与黑上。
+Насыщенный самоцветный тон на сером и чёрном.
+
+Coastal Pop
+Kustaccent
+Sahil canlılığı
+Küsten-Pop
+Toque costero
+海岸亮色
+Морской акцент
+
+Forest & Cream
+Bos & crème
+Orman ve krem
+Wald & Creme
+Bosque y crema
+森林绿配奶油
+Лес и крем
+
+Deep greens with cream and brown leather. Calm and natural.
+Diep groen met crème en bruin leer. Rustig en natuurlijk.
+Koyu yeşil, krem ve kahve deri. Sakin ve doğal.
+Tiefes Grün mit Creme und braunem Leder. Ruhig, natürlich.
+Verdes profundos con crema y cuero marrón. Sereno.
+深绿配奶油与棕色皮革，沉静自然。
+Глубокая зелень с кремом и коричневой кожей. Спокойно.
+
+Soft Pastels
+Zachte pastels
+Yumuşak pasteller
+Zarte Pastelle
+Pasteles suaves
+柔和马卡龙
+Нежные пастели
+
+Light pinks, blues and lilacs with white. Bright but gentle.
+Lichtroze, blauw en lila met wit. Helder maar zacht.
+Açık pembe, mavi, leylak ve beyaz. Aydınlık ama yumuşak.
+Helles Rosa, Blau, Flieder mit Weiß. Hell, aber sanft.
+Rosas, azules y lilas claros con blanco. Luminoso y suave.
+浅粉、浅蓝、淡紫配白。明亮而温柔。
+Светло-розовый, голубой, сиреневый с белым. Нежно.
+
+Add some clothing photos to start creating outfits.
+Voeg kledingfoto's toe om te beginnen.
+Kombin için kıyafet fotoğrafı ekle.
+Füge Kleidungsfotos hinzu, um zu starten.
+Añade fotos de ropa para empezar.
+添加衣服照片即可开始搭配。
+Добавьте фото одежды, чтобы начать.
+
+Your locked piece needs a bottom to go with it. Add one, or unlock the piece.
+Je vergrendelde stuk heeft een broek of rok nodig. Voeg er een toe of ontgrendel.
+Kilitli parçaya bir alt gerekiyor. Ekle ya da kilidi aç.
+Das fixierte Teil braucht ein Unterteil. Hinzufügen oder entsperren.
+La prenda fijada necesita una parte de abajo. Añádela o desbloquea.
+锁定的单品需要一件下装。添加或解锁。
+К закреплённой вещи нужен низ. Добавьте или открепите.
+
+Your locked piece needs a top to go with it. Add one, or unlock the piece.
+Je vergrendelde stuk heeft een top nodig. Voeg er een toe of ontgrendel.
+Kilitli parçaya bir üst gerekiyor. Ekle ya da kilidi aç.
+Das fixierte Teil braucht ein Oberteil. Hinzufügen oder entsperren.
+La prenda fijada necesita una parte de arriba. Añádela o desbloquea.
+锁定的单品需要一件上装。添加或解锁。
+К закреплённой вещи нужен верх. Добавьте или открепите.
+
+To build an outfit TropFit needs at least one top and one bottom, or a dress. Add a top to get going.
+Voor een outfit heb je minstens een top en een broek of rok nodig, of een jurk. Voeg een top toe.
+Kombin için en az bir üst ve bir alt ya da bir elbise gerekir. Bir üst ekle.
+Für ein Outfit braucht es mindestens Ober- und Unterteil oder ein Kleid. Füge ein Oberteil hinzu.
+Hace falta al menos una parte de arriba y una de abajo, o un vestido. Añade una de arriba.
+搭配至少需要一件上装和一件下装，或一条连衣裙。请添加上装。
+Нужны верх и низ или платье. Добавьте верх.
+
+To build an outfit TropFit needs at least one top and one bottom, or a dress. Add a bottom to get going.
+Voor een outfit heb je minstens een top en een broek of rok nodig, of een jurk. Voeg een broek of rok toe.
+Kombin için en az bir üst ve bir alt ya da bir elbise gerekir. Bir alt ekle.
+Für ein Outfit braucht es mindestens Ober- und Unterteil oder ein Kleid. Füge ein Unterteil hinzu.
+Hace falta al menos una parte de arriba y una de abajo, o un vestido. Añade una de abajo.
+搭配至少需要一件上装和一件下装，或一条连衣裙。请添加下装。
+Нужны верх и низ или платье. Добавьте низ.
+
+No combination fits these settings. Try another occasion or weather, or unlock a piece.
+Geen combinatie past. Kies een andere gelegenheid of weer, of ontgrendel een stuk.
+Bu ayarlara uyan kombin yok. Başka durum/hava seç veya kilidi aç.
+Keine Kombination passt. Anderen Anlass oder Wetter wählen oder entsperren.
+Ninguna combinación encaja. Cambia ocasión o tiempo, o desbloquea.
+没有符合设置的组合。换个场合或天气，或解锁单品。
+Нет подходящих сочетаний. Смените случай или погоду либо открепите вещь.
+
+Fully on-palette: {x}
+Helemaal in palet: {x}
+Tam palete uygun: {x}
+Ganz in der Palette: {x}
+Totalmente en la paleta: {x}
+完全符合配色：{x}
+Полностью в палитре: {x}
+
+Only a few pieces are an exact match for {x}, so dressiness was relaxed slightly.
+Slechts enkele stukken passen precies bij {x}, dus de netheid is iets versoepeld.
+{x} için tam uyan az parça var; şıklık kuralı biraz gevşetildi.
+Nur wenige Teile passen genau zu {x}, daher etwas lockerer.
+Pocas prendas encajan con {x}, así que se relajó un poco la formalidad.
+与{x}完全匹配的单品很少，正式度略放宽。
+Под «{x}» подходит мало вещей, требования к нарядности смягчены.
+
+There weren’t enough pieces for this weather and occasion, so some rules were relaxed.
+Te weinig stukken voor dit weer en deze gelegenheid, dus regels versoepeld.
+Bu hava ve durum için parça az; bazı kurallar gevşetildi.
+Zu wenige Teile für Wetter und Anlass, daher gelockerte Regeln.
+Faltaban prendas para este tiempo y ocasión; se relajaron reglas.
+该天气和场合单品不足，部分规则已放宽。
+Вещей для этой погоды и случая мало, часть правил смягчена.
+
+You have no {x} in this palette, so the closest options were used.
+Je hebt geen {x} in dit palet; de dichtstbijzijnde zijn gebruikt.
+Bu palette {x} yok; en yakın seçenekler kullanıldı.
+Keine {x} in dieser Palette, daher die nächsten Alternativen.
+No tienes {x} en esta paleta; se usaron las más parecidas.
+该配色中没有{x}，已用最接近的。
+В этой палитре нет: {x}, взяты ближайшие варианты.
+
+tops or bottoms
+tops of broeken
+üst veya alt
+Oberteile oder Unterteile
+tops o pantalones
+上装或下装
+верхи или низы
+
+Muted
+Gedempt
+Soluk
+Gedeckt
+Apagado
+柔和
+Приглушённый
+
+Neutrals + one accent
+Neutraal + één accent
+Nötr + tek vurgu
+Neutral + ein Akzent
+Neutros + un acento
+中性色加一个亮点
+Нейтральные + акцент
+
+Split contrast
+Gesplitst contrast
+Ayrık kontrast
+Geteilter Kontrast
+Contraste dividido
+分裂对比
+Расщеплённый контраст
+
+Mixed colours
+Gemengde kleuren
+Karışık renkler
+Gemischte Farben
+Colores mezclados
+混合色
+Смешанные цвета
+
+Could not decode image
+Afbeelding niet leesbaar
+Görsel çözülemedi
+Bild nicht lesbar
+No se pudo leer la imagen
+无法解析图片
+Не удалось прочитать изображение
+
+White tee
+Wit T-shirt
+Beyaz tişört
+Weißes T-Shirt
+Camiseta blanca
+白T恤
+Белая футболка
+
+Breton stripe tee
+Bretons streepshirt
+Bretan çizgili tişört
+Bretonisches Streifenshirt
+Camiseta marinera
+海魂衫
+Тельняшка
+
+Light blue oxford shirt
+Lichtblauw oxfordhemd
+Açık mavi oxford gömlek
+Hellblaues Oxfordhemd
+Camisa oxford celeste
+浅蓝牛津衬衫
+Голубая рубашка оксфорд
+
+Black merino sweater
+Zwarte merinotrui
+Siyah merino kazak
+Schwarzer Merinopulli
+Jersey merino negro
+黑色美利奴毛衣
+Чёрный свитер из мериноса
+
+Rust knit
+Roestkleurige trui
+Kiremit triko
+Rostfarbener Strick
+Punto color óxido
+锈红针织衫
+Ржавый джемпер
+
+Sage linen tee
+Saliegroen linnen shirt
+Adaçayı keten tişört
+Salbeifarbenes Leinenshirt
+Camiseta de lino salvia
+鼠尾草绿亚麻T恤
+Льняная футболка шалфей
+
+Mid-wash jeans
+Mid-blauwe jeans
+Orta yıkama kot
+Mittelblaue Jeans
+Vaqueros azul medio
+中蓝牛仔裤
+Джинсы средней варки
+
+Black tailored trousers
+Zwarte pantalon
+Siyah kumaş pantolon
+Schwarze Anzughose
+Pantalón de vestir negro
+黑色西裤
+Чёрные классические брюки
+
+Beige chinos
+Beige chino
+Bej chino
+Beige Chinos
+Chinos beige
+米色卡其裤
+Бежевые чиносы
+
+Grey sweat shorts
+Grijze joggingshort
+Gri eşofman şortu
+Graue Sweatshorts
+Short gris de chándal
+灰色运动短裤
+Серые спортивные шорты
+
+Camel midi skirt
+Camel midirok
+Taba midi etek
+Camel Midirock
+Falda midi camel
+驼色中长裙
+Юбка миди кэмел
+
+Little black dress
+Zwart jurkje
+Siyah mini elbise
+Kleines Schwarzes
+Vestido negro básico
+小黑裙
+Маленькое чёрное платье
+
+Burgundy wrap dress
+Bordeaux wikkeljurk
+Bordo anvelop elbise
+Bordeauxrotes Wickelkleid
+Vestido cruzado burdeos
+酒红裹身裙
+Бордовое платье на запах
+
+Camel wool coat
+Camel wollen jas
+Taba yün kaban
+Camel Wollmantel
+Abrigo de lana camel
+驼色羊毛大衣
+Пальто кэмел
+
+Denim jacket
+Spijkerjasje
+Kot ceket
+Jeansjacke
+Cazadora vaquera
+牛仔外套
+Джинсовая куртка
+
+Navy blazer
+Marine blazer
+Lacivert blazer
+Marineblauer Blazer
+Americana marino
+藏青西装
+Синий блейзер
+
+White sneakers
+Witte sneakers
+Beyaz spor ayakkabı
+Weiße Sneaker
+Zapatillas blancas
+小白鞋
+Белые кроссовки
+
+Black ankle boots
+Zwarte enkellaarzen
+Siyah bot
+Schwarze Stiefeletten
+Botines negros
+黑色短靴
+Чёрные ботильоны
+
+Tan loafers
+Cognac loafers
+Taba loafer
+Cognacfarbene Loafer
+Mocasines camel
+棕色乐福鞋
+Коричневые лоферы
+
+Black heels
+Zwarte hakken
+Siyah topuklu
+Schwarze Pumps
+Tacones negros
+黑色高跟鞋
+Чёрные туфли на каблуке
+
+Tan leather bag
+Cognac leren tas
+Taba deri çanta
+Braune Ledertasche
+Bolso de cuero camel
+棕色皮包
+Коричневая кожаная сумка
+
+Black crossbody bag
+Zwarte crossbodytas
+Siyah çapraz çanta
+Schwarze Umhängetasche
+Bandolera negra
+黑色斜挎包
+Чёрная сумка кросс-боди
+
+TropFit · Outfits from your own closet
+TropFit · Outfits uit je eigen kast
+TropFit · Kendi dolabından kombinler
+TropFit · Outfits aus deinem Schrank
+TropFit · Conjuntos con tu armario
+TropFit · 用你的衣橱搭配
+TropFit · Образы из вашего гардероба
+
+# TropFit: outfit notes
+
+{x} family: {n}
+{x}-familie: {n}
+{x} ailesi: {n}
+{x}-Familie: {n}
+Familia {x}: {n}
+{x}色系：{n}
+Семейство {x}: {n}
+
+Neutral
+Neutraal
+Nötr
+Neutral
+Neutro
+中性
+Нейтральный
+
+Tonal
+Toon-op-toon
+Ton sür ton
+Ton in Ton
+Tono sobre tono
+同色系
+Тон в тон
+
+Colourful
+Kleurrijk
+Rengârenk
+Bunt
+Colorido
+多彩
+Яркая
+
+Rotation
+Afwisseling
+Dönüşüm
+Rotation
+Rotación
+轮换
+Ротация
+
+casual
+casual
+günlük
+lässig
+informal
+休闲
+повседневный
+
+active
+sportief
+spor
+sportlich
+deportivo
+运动
+спортивный
+
+smart casual
+smart casual
+şık günlük
+Smart Casual
+arreglado informal
+商务休闲
+смарт-кэжуал
+
+work
+werk
+iş
+Arbeit
+trabajo
+上班
+работа
+
+date night
+date
+randevu
+Date
+cita
+约会
+свидание
+
+formal
+formeel
+resmî
+formell
+formal
+正式
+парадный
+
