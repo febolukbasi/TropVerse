@@ -754,3 +754,13 @@ formal
 正式
 парадный
 
+# TropFit: coast
+
+Navy and white with a hit of coral: complementary contrast done right.
+Marine en wit met een vleug koraal: complementair contrast zoals het hoort.
+Lacivert ve beyaza bir tutam mercan: doğru tamamlayıcı kontrast.
+Marine und Weiß mit etwas Koralle: Komplementärkontrast richtig gemacht.
+Marino y blanco con un toque coral: contraste complementario bien hecho.
+藏青配白加一点珊瑚色：恰到好处的互补对比。
+Синий с белым и каплей кораллового: правильный комплементарный контраст.
+
