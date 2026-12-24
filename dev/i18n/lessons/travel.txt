@@ -9688,3 +9688,1989 @@ Puente del Cielo
 天空之桥
 Небесный мост
 
+# TravelTropia: things to do
+
+Mangrove kayak
+Kajakken door de mangroven
+Mangrovlarda kano
+Mangroven-Kajak
+Kayak por manglares
+红树林皮划艇
+Каяк по мангровам
+
+Island hopping tour
+Eilandhoptour
+Ada turu
+Inselhüpftour
+Tour de isla en isla
+跳岛游
+Тур по островам
+
+Big Lagoon kayak
+Kajakken in de Big Lagoon
+Büyük Lagünde kano
+Kajak in der Big Lagoon
+Kayak en la Gran Laguna
+大潟湖皮划艇
+Каяк по Большой лагуне
+
+Kawasan Falls canyoneering
+Canyoning bij de Kawasan-watervallen
+Kawasan Şelaleleri kanyon geçişi
+Canyoning an den Kawasan-Fällen
+Barranquismo en las cascadas Kawasan
+卡瓦山瀑布溪降
+Каньонинг на водопадах Кавасан
+
+Moalboal sardine run
+Sardineschool bij Moalboal
+Moalboal sardalya sürüsü
+Sardinenschwarm in Moalboal
+Banco de sardinas de Moalboal
+墨宝沙丁鱼风暴
+Косяк сардин в Моалбоале
+
+Red Fort
+Rode Fort
+Kızıl Kale
+Rotes Fort
+Fuerte Rojo
+红堡
+Красный форт
+
+Humayun's Tomb
+Graftombe van Humayun
+Hümayun Türbesi
+Humayuns Grabmal
+Tumba de Humayun
+胡马雍陵
+Гробница Хумаюна
+
+Chandni Chowk food walk
+Foodwandeling door Chandni Chowk
+Chandni Chowk lezzet turu
+Food-Tour durch Chandni Chowk
+Ruta de comida por Chandni Chowk
+月光集市美食漫步
+Гастропрогулка по Чандни-Чоук
+
+Taj Mahal at sunrise
+Taj Mahal bij zonsopkomst
+Gün doğumunda Tac Mahal
+Taj Mahal bei Sonnenaufgang
+Taj Mahal al amanecer
+日出时的泰姬陵
+Тадж-Махал на рассвете
+
+Agra Fort
+Fort van Agra
+Agra Kalesi
+Fort Agra
+Fuerte de Agra
+阿格拉堡
+Форт Агры
+
+Amber Fort
+Amber Fort
+Amber Kalesi
+Fort Amber
+Fuerte Amber
+琥珀堡
+Форт Амбер
+
+Hawa Mahal
+Hawa Mahal
+Rüzgâr Sarayı
+Palast der Winde
+Palacio de los Vientos
+风之宫
+Дворец ветров
+
+City Palace
+Stadspaleis
+Şehir Sarayı
+Stadtpalast
+Palacio de la Ciudad
+城市宫殿
+Городской дворец
+
+Palolem beach
+Strand van Palolem
+Palolem plajı
+Palolem-Strand
+Playa de Palolem
+帕洛林海滩
+Пляж Палолем
+
+Old Goa churches
+Kerken van Old Goa
+Eski Goa kiliseleri
+Kirchen von Alt-Goa
+Iglesias de la Vieja Goa
+果阿老城教堂
+Церкви Старого Гоа
+
+Sunset beach shack
+Strandtent bij zonsondergang
+Gün batımında sahil barı
+Strandbar bei Sonnenuntergang
+Chiringuito al atardecer
+日落海滩小屋
+Пляжное кафе на закате
+
+Backwater houseboat
+Woonboot op de backwaters
+Backwater tekne evi
+Hausboot in den Backwaters
+Casa flotante en los canales
+回水船屋
+Плавучий дом по заводям
+
+Ayurvedic spa
+Ayurvedische spa
+Ayurveda spası
+Ayurveda-Spa
+Spa ayurvédico
+阿育吠陀水疗
+Аюрведический спа
+
+Chinese fishing nets
+Chinese visnetten
+Çin balık ağları
+Chinesische Fischernetze
+Redes de pesca chinas
+中国渔网
+Китайские рыболовные сети
+
+Temple of the Tooth
+Tempel van de Tand
+Diş Tapınağı
+Zahntempel
+Templo del Diente
+佛牙寺
+Храм Зуба Будды
+
+Royal Botanical Gardens
+Koninklijke botanische tuin
+Kraliyet Botanik Bahçesi
+Königlicher Botanischer Garten
+Real Jardín Botánico
+皇家植物园
+Королевский ботанический сад
+
+Nine Arches Bridge
+Negenbogenbrug
+Dokuz Kemerli Köprü
+Nine Arches Bridge (Neunbogenbrücke)
+Puente de los Nueve Arcos
+九拱桥
+Девятиарочный мост
+
+Little Adam's Peak
+Little Adam's Peak
+Küçük Adem Tepesi
+Der Little Adam's Peak
+Pequeño Pico de Adán
+小亚当峰
+Малый пик Адама
+
+Scenic train ride
+Panoramische treinrit
+Manzaralı tren yolculuğu
+Panorama-Zugfahrt
+Viaje en tren panorámico
+观景火车之旅
+Живописная поездка на поезде
+
+Coconut Tree Hill
+Coconut Tree Hill
+Hindistan Cevizi Tepesi
+Kokospalmenhügel
+Colina de los cocoteros
+椰树山
+Холм кокосовых пальм
+
+Durbar Square
+Durbarplein
+Durbar Meydanı
+Durbar-Platz
+Plaza Durbar
+杜巴广场
+Площадь Дурбар
+
+Boudhanath Stupa
+Stoepa van Boudhanath
+Boudhanath Stupası
+Boudhanath-Stupa
+Estupa de Boudhanath
+博达哈大佛塔
+Ступа Боуднатх
+
+Swayambhunath
+Swayambhunath-tempel
+Swayambhunath Tapınağı
+Swayambhunath-Tempel
+Templo Swayambhunath
+斯瓦扬布纳特寺
+Сваямбунатх
+
+Phewa Lake boating
+Varen op het Phewameer
+Phewa Gölü'nde kayık
+Bootfahren auf dem Phewa-See
+Barca en el lago Phewa
+费瓦湖泛舟
+Лодки на озере Фева
+
+Sarangkot sunrise
+Zonsopkomst op Sarangkot
+Sarangkot'ta gün doğumu
+Sonnenaufgang in Sarangkot
+Amanecer en Sarangkot
+萨朗科日出
+Рассвет на Сарангкоте
+
+Burj Khalifa
+De Burj Khalifa beklimmen
+Burj Khalifa gezisi
+Besuch des Burj Khalifa
+Visita al Burj Khalifa
+登哈利法塔
+Подъём на Бурдж-Халифа
+
+Desert safari
+Woestijnsafari
+Çöl safarisi
+Wüstensafari
+Safari por el desierto
+沙漠冲沙
+Сафари по пустыне
+
+Dubai Mall & fountains
+Dubai Mall & fonteinen
+Dubai Mall ve fıskiyeler
+Dubai Mall & Wasserspiele
+Dubai Mall y fuentes
+迪拜购物中心与喷泉
+Dubai Mall и фонтаны
+
+Jumeirah beach
+Jumeirah-strand
+Jumeirah plajı
+Jumeirah-Strand
+Playa de Jumeirah
+朱美拉海滩
+Пляж Джумейра
+
+Sheikh Zayed Grand Mosque
+Sjeik Zayed-moskee
+Şeyh Zayed Ulu Camii
+Scheich-Zayid-Moschee
+Gran Mezquita Sheikh Zayed
+谢赫扎耶德大清真寺
+Мечеть шейха Зайда
+
+Louvre Abu Dhabi
+Louvre Abu Dhabi
+Louvre Abu Dabi Müzesi
+Louvre Abu Dhabi Museum
+Museo Louvre Abu Dabi
+阿布扎比卢浮宫
+Лувр Абу-Даби
+
+Ferrari World
+Ferrari World
+Ferrari World eğlence parkı
+Freizeitpark Ferrari World
+Parque Ferrari World
+法拉利世界主题公园
+Парк Ferrari World
+
+Citadel
+Citadel
+Kale
+Zitadelle
+Ciudadela
+城堡
+Цитадель
+
+Roman Theatre
+Romeins theater
+Roma Tiyatrosu
+Römisches Theater
+Teatro romano
+罗马剧场
+Римский театр
+
+Petra Treasury & Monastery hike
+Wandeling naar de Schatkamer en het Klooster van Petra
+Petra Hazine ve Manastır yürüyüşü
+Wanderung zu Schatzhaus & Kloster in Petra
+Ruta al Tesoro y el Monasterio de Petra
+佩特拉宝库与修道院徒步
+Поход к Казне и Монастырю Петры
+
+Petra by Night
+Petra by Night
+Gece Petra
+Petra bei Nacht
+Petra de noche
+佩特拉之夜
+Ночная Петра
+
+Jeep desert tour
+Woestijntour per jeep
+Jeeple çöl turu
+Jeeptour durch die Wüste
+Tour en jeep por el desierto
+吉普车沙漠之旅
+Джип-тур по пустыне
+
+Bedouin camp stargazing
+Sterrenkijken bij een bedoeïenenkamp
+Bedevi kampında yıldız izleme
+Sterne gucken im Beduinencamp
+Ver estrellas en un campamento beduino
+贝都因营地观星
+Звёзды в лагере бедуинов
+
+Float in the Dead Sea
+Drijven in de Dode Zee
+Ölü Deniz'de yüzme
+Im Toten Meer treiben
+Flotar en el mar Muerto
+死海漂浮
+Полежать на воде Мёртвого моря
+
+Mud spa treatment
+Modderbehandeling
+Çamur bakımı
+Schlammbehandlung im Spa
+Tratamiento de barro
+泥浆水疗
+Грязевые процедуры
+
+Overwater villa stay
+Verblijf in een watervilla
+Su üstü villada konaklama
+Aufenthalt in einer Überwasservilla
+Estancia en villa sobre el agua
+水上别墅住宿
+Отдых на вилле над водой
+
+Snorkel the house reef
+Snorkelen bij het huisrif
+Otel resifinde şnorkel
+Schnorcheln am Hausriff
+Esnórquel en el arrecife del hotel
+住家礁浮潜
+Снорклинг у домашнего рифа
+
+Sandbank picnic
+Picknick op een zandbank
+Kum adasında piknik
+Picknick auf der Sandbank
+Pícnic en un banco de arena
+沙洲野餐
+Пикник на песчаной отмели
+
+Opera House
+Operahuis
+Opera Binası
+Opernhaus
+Teatro de la Ópera
+歌剧院
+Оперный театр
+
+Harbour Bridge climb
+Harbour Bridge beklimmen
+Harbour Bridge tırmanışı
+Harbour Bridge besteigen
+Escalada al Harbour Bridge
+攀登海港大桥
+Подъём на Харбор-Бридж
+
+Bondi to Coogee walk
+Wandeling Bondi–Coogee
+Bondi–Coogee yürüyüşü
+Küstenweg Bondi–Coogee
+Paseo de Bondi a Coogee
+邦迪到库吉海滨步道
+Прогулка Бонди — Куджи
+
+Taronga Zoo
+Dierentuin Taronga
+Taronga Hayvanat Bahçesi
+Taronga-Zoo
+Zoológico Taronga
+塔龙加动物园
+Зоопарк Таронга
+
+Laneways & coffee
+Steegjes & koffie
+Ara sokaklar ve kahve
+Gassen & Kaffee
+Callejones y café
+小巷与咖啡
+Переулки и кофе
+
+Queen Victoria Market
+Queen Victoria Market
+Queen Victoria Pazarı
+Der Queen Victoria Market
+Mercado Queen Victoria
+维多利亚女王市场
+Рынок королевы Виктории
+
+Yarra Valley wine
+Wijnen in de Yarra Valley
+Yarra Vadisi şarapları
+Weine im Yarra Valley
+Vinos del valle de Yarra
+雅拉谷品酒
+Вина долины Ярра
+
+Great Barrier Reef snorkel
+Snorkelen op het Great Barrier Reef
+Büyük Set Resifi'nde şnorkel
+Schnorcheln am Great Barrier Reef
+Esnórquel en la Gran Barrera
+大堡礁浮潜
+Снорклинг на Большом Барьерном рифе
+
+Daintree rainforest
+Regenwoud van Daintree
+Daintree yağmur ormanı
+Daintree-Regenwald
+Selva de Daintree
+丹翠雨林
+Дождевой лес Дейнтри
+
+Uluru base walk
+Wandeling rond Uluru
+Uluru etek yürüyüşü
+Rundweg am Uluru
+Paseo alrededor de Uluru
+乌鲁鲁环山步道
+Прогулка вокруг Улуру
+
+Field of Light at sunset
+Field of Light bij zonsondergang
+Gün batımında Işık Tarlası
+Lichtfeld bei Sonnenuntergang
+Campo de Luz al atardecer
+日落时的原野星光装置
+«Поле света» на закате
+
+Twelve Apostles
+Twaalf Apostelen
+On İki Havari kayaları
+Die Zwölf Apostel
+Los Doce Apóstoles
+十二使徒岩
+Двенадцать апостолов
+
+Rainforest walk
+Regenwoudwandeling
+Yağmur ormanı yürüyüşü
+Regenwaldwanderung
+Paseo por la selva
+雨林漫步
+Прогулка по дождевому лесу
+
+Surfers Paradise
+Surfers Paradise
+Surfers Paradise plajı
+Der Strand Surfers Paradise
+Playa de Surfers Paradise
+冲浪者天堂
+Пляж Серферс-Парадайс
+
+Theme parks
+Pretparken
+Tema parkları
+Freizeitparks
+Parques temáticos
+主题公园
+Тематические парки
+
+Sky Tower
+Sky Tower
+Sky Tower kulesi
+Der Sky Tower
+Torre Sky Tower
+天空塔
+Башня Скай-Тауэр
+
+Waiheke Island wine
+Wijn op Waiheke Island
+Waiheke Adası şarapları
+Wein auf Waiheke Island
+Vino en la isla Waiheke
+激流岛品酒
+Вино на острове Уаихеке
+
+Bungee jump
+Bungeejumpen
+Bungee atlayışı
+Bungeesprung
+Salto en bungee
+蹦极
+Прыжок на тарзанке
+
+Skyline gondola
+Skyline-gondel
+Skyline teleferiği
+Skyline-Gondel
+Góndola Skyline
+天际线缆车
+Канатка Skyline
+
+Ski The Remarkables
+Skiën op The Remarkables
+The Remarkables'ta kayak
+Skifahren an The Remarkables
+Esquí en The Remarkables
+卓越山脉滑雪
+Лыжи в горах Remarkables
+
+Geothermal parks
+Geothermische parken
+Jeotermal parklar
+Geothermalparks
+Parques geotérmicos
+地热公园
+Геотермальные парки
+
+Māori cultural evening
+Māori-cultuuravond
+Maori kültür gecesi
+Māori-Kulturabend
+Velada cultural maorí
+毛利文化之夜
+Вечер культуры маори
+
+Hobbiton tour
+Hobbiton-tour
+Hobbiton turu
+Hobbiton-Tour
+Visita a Hobbiton
+霍比屯之旅
+Тур в Хоббитон
+
+Key Summit hike
+Wandeling naar Key Summit
+Key Summit yürüyüşü
+Wanderung zum Key Summit
+Subida a Key Summit
+基峰步道
+Поход на Ки-Саммит
+
+Roys Peak hike
+Wandeling op Roys Peak
+Roys Peak yürüyüşü
+Wanderung auf den Roys Peak
+Subida a Roys Peak
+罗伊峰徒步
+Поход на Ройс-Пик
+
+Ski Cardrona
+Skiën in Cardrona
+Cardrona'da kayak
+Skifahren in Cardrona
+Esquí en Cardrona
+卡德罗纳滑雪
+Лыжи в Кардроне
+
+Central Park
+Central Park
+Central Park gezisi
+Der Central Park
+Central Park de Nueva York
+中央公园
+Центральный парк
+
+Statue of Liberty
+Vrijheidsbeeld
+Özgürlük Heykeli
+Freiheitsstatue
+Estatua de la Libertad
+自由女神像
+Статуя Свободы
+
+Broadway show
+Broadwayshow
+Broadway gösterisi
+Broadway-Show
+Musical de Broadway
+百老汇演出
+Шоу на Бродвее
+
+Brooklyn Bridge walk
+Wandeling over de Brooklyn Bridge
+Brooklyn Köprüsü yürüyüşü
+Spaziergang über die Brooklyn Bridge
+Paseo por el puente de Brooklyn
+漫步布鲁克林大桥
+Прогулка по Бруклинскому мосту
+
+The Met
+The Met
+Metropolitan Müzesi
+Das Metropolitan Museum
+Museo Metropolitano
+大都会艺术博物馆
+Метрополитен-музей
+
+Hollywood sign hike
+Wandeling naar het Hollywood-bord
+Hollywood tabelası yürüyüşü
+Wanderung zum Hollywood-Schild
+Ruta al letrero de Hollywood
+徒步看好莱坞标志
+Поход к знаку «Голливуд»
+
+Santa Monica pier
+Pier van Santa Monica
+Santa Monica iskelesi
+Santa-Monica-Pier
+Muelle de Santa Mónica
+圣莫尼卡码头
+Пирс Санта-Моники
+
+Getty Center
+Getty Center
+Getty Merkezi
+Das Getty Center
+El Centro Getty
+盖蒂中心
+Центр Гетти
+
+Golden Gate Bridge
+Golden Gate Bridge
+Golden Gate Köprüsü
+Die Golden Gate Bridge
+Puente Golden Gate
+金门大桥
+Мост Золотые Ворота
+
+Alcatraz
+Alcatraz
+Alcatraz Adası
+Gefängnisinsel Alcatraz
+La prisión de Alcatraz
+恶魔岛
+Тюрьма Алькатрас
+
+Napa Valley wine
+Wijn in Napa Valley
+Napa Vadisi şarapları
+Wein im Napa Valley
+Vino en el valle de Napa
+纳帕谷品酒
+Вина долины Напа
+
+The Strip
+De Strip
+Las Vegas Strip
+Der Las Vegas Strip
+El Strip de Las Vegas
+拉斯维加斯大道
+Лас-Вегас-Стрип
+
+Red Rock Canyon
+Red Rock Canyon
+Kızıl Kaya Kanyonu
+Der Red Rock Canyon
+Cañón de Red Rock
+红岩峡谷
+Каньон Ред-Рок
+
+South Rim sunrise
+Zonsopkomst op de South Rim
+Güney yakasında gün doğumu
+Sonnenaufgang am South Rim
+Amanecer en el borde sur
+南缘日出
+Рассвет на Южном краю
+
+Bright Angel trail
+Bright Angel-pad
+Bright Angel patikası
+Bright-Angel-Weg
+Sendero Bright Angel
+光明天使步道
+Тропа Брайт-Энджел
+
+Yosemite Valley
+Yosemite Valley
+Yosemite Vadisi
+Das Yosemite-Tal
+Valle de Yosemite
+优胜美地山谷
+Долина Йосемити
+
+Mist Trail hike
+Wandeling over de Mist Trail
+Mist Trail yürüyüşü
+Wanderung auf dem Mist Trail
+Ruta del Mist Trail
+迷雾步道徒步
+Поход по тропе Mist Trail
+
+South Beach
+South Beach
+South Beach plajı
+Der South Beach
+Playa South Beach
+南海滩
+Пляж Саут-Бич
+
+Wynwood Walls
+Wynwood Walls
+Wynwood duvar resimleri
+Die Wynwood Walls
+Murales de Wynwood Walls
+温伍德涂鸦墙
+Стены Уинвуда
+
+Little Havana
+Little Havana
+Küçük Havana
+Das Viertel Little Havana
+La Pequeña Habana
+小哈瓦那
+Маленькая Гавана
+
+Walt Disney World
+Walt Disney World
+Walt Disney World parkı
+Die Walt Disney World
+Parque Walt Disney World
+迪士尼世界
+Парк Walt Disney World
+
+Universal Orlando
+Universal Orlando
+Universal Orlando parkı
+Universal Orlando Resort
+Parque Universal Orlando
+奥兰多环球影城
+Universal в Орландо
+
+Waikiki beach
+Waikiki-strand
+Waikiki plajı
+Waikiki-Strand
+Playa de Waikiki
+威基基海滩
+Пляж Вайкики
+
+Diamond Head hike
+Wandeling op Diamond Head
+Diamond Head yürüyüşü
+Wanderung auf den Diamond Head
+Subida a Diamond Head
+钻石头山徒步
+Поход на Даймонд-Хед
+
+Pearl Harbor
+Pearl Harbor
+Pearl Harbor anıtı
+Gedenkstätte Pearl Harbor
+Memorial de Pearl Harbor
+珍珠港
+Пёрл-Харбор
+
+Ski Aspen Snowmass
+Skiën in Aspen Snowmass
+Aspen Snowmass'ta kayak
+Skifahren in Aspen Snowmass
+Esquí en Aspen Snowmass
+阿斯彭滑雪
+Лыжи в Аспене
+
+Maroon Bells
+Maroon Bells
+Maroon Bells zirveleri
+Die Maroon Bells
+Picos Maroon Bells
+栗色钟峰
+Горы Марун-Беллс
+
+French Quarter
+French Quarter
+Fransız Mahallesi
+French Quarter (Französisches Viertel)
+Barrio Francés
+法国区
+Французский квартал
+
+Jazz on Frenchmen Street
+Jazz op Frenchmen Street
+Frenchmen Caddesi'nde caz
+Jazz in der Frenchmen Street
+Jazz en Frenchmen Street
+法国人街爵士乐
+Джаз на Френчмен-стрит
+
+Creole cooking class
+Creoolse kookles
+Kreol yemek dersi
+Kreolischer Kochkurs
+Clase de cocina criolla
+克里奥尔烹饪课
+Урок креольской кухни
+
+Stanley Park
+Stanley Park
+Stanley Parkı
+Der Stanley Park
+Parque Stanley
+斯坦利公园
+Парк Стэнли
+
+Granville Island market
+Markt op Granville Island
+Granville Island pazarı
+Markt auf Granville Island
+Mercado de Granville Island
+格兰维尔岛市场
+Рынок на Грэнвилл-Айленд
+
+Capilano suspension bridge
+Hangbrug van Capilano
+Capilano asma köprüsü
+Capilano-Hängebrücke
+Puente colgante de Capilano
+卡皮拉诺吊桥
+Подвесной мост Капилано
+
+Lake Louise
+Lake Louise
+Louise Gölü
+Der Lake Louise
+Lago Louise
+路易斯湖
+Озеро Луиз
+
+Moraine Lake
+Moraine Lake
+Moraine Gölü
+Der Moraine Lake
+Lago Moraine
+梦莲湖
+Озеро Морейн
+
+Banff Gondola
+Banff-gondel
+Banff teleferiği
+Banff-Gondel
+Góndola de Banff
+班夫缆车
+Канатка Банфа
+
+Ski Sunshine Village
+Skiën in Sunshine Village
+Sunshine Village'da kayak
+Skifahren in Sunshine Village
+Esquí en Sunshine Village
+阳光村滑雪
+Лыжи в Саншайн-Виллидж
+
+Ski Whistler Blackcomb
+Skiën in Whistler Blackcomb
+Whistler Blackcomb'da kayak
+Skifahren in Whistler Blackcomb
+Esquí en Whistler Blackcomb
+惠斯勒黑梳山滑雪
+Лыжи в Уистлер-Блэккомб
+
+Peak 2 Peak gondola
+Peak 2 Peak-gondel
+Peak 2 Peak teleferiği
+Peak-2-Peak-Gondel
+Góndola Peak 2 Peak
+峰到峰缆车
+Канатка Peak 2 Peak
+
+CN Tower
+CN Tower
+CN Kulesi
+Der CN Tower
+Torre CN
+加拿大国家电视塔
+Башня Си-Эн Тауэр
+
+Niagara Falls day trip
+Dagtrip naar de Niagarawatervallen
+Niagara Şelalesi'ne günübirlik
+Tagesausflug zu den Niagarafällen
+Excursión a las cataratas del Niágara
+尼亚加拉瀑布一日游
+Поездка к Ниагарскому водопаду
+
+Kensington Market
+Kensington Market
+Kensington Pazarı
+Der Kensington Market
+Barrio de Kensington Market
+肯辛顿市场
+Кенсингтонский рынок
+
+Old Montreal
+Oud-Montreal
+Eski Montreal
+Alt-Montreal
+Viejo Montreal
+蒙特利尔老城
+Старый Монреаль
+
+Mount Royal
+Mount Royal
+Royal Tepesi
+Der Mont Royal
+Monte Royal
+皇家山
+Гора Мон-Руаяль
+
+Bagels & poutine
+Bagels & poutine
+Simit ve poutine
+Bagels & Poutine
+Bagels y poutine
+贝果与肉汁奶酪薯条
+Бейглы и путин
+
+Old Québec walls
+Muren van Oud-Québec
+Eski Québec surları
+Stadtmauern von Alt-Québec
+Murallas del Viejo Quebec
+魁北克老城城墙
+Стены Старого Квебека
+
+Montmorency Falls
+Montmorency-waterval
+Montmorency Şelalesi
+Montmorency-Fälle
+Cataratas de Montmorency
+蒙特伦西瀑布
+Водопад Монморанси
+
+Zócalo & Templo Mayor
+Zócalo & Templo Mayor
+Zócalo Meydanı ve Templo Mayor
+Zócalo & Templo Mayor Museum
+Zócalo y Templo Mayor
+宪法广场与大神庙
+Сокало и Темпло-Майор
+
+Frida Kahlo Museum
+Frida Kahlomuseum
+Frida Kahlo Müzesi
+Frida-Kahlo-Museum
+Museo Frida Kahlo
+弗里达·卡罗博物馆
+Музей Фриды Кало
+
+Teotihuacan pyramids
+Piramides van Teotihuacan
+Teotihuacan piramitleri
+Pyramiden von Teotihuacan
+Pirámides de Teotihuacán
+特奥蒂瓦坎金字塔
+Пирамиды Теотиуакана
+
+Taco tour
+Tacotour
+Taco turu
+Taco-Tour
+Ruta de tacos
+塔可美食之旅
+Тако-тур
+
+Hotel zone beaches
+Stranden van de hotelzone
+Otel bölgesi plajları
+Strände der Hotelzone
+Playas de la zona hotelera
+酒店区海滩
+Пляжи отельной зоны
+
+Isla Mujeres
+Isla Mujeres
+Mujeres Adası
+Die Isla Mujeres
+La isla Mujeres
+女人岛
+Остров Мухерес
+
+Cenote swim
+Zwemmen in een cenote
+Cenote'de yüzme
+Baden in einer Cenote
+Baño en un cenote
+天然井游泳
+Купание в сеноте
+
+Tulum ruins by the sea
+Ruïnes van Tulum aan zee
+Deniz kıyısındaki Tulum kalıntıları
+Ruinen von Tulum am Meer
+Ruinas de Tulum junto al mar
+海边的图卢姆遗址
+Руины Тулума у моря
+
+Gran Cenote
+Gran Cenote
+Büyük Cenote
+Die Gran Cenote
+El Gran Cenote
+大天然井
+Гранд-сеноте
+
+Beach yoga
+Yoga op het strand
+Plajda yoga
+Yoga am Strand
+Yoga en la playa
+海滩瑜伽
+Йога на пляже
+
+Monte Albán
+Monte Albán
+Monte Albán antik kenti
+Ruinenstadt Monte Albán
+Zona arqueológica de Monte Albán
+阿尔班山遗址
+Монте-Альбан
+
+Mezcal tasting
+Mezcal proeven
+Mezcal tadımı
+Mezcal-Verkostung
+Cata de mezcal
+龙舌兰酒品鉴
+Дегустация мескаля
+
+Mercado 20 de Noviembre
+Markt 20 de Noviembre
+20 de Noviembre pazarı
+Markthalle 20 de Noviembre
+Mercado 20 de Noviembre (comida)
+11月20日市场
+Рынок 20 ноября
+
+Arenal volcano hike
+Wandeling bij de Arenalvulkaan
+Arenal Yanardağı yürüyüşü
+Wanderung am Vulkan Arenal
+Senderismo en el volcán Arenal
+阿雷纳尔火山徒步
+Поход у вулкана Ареналь
+
+Hot springs
+Warmwaterbronnen
+Kaplıcalar
+Heiße Quellen
+Aguas termales
+温泉
+Горячие источники
+
+Hanging bridges
+Hangbruggen
+Asma köprüler
+Hängebrücken
+Puentes colgantes
+吊桥步道
+Подвесные мосты
+
+National park wildlife
+Dieren in het nationaal park
+Milli parkta yaban hayatı
+Tierwelt im Nationalpark
+Fauna del parque nacional
+国家公园观野生动物
+Звери в нацпарке
+
+Beach day
+Stranddag
+Plaj günü
+Strandtag
+Día de playa
+海滩日
+Пляжный день
+
+Cloud forest
+Nevelwoud
+Bulut ormanı
+Nebelwald
+Bosque nuboso
+云雾森林
+Туманный лес
+
+Zipline canopy tour
+Zipline door de boomtoppen
+Ağaç tepelerinde zipline
+Zipline durch die Baumkronen
+Tirolina por las copas
+树冠滑索
+Зиплайн над кронами
+
+Miraflores cliffs
+Kliffen van Miraflores
+Miraflores yamaçları
+Klippen von Miraflores
+Acantilados de Miraflores
+观花埠悬崖
+Утёсы Мирафлореса
+
+Ceviche lunch
+Ceviche-lunch
+Ceviche öğle yemeği
+Ceviche zum Mittag
+Almuerzo de ceviche
+酸橘汁腌鱼午餐
+Обед с севиче
+
+Barranco art district
+Kunstwijk Barranco
+Barranco sanat mahallesi
+Künstlerviertel Barranco
+Barrio artístico de Barranco
+巴兰科艺术区
+Арт-район Барранко
+
+Plaza de Armas
+Plaza de Armas
+Armas Meydanı
+Die Plaza de Armas
+La Plaza de Armas
+武器广场
+Площадь Армас
+
+Rainbow Mountain
+Regenboogberg
+Gökkuşağı Dağı
+Regenbogenberg
+Montaña de Siete Colores
+彩虹山
+Радужная гора
+
+Sacred Valley
+Heilige Vallei
+Kutsal Vadi
+Heiliges Tal
+Valle Sagrado
+圣谷
+Священная долина
+
+Machu Picchu citadel
+Citadel van Machu Picchu
+Machu Picchu antik kenti
+Zitadelle Machu Picchu
+Ciudadela de Machu Picchu
+马丘比丘古城
+Цитадель Мачу-Пикчу
+
+Huayna Picchu climb
+Huayna Picchu beklimmen
+Huayna Picchu tırmanışı
+Aufstieg zum Huayna Picchu
+Subida al Huayna Picchu
+攀登瓦纳比丘
+Подъём на Уайна-Пикчу
+
+Uros floating islands
+Drijvende eilanden van de Uros
+Uros yüzen adaları
+Schwimmende Uros-Inseln
+Islas flotantes de los uros
+乌鲁斯浮岛
+Плавучие острова урос
+
+Taquile island
+Eiland Taquile
+Taquile Adası
+Insel Taquile
+Isla Taquile
+塔基莱岛
+Остров Такиле
+
+Christ the Redeemer
+Christus de Verlosser
+Kurtarıcı İsa heykeli
+Christus der Erlöser
+Cristo Redentor
+基督像
+Статуя Христа-Искупителя
+
+Sugarloaf Mountain
+Suikerbroodberg
+Pan de Azúcar Dağı
+Zuckerhut
+Pan de Azúcar
+面包山
+Сахарная голова
+
+Copacabana & Ipanema
+Copacabana & Ipanema
+Copacabana ve Ipanema
+Copacabana & Ipanema-Strand
+Copacabana e Ipanema
+科帕卡巴纳与伊帕内玛
+Копакабана и Ипанема
+
+Iguaçu Falls
+Iguaçu-watervallen
+Iguazu Şelaleleri
+Iguazú-Wasserfälle
+Cataratas del Iguazú
+伊瓜苏瀑布
+Водопады Игуасу
+
+Devil's Throat walkway
+Vlonderpad Duivelskeel
+Şeytan Boğazı yürüyüş yolu
+Steg zum Teufelsschlund
+Pasarela de la Garganta del Diablo
+魔鬼咽喉栈道
+Мостки к Глотке дьявола
+
+Pelourinho old town
+Oude stad Pelourinho
+Pelourinho eski şehri
+Altstadt Pelourinho
+Casco antiguo de Pelourinho
+佩洛尼奥老城
+Старый город Пелоуринью
+
+Praia do Forte
+Praia do Forte
+Praia do Forte sahil kasabası
+Der Küstenort Praia do Forte
+Playa do Forte
+福蒂海滩
+Прая-ду-Форти
+
+San Telmo market
+Markt van San Telmo
+San Telmo pazarı
+Markt von San Telmo
+Mercado de San Telmo
+圣特尔莫市场
+Рынок Сан-Тельмо
+
+Tango show
+Tangoshow
+Tango gösterisi
+Tango-Show
+Espectáculo de tango
+探戈表演
+Танго-шоу
+
+La Boca
+La Boca
+La Boca mahallesi
+Das Viertel La Boca
+Barrio de La Boca
+博卡区
+Район Ла-Бока
+
+Steakhouse dinner
+Steakdiner
+Et restoranında akşam yemeği
+Abendessen im Steakhaus
+Cena en una parrilla
+牛排晚餐
+Ужин в стейк-хаусе
+
+Malbec winery tour
+Malbec-wijntour
+Malbec şaraphane turu
+Malbec-Weingutstour
+Ruta de bodegas de Malbec
+马尔贝克酒庄之旅
+Тур по винодельням мальбека
+
+Aconcagua viewpoint
+Uitzichtpunt op de Aconcagua
+Aconcagua seyir noktası
+Aussichtspunkt zum Aconcagua
+Mirador del Aconcagua
+阿空加瓜观景点
+Смотровая на Аконкагуа
+
+Laguna de los Tres hike (Fitz Roy)
+Wandeling naar Laguna de los Tres (Fitz Roy)
+Laguna de los Tres yürüyüşü (Fitz Roy)
+Wanderung zur Laguna de los Tres (Fitz Roy)
+Ruta a la Laguna de los Tres (Fitz Roy)
+三湖徒步（菲茨罗伊峰）
+Поход к Лагуне-де-лос-Трес (Фицрой)
+
+Laguna Torre hike
+Wandeling naar Laguna Torre
+Laguna Torre yürüyüşü
+Wanderung zur Laguna Torre
+Ruta a la Laguna Torre
+托雷湖徒步
+Поход к Лагуне-Торре
+
+Day trip to the Perito Moreno glacier (3 h each way via El Calafate)
+Dagtrip naar de Perito Moreno-gletsjer (3 u enkele reis via El Calafate)
+Perito Moreno Buzulu'na günübirlik (El Calafate üzerinden tek yön 3 sa)
+Tagesausflug zum Perito-Moreno-Gletscher (je 3 h über El Calafate)
+Excursión al glaciar Perito Moreno (3 h por trayecto vía El Calafate)
+莫雷诺冰川一日游（经埃尔卡拉法特单程 3 小时）
+Поездка на ледник Перито-Морено (по 3 ч в одну сторону через Эль-Калафате)
+
+Cerro Campanario
+Cerro Campanario
+Campanario Tepesi
+Der Cerro Campanario
+Cerro Campanario (mirador)
+钟楼山观景台
+Гора Серро-Кампанарио
+
+Ski Cerro Catedral
+Skiën op Cerro Catedral
+Cerro Catedral'de kayak
+Skifahren am Cerro Catedral
+Esquí en Cerro Catedral
+大教堂山滑雪
+Лыжи на Серро-Катедраль
+
+Chocolate shops
+Chocoladewinkels
+Çikolata dükkânları
+Schokoladenläden
+Chocolaterías
+巧克力店
+Шоколадные лавки
+
+Tierra del Fuego National Park
+Nationaal park Vuurland
+Tierra del Fuego Milli Parkı
+Nationalpark Feuerland
+Parque Nacional Tierra del Fuego
+火地岛国家公园
+Нацпарк Огненная Земля
+
+Beagle Channel cruise
+Cruise op het Beaglekanaal
+Beagle Kanalı turu
+Fahrt auf dem Beagle-Kanal
+Crucero por el canal Beagle
+比格尔海峡游船
+Круиз по проливу Бигля
+
+End of the World train
+Trein van het einde van de wereld
+Dünyanın Sonu treni
+Zug am Ende der Welt
+Tren del Fin del Mundo
+世界尽头小火车
+Поезд на краю света
+
+Zodiac landing at Neko Harbour
+Zodiaclanding in Neko Harbour
+Neko Limanı'na zodyak botla çıkış
+Zodiac-Landung in Neko Harbour
+Desembarco en zódiac en Puerto Neko
+尼科港冲锋艇登陆
+Высадка с «Зодиака» в бухте Неко
+
+Gentoo penguin colony
+Kolonie ezelspinguïns
+Gentoo penguen kolonisi
+Eselspinguin-Kolonie
+Colonia de pingüinos papúa
+巴布亚企鹅群
+Колония субантарктических пингвинов
+
+Kayak among icebergs
+Kajakken tussen ijsbergen
+Buzdağları arasında kano
+Kajak zwischen Eisbergen
+Kayak entre icebergs
+冰山间皮划艇
+Каяк среди айсбергов
+
+Lemaire Channel cruise
+Cruise door het Lemaire-kanaal
+Lemaire Kanalı turu
+Fahrt durch den Lemaire-Kanal
+Crucero por el canal Lemaire
+利马水道巡游
+Круиз по проливу Лемэр
+
+Polar plunge
+Polar plunge
+Buzlu suya atlama
+Sprung ins Polarmeer
+Chapuzón polar
+极地跳水
+Прыжок в ледяную воду
+
+Cerro San Cristóbal
+Cerro San Cristóbal
+San Cristóbal Tepesi
+Der Cerro San Cristóbal
+Cerro San Cristóbal (mirador)
+圣克里斯托瓦尔山
+Холм Сан-Кристобаль
+
+Casablanca wine valley
+Wijnvallei Casablanca
+Casablanca şarap vadisi
+Weintal Casablanca
+Valle vinícola de Casablanca
+卡萨布兰卡酒谷
+Винная долина Касабланка
+
+Valle de la Luna
+Valle de la Luna
+Ay Vadisi
+Mondtal
+Valle de la Luna (Atacama)
+月亮谷
+Лунная долина
+
+Stargazing tour
+Sterrenkijktour
+Yıldız gözlem turu
+Sternenbeobachtungstour
+Tour astronómico
+观星之旅
+Астротур
+
+El Tatio geysers
+Geisers van El Tatio
+El Tatio gayzerleri
+Geysire von El Tatio
+Géiseres del Tatio
+塔提奥间歇泉
+Гейзеры Эль-Татио
+
+W Trek
+W-trek
+W parkuru
+W-Trek
+Circuito W
+W 形徒步路线
+W-трек
+
+Grey Glacier
+Greygletsjer
+Grey Buzulu
+Grey-Gletscher
+Glaciar Grey
+格雷冰川
+Ледник Грей
+
+Walled city
+Ommuurde stad
+Surlarla çevrili şehir
+Ummauerte Altstadt
+Ciudad amurallada
+古城墙内老城
+Город за крепостными стенами
+
+Rosario islands
+Rosario-eilanden
+Rosario Adaları
+Rosario-Inseln
+Islas del Rosario
+罗萨里奥群岛
+Острова Росарио
+
+Comuna 13 graffiti tour
+Graffititour door Comuna 13
+Comuna 13 grafiti turu
+Graffiti-Tour durch die Comuna 13
+Grafitour por la Comuna 13
+13 区涂鸦之旅
+Граффити-тур по Коммуне 13
+
+Guatapé rock
+Rots van Guatapé
+Guatapé kayası
+Fels von Guatapé
+Peñón de Guatapé
+瓜塔佩巨岩
+Скала Гуатапе
+
+Old Havana
+Oud-Havana
+Eski Havana
+Alt-Havanna
+La Habana Vieja
+哈瓦那老城
+Старая Гавана
+
+Classic car ride
+Ritje in een oldtimer
+Klasik araba turu
+Oldtimer-Fahrt
+Paseo en coche clásico
+老爷车兜风
+Поездка на ретроавтомобиле
+
+Salsa night
+Salsa-avond
+Salsa gecesi
+Salsa-Abend
+Noche de salsa
+萨尔萨之夜
+Вечер сальсы
+
+Varadero beach
+Strand van Varadero
+Varadero plajı
+Strand von Varadero
+Playa de Varadero
+巴拉德罗海滩
+Пляж Варадеро
+
+Tobacco farm horseback ride
+Paardrijden langs tabaksplantages
+Tütün çiftliğinde ata biniş
+Ausritt zur Tabakfarm
+Paseo a caballo por tabacales
+烟草农场骑马
+Конная прогулка к табачной ферме
+
+Mogotes valley
+Mogotes-vallei
+Mogote Vadisi
+Tal der Mogotes
+Valle de los mogotes
+喀斯特孤峰谷
+Долина моготов
+
+Gandan Monastery morning chanting
+Ochtendgezang in het Gandan-klooster
+Gandan Manastırı sabah ilahileri
+Morgengesänge im Gandan-Kloster
+Cantos matinales en el monasterio Gandan
+甘丹寺晨诵
+Утренние молитвы в монастыре Гандан
+
+Chinggis Khaan National Museum
+Nationaal museum Dzjengis Khan
+Cengiz Han Ulusal Müzesi
+Dschingis-Khan-Nationalmuseum
+Museo Nacional Chinggis Khaan
+成吉思汗国家博物馆
+Национальный музей Чингисхана
+
+Sükhbaatar Square & Government Palace
+Sükhbaatarplein & regeringspaleis
+Sükhbaatar Meydanı ve Hükümet Sarayı
+Sükhbaatar-Platz & Regierungspalast
+Plaza Sükhbaatar y Palacio de Gobierno
+苏赫巴托广场与政府宫
+Площадь Сухэ-Батора и Дом правительства
+
+Zaisan Memorial viewpoint
+Uitzichtpunt Zaisan-monument
+Zaisan Anıtı seyir noktası
+Aussichtspunkt Zaisan-Denkmal
+Mirador del monumento Zaisan
+宰桑纪念碑观景台
+Смотровая у мемориала Зайсан
+
+Bogd Khan Palace Museum
+Paleismuseum van de Bogd Khan
+Bogd Han Sarayı Müzesi
+Palastmuseum des Bogd Khan
+Museo del Palacio de Bogd Khan
+博格达汗宫博物馆
+Дворец-музей Богдо-хана
+
+Tumen Ekh folk show with throat singing
+Folkshow Tumen Ekh met keelzang
+Tumen Ekh gırtlak şarkılı halk gösterisi
+Tumen-Ekh-Folkshow mit Kehlgesang
+Show folclórico Tumen Ekh con canto gutural
+图门艾克呼麦民俗演出
+Фольклорное шоу «Тумэн Эх» с горловым пением
+
+Naran Tuul (Black) Market
+Markt Naran Tuul (zwarte markt)
+Naran Tuul (Kara) Pazarı
+Naran-Tuul-Markt (Schwarzmarkt)
+Mercado Naran Tuul (mercado negro)
+纳兰图勒市场（黑市）
+Рынок Нарантуул («чёрный»)
+
+Turtle Rock
+Schildpadrots
+Kaplumbağa Kayası
+Schildkrötenfelsen
+Roca Tortuga
+乌龟石
+Скала-черепаха
+
+Hike to Aryabal Meditation Temple
+Wandeling naar de Aryabal-tempel
+Aryabal Meditasyon Tapınağı yürüyüşü
+Wanderung zum Aryabal-Meditationstempel
+Subida al templo de meditación Aryabal
+徒步至阿里亚巴尔禅修寺
+Поход к храму медитации Арьябал
+
+Chinggis Khaan Equestrian Statue (Tsonjin Boldog)
+Ruiterstandbeeld van Dzjengis Khan (Tsonjin Boldog)
+Cengiz Han atlı heykeli (Tsonjin Boldog)
+Reiterstandbild Dschingis Khans (Tsonjin Boldog)
+Estatua ecuestre de Gengis Kan (Tsonjin Boldog)
+成吉思汗骑马像（天进博勒多格）
+Конная статуя Чингисхана (Цонжин-Болдог)
+
+Visit a nomadic herder family
+Bezoek aan een nomadengezin
+Göçebe bir çoban ailesini ziyaret
+Besuch bei einer Nomadenfamilie
+Visita a una familia de pastores nómadas
+拜访游牧人家
+В гостях у кочевой семьи
+
+Stargazing at the ger camp
+Sterrenkijken bij het gerkamp
+Ger kampında yıldız izleme
+Sterne gucken im Jurtencamp
+Ver estrellas en el campamento de gers
+蒙古包营地观星
+Звёзды в юрточном лагере
+
+Spot wild takhi (Przewalski's) horses at dusk
+Wilde takhi (przewalskipaarden) spotten bij schemering
+Alacakaranlıkta yabani takhi (Przewalski) atlarını gözleme
+Wilde Takhi (Przewalski-Pferde) in der Dämmerung beobachten
+Ver caballos takhi (de Przewalski) al anochecer
+黄昏观赏野生普氏野马
+Дикие лошади тахи (Пржевальского) в сумерках
+
+Steppe hike in Khustai National Park
+Steppewandeling in nationaal park Khustai
+Khustai Milli Parkı'nda bozkır yürüyüşü
+Steppenwanderung im Khustai-Nationalpark
+Senderismo por la estepa en Khustai
+胡斯台国家公园草原徒步
+Поход по степи в нацпарке Хустай
+
+Takhi visitor centre
+Bezoekerscentrum over de takhi
+Takhi ziyaretçi merkezi
+Takhi-Besucherzentrum
+Centro de visitantes del takhi
+普氏野马游客中心
+Визит-центр лошадей тахи
+
+Erdene Zuu Monastery
+Erdene Zuu-klooster
+Erdene Zuu Manastırı
+Kloster Erdene Zuu
+Monasterio Erdene Zuu
+额尔德尼召寺
+Монастырь Эрдэни-Зуу
+
+Kharkhorum Museum
+Kharkhorum-museum
+Karakurum Müzesi
+Karakorum-Museum
+Museo de Karakórum
+哈拉和林博物馆
+Музей Каракорума
+
+Orkhon Valley & waterfall day trip
+Dagtrip Orkhonvallei & waterval
+Orhun Vadisi ve şelale gezisi
+Tagesausflug Orchon-Tal & Wasserfall
+Excursión al valle del Orjón y la cascada
+鄂尔浑河谷与瀑布一日游
+Долина Орхона и водопад за день
+
+Turtle rock of ancient Karakorum
+Schildpadrots van het oude Karakorum
+Antik Karakurum'un kaplumbağa taşı
+Schildkrötenstein des alten Karakorum
+Tortuga de piedra del antiguo Karakórum
+哈拉和林古城石龟
+Каменная черепаха древнего Каракорума
+
+Camel ride on the Elsen Tasarkhai dunes
+Kamelentocht op de duinen van Elsen Tasarkhai
+Elsen Tasarkhai kumullarında deve gezisi
+Kamelritt auf den Dünen von Elsen Tasarkhai
+Paseo en camello por las dunas de Elsen Tasarkhai
+沙丘骑骆驼
+Верблюды на дюнах Элсэн-Тасархай
+
+Sunset over the sand dunes
+Zonsondergang boven de zandduinen
+Kum tepelerinde gün batımı
+Sonnenuntergang über den Sanddünen
+Atardecer sobre las dunas
+沙丘日落
+Закат над дюнами
+
+Visit a camel-herding family
+Bezoek aan een kamelenherdersgezin
+Deve çobanı bir aileyi ziyaret
+Besuch bei einer Kamelzüchterfamilie
+Visita a una familia camellera
+拜访养驼人家
+В гостях у семьи верблюдоводов
+
+Khongoryn Els singing sand dunes
+Zingende duinen van Khongoryn Els
+Khongoryn Els şarkı söyleyen kumullar
+Singende Dünen Khongoryn Els
+Dunas cantantes de Khongoryn Els
+洪戈尔鸣沙山
+Поющие дюны Хонгорын-Элс
+
+Yolyn Am ice gorge hike
+Wandeling door de ijskloof Yolyn Am
+Yolyn Am buz boğazı yürüyüşü
+Wanderung durch die Eisschlucht Yolyn Am
+Ruta por el desfiladero helado de Yolyn Am
+鹰谷冰峡徒步
+Поход по ледяному ущелью Ёлын-Ам
+
+Bayanzag Flaming Cliffs (dinosaur fossils)
+Vlammende Kliffen van Bayanzag (dinofossielen)
+Bayanzag Alevli Uçurumlar (dinozor fosilleri)
+Flammende Klippen von Bayanzag (Dinosaurierfossilien)
+Acantilados Flamígeros de Bayanzag (fósiles de dinosaurio)
+火焰崖（恐龙化石）
+Пылающие скалы Баянзага (кости динозавров)
+
+Camel trek with a herder family
+Kameeltrektocht met een herdersgezin
+Çoban ailesiyle deve yürüyüşü
+Kameltrek mit einer Hirtenfamilie
+Travesía en camello con pastores
+与牧民一起骑驼跋涉
+Переход на верблюдах с пастухами
+
+Hike along the shore of Lake Khövsgöl
+Wandeling langs het Khövsgölmeer
+Khövsgöl Gölü kıyısı yürüyüşü
+Wanderung am Ufer des Khövsgöl-Sees
+Senderismo por la orilla del lago Khövsgöl
+库苏古尔湖畔徒步
+Прогулка по берегу озера Хубсугул
+
+Kayak on Lake Khövsgöl
+Kajakken op het Khövsgölmeer
+Khövsgöl Gölü'nde kano
+Kajak auf dem Khövsgöl-See
+Kayak en el lago Khövsgöl
+库苏古尔湖皮划艇
+Каяк на озере Хубсугул
+
+Ride to a reindeer-herder camp (multi-day)
+Rit naar een kamp van rendierherders (meerdaags)
+Ren geyiği çobanları kampına at gezisi (birkaç gün)
+Ritt zu einem Rentierhirtenlager (mehrtägig)
+Travesía a caballo a un campamento de renos (varios días)
+骑行至驯鹿牧民营地（多日）
+Конный поход к оленеводам (несколько дней)
+
+Baiterek Tower viewpoint
+Uitzichtpunt Baiterektoren
+Bayterek Kulesi seyir noktası
+Aussichtspunkt Baiterek-Turm
+Mirador de la torre Baiterek
+生命之树塔观景台
+Смотровая башни Байтерек
+
+Khan Shatyr
+Khan Shatyr
+Han Şatır
+Das Khan Shatyr
+Centro Khan Shatyr
+汗沙特尔大帐篷
+Хан Шатыр
+
+Hazrat Sultan Mosque
+Hazrat Sultan-moskee
+Hazret Sultan Camii
+Hazrat-Sultan-Moschee
+Mezquita Hazrat Sultan
+苏丹清真寺
+Мечеть Хазрет Султан
+
+Palace of Peace and Reconciliation
+Paleis van Vrede en Verzoening
+Barış ve Uzlaşma Sarayı
+Palast des Friedens und der Eintracht
+Palacio de la Paz y la Reconciliación
+和平与和解宫
+Дворец мира и согласия
+
+Nur Alem sphere at the EXPO site
+Nur Alem-bol op het EXPO-terrein
+EXPO alanındaki Nur Âlem küresi
+Kugel Nur Alem auf dem EXPO-Gelände
+Esfera Nur Alem del recinto EXPO
+世博园 Nur Alem 球形馆
+Сфера «Нур Алем» на территории EXPO
+
+National Museum of Kazakhstan
+Nationaal museum van Kazachstan
+Kazakistan Ulusal Müzesi
+Nationalmuseum Kasachstans
+Museo Nacional de Kazajistán
+哈萨克斯坦国家博物馆
+Национальный музей Казахстана
+
+Beshbarmak dinner at a Kazakh restaurant
+Beshbarmak eten in een Kazachs restaurant
+Kazak restoranında beşbarmak
+Beschbarmak in einem kasachischen Restaurant
+Cena de beshbarmak en un restaurante kazajo
+哈萨克餐厅吃手抓肉面
+Бешбармак в казахском ресторане
+
+Lake Burabay & Zhumbaktas rock
+Burabaymeer & rots Zhumbaktas
+Burabay Gölü ve Cumbaktas kayası
+Burabay-See & Fels Zhumbaktas
+Lago Burabay y roca Zhumbaktas
+布拉拜湖与谜之石
+Озеро Бурабай и скала Жумбактас
+
+Hike up Mount Bolektau
+Berg Bolektau beklimmen
+Bolektau Dağı yürüyüşü
+Wanderung auf den Bolektau
+Subida al monte Bolektau
+攀登博列克套山
+Подъём на гору Болектау
+
+Boat trip on Lake Burabay
+Boottocht op het Burabaymeer
+Burabay Gölü'nde tekne turu
+Bootsfahrt auf dem Burabay-See
+Paseo en barco por el lago Burabay
+布拉拜湖游船
+Лодка по озеру Бурабай
+
+Blue Bay & Okzhetpes rock viewpoint
+Blauwe Baai & uitzicht op de Okzhetpes-rots
+Mavi Koy ve Okjetpes kayası manzarası
+Blaue Bucht & Blick auf den Okzhetpes-Felsen
+Bahía Azul y mirador de la roca Okzhetpes
+蓝湾与奥克热特佩斯岩观景点
+Голубой залив и вид на скалу Окжетпес
+
+Medeu & Shymbulak cable car
+Kabelbaan Medeu & Shymbulak
+Medeu ve Şimbulak teleferiği
+Seilbahn Medeu & Schymbulak
+Teleférico Medeu y Shymbulak
+麦迪奥与琴布拉克缆车
+Канатка Медеу — Шымбулак
+
+Big Almaty Lake
+Grote Almatymeer
+Büyük Almatı Gölü
+Großer Almatysee
+Gran lago de Almaty
+大阿拉木图湖
+Большое Алматинское озеро
+
+Kok-Tobe hill cable car
+Kabelbaan naar de Kok-Tobeheuvel
+Kök-Töbe teleferiği
+Seilbahn auf den Kök-Töbe
+Teleférico a la colina Kok-Tobe
+科克托别山缆车
+Канатка на Кок-Тобе
+
+Zenkov Cathedral & Panfilov Park
+Zenkov-kathedraal & Panfilovpark
+Zenkov Katedrali ve Panfilov Parkı
+Zenkow-Kathedrale & Panfilow-Park
+Catedral Zenkov y parque Panfilov
+升天大教堂与潘菲洛夫公园
+Вознесенский собор и парк Панфилова
+
+Green Bazaar food walk
+Foodwandeling over de Groene Bazaar
+Yeşil Pazar lezzet turu
+Food-Tour über den Grünen Basar
+Ruta de comida por el Bazar Verde
+绿色巴扎美食漫步
+Гастропрогулка по Зелёному базару
+
+Arasan Baths
+Arasanbaden
+Arasan Hamamları
+Arasan-Bäder
+Baños Arasan
+阿拉桑浴场
+Бани «Арасан»
+
+Hike the Valley of Castles in Charyn Canyon
+Wandeling door de Vallei der Kastelen in Charyn
+Çarın Kanyonu Kaleler Vadisi yürüyüşü
+Wanderung im Tal der Burgen im Charyn-Canyon
+Ruta por el valle de los Castillos en Charyn
+恰伦大峡谷城堡谷徒步
+Поход по Долине замков в Чарынском каньоне
+
+Picnic by the Charyn river
+Picknick aan de rivier de Charyn
+Çarın Nehri kıyısında piknik
+Picknick am Fluss Charyn
+Pícnic junto al río Charyn
+恰伦河畔野餐
+Пикник у реки Чарын
+
+Kolsai Lakes hike
+Wandeling bij de Kolsaimeren
+Kolsay Gölleri yürüyüşü
+Wanderung an den Kolsai-Seen
+Senderismo por los lagos Kolsai
+科尔赛湖群徒步
+Поход по Кольсайским озёрам
+
+Kaindy sunken-forest lake
+Kaindymeer met verdronken bos
+Batık ormanlı Kaindı Gölü
+Kaindy-See mit versunkenem Wald
+Lago Kaindy y su bosque sumergido
+凯因迪沉树湖
+Озеро Каинды с затопленным лесом
+
+Mausoleum of Khoja Ahmed Yasawi
+Mausoleum van Khoja Ahmed Yasawi
+Hoca Ahmed Yesevi Türbesi
+Mausoleum des Chodscha Ahmed Yasawi
+Mausoleo de Khoja Ahmed Yasawi
+霍贾·艾哈迈德·亚萨维陵墓
+Мавзолей Ходжи Ахмеда Ясави
+
+Karavan-Saray evening light show
+Avondlichtshow Karavan-Saray
+Kervansaray akşam ışık gösterisi
+Abendliche Lichtshow Karawanserei
+Espectáculo de luces en Karavan-Saray
+驿站城堡夜间灯光秀
+Вечернее световое шоу «Караван-сарай»
+
+Ruins of ancient Sauran
+Ruïnes van het oude Sauran
+Antik Sauran kalıntıları
+Ruinen der alten Stadt Sauran
+Ruinas de la antigua Sauran
+苏兰古城遗址
+Руины древнего Саурана
+
