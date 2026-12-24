@@ -12273,3 +12273,1165 @@ Katakana ア
 Katakana ア
 片假名 ア
 Катакана ア
+
+# Korean course
+
+eo (vowel)
+eo (klinker)
+eo (ünlü)
+eo (Vokal)
+eo (vocal)
+eo（元音）
+eo (гласная)
+
+eu (vowel)
+eu (klinker)
+eu (ünlü)
+eu (Vokal)
+eu (vocal)
+eu（元音）
+eu (гласная)
+
+child
+kind
+çocuk
+Kind
+niño
+孩子
+ребёнок
+
+I (casual)
+ik (informeel)
+ben (samimi)
+ich (informell)
+yo (informal)
+我（随意说法）
+я (разговорное)
+
+country
+land
+ülke
+Land
+país
+国家
+страна
+
+to peel
+pellen, schillen
+soymak
+schälen
+pelar
+剥皮
+чистить
+
+grass
+gras
+ot
+Gras
+hierba
+草
+трава
+
+horn
+hoorn
+boynuz
+Horn
+cuerno
+角
+рог
+
+Korea
+Korea
+Kore
+Korea
+Corea
+韩国
+Корея
+
+thanks
+dank je wel
+teşekkürler
+danke
+gracias
+道谢
+спасибо
+
+I'm sorry
+het spijt me
+özür dilerim
+es tut mir leid
+lo siento
+道歉
+простите
+
+it's OK
+het geeft niet
+sorun değil
+schon gut
+no pasa nada
+没关系
+всё в порядке
+
+goodbye (to someone leaving)
+dag (tegen wie weggaat)
+güle güle (gidene)
+auf Wiedersehen (zum Gehenden)
+adiós (a quien se va)
+再见（对离开的人）
+до свидания (уходящему)
+
+goodbye (when you leave)
+dag (als jij weggaat)
+hoşça kalın (giderken)
+auf Wiedersehen (beim Gehen)
+adiós (cuando te vas)
+再见（自己离开时）
+до свидания (когда уходите)
+
+nice to meet you
+leuk je te ontmoeten
+tanıştığımıza memnun oldum
+freut mich
+encantado
+很高兴认识你
+приятно познакомиться
+
+what's your name?
+hoe heet je?
+adın ne?
+wie heißt du?
+¿cómo te llamas?
+你叫什么名字？
+как вас зовут?
+
+how have you been?
+hoe is het je vergaan?
+görüşmeyeli nasılsın?
+wie ist es dir ergangen?
+¿qué tal te ha ido?
+最近过得好吗？
+как поживали?
+
+what do you do?
+wat doe je?
+ne iş yapıyorsun?
+was machst du?
+¿a qué te dedicas?
+你是做什么的？
+чем занимаетесь?
+
+how old are you?
+hoe oud ben je?
+kaç yaşındasın?
+wie alt bist du?
+¿cuántos años tienes?
+你多大了？
+сколько вам лет?
+
+I'm learning Korean
+ik leer Koreaans
+Korece öğreniyorum
+ich lerne Koreanisch
+estoy aprendiendo coreano
+我在学韩语
+я учу корейский
+
+your Korean is good
+je Koreaans is goed
+Korecen iyi
+dein Koreanisch ist gut
+tu coreano es bueno
+你韩语说得好
+вы хорошо говорите по-корейски
+
+a little
+een beetje
+biraz
+ein bisschen
+un poco
+一点
+немного
+
+I live in London
+ik woon in Londen
+Londra'da yaşıyorum
+ich wohne in London
+vivo en Londres
+我住在伦敦
+я живу в Лондоне
+
+Seoul
+Seoul
+Seul
+Seoul
+Seúl
+首尔
+Сеул
+
+good, I like it
+goed, ik vind het leuk
+güzel, beğendim
+gut, gefällt mir
+bien, me gusta
+好，我喜欢
+хорошо, мне нравится
+
+there is, I have
+er is, ik heb
+var
+es gibt, ich habe
+hay, tengo
+有
+есть, у меня есть
+
+there isn't, I don't have
+er is niet, ik heb niet
+yok
+es gibt nicht, ich habe nicht
+no hay, no tengo
+没有
+нет, у меня нет
+
+please say it again
+zeg het nog eens, alsjeblieft
+lütfen tekrar söyleyin
+bitte sag es noch einmal
+repítelo, por favor
+请再说一遍
+повторите, пожалуйста
+
+please speak slowly
+praat langzaam, alsjeblieft
+lütfen yavaş konuşun
+bitte sprich langsam
+habla despacio, por favor
+请说慢一点
+говорите медленнее, пожалуйста
+
+I didn't understand
+ik begreep het niet
+anlamadım
+ich habe nicht verstanden
+no lo he entendido
+我没听懂
+я не понял
+
+what is … in Korean?
+hoe zeg je … in het Koreaans?
+… Korece ne demek?
+was heißt … auf Koreanisch?
+¿cómo se dice … en coreano?
+……用韩语怎么说？
+как по-корейски …?
+
+won
+won
+won
+Won
+won
+韩元
+вона
+
+one (in prices)
+één (bij prijzen)
+bir (fiyatlarda)
+eins (bei Preisen)
+uno (en precios)
+一（用于价格）
+один (в ценах)
+
+two (in prices)
+twee (bij prijzen)
+iki (fiyatlarda)
+zwei (bei Preisen)
+dos (en precios)
+二（用于价格）
+два (в ценах)
+
+three (in prices)
+drie (bij prijzen)
+üç (fiyatlarda)
+drei (bei Preisen)
+tres (en precios)
+三（用于价格）
+три (в ценах)
+
+not spicy, please
+niet pittig, alsjeblieft
+acısız olsun lütfen
+nicht scharf, bitte
+sin picante, por favor
+请不要放辣
+не острое, пожалуйста
+
+one americano, please
+één americano, graag
+bir americano lütfen
+einen Americano, bitte
+un americano, por favor
+请来一杯美式
+один американо, пожалуйста
+
+can I pay by card?
+kan ik met de kaart betalen?
+kartla ödeyebilir miyim?
+kann ich mit Karte zahlen?
+¿puedo pagar con tarjeta?
+可以刷卡吗？
+можно картой?
+
+for here?
+voor hier?
+burada mı içeceksiniz?
+zum Hiertrinken?
+¿para tomar aquí?
+在这儿喝吗？
+здесь будете?
+
+to take away
+om mee te nemen
+paket
+zum Mitnehmen
+para llevar
+打包带走
+с собой
+
+to …, please
+naar …, alsjeblieft
+… lütfen (gidilecek yer)
+nach …, bitte
+a …, por favor
+请去……
+до …, пожалуйста
+
+stop here, please
+hier stoppen, alsjeblieft
+burada durun lütfen
+bitte hier halten
+pare aquí, por favor
+请在这里停
+остановите здесь, пожалуйста
+
+where is the subway station?
+waar is het metrostation?
+metro istasyonu nerede?
+wo ist die U-Bahn-Station?
+¿dónde está el metro?
+地铁站在哪里？
+где станция метро?
+
+it's pretty
+het is mooi
+çok güzel
+das ist hübsch
+es bonito
+很漂亮
+это красиво
+
+I went to Busan
+ik ben naar Busan geweest
+Busan'a gittim
+ich war in Busan
+fui a Busan
+我去了釜山
+я ездил в Пусан
+
+I want to go to Jeju
+ik wil naar Jeju
+Jeju'ya gitmek istiyorum
+ich möchte nach Jeju
+quiero ir a Jeju
+我想去济州
+хочу на Чеджу
+
+see you again
+tot ziens
+tekrar görüşürüz
+bis bald wieder
+hasta otra
+下次见
+увидимся снова
+
+get home safely
+kom goed thuis
+sağ salim git
+komm gut heim
+que llegues bien
+路上小心
+счастливо добраться
+
+Plain, aspirated, tense: k
+Gewoon, geaspireerd, gespannen: k
+Düz, nefesli, gergin: k
+Einfach, behaucht, gespannt: k
+Simple, aspirada, tensa: k
+松音、送气音、紧音：k
+Простой, придыхательный, напряжённый: k
+
+(plain)
+(gewoon)
+(düz)
+(einfach)
+(simple)
+（松音）
+(простой)
+
+(with air)
+(met lucht)
+(nefesli)
+(behaucht)
+(con aire)
+（送气）
+(с придыханием)
+
+Korean has three kinds: plain ㄱ (soft, like the k in “skin”), aspirated ㅋ (a puff, like “kin”), tense ㄲ (tight, no air, a hard k).
+Koreaans heeft drie soorten: gewone ㄱ (zacht, als de k in “skin”), geaspireerde ㅋ (een pufje, als “kin”), gespannen ㄲ (strak, zonder lucht, een harde k).
+Korecede üç tür vardır: düz ㄱ (yumuşak, “skin”deki k gibi), nefesli ㅋ (“kin”deki gibi), gergin ㄲ (sıkı, nefessiz, sert k).
+Koreanisch hat drei Arten: einfaches ㄱ (weich, wie k in „skin“), behauchtes ㅋ (mit Hauch, wie „kin“), gespanntes ㄲ (straff, ohne Hauch, hartes k).
+El coreano tiene tres tipos: ㄱ simple (suave, como la k de “skin”), ㅋ aspirada (con soplo, como “kin”) y ㄲ tensa (sin aire, una k dura).
+韩语分三种：松音 ㄱ（轻，像 skin 里的 k）、送气音 ㅋ（像 kin）、紧音 ㄲ（喉咙收紧、不送气）。
+В корейском три вида: простой ㄱ (мягкий, как k в «skin»), придыхательный ㅋ (как «kin»), напряжённый ㄲ (твёрдый, без воздуха).
+
+Plain or tense: b/pp
+Gewoon of gespannen: b/pp
+Düz mü gergin mi: b/pp
+Einfach oder gespannt: b/pp
+Simple o tensa: b/pp
+松音还是紧音：b/pp
+Простой или напряжённый: b/pp
+
+Tense ㅃ is said with a tight throat and no air, sharper than English p.
+De gespannen ㅃ zeg je met een strakke keel en zonder lucht, scherper dan de Engelse p.
+Gergin ㅃ boğaz sıkılarak, nefessiz söylenir; İngilizce p'den daha keskindir.
+Das gespannte ㅃ spricht man mit enger Kehle und ohne Hauch, schärfer als englisches p.
+La ㅃ tensa se dice con la garganta apretada y sin aire, más seca que la p inglesa.
+紧音 ㅃ 喉咙收紧、不送气，比英语 p 更干脆。
+Напряжённый ㅃ произносится сжатым горлом без воздуха, резче английского p.
+
+Plain or aspirated: b/p
+Gewoon of geaspireerd: b/p
+Düz mü nefesli mi: b/p
+Einfach oder behaucht: b/p
+Simple o aspirada: b/p
+松音还是送气音：b/p
+Простой или придыхательный: b/p
+
+ㅍ has a strong puff of air like the p in “pin”; ㅂ is softer, like the p in “spin”.
+ㅍ heeft een sterke luchtstoot als de p in “pin”; ㅂ is zachter, als de p in “spin”.
+ㅍ “pin”deki p gibi güçlü nefeslidir; ㅂ daha yumuşaktır, “spin”deki p gibi.
+ㅍ ist stark behaucht wie p in „pin“; ㅂ ist weicher, wie p in „spin“.
+ㅍ lleva mucho aire como la p de “pin”; ㅂ es más suave, como la de “spin”.
+ㅍ 送气强，像 pin 里的 p；ㅂ 较轻，像 spin 里的 p。
+ㅍ – с сильным придыханием, как в «pin»; ㅂ мягче, как в «spin».
+
+eo or o
+eo of o
+eo mu o mu
+eo oder o
+eo u o
+eo 和 o
+eo или o
+
+ㅓ is an open “uh”, like the o in “hot” said without rounding. ㅗ is a rounded “oh”.
+ㅓ is een open “o”, zoals in het Engelse “hot” zonder ronde lippen. ㅗ is een ronde “oo”.
+ㅓ açık bir “o” sesidir, dudak yuvarlanmadan söylenir. ㅗ yuvarlak “o”dur.
+ㅓ ist ein offenes „o“ ohne gerundete Lippen. ㅗ ist ein gerundetes „o“.
+ㅓ es una “o” abierta sin redondear los labios. ㅗ es una “o” redondeada.
+ㅓ 是开口的“哦”，嘴唇不圆。ㅗ 是圆唇的“喔”。
+ㅓ – открытое «о» без округления губ. ㅗ – округлённое «о».
+
+eu or u
+eu of u
+eu mu u mu
+eu oder u
+eu o u
+eu 和 u
+eu или u
+
+ㅡ has no English equivalent: say “oo” but with flat, spread lips.
+ㅡ bestaat niet in het Engels: zeg “oe” maar met platte, gespreide lippen.
+ㅡ, Türkçedeki “ı” gibidir: dudakları düz ve yayvan tutarak “u” de.
+ㅡ gibt es im Deutschen nicht: „u“ sagen, aber mit flachen, breiten Lippen.
+ㅡ no existe en español: di “u” con los labios estirados.
+ㅡ：发“乌”时嘴唇放平、向两边展开。
+ㅡ похоже на «ы»: скажите «у» с плоскими растянутыми губами.
+
+s or ss
+s of ss
+s mi ss mi
+s oder ss
+s o ss
+s 和 ss
+s или ss
+
+ㅆ is a tense, hissing s; ㅅ is softer. 사다 means buy, 싸다 means cheap.
+ㅆ is een gespannen, sissende s; ㅅ is zachter. 사다 betekent kopen, 싸다 goedkoop.
+ㅆ gergin, tıslayan bir s'dir; ㅅ daha yumuşaktır. 사다 satın almak, 싸다 ucuz demek.
+ㅆ ist ein gespanntes, zischendes s; ㅅ ist weicher. 사다 heißt kaufen, 싸다 billig.
+ㅆ es una s tensa y silbante; ㅅ es más suave. 사다 es comprar; 싸다, barato.
+ㅆ 是紧张的咝音，ㅅ 较轻。사다 是买，싸다 是便宜。
+ㅆ – напряжённый свистящий s; ㅅ мягче. 사다 – купить, 싸다 – дёшево.
+
+I'm American. Nice to meet you.
+Ik ben Amerikaans. Aangenaam.
+Ben Amerikalıyım. Memnun oldum.
+Ich komme aus den USA. Freut mich.
+Soy estadounidense. Encantado.
+我是美国人，很高兴认识你。
+Я американец. Приятно познакомиться.
+
+Your Korean is good!
+Je Koreaans is goed!
+Korecen iyi!
+Dein Koreanisch ist gut!
+¡Hablas bien coreano!
+你韩语真好！
+Вы хорошо говорите по-корейски!
+
+What do you do?
+Wat doe je?
+Ne iş yapıyorsun?
+Was machst du?
+¿A qué te dedicas?
+你是做什么的？
+Чем занимаетесь?
+
+I'm a student. I'm learning Korean.
+Ik ben student. Ik leer Koreaans.
+Öğrenciyim. Korece öğreniyorum.
+Ich studiere. Ich lerne Koreanisch.
+Soy estudiante. Estoy aprendiendo coreano.
+我是学生，在学韩语。
+Я студент. Учу корейский.
+
+Really? How long are you in Korea?
+Echt? Hoe lang ben je in Korea?
+Gerçekten mi? Kore'de ne kadar kalacaksın?
+Wirklich? Wie lange bist du in Korea?
+¿En serio? ¿Cuánto tiempo estarás en Corea?
+真的吗？你在韩国待多久？
+Правда? Надолго вы в Корее?
+
+Have fun!
+Veel plezier!
+İyi eğlenceler!
+Viel Spaß!
+¡Pásalo bien!
+玩得开心！
+Хорошо провести время!
+
+Thank you. See you again!
+Dank je. Tot ziens!
+Teşekkürler. Tekrar görüşürüz!
+Danke. Bis bald!
+Gracias. ¡Hasta otra!
+谢谢，下次见！
+Спасибо. Увидимся!
+
+One person.
+Eén persoon.
+Bir kişi.
+Eine Person.
+Una persona.
+一位。
+Один человек.
+
+Please sit here.
+Gaat u hier zitten.
+Şuraya oturun lütfen.
+Bitte setzen Sie sich hierhin.
+Siéntese aquí, por favor.
+请这边坐。
+Присаживайтесь сюда.
+
+Bibimbap, please. Not spicy, please.
+Bibimbap, graag. Niet pittig, alstublieft.
+Bibimbap lütfen. Acısız olsun.
+Bibimbap, bitte. Nicht scharf.
+Bibimbap, por favor. Sin picante.
+请来拌饭，不要辣。
+Пибимпап, пожалуйста. Не острый.
+
+Yes, understood.
+Ja, begrepen.
+Peki, anlaşıldı.
+Ja, verstanden.
+Sí, entendido.
+好的，明白了。
+Да, понял.
+
+Enjoy your meal!
+Eet smakelijk!
+Afiyet olsun!
+Guten Appetit!
+¡Que aproveche!
+请慢用！
+Приятного аппетита!
+
+Café
+Café
+Kafe
+Café
+Café
+咖啡店
+Кафе
+
+Welcome. Ready to order?
+Welkom. Wilt u bestellen?
+Hoş geldiniz. Sipariş verecek misiniz?
+Willkommen. Möchten Sie bestellen?
+Bienvenido. ¿Va a pedir?
+欢迎光临，要点单吗？
+Добро пожаловать. Будете заказывать?
+
+One americano, please.
+Eén americano, graag.
+Bir americano lütfen.
+Einen Americano, bitte.
+Un americano, por favor.
+请来一杯美式咖啡。
+Один американо, пожалуйста.
+
+For here?
+Voor hier?
+Burada mı?
+Zum Hiertrinken?
+¿Para aquí?
+在这儿喝吗？
+Здесь?
+
+To take away.
+Om mee te nemen.
+Paket olsun.
+Zum Mitnehmen.
+Para llevar.
+带走。
+С собой.
+
+4,500 won.
+4.500 won.
+4.500 won.
+4.500 Won.
+4500 wones.
+4500 韩元。
+4500 вон.
+
+Can I pay by card?
+Kan ik met de kaart betalen?
+Kartla ödeyebilir miyim?
+Kann ich mit Karte zahlen?
+¿Puedo pagar con tarjeta?
+可以刷卡吗？
+Можно картой?
+
+Yes, you can.
+Ja, dat kan.
+Evet, olur.
+Ja, das geht.
+Sí, claro.
+可以的。
+Да, можно.
+
+Where to?
+Waarheen?
+Nereye?
+Wohin?
+¿Adónde va?
+去哪里？
+Куда ехать?
+
+To Seoul Station, please.
+Naar station Seoul, graag.
+Seul Garı'na lütfen.
+Zum Bahnhof Seoul, bitte.
+A la estación de Seúl, por favor.
+请去首尔站。
+До вокзала Сеула, пожалуйста.
+
+OK. First time in Korea?
+Goed. Eerste keer in Korea?
+Peki. Kore'ye ilk gelişiniz mi?
+Gut. Zum ersten Mal in Korea?
+Bien. ¿Primera vez en Corea?
+好的。第一次来韩国吗？
+Хорошо. Впервые в Корее?
+
+Yes, first time. Is it far?
+Ja, de eerste keer. Is het ver?
+Evet, ilk kez. Uzak mı?
+Ja, zum ersten Mal. Ist es weit?
+Sí, la primera. ¿Está lejos?
+是第一次。远吗？
+Да, впервые. Это далеко?
+
+No, about twenty minutes.
+Nee, ongeveer twintig minuten.
+Hayır, yaklaşık yirmi dakika.
+Nein, etwa zwanzig Minuten.
+No, unos veinte minutos.
+不远，大约二十分钟。
+Нет, минут двадцать.
+
+Please speak slowly.
+Praat alstublieft langzaam.
+Lütfen yavaş konuşun.
+Bitte sprechen Sie langsam.
+Hable despacio, por favor.
+请说慢一点。
+Говорите медленнее, пожалуйста.
+
+We've arrived.
+We zijn er.
+Geldik.
+Wir sind da.
+Hemos llegado.
+到了。
+Приехали.
+
+Stop here, please. How much is it?
+Stop hier, alstublieft. Hoeveel is het?
+Burada durun lütfen. Ne kadar?
+Bitte halten Sie hier. Was macht das?
+Pare aquí, por favor. ¿Cuánto es?
+请在这里停。多少钱？
+Остановите здесь. Сколько с меня?
+
+12,000 won.
+12.000 won.
+12.000 won.
+12.000 Won.
+12.000 wones.
+12000 韩元。
+12 000 вон.
+
+Thank you. Goodbye!
+Dank u. Tot ziens!
+Teşekkürler. Hoşça kalın!
+Danke. Auf Wiedersehen!
+Gracias. ¡Adiós!
+谢谢，再见！
+Спасибо. До свидания!
+
+Hangul vowels
+Hangulklinkers
+Hangul ünlüleri
+Hangul-Vokale
+Vocales hangul
+韩文元音
+Гласные хангыля
+
+Open Hangul in Alphabets: the basic vowels ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ.
+Open Hangul bij Alfabetten: de basisklinkers ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ.
+Alfabelerde Hangul'u aç: temel ünlüler ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ.
+Öffne Hangul unter Alphabete: die Grundvokale ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ.
+Abre Hangul en Alfabetos: las vocales básicas ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ.
+在“字母表”打开韩文：基本元音 ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ。
+Откройте хангыль в «Алфавитах»: основные гласные ㅏ ㅓ ㅗ ㅜ ㅡ ㅣ.
+
+Say each vowel aloud while you practise.
+Zeg elke klinker hardop tijdens het oefenen.
+Çalışırken her ünlüyü sesli söyle.
+Sprich beim Üben jeden Vokal laut aus.
+Di cada vocal en voz alta al practicar.
+练习时大声读出每个元音。
+Тренируясь, произносите каждую гласную вслух.
+
+Hangul consonants
+Hangulmedeklinkers
+Hangul ünsüzleri
+Hangul-Konsonanten
+Consonantes hangul
+韩文辅音
+Согласные хангыля
+
+The basic consonants ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ.
+De basismedeklinkers ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ.
+Temel ünsüzler ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ.
+Die Grundkonsonanten ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ.
+Las consonantes básicas ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ.
+基本辅音 ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ。
+Основные согласные ㄱ ㄴ ㄷ ㄹ ㅁ ㅂ ㅅ ㅇ ㅈ ㅎ.
+
+Build 10 syllable blocks like 가, 나, 마.
+Maak 10 lettergreepblokken zoals 가, 나, 마.
+가, 나, 마 gibi 10 hece bloğu kur.
+Bilde 10 Silbenblöcke wie 가, 나, 마.
+Forma 10 bloques como 가, 나, 마.
+拼出 10 个音节块，如 가、나、마。
+Составьте 10 слогов вроде 가, 나, 마.
+
+Strong consonants
+Sterke medeklinkers
+Güçlü ünsüzler
+Starke Konsonanten
+Consonantes fuertes
+强辅音
+Сильные согласные
+
+Aspirated ㅋ ㅌ ㅍ ㅊ and tense ㄲ ㄸ ㅃ ㅆ ㅉ. Sounds tab: hear the three kinds.
+Geaspireerde ㅋ ㅌ ㅍ ㅊ en gespannen ㄲ ㄸ ㅃ ㅆ ㅉ. Tabblad Klanken: hoor de drie soorten.
+Nefesli ㅋ ㅌ ㅍ ㅊ ve gergin ㄲ ㄸ ㅃ ㅆ ㅉ. Sesler sekmesi: üç türü dinle.
+Behauchte ㅋ ㅌ ㅍ ㅊ und gespannte ㄲ ㄸ ㅃ ㅆ ㅉ. Tab Laute: die drei Arten hören.
+Aspiradas ㅋ ㅌ ㅍ ㅊ y tensas ㄲ ㄸ ㅃ ㅆ ㅉ. Pestaña Sonidos: oye los tres tipos.
+送气音 ㅋ ㅌ ㅍ ㅊ 和紧音 ㄲ ㄸ ㅃ ㅆ ㅉ。“发音”页：听三种区别。
+Придыхательные ㅋ ㅌ ㅍ ㅊ и напряжённые ㄲ ㄸ ㅃ ㅆ ㅉ. Вкладка «Звуки»: послушайте три вида.
+
+Test yourself on the triplets.
+Test jezelf op de drietallen.
+Üçlülerde kendini sına.
+Teste dich an den Dreiergruppen.
+Ponte a prueba con los tríos.
+测试自己分辨三音组。
+Проверьте себя на тройках.
+
+Final consonants
+Eindmedeklinkers
+Son ünsüzler
+Endkonsonanten
+Consonantes finales
+收音
+Конечные согласные
+
+Bottom consonants (받침): 밥, 한, 국. Sounds tab: the endings.
+Onderste medeklinkers (받침): 밥, 한, 국. Tabblad Klanken: de uitgangen.
+Alt ünsüzler (받침): 밥, 한, 국. Sesler sekmesi: hece sonları.
+Untere Konsonanten (받침): 밥, 한, 국. Tab Laute: die Auslaute.
+Consonantes de abajo (받침): 밥, 한, 국. Pestaña Sonidos: las finales.
+收音（받침）：밥、한、국。“发音”页：词尾音。
+Нижние согласные (받침): 밥, 한, 국. Вкладка «Звуки»: окончания.
+
+Read 20 syllables aloud.
+Lees 20 lettergrepen hardop.
+20 heceyi sesli oku.
+Lies 20 Silben laut.
+Lee 20 sílabas en voz alta.
+大声读 20 个音节。
+Прочитайте вслух 20 слогов.
+
+Hello, thanks, sorry, goodbye, and 1 to 10 (Korean numbers).
+Hallo, bedankt, sorry, dag, en 1 tot 10 (Koreaanse getallen).
+Merhaba, teşekkür, özür, hoşça kal ve 1-10 (Korece sayılar).
+Hallo, danke, Entschuldigung, tschüs und 1 bis 10 (koreanische Zahlen).
+Hola, gracias, perdón, adiós y del 1 al 10 (números coreanos).
+你好、谢谢、对不起、再见，以及 1 到 10（韩语固有数词）。
+Привет, спасибо, извините, пока и 1–10 (исконные числа).
+
+Review day: 30 minutes. Flashcards plus Hangul practice.
+Herhaaldag: 30 minuten. Flashcards plus hanguloefening.
+Tekrar günü: 30 dakika. Kartlar ve Hangul çalışması.
+Wiederholungstag: 30 Minuten. Karten und Hangul-Übung.
+Día de repaso: 30 minutos. Tarjetas y práctica de hangul.
+复习日：30 分钟。抽认卡加韩文练习。
+День повторения: 30 минут. Карточки и хангыль.
+
+Country, job, age.
+Land, werk, leeftijd.
+Ülke, iş, yaş.
+Land, Beruf, Alter.
+País, trabajo, edad.
+国家、工作、年龄。
+Страна, работа, возраст.
+
+What you speak, that you're learning Korean, modest replies.
+Wat je spreekt, dat je Koreaans leert, bescheiden antwoorden.
+Hangi dilleri konuştuğun, Korece öğrendiğin, alçakgönüllü yanıtlar.
+Was du sprichst, dass du Koreanisch lernst, bescheidene Antworten.
+Qué hablas, que aprendes coreano y respuestas modestas.
+你会说什么语言、在学韩语、谦虚的回应。
+Какими языками владеете, что учите корейский, скромные ответы.
+
+Shadow the week 2 phrases.
+Shadow de zinnen van week 2.
+2. hafta ifadelerini tekrarla.
+Shadowe die Phrasen aus Woche 2.
+Haz shadowing de la semana 2.
+跟读第 2 周的句子。
+Повторяйте фразы 2-й недели.
+
+Where you're from
+Waar je vandaan komt
+Nereli olduğun
+Woher du kommst
+De dónde eres
+你来自哪里
+Откуда вы
+
+Where you live and how long you're staying.
+Waar je woont en hoe lang je blijft.
+Nerede yaşadığın ve ne kadar kalacağın.
+Wo du wohnst und wie lange du bleibst.
+Dónde vives y cuánto te quedas.
+住在哪里、要待多久。
+Где живёте и насколько приехали.
+
+Polite endings
+Beleefde uitgangen
+Kibar ekler
+Höfliche Endungen
+Terminaciones corteses
+敬语词尾
+Вежливые окончания
+
+～요 and ～습니다: polite sentence endings.
+～요 en ～습니다: beleefde zinsuitgangen.
+～요 ve ～습니다: kibar cümle sonları.
+～요 und ～습니다: höfliche Satzendungen.
+～요 y ～습니다: terminaciones corteses.
+～요 和 ～습니다：礼貌句尾。
+～요 и ～습니다: вежливые окончания.
+
+Turn 5 sentences into questions.
+Maak van 5 zinnen vragen.
+5 cümleyi soruya çevir.
+Mach aus 5 Sätzen Fragen.
+Convierte 5 frases en preguntas.
+把 5 个句子改成问句。
+Сделайте из 5 предложений вопросы.
+
+Sino-Korean numbers (일, 이, 삼) for prices in won.
+Sino-Koreaanse getallen (일, 이, 삼) voor prijzen in won.
+Won fiyatları için Çin kökenli sayılar (일, 이, 삼).
+Sinokoreanische Zahlen (일, 이, 삼) für Preise in Won.
+Números sinocoreanos (일, 이, 삼) para precios en wones.
+韩元价格用汉字数词（일、이、삼）。
+Сино-корейские числа (일, 이, 삼) для цен в вонах.
+
+Ordering, spicy or not, the bill.
+Bestellen, pittig of niet, de rekening.
+Sipariş, acılı mı değil mi, hesap.
+Bestellen, scharf oder nicht, die Rechnung.
+Pedir, picante o no, la cuenta.
+点餐、辣不辣、结账。
+Заказ, острое или нет, счёт.
+
+Café and shops
+Café en winkels
+Kafe ve dükkânlar
+Café und Läden
+Café y tiendas
+咖啡店和商店
+Кафе и магазины
+
+Ordering coffee, paying by card.
+Koffie bestellen, met de kaart betalen.
+Kahve sipariş etme, kartla ödeme.
+Kaffee bestellen, mit Karte zahlen.
+Pedir café, pagar con tarjeta.
+点咖啡、刷卡。
+Заказ кофе, оплата картой.
+
+Role-play “Café”.
+Rollenspel “Café”.
+“Kafe” rol oyunu.
+Rollenspiel „Café“.
+Juego de rol “Café”.
+角色扮演“咖啡店”。
+Диалог «Кафе».
+
+Taxi and directions
+Taxi en de weg
+Taksi ve yol tarifi
+Taxi und Wege
+Taxi e indicaciones
+打车与问路
+Такси и дорога
+
+Where to, stop here, left, right.
+Waarheen, hier stoppen, links, rechts.
+Nereye, burada dur, sol, sağ.
+Wohin, hier halten, links, rechts.
+Adónde, parar aquí, izquierda, derecha.
+去哪儿、在这儿停、左、右。
+Куда, остановите здесь, налево, направо.
+
+Role-play “Taxi”.
+Rollenspel “Taxi”.
+“Taksi” rol oyunu.
+Rollenspiel „Taxi“.
+Juego de rol “Taxi”.
+角色扮演“打车”。
+Диалог «Такси».
+
+Check-in, check-out, Wi-Fi.
+Inchecken, uitchecken, wifi.
+Giriş, çıkış, Wi-Fi.
+Check-in, Check-out, WLAN.
+Entrada, salida, wifi.
+入住、退房、无线网。
+Заезд, выезд, Wi-Fi.
+
+Restaurant, Café and Taxi role-plays in a row.
+Rollenspellen Restaurant, Café en Taxi achter elkaar.
+Restoran, Kafe ve Taksi rol oyunları art arda.
+Restaurant, Café und Taxi hintereinander.
+Restaurante, Café y Taxi seguidos.
+连练餐厅、咖啡店、打车。
+«Ресторан», «Кафе» и «Такси» подряд.
+
+～았어요 (did) and ～고 싶어요 (want to).
+～았어요 (deed) en ～고 싶어요 (wil).
+～았어요 (yaptı) ve ～고 싶어요 (istiyor).
+～았어요 (tat) und ～고 싶어요 (möchte).
+～았어요 (hizo) y ～고 싶어요 (quiero).
+～았어요（做了）和 ～고 싶어요（想做）。
+～았어요 (сделал) и ～고 싶어요 (хочу).
+
+Reactions: 그래요?, 진짜요?, 좋네요.
+Reacties: 그래요?, 진짜요?, 좋네요.
+Tepkiler: 그래요?, 진짜요?, 좋네요.
+Reaktionen: 그래요?, 진짜요?, 좋네요.
+Reacciones: 그래요?, 진짜요?, 좋네요.
+回应：그래요？、진짜요？、좋네요。
+Реакции: 그래요?, 진짜요?, 좋네요.
+
+Drill the consonant triplets again.
+Oefen de drietallen met medeklinkers nog eens.
+Ünsüz üçlülerini yeniden çalış.
+Übe die Konsonanten-Dreiergruppen erneut.
+Vuelve a practicar los tríos de consonantes.
+再练一遍辅音三音组。
+Ещё раз отработайте тройки согласных.
+
+20 minutes Korean only: small talk plus a travel role-play.
+20 minuten alleen Koreaans: smalltalk plus een reisrollenspel.
+20 dakika yalnızca Korece: sohbet ve bir seyahat rol oyunu.
+20 Minuten nur Koreanisch: Smalltalk plus ein Reise-Rollenspiel.
+20 minutos solo en coreano: charla y un juego de viaje.
+20 分钟只说韩语：闲聊加一个旅行场景。
+20 минут только по-корейски: беседа и дорожный диалог.
+
+Week 1 · Hangul and first words
+Week 1 · Hangul en eerste woorden
+1. hafta · Hangul ve ilk sözcükler
+Woche 1 · Hangul und erste Wörter
+Semana 1 · Hangul y primeras palabras
+第 1 周 · 韩文与第一批词
+Неделя 1 · Хангыль и первые слова
+
+Week 3 · Travelling in Korea
+Week 3 · Reizen in Korea
+3. hafta · Kore'de seyahat
+Woche 3 · Reisen in Korea
+Semana 3 · Viajar por Corea
+第 3 周 · 在韩国旅行
+Неделя 3 · Путешествие по Корее
+
+Checkpoint: you can read Hangul and introduce yourself politely.
+Toetsmoment: je kunt Hangul lezen en jezelf beleefd voorstellen.
+Kontrol noktası: Hangul okuyabilir ve kendini kibarca tanıtabilirsin.
+Zwischenziel: Du kannst Hangul lesen und dich höflich vorstellen.
+Meta: puedes leer hangul y presentarte con cortesía.
+检查点：能读韩文并礼貌地自我介绍。
+Проверка: вы читаете хангыль и вежливо представляетесь.
+
+Checkpoint: you can order food and coffee, take a taxi and check into a hotel.
+Toetsmoment: je kunt eten en koffie bestellen, een taxi nemen en inchecken in een hotel.
+Kontrol noktası: yemek ve kahve sipariş edebilir, taksiye binebilir ve otele giriş yapabilirsin.
+Zwischenziel: Du kannst Essen und Kaffee bestellen, Taxi fahren und im Hotel einchecken.
+Meta: puedes pedir comida y café, tomar un taxi y registrarte en un hotel.
+检查点：能点餐点咖啡、打车、办理入住。
+Проверка: вы заказываете еду и кофе, берёте такси и заселяетесь в отель.
+
+Final checkpoint: a 10-minute chat and a travel day in Korean, slowly but without English.
+Eindtoets: 10 minuten kletsen en een reisdag in het Koreaans, langzaam maar zonder Engels.
+Son kontrol: 10 dakikalık sohbet ve Korece bir seyahat günü; yavaş ama İngilizcesiz.
+Abschlussziel: 10 Minuten plaudern und ein Reisetag auf Koreanisch, langsam, aber ohne Englisch.
+Meta final: 10 minutos de charla y un día de viaje en coreano, despacio pero sin inglés.
+最终检查：聊 10 分钟，用韩语过一天旅行，可以慢但不用英语。
+Финал: 10 минут беседы и день путешествия по-корейски, медленно, но без английского.
+
+Your browser has no Korean voice, so audio can't play. Use Chrome or Edge, or add Korean in your system's speech settings.
+Je browser heeft geen Koreaanse stem, dus geluid werkt niet. Gebruik Chrome of Edge, of voeg Koreaans toe in de spraakinstellingen.
+Tarayıcında Korece ses yok, ses çalınamıyor. Chrome veya Edge kullan ya da sistemin konuşma ayarlarından Korece ekle.
+Dein Browser hat keine koreanische Stimme, Audio geht nicht. Nutze Chrome oder Edge oder füge Koreanisch in den Spracheinstellungen hinzu.
+Tu navegador no tiene voz coreana, no hay audio. Usa Chrome o Edge, o añade coreano en los ajustes de voz.
+浏览器没有韩语语音，无法播放。请用 Chrome 或 Edge，或在系统语音设置中添加韩语。
+В браузере нет корейского голоса, звук не играет. Используйте Chrome или Edge либо добавьте корейский в настройках речи.
+
+Hangul trainer
+Hangultrainer
+Hangul antrenörü
+Hangul-Trainer
+Entrenador de hangul
+韩文练习
+Тренажёр хангыля
+
+Say it (English → Korean)
+Zeg het (Engels → Koreaans)
+Söyle (İngilizce → Korece)
+Sag es (Englisch → Koreanisch)
+Dilo (inglés → coreano)
+开口说（英 → 韩）
+Скажите (англ. → кор.)
+
+Your lines are shown in English. Say them in Korean, check with the microphone, or show the answer. For a real person to talk to, try HelloTalk or Tandem (both free).
+Jouw regels staan in het Engels. Zeg ze in het Koreaans, controleer met de microfoon of toon het antwoord. Wil je met een echt persoon praten, probeer HelloTalk of Tandem (beide gratis).
+Senin satırların İngilizce gösterilir. Korece söyle, mikrofonla kontrol et veya yanıtı göster. Gerçek biriyle konuşmak için HelloTalk ya da Tandem'i dene (ikisi de ücretsiz).
+Deine Zeilen sind auf Englisch. Sag sie auf Koreanisch, prüfe mit dem Mikrofon oder zeig die Antwort. Für echte Gesprächspartner: HelloTalk oder Tandem (beide kostenlos).
+Tus frases aparecen en inglés. Dilas en coreano, comprueba con el micrófono o mira la respuesta. Para hablar con alguien real, prueba HelloTalk o Tandem (gratis).
+你的台词用英文显示。用韩语说出来，用麦克风检查或查看答案。想和真人聊，可试 HelloTalk 或 Tandem（均免费）。
+Ваши реплики даны по-английски. Произнесите их по-корейски, проверьте микрофоном или откройте ответ. Живое общение: HelloTalk или Tandem (бесплатно).
+
+Lessons for absolute beginners
+Lessen voor absolute beginners
+Sıfırdan başlayanlar için dersler
+Lektionen für absolute Anfänger
+Lecciones para principiantes totales
+零基础课程
+Уроки для самых начинающих
+
+Hangul and grammar explained in English
+Hangul en grammatica uitgelegd in het Engels
+İngilizce anlatımlı Hangul ve dilbilgisi
+Hangul und Grammatik auf Englisch erklärt
+Hangul y gramática explicados en inglés
+用英语讲解韩文和语法
+Хангыль и грамматика с объяснениями на английском
+
+Everyday Korean phrases
+Alledaagse Koreaanse zinnen
+Günlük Korece ifadeler
+Koreanische Alltagsphrasen
+Frases coreanas cotidianas
+韩语日常用语
+Повседневные корейские фразы
+
+Search Korean, romanization or English
+Zoek Koreaans, romanisering of Engels
+Korece, Latin yazımı veya İngilizce ara
+Koreanisch, Umschrift oder Englisch suchen
+Busca en coreano, romanización o inglés
+搜索韩语、罗马字或英文
+Поиск: корейский, латиница или английский
+
+Korean day
+Koreaanse dag
+Korece günü
+Koreanisch-Tag
+Día de coreano
+韩语天数
+День корейского
+
+Say it in Korean out loud, then show the answer.
+Zeg het hardop in het Koreaans en toon dan het antwoord.
+Sesli olarak Korece söyle, sonra yanıtı göster.
+Sag es laut auf Koreanisch, dann Antwort zeigen.
+Dilo en voz alta en coreano y mira la respuesta.
+大声用韩语说出来，再看答案。
+Скажите вслух по-корейски, затем откройте ответ.
+
+Korean in 30 days
+Koreaans in 30 dagen
+30 günde Korece
+Koreanisch in 30 Tagen
+Coreano en 30 días
+30 天韩语
+Корейский за 30 дней
+
+Your turn. Say this in Korean:
+Jouw beurt. Zeg dit in het Koreaans:
+Sıra sende. Bunu Korece söyle:
+Du bist dran. Sag das auf Koreanisch:
+Tu turno. Dilo en coreano:
+轮到你了。用韩语说：
+Ваша очередь. Скажите по-корейски:
