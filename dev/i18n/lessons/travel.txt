@@ -15676,3 +15676,173 @@ Las cuentas son para mayores de 16. Un adulto puede añadir a menores sin cuenta
 账户仅限 16 岁及以上。更小的旅行者可由成人无账户添加到行程。
 Аккаунты — с 16 лет. Младших путешественников взрослый может добавить без аккаунта.
 
+# TravelTropia: compare and levels
+
+🏆 <1>{x}</1> is the cheapest for {n} nights: {x1} per person.
+🏆 <1>{x}</1> is het goedkoopst voor {n} nachten: {x1} per persoon.
+🏆 {n} gece için en ucuzu: <1>{x}</1>: kişi başı {x1}.
+🏆 <1>{x}</1> ist für {n} Nächte am günstigsten: {x1} pro Person.
+🏆 <1>{x}</1> es lo más barato para {n} noches: {x1} por persona.
+🏆 住 {n} 晚最便宜的是 <1>{x}</1>：每人 {x1}。
+🏆 Дешевле всего на {n} ночей — <1>{x}</1>: {x1} на человека.
+
+🏆 <1>{x}</1> is the cheapest for {n} nights: {x1} per person – within your budget 🎉.
+🏆 <1>{x}</1> is het goedkoopst voor {n} nachten: {x1} per persoon – binnen je budget 🎉.
+🏆 {n} gece için en ucuzu: <1>{x}</1>: kişi başı {x1} – bütçene uyuyor 🎉.
+🏆 <1>{x}</1> ist für {n} Nächte am günstigsten: {x1} pro Person – im Budget 🎉.
+🏆 <1>{x}</1> es lo más barato para {n} noches: {x1} por persona – dentro de tu presupuesto 🎉.
+🏆 住 {n} 晚最便宜的是 <1>{x}</1>：每人 {x1}，在预算内 🎉。
+🏆 Дешевле всего на {n} ночей — <1>{x}</1>: {x1} на человека — в пределах бюджета 🎉.
+
+🏆 <1>{x}</1> is the cheapest for {n} nights: {x1} per person – {x3} over your budget.
+🏆 <1>{x}</1> is het goedkoopst voor {n} nachten: {x1} per persoon – {x3} boven je budget.
+🏆 {n} gece için en ucuzu: <1>{x}</1>: kişi başı {x1} – bütçeyi {x3} aşıyor.
+🏆 <1>{x}</1> ist für {n} Nächte am günstigsten: {x1} pro Person – {x3} über Budget.
+🏆 <1>{x}</1> es lo más barato para {n} noches: {x1} por persona – {x3} por encima del presupuesto.
+🏆 住 {n} 晚最便宜的是 <1>{x}</1>：每人 {x1}，超出预算 {x3}。
+🏆 Дешевле всего на {n} ночей — <1>{x}</1>: {x1} на человека — на {x3} выше бюджета.
+
+🏆 <1>{x}</1> is the cheapest for {n} nights ({x2}): {x1} per person.
+🏆 <1>{x}</1> is het goedkoopst voor {n} nachten ({x2}): {x1} per persoon.
+🏆 {n} gece için en ucuzu: <1>{x}</1> ({x2}): kişi başı {x1}.
+🏆 <1>{x}</1> ist für {n} Nächte am günstigsten ({x2}): {x1} pro Person.
+🏆 <1>{x}</1> es lo más barato para {n} noches ({x2}): {x1} por persona.
+🏆 住 {n} 晚最便宜的是 <1>{x}</1>（{x2}）：每人 {x1}。
+🏆 Дешевле всего на {n} ночей — <1>{x}</1> ({x2}): {x1} на человека.
+
+🏆 <1>{x}</1> is the cheapest for {n} nights ({x2}): {x1} per person – within your budget 🎉.
+🏆 <1>{x}</1> is het goedkoopst voor {n} nachten ({x2}): {x1} per persoon – binnen je budget 🎉.
+🏆 {n} gece için en ucuzu: <1>{x}</1> ({x2}): kişi başı {x1} – bütçene uyuyor 🎉.
+🏆 <1>{x}</1> ist für {n} Nächte am günstigsten ({x2}): {x1} pro Person – im Budget 🎉.
+🏆 <1>{x}</1> es lo más barato para {n} noches ({x2}): {x1} por persona – dentro de tu presupuesto 🎉.
+🏆 住 {n} 晚最便宜的是 <1>{x}</1>（{x2}）：每人 {x1}，在预算内 🎉。
+🏆 Дешевле всего на {n} ночей — <1>{x}</1> ({x2}): {x1} на человека — в пределах бюджета 🎉.
+
+🏆 <1>{x}</1> is the cheapest for {n} nights ({x2}): {x1} per person – {x3} over your budget.
+🏆 <1>{x}</1> is het goedkoopst voor {n} nachten ({x2}): {x1} per persoon – {x3} boven je budget.
+🏆 {n} gece için en ucuzu: <1>{x}</1> ({x2}): kişi başı {x1} – bütçeyi {x3} aşıyor.
+🏆 <1>{x}</1> ist für {n} Nächte am günstigsten ({x2}): {x1} pro Person – {x3} über Budget.
+🏆 <1>{x}</1> es lo más barato para {n} noches ({x2}): {x1} por persona – {x3} por encima del presupuesto.
+🏆 住 {n} 晚最便宜的是 <1>{x}</1>（{x2}）：每人 {x1}，超出预算 {x3}。
+🏆 Дешевле всего на {n} ночей — <1>{x}</1> ({x2}): {x1} на человека — на {x3} выше бюджета.
+
+You have <1>{x} XP</1> – level {n} of {n1} ({x1}). {x2} XP to the next level.
+Je hebt <1>{x} XP</1>: niveau {n} van {n1} ({x1}). Nog {x2} XP tot het volgende niveau.
+<1>{x} XP</1> puanın var: {n1} seviyenin {n}. seviyesi ({x1}). Sonraki seviyeye {x2} XP.
+Du hast <1>{x} XP</1> – Level {n} von {n1} ({x1}). Noch {x2} XP bis zum nächsten Level.
+Tienes <1>{x} XP</1>: nivel {n} de {n1} ({x1}). Faltan {x2} XP para el siguiente.
+你有 <1>{x} XP</1>：第 {n}/{n1} 级（{x1}）。距下一级还差 {x2} XP。
+У вас <1>{x} XP</1> — уровень {n} из {n1} ({x1}). До следующего {x2} XP.
+
+You have <1>{x} XP</1> – level {n} of {n1} ({x1}). Max level reached!
+Je hebt <1>{x} XP</1>: niveau {n} van {n1} ({x1}). Maximaal niveau bereikt!
+<1>{x} XP</1> puanın var: {n1} seviyenin {n}. seviyesi ({x1}). En üst seviye!
+Du hast <1>{x} XP</1> – Level {n} von {n1} ({x1}). Höchstes Level erreicht!
+Tienes <1>{x} XP</1>: nivel {n} de {n1} ({x1}). ¡Nivel máximo!
+你有 <1>{x} XP</1>：第 {n}/{n1} 级（{x1}）。已达最高等级！
+У вас <1>{x} XP</1> — уровень {n} из {n1} ({x1}). Максимальный уровень!
+
+Green = best in the row. Totals = estimated return trip from {x} (change it in Settings) + {n} × the daily cost at {x1} level. Weather: {x2} averages from last year (<1>Open-Meteo</1>). Prices are typical, not live quotes.
+Groen = beste in de rij. Totaal = geschatte retour vanaf {x} (aan te passen in Instellingen) + {n} × dagkosten op niveau {x1}. Weer: gemiddelden van {x2} vorig jaar (<1>Open-Meteo</1>). Gebruikelijke prijzen, geen actuele.
+Yeşil = satırın en iyisi. Toplam = {x} çıkışlı tahmini gidiş-dönüş (Ayarlar'dan değiştir) + {n} × {x1} seviyesinde günlük maliyet. Hava: geçen yılın {x2} ortalaması (<1>Open-Meteo</1>). Fiyatlar tipiktir, canlı değil.
+Grün = bester Wert der Zeile. Summe = geschätzte Hin- und Rückreise ab {x} (in Einstellungen änderbar) + {n} × Tageskosten ({x1}). Wetter: {x2}-Mittel des Vorjahres (<1>Open-Meteo</1>). Richtpreise, keine Live-Angebote.
+Verde = mejor de la fila. Totales = ida y vuelta estimada desde {x} (cámbialo en Ajustes) + {n} × coste diario nivel {x1}. Tiempo: medias de {x2} del año pasado (<1>Open-Meteo</1>). Precios orientativos, no en vivo.
+绿色为该行最优。总计 = 从{x}出发的预估往返（可在设置中修改）+ {n} × {x1}档次日均花费。天气：去年{x2}均值（<1>Open-Meteo</1>）。价格为常见水平，非实时报价。
+Зелёным — лучшее в строке. Итого = дорога туда-обратно из {x} (меняется в настройках) + {n} × расходы в день ({x1}). Погода: средние за {x2} прошлого года (<1>Open-Meteo</1>). Цены типичные, не текущие.
+
+Daily cost pp ({x})
+Dagkosten p.p. ({x})
+Kişi başı günlük ({x})
+Tageskosten p. P. ({x})
+Coste diario por persona ({x})
+每人每日花费（{x}）
+В день на человека ({x})
+
+Cheap meal
+Goedkope maaltijd
+Ucuz öğün
+Günstiges Essen
+Comida barata
+平价餐
+Недорогой обед
+
+Dinner for two
+Diner voor twee
+İki kişilik akşam yemeği
+Abendessen für zwei
+Cena para dos
+双人晚餐
+Ужин на двоих
+
+Local beer
+Lokaal bier
+Yerel bira
+Lokales Bier
+Cerveza local
+本地啤酒
+Местное пиво
+
+Water 1.5 l
+Water 1,5 l
+Su 1,5 l
+Wasser 1,5 l
+Agua 1,5 l
+瓶装水 1.5 升
+Вода 1,5 л
+
+Transit ticket
+Ov-kaartje
+Ulaşım bileti
+ÖPNV-Ticket
+Billete de transporte
+公交车票
+Билет на транспорт
+
+Taxi ~5 km
+Taxi ~5 km
+Taksi ~5 km
+Taxi ~5 km
+Taxi ~5 km
+打车约 5 公里
+Такси ~5 км
+
+Hotel (3★) / night
+Hotel (3★) / nacht
+Otel (3★) / gece
+Hotel (3★) / Nacht
+Hotel (3★) / noche
+三星酒店 / 晚
+Отель 3★ / ночь
+
+Hostel bed
+Hostelbed
+Hostel yatağı
+Hostelbett
+Cama en hostal
+青旅床位
+Койка в хостеле
+
+Museum / sight
+Museum / bezienswaardigheid
+Müze / gezi yeri
+Museum / Sehenswürdigkeit
+Museo / monumento
+博物馆 / 景点
+Музей / достопримечательность
+
+Join or host a meet-up
+Aan een ontmoeting meedoen of organiseren
+Buluşmaya katıl veya düzenle
+Treffen besuchen oder veranstalten
+Unirse u organizar un encuentro
+参加或发起聚会
+Встреча: участие или организация
+
++1 per 10 points
++1 per 10 punten
+her 10 puana +1
++1 je 10 Punkte
++1 por cada 10 puntos
+每 10 分 +1
++1 за 10 очков
+
