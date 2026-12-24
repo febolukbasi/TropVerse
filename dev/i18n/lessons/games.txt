@@ -22822,3 +22822,1053 @@ Indefinido
 无定义
 Не определено
 
+# TropGames: menus, party, two-player and solo screens
+
+Pick a game, pass the phone.
+Kies een spel en geef de telefoon door.
+Bir oyun seç, telefonu elden ele ver.
+Spiel wählen, Handy weitergeben.
+Elige un juego y pasa el móvil.
+选个游戏，传手机吧。
+Выберите игру и передавайте телефон.
+
+Something new every day.
+Elke dag iets nieuws.
+Her gün yeni bir şey.
+Jeden Tag etwas Neues.
+Algo nuevo cada día.
+每天都有新内容。
+Каждый день что-то новое.
+
+Sudoku, endless and fair.
+Sudoku, eindeloos en eerlijk.
+Sudoku: sonsuz ve adil.
+Sudoku, endlos und fair.
+Sudoku, infinito y justo.
+数独，无限且公平。
+Судоку: бесконечное и честное.
+
+How much do you know?
+Hoeveel weet je?
+Ne kadar biliyorsun?
+Wie viel weißt du?
+¿Cuánto sabes?
+你知道多少？
+Что вы знаете?
+
+A general knowledge quiz with 800+ built-in questions in 16 categories and three levels, plus thousands more online. Play 10 questions, beat the clock, or survive as long as you can; there's a new daily challenge every day.
+Een algemene kennisquiz met ruim 800 ingebouwde vragen in 16 categorieën en drie niveaus, plus duizenden online. Speel 10 vragen, race tegen de klok of houd zo lang mogelijk vol; elke dag is er een nieuwe uitdaging.
+16 kategori ve üç seviyede 800'den fazla yerleşik soru, ayrıca çevrimiçi binlercesi olan bir genel kültür testi. 10 soru oyna, saate karşı yarış ya da dayanabildiğin kadar dayan; her gün yeni bir meydan okuma var.
+Ein Allgemeinwissensquiz mit über 800 Fragen in 16 Kategorien und drei Stufen, dazu Tausende online. Spiele 10 Fragen, schlage die Uhr oder halte so lange durch wie möglich; jeden Tag gibt es eine neue Tagesaufgabe.
+Un concurso de cultura general con más de 800 preguntas en 16 categorías y tres niveles, y miles más en línea. Juega 10 preguntas, lucha contra el reloj o aguanta todo lo que puedas; hay un reto nuevo cada día.
+一个常识问答：内置 800 多道题，16 个类别、三个难度，另有数千道在线题。可以答 10 题、与时间赛跑或尽量坚持；每天都有新挑战。
+Викторина на эрудицию: более 800 встроенных вопросов в 16 категориях и трёх уровнях, плюс тысячи онлайн. Сыграйте 10 вопросов, обгоните время или продержитесь как можно дольше; каждый день — новое испытание.
+
+Use thousands of extra questions from the free Open Trivia Database (needs internet, English only)
+Gebruik duizenden extra vragen uit de gratis Open Trivia Database (internet nodig, alleen Engels)
+Ücretsiz Open Trivia Database'den binlerce ek soru kullan (internet gerekir, yalnızca İngilizce)
+Tausende Zusatzfragen aus der freien Open Trivia Database nutzen (braucht Internet, nur Englisch)
+Usar miles de preguntas extra de la Open Trivia Database gratuita (requiere internet, solo en inglés)
+使用免费的 Open Trivia Database 中数千道额外题目（需联网，仅英文）
+Добавить тысячи вопросов из бесплатной Open Trivia Database (нужен интернет, только на английском)
+
+Keys: arrows to move, 1–9 to fill, N notes, Backspace erase, Ctrl Z undo, H hint.
+Toetsen: pijlen om te bewegen, 1–9 om in te vullen, N notities, Backspace wissen, Ctrl Z ongedaan maken, H hint.
+Tuşlar: oklar hareket, 1–9 doldurma, N not, Backspace silme, Ctrl Z geri alma, H ipucu.
+Tasten: Pfeile bewegen, 1–9 eintragen, N Notizen, Rücktaste löschen, Strg Z rückgängig, H Tipp.
+Teclas: flechas para mover, 1–9 para rellenar, N notas, Retroceso borrar, Ctrl Z deshacer, H pista.
+按键：方向键移动，1–9 填数，N 笔记，退格删除，Ctrl Z 撤销，H 提示。
+Клавиши: стрелки — ход, 1–9 — ввод, N — заметки, Backspace — стереть, Ctrl Z — отмена, H — подсказка.
+
+Tip: start with rows, columns or boxes that are almost full. Then look for “hidden singles”: a number that fits in only one cell of a row, column or box.
+Tip: begin met rijen, kolommen of blokken die bijna vol zijn. Zoek daarna "verborgen enkelingen": een cijfer dat in maar één vakje van een rij, kolom of blok past.
+İpucu: neredeyse dolu satır, sütun veya kutularla başla. Sonra "gizli tekleri" ara: bir satır, sütun veya kutuda yalnızca tek hücreye uyan sayı.
+Tipp: Beginne mit fast vollen Zeilen, Spalten oder Blöcken. Suche dann „versteckte Einzelne“: eine Zahl, die in einer Zeile, Spalte oder einem Block nur in ein Feld passt.
+Consejo: empieza por filas, columnas o cajas casi llenas. Luego busca "solitarios ocultos": un número que solo cabe en una casilla de una fila, columna o caja.
+提示：先从快填满的行、列或宫开始，再找“隐藏唯一数”：某个数字在一行、列或宫中只能放进一个格子。
+Совет: начните с почти заполненных строк, столбцов или квадратов. Затем ищите «скрытые одиночки»: цифру, которой в строке, столбце или квадрате есть лишь одно место.
+
+Everyone gets the same secret word, except Mr. White, who gets nothing and has to bluff. With five or more players there's also an undercover with a slightly different word, who doesn't know it. Take turns saying one word about yours, then vote someone out.
+Iedereen krijgt hetzelfde geheime woord, behalve Mr. White, die niets krijgt en moet bluffen. Vanaf vijf spelers is er ook een infiltrant met een iets ander woord, die dat niet weet. Zeg om de beurt één woord over het jouwe en stem daarna iemand weg.
+Herkes aynı gizli kelimeyi alır; hiçbir şey almayan ve blöf yapmak zorunda olan Mr. White hariç. Beş veya daha fazla oyuncuda biraz farklı bir kelimesi olan ve bunu bilmeyen bir köstebek de vardır. Sırayla kendi kelimeniz hakkında bir sözcük söyleyin, sonra birini oylayıp eleyin.
+Alle bekommen dasselbe geheime Wort, außer Mr. White, der nichts bekommt und bluffen muss. Ab fünf Spielern gibt es auch einen Undercover mit einem leicht anderen Wort, ohne es zu wissen. Sagt reihum ein Wort zu eurem und wählt dann jemanden raus.
+Todos reciben la misma palabra secreta, menos Mr. White, que no recibe nada y tiene que farolear. Con cinco o más jugadores hay además un infiltrado con una palabra algo distinta, que no lo sabe. Decid por turnos una palabra sobre la vuestra y luego votad para echar a alguien.
+除了什么都没有、只能虚张声势的 Mr. White，其他人拿到同一个秘密词。五人以上还会有一个卧底，词略有不同而自己不知道。轮流用一个词描述自己的词，然后投票淘汰一人。
+Все получают одно и то же тайное слово, кроме Мистера Уайта: у него нет слова, и он блефует. От пяти игроков есть ещё «агент» с чуть другим словом, не знающий об этом. По очереди называйте по одному слову о своём, затем голосуйте за выбывание.
+
+Everyone gets their own questions, with 20 seconds for each. Right is 2 points. Wrong, and the next player can steal it for 1.
+Iedereen krijgt eigen vragen, met 20 seconden per stuk. Goed is 2 punten. Fout, dan mag de volgende speler hem voor 1 punt stelen.
+Herkese kendi soruları gelir, her biri için 20 saniye. Doğru 2 puan. Yanlışsa sıradaki oyuncu 1 puana kapabilir.
+Alle bekommen eigene Fragen mit je 20 Sekunden. Richtig gibt 2 Punkte. Bei Fehler darf die nächste Person für 1 Punkt klauen.
+Cada uno tiene sus preguntas, con 20 segundos cada una. Acertar vale 2 puntos. Si fallas, el siguiente puede robarla por 1.
+每人回答自己的题，每题 20 秒。答对得 2 分。答错，下一位可抢答得 1 分。
+У каждого свои вопросы, по 20 секунд на каждый. Верно — 2 очка. Ошиблись — следующий может перехватить за 1.
+
+The artist picks a word and draws it in 60 seconds, without letters or numbers. The rest shout what they see. First to get it: 2 points, and 1 for the artist.
+De tekenaar kiest een woord en tekent het in 60 seconden, zonder letters of cijfers. De rest roept wat ze zien. Wie het eerst raadt: 2 punten, en 1 voor de tekenaar.
+Çizen bir kelime seçip harf ve rakam kullanmadan 60 saniyede çizer. Diğerleri gördüklerini bağırır. İlk bilen 2 puan, çizen 1 puan alır.
+Wer zeichnet, wählt ein Wort und zeichnet es in 60 Sekunden, ohne Buchstaben oder Zahlen. Die anderen rufen, was sie sehen. Wer es zuerst hat: 2 Punkte, der Zeichner 1.
+El dibujante elige una palabra y la dibuja en 60 segundos, sin letras ni números. Los demás gritan lo que ven. El primero en acertar: 2 puntos, y 1 para el dibujante.
+画手选一个词，在 60 秒内画出来，不能写字母或数字。其他人喊出看到的东西。最先猜中得 2 分，画手得 1 分。
+Художник выбирает слово и рисует его за 60 секунд без букв и цифр. Остальные выкрикивают, что видят. Первый угадавший получает 2 очка, художник — 1.
+
+Put the phone between two players. When your side turns green, tap it first. Other colours are traps: tap too early and the point goes to the other side. First to 3 wins the duel and gets 2 points.
+Leg de telefoon tussen twee spelers. Wordt jouw kant groen, tik dan als eerste. Andere kleuren zijn vallen: tik je te vroeg, dan gaat het punt naar de ander. Wie het eerst 3 heeft, wint het duel en krijgt 2 punten.
+Telefonu iki oyuncunun arasına koy. Kendi tarafın yeşil olunca ilk sen dokun. Diğer renkler tuzak: erken dokunursan puan karşıya gider. 3'e ilk ulaşan düelloyu kazanır ve 2 puan alır.
+Legt das Handy zwischen zwei Spieler. Wird deine Seite grün, tippe zuerst. Andere Farben sind Fallen: Wer zu früh tippt, schenkt den Punkt der Gegenseite. Wer zuerst 3 hat, gewinnt das Duell und 2 Punkte.
+Poned el móvil entre dos jugadores. Cuando tu lado se ponga verde, toca primero. Los otros colores son trampas: si tocas antes, el punto va al rival. El primero en llegar a 3 gana el duelo y 2 puntos.
+把手机放在两名玩家之间。你这侧变绿时抢先点击。其他颜色是陷阱：点早了分给对方。先得 3 分者赢得对决并获 2 分。
+Положите телефон между двумя игроками. Когда ваша сторона станет зелёной, нажмите первым. Другие цвета — ловушки: нажали рано — очко сопернику. Кто первый наберёт 3, выигрывает дуэль и получает 2 очка.
+
+Say something that fits, then pass the phone on. No repeats. Somewhere between 15 and 45 seconds it blows up. Whoever is holding it gets nothing, the rest get a point.
+Noem iets dat past en geef de telefoon door. Niet herhalen. Ergens tussen 15 en 45 seconden ontploft hij. Wie hem vasthoudt krijgt niets, de rest een punt.
+Uygun bir şey söyle ve telefonu uzat. Tekrar yok. 15 ile 45 saniye arasında patlar. Elinde tutan bir şey alamaz, diğerleri 1 puan alır.
+Sagt etwas Passendes und gebt das Handy weiter. Keine Wiederholungen. Irgendwann zwischen 15 und 45 Sekunden explodiert es. Wer es hält, geht leer aus, der Rest bekommt einen Punkt.
+Di algo que encaje y pasa el móvil. Sin repetir. En algún momento entre 15 y 45 segundos explota. Quien lo tenga no recibe nada; los demás, un punto.
+说出一个符合的东西，然后传手机。不能重复。15 到 45 秒之间会“爆炸”。拿着的人不得分，其他人各得 1 分。
+Назовите подходящее и передайте телефон. Без повторов. Где-то между 15 и 45 секундами он «взрывается». У кого он в руках — ничего, остальным по очку.
+
+You get one letter and eight cards. Everyone plays at once: the first to shout something that fits and starts with the letter wins the card. You have 15 seconds a card.
+Je krijgt één letter en acht kaarten. Iedereen speelt tegelijk: wie het eerst iets roept dat past en met die letter begint, wint de kaart. Je hebt 15 seconden per kaart.
+Bir harf ve sekiz kart gelir. Herkes aynı anda oynar: o harfle başlayan uygun bir şeyi ilk bağıran kartı alır. Kart başına 15 saniye var.
+Ihr bekommt einen Buchstaben und acht Karten. Alle spielen gleichzeitig: Wer zuerst etwas Passendes mit diesem Buchstaben ruft, gewinnt die Karte. 15 Sekunden pro Karte.
+Tenéis una letra y ocho cartas. Juegan todos a la vez: el primero que grite algo que encaje y empiece por la letra gana la carta. Hay 15 segundos por carta.
+给出一个字母和八张卡片。大家同时玩：最先喊出符合且以该字母开头的词的人赢得卡片。每张 15 秒。
+Даётся одна буква и восемь карточек. Играют все сразу: кто первым выкрикнет подходящее слово на эту букву, берёт карточку. 15 секунд на карточку.
+
+Everyone sees the same word, except the imposter, who only sees the theme. Make one drawing together: one line each, twice round. Then vote. Catch the imposter for 2 points each, unless they guess the word. If they get away with it, they win 4.
+Iedereen ziet hetzelfde woord, behalve de bedrieger, die alleen het thema ziet. Maak samen één tekening: ieder één lijn, twee rondes. Stem daarna. Ontmasker je de bedrieger, dan krijgt ieder 2 punten, tenzij die het woord raadt. Komt de bedrieger weg, dan wint die er 4.
+Sahtekâr dışında herkes aynı kelimeyi görür; o yalnızca temayı görür. Birlikte tek bir resim çizin: herkes birer çizgi, iki tur. Sonra oylayın. Sahtekârı yakalarsanız herkese 2 puan, kelimeyi bilmezse. Yakalanmazsa 4 puan alır.
+Alle sehen dasselbe Wort, außer dem Hochstapler, der nur das Thema sieht. Zeichnet gemeinsam ein Bild: jeder eine Linie, zwei Runden. Dann wird abgestimmt. Wer den Hochstapler erwischt, bekommt 2 Punkte, außer er errät das Wort. Kommt er davon, gewinnt er 4.
+Todos ven la misma palabra, menos el impostor, que solo ve el tema. Haced un dibujo entre todos: una línea cada uno, dos vueltas. Luego votad. Si pilláis al impostor, 2 puntos cada uno, salvo que adivine la palabra. Si se libra, gana 4.
+除了只看到主题的冒牌者，所有人看到同一个词。大家合画一幅画：每人画一笔，共两轮。然后投票。抓到冒牌者各得 2 分，除非他猜中词。若他蒙混过关，得 4 分。
+Все видят одно слово, кроме самозванца: он видит только тему. Рисуйте вместе: по одной линии, два круга. Затем голосуйте. Поймали самозванца — по 2 очка, если он не угадает слово. Ушёл — он получает 4.
+
+A mix of quick rounds with one scoreboard. Add everyone, choose how long, and pass the phone when it says so.
+Een mix van snelle rondes met één scorebord. Voeg iedereen toe, kies de lengte en geef de telefoon door wanneer het gevraagd wordt.
+Tek skor tablosuyla hızlı turlardan bir karışım. Herkesi ekle, süreyi seç ve istenince telefonu uzat.
+Ein Mix aus schnellen Runden mit einer Punktetafel. Tragt alle ein, wählt die Länge und gebt das Handy weiter, wenn es verlangt wird.
+Una mezcla de rondas rápidas con un solo marcador. Añadid a todos, elegid la duración y pasad el móvil cuando lo pida.
+一组快节奏回合，共用一个记分板。添加所有人，选择时长，按提示传手机。
+Набор быстрых раундов с общим счётом. Добавьте всех, выберите длину и передавайте телефон, когда попросят.
+
+You have no word. Listen well, blend in, and try to work out what it is.
+Je hebt geen woord. Luister goed, val niet op en probeer te ontdekken wat het is.
+Senin kelimen yok. İyi dinle, belli etme ve ne olduğunu çözmeye çalış.
+Du hast kein Wort. Hör gut zu, fall nicht auf und finde heraus, was es ist.
+No tienes palabra. Escucha bien, disimula e intenta averiguar cuál es.
+你没有词。仔细听，装作自己人，试着推断出是什么。
+У вас нет слова. Слушайте, не выдавайте себя и постарайтесь понять, что это.
+
+In this order. Don't make it too easy for Mr. White.
+In deze volgorde. Maak het Mr. White niet te makkelijk.
+Bu sırayla. Mr. White'ın işini kolaylaştırmayın.
+In dieser Reihenfolge. Macht es Mr. White nicht zu leicht.
+En este orden. No se lo pongáis fácil a Mr. White.
+按此顺序。别让 Mr. White 太容易猜到。
+В этом порядке. Не облегчайте жизнь Мистеру Уайту.
+
+Talk it over, count to three and point at someone.
+Overleg, tel tot drie en wijs iemand aan.
+Konuşun, üçe kadar sayın ve birini işaret edin.
+Besprecht euch, zählt bis drei und zeigt auf jemanden.
+Debatid, contad hasta tres y señalad a alguien.
+讨论一下，数到三，指向某人。
+Обсудите, сосчитайте до трёх и покажите на кого-то.
+
+Too many for this group
+Te veel voor deze groep
+Bu grup için fazla
+Zu viele für diese Gruppe
+Demasiados para este grupo
+对这组人来说太多了
+Слишком много для этой компании
+
+Somebody has to be the odd one out
+Iemand moet de buitenstaander zijn
+Birinin farklı olması gerek
+Jemand muss aus der Reihe tanzen
+Alguien tiene que ser el raro
+总得有个“异类”
+Кто-то должен быть «не таким»
+
+Somebody has to be the odd one out.
+Iemand moet de buitenstaander zijn.
+Birinin farklı olması gerek.
+Jemand muss aus der Reihe tanzen.
+Alguien tiene que ser el raro.
+总得有个“异类”。
+Кто-то должен быть «не таким».
+
+You need at least {n}.
+Je hebt er minstens {n} nodig.
+En az {n} kişi gerekli.
+Ihr braucht mindestens {n}.
+Se necesitan al menos {n}.
+至少需要 {n} 人。
+Нужно минимум {n}.
+
+Pass the phone to {x}
+Geef de telefoon aan {x}
+Telefonu {x} kişisine ver
+Gib das Handy an {x}
+Pasa el móvil a {x}
+把手机传给 {x}
+Передайте телефон: {x}
+
+I'm {x}, show me
+Ik ben {x}, laat zien
+Ben {x}, göster
+Ich bin {x}, zeig es
+Soy {x}, enséñamelo
+我是 {x}，给我看
+Я {x}, покажите
+
+I'm {x}
+Ik ben {x}
+Ben {x}
+Ich bin {x}
+Soy {x}
+我是 {x}
+Я {x}
+
+{x}, only for you
+{x}, alleen voor jou
+{x}, yalnızca sana
+{x}, nur für dich
+{x}, solo para ti
+{x}，仅限你看
+{x}, только для вас
+
+Last chance, {x}
+Laatste kans, {x}
+Son şans, {x}
+Letzte Chance, {x}
+Última oportunidad, {x}
+最后机会，{x}
+Последний шанс, {x}
+
+Guess the word
+Raad het woord
+Kelimeyi tahmin et
+Wort erraten
+Adivina la palabra
+猜词
+Угадать слово
+
+Continue
+Doorgaan
+Devam
+Weiter
+Continuar
+继续
+Дальше
+
+the undercover
+de infiltrant
+köstebek
+der Undercover
+el infiltrado
+卧底
+агент
+
+a civilian
+een burger
+sivil
+ein Zivilist
+un civil
+平民
+мирный житель
+
+Undercover
+Infiltrant
+Köstebek
+Undercover
+Infiltrado
+卧底
+Агент
+
+Civilian
+Burger
+Sivil
+Zivilist
+Civil
+平民
+Мирный
+
+The civilians win!
+De burgers winnen!
+Siviller kazandı!
+Die Zivilisten gewinnen!
+¡Ganan los civiles!
+平民获胜！
+Победили мирные!
+
+{x} is out
+{x} ligt eruit
+{x} elendi
+{x} ist raus
+{x} queda fuera
+{x} 出局
+{x} выбывает
+
+{x} was {x1}
+{x} was {x1}
+{x}: {x1}
+{x} war {x1}
+{x} era {x1}
+{x} 是{x1}
+{x} — {x1}
+
+{x} guessed it and wins!
+{x} raadde het en wint!
+{x} bildi ve kazandı!
+{x} hat es erraten und gewinnt!
+¡{x} lo adivinó y gana!
+{x} 猜中了，获胜！
+{x} угадал(а) и побеждает!
+
+The word was <1>{x}</1>.
+Het woord was <1>{x}</1>.
+Kelime <1>{x}</1> idi.
+Das Wort war <1>{x}</1>.
+La palabra era <1>{x}</1>.
+这个词是 <1>{x}</1>。
+Это было слово <1>{x}</1>.
+
+The word was <1>{x}</1>, the undercover had <2>{x1}</2>.
+Het woord was <1>{x}</1>, de infiltrant had <2>{x1}</2>.
+Kelime <1>{x}</1> idi, köstebeğinki <2>{x1}</2>.
+Das Wort war <1>{x}</1>, der Undercover hatte <2>{x1}</2>.
+La palabra era <1>{x}</1>; el infiltrado tenía <2>{x1}</2>.
+这个词是 <1>{x}</1>，卧底拿到的是 <2>{x1}</2>。
+Слово было <1>{x}</1>, у агента — <2>{x1}</2>.
+
+{x}, this one's yours
+{x}, deze is voor jou
+{x}, bu senin
+{x}, die ist für dich
+{x}, esta es tuya
+{x}，这题是你的
+{x}, это ваш вопрос
+
+{x} can steal it
+{x} mag hem stelen
+{x} kapabilir
+{x} darf klauen
+{x} puede robarla
+{x} 可以抢答
+{x} может перехватить
+
+{x} gets it
+{x} scoort
+{x} aldı
+{x} holt es
+{x} se la lleva
+{x} 得分
+{x} берёт
+
+Nobody got it
+Niemand wist het
+Kimse bilemedi
+Niemand wusste es
+Nadie acertó
+没人答对
+Никто не угадал
+
+Drawing {n} of {n1}
+Tekening {n} van {n1}
+Çizim {n}/{n1}
+Zeichnung {n} von {n1}
+Dibujo {n} de {n1}
+第 {n} 幅，共 {n1} 幅
+Рисунок {n} из {n1}
+
+You're the artist. Nobody else looks.
+Jij tekent. Niemand anders kijkt.
+Çizen sensin. Başkası bakmasın.
+Du zeichnest. Sonst schaut niemand.
+Tú dibujas. Que nadie más mire.
+你是画手。别人不许看。
+Вы художник. Остальные не смотрят.
+
+It was: {x}
+Het was: {x}
+Cevap: {x}
+Es war: {x}
+Era: {x}
+答案是：{x}
+Это было: {x}
+
+Wait for green
+Wacht op groen
+Yeşili bekle
+Warte auf Grün
+Espera al verde
+等绿灯
+Ждите зелёный
+
+Point!
+Punt!
+Puan!
+Punkt!
+¡Punto!
+得分！
+Очко!
+
+Too early!
+Te vroeg!
+Çok erken!
+Zu früh!
+¡Demasiado pronto!
+太早了！
+Слишком рано!
+
+Too slow!
+Te langzaam!
+Çok yavaş!
+Zu langsam!
+¡Demasiado lento!
+太慢了！
+Слишком медленно!
+
+Card {n} of {n1}
+Kaart {n} van {n1}
+Kart {n}/{n1}
+Karte {n} von {n1}
+Carta {n} de {n1}
+第 {n} 张，共 {n1} 张
+Карточка {n} из {n1}
+
+That was the {x}
+Dat was de {x}
+{x} bitti
+Das war das {x}
+Eso fue la {x}
+字母 {x} 结束
+Это была буква {x}
+
+that starts with
+die begint met
+şu harfle başlayan
+beginnend mit
+que empiece por
+开头字母：
+на букву
+
+{x}, draw one line
+{x}, zet één lijn
+{x}, bir çizgi çiz
+{x}, zeichne eine Linie
+{x}, traza una línea
+{x}，画一笔
+{x}, проведите одну линию
+
+Done, pass to {x}
+Klaar, geef aan {x}
+Tamam, {x} kişisine ver
+Fertig, weiter an {x}
+Listo, pasa a {x}
+画好了，传给 {x}
+Готово, передать: {x}
+
+Done, vote
+Klaar, stemmen
+Tamam, oylama
+Fertig, abstimmen
+Listo, a votar
+画完了，投票
+Готово, голосуем
+
+{x} is innocent. {x1} got away!
+{x} is onschuldig. {x1} komt ermee weg!
+{x} masum. {x1} kaçtı!
+{x} ist unschuldig. {x1} ist entkommen!
+{x} es inocente. ¡{x1} se ha librado!
+{x} 是无辜的。{x1} 溜掉了！
+{x} невиновен. {x1} ускользнул!
+
+A tie, so {x} got away!
+Gelijkspel, dus {x} komt ermee weg!
+Beraberlik, {x} kaçtı!
+Unentschieden, also ist {x} entkommen!
+Empate, ¡así que {x} se libra!
+平票，{x} 溜掉了！
+Ничья — {x} ускользает!
+
+Caught, but {x} knew the word!
+Betrapt, maar {x} wist het woord!
+Yakalandı ama {x} kelimeyi bildi!
+Erwischt, aber {x} kannte das Wort!
+Pillado, ¡pero {x} sabía la palabra!
+被抓了，但 {x} 猜中了词！
+Пойман, но {x} знал(а) слово!
+
+You caught {x}
+Jullie pakten {x}
+{x} yakalandı
+Ihr habt {x} erwischt
+Habéis pillado a {x}
+你们抓到了 {x}
+Вы поймали: {x}
+
+Next name
+Volgende naam
+Sıradaki isim
+Nächster Name
+Siguiente nombre
+下一个名字
+Следующее имя
+
+4 rounds
+4 rondes
+4 tur
+4 Runden
+4 rondas
+4 回合
+4 раунда
+
+After round {n}
+Na ronde {n}
+{n}. turdan sonra
+Nach Runde {n}
+Tras la ronda {n}
+第 {n} 回合后
+После раунда {n}
+
+Next: {x}
+Volgende: {x}
+Sıradaki: {x}
+Weiter: {x}
+Siguiente: {x}
+下一个：{x}
+Далее: {x}
+
+Nobody scored. Rematch?
+Niemand scoorde. Revanche?
+Kimse puan alamadı. Rövanş?
+Niemand hat gepunktet. Revanche?
+Nadie puntuó. ¿Revancha?
+没人得分。再来一局？
+Никто не набрал очков. Реванш?
+
+Round {n} of {n1} is next.
+Ronde {n} van {n1} komt nu.
+Sırada {n1} turun {n}. turu.
+Runde {n} von {n1} ist dran.
+Toca la ronda {n} de {n1}.
+接下来是第 {n}/{n1} 回合。
+Далее раунд {n} из {n1}.
+
+Player {n}
+Speler {n}
+Oyuncu {n}
+Spieler {n}
+Jugador {n}
+玩家 {n}
+Игрок {n}
+
+Player {n} starts
+Speler {n} begint
+{n}. oyuncu başlar
+Spieler {n} beginnt
+Empieza el jugador {n}
+玩家 {n} 先手
+Начинает игрок {n}
+
+Column {n}
+Kolom {n}
+Sütun {n}
+Spalte {n}
+Columna {n}
+第 {n} 列
+Столбец {n}
+
+Line
+Lijn
+Çizgi
+Linie
+Línea
+线
+Линия
+
+{x}, no peeking.
+{x}, niet spieken.
+{x}, bakmak yok.
+{x}, nicht schauen.
+{x}, sin mirar.
+{x}，不许偷看。
+{x}, не подглядывать.
+
+{x}'s turn
+{x} is aan de beurt
+Sıra: {x}
+{x} ist dran
+Turno de {x}
+轮到 {x}
+Ход: {x}
+
+{x} wins!
+{x} wint!
+{x} kazandı!
+{x} gewinnt!
+¡Gana {x}!
+{x} 获胜！
+Победа: {x}!
+
+Full board, it's a draw
+Bord vol, gelijkspel
+Tahta doldu, berabere
+Brett voll, unentschieden
+Tablero lleno, empate
+棋盘已满，平局
+Доска заполнена, ничья
+
+Start again with another size?
+Opnieuw beginnen met een ander formaat?
+Başka boyutla yeniden başlansın mı?
+Mit anderer Größe neu beginnen?
+¿Empezar de nuevo con otro tamaño?
+换个大小重新开始？
+Начать заново с другим размером?
+
+{x}, here's your fleet
+{x}, dit is je vloot
+{x}, filon burada
+{x}, hier ist deine Flotte
+{x}, aquí está tu flota
+{x}，这是你的舰队
+{x}, вот ваш флот
+
+You fire first.
+Jij schiet eerst.
+İlk ateş senin.
+Du schießt zuerst.
+Disparas primero.
+你先开火。
+Вы стреляете первым.
+
+Their ships still afloat:
+Hun schepen die nog drijven:
+Yüzen rakip gemiler:
+Noch schwimmende Gegnerschiffe:
+Barcos rivales a flote:
+对方仍浮着的舰船：
+Корабли соперника на плаву:
+
+{x} sank the whole fleet!
+{x} heeft de hele vloot gezonken!
+{x} tüm filoyu batırdı!
+{x} hat die ganze Flotte versenkt!
+¡{x} hundió toda la flota!
+{x} 击沉了整个舰队！
+{x} потопил(а) весь флот!
+
+Sunk! Fire again.
+Gezonken! Schiet nog eens.
+Battı! Tekrar ateş et.
+Versenkt! Nochmal feuern.
+¡Hundido! Dispara otra vez.
+击沉！再开一炮。
+Потоплен! Стреляйте ещё.
+
+Hit! Fire again.
+Raak! Schiet nog eens.
+Vurdun! Tekrar ateş et.
+Treffer! Nochmal feuern.
+¡Tocado! Dispara otra vez.
+命中！再开一炮。
+Попадание! Стреляйте ещё.
+
+Splash. A miss.
+Plons. Mis.
+Cup. Karavana.
+Platsch. Daneben.
+Splash. Agua.
+扑通，没打中。
+Плюх. Мимо.
+
+{x} missed. Your shot.
+{x} miste. Jouw schot.
+{x} ıskaladı. Sıra sende.
+{x} hat verfehlt. Du bist dran.
+{x} falló. Te toca.
+{x} 没打中。轮到你。
+{x} промахнулся. Ваш выстрел.
+
+Type race
+Typrace
+Yazma yarışı
+Tipprennen
+Carrera de tecleo
+打字赛
+Гонка печати
+
+The ghost
+De geest
+Hayalet
+Der Geist
+El fantasma
+幽灵对手
+Призрак
+
+Type the text exactly. {x} drives at {n} words a minute.
+Typ de tekst precies over. {x} rijdt {n} woorden per minuut.
+Metni aynen yaz. {x} dakikada {n} kelime hızında.
+Tippe den Text genau ab. {x} fährt {n} Wörter pro Minute.
+Escribe el texto exacto. {x} va a {n} palabras por minuto.
+请准确输入文字。{x} 的速度是每分钟 {n} 词。
+Печатайте текст точно. {x} — {n} слов в минуту.
+
+You beat {x}!
+Je versloeg {x}!
+{x} yenildi!
+Du hast {x} geschlagen!
+¡Has ganado a {x}!
+你赢了 {x}！
+Вы обогнали: {x}!
+
+{x} got there first
+{x} was er eerder
+{x} önce vardı
+{x} war zuerst da
+{x} llegó primero
+{x} 先到了
+{x} пришёл первым
+
+Ready… 3
+Klaar… 3
+Hazır… 3
+Bereit… 3
+Listos… 3
+准备… 3
+Приготовьтесь… 3
+
+Ready…
+Klaar…
+Hazır…
+Bereit…
+Listos…
+准备…
+Приготовьтесь…
+
+Go!
+Start!
+Başla!
+Los!
+¡Ya!
+开始！
+Старт!
+
+Find the country
+Zoek het land
+Ülkeyi bul
+Finde das Land
+Encuentra el país
+找国家
+Найди страну
+
+Tap it on the map
+Tik het aan op de kaart
+Haritada dokun
+Tippe es auf der Karte an
+Tócalo en el mapa
+在地图上点它
+Нажмите на карте
+
+Find the flag
+Zoek de vlag
+Bayrağı bul
+Finde die Flagge
+Encuentra la bandera
+找国旗
+Найди флаг
+
+Pick its flag out of four
+Kies de vlag uit vier
+Dört bayraktan seç
+Wähle die Flagge aus vier
+Elige su bandera entre cuatro
+四选一找出它的国旗
+Выберите флаг из четырёх
+
+Name the capital
+Noem de hoofdstad
+Başkenti söyle
+Nenne die Hauptstadt
+Di la capital
+说出首都
+Назови столицу
+
+Pick it out of four
+Kies uit vier
+Dörtten seç
+Wähle aus vier
+Elige entre cuatro
+四选一
+Выберите из четырёх
+
+The map couldn't load. Check your connection, then open this game again.
+De kaart kon niet laden. Controleer je verbinding en open het spel opnieuw.
+Harita yüklenemedi. Bağlantını kontrol edip oyunu yeniden aç.
+Die Karte konnte nicht laden. Prüfe die Verbindung und öffne das Spiel erneut.
+No se pudo cargar el mapa. Revisa tu conexión y vuelve a abrir el juego.
+地图无法加载。请检查网络后重新打开游戏。
+Карта не загрузилась. Проверьте соединение и откройте игру снова.
+
+Ten questions, {n} seconds each. Faster answers score more.
+Tien vragen, elk {n} seconden. Sneller antwoorden levert meer op.
+On soru, her biri {n} saniye. Hızlı cevap daha çok puan.
+Zehn Fragen, je {n} Sekunden. Schnellere Antworten geben mehr Punkte.
+Diez preguntas de {n} segundos. Responder rápido puntúa más.
+十道题，每题 {n} 秒。答得越快分越高。
+Десять вопросов по {n} секунд. Чем быстрее, тем больше очков.
+
+Capital of {x}?
+Hoofdstad van {x}?
+{x} başkenti?
+Hauptstadt von {x}?
+¿Capital de {x}?
+{x} 的首都？
+Столица: {x}?
+
+Where is {x}?
+Waar ligt {x}?
+{x} nerede?
+Wo liegt {x}?
+¿Dónde está {x}?
+{x} 在哪里？
+Где находится {x}?
+
+Which flag is {x}?
+Welke vlag is van {x}?
+Hangi bayrak {x}?
+Welche Flagge gehört zu {x}?
+¿Cuál es la bandera de {x}?
+哪面是 {x} 的国旗？
+Какой флаг у {x}?
+
+Yes, that's {x}
+Ja, dat is {x}
+Evet, bu {x}
+Ja, das ist {x}
+Sí, es {x}
+对，这是 {x}
+Да, это {x}
+
+That's {x}
+Dat is {x}
+Bu {x}
+Das ist {x}
+Eso es {x}
+这是 {x}
+Это {x}
+
+That's the flag of {x}
+Dat is de vlag van {x}
+Bu {x} bayrağı
+Das ist die Flagge von {x}
+Esa es la bandera de {x}
+那是 {x} 的国旗
+Это флаг: {x}
+
+Time's up
+De tijd is om
+Süre doldu
+Zeit abgelaufen
+Se acabó el tiempo
+时间到
+Время вышло
+
+See your score
+Bekijk je score
+Skorunu gör
+Ergebnis ansehen
+Ver tu puntuación
+查看得分
+Посмотреть счёт
+
+{n} of 8 tried
+{n} van 8 geprobeerd
+8'de {n} denendi
+{n} von 8 probiert
+{n} de 8 probados
+已试 {n}/8
+Опробовано {n} из 8
+
+Carry on, round {n} of {n1}
+Verder, ronde {n} van {n1}
+Devam, {n1} turun {n}.
+Weiter, Runde {n} von {n1}
+Seguir, ronda {n} de {n1}
+继续，第 {n}/{n1} 回合
+Продолжить, раунд {n} из {n1}
+
+Empty space
+Lege plek
+Boş yer
+Leeres Feld
+Hueco vacío
+空位
+Пустое место
+
+New best! Again
+Nieuw record! Nog eens
+Yeni rekor! Tekrar
+Neuer Rekord! Nochmal
+¡Nuevo récord! Otra vez
+新纪录！再来
+Новый рекорд! Ещё раз
+
+Mines left
+Mijnen over
+Kalan mayın
+Minen übrig
+Minas restantes
+剩余地雷
+Осталось мин
+
+All found in {n} moves
+Alles gevonden in {n} zetten
+Hepsi {n} hamlede bulundu
+Alle in {n} Zügen gefunden
+Todo encontrado en {n} movimientos
+{n} 步全部找到
+Всё найдено за {n} ходов
+
+the 10-question quiz
+de quiz met 10 vragen
+10 soruluk test
+das 10-Fragen-Quiz
+el test de 10 preguntas
+10 题测验
+викторину из 10 вопросов
+
+done today ✓
+vandaag gedaan ✓
+bugün tamam ✓
+heute erledigt ✓
+hecho hoy ✓
+今日已完成 ✓
+сегодня пройдено ✓
+
+Best: {x}
+Beste: {x}
+En iyi: {x}
+Bestwert: {x}
+Récord: {x}
+最佳：{x}
+Рекорд: {x}
+
+Couldn't reach the online questions — using built-in ones
+Online vragen niet bereikbaar — ingebouwde vragen worden gebruikt
+Çevrimiçi sorulara ulaşılamadı — yerleşikler kullanılıyor
+Online-Fragen nicht erreichbar — eingebaute werden genutzt
+No se pudo acceder a las preguntas en línea: se usan las integradas
+无法连接在线题库——改用内置题目
+Онлайн-вопросы недоступны — берём встроенные
+
+Time's up.
+De tijd is om.
+Süre doldu.
+Zeit abgelaufen.
+Se acabó el tiempo.
+时间到。
+Время вышло.
+
+The answer is {x}
+Het antwoord is {x}
+Cevap: {x}
+Die Antwort ist {x}
+La respuesta es {x}
+答案是 {x}
+Ответ: {x}
+
+Right answers
+Goede antwoorden
+Doğru cevaplar
+Richtige Antworten
+Respuestas correctas
+答对数
+Верных ответов
+
+right before 3 mistakes
+goed vóór 3 fouten
+3 hatadan önce doğru
+richtig vor 3 Fehlern
+aciertos antes de 3 fallos
+3 次答错前答对数
+верных до 3 ошибок
+
+Perfect score!
+Perfecte score!
+Tam puan!
+Volle Punktzahl!
+¡Puntuación perfecta!
+满分！
+Идеальный результат!
+
+Excellent!
+Uitstekend!
+Mükemmel!
+Ausgezeichnet!
+¡Excelente!
+太棒了！
+Превосходно!
+
+Nice work.
+Goed gedaan.
+İyi iş.
+Gut gemacht.
+Buen trabajo.
+干得好。
+Хорошая работа.
+
+Keep going — you'll remember these next time.
+Blijf doorgaan — de volgende keer weet je ze.
+Devam et — bir dahaki sefere hatırlarsın.
+Weiter so — nächstes Mal weißt du es.
+Sigue: la próxima vez las recordarás.
+继续加油，下次你就记住了。
+Продолжайте — в следующий раз вспомните.
+
+Stop? Your score so far counts in the battle.
+Stoppen? Je score tot nu toe telt in het duel.
+Bırakılsın mı? Şimdiye kadarki skorun yarışta sayılır.
+Aufhören? Dein bisheriger Stand zählt im Duell.
+¿Parar? Tu puntuación hasta ahora cuenta en el duelo.
+停止吗？目前得分会计入对战。
+Остановиться? Текущий счёт пойдёт в поединок.
+
+Stop this quiz?
+Deze quiz stoppen?
+Test bırakılsın mı?
+Quiz beenden?
+¿Parar el concurso?
+停止本次测验？
+Остановить викторину?
+
+No mistakes so far 👍
+Nog geen fouten 👍
+Şimdilik hata yok 👍
+Bisher keine Fehler 👍
+Sin errores por ahora 👍
+目前没有错误 👍
+Пока без ошибок 👍
+
+{n} shown in red
+{n} in het rood getoond
+{n} kırmızı gösterildi
+{n} rot markiert
+{n} marcados en rojo
+{n} 处已标红
+{n} отмечено красным
+
+Start a new {x} game? This one will be lost.
+Nieuw spel ({x}) starten? Dit spel gaat verloren.
+Yeni {x} oyun başlatılsın mı? Bu kaybolacak.
+Neues Spiel ({x}) starten? Dieses geht verloren.
+¿Empezar otra partida ({x})? Esta se perderá.
+开始新的{x}游戏吗？当前这局将丢失。
+Начать новую игру ({x})? Эта будет потеряна.
+
