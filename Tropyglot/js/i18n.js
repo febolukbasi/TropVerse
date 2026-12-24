@@ -4,6 +4,8 @@ import { EN } from './i18n-en.js';
 
 export const BUILTIN_UI = ['en'];
 export const uiLang = () => 'en';
+/** The TropVerse site language, for language names, dates and numbers shown on screen. */
+export const siteLang = () => (window.TropI18n && window.TropI18n.lang) || 'en';
 
 export function t(key, vars) {
   let s = EN[key] ?? key;

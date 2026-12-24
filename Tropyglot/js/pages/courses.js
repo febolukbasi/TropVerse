@@ -75,6 +75,7 @@ async function host(key, view, params) {
   const m = await T.load();
   if (!view.isConnected) return null;
   shadow.innerHTML = `<link rel="stylesheet" href="../assets/tropverse.css"><style>:host{display:block;color:var(--tv-text)}[hidden]{display:none!important}${m.STYLE}</style><div class="tool-root">${m.HTML}</div>`;
+  if (window.TropI18n) window.TropI18n.watch(shadow);
   return m.mount(shadow, { tab: params.tab, xp: (n) => store.addXP(T.lang, n) });
 }
 

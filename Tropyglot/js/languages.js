@@ -1,4 +1,6 @@
 // Languages supported for translation. [code, English name, native name]
+import { siteLang } from './i18n.js';
+
 const RAW = [
   ['af', 'Afrikaans', 'Afrikaans'], ['sq', 'Albanian', 'Shqip'], ['am', 'Amharic', 'አማርኛ'],
   ['ar', 'Arabic', 'العربية'], ['hy', 'Armenian', 'Հայերեն'], ['az', 'Azerbaijani', 'Azərbaycanca'],
@@ -71,7 +73,7 @@ let displayLang = null;
 const DN_MAP = { 'zh-CN': 'zh-Hans', 'zh-TW': 'zh-Hant', tl: 'fil' };
 
 /** Name of a language written in the interface language (e.g. "İspanyolca" for a Turkish UI). */
-export function langName(code, ui = document.documentElement.lang || 'en') {
+export function langName(code, ui = siteLang()) {
   const l = getLang(code);
   try {
     if (!displayNames || displayLang !== ui) {

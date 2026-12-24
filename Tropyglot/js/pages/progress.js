@@ -1,5 +1,5 @@
 import { store, dayKey, addDays, ACHIEVEMENTS, levelFromXP, verseIn } from '../store.js';
-import { t, uiLang } from '../i18n.js';
+import { t, siteLang } from '../i18n.js';
 import { esc, icon, ring, fmtNum, relTime } from '../ui.js';
 import { langName } from '../languages.js';
 
@@ -87,7 +87,7 @@ function chart(d) {
   const W = 600; const H = 160; const bw = W / 30;
   const gy = H - (d.dailyGoal / max) * H;
   let fmt;
-  try { fmt = new Intl.DateTimeFormat(uiLang(), { day: 'numeric', month: 'short' }); } catch { fmt = { format: (x) => x.toDateString() }; }
+  try { fmt = new Intl.DateTimeFormat(siteLang(), { day: 'numeric', month: 'short' }); } catch { fmt = { format: (x) => x.toDateString() }; }
   const bars = vals.map((v, i) => {
     const h = Math.max(v ? 3 : 0, (v / max) * H);
     const [y, m, dd] = days[i].split('-').map(Number);

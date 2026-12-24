@@ -1,5 +1,5 @@
 // Small UI toolkit: icons, toasts, modals, language picker, cards.
-import { t, uiLang } from './i18n.js';
+import { t, siteLang } from './i18n.js';
 import { LANGUAGES, langName, normalizeLang } from './languages.js';
 
 export const $ = (s, r = document) => r.querySelector(s);
@@ -133,7 +133,7 @@ export function langListHTML(selected, filter = '') {
     .sort((a, b) => {
       const pa = sel.has(a.code) ? 0 : nav.includes(a.code) ? 1 : 2;
       const pb = sel.has(b.code) ? 0 : nav.includes(b.code) ? 1 : 2;
-      return pa - pb || a.local.localeCompare(b.local, uiLang());
+      return pa - pb || a.local.localeCompare(b.local, siteLang());
     });
   if (!items.length) return `<p class="muted center pad">${t('noResults')}</p>`;
   return items.map((l) => `<button type="button" class="picker-item ${sel.has(l.code) ? 'selected' : ''}" data-code="${l.code}" role="option" aria-selected="${sel.has(l.code)}">
@@ -181,12 +181,12 @@ export function fmtTime(sec) {
   const h = Math.floor(sec / 3600); const m = Math.floor((sec % 3600) / 60); const s = sec % 60;
   return h ? `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}` : `${m}:${String(s).padStart(2, '0')}`;
 }
-export function fmtNum(n) { try { return new Intl.NumberFormat(uiLang()).format(n); } catch { return String(n); } }
+export function fmtNum(n) { try { return new Intl.NumberFormat(siteLang()).format(n); } catch { return String(n); } }
 export function relTime(ts) {
   const diff = (ts - Date.now()) / 1000;
   const units = [['year', 31536000], ['month', 2592000], ['week', 604800], ['day', 86400], ['hour', 3600], ['minute', 60]];
   try {
-    const rtf = new Intl.RelativeTimeFormat(uiLang(), { numeric: 'auto' });
+    const rtf = new Intl.RelativeTimeFormat(siteLang(), { numeric: 'auto' });
     for (const [u, s] of units) if (Math.abs(diff) >= s) return rtf.format(Math.round(diff / s), u);
     return rtf.format(0, 'minute');
   } catch { return ''; }

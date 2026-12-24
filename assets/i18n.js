@@ -185,7 +185,13 @@
       }
     }
   });
-  observer.observe(root, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS.concat("value") });
+  var watching = { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ATTRS.concat("value") };
+  observer.observe(root, watching);
+  // a shadow root is a page of its own to the browser, so tools that use one ask to be translated too
+  function watch(shadow) {
+    observer.observe(shadow, watching);
+    for (var k = shadow.firstChild; k; ) { var next = k.nextSibling; walk(k); k = next; }
+  }
   document.addEventListener("DOMContentLoaded", function () { walk(root); });
 
   // messages in the browser's own boxes
@@ -215,5 +221,5 @@
     Intl[name] = Wrapped;
   });
 
-  window.TropI18n = { lang: lang, load: load, t: t, missing: missing };
+  window.TropI18n = { lang: lang, load: load, t: t, watch: watch, missing: missing };
 })();
