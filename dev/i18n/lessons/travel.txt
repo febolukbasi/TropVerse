@@ -936,3 +936,2375 @@ Remoto: poca ayuda médica
 偏远，医疗有限
 Глушь: медпомощь ограничена
 
+# TravelTropia: countries and regions
+
+Netherlands (Aruba)
+Aruba
+Aruba
+Aruba
+Aruba
+阿鲁巴
+Аруба
+
+Afghanistan
+Afghanistan
+Afganistan
+Afghanistan
+Afganistán
+阿富汗
+Афганистан
+
+Angola
+Angola
+Angola
+Angola
+Angola
+安哥拉
+Ангола
+
+United Kingdom (Anguilla)
+Anguilla
+Anguilla
+Anguilla
+Anguila
+安圭拉
+Ангилья
+
+Finland (Åland)
+Åland
+Åland Adaları
+Ålandinseln
+Islas Aland
+奥兰群岛
+Аландские о-ва
+
+Albania
+Albanië
+Arnavutluk
+Albanien
+Albania
+阿尔巴尼亚
+Албания
+
+Andorra
+Andorra
+Andorra
+Andorra
+Andorra
+安道尔
+Андорра
+
+United Arab Emirates
+Verenigde Arabische Emiraten
+Birleşik Arap Emirlikleri
+Vereinigte Arabische Emirate
+Emiratos Árabes Unidos
+阿拉伯联合酋长国
+ОАЭ
+
+Argentina
+Argentinië
+Arjantin
+Argentinien
+Argentina
+阿根廷
+Аргентина
+
+Armenia
+Armenië
+Ermenistan
+Armenien
+Armenia
+亚美尼亚
+Армения
+
+United States (American Samoa)
+Amerikaans-Samoa
+Amerikan Samoası
+Amerikanisch-Samoa
+Samoa Americana
+美属萨摩亚
+Американское Самоа
+
+Antigua and Barbuda
+Antigua en Barbuda
+Antigua ve Barbuda
+Antigua und Barbuda
+Antigua y Barbuda
+安提瓜和巴布达
+Антигуа и Барбуда
+
+Australia
+Australië
+Avustralya
+Australien
+Australia
+澳大利亚
+Австралия
+
+Austria
+Oostenrijk
+Avusturya
+Österreich
+Austria
+奥地利
+Австрия
+
+Azerbaijan
+Azerbeidzjan
+Azerbaycan
+Aserbaidschan
+Azerbaiyán
+阿塞拜疆
+Азербайджан
+
+Burundi
+Burundi
+Burundi
+Burundi
+Burundi
+布隆迪
+Бурунди
+
+Belgium
+België
+Belçika
+Belgien
+Bélgica
+比利时
+Бельгия
+
+Benin
+Benin
+Benin
+Benin
+Benín
+贝宁
+Бенин
+
+Burkina Faso
+Burkina Faso
+Burkina Faso
+Burkina Faso
+Burkina Faso
+布基纳法索
+Буркина-Фасо
+
+Bangladesh
+Bangladesh
+Bangladeş
+Bangladesch
+Bangladés
+孟加拉国
+Бангладеш
+
+Bulgaria
+Bulgarije
+Bulgaristan
+Bulgarien
+Bulgaria
+保加利亚
+Болгария
+
+Bahrain
+Bahrein
+Bahreyn
+Bahrain
+Baréin
+巴林
+Бахрейн
+
+Bahamas
+Bahama’s
+Bahamalar
+Bahamas
+Bahamas
+巴哈马
+Багамы
+
+Bosnia and Herzegovina
+Bosnië en Herzegovina
+Bosna-Hersek
+Bosnien und Herzegowina
+Bosnia y Herzegovina
+波斯尼亚和黑塞哥维那
+Босния и Герцеговина
+
+France (Saint-Barthélemy)
+Saint-Barthélemy
+Saint Barthelemy
+St. Barthélemy
+San Bartolomé
+圣巴泰勒米
+Сен-Бартелеми
+
+United Kingdom (St Helena)
+Sint-Helena
+Saint Helena
+St. Helena
+Santa Elena
+圣赫勒拿
+о-в Св. Елены
+
+Belarus
+Belarus
+Belarus
+Belarus
+Bielorrusia
+白俄罗斯
+Беларусь
+
+Belize
+Belize
+Belize
+Belize
+Belice
+伯利兹
+Белиз
+
+United Kingdom (Bermuda)
+Bermuda
+Bermuda
+Bermuda
+Bermudas
+百慕大
+Бермудские о-ва
+
+Bolivia
+Bolivia
+Bolivya
+Bolivien
+Bolivia
+玻利维亚
+Боливия
+
+Netherlands (Bonaire, Sint Eustatius & Saba)
+Caribisch Nederland
+Karayip Hollandası
+Karibische Niederlande
+Caribe neerlandés
+荷属加勒比区
+Бонэйр, Синт-Эстатиус и Саба
+
+Brazil
+Brazilië
+Brezilya
+Brasilien
+Brasil
+巴西
+Бразилия
+
+Barbados
+Barbados
+Barbados
+Barbados
+Barbados
+巴巴多斯
+Барбадос
+
+Brunei
+Brunei
+Brunei
+Brunei Darussalam
+Brunéi
+文莱
+Бруней
+
+Bhutan
+Bhutan
+Butan
+Bhutan
+Bután
+不丹
+Бутан
+
+Botswana
+Botswana
+Botsvana
+Botsuana
+Botsuana
+博茨瓦纳
+Ботсвана
+
+Central African Republic
+Centraal-Afrikaanse Republiek
+Orta Afrika Cumhuriyeti
+Zentralafrikanische Republik
+República Centroafricana
+中非共和国
+Центрально-Африканская Республика
+
+Canada
+Canada
+Kanada
+Kanada
+Canadá
+加拿大
+Канада
+
+Australia (Cocos Islands)
+Cocoseilanden
+Cocos (Keeling) Adaları
+Kokosinseln
+Islas Cocos
+科科斯（基林）群岛
+Кокосовые о-ва
+
+Switzerland
+Zwitserland
+İsviçre
+Schweiz
+Suiza
+瑞士
+Швейцария
+
+Chile
+Chili
+Şili
+Chile
+Chile
+智利
+Чили
+
+China
+China
+Çin
+China
+China
+中国
+Китай
+
+Ivory Coast
+Ivoorkust
+Côte d’Ivoire
+Côte d’Ivoire
+Côte d’Ivoire
+科特迪瓦
+Кот-д’Ивуар
+
+Cameroon
+Kameroen
+Kamerun
+Kamerun
+Camerún
+喀麦隆
+Камерун
+
+DR Congo
+Congo-Kinshasa
+Kongo - Kinşasa
+Kongo-Kinshasa
+República Democrática del Congo
+刚果（金）
+Конго - Киншаса
+
+Republic of the Congo
+Congo-Brazzaville
+Kongo - Brazavil
+Kongo-Brazzaville
+Congo
+刚果（布）
+Конго - Браззавиль
+
+New Zealand (Cook Islands)
+Cookeilanden
+Cook Adaları
+Cookinseln
+Islas Cook
+库克群岛
+о-ва Кука
+
+Colombia
+Colombia
+Kolombiya
+Kolumbien
+Colombia
+哥伦比亚
+Колумбия
+
+Comoros
+Comoren
+Komorlar
+Komoren
+Comoras
+科摩罗
+Коморы
+
+Cape Verde
+Kaapverdië
+Cabo Verde
+Cabo Verde
+Cabo Verde
+佛得角
+Кабо-Верде
+
+Costa Rica
+Costa Rica
+Kosta Rika
+Costa Rica
+Costa Rica
+哥斯达黎加
+Коста-Рика
+
+Cuba
+Cuba
+Küba
+Kuba
+Cuba
+古巴
+Куба
+
+Netherlands (Curaçao)
+Curaçao
+Curaçao
+Curaçao
+Curazao
+库拉索
+Кюрасао
+
+Australia (Christmas Island)
+Christmaseiland
+Christmas Adası
+Weihnachtsinsel
+Isla de Navidad
+圣诞岛
+о-в Рождества
+
+United Kingdom (Cayman Islands)
+Kaaimaneilanden
+Cayman Adaları
+Kaimaninseln
+Islas Caimán
+开曼群岛
+о-ва Кайман
+
+Cyprus
+Cyprus
+Kıbrıs
+Zypern
+Chipre
+塞浦路斯
+Кипр
+
+Czechia
+Tsjechië
+Çekya
+Tschechien
+Chequia
+捷克
+Чехия
+
+Germany
+Duitsland
+Almanya
+Deutschland
+Alemania
+德国
+Германия
+
+Djibouti
+Djibouti
+Cibuti
+Dschibuti
+Yibuti
+吉布提
+Джибути
+
+Dominica
+Dominica
+Dominika
+Dominica
+Dominica
+多米尼克
+Доминика
+
+Denmark
+Denemarken
+Danimarka
+Dänemark
+Dinamarca
+丹麦
+Дания
+
+Dominican Republic
+Dominicaanse Republiek
+Dominik Cumhuriyeti
+Dominikanische Republik
+República Dominicana
+多米尼加共和国
+Доминиканская Республика
+
+Algeria
+Algerije
+Cezayir
+Algerien
+Argelia
+阿尔及利亚
+Алжир
+
+Ecuador
+Ecuador
+Ekvador
+Ecuador
+Ecuador
+厄瓜多尔
+Эквадор
+
+Egypt
+Egypte
+Mısır
+Ägypten
+Egipto
+埃及
+Египет
+
+Eritrea
+Eritrea
+Eritre
+Eritrea
+Eritrea
+厄立特里亚
+Эритрея
+
+Western Sahara
+Westelijke Sahara
+Batı Sahra
+Westsahara
+Sáhara Occidental
+西撒哈拉
+Западная Сахара
+
+Spain
+Spanje
+İspanya
+Spanien
+España
+西班牙
+Испания
+
+Estonia
+Estland
+Estonya
+Estland
+Estonia
+爱沙尼亚
+Эстония
+
+Ethiopia
+Ethiopië
+Etiyopya
+Äthiopien
+Etiopía
+埃塞俄比亚
+Эфиопия
+
+Finland
+Finland
+Finlandiya
+Finnland
+Finlandia
+芬兰
+Финляндия
+
+Fiji
+Fiji
+Fiji
+Fidschi
+Fiyi
+斐济
+Фиджи
+
+United Kingdom (Falkland Islands)
+Falklandeilanden
+Falkland Adaları
+Falklandinseln
+Islas Malvinas
+福克兰群岛
+Фолклендские о-ва
+
+France
+Frankrijk
+Fransa
+Frankreich
+Francia
+法国
+Франция
+
+Denmark (Faroe Islands)
+Faeröer
+Faroe Adaları
+Färöer
+Islas Feroe
+法罗群岛
+Фарерские о-ва
+
+Micronesia
+Micronesia
+Mikronezya
+Mikronesien
+Micronesia
+密克罗尼西亚
+Федеративные Штаты Микронезии
+
+Gabon
+Gabon
+Gabon
+Gabun
+Gabón
+加蓬
+Габон
+
+United Kingdom
+Verenigd Koninkrijk
+Birleşik Krallık
+Vereinigtes Königreich
+Reino Unido
+英国
+Великобритания
+
+Georgia
+Georgië
+Gürcistan
+Georgien
+Georgia
+格鲁吉亚
+Грузия
+
+Guernsey (British Crown Dependency)
+Guernsey
+Guernsey
+Guernsey
+Guernesey
+根西岛
+Гернси
+
+Ghana
+Ghana
+Gana
+Ghana
+Ghana
+加纳
+Гана
+
+United Kingdom (Gibraltar)
+Gibraltar
+Cebelitarık
+Gibraltar
+Gibraltar
+直布罗陀
+Гибралтар
+
+Guinea
+Guinee
+Gine
+Guinea
+Guinea
+几内亚
+Гвинея
+
+France (Guadeloupe)
+Guadeloupe
+Guadeloupe
+Guadeloupe
+Guadalupe
+瓜德罗普
+Гваделупа
+
+Gambia
+Gambia
+Gambiya
+Gambia
+Gambia
+冈比亚
+Гамбия
+
+Guinea-Bissau
+Guinee-Bissau
+Gine-Bissau
+Guinea-Bissau
+Guinea-Bisáu
+几内亚比绍
+Гвинея-Бисау
+
+Equatorial Guinea
+Equatoriaal-Guinea
+Ekvator Ginesi
+Äquatorialguinea
+Guinea Ecuatorial
+赤道几内亚
+Экваториальная Гвинея
+
+Greece
+Griekenland
+Yunanistan
+Griechenland
+Grecia
+希腊
+Греция
+
+Grenada
+Grenada
+Grenada
+Grenada
+Granada
+格林纳达
+Гренада
+
+Denmark (Greenland)
+Groenland
+Grönland
+Grönland
+Groenlandia
+格陵兰
+Гренландия
+
+Guatemala
+Guatemala
+Guatemala
+Guatemala
+Guatemala
+危地马拉
+Гватемала
+
+France (French Guiana)
+Frans-Guyana
+Fransız Guyanası
+Französisch-Guayana
+Guayana Francesa
+法属圭亚那
+Французская Гвиана
+
+United States (Guam)
+Guam
+Guam
+Guam
+Guam
+关岛
+Гуам
+
+Guyana
+Guyana
+Guyana
+Guyana
+Guyana
+圭亚那
+Гайана
+
+China (Hong Kong)
+Hongkong SAR van China
+Çin Hong Kong ÖİB
+Sonderverwaltungsregion Hongkong
+RAE de Hong Kong (China)
+中国香港特别行政区
+Гонконг (САР)
+
+Honduras
+Honduras
+Honduras
+Honduras
+Honduras
+洪都拉斯
+Гондурас
+
+Croatia
+Kroatië
+Hırvatistan
+Kroatien
+Croacia
+克罗地亚
+Хорватия
+
+Haiti
+Haïti
+Haiti
+Haiti
+Haití
+海地
+Гаити
+
+Hungary
+Hongarije
+Macaristan
+Ungarn
+Hungría
+匈牙利
+Венгрия
+
+Indonesia
+Indonesië
+Endonezya
+Indonesien
+Indonesia
+印度尼西亚
+Индонезия
+
+Isle of Man (British Crown Dependency)
+Isle of Man
+Man Adası
+Isle of Man
+Isla de Man
+马恩岛
+о-в Мэн
+
+India
+India
+Hindistan
+Indien
+India
+印度
+Индия
+
+Ireland
+Ierland
+İrlanda
+Irland
+Irlanda
+爱尔兰
+Ирландия
+
+Iran
+Iran
+İran
+Iran
+Irán
+伊朗
+Иран
+
+Iraq
+Irak
+Irak
+Irak
+Irak
+伊拉克
+Ирак
+
+Iceland
+IJsland
+İzlanda
+Island
+Islandia
+冰岛
+Исландия
+
+Israel
+Israël
+İsrail
+Israel
+Israel
+以色列
+Израиль
+
+Italy
+Italië
+İtalya
+Italien
+Italia
+意大利
+Италия
+
+Jamaica
+Jamaica
+Jamaika
+Jamaika
+Jamaica
+牙买加
+Ямайка
+
+Jersey (British Crown Dependency)
+Jersey
+Jersey
+Jersey
+Jersey
+泽西岛
+Джерси
+
+Jordan
+Jordanië
+Ürdün
+Jordanien
+Jordania
+约旦
+Иордания
+
+Japan
+Japan
+Japonya
+Japan
+Japón
+日本
+Япония
+
+Kazakhstan
+Kazachstan
+Kazakistan
+Kasachstan
+Kazajistán
+哈萨克斯坦
+Казахстан
+
+Kenya
+Kenia
+Kenya
+Kenia
+Kenia
+肯尼亚
+Кения
+
+Kyrgyzstan
+Kirgizië
+Kırgızistan
+Kirgisistan
+Kirguistán
+吉尔吉斯斯坦
+Киргизия
+
+Cambodia
+Cambodja
+Kamboçya
+Kambodscha
+Camboya
+柬埔寨
+Камбоджа
+
+Kiribati
+Kiribati
+Kiribati
+Kiribati
+Kiribati
+基里巴斯
+Кирибати
+
+Saint Kitts and Nevis
+Saint Kitts en Nevis
+Saint Kitts ve Nevis
+St. Kitts und Nevis
+San Cristóbal y Nieves
+圣基茨和尼维斯
+Сент-Китс и Невис
+
+South Korea
+Zuid-Korea
+Güney Kore
+Südkorea
+Corea del Sur
+韩国
+Республика Корея
+
+Kosovo
+Kosovo
+Kosova
+Kosovo
+Kosovo
+科索沃
+Косово
+
+Kuwait
+Koeweit
+Kuveyt
+Kuwait
+Kuwait
+科威特
+Кувейт
+
+Laos
+Laos
+Laos
+Laos
+Laos
+老挝
+Лаос
+
+Lebanon
+Libanon
+Lübnan
+Libanon
+Líbano
+黎巴嫩
+Ливан
+
+Liberia
+Liberia
+Liberya
+Liberia
+Liberia
+利比里亚
+Либерия
+
+Libya
+Libië
+Libya
+Libyen
+Libia
+利比亚
+Ливия
+
+Saint Lucia
+Saint Lucia
+Saint Lucia
+St. Lucia
+Santa Lucía
+圣卢西亚
+Сент-Люсия
+
+Liechtenstein
+Liechtenstein
+Liechtenstein
+Liechtenstein
+Liechtenstein
+列支敦士登
+Лихтенштейн
+
+Sri Lanka
+Sri Lanka
+Sri Lanka
+Sri Lanka
+Sri Lanka
+斯里兰卡
+Шри-Ланка
+
+Lesotho
+Lesotho
+Lesotho
+Lesotho
+Lesoto
+莱索托
+Лесото
+
+Lithuania
+Litouwen
+Litvanya
+Litauen
+Lituania
+立陶宛
+Литва
+
+Luxembourg
+Luxemburg
+Lüksemburg
+Luxemburg
+Luxemburgo
+卢森堡
+Люксембург
+
+Latvia
+Letland
+Letonya
+Lettland
+Letonia
+拉脱维亚
+Латвия
+
+China (Macau)
+Macau SAR van China
+Çin Makao ÖİB
+Sonderverwaltungsregion Macau
+RAE de Macao (China)
+中国澳门特别行政区
+Макао (САР)
+
+France (Saint-Martin)
+Saint-Martin
+Saint Martin
+St. Martin
+San Martín
+法属圣马丁
+Сен-Мартен
+
+Morocco
+Marokko
+Fas
+Marokko
+Marruecos
+摩洛哥
+Марокко
+
+Monaco
+Monaco
+Monako
+Monaco
+Mónaco
+摩纳哥
+Монако
+
+Moldova
+Moldavië
+Moldova
+Republik Moldau
+Moldavia
+摩尔多瓦
+Молдова
+
+Madagascar
+Madagaskar
+Madagaskar
+Madagaskar
+Madagascar
+马达加斯加
+Мадагаскар
+
+Maldives
+Maldiven
+Maldivler
+Malediven
+Maldivas
+马尔代夫
+Мальдивы
+
+Mexico
+Mexico
+Meksika
+Mexiko
+México
+墨西哥
+Мексика
+
+Marshall Islands
+Marshalleilanden
+Marshall Adaları
+Marshallinseln
+Islas Marshall
+马绍尔群岛
+Маршалловы о-ва
+
+North Macedonia
+Noord-Macedonië
+Kuzey Makedonya
+Nordmazedonien
+Macedonia del Norte
+北马其顿
+Северная Македония
+
+Mali
+Mali
+Mali
+Mali
+Mali
+马里
+Мали
+
+Malta
+Malta
+Malta
+Malta
+Malta
+马耳他
+Мальта
+
+Myanmar
+Myanmar (Birma)
+Myanmar (Burma)
+Myanmar
+Myanmar (Birmania)
+缅甸
+Мьянма (Бирма)
+
+Montenegro
+Montenegro
+Karadağ
+Montenegro
+Montenegro
+黑山
+Черногория
+
+Mongolia
+Mongolië
+Moğolistan
+Mongolei
+Mongolia
+蒙古
+Монголия
+
+United States (Northern Mariana Islands)
+Noordelijke Marianen
+Kuzey Mariana Adaları
+Nördliche Marianen
+Islas Marianas del Norte
+北马里亚纳群岛
+Северные Марианские о-ва
+
+Mozambique
+Mozambique
+Mozambik
+Mosambik
+Mozambique
+莫桑比克
+Мозамбик
+
+Mauritania
+Mauritanië
+Moritanya
+Mauretanien
+Mauritania
+毛里塔尼亚
+Мавритания
+
+United Kingdom (Montserrat)
+Montserrat
+Montserrat
+Montserrat
+Montserrat
+蒙特塞拉特
+Монтсеррат
+
+France (Martinique)
+Martinique
+Martinik
+Martinique
+Martinica
+马提尼克
+Мартиника
+
+Mauritius
+Mauritius
+Mauritius
+Mauritius
+Mauricio
+毛里求斯
+Маврикий
+
+Malawi
+Malawi
+Malavi
+Malawi
+Malaui
+马拉维
+Малави
+
+Malaysia
+Maleisië
+Malezya
+Malaysia
+Malasia
+马来西亚
+Малайзия
+
+France (Mayotte)
+Mayotte
+Mayotte
+Mayotte
+Mayotte
+马约特
+Майотта
+
+Namibia
+Namibië
+Namibya
+Namibia
+Namibia
+纳米比亚
+Намибия
+
+France (New Caledonia)
+Nieuw-Caledonië
+Yeni Kaledonya
+Neukaledonien
+Nueva Caledonia
+新喀里多尼亚
+Новая Каледония
+
+Niger
+Niger
+Nijer
+Niger
+Níger
+尼日尔
+Нигер
+
+Australia (Norfolk Island)
+Norfolk
+Norfolk Adası
+Norfolkinsel
+Isla Norfolk
+诺福克岛
+о-в Норфолк
+
+Nigeria
+Nigeria
+Nijerya
+Nigeria
+Nigeria
+尼日利亚
+Нигерия
+
+Nicaragua
+Nicaragua
+Nikaragua
+Nicaragua
+Nicaragua
+尼加拉瓜
+Никарагуа
+
+New Zealand (Niue)
+Niue
+Niue
+Niue
+Niue
+纽埃
+Ниуэ
+
+Netherlands
+Nederland
+Hollanda
+Niederlande
+Países Bajos
+荷兰
+Нидерланды
+
+Norway
+Noorwegen
+Norveç
+Norwegen
+Noruega
+挪威
+Норвегия
+
+Nepal
+Nepal
+Nepal
+Nepal
+Nepal
+尼泊尔
+Непал
+
+Nauru
+Nauru
+Nauru
+Nauru
+Nauru
+瑙鲁
+Науру
+
+New Zealand
+Nieuw-Zeeland
+Yeni Zelanda
+Neuseeland
+Nueva Zelanda
+新西兰
+Новая Зеландия
+
+Oman
+Oman
+Umman
+Oman
+Omán
+阿曼
+Оман
+
+Pakistan
+Pakistan
+Pakistan
+Pakistan
+Pakistán
+巴基斯坦
+Пакистан
+
+Panama
+Panama
+Panama
+Panama
+Panamá
+巴拿马
+Панама
+
+United Kingdom (Pitcairn Islands)
+Pitcairneilanden
+Pitcairn Adaları
+Pitcairninseln
+Islas Pitcairn
+皮特凯恩群岛
+о-ва Питкэрн
+
+Peru
+Peru
+Peru
+Peru
+Perú
+秘鲁
+Перу
+
+Philippines
+Filipijnen
+Filipinler
+Philippinen
+Filipinas
+菲律宾
+Филиппины
+
+Palau
+Palau
+Palau
+Palau
+Palaos
+帕劳
+Палау
+
+Papua New Guinea
+Papoea-Nieuw-Guinea
+Papua Yeni Gine
+Papua-Neuguinea
+Papúa Nueva Guinea
+巴布亚新几内亚
+Папуа — Новая Гвинея
+
+Poland
+Polen
+Polonya
+Polen
+Polonia
+波兰
+Польша
+
+United States (Puerto Rico)
+Puerto Rico
+Porto Riko
+Puerto Rico
+Puerto Rico
+波多黎各
+Пуэрто-Рико
+
+North Korea
+Noord-Korea
+Kuzey Kore
+Nordkorea
+Corea del Norte
+朝鲜
+КНДР
+
+Portugal
+Portugal
+Portekiz
+Portugal
+Portugal
+葡萄牙
+Португалия
+
+Paraguay
+Paraguay
+Paraguay
+Paraguay
+Paraguay
+巴拉圭
+Парагвай
+
+Palestine
+Palestijnse gebieden
+Filistin Bölgeleri
+Palästinensische Autonomiegebiete
+Territorios Palestinos
+巴勒斯坦领土
+Палестинские территории
+
+France (French Polynesia)
+Frans-Polynesië
+Fransız Polinezyası
+Französisch-Polynesien
+Polinesia Francesa
+法属波利尼西亚
+Французская Полинезия
+
+Qatar
+Qatar
+Katar
+Katar
+Catar
+卡塔尔
+Катар
+
+France (Réunion)
+Réunion
+Reunion
+Réunion
+Reunión
+留尼汪
+Реюньон
+
+Romania
+Roemenië
+Romanya
+Rumänien
+Rumanía
+罗马尼亚
+Румыния
+
+Russia
+Rusland
+Rusya
+Russland
+Rusia
+俄罗斯
+Россия
+
+Rwanda
+Rwanda
+Ruanda
+Ruanda
+Ruanda
+卢旺达
+Руанда
+
+Saudi Arabia
+Saoedi-Arabië
+Suudi Arabistan
+Saudi-Arabien
+Arabia Saudí
+沙特阿拉伯
+Саудовская Аравия
+
+Sudan
+Soedan
+Sudan
+Sudan
+Sudán
+苏丹
+Судан
+
+Senegal
+Senegal
+Senegal
+Senegal
+Senegal
+塞内加尔
+Сенегал
+
+Singapore
+Singapore
+Singapur
+Singapur
+Singapur
+新加坡
+Сингапур
+
+Norway (Svalbard)
+Spitsbergen en Jan Mayen
+Svalbard ve Jan Mayen
+Spitzbergen und Jan Mayen
+Svalbard y Jan Mayen
+斯瓦尔巴和扬马延
+Шпицберген и Ян-Майен
+
+Solomon Islands
+Salomonseilanden
+Solomon Adaları
+Salomonen
+Islas Salomón
+所罗门群岛
+Соломоновы о-ва
+
+Sierra Leone
+Sierra Leone
+Sierra Leone
+Sierra Leone
+Sierra Leona
+塞拉利昂
+Сьерра-Леоне
+
+El Salvador
+El Salvador
+El Salvador
+El Salvador
+El Salvador
+萨尔瓦多
+Сальвадор
+
+San Marino
+San Marino
+San Marino
+San Marino
+San Marino
+圣马力诺
+Сан-Марино
+
+Somalia
+Somalië
+Somali
+Somalia
+Somalia
+索马里
+Сомали
+
+France (Saint-Pierre & Miquelon)
+Saint-Pierre en Miquelon
+Saint Pierre ve Miquelon
+St. Pierre und Miquelon
+San Pedro y Miquelón
+圣皮埃尔和密克隆群岛
+Сен-Пьер и Микелон
+
+Serbia
+Servië
+Sırbistan
+Serbien
+Serbia
+塞尔维亚
+Сербия
+
+South Sudan
+Zuid-Soedan
+Güney Sudan
+Südsudan
+Sudán del Sur
+南苏丹
+Южный Судан
+
+São Tomé and Príncipe
+Sao Tomé en Principe
+Sao Tome ve Principe
+São Tomé und Príncipe
+Santo Tomé y Príncipe
+圣多美和普林西比
+Сан-Томе и Принсипи
+
+Suriname
+Suriname
+Surinam
+Suriname
+Surinam
+苏里南
+Суринам
+
+Slovakia
+Slowakije
+Slovakya
+Slowakei
+Eslovaquia
+斯洛伐克
+Словакия
+
+Slovenia
+Slovenië
+Slovenya
+Slowenien
+Eslovenia
+斯洛文尼亚
+Словения
+
+Sweden
+Zweden
+İsveç
+Schweden
+Suecia
+瑞典
+Швеция
+
+Eswatini
+Eswatini
+Esvatini
+Eswatini
+Esuatini
+斯威士兰
+Эсватини
+
+Netherlands (Sint Maarten)
+Sint-Maarten
+Sint Maarten
+Sint Maarten
+Sint Maarten
+荷属圣马丁
+Синт-Мартен
+
+Seychelles
+Seychellen
+Seyşeller
+Seychellen
+Seychelles
+塞舌尔
+Сейшельские о-ва
+
+Syria
+Syrië
+Suriye
+Syrien
+Siria
+叙利亚
+Сирия
+
+United Kingdom (Turks and Caicos Islands)
+Turks- en Caicoseilanden
+Turks ve Caicos Adaları
+Turks- und Caicosinseln
+Islas Turcas y Caicos
+特克斯和凯科斯群岛
+Тёркс и Кайкос
+
+Chad
+Tsjaad
+Çad
+Tschad
+Chad
+乍得
+Чад
+
+Togo
+Togo
+Togo
+Togo
+Togo
+多哥
+Того
+
+Thailand
+Thailand
+Tayland
+Thailand
+Tailandia
+泰国
+Таиланд
+
+Tajikistan
+Tadzjikistan
+Tacikistan
+Tadschikistan
+Tayikistán
+塔吉克斯坦
+Таджикистан
+
+New Zealand (Tokelau)
+Tokelau
+Tokelau
+Tokelau
+Tokelau
+托克劳
+Токелау
+
+Turkmenistan
+Turkmenistan
+Türkmenistan
+Turkmenistan
+Turkmenistán
+土库曼斯坦
+Туркменистан
+
+Timor-Leste
+Oost-Timor
+Timor-Leste
+Timor-Leste
+Timor-Leste
+东帝汶
+Восточный Тимор
+
+Tonga
+Tonga
+Tonga
+Tonga
+Tonga
+汤加
+Тонга
+
+Trinidad and Tobago
+Trinidad en Tobago
+Trinidad ve Tobago
+Trinidad und Tobago
+Trinidad y Tobago
+特立尼达和多巴哥
+Тринидад и Тобаго
+
+Tunisia
+Tunesië
+Tunus
+Tunesien
+Túnez
+突尼斯
+Тунис
+
+Türkiye
+Turkije
+Türkiye
+Türkei
+Turquía
+土耳其
+Турция
+
+Tuvalu
+Tuvalu
+Tuvalu
+Tuvalu
+Tuvalu
+图瓦卢
+Тувалу
+
+Taiwan
+Taiwan
+Tayvan
+Taiwan
+Taiwán
+台湾
+Тайвань
+
+Tanzania
+Tanzania
+Tanzanya
+Tansania
+Tanzania
+坦桑尼亚
+Танзания
+
+Uganda
+Oeganda
+Uganda
+Uganda
+Uganda
+乌干达
+Уганда
+
+Ukraine
+Oekraïne
+Ukrayna
+Ukraine
+Ucrania
+乌克兰
+Украина
+
+Uruguay
+Uruguay
+Uruguay
+Uruguay
+Uruguay
+乌拉圭
+Уругвай
+
+United States
+Verenigde Staten
+Amerika Birleşik Devletleri
+Vereinigte Staaten
+Estados Unidos
+美国
+Соединенные Штаты
+
+Uzbekistan
+Oezbekistan
+Özbekistan
+Usbekistan
+Uzbekistán
+乌兹别克斯坦
+Узбекистан
+
+Vatican City
+Vaticaanstad
+Vatikan
+Vatikanstadt
+Ciudad del Vaticano
+梵蒂冈
+Ватикан
+
+Saint Vincent and the Grenadines
+Saint Vincent en de Grenadines
+Saint Vincent ve Grenadinler
+St. Vincent und die Grenadinen
+San Vicente y las Granadinas
+圣文森特和格林纳丁斯
+Сент-Винсент и Гренадины
+
+Venezuela
+Venezuela
+Venezuela
+Venezuela
+Venezuela
+委内瑞拉
+Венесуэла
+
+United Kingdom (British Virgin Islands)
+Britse Maagdeneilanden
+Britanya Virjin Adaları
+Britische Jungferninseln
+Islas Vírgenes Británicas
+英属维尔京群岛
+Виргинские о-ва (Великобритания)
+
+United States (US Virgin Islands)
+Amerikaanse Maagdeneilanden
+ABD Virjin Adaları
+Amerikanische Jungferninseln
+Islas Vírgenes de EE. UU.
+美属维尔京群岛
+Виргинские о-ва (США)
+
+Vietnam
+Vietnam
+Vietnam
+Vietnam
+Vietnam
+越南
+Вьетнам
+
+Vanuatu
+Vanuatu
+Vanuatu
+Vanuatu
+Vanuatu
+瓦努阿图
+Вануату
+
+France (Wallis and Futuna)
+Wallis en Futuna
+Wallis ve Futuna
+Wallis und Futuna
+Wallis y Futuna
+瓦利斯和富图纳
+Уоллис и Футуна
+
+Samoa
+Samoa
+Samoa
+Samoa
+Samoa
+萨摩亚
+Самоа
+
+Yemen
+Jemen
+Yemen
+Jemen
+Yemen
+也门
+Йемен
+
+South Africa
+Zuid-Afrika
+Güney Afrika
+Südafrika
+Sudáfrica
+南非
+Южно-Африканская Республика
+
+Zambia
+Zambia
+Zambiya
+Sambia
+Zambia
+赞比亚
+Замбия
+
+Zimbabwe
+Zimbabwe
+Zimbabve
+Simbabwe
+Zimbabue
+津巴布韦
+Зимбабве
+
+Americas
+Amerika
+Amerika
+Amerika
+América
+美洲
+Америка
+
+Asia
+Azië
+Asya
+Asien
+Asia
+亚洲
+Азия
+
+Southern Asia
+Zuid-Azië
+Güney Asya
+Südasien
+Asia meridional
+南亚
+Южная Азия
+
+Africa
+Afrika
+Afrika
+Afrika
+África
+非洲
+Африка
+
+Middle Africa
+Centraal-Afrika
+Orta Afrika
+Zentralafrika
+África central
+中非
+Центральная Африка
+
+Europe
+Europa
+Avrupa
+Europa
+Europa
+欧洲
+Европа
+
+Northern Europe
+Noord-Europa
+Kuzey Avrupa
+Nordeuropa
+Europa del Norte
+北欧
+Северная Европа
+
+Southeast Europe
+Zuidoost-Europa
+Güneydoğu Avrupa
+Südosteuropa
+Sudeste de Europa
+东南欧
+Юго-Восточная Европа
+
+Southern Europe
+Zuid-Europa
+Güney Avrupa
+Südeuropa
+Europa del Sur
+南欧
+Южная Европа
+
+Western Asia
+West-Azië
+Batı Asya
+Westasien
+Asia occidental
+西亚
+Западная Азия
+
+South America
+Zuid-Amerika
+Güney Amerika
+Südamerika
+Sudamérica
+南美洲
+Южная Америка
+
+Oceania
+Oceanië
+Okyanusya
+Ozeanien
+Oceanía
+大洋洲
+Океания
+
+Polynesia
+Polynesië
+Polinezya
+Polynesien
+Polinesia
+波利尼西亚
+Полинезия
+
+Australia and New Zealand
+Australië en Nieuw-Zeeland
+Avustralya ve Yeni Zelanda
+Australien und Neuseeland
+Australia y Nueva Zelanda
+澳大利亚和新西兰
+Австралия и Новая Зеландия
+
+Central Europe
+Midden-Europa
+Orta Avrupa
+Mitteleuropa
+Europa central
+中欧
+Центральная Европа
+
+Eastern Africa
+Oost-Afrika
+Doğu Afrika
+Ostafrika
+África oriental
+东非
+Восточная Африка
+
+Western Europe
+West-Europa
+Batı Avrupa
+Westeuropa
+Europa occidental
+西欧
+Западная Европа
+
+Western Africa
+West-Afrika
+Batı Afrika
+Westafrika
+África occidental
+西非
+Западная Африка
+
+Eastern Europe
+Oost-Europa
+Doğu Avrupa
+Osteuropa
+Europa del Este
+东欧
+Восточная Европа
+
+Central America
+Midden-Amerika
+Orta Amerika
+Mittelamerika
+Centroamérica
+中美洲
+Центральная Америка
+
+North America
+Noord-Amerika
+Kuzey Amerika
+Nordamerika
+Norteamérica
+北美洲
+Северная Америка
+
+South-Eastern Asia
+Zuidoost-Azië
+Güneydoğu Asya
+Südostasien
+Sudeste asiático
+东南亚
+Юго-Восточная Азия
+
+Southern Africa
+Zuidelijk Afrika
+Güney Afrika bölgesi
+Südliches Afrika
+África austral
+南部非洲
+Юг Африки
+
+Eastern Asia
+Oost-Azië
+Doğu Asya
+Ostasien
+Asia oriental
+东亚
+Восточная Азия
+
+Northern Africa
+Noord-Afrika
+Kuzey Afrika
+Nordafrika
+Norte de África
+北非
+Северная Африка
+
+Melanesia
+Melanesië
+Melanezya
+Melanesien
+Melanesia
+美拉尼西亚
+Меланезия
+
+Central Asia
+Centraal-Azië
+Orta Asya
+Zentralasien
+Asia central
+中亚
+Центральная Азия
+
+# TravelTropia: screens
+
+Lv {n}
+Lv {n}
+Sv {n}
+Lv {n}
+Nv {n}
+{n} 级
+Ур. {n}
+
+Learn 5 phrases in the local language and use them
+Leer 5 zinnen in de lokale taal en gebruik ze
+Yerel dilde 5 ifade öğren ve kullan
+Lerne 5 Sätze in der Landessprache und nutze sie
+Aprende 5 frases en el idioma local y úsalas
+学 5 句当地话并用起来
+Выучите 5 фраз на местном языке и используйте
+
+Swiss Alps
+Zwitserse Alpen
+İsviçre Alpleri
+Schweizer Alpen
+Alpes suizos
+瑞士阿尔卑斯
+Швейцарские Альпы
+
+Bali & Gili
+Bali & Gili
+Bali ve Gili
+Bali & Gili
+Bali y Gili
+巴厘岛和吉利群岛
+Бали и Гили
+
+Portugal & Spain
+Portugal en Spanje
+Portekiz ve İspanya
+Portugal & Spanien
+Portugal y España
+葡萄牙和西班牙
+Португалия и Испания
+
+A JavaScript library for interactive maps
+Een JavaScript-bibliotheek voor interactieve kaarten
+Etkileşimli haritalar için bir JavaScript kütüphanesi
+Eine JavaScript-Bibliothek für interaktive Karten
+Una biblioteca JavaScript de mapas interactivos
+交互式地图 JavaScript 库
+JavaScript-библиотека интерактивных карт
+
+contributors
+bijdragers
+katkıda bulunanlar
+Mitwirkende
+colaboradores
+贡献者
+участники
+
+Lisbon vs Barcelona
+Lissabon vs Barcelona
+Lizbon vs Barselona
+Lissabon vs. Barcelona
+Lisboa vs Barcelona
+里斯本 vs 巴塞罗那
+Лиссабон или Барселона
+
+Bare minimum = return flight (or train/bus when it's close) + the cheapest bed (hostel dorm or budget room) + supermarket food & drinking water + one local transport ticket a day. Flight prices are estimates based on distance – click a destination and use “Check real fares” for live prices.
+Absoluut minimum = retourvlucht (of trein/bus dichtbij) + goedkoopste bed (hostelzaal of budgetkamer) + supermarkteten en water + één ov-kaartje per dag. Vluchtprijzen zijn schattingen op afstand: klik op een bestemming en gebruik “Echte tarieven bekijken” voor actuele prijzen.
+En az = gidiş-dönüş uçuş (yakınsa tren/otobüs) + en ucuz yatak (hostel koğuşu veya ekonomik oda) + market yemeği ve su + günde bir ulaşım bileti. Uçak fiyatları mesafeye göre tahmindir: canlı fiyat için bir yere tıklayıp “Gerçek fiyatlara bak”ı kullan.
+Minimum = Hin- und Rückflug (oder Zug/Bus bei Nähe) + billigstes Bett (Hostel oder Budgetzimmer) + Supermarktessen & Wasser + ein Nahverkehrsticket pro Tag. Flugpreise sind Schätzungen nach Entfernung – Ziel anklicken und „Echte Preise prüfen“ nutzen.
+Mínimo = vuelo de ida y vuelta (o tren/bus si está cerca) + la cama más barata (dormitorio o habitación económica) + comida de súper y agua + un billete local al día. Los precios de vuelo son estimaciones por distancia: pulsa un destino y usa «Ver tarifas reales».
+最低预算 = 往返机票（近处坐火车/大巴）+ 最便宜的床位（青旅或经济房）+ 超市食物和饮用水 + 每天一张本地交通票。机票价格按距离估算——点目的地用“查看实时票价”。
+Минимум = перелёт туда-обратно (или поезд/автобус) + самая дешёвая кровать (хостел или эконом-номер) + еда из супермаркета и вода + один билет на транспорт в день. Цены на перелёт оценочные — нажмите на место и «Проверить реальные тарифы».
+
+Bangkok vs Hanoi vs Ubud
+Bangkok vs Hanoi vs Ubud
+Bangkok vs Hanoi vs Ubud
+Bangkok vs. Hanoi vs. Ubud
+Bangkok vs Hanói vs Ubud
+曼谷 vs 河内 vs 乌布
+Бангкок, Ханой или Убуд
+
+Hinreise (optional)
+Heenreis (optioneel)
+Gidiş (isteğe bağlı)
+Hinreise (optional)
+Ida (opcional)
+去程（可选）
+Туда (по желанию)
+
+Rückreise (optional)
+Terugreis (optioneel)
+Dönüş (isteğe bağlı)
+Rückreise (optional)
+Vuelta (opcional)
+返程（可选）
+Обратно (по желанию)
+
+{x} · one question a day – click the map to answer
+{x} · één vraag per dag – klik op de kaart
+{x} · günde bir soru – cevap için haritaya tıkla
+{x} · eine Frage pro Tag – zum Antworten auf die Karte klicken
+{x} · una pregunta al día: pulsa el mapa
+{x} · 每天一题，点地图作答
+{x} · один вопрос в день — нажмите на карту
+
+Landmarks
+Bezienswaardigheden
+Simge yapılar
+Wahrzeichen
+Monumentos
+地标
+Достопримечательности
+
+{x}: not played
+{x}: niet gespeeld
+{x}: oynanmadı
+{x}: nicht gespielt
+{x}: no jugado
+{x}：未玩
+{x}: не играли
+
+Within the target area = 1000 points; it drops the further away you click (0 beyond ~4,000 km). Every 10 points = 1 XP.
+Binnen het doelgebied = 1000 punten; hoe verder, hoe minder (0 vanaf ~4000 km). Elke 10 punten = 1 XP.
+Hedef alanın içi = 1000 puan; uzaklaştıkça düşer (~4000 km sonrası 0). Her 10 puan = 1 XP.
+Im Zielgebiet = 1000 Punkte; je weiter weg, desto weniger (0 ab ~4000 km). 10 Punkte = 1 XP.
+Dentro del objetivo = 1000 puntos; baja con la distancia (0 más allá de ~4000 km). 10 puntos = 1 XP.
+落在目标区内得 1000 分，越远越少（约 4000 公里外为 0）。每 10 分 = 1 XP。
+В зоне цели — 1000 очков, дальше меньше (0 после ~4000 км). 10 очков = 1 XP.
+
+{n}. Homebody
+{n}. Huismus
+{n}. Evci
+{n}. Stubenhocker
+{n}. Casero
+{n}. 宅家族
+{n}. Домосед
+
+{n}. Day-tripper
+{n}. Dagjesmens
+{n}. Günübirlikçi
+{n}. Tagesausflügler
+{n}. Excursionista de un día
+{n}. 一日游客
+{n}. Однодневный турист
+
+{n}. Weekender
+{n}. Weekendtripper
+{n}. Hafta sonu gezgini
+{n}. Wochenendreisender
+{n}. Viajero de finde
+{n}. 周末旅人
+{n}. Путешественник выходного дня
+
+{n}. Explorer
+{n}. Ontdekker
+{n}. Kâşif
+{n}. Entdecker
+{n}. Explorador
+{n}. 探索者
+{n}. Исследователь
+
+{n}. Adventurer
+{n}. Avonturier
+{n}. Maceraperest
+{n}. Abenteurer
+{n}. Aventurero
+{n}. 冒险家
+{n}. Искатель приключений
+
+{n}. Voyager
+{n}. Reiziger
+{n}. Seyyah
+{n}. Weltenbummler
+{n}. Viajero
+{n}. 远行者
+{n}. Странник
+
+{n}. Globetrotter
+{n}. Globetrotter
+{n}. Dünya gezgini
+{n}. Globetrotter
+{n}. Trotamundos
+{n}. 环球旅行家
+{n}. Глобтроттер
+
+{n}. Navigator
+{n}. Navigator
+{n}. Denizci
+{n}. Navigator
+{n}. Navegante
+{n}. 领航员
+{n}. Навигатор
+
+{n}. Trailblazer
+{n}. Pionier
+{n}. Öncü
+{n}. Wegbereiter
+{n}. Pionero
+{n}. 开路先锋
+{n}. Первопроходец
+
+{n}. Legend
+{n}. Legende
+{n}. Efsane
+{n}. Legende
+{n}. Leyenda
+{n}. 传奇
+{n}. Легенда
+

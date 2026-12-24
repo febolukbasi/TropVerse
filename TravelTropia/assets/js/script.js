@@ -135,7 +135,7 @@ const parseD=s=>{if(!s)return null;const [y,m,d]=s.split("-").map(Number);return
 const isoD=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const addDays=(s,n)=>{const d=parseD(s);if(!d)return null;d.setDate(d.getDate()+n);return isoD(d);};
 const diffDays=(a,b)=>Math.round((parseD(b)-parseD(a))/864e5);
-const fmtD=(s,o)=>{const d=parseD(s);return d?d.toLocaleDateString("en-GB",o||{day:"numeric",month:"short",year:"numeric"}):"";};
+const fmtD=(s,o)=>{const d=parseD(s);return d?d.toLocaleDateString(window.TropI18n?.lang||"en-GB",o||{day:"numeric",month:"short",year:"numeric"}):"";};
 const today=()=>isoD(new Date());
 const daysUntil=s=>{const d=parseD(s);if(!d)return null;return Math.round((d-parseD(today()))/864e5);};
 const plural=(n,w,p)=>n+" "+(n===1?w:(p||w+"s"));
@@ -2268,7 +2268,7 @@ function chatHTML(t){
 }
 function chatList(){
   if(!CL.msgs.length)return `<div class="muted" style="text-align:center;padding:30px">No messages yet – say hi 👋</div>`;
-  return CL.msgs.map(m=>{const mine=m.uid===CL.uid;return `<div class="msg ${mine?"me":""}">${mine?"":personAv(m.uid,28)}<div><div translate="no" class="bubble">${esc(m.text)}</div><div class="muted" style="font-size:11px">${mine?"":esc(m.name)+" · "}${new Date(m.at).toLocaleString("en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</div></div></div>`;}).join("");
+  return CL.msgs.map(m=>{const mine=m.uid===CL.uid;return `<div class="msg ${mine?"me":""}">${mine?"":personAv(m.uid,28)}<div><div translate="no" class="bubble">${esc(m.text)}</div><div class="muted" style="font-size:11px">${mine?"":esc(m.name)+" · "}${new Date(m.at).toLocaleString(window.TropI18n?.lang||"en-GB",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}</div></div></div>`;}).join("");
 }
 function boardHTML(){
   if(!isCloud())return "";
