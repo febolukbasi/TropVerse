@@ -2823,3 +2823,1204 @@ Kann ich daraus einen Film machen und dabei alle anonym halten?
 ¿Puedo convertir esas noticias en una película sin identificar a nadie?
 能把陌生人的近况拍成片子，同时让每个人保持匿名吗？
 Смогу ли я сделать из этого фильм, сохранив всем анонимность?
+
+# video ideas
+The Review That Became a Novel
+De recensie die een roman werd
+Romana Dönüşen Yorum
+Die Rezension, die ein Roman wurde
+La reseña que acabó en novela
+写成小说的商品评价
+Отзыв, ставший романом
+
+Some product reviews are pages long and clearly about much more than the product.
+Sommige productrecensies zijn pagina's lang en gaan duidelijk over veel meer dan het product.
+Bazı ürün yorumları sayfalarca sürer ve belli ki üründen çok daha fazlasını anlatır.
+Manche Produktrezensionen sind seitenlang und handeln offensichtlich von viel mehr.
+Algunas reseñas ocupan páginas y claramente hablan de mucho más que el producto.
+有些商品评价长达好几页，显然写的远不止商品。
+Некоторые отзывы тянутся на страницы и явно не только о товаре.
+
+Can a very ordinary object possibly live up to four pages of emotion?
+Kan een heel gewoon voorwerp vier pagina's emotie waarmaken?
+Sıradan bir nesne dört sayfalık duyguyu hak edebilir mi?
+Kann ein ganz gewöhnlicher Gegenstand vier Seiten Gefühl rechtfertigen?
+¿Puede un objeto corriente estar a la altura de cuatro páginas de emoción?
+一件平平无奇的东西配得上四页深情吗？
+Может ли заурядная вещь оправдать четыре страницы чувств?
+
+Internet Time Machine House Tour
+Huizentour met de internettijdmachine
+İnternet Zaman Makinesiyle Ev Turu
+Hausbesichtigung mit der Internet-Zeitmaschine
+Visita guiada con la máquina del tiempo de internet
+互联网时光机之旅
+Тур на машине времени интернета
+
+I used a web archive to see how my town's websites looked twenty years ago.
+Via een webarchief bekeek ik hoe de sites in mijn stad er twintig jaar geleden uitzagen.
+Bir web arşiviyle kasabamın sitelerinin yirmi yıl önceki hâline baktım.
+Im Webarchiv sah ich mir an, wie die Websites meiner Stadt vor zwanzig Jahren aussahen.
+Con un archivo web vi cómo eran las páginas de mi pueblo hace veinte años.
+我用网页存档看二十年前本地网站的样子。
+Через веб-архив я посмотрел, как сайты моего города выглядели двадцать лет назад.
+
+I go to the advertised places and show what stands there now.
+Ik ga naar de geadverteerde plekken en laat zien wat er nu staat.
+Reklamı yapılan yerlere gidip şimdi orada ne olduğunu gösteriyorum.
+Ich besuche die beworbenen Orte und zeige, was dort heute steht.
+Voy a los sitios anunciados y muestro lo que hay ahora.
+我去当年广告里的地点，看看现在是什么。
+Я иду по рекламируемым адресам и показываю, что там теперь.
+
+The Fake Holiday Tracker
+De nepfeestdagenjager
+Uydurma Günlerin Peşinde
+Auf der Spur erfundener Feiertage
+Rastreando días inventados
+追踪野生节日
+По следам выдуманных праздников
+
+Strange "National Something Days" fill calendars, and I chased where one came from.
+Kalenders staan vol vreemde "Nationale Ietsdagen", en ik zocht uit waar er een vandaan kwam.
+Takvimler tuhaf "Ulusal Bilmem Ne Günü" ile dolu; birinin kökenini araştırdım.
+Kalender sind voll kurioser „Tage des Irgendwas“; ich ging dem Ursprung eines davon nach.
+Los calendarios rebosan «días nacionales» raros; investigué de dónde salió uno.
+日历上满是奇怪的“某某日”，我追查了其中一个的来历。
+Календари полны странных «дней чего-нибудь» — я выяснил, откуда взялся один.
+
+Obeying five made-up holidays in one day means at least two of them will clash.
+Vijf verzonnen feestdagen op één dag naleven betekent dat er minstens twee botsen.
+Bir günde beş uydurma günü kutlamak, en az ikisinin çakışacağı demek.
+Fünf erfundene Feiertage an einem Tag – mindestens zwei werden kollidieren.
+Cumplir cinco fiestas inventadas en un día significa que al menos dos chocarán.
+一天过五个瞎编的节日，至少有两个会撞车。
+Пять выдуманных праздников за день — хотя бы два неизбежно столкнутся.
+
+Stock Photo Life
+Stockfotoleven
+Stok Fotoğraf Hayatı
+Das Stockfoto-Leben
+Vida de foto de archivo
+图库人生
+Жизнь на стоковых фото
+
+I searched the same stock model and pieced together the many lives they lead.
+Ik zocht hetzelfde stockmodel op en puzzelde de vele levens bij elkaar die het leidt.
+Aynı stok modelini arayıp yaşadığı onca hayatı bir araya getirdim.
+Ich suchte dasselbe Stockmodel und setzte seine vielen Leben zusammen.
+Busqué al mismo modelo de archivo y reconstruí las muchas vidas que lleva.
+我搜同一个图库模特，拼出他的多重人生。
+Я нашёл одну и ту же стоковую модель и сложил все её жизни.
+
+Can I recreate their most dramatic photo with what I own?
+Kan ik de meest dramatische foto namaken met wat ik heb?
+En dramatik fotoğrafını elimdekilerle yeniden çekebilir miyim?
+Kann ich das dramatischste Foto mit meinen Sachen nachstellen?
+¿Podré recrear su foto más dramática con lo que tengo?
+能用手头东西复刻最戏剧性的那张吗？
+Смогу ли я повторить самое драматичное фото подручными средствами?
+
+The Domain That Should Exist
+Het domein dat zou moeten bestaan
+Var Olması Gereken Alan Adı
+Die Domain, die es geben sollte
+El dominio que debería existir
+理应存在的域名
+Домен, которому пора существовать
+
+I typed oddly specific addresses to see what is there.
+Ik typte vreemd specifieke adressen om te zien wat er staat.
+Orada ne var diye tuhaf derecede özel adresler yazdım.
+Ich tippte seltsam spezielle Adressen ein, um zu sehen, was da ist.
+Escribí direcciones rarísimas y concretas para ver qué hay.
+我输入些具体得离谱的网址，看看里面有什么。
+Я набирал странно конкретные адреса, чтобы узнать, что там.
+
+What if every address I think is original has already been taken?
+Wat als elk adres dat ik origineel vind al bezet is?
+Özgün sandığım her adres çoktan alınmışsa?
+Was, wenn jede Adresse, die ich originell finde, längst vergeben ist?
+¿Y si cada dirección que creo original ya está cogida?
+要是我自以为原创的网址全被注册了呢？
+А вдруг все «оригинальные» адреса уже заняты?
+
+The Search Suggestion Poet
+De zoeksuggestiedichter
+Arama Önerisi Şairi
+Der Autovervollständigungs-Dichter
+El poeta del autocompletado
+搜索联想诗人
+Поэт поисковых подсказок
+
+I let autocomplete finish every line of a poem.
+Ik liet automatisch aanvullen elke regel van een gedicht afmaken.
+Bir şiirin her dizesini otomatik tamamlamaya bitirttim.
+Ich ließ die Autovervollständigung jede Gedichtzeile zu Ende schreiben.
+Dejé que el autocompletado terminara cada verso de un poema.
+我让自动联想补完一首诗的每一行。
+Я дал автодополнению закончить каждую строку стихотворения.
+
+I have to read it at an open mic before saying who wrote it: will anyone clap?
+Ik moet het op een open podium voorlezen voor ik zeg wie het schreef: klapt er iemand?
+Kimin yazdığını söylemeden açık mikrofonda okumam gerek: alkışlayan olur mu?
+Ich lese es auf offener Bühne vor, ehe ich den Autor verrate: Klatscht jemand?
+Debo leerlo en un micro abierto antes de decir quién lo escribió: ¿aplaudirá alguien?
+我得先在开放麦朗读，再公布作者：会有人鼓掌吗？
+Прочту на открытом микрофоне, не называя автора: захлопает ли кто-нибудь?
+
+The Lost Jingle
+De verloren jingle
+Kayıp Reklam Müziği
+Der verschollene Jingle
+El jingle perdido
+失传的广告歌
+Потерянный джингл
+
+A tune from an old advert lives in my head and nowhere online.
+Een deuntje uit een oude reclame zit in mijn hoofd en nergens online.
+Eski bir reklamdan bir ezgi aklımda ama internette hiçbir yerde yok.
+Eine Melodie aus alter Werbung steckt in meinem Kopf und nirgends online.
+Una melodía de un anuncio antiguo vive en mi cabeza y en ningún sitio de internet.
+一段老广告旋律在我脑子里，网上却哪儿都找不到。
+Мелодия из старой рекламы живёт у меня в голове, а в сети её нет.
+
+What if each musician hears a different song, and mine is the worst memory of all?
+Wat als elke muzikant een ander lied hoort en mijn geheugen het slechtste is?
+Ya her müzisyen başka bir şarkı duyarsa ve en kötü hafıza benimkiyse?
+Was, wenn jeder Musiker ein anderes Lied hört und mein Gedächtnis das schlechteste ist?
+¿Y si cada músico oye una canción distinta y mi memoria es la peor?
+要是每个音乐人听出的歌都不同，而我的记性最差呢？
+А вдруг каждый музыкант услышит своё, а хуже всех помню я?
+
+The Pixel War Diary
+Dagboek van de pixeloorlog
+Piksel Savaşı Günlüğü
+Tagebuch des Pixelkriegs
+Diario de la guerra de píxeles
+像素大战日记
+Дневник пиксельной войны
+
+Big shared online canvases turn strangers into armies defending tiny flags.
+Grote gedeelde online canvassen maken van vreemden legers die piepkleine vlaggetjes verdedigen.
+Büyük ortak çevrimiçi tuvaller, yabancıları minik bayrakları savunan ordulara çevirir.
+Große gemeinsame Online-Leinwände machen Fremde zu Armeen, die Fähnchen verteidigen.
+Los grandes lienzos compartidos convierten a desconocidos en ejércitos que defienden banderitas.
+大型共享画布让陌生人变成守护小旗帜的军队。
+Общие онлайн-холсты превращают незнакомцев в армии, защищающие флажки.
+
+How long can our tiny flag survive, and who in my own group will betray it?
+Hoe lang houdt ons vlaggetje stand, en wie uit mijn groep verraadt het?
+Minik bayrağımız ne kadar dayanır ve grubumdan kim ihanet eder?
+Wie lange überlebt unser Fähnchen, und wer aus meiner Gruppe verrät es?
+¿Cuánto durará nuestra banderita y quién de mi grupo la traicionará?
+我们的小旗能撑多久，团队里谁会叛变？
+Сколько продержится наш флажок и кто из своих его предаст?
+
+The Instructions Nobody Reads
+De handleiding die niemand leest
+Kimsenin Okumadığı Kılavuz
+Die Anleitung, die keiner liest
+El manual que nadie lee
+没人看的说明书
+Инструкция, которую никто не читает
+
+I read the full manual of an everyday object and found a feature almost nobody uses.
+Ik las de hele handleiding van een alledaags ding en vond een functie die bijna niemand gebruikt.
+Gündelik bir eşyanın tüm kılavuzunu okuyup neredeyse kimsenin kullanmadığı bir özellik buldum.
+Ich las die ganze Anleitung eines Alltagsgeräts und fand eine Funktion, die kaum jemand nutzt.
+Leí el manual entero de un objeto cotidiano y hallé una función que casi nadie usa.
+我读完一件日用品的整本说明书，发现几乎没人用的功能。
+Я прочёл всю инструкцию к бытовой вещи и нашёл функцию, которой почти никто не пользуется.
+
+What if the best hidden feature needs a part I threw away years ago?
+Wat als de beste verborgen functie een onderdeel nodig heeft dat ik jaren geleden weggooide?
+Ya en iyi gizli özellik yıllar önce attığım bir parçayı gerektiriyorsa?
+Was, wenn die beste versteckte Funktion ein Teil braucht, das ich längst weggeworfen habe?
+¿Y si la mejor función oculta necesita una pieza que tiré hace años?
+要是最棒的隐藏功能需要我几年前扔掉的配件呢？
+А вдруг для лучшей функции нужна деталь, которую я давно выбросил?
+
+Email From the Past
+E-mail uit het verleden
+Geçmişten E-posta
+E-Mail aus der Vergangenheit
+Correo desde el pasado
+来自过去的邮件
+Письмо из прошлого
+
+I wrote scheduled emails to myself a year ahead and filmed both ends.
+Ik plande mails aan mezelf een jaar vooruit en filmde beide kanten.
+Kendime bir yıl sonrasına zamanlanmış e-postalar yazıp iki ucu da filme aldım.
+Ich schrieb mir E-Mails ein Jahr im Voraus und filmte beide Enden.
+Me programé correos a un año vista y grabé los dos extremos.
+我给一年后的自己定时发邮件，两头都拍下来。
+Я написал себе письма с отправкой через год и снял оба конца.
+
+What if the answer I was surest about is the one I got completely wrong?
+Wat als ik het antwoord waarover ik het zekerst was helemaal fout had?
+Ya en emin olduğum cevap tamamen yanlışsa?
+Was, wenn ausgerechnet meine sicherste Antwort völlig falsch ist?
+¿Y si la respuesta de la que estaba más seguro es la más equivocada?
+要是我最笃定的答案恰恰错得最离谱呢？
+А вдруг самый уверенный ответ окажется совсем неверным?
+
+The Oldest Account Challenge
+De oudste-accountuitdaging
+En Eski Hesap Meydan Okuması
+Die Challenge mit dem ältesten Konto
+El reto de la cuenta más antigua
+最老账号挑战
+Вызов самого старого аккаунта
+
+I logged back into an account I made as a kid, with my own recovery details.
+Ik logde met mijn eigen herstelgegevens weer in op een account uit mijn kindertijd.
+Çocukken açtığım bir hesaba kendi kurtarma bilgilerimle yeniden girdim.
+Ich loggte mich mit meinen Daten wieder in ein Konto aus der Kindheit ein.
+Volví a entrar con mis datos de recuperación en una cuenta que creé de niño.
+我用自己的找回信息重新登录小时候注册的账号。
+Я снова вошёл в детский аккаунт по своим данным восстановления.
+
+My old bio sets the tasks, so I have to do them however embarrassing they are.
+Mijn oude bio bepaalt de opdrachten, dus die moet ik doen, hoe gênant ook.
+Görevleri eski profil yazım belirliyor; ne kadar utanç verici olsa da yapacağım.
+Meine alte Bio gibt die Aufgaben vor – ich muss sie erfüllen, egal wie peinlich.
+Mi antigua biografía marca las pruebas, así que las haré por vergonzosas que sean.
+旧个人简介决定任务内容，再丢人我也得做。
+Задания диктует старое описание профиля — выполню, как бы стыдно ни было.
+
+The Algorithm Swap
+De algoritmeruil
+Algoritma Takası
+Der Algorithmus-Tausch
+Intercambio de algoritmos
+交换算法
+Обмен алгоритмами
+
+My friend and I swapped recommended feeds on fresh test accounts seeded from our interests.
+Mijn vriend en ik ruilden aanbevolen feeds via nieuwe testaccounts op basis van onze interesses.
+Arkadaşımla ilgi alanlarımıza göre kurulan yeni test hesaplarında öneri akışlarımızı değiştik.
+Wir tauschten zu zweit Empfehlungsfeeds über frische Testkonten mit unseren Interessen.
+Intercambiamos recomendaciones mediante cuentas de prueba nuevas basadas en nuestros gustos.
+我和朋友用按兴趣新建的测试账号互换推荐流。
+Мы с другом поменялись лентами через новые тестовые аккаунты по нашим интересам.
+
+After a week of my friend's feed, whose habits will have rubbed off on whom?
+Wiens gewoontes zijn na een week op wie overgegaan?
+Bir haftalık akıştan sonra kimin alışkanlıkları kime bulaşmış olacak?
+Wessen Gewohnheiten haben nach einer Woche auf wen abgefärbt?
+Tras una semana, ¿a quién se le habrán pegado las costumbres de quién?
+一周下来，谁把谁的习惯带偏了？
+Чьи привычки за неделю перейдут к кому?
+
+Six Degrees to the Postie
+Zes stappen tot de postbode
+Postacıdan Ünlüye Altı Adım
+Sechs Ecken bis zur Post
+Seis grados hasta el cartero
+六度分隔之邮递员
+Шесть рукопожатий почтальона
+
+I tried to connect my mail carrier to a famous person using only consenting contacts.
+Ik probeerde mijn postbode met een bekend persoon te verbinden via contacten die toestemden.
+Yalnızca izin veren tanıdıklarla postacımı ünlü birine bağlamaya çalıştım.
+Ich versuchte, meine Postzustellung nur über einwilligende Kontakte mit Prominenz zu verbinden.
+Intenté conectar a quien me trae el correo con un famoso usando solo contactos dispuestos.
+我只靠自愿参与的联系人，试着把邮递员和名人连起来。
+Я пытался связать своего почтальона со знаменитостью только через согласных знакомых.
+
+Six links is the limit: what happens if the chain stops at someone's aunt?
+Zes schakels is de limiet: wat als de keten bij iemands tante stopt?
+Sınır altı halka: zincir birinin teyzesinde koparsa?
+Sechs Glieder sind das Limit: Was, wenn die Kette bei irgendeiner Tante endet?
+Seis eslabones es el límite: ¿y si la cadena se para en la tía de alguien?
+上限六环：要是链条断在某人的阿姨那儿呢？
+Предел — шесть звеньев: а если цепь оборвётся на чьей-то тёте?
+
+The Error Page Museum
+Het foutpaginamuseum
+Hata Sayfası Müzesi
+Das Fehlerseiten-Museum
+El museo de las páginas de error
+错误页面博物馆
+Музей страниц ошибок
+
+Some companies hide games and jokes on their "page not found" screens.
+Sommige bedrijven verstoppen spelletjes en grappen op hun "pagina niet gevonden".
+Bazı şirketler "sayfa bulunamadı" ekranlarına oyun ve şaka saklar.
+Manche Firmen verstecken Spiele und Witze auf ihren „Seite nicht gefunden“-Seiten.
+Algunas empresas esconden juegos y bromas en su «página no encontrada».
+有些公司在“页面不存在”里藏游戏和段子。
+Некоторые компании прячут игры и шутки на странице «не найдено».
+
+Can I make a "page not found" screen feel like fine art in my own hallway?
+Kan ik een "pagina niet gevonden" in mijn eigen gang als kunst laten voelen?
+"Sayfa bulunamadı" ekranını kendi koridorumda sanat eserine çevirebilir miyim?
+Wirkt eine „Nicht gefunden“-Seite in meinem Flur wie große Kunst?
+¿Lograré que una «página no encontrada» parezca arte en mi pasillo?
+能让“页面不存在”在我家走廊里像艺术品吗？
+Сможет ли «страница не найдена» стать искусством в моей прихожей?
+
+The One-Word Domain Tour
+De eenwoordsdomeinentour
+Tek Kelimelik Alan Adı Turu
+Die Ein-Wort-Domain-Tour
+Ruta por dominios de una palabra
+单词域名巡游
+Тур по доменам из одного слова
+
+I visited websites named after ordinary objects like spoon and chair.
+Ik bezocht sites die naar gewone dingen heten, zoals lepel en stoel.
+Kaşık ve sandalye gibi sıradan nesne adlı siteleri gezdim.
+Ich besuchte Websites, die nach Alltagsdingen heißen, wie Löffel und Stuhl.
+Visité webs con nombres de cosas corrientes, como cuchara y silla.
+我访问以勺子、椅子这类日常物件命名的网站。
+Я обошёл сайты с названиями простых вещей вроде ложки и стула.
+
+Whatever the strangest site is about sets my outfit and dinner.
+Waar de vreemdste site over gaat, bepaalt mijn outfit en avondeten.
+En tuhaf sitenin konusu kıyafetimi ve akşam yemeğimi belirliyor.
+Das Thema der seltsamsten Seite bestimmt Outfit und Abendessen.
+El tema de la web más rara decide mi ropa y mi cena.
+最古怪网站的主题决定我的穿搭和晚饭。
+Тема самого странного сайта определит мой наряд и ужин.
+
+The Forum That Time Forgot
+Het forum dat de tijd vergat
+Zamanın Unuttuğu Forum
+Das Forum, das die Zeit vergaß
+El foro que el tiempo olvidó
+被时间遗忘的论坛
+Форум, забытый временем
+
+A tiny hobby forum has one person who has posted every week for years.
+Een piepklein hobbyforum heeft iemand die al jaren elke week post.
+Minik bir hobi forumunda yıllardır her hafta yazan biri var.
+In einem winzigen Hobbyforum postet jemand seit Jahren jede Woche.
+En un diminuto foro de aficionados hay alguien que publica cada semana desde hace años.
+一个小众爱好论坛里，有人多年来每周发帖。
+На крошечном форуме кто-то годами пишет каждую неделю.
+
+Would the most loyal poster agree to talk, and what has kept them there?
+Wil de trouwste poster praten, en wat houdt die daar?
+En sadık üye konuşmayı kabul eder mi ve onu orada tutan ne?
+Redet die treueste Person mit mir, und was hält sie dort?
+¿Querrá hablar quien más publica, y qué le ha mantenido allí?
+最忠实的发帖人愿意聊聊吗，是什么让他坚持下来？
+Согласится ли самый верный участник поговорить и что его там держит?
+
+The Potato Battery Alarm Clock
+De aardappelbatterijwekker
+Patates Pilli Çalar Saat
+Der Kartoffelbatterie-Wecker
+El despertador de patata
+土豆电池闹钟
+Будильник на картошке
+
+I tried to run a tiny clock using only vegetables.
+Ik probeerde een klein klokje alleen op groenten te laten lopen.
+Küçük bir saati yalnızca sebzeyle çalıştırmayı denedim.
+Ich versuchte, eine kleine Uhr nur mit Gemüse zu betreiben.
+Intenté que un relojito funcionara solo con verduras.
+我试着只用蔬菜给小时钟供电。
+Я попробовал запитать часики одними овощами.
+
+How many vegetables will it take, and will the clock survive the night?
+Hoeveel groenten zijn er nodig, en overleeft de klok de nacht?
+Kaç sebze gerekecek ve saat geceyi çıkarabilecek mi?
+Wie viel Gemüse braucht es, und übersteht die Uhr die Nacht?
+¿Cuántas verduras harán falta y sobrevivirá el reloj a la noche?
+需要多少颗蔬菜，时钟能撑过一夜吗？
+Сколько нужно овощей и переживут ли часы ночь?
+
+Teaching an Old Phone New Jobs
+Een oude telefoon nieuwe baantjes leren
+Eski Telefona Yeni İşler
+Ein altes Handy lernt neue Jobs
+Un móvil viejo aprende nuevos oficios
+旧手机再就业
+Новые профессии старого телефона
+
+A retired phone from my drawer gets five new careers.
+Een afgedankte telefoon uit mijn la krijgt vijf nieuwe carrières.
+Çekmecemdeki emekli telefon beş yeni kariyer ediniyor.
+Ein ausgemustertes Handy aus der Schublade bekommt fünf neue Karrieren.
+Un móvil jubilado del cajón estrena cinco carreras.
+抽屉里的退役手机获得五份新职业。
+Отставной телефон из ящика получает пять новых карьер.
+
+If it cannot film the outro as its fifth job, the video has no ending.
+Kan hij als vijfde baan het slot niet filmen, dan heeft de video geen einde.
+Beşinci iş olarak kapanışı çekemezse videonun sonu olmayacak.
+Schafft es als fünften Job das Outro nicht, hat das Video kein Ende.
+Si no puede grabar el cierre como quinto trabajo, el vídeo no tiene final.
+要是第五份工作拍不成片尾，视频就没有结局。
+Если пятой работой он не снимет концовку, у ролика не будет финала.
+
+My Plant Sends Texts
+Mijn plant stuurt berichtjes
+Bitkim Mesaj Atıyor
+Meine Pflanze schreibt mir
+Mi planta me escribe
+我的植物会发消息
+Мой цветок пишет мне
+
+I wired a moisture sensor so my houseplant can complain to my phone.
+Ik bouwde een vochtsensor in zodat mijn kamerplant op mijn telefoon kan klagen.
+Saksı bitkim telefonuma dert yanabilsin diye nem sensörü bağladım.
+Ich verkabelte einen Feuchtesensor, damit sich meine Pflanze beim Handy beschweren kann.
+Conecté un sensor de humedad para que mi planta se queje a mi móvil.
+我接了个湿度传感器，让盆栽能向手机抱怨。
+Я подключил датчик влажности, чтобы растение жаловалось мне на телефон.
+
+What if its new personality becomes unbearable and I cannot mute it?
+Wat als haar nieuwe persoonlijkheid onuitstaanbaar wordt en ik haar niet kan dempen?
+Ya yeni kişiliği çekilmez olur ve onu susturamazsam?
+Was, wenn ihre neue Persönlichkeit unerträglich wird und ich sie nicht stummschalten kann?
+¿Y si su nueva personalidad se vuelve insoportable y no puedo silenciarla?
+要是它的新“性格”烦到不行又没法静音呢？
+А вдруг её новый характер станет невыносим, а выключить нельзя?
+
+Photographing With a Shoebox
+Fotograferen met een schoenendoos
+Ayakkabı Kutusuyla Fotoğraf
+Fotografieren mit dem Schuhkarton
+Fotos con una caja de zapatos
+用鞋盒拍照
+Фото обувной коробкой
+
+I turned a shoebox and a tiny hole into a working camera.
+Ik maakte van een schoenendoos en een piepklein gaatje een werkende camera.
+Bir ayakkabı kutusu ve minik bir delikten çalışan bir kamera yaptım.
+Aus Schuhkarton und winzigem Loch baute ich eine funktionierende Kamera.
+Convertí una caja de zapatos y un agujerito en una cámara que funciona.
+我用鞋盒加一个小孔做成能用的相机。
+Из обувной коробки и крошечной дырочки я сделал рабочую камеру.
+
+Can my model hold still long enough to have eyes in the final portrait?
+Kan mijn model lang genoeg stilzitten om ogen te hebben op het eindportret?
+Modelim son portrede gözleri çıkacak kadar kıpırdamadan durabilir mi?
+Hält mein Model lange genug still, um im Porträt Augen zu haben?
+¿Aguantará quien posa lo bastante quieto para tener ojos en el retrato?
+模特能坚持不动到成片里有眼睛吗？
+Выдержит ли модель так долго, чтобы на портрете были глаза?
+
+The World's Laziest Light Switch
+De luiste lichtschakelaar ter wereld
+Dünyanın En Tembel Işık Düğmesi
+Der faulste Lichtschalter der Welt
+El interruptor más vago del mundo
+世界上最懒的电灯开关
+Самый ленивый выключатель в мире
+
+I built a chain reaction to turn off my bedroom light.
+Ik bouwde een kettingreactie om mijn slaapkamerlamp uit te doen.
+Yatak odamın ışığını söndürmek için zincirleme tepkime kurdum.
+Ich baute eine Kettenreaktion, um mein Schlafzimmerlicht auszuschalten.
+Monté una reacción en cadena para apagar la luz del dormitorio.
+我搭了个连锁机关来关卧室灯。
+Я построил цепную реакцию, чтобы выключать свет в спальне.
+
+How many failed runs before getting up would have been quicker?
+Na hoeveel mislukte pogingen was opstaan sneller geweest?
+Kaç başarısız denemeden sonra kalkmak daha hızlı olurdu?
+Ab wie vielen Fehlversuchen wäre Aufstehen schneller gewesen?
+¿Tras cuántos fallos habría sido más rápido levantarse?
+失败多少次之后，还不如自己起身快？
+После скольких неудач быстрее было бы просто встать?
+
+Can a Calculator Play Music?
+Kan een rekenmachine muziek maken?
+Hesap Makinesi Müzik Çalabilir mi?
+Kann ein Taschenrechner Musik machen?
+¿Puede sonar música en una calculadora?
+计算器能奏乐吗？
+Может ли калькулятор играть музыку?
+
+I pressed an old radio against a calculator to hear it thinking.
+Ik hield een oude radio tegen een rekenmachine om die te horen nadenken.
+Hesap makinesinin düşünmesini duymak için ona eski bir radyo dayadım.
+Ich hielt ein altes Radio an einen Taschenrechner, um ihn denken zu hören.
+Pegué una radio vieja a una calculadora para oírla pensar.
+我把旧收音机贴在计算器上，听它“思考”。
+Я прижал старое радио к калькулятору, чтобы услышать, как он думает.
+
+Is there a tune hiding in that noise, or am I hearing what I want to hear?
+Zit er een deuntje in die ruis, of hoor ik wat ik wil horen?
+O gürültüde bir ezgi mi saklı, yoksa duymak istediğimi mi duyuyorum?
+Steckt eine Melodie im Rauschen, oder höre ich nur, was ich hören will?
+¿Hay una melodía escondida en ese ruido, u oigo lo que quiero?
+噪声里藏着曲子，还是我听到了想听的？
+Есть ли в этом шуме мелодия, или я слышу желаемое?
+
+A Week on a 20-Year-Old Laptop
+Een week op een laptop van twintig jaar oud
+20 Yıllık Dizüstüyle Bir Hafta
+Eine Woche am 20 Jahre alten Laptop
+Una semana con un portátil de 20 años
+用 20 年前的笔记本过一周
+Неделя на 20-летнем ноутбуке
+
+I tried to do my normal work on a museum-grade computer.
+Ik probeerde mijn normale werk te doen op een museumstuk van een computer.
+Normal işimi müzelik bir bilgisayarda yapmayı denedim.
+Ich versuchte, meine normale Arbeit auf einem Museumsrechner zu erledigen.
+Intenté hacer mi trabajo normal en un ordenador de museo.
+我试着用博物馆级的电脑干日常工作。
+Я попробовал работать на компьютере музейного возраста.
+
+What breaks first: the laptop, my deadlines or my patience?
+Wat begeeft het eerst: de laptop, mijn deadlines of mijn geduld?
+Önce hangisi tükenir: dizüstü, teslim tarihlerim mi, sabrım mı?
+Was gibt zuerst auf: der Laptop, meine Fristen oder meine Geduld?
+¿Qué fallará antes: el portátil, mis plazos o mi paciencia?
+先崩溃的是电脑、截止日期，还是我的耐心？
+Что сдастся первым: ноутбук, дедлайны или терпение?
+
+The Self-Driving Snack Tray
+Het zelfrijdende snackdienblad
+Kendi Giden Atıştırmalık Tepsisi
+Das selbstfahrende Snacktablett
+La bandeja de picoteo autónoma
+自动驾驶零食托盘
+Самоходный поднос с закусками
+
+A cheap robot car must deliver biscuits across my flat.
+Een goedkoop robotwagentje moet koekjes door mijn flat bezorgen.
+Ucuz bir robot arabanın evimin içinde bisküvi teslim etmesi gerek.
+Ein billiges Roboterauto soll Kekse durch meine Wohnung liefern.
+Un cochecito robot barato debe repartir galletas por mi piso.
+一辆廉价机器小车要在家里运送饼干。
+Дешёвая робомашинка должна развезти печенье по квартире.
+
+The cat has not agreed to this, and the biscuits are unguarded.
+De kat heeft hier niet mee ingestemd, en de koekjes zijn onbewaakt.
+Kedi buna razı olmadı ve bisküviler korumasız.
+Die Katze hat nicht zugestimmt, und die Kekse sind unbewacht.
+El gato no ha dado su permiso y las galletas van sin escolta.
+猫可没同意，饼干还无人看守。
+Кот согласия не давал, а печенье без охраны.
+
+Projector From a Magnifying Glass
+Projector van een vergrootglas
+Büyüteçten Projektör
+Beamer aus der Lupe
+Proyector con una lupa
+放大镜投影仪
+Проектор из лупы
+
+A box, a lens and a phone promise a home cinema.
+Een doos, een lens en een telefoon beloven een thuisbioscoop.
+Bir kutu, bir mercek ve bir telefon ev sineması vaat ediyor.
+Karton, Linse und Handy versprechen ein Heimkino.
+Una caja, una lente y un móvil prometen un cine en casa.
+一个盒子、一片透镜加一部手机，号称能变家庭影院。
+Коробка, линза и телефон обещают домашний кинотеатр.
+
+The picture arrives upside down and guests are already invited: can I fix it in time?
+Het beeld komt ondersteboven aan en de gasten zijn al uitgenodigd: los ik het op tijd op?
+Görüntü baş aşağı geliyor ve misafirler davetli: vaktinde düzeltebilir miyim?
+Das Bild steht kopf, die Gäste sind geladen: Kriege ich das rechtzeitig hin?
+La imagen sale del revés y los invitados ya vienen: ¿lo arreglo a tiempo?
+画面是倒的，客人都请好了：来得及修吗？
+Картинка вверх ногами, а гости приглашены: успею ли исправить?
+
+Morse Code Dinner Order
+Avondeten bestellen in morse
+Mors Alfabesiyle Yemek Siparişi
+Essen bestellen per Morsecode
+Pedir la cena en morse
+用摩尔斯电码点晚餐
+Заказ ужина азбукой Морзе
+
+I ordered dinner from the next room using only a torch.
+Ik bestelde mijn eten vanuit de kamer ernaast met alleen een zaklamp.
+Yemeğimi yan odadan yalnızca bir fenerle sipariş ettim.
+Ich bestellte mein Essen aus dem Nebenzimmer nur mit einer Taschenlampe.
+Pedí la cena desde la habitación de al lado solo con una linterna.
+我在隔壁房间只用手电筒点餐。
+Я заказал ужин из соседней комнаты одним фонариком.
+
+One wrong dot and I may be served a single enormous pea.
+Eén verkeerde punt en ik krijg misschien één enorme doperwt.
+Tek yanlış nokta ve önüme kocaman tek bir bezelye gelebilir.
+Ein falscher Punkt, und ich bekomme womöglich eine einzige Riesenerbse.
+Un punto mal y puede que me sirvan un único guisante gigante.
+错一个点，端上来的可能是一颗巨型豌豆。
+Одна неверная точка — и мне подадут одну огромную горошину.
+
+The Offline Week Server
+De server voor een offline week
+Çevrimdışı Hafta Sunucusu
+Der Server für die Offline-Woche
+El servidor para una semana sin internet
+断网一周服务器
+Сервер на неделю без интернета
+
+I built a tiny home server with the best of the internet for one device.
+Ik bouwde een thuisservertje met het beste van internet voor één apparaat.
+Tek cihaz için internetin en iyilerini barındıran minik bir ev sunucusu kurdum.
+Ich baute einen kleinen Heimserver mit dem Besten des Netzes für ein Gerät.
+Monté un miniservidor casero con lo mejor de internet para un solo aparato.
+我给一台设备搭了个装着互联网精华的小服务器。
+Я собрал домашний мини-сервер с лучшим из интернета для одного устройства.
+
+What will I have forgotten to save when the router goes off?
+Wat ben ik vergeten op te slaan als de router uitgaat?
+Modem kapanınca neyi kaydetmeyi unutmuş olacağım?
+Was habe ich vergessen zu speichern, wenn der Router ausgeht?
+¿Qué habré olvidado guardar cuando apague el router?
+路由器一关，我会发现忘存了什么？
+Что я забуду сохранить, когда роутер погаснет?
+
+Scanning My Room in 3D
+Mijn kamer in 3D scannen
+Odamı 3B Taramak
+Mein Zimmer in 3D scannen
+Escaneando mi habitación en 3D
+把房间扫成 3D
+Сканирую комнату в 3D
+
+I turned my bedroom into a walkable 3D model using a phone.
+Ik maakte met een telefoon van mijn slaapkamer een 3D-model waar je door kunt lopen.
+Telefonla yatak odamı içinde gezilebilen bir 3B modele çevirdim.
+Mit dem Handy machte ich mein Schlafzimmer zu einem begehbaren 3D-Modell.
+Convertí mi dormitorio en un modelo 3D recorrible con el móvil.
+我用手机把卧室做成可漫游的 3D 模型。
+Телефоном я превратил спальню в 3D-модель, по которой можно ходить.
+
+I hide things only in the digital copy: will the scan be good enough to find them?
+Ik verstop dingen alleen in de digitale kopie: is de scan goed genoeg om ze te vinden?
+Yalnızca dijital kopyaya eşya saklıyorum: tarama onları bulmaya yetecek mi?
+Ich verstecke Dinge nur in der digitalen Kopie: Reicht der Scan zum Finden?
+Escondo cosas solo en la copia digital: ¿bastará el escaneo para hallarlas?
+我只在数字副本里藏东西：扫描精度够找到吗？
+Прячу вещи только в цифровой копии: хватит ли качества, чтобы их найти?
+
+Stop-Motion With a Flatbed Scanner
+Stop-motion met een flatbedscanner
+Düz Tarayıcıyla Stop Motion
+Stop-Motion mit dem Flachbettscanner
+Stop motion con un escáner plano
+用平板扫描仪做定格动画
+Покадровая анимация на сканере
+
+I made an animation by scanning tiny scenes one frame at a time.
+Ik maakte een animatie door piepkleine tafereeltjes beeld voor beeld te scannen.
+Minik sahneleri kare kare tarayarak bir animasyon yaptım.
+Ich animierte, indem ich winzige Szenen Bild für Bild einscannte.
+Hice una animación escaneando escenitas fotograma a fotograma.
+我一帧一帧扫描迷你场景做成动画。
+Я сделал мультик, сканируя крошечные сценки кадр за кадром.
+
+Can a pile of crumbs carry a whole story before the scanner drives me mad?
+Kan een hoopje kruimels een heel verhaal dragen voor de scanner me gek maakt?
+Tarayıcı beni delirtmeden bir yığın kırıntı koca bir hikâye taşır mı?
+Trägt ein Krümelhaufen eine ganze Geschichte, ehe mich der Scanner wahnsinnig macht?
+¿Sostendrá un montón de migas toda una historia antes de que el escáner me desquicie?
+在扫描仪把我逼疯前，一堆面包屑撑得起一个故事吗？
+Потянет ли кучка крошек целый сюжет, пока сканер не свёл меня с ума?
+
+The Keyboard Made of Fruit
+Het toetsenbord van fruit
+Meyveden Klavye
+Die Tastatur aus Obst
+El teclado de fruta
+水果键盘
+Клавиатура из фруктов
+
+A touch board turns bananas into keys for a racing game.
+Een touchbordje maakt van bananen toetsen voor een racegame.
+Bir dokunma kartı muzları yarış oyunu tuşlarına çeviriyor.
+Eine Touch-Platine macht Bananen zu Tasten fürs Rennspiel.
+Una placa táctil convierte plátanos en teclas para un juego de carreras.
+触控板把香蕉变成赛车游戏的按键。
+Сенсорная плата делает из бананов клавиши для гонок.
+
+Will my lap times get worse as the controller ripens?
+Worden mijn rondetijden slechter naarmate de controller rijpt?
+Kumanda olgunlaştıkça tur sürelerim kötüleşecek mi?
+Werden meine Rundenzeiten schlechter, während der Controller reift?
+¿Empeorarán mis tiempos según madure el mando?
+手柄越熟，圈速会越慢吗？
+Будут ли круги медленнее по мере созревания контроллера?
+
+Infrared Kitchen
+Infraroodkeuken
+Kızılötesi Mutfak
+Infrarot-Küche
+Cocina en infrarrojos
+红外厨房
+Инфракрасная кухня
+
+I borrowed a thermal camera to watch heat move through my home.
+Ik leende een warmtecamera om warmte door mijn huis te zien bewegen.
+Evimde ısının hareketini görmek için termal kamera ödünç aldım.
+Ich lieh eine Wärmebildkamera, um Wärme durchs Haus wandern zu sehen.
+Pedí prestada una cámara térmica para ver moverse el calor por casa.
+我借了热成像仪，看热量在家里怎么跑。
+Я одолжил тепловизор, чтобы увидеть, как тепло ходит по дому.
+
+Where is the warmest spot I never suspected, and is it costing me money?
+Waar is de warmste plek die ik nooit vermoedde, en kost die me geld?
+Hiç şüphelenmediğim en sıcak nokta neresi ve bana para mı kaybettiriyor?
+Wo ist die wärmste Stelle, die ich nie vermutet hätte, und kostet sie mich Geld?
+¿Dónde está el punto caliente insospechado y me cuesta dinero?
+从没想到的最热点在哪，它在烧我的钱吗？
+Где самое неожиданное тёплое место и не стоит ли оно мне денег?
+
+My Voice Through a String Phone
+Mijn stem door een bekertjestelefoon
+İpli Telefondan Sesim
+Meine Stimme durchs Dosentelefon
+Mi voz por un teléfono de hilo
+土电话传声
+Мой голос по «телефону» из стаканчиков
+
+I tested how far two cups and a string can really carry a secret.
+Ik testte hoe ver twee bekers en een touwtje een geheim echt kunnen dragen.
+İki bardak ve bir ipin bir sırrı ne kadar uzağa taşıdığını denedim.
+Ich testete, wie weit zwei Becher und eine Schnur ein Geheimnis wirklich tragen.
+Probé hasta dónde pueden llevar un secreto dos vasos y un hilo.
+我测试两个纸杯一根线能把秘密传多远。
+Я проверил, как далеко два стакана и нитка донесут секрет.
+
+At what distance does my secret turn into something much stranger?
+Op welke afstand verandert mijn geheim in iets veel vreemders?
+Sırrım hangi mesafede çok daha tuhaf bir şeye dönüşür?
+Ab welcher Entfernung wird aus meinem Geheimnis etwas viel Seltsameres?
+¿A qué distancia mi secreto se convierte en algo mucho más raro?
+距离多远时，秘密会变成离奇得多的版本？
+На каком расстоянии мой секрет превратится в нечто куда страннее?
+
+The Smart Mirror That Insults Gently
+De slimme spiegel die zachtjes beledigt
+Kibarca Laf Sokan Akıllı Ayna
+Der sanft beleidigende Smart Mirror
+El espejo inteligente que insulta con cariño
+温柔损人的智能镜子
+Умное зеркало с мягкими колкостями
+
+A screen behind mirror film now greets me each morning.
+Een scherm achter spiegelfolie begroet me nu elke ochtend.
+Ayna filminin ardındaki ekran artık her sabah beni selamlıyor.
+Ein Bildschirm hinter Spiegelfolie begrüßt mich jetzt jeden Morgen.
+Una pantalla tras una lámina espejo me saluda ahora cada mañana.
+单向膜后的屏幕现在每天早上跟我打招呼。
+Экран за зеркальной плёнкой теперь здоровается со мной по утрам.
+
+My friends write the messages, and I am not allowed to delete them for three days.
+Mijn vrienden schrijven de berichten, en ik mag ze drie dagen lang niet wissen.
+Mesajları arkadaşlarım yazıyor ve üç gün silmem yasak.
+Meine Freunde schreiben die Nachrichten, und drei Tage darf ich nichts löschen.
+Los mensajes los escriben mis amigos y no puedo borrarlos en tres días.
+留言由朋友来写，三天内我不许删。
+Сообщения пишут друзья, и три дня их нельзя удалять.
+
+Solar Oven Pizza
+Pizza uit de zonneoven
+Güneş Fırınında Pizza
+Pizza aus dem Solarofen
+Pizza en horno solar
+太阳能烤披萨
+Пицца из солнечной печи
+
+A pizza box and foil are my entire kitchen for the afternoon.
+Een pizzadoos en folie zijn die middag mijn hele keuken.
+Bir pizza kutusu ve folyo, öğleden sonraki tüm mutfağım.
+Pizzakarton und Folie sind heute Nachmittag meine ganze Küche.
+Una caja de pizza y papel de aluminio son toda mi cocina esta tarde.
+一个披萨盒加锡纸就是我整个下午的厨房。
+Коробка из-под пиццы и фольга — вся моя кухня на вечер.
+
+One passing cloud could leave my guests with warm dough.
+Eén passerende wolk en mijn gasten krijgen warm deeg.
+Geçen tek bir bulut, misafirlerime ılık hamur bırakabilir.
+Eine vorbeiziehende Wolke, und meine Gäste bekommen warmen Teig.
+Una sola nube y mis invitados comerán masa tibia.
+飘过一朵云，客人就只能吃温热的面团。
+Одно облачко — и гостям достанется тёплое тесто.
+
+Extreme Slow Motion of Boring Things
+Extreme slow motion van saaie dingen
+Sıkıcı Şeylerin Aşırı Ağır Çekimi
+Extreme Zeitlupe von langweiligen Dingen
+Cámara superlenta de cosas aburridas
+无聊事物超级慢动作
+Сверхзамедленная съёмка скуки
+
+I filmed the dullest objects at high frame rates.
+Ik filmde de saaiste voorwerpen met hoge beeldsnelheid.
+En sıkıcı nesneleri yüksek kare hızında çektim.
+Ich filmte die ödesten Gegenstände mit hoher Bildrate.
+Grabé los objetos más sosos a muchos fotogramas.
+我用高帧率拍最乏味的东西。
+Я снял самые унылые предметы с высокой частотой кадров.
+
+Can a dripping tap really hold up an epic soundtrack?
+Kan een lekkende kraan echt een epische soundtrack dragen?
+Damlayan bir musluk destansı bir müziği taşıyabilir mi?
+Kann ein tropfender Hahn wirklich einen epischen Soundtrack tragen?
+¿Puede un grifo que gotea estar a la altura de una banda sonora épica?
+一个滴水龙头配得上史诗配乐吗？
+Выдержит ли капающий кран эпический саундтрек?
+
+Reviving a Dead Game Console
+Een dode spelcomputer tot leven wekken
+Ölü Konsolu Diriltmek
+Eine tote Konsole wiederbeleben
+Resucitando una consola muerta
+复活坏掉的游戏机
+Оживляю мёртвую приставку
+
+A broken handheld gets cleaned, opened and repaired with basic tools.
+Een kapotte handheld wordt met simpel gereedschap schoongemaakt, geopend en gerepareerd.
+Bozuk bir el konsolu basit aletlerle temizlenip açılıyor ve onarılıyor.
+Ein defektes Handheld wird mit einfachem Werkzeug gereinigt, geöffnet und repariert.
+Una portátil rota se limpia, se abre y se repara con herramientas básicas.
+用基础工具清洁、拆开并修理一台坏掌机。
+Сломанную портативку чистим, вскрываем и чиним простыми инструментами.
+
+What if it powers on and there is someone else's save file still inside?
+Wat als hij aangaat en er nog iemands savebestand op staat?
+Ya açılır ve içinde hâlâ başkasının kayıt dosyası durursa?
+Was, wenn es angeht und noch der Spielstand von jemandem drin ist?
+¿Y si se enciende y aún guarda la partida de otra persona?
+要是开机后里面还有别人的存档呢？
+А вдруг она включится, а там чьё-то сохранение?
+
+The Typewriter Printer
+De typemachineprinter
+Daktilo Yazıcı
+Der Schreibmaschinen-Drucker
+La máquina de escribir impresora
+打字机打印机
+Пишущая машинка-принтер
+
+I tried to make an old typewriter print my chat messages with a homemade gadget.
+Ik probeerde een oude typemachine met een zelfbouwgadget mijn chatberichten te laten typen.
+Ev yapımı bir düzenekle eski bir daktiloya sohbet mesajlarımı yazdırmayı denedim.
+Mit einem Eigenbau sollte eine alte Schreibmaschine meine Chatnachrichten drucken.
+Intenté que una vieja máquina de escribir imprimiera mis chats con un invento casero.
+我试着用自制装置让老打字机打出聊天消息。
+Я пытался самодельным гаджетом заставить машинку печатать мои сообщения.
+
+If it cannot print one full sentence by midnight, I type every chat message by hand.
+Krijgt ze voor middernacht geen hele zin af, dan typ ik elk chatbericht met de hand.
+Gece yarısına kadar tam bir cümle basamazsa her mesajı elle daktiloya çekeceğim.
+Schafft sie bis Mitternacht keinen Satz, tippe ich jede Nachricht selbst.
+Si no imprime una frase entera antes de medianoche, teclearé cada mensaje a mano.
+午夜前打不出一整句，我就手动打每条消息。
+Не напечатает фразу до полуночи — буду набивать все сообщения вручную.
+
+Can Software Hear My Kettle?
+Kan software mijn waterkoker horen?
+Yazılım Su Isıtıcımı Duyabilir mi?
+Kann Software meinen Wasserkocher hören?
+¿Puede un programa oír mi hervidor?
+软件能听出水开了吗？
+Услышит ли программа мой чайник?
+
+I trained a simple sound detector to know when the water boils.
+Ik trainde een simpele geluidsdetector om te weten wanneer het water kookt.
+Suyun kaynadığını anlasın diye basit bir ses algılayıcı eğittim.
+Ich trainierte einen einfachen Geräuschdetektor darauf, kochendes Wasser zu erkennen.
+Entrené un detector de sonido sencillo para saber cuándo hierve el agua.
+我训练一个简单的声音检测器识别水开。
+Я обучил простой детектор звука понимать, что вода закипела.
+
+What else will it think is boiling water?
+Wat zal hij nog meer voor kokend water houden?
+Başka neleri kaynayan su sanacak?
+Was hält er sonst noch für kochendes Wasser?
+¿Qué más tomará por agua hirviendo?
+它还会把什么当成水开了？
+Что ещё он примет за кипяток?
+
+The Pendulum Painter
+De slingerschilder
+Sarkaç Ressam
+Der Pendelmaler
+El péndulo pintor
+钟摆画家
+Художник-маятник
+
+A swinging cup of paint draws patterns no human hand could.
+Een zwaaiende beker verf tekent patronen die geen mensenhand kan maken.
+Sallanan bir boya kabı hiçbir insan elinin çizemeyeceği desenler çiziyor.
+Ein schwingender Farbbecher zeichnet Muster, die keine Hand schafft.
+Un vaso de pintura oscilante dibuja patrones imposibles para una mano.
+摆动的颜料杯画出人手画不出的图案。
+Качающийся стакан с краской рисует узоры, недоступные руке.
+
+I get one canvas: what if the first push ruins the whole pattern?
+Ik krijg één doek: wat als de eerste duw het hele patroon verpest?
+Tek tuvalim var: ya ilk itiş tüm deseni bozarsa?
+Ich habe eine Leinwand: Was, wenn der erste Stoß das ganze Muster ruiniert?
+Solo tengo un lienzo: ¿y si el primer empujón arruina el dibujo?
+画布只有一张：第一下就推毁了整幅图案怎么办？
+Холст один: а вдруг первый толчок испортит весь узор?
+
+Sending a Message by Sound
+Een bericht versturen met geluid
+Sesle Mesaj Göndermek
+Eine Nachricht per Schall senden
+Enviar un mensaje con sonido
+用声音发信息
+Послание звуком
+
+I turned a photo into audio and played it across the room to another phone.
+Ik zette een foto om in audio en speelde die door de kamer naar een andere telefoon.
+Bir fotoğrafı sese çevirip odanın öbür ucundaki telefona çaldım.
+Ich wandelte ein Foto in Audio um und spielte es quer durchs Zimmer an ein zweites Handy.
+Convertí una foto en audio y la reproduje hacia otro móvil al otro lado.
+我把照片转成声音，隔着房间放给另一部手机。
+Я превратил фото в звук и проиграл его через комнату другому телефону.
+
+How warped will the picture be when it arrives across a noisy room?
+Hoe vervormd komt de foto aan door een rumoerige kamer?
+Gürültülü bir odadan geçen fotoğraf ne kadar bozulmuş gelir?
+Wie verzerrt kommt das Bild durch einen lauten Raum an?
+¿Cuán deformada llegará la foto a través de una sala ruidosa?
+穿过嘈杂房间后，照片会变形成什么样？
+Насколько исказится картинка, пройдя через шумную комнату?
+
+The Automatic Cat Portrait Studio
+De automatische kattenfotostudio
+Otomatik Kedi Portre Stüdyosu
+Das automatische Katzenporträtstudio
+El estudio automático de retratos gatunos
+自动猫咪照相馆
+Автоматическая фотостудия для кота
+
+A motion sensor and a camera let my cat take selfies.
+Met een bewegingssensor en een camera maakt mijn kat selfies.
+Hareket sensörü ve kamerayla kedim özçekim yapıyor.
+Bewegungssensor und Kamera lassen meine Katze Selfies machen.
+Un sensor de movimiento y una cámara dejan que mi gato se haga selfis.
+动作传感器加相机，让我的猫自拍。
+Датчик движения и камера позволяют коту делать селфи.
+
+The cat may refuse to sit for a single photo.
+De kat weigert misschien voor ook maar één foto te gaan zitten.
+Kedi tek bir fotoğraf için bile poz vermeyi reddedebilir.
+Die Katze weigert sich vielleicht, für auch nur ein Foto zu sitzen.
+Puede que el gato se niegue a posar para una sola foto.
+猫可能一张都不肯配合。
+Кот может отказаться позировать даже для одного снимка.
+
+One Button Computer
+Computer met één knop
+Tek Düğmeli Bilgisayar
+Der Ein-Knopf-Computer
+El ordenador de un botón
+单键电脑
+Компьютер с одной кнопкой
+
+I built a gadget with a single button that does exactly one useful thing.
+Ik bouwde een gadget met één knop die precies één nuttig ding doet.
+Tam olarak tek bir yararlı iş yapan tek düğmeli bir alet yaptım.
+Ich baute ein Gerät mit einem Knopf, das genau eine nützliche Sache tut.
+Construí un aparato de un solo botón que hace exactamente una cosa útil.
+我做了个只有一个按钮、只干一件正事的小装置。
+Я собрал гаджет с одной кнопкой, делающий ровно одно полезное дело.
+
+What use will my family invent that I never programmed?
+Welk gebruik verzint mijn familie dat ik nooit programmeerde?
+Ailem hiç programlamadığım hangi kullanımı icat edecek?
+Welchen Zweck erfindet meine Familie, den ich nie programmiert habe?
+¿Qué uso inventará mi familia que yo nunca programé?
+家人会发明出什么我从没编进去的用法？
+Какое применение придумает семья, которого я не программировал?
+
+The Weather Lamp
+De weerlamp
+Hava Durumu Lambası
+Die Wetterlampe
+La lámpara del tiempo
+天气灯
+Погодная лампа
+
+A lamp now changes colour to match tomorrow's forecast.
+Een lamp verandert nu van kleur volgens de verwachting van morgen.
+Bir lamba artık yarının tahminine göre renk değiştiriyor.
+Eine Lampe wechselt jetzt die Farbe nach der Vorhersage für morgen.
+Una lámpara cambia ahora de color según el pronóstico de mañana.
+一盏灯现在按明天的预报变色。
+Лампа теперь меняет цвет по прогнозу на завтра.
+
+I dress only by the lamp, even when the window disagrees.
+Ik kleed me alleen volgens de lamp, ook als het raam het oneens is.
+Pencere aksini söylese de yalnızca lambaya göre giyiniyorum.
+Ich ziehe mich nur nach der Lampe an, selbst wenn das Fenster widerspricht.
+Me visto solo según la lámpara, aunque la ventana diga otra cosa.
+我只看灯穿衣，哪怕窗外明显不是那回事。
+Одеваюсь только по лампе, даже если окно не согласно.
+
+Homemade Hologram Theatre
+Zelfgemaakt hologramtheater
+Ev Yapımı Hologram Tiyatrosu
+Selbstgebautes Hologramm-Theater
+Teatro de hologramas casero
+自制全息小剧场
+Самодельный голографический театр
+
+Four pieces of clear plastic make a phone video float in mid-air.
+Met vier stukjes doorzichtig plastic zweeft een telefoonvideo in de lucht.
+Dört parça şeffaf plastik bir telefon videosunu havada yüzdürüyor.
+Vier Stücke klares Plastik lassen ein Handyvideo schweben.
+Cuatro trozos de plástico transparente hacen flotar un vídeo del móvil.
+四片透明塑料让手机视频悬浮在空中。
+Четыре прозрачные пластинки заставляют видео с телефона парить в воздухе.
+
+Can I time a duet with my own tiny floating self without missing a line?
+Kan ik een duet met mijn eigen zwevende mini-ik timen zonder een regel te missen?
+Havada süzülen minik kendimle hiçbir dizeyi kaçırmadan düet yapabilir miyim?
+Schaffe ich ein Duett mit meinem schwebenden Mini-Ich ohne verpasste Zeile?
+¿Podré cantar a dúo con mi minivoz flotante sin saltarme un verso?
+能和悬浮的迷你自己合唱而一句不漏吗？
+Спою ли дуэт с парящим мини-собой, не пропустив ни строчки?
+
+The Pacifist Speedrun
+De pacifistische speedrun
+Pasifist Speedrun
+Der pazifistische Speedrun
+Speedrun pacifista
+和平主义速通
+Спидран пацифиста
+
+I tried to finish a combat game while harming as little as possible.
+Ik probeerde een vechtgame uit te spelen en zo min mogelijk kwaad te doen.
+Bir dövüş oyununu olabildiğince az zarar vererek bitirmeyi denedim.
+Ich versuchte, ein Kampfspiel mit möglichst wenig Schaden durchzuspielen.
+Intenté terminar un juego de combate haciendo el menor daño posible.
+我试着在尽量不伤害任何人的情况下通关战斗游戏。
+Я пытался пройти боевую игру, причиняя как можно меньше вреда.
+
+What happens at a boss that seems to have no peaceful way past?
+Wat gebeurt er bij een eindbaas waar geen vreedzame weg langs lijkt?
+Barışçıl geçiş yolu yok görünen bir boss'ta ne olur?
+Was passiert bei einem Boss, an dem kein friedlicher Weg vorbeiführt?
+¿Qué pasa ante un jefe que no parece tener salida pacífica?
+遇到似乎没法和平绕过的 Boss 怎么办？
+Что будет у босса, которого вроде бы не обойти миром?
+
+Controls Designed by My Parents
+Besturing ontworpen door mijn ouders
+Tuşları Annemle Babam Ayarladı
+Steuerung, entworfen von meinen Eltern
+Controles diseñados por mis padres
+爸妈设计的按键
+Управление от родителей
+
+My parents remapped every button without knowing what any do.
+Mijn ouders wezen elke knop opnieuw toe zonder te weten wat die doet.
+Annemle babam ne işe yaradığını bilmeden her tuşu yeniden atadı.
+Meine Eltern belegten jede Taste neu, ohne zu wissen, was sie tut.
+Mis padres reasignaron cada botón sin saber qué hace ninguno.
+爸妈在完全不懂的情况下重设了所有按键。
+Родители переназначили все кнопки, не зная, что они делают.
+
+The layout stays until I finish the level, however long that takes.
+De indeling blijft tot ik het level uit heb, hoe lang dat ook duurt.
+Ne kadar sürerse sürsün bölüm bitene kadar düzen kalacak.
+Die Belegung bleibt, bis das Level geschafft ist, egal wie lange es dauert.
+La configuración se queda hasta que acabe el nivel, tarde lo que tarde.
+过关前这套键位不变，不管要多久。
+Раскладка остаётся, пока не пройду уровень, сколько бы это ни заняло.
+
+NPC for a Day
+Een dag NPC
+Bir Günlüğüne NPC
+Einen Tag lang NPC
+NPC por un día
+当一天 NPC
+NPC на один день
+
+I played an online sandbox as a shopkeeper who never leaves the counter.
+Ik speelde een online sandbox als winkelier die nooit achter de toonbank vandaan komt.
+Çevrimiçi bir dünyada tezgâhtan hiç ayrılmayan bir dükkâncı oldum.
+In einer Online-Sandbox spielte ich eine Ladenperson, die nie hinterm Tresen hervorkommt.
+Jugué en un mundo abierto en línea como tendero que nunca sale del mostrador.
+我在网游沙盒里当一个从不离开柜台的店主。
+Я играл в песочнице торговцем, не выходящим из-за прилавка.
+
+Will anyone buy bread from a shopkeeper who refuses to leave the counter?
+Koopt iemand brood van een winkelier die niet achter de toonbank vandaan wil?
+Tezgâhtan çıkmayı reddeden bir dükkâncıdan kimse ekmek alır mı?
+Kauft jemand Brot bei jemandem, der den Tresen nicht verlässt?
+¿Comprará alguien pan a un tendero que no sale del mostrador?
+会有人向不肯出柜台的店主买面包吗？
+Купит ли кто-нибудь хлеб у торговца, не покидающего прилавок?
+
+The Map From Memory Run
+De kaart-uit-het-geheugen-run
+Ezbere Harita Turu
+Der Gedächtniskarten-Run
+La partida del mapa de memoria
+凭记忆画地图
+Карта по памяти
+
+I drew a childhood game's world from memory before replaying it.
+Ik tekende de wereld van een jeugdgame uit mijn hoofd voor ik hem opnieuw speelde.
+Yeniden oynamadan önce çocukluk oyunumun dünyasını ezberden çizdim.
+Ich zeichnete die Welt eines Kindheitsspiels aus dem Kopf, bevor ich es wieder spielte.
+Dibujé de memoria el mundo de un juego de la infancia antes de rejugarlo.
+重玩童年游戏前，我先凭记忆画出它的世界。
+Я по памяти нарисовал мир детской игры, прежде чем переиграть.
+
+What if the place I remember as enormous takes eight seconds to cross?
+Wat als de plek die ik me reusachtig herinner in acht seconden over te steken is?
+Ya devasa hatırladığım yer sekiz saniyede geçiliyorsa?
+Was, wenn der riesig erinnerte Ort in acht Sekunden durchquert ist?
+¿Y si el lugar que recuerdo enorme se cruza en ocho segundos?
+要是记忆中超大的地方八秒就走完了呢？
+А вдруг «огромное» место пересекается за восемь секунд?
+
+One Life, Audience Rules
+Eén leven, regels van het publiek
+Tek Can, Kuralları İzleyiciden
+Ein Leben, Regeln vom Publikum
+Una vida, reglas del público
+一条命，观众定规则
+Одна жизнь, правила от зрителей
+
+Every death lets a friend add a permanent rule.
+Bij elke dood mag een vriend een blijvende regel toevoegen.
+Her ölümde bir arkadaşım kalıcı bir kural ekliyor.
+Bei jedem Tod darf ein Freund eine dauerhafte Regel hinzufügen.
+Cada muerte permite a un amigo añadir una regla permanente.
+每死一次，朋友就能加一条永久规则。
+После каждой смерти друг добавляет постоянное правило.
+
+Can I still win once the list of rules is longer than the boss fight?
+Kan ik nog winnen als de regellijst langer is dan het eindbaasgevecht?
+Kural listesi boss dövüşünden uzun olunca hâlâ kazanabilir miyim?
+Kann ich noch gewinnen, wenn die Regelliste länger als der Bosskampf ist?
+¿Podré ganar cuando la lista de reglas sea más larga que la pelea final?
+当规则比 Boss 战还长时，我还能赢吗？
+Смогу ли победить, когда правил больше, чем самого боя с боссом?
+
+Tourist Mode
+Toeristenmodus
+Turist Modu
+Touristenmodus
+Modo turista
+游客模式
+Режим туриста
+
+I played an action game taking holiday photos and ignoring the mission.
+Ik speelde een actiegame door vakantiefoto's te maken en de missie te negeren.
+Bir aksiyon oyununda görevi yok sayıp tatil fotoğrafı çektim.
+In einem Actionspiel machte ich Urlaubsfotos und ignorierte die Mission.
+Jugué a un juego de acción haciendo fotos de vacaciones e ignorando la misión.
+我在动作游戏里无视任务，专拍旅游照。
+Я играл в боевик, делая отпускные фото и забив на задание.
+
+Can my holiday photos alone convince a friend to try the game?
+Kunnen alleen mijn vakantiefoto's een vriend overhalen het spel te proberen?
+Tatil fotoğraflarım tek başına bir arkadaşımı oyunu denemeye ikna eder mi?
+Überzeugen allein meine Urlaubsfotos jemanden, das Spiel zu probieren?
+¿Bastarán mis fotos para convencer a alguien de probar el juego?
+光靠旅游照能说服朋友试玩吗？
+Убедят ли одни фото друга попробовать игру?
