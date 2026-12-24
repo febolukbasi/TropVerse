@@ -1,0 +1,4550 @@
+# TropGym: exercises and guide
+
+Box squat
+Box squat
+Box squat (kutuya çömelme)
+Box-Kniebeuge
+Sentadilla a cajón
+箱式深蹲
+Приседания на тумбу
+
+Leg press
+Leg press
+Bacak itme (leg press)
+Beinpresse
+Prensa de piernas
+腿举
+Жим ногами
+
+Goblet squat
+Goblet squat
+Goblet squat
+Goblet-Kniebeuge
+Sentadilla goblet
+高脚杯深蹲
+Гоблет-приседания
+
+Hack squat (machine)
+Hack squat (machine)
+Hack squat (makine)
+Hackenschmidt-Kniebeuge
+Sentadilla hack (máquina)
+哈克深蹲（器械）
+Гакк-приседания (тренажёр)
+
+Bodyweight squat (slow)
+Squat met lichaamsgewicht (langzaam)
+Vücut ağırlığıyla squat (yavaş)
+Kniebeuge ohne Gewicht (langsam)
+Sentadilla sin peso (lenta)
+自重深蹲（慢速）
+Приседания без веса (медленно)
+
+Box squat to a chair
+Box squat op een stoel
+Sandalyeye squat
+Kniebeuge auf einen Stuhl
+Sentadilla a una silla
+坐椅深蹲
+Приседания на стул
+
+Romanian deadlift
+Roemeense deadlift
+Romanian deadlift
+Rumänisches Kreuzheben
+Peso muerto rumano
+罗马尼亚硬拉
+Румынская тяга
+
+Hip thrust
+Hip thrust
+Hip thrust (kalça itme)
+Hip Thrust
+Empuje de cadera
+臀推
+Ягодичный мостик со штангой
+
+Back extension (45°)
+Rugextensie (45°)
+Ters mekik (45°)
+Rückenstrecken (45°)
+Extensión lumbar (45°)
+山羊挺身（45°）
+Гиперэкстензия (45°)
+
+Cable pull-through
+Cable pull-through
+Kablo pull-through
+Cable Pull-Through
+Pull-through en polea
+绳索胯下后拉
+Протяжка на блоке
+
+Single-leg Romanian deadlift
+Eénbenige Roemeense deadlift
+Tek bacak Romanian deadlift
+Einbeiniges rumänisches Kreuzheben
+Peso muerto rumano a una pierna
+单腿罗马尼亚硬拉
+Румынская тяга на одной ноге
+
+Glute bridge
+Glute bridge
+Kalça köprüsü
+Glute Bridge
+Puente de glúteos
+臀桥
+Ягодичный мостик
+
+Dumbbell bench press
+Dumbbell bankdrukken
+Dambıl göğüs press
+Kurzhantel-Bankdrücken
+Press de banca con mancuernas
+哑铃卧推
+Жим гантелей лёжа
+
+Machine chest press
+Chest press machine
+Göğüs press makinesi
+Brustpresse (Maschine)
+Press de pecho en máquina
+器械推胸
+Жим от груди в тренажёре
+
+Incline dumbbell press
+Incline dumbbell press
+Eğimli dambıl press
+Schräg-Kurzhanteldrücken
+Press inclinado con mancuernas
+上斜哑铃卧推
+Жим гантелей на наклонной
+
+Incline bench press
+Incline bankdrukken
+Eğimli bench press
+Schrägbankdrücken
+Press de banca inclinado
+上斜杠铃卧推
+Жим штанги на наклонной
+
+Push-up
+Opdrukken
+Şınav
+Liegestütz
+Flexión
+俯卧撑
+Отжимания
+
+Push-up on handles or fists
+Opdrukken op grepen of vuisten
+Tutamaçta veya yumrukta şınav
+Liegestütz auf Griffen oder Fäusten
+Flexión sobre agarres o puños
+俯卧撑架或拳头俯卧撑
+Отжимания на упорах или кулаках
+
+Incline push-up on fists (hands on a table)
+Schuin opdrukken op vuisten (handen op tafel)
+Eğimli yumruk şınavı (eller masada)
+Schräger Liegestütz auf Fäusten (Hände am Tisch)
+Flexión inclinada sobre puños (manos en la mesa)
+上斜拳头俯卧撑（手撑桌子）
+Отжимания от стола на кулаках
+
+Floor press with backpack
+Floor press met rugzak
+Sırt çantasıyla yerde press
+Bodendrücken mit Rucksack
+Press en el suelo con mochila
+背包地板卧推
+Жим рюкзака лёжа на полу
+
+Decline push-up (feet up)
+Decline opdrukken (voeten hoog)
+Ters eğimli şınav (ayaklar yukarıda)
+Negativ-Liegestütz (Füße hoch)
+Flexión declinada (pies arriba)
+下斜俯卧撑（脚垫高）
+Отжимания с ногами на возвышении
+
+Seated dumbbell shoulder press
+Zittende dumbbell shoulder press
+Oturarak dambıl omuz press
+Sitzendes Kurzhantel-Schulterdrücken
+Press de hombro sentado con mancuernas
+坐姿哑铃肩推
+Жим гантелей сидя
+
+Machine shoulder press
+Shoulder press machine
+Omuz press makinesi
+Schulterpresse (Maschine)
+Press de hombro en máquina
+器械肩推
+Жим плечами в тренажёре
+
+Landmine press
+Landmine press
+Landmine press
+Landmine-Press
+Press landmine
+地雷管推举
+Жим «лэндмайн»
+
+Pike push-up
+Pike push-up
+Pike şınavı
+Pike-Liegestütz
+Flexión en pica
+派克俯卧撑
+Отжимания «уголком»
+
+Half-kneeling dumbbell press
+Half-knielende dumbbell press
+Yarım diz çökerek dambıl press
+Halbkniendes Kurzhanteldrücken
+Press en media rodilla con mancuerna
+半跪姿哑铃推举
+Жим гантели с колена
+
+Barbell row
+Barbell row
+Halterle row
+Langhantelrudern
+Remo con barra
+杠铃划船
+Тяга штанги в наклоне
+
+One-arm dumbbell row
+Eenarmige dumbbell row
+Tek kol dambıl row
+Einarmiges Kurzhantelrudern
+Remo a una mano con mancuerna
+单臂哑铃划船
+Тяга гантели одной рукой
+
+Seated cable row
+Zittende cable row
+Oturarak kablo row
+Kabelrudern sitzend
+Remo sentado en polea
+坐姿绳索划船
+Горизонтальная тяга блока
+
+Chest-supported row
+Row met borststeun
+Göğüs destekli row
+Rudern mit Brustauflage
+Remo con apoyo en el pecho
+胸部支撑划船
+Тяга с упором грудью
+
+Inverted row (under a table or bar)
+Omgekeerde row (onder tafel of stang)
+Ters row (masa veya bar altında)
+Umgekehrtes Rudern (Tisch oder Stange)
+Remo invertido (bajo mesa o barra)
+反向划船（桌下或杠下）
+Австралийские подтягивания (под столом или перекладиной)
+
+Band row
+Row met weerstandsband
+Lastikle row
+Rudern mit Band
+Remo con banda
+弹力带划船
+Тяга резинки
+
+Pull-up
+Pull-up
+Barfiks
+Klimmzug
+Dominada
+引体向上
+Подтягивания
+
+Lat pulldown
+Lat pulldown
+Lat pulldown
+Latzug
+Jalón al pecho
+高位下拉
+Тяга верхнего блока
+
+Assisted pull-up
+Ondersteunde pull-up
+Destekli barfiks
+Unterstützter Klimmzug
+Dominada asistida
+辅助引体向上
+Подтягивания с поддержкой
+
+Chin-up
+Chin-up
+Chin-up (ters barfiks)
+Klimmzug im Untergriff
+Dominada supina
+反握引体向上
+Подтягивания обратным хватом
+
+Band pulldown
+Pulldown met band
+Lastikle pulldown
+Latzug mit Band
+Jalón con banda
+弹力带下拉
+Тяга резинки сверху
+
+Prone W-raise (floor pulldown)
+Buiklig W-raise (pulldown op de vloer)
+Yüzüstü W kaldırışı (yerde pulldown)
+W-Heben in Bauchlage
+Elevación en W boca abajo
+俯卧 W 上举（地面下拉）
+W-подъёмы лёжа на животе
+
+Dumbbell pullover
+Dumbbell pullover
+Dambıl pullover
+Kurzhantel-Überzug
+Pullover con mancuerna
+哑铃仰卧上拉
+Пуловер с гантелью
+
+Bulgarian split squat
+Bulgaarse split squat
+Bulgar split squat
+Bulgarische Split-Kniebeuge
+Sentadilla búlgara
+保加利亚分腿蹲
+Болгарские выпады
+
+Reverse lunge
+Achterwaartse uitvalspas
+Geriye lunge
+Ausfallschritt rückwärts
+Zancada atrás
+后撤弓步
+Обратные выпады
+
+Walking lunge
+Lopende uitvalspas
+Yürüyerek lunge
+Ausfallschritte im Gehen
+Zancada caminando
+行走弓步
+Выпады в ходьбе
+
+Step-up (low box)
+Step-up (lage kist)
+Step-up (alçak kutu)
+Step-up (niedrige Box)
+Subida al cajón bajo
+踏台阶（矮箱）
+Зашагивания на низкую тумбу
+
+Leg extension
+Leg extension
+Leg extension
+Beinstrecker
+Extensión de cuádriceps
+腿屈伸
+Разгибание ног
+
+Spanish squat (band)
+Spaanse squat (band)
+İspanyol squat (lastik)
+Spanische Kniebeuge (Band)
+Sentadilla española (banda)
+西班牙深蹲（弹力带）
+Испанские приседания (с резинкой)
+
+Wall sit
+Muurzit
+Duvar oturuşu
+Wandsitzen
+Sentadilla en pared
+靠墙静蹲
+«Стульчик» у стены
+
+Leg curl
+Leg curl
+Leg curl
+Beinbeuger
+Curl femoral
+腿弯举
+Сгибание ног
+
+Towel / slider leg curl
+Leg curl met handdoek / slider
+Havlu / slider ile leg curl
+Beinbeugen mit Handtuch / Slider
+Curl femoral con toalla / deslizador
+毛巾/滑盘腿弯举
+Сгибание ног с полотенцем
+
+Nordic curl (assisted)
+Nordic curl (ondersteund)
+Nordic curl (destekli)
+Nordic Curl (unterstützt)
+Curl nórdico (asistido)
+北欧腿弯举（辅助）
+Скандинавские сгибания (с помощью)
+
+Cable kickback
+Cable kickback
+Kablo kickback
+Kickback am Kabel
+Patada de glúteo en polea
+绳索后踢腿
+Отведение ноги назад на блоке
+
+Hip abduction machine
+Heupabductiemachine
+Kalça dışa açma makinesi
+Abduktorenmaschine
+Máquina de abductores
+髋外展器械
+Разведение ног в тренажёре
+
+Frog pump
+Frog pump
+Kurbağa köprüsü
+Frog Pump
+Puente de rana
+青蛙臀桥
+«Лягушка» (ягодичный мостик)
+
+Standing calf raise
+Staande calf raise
+Ayakta baldır kaldırma
+Wadenheben stehend
+Elevación de talones de pie
+站姿提踵
+Подъём на носки стоя
+
+Seated calf raise
+Zittende calf raise
+Oturarak baldır kaldırma
+Wadenheben sitzend
+Elevación de talones sentado
+坐姿提踵
+Подъём на носки сидя
+
+Cable fly
+Cable fly
+Kablo fly
+Fliegende am Kabel
+Aperturas en polea
+绳索夹胸
+Сведения на блоках
+
+Pec deck
+Pec deck
+Pec deck
+Butterfly-Maschine
+Contractora (pec deck)
+蝴蝶机夹胸
+«Бабочка» в тренажёре
+
+Dumbbell fly
+Dumbbell fly
+Dambıl fly
+Kurzhantel-Fliegende
+Aperturas con mancuernas
+哑铃飞鸟
+Разведения гантелей лёжа
+
+Lateral raise
+Zijwaarts heffen
+Yana açış
+Seitheben
+Elevación lateral
+侧平举
+Махи в стороны
+
+Cable lateral raise
+Zijwaarts heffen aan de kabel
+Kabloda yana açış
+Seitheben am Kabel
+Elevación lateral en polea
+绳索侧平举
+Махи в стороны на блоке
+
+Band lateral raise
+Zijwaarts heffen met band
+Lastikle yana açış
+Seitheben mit Band
+Elevación lateral con banda
+弹力带侧平举
+Махи в стороны с резинкой
+
+Lateral raise with water bottles
+Zijwaarts heffen met waterflessen
+Su şişeleriyle yana açış
+Seitheben mit Wasserflaschen
+Elevación lateral con botellas
+水瓶侧平举
+Махи в стороны с бутылками
+
+Face pull
+Face pull
+Face pull
+Face Pull
+Face pull
+面拉
+Тяга к лицу
+
+Reverse pec deck
+Omgekeerde pec deck
+Ters pec deck
+Reverse Butterfly
+Pec deck inverso
+反向蝴蝶机
+Обратная «бабочка»
+
+Reverse dumbbell fly
+Omgekeerde dumbbell fly
+Ters dambıl fly
+Vorgebeugte Fliegende
+Aperturas inversas con mancuernas
+俯身哑铃飞鸟
+Разведения гантелей в наклоне
+
+Band pull-apart
+Band pull-apart
+Lastik açma
+Band Pull-Apart
+Separaciones con banda
+弹力带拉开
+Растягивание резинки перед собой
+
+Prone Y-raise
+Buiklig Y-raise
+Yüzüstü Y kaldırışı
+Y-Heben in Bauchlage
+Elevación en Y boca abajo
+俯卧 Y 上举
+Y-подъёмы лёжа
+
+Dumbbell curl
+Dumbbell curl
+Dambıl curl
+Kurzhantel-Curl
+Curl con mancuernas
+哑铃弯举
+Сгибания с гантелями
+
+Hammer curl
+Hammer curl
+Çekiç curl
+Hammer-Curl
+Curl martillo
+锤式弯举
+«Молотки»
+
+Incline dumbbell curl
+Incline dumbbell curl
+Eğimli dambıl curl
+Schrägbank-Curl
+Curl inclinado con mancuernas
+上斜哑铃弯举
+Сгибания на наклонной скамье
+
+Cable curl
+Cable curl
+Kablo curl
+Curl am Kabel
+Curl en polea
+绳索弯举
+Сгибания на блоке
+
+Preacher curl
+Preacher curl
+Scott curl
+Scott-Curl
+Curl predicador
+牧师凳弯举
+Сгибания на скамье Скотта
+
+Barbell curl
+Barbell curl
+Halter curl
+Langhantel-Curl
+Curl con barra
+杠铃弯举
+Сгибания со штангой
+
+Band curl
+Curl met band
+Lastikle curl
+Band-Curl
+Curl con banda
+弹力带弯举
+Сгибания с резинкой
+
+Backpack curl
+Curl met rugzak
+Sırt çantasıyla curl
+Rucksack-Curl
+Curl con mochila
+背包弯举
+Сгибания с рюкзаком
+
+Chin-up (slow lowering)
+Chin-up (langzaam zakken)
+Chin-up (yavaş iniş)
+Klimmzug im Untergriff (langsam ablassen)
+Dominada supina (bajada lenta)
+反握引体（慢放）
+Подтягивания обратным хватом (медленно вниз)
+
+Triceps pushdown
+Triceps pushdown
+Triceps pushdown
+Trizepsdrücken am Kabel
+Extensión de tríceps en polea
+绳索下压
+Разгибания на блоке
+
+Overhead cable extension
+Overhead kabelextensie
+Baş üstü kablo ekstansiyon
+Überkopf-Strecken am Kabel
+Extensión sobre la cabeza en polea
+绳索过头臂屈伸
+Разгибания из-за головы на блоке
+
+Overhead dumbbell extension
+Overhead dumbbell extensie
+Baş üstü dambıl ekstansiyon
+Überkopf-Trizepsstrecken
+Extensión sobre la cabeza con mancuerna
+哑铃过头臂屈伸
+Разгибания с гантелью из-за головы
+
+Skull crusher
+Skull crusher
+Skull crusher
+Stirndrücken
+Press francés
+仰卧臂屈伸
+Французский жим
+
+Dip
+Dip
+Dips
+Dips
+Fondos
+双杠臂屈伸
+Отжимания на брусьях
+
+Close-grip push-up
+Smal opdrukken
+Dar şınav
+Enger Liegestütz
+Flexión cerrada
+窄距俯卧撑
+Узкие отжимания
+
+Bench dip
+Bankdip
+Bank dips
+Bank-Dips
+Fondos en banco
+凳上臂屈伸
+Отжимания от скамьи
+
+Band pushdown
+Pushdown met band
+Lastikle pushdown
+Band-Pushdown
+Extensión de tríceps con banda
+弹力带下压
+Разгибания с резинкой
+
+Triceps kickback with a bottle
+Triceps kickback met fles
+Şişeyle triceps kickback
+Trizeps-Kickback mit Flasche
+Patada de tríceps con botella
+水瓶臂后伸
+Разгибания назад с бутылкой
+
+Plank
+Plank
+Plank
+Unterarmstütz
+Plancha
+平板支撑
+Планка
+
+Dead bug
+Dead bug
+Ölü böcek
+Dead Bug
+Bicho muerto
+死虫式
+«Мёртвый жук»
+
+Hanging knee raise
+Hangende knieheffing
+Asılarak diz çekme
+Hängendes Knieheben
+Elevación de rodillas colgado
+悬垂提膝
+Подъём коленей в висе
+
+Cable crunch
+Cable crunch
+Kablo mekik
+Kabel-Crunch
+Encogimiento en polea
+绳索卷腹
+Скручивания на блоке
+
+Ab wheel rollout
+Ab wheel rollout
+Karın tekerleği
+Bauchroller
+Rueda abdominal
+健腹轮
+Ролик для пресса
+
+Pallof press
+Pallof press
+Pallof press
+Pallof-Press
+Press Pallof
+帕洛夫推举
+Жим Паллофа
+
+Side plank
+Zijplank
+Yan plank
+Seitstütz
+Plancha lateral
+侧平板支撑
+Боковая планка
+
+Cable woodchopper
+Cable woodchopper
+Kablo oduncu hareketi
+Holzhacker am Kabel
+Leñador en polea
+绳索伐木
+«Дровосек» на блоке
+
+Suitcase carry
+Koffer dragen
+Valiz taşıma
+Koffertragen
+Paseo del maletín
+单侧负重行走
+Переноска «чемодан»
+
+Bicycle crunch
+Fietscrunch
+Bisiklet mekiği
+Fahrrad-Crunch
+Abdominal bicicleta
+单车卷腹
+Скручивания «велосипед»
+
+Hanging oblique knee raise
+Hangende schuine knieheffing
+Asılarak yana diz çekme
+Schräges hängendes Knieheben
+Elevación oblicua de rodillas colgado
+悬垂侧提膝
+Боковые подъёмы коленей в висе
+
+Bar on upper back, sit down between your heels, knees follow your toes.
+Stang op de bovenrug, zak tussen je hielen, knieën volgen je tenen.
+Bar üst sırtta, topukların arasına otur, dizler ayak uçlarını izlesin.
+Stange auf dem oberen Rücken, zwischen die Fersen setzen, Knie folgen den Zehen.
+Barra en la parte alta de la espalda, baja entre los talones, rodillas siguiendo los pies.
+杠放上背，在两脚跟之间下蹲，膝盖顺着脚尖方向。
+Штанга на верху спины, садитесь между пяток, колени идут по носкам.
+
+Squat to a box at a depth that feels good, sit down softly and stand up.
+Squat naar een kist op een prettige diepte, ga zacht zitten en sta op.
+Rahat bir derinlikte kutuya çömel, yumuşakça otur ve kalk.
+Auf eine Box in angenehmer Tiefe beugen, sanft setzen und aufstehen.
+Baja hasta un cajón a una altura cómoda, siéntate suave y levántate.
+蹲到高度舒适的箱子上，轻轻坐下再站起。
+Приседайте на тумбу на комфортную глубину, мягко сядьте и встаньте.
+
+Feet shoulder-width, lower until your knees are near 90°, don't lock out hard.
+Voeten op schouderbreedte, zak tot je knieën bijna 90° zijn, niet hard strekken.
+Ayaklar omuz genişliğinde, dizler 90°'ye yaklaşana dek in, sertçe kilitleme.
+Füße schulterbreit, bis etwa 90° Kniewinkel senken, nicht hart durchstrecken.
+Pies al ancho de hombros, baja hasta casi 90°, sin bloquear con fuerza.
+双脚与肩同宽，下放至膝盖接近 90°，顶端不要猛锁膝。
+Ноги на ширине плеч, опускайте до угла около 90°, не выпрямляйте резко.
+
+Hold one dumbbell at your chest, elbows inside your knees.
+Houd één dumbbell tegen je borst, ellebogen binnen je knieën.
+Bir dambılı göğsünde tut, dirsekler dizlerin içinde.
+Eine Kurzhantel an der Brust, Ellbogen innerhalb der Knie.
+Una mancuerna al pecho, codos por dentro de las rodillas.
+胸前抱一只哑铃，手肘在膝盖内侧。
+Держите гантель у груди, локти внутри коленей.
+
+Feet a bit forward on the platform, control the way down.
+Voeten iets naar voren op het platform, beheerst zakken.
+Ayaklar platformda biraz önde, inişi kontrol et.
+Füße etwas vorn auf der Plattform, kontrolliert absenken.
+Pies algo adelantados en la plataforma, controla la bajada.
+脚在踏板上稍靠前，下放要控制。
+Стопы чуть впереди на платформе, опускайтесь подконтрольно.
+
+3 seconds down, 1 second pause, stand up. Add a backpack for weight.
+3 seconden omlaag, 1 seconde pauze, opstaan. Doe een rugzak om voor gewicht.
+3 saniyede in, 1 saniye bekle, kalk. Ağırlık için sırt çantası tak.
+3 Sekunden runter, 1 Sekunde Pause, aufstehen. Rucksack für Zusatzgewicht.
+3 segundos para bajar, 1 de pausa y sube. Añade una mochila como peso.
+3 秒下蹲，停 1 秒，站起。可背背包加重。
+3 секунды вниз, пауза 1 секунда, вставайте. Для веса наденьте рюкзак.
+
+Sit back to a chair, touch lightly, stand up without rocking.
+Ga naar achter richting stoel, raak licht aan, sta op zonder te wiegen.
+Sandalyeye doğru geriye otur, hafifçe değ, sallanmadan kalk.
+Nach hinten zum Stuhl setzen, leicht berühren, ohne Schwung aufstehen.
+Siéntate hacia la silla, toca suave y levántate sin balancearte.
+向后坐向椅子，轻触即起，不要前后摇晃。
+Садитесь назад к стулу, слегка коснитесь и вставайте без раскачки.
+
+Bar over mid-foot, flat back, push the floor away.
+Stang boven het midden van je voet, rechte rug, duw de vloer weg.
+Bar ayağın ortasının üstünde, sırt düz, yeri it.
+Stange über der Fußmitte, gerader Rücken, drück den Boden weg.
+Barra sobre el medio del pie, espalda recta, empuja el suelo.
+杠在脚掌中部上方，背部挺直，蹬地起身。
+Гриф над серединой стопы, спина прямая, отталкивайте пол.
+
+Soft knees, push your hips back until you feel your hamstrings, flat back.
+Knieën licht gebogen, heupen naar achter tot je je hamstrings voelt, rechte rug.
+Dizler hafif kırık, arka bacağı hissedene dek kalçayı geri it, sırt düz.
+Knie weich, Hüfte nach hinten bis du die Beinbeuger spürst, Rücken gerade.
+Rodillas suaves, lleva la cadera atrás hasta sentir los isquios, espalda recta.
+膝微屈，臀部后移直到腘绳肌有牵拉感，背部挺直。
+Колени мягкие, отводите таз назад до натяжения задней поверхности бедра, спина прямая.
+
+Upper back on a bench, drive your hips up, squeeze your glutes at the top.
+Bovenrug op een bank, heupen omhoog, knijp bovenin je billen samen.
+Üst sırt sehpada, kalçayı yukarı it, tepede sık.
+Oberer Rücken auf der Bank, Hüfte hochdrücken, oben den Po anspannen.
+Parte alta de la espalda en un banco, sube la cadera y aprieta los glúteos arriba.
+上背靠凳，向上顶髋，顶端夹紧臀部。
+Верх спины на скамье, поднимайте таз, вверху сжимайте ягодицы.
+
+Round slightly over the pad, come up with your glutes, don't over-arch.
+Rol licht over het kussen, kom omhoog met je billen, niet overstrekken.
+Pedin üzerinde hafif yuvarlan, kalçayla kalk, aşırı kavis yapma.
+Leicht über das Polster runden, mit dem Po hochkommen, nicht überstrecken.
+Redondea un poco sobre el apoyo, sube con los glúteos, sin arquear de más.
+在靠垫上略弯腰，用臀发力起身，不要过度后仰。
+Слегка округлитесь над валиком, поднимайтесь ягодицами, не переразгибайтесь.
+
+Face away from a low cable, hinge back, then drive your hips forward.
+Rug naar een lage kabel, buig vanuit de heup en duw je heupen naar voren.
+Alçak kabloya sırtını dön, kalçadan geri kır, sonra kalçayı öne it.
+Mit dem Rücken zum tiefen Kabel, Hüfte zurück, dann nach vorn drücken.
+De espaldas a una polea baja, lleva la cadera atrás y luego empújala adelante.
+背对低位绳索，先屈髋后坐，再向前顶髋。
+Спиной к нижнему блоку, отведите таз назад, затем толкните вперёд.
+
+Hinge on one leg, hips square, reach a dumbbell to a low point.
+Scharnier op één been, heupen recht, breng een dumbbell laag.
+Tek bacakta kalçadan eğil, kalça düz, dambılı aşağı uzat.
+Auf einem Bein abkippen, Hüfte gerade, Hantel tief führen.
+Bisagra sobre una pierna, cadera nivelada, lleva la mancuerna abajo.
+单腿屈髋，髋部摆正，哑铃下放到低处。
+Наклон на одной ноге, таз ровно, тянитесь гантелью вниз.
+
+Lie on your back, feet flat, push your hips up and hold 1 second.
+Op je rug, voeten plat, duw je heupen omhoog en houd 1 seconde vast.
+Sırtüstü yat, ayaklar yerde, kalçayı kaldır, 1 saniye tut.
+Rückenlage, Füße flach, Hüfte hoch und 1 Sekunde halten.
+Boca arriba, pies planos, sube la cadera y aguanta 1 segundo.
+仰卧，双脚踩实，向上顶髋停 1 秒。
+Лёжа на спине, стопы на полу, поднимите таз и задержитесь на 1 секунду.
+
+Shoulder blades pulled back, bar to your lower chest, feet planted.
+Schouderbladen naar achter, stang naar de onderborst, voeten stevig.
+Kürek kemikleri geride, bar alt göğse, ayaklar sabit.
+Schulterblätter zurück, Stange zur unteren Brust, Füße fest.
+Escápulas atrás, barra al pecho bajo, pies firmes.
+肩胛后收，杠落下胸，双脚踩稳。
+Лопатки сведены, гриф к низу груди, стопы упёрты.
+
+Neutral grip (palms facing) is kinder on the shoulders.
+Neutrale greep (palmen naar elkaar) is vriendelijker voor de schouders.
+Nötr tutuş (avuçlar birbirine) omuzlara daha naziktir.
+Neutraler Griff (Handflächen zueinander) schont die Schultern.
+El agarre neutro (palmas enfrentadas) cuida más los hombros.
+对握（掌心相对）对肩膀更友好。
+Нейтральный хват (ладони друг к другу) щадит плечи.
+
+Handles at mid-chest height, push without shrugging.
+Grepen op halve borsthoogte, duwen zonder de schouders op te trekken.
+Tutamaçlar göğüs ortasında, omuz silkmeden it.
+Griffe auf Brustmitte, ohne Schulterzucken drücken.
+Agarres a media altura del pecho, empuja sin encoger hombros.
+手柄在胸中部高度，推时不耸肩。
+Рукоятки на уровне середины груди, жмите, не поднимая плечи.
+
+Bench at 30°, lower to your upper chest.
+Bank op 30°, laat zakken tot de bovenborst.
+Sehpa 30°, üst göğse indir.
+Bank auf 30°, zur oberen Brust absenken.
+Banco a 30°, baja al pecho superior.
+凳 30°，下放至上胸。
+Скамья 30°, опускайте к верху груди.
+
+Bench at 30°, bar to your upper chest.
+Bank op 30°, stang naar de bovenborst.
+Sehpa 30°, bar üst göğse.
+Bank auf 30°, Stange zur oberen Brust.
+Banco a 30°, barra al pecho superior.
+凳 30°，杠落上胸。
+Скамья 30°, гриф к верху груди.
+
+Body in a straight line. Too hard? Hands on a table. Too easy? Feet on a chair.
+Lichaam in een rechte lijn. Te zwaar? Handen op een tafel. Te makkelijk? Voeten op een stoel.
+Vücut düz bir çizgide. Zor mu? Eller masada. Kolay mı? Ayaklar sandalyede.
+Körper in gerader Linie. Zu schwer? Hände auf den Tisch. Zu leicht? Füße auf den Stuhl.
+Cuerpo en línea recta. ¿Muy duro? Manos en una mesa. ¿Muy fácil? Pies en una silla.
+身体成一条直线。太难？手撑桌子。太容易？脚放椅子上。
+Тело прямой линией. Тяжело? Руки на стол. Легко? Ноги на стул.
+
+Same as a push-up but with straight wrists.
+Zoals een opdruk, maar met rechte polsen.
+Şınav gibi ama bilekler düz.
+Wie ein Liegestütz, aber mit geraden Handgelenken.
+Como una flexión pero con las muñecas rectas.
+同俯卧撑，但手腕保持伸直。
+Как отжимания, но с прямыми запястьями.
+
+Easier angle, straight wrists; lower your chest to the table edge.
+Makkelijkere hoek, rechte polsen; borst naar de tafelrand.
+Daha kolay açı, bilekler düz; göğsü masa kenarına indir.
+Leichterer Winkel, gerade Handgelenke; Brust zur Tischkante.
+Ángulo más fácil, muñecas rectas; baja el pecho al borde de la mesa.
+角度更轻松，手腕伸直；胸口降到桌沿。
+Угол легче, запястья прямые; опускайте грудь к краю стола.
+
+Lie on your back holding a loaded backpack, press up; elbows stop on the floor, easy on shoulders.
+Op je rug met een volle rugzak, duw omhoog; ellebogen stoppen op de vloer, goed voor de schouders.
+Sırtüstü dolu çantayla yukarı it; dirsekler yerde durur, omuzlara kolay.
+Rückenlage mit vollem Rucksack, hochdrücken; Ellbogen stoppen am Boden, schulterschonend.
+Boca arriba con una mochila cargada, empuja; los codos paran en el suelo, suave para los hombros.
+仰卧持装满的背包上推；手肘触地即止，肩膀压力小。
+Лёжа на спине, жмите нагруженный рюкзак; локти упираются в пол, плечам легко.
+
+Feet on a chair, hits the upper chest.
+Voeten op een stoel, raakt de bovenborst.
+Ayaklar sandalyede, üst göğsü çalıştırır.
+Füße auf dem Stuhl, trifft die obere Brust.
+Pies en una silla, trabaja el pecho superior.
+脚放椅子上，练上胸。
+Ноги на стуле, нагружает верх груди.
+
+Squeeze glutes, press the bar up and slightly back over your head.
+Billen aanspannen, stang omhoog en iets naar achter boven je hoofd.
+Kalçayı sık, barı yukarı ve hafif başının gerisine it.
+Po anspannen, Stange hoch und leicht nach hinten über den Kopf.
+Aprieta glúteos, sube la barra y un poco atrás sobre la cabeza.
+夹紧臀部，杠向上并略向后推过头顶。
+Сожмите ягодицы, жмите гриф вверх и чуть назад за голову.
+
+Back on the bench, press up without banging the dumbbells.
+Rug tegen de bank, omhoog zonder de dumbbells te laten botsen.
+Sırt sehpada, dambılları çarpıştırmadan it.
+Rücken an der Lehne, drücken ohne die Hanteln zu stoßen.
+Espalda en el banco, sube sin chocar las mancuernas.
+背靠凳，上推时哑铃不要相撞。
+Спина на скамье, жмите, не стуча гантелями.
+
+Handles at shoulder height, press up without arching your back.
+Grepen op schouderhoogte, duwen zonder holle rug.
+Tutamaçlar omuz hizasında, beli kavislendirmeden it.
+Griffe auf Schulterhöhe, ohne Hohlkreuz drücken.
+Agarres a la altura de los hombros, sin arquear la espalda.
+手柄与肩同高，推时不塌腰。
+Рукоятки на уровне плеч, жмите без прогиба в спине.
+
+Press the end of a bar up and forward; very shoulder-friendly.
+Duw het uiteinde van een stang schuin omhoog; zeer schoudervriendelijk.
+Barın ucunu yukarı ve öne it; omuz dostu.
+Das Stangenende nach oben vorn drücken; sehr schulterfreundlich.
+Empuja el extremo de una barra arriba y adelante; muy amable con los hombros.
+将杠的一端向前上方推起；对肩膀很友好。
+Жмите конец грифа вверх и вперёд; очень щадит плечи.
+
+Hips high, lower your head between your hands.
+Heupen hoog, hoofd zakt tussen je handen.
+Kalça yukarıda, başı ellerin arasına indir.
+Hüfte hoch, Kopf zwischen die Hände senken.
+Cadera alta, baja la cabeza entre las manos.
+臀部抬高，头下降到两手之间。
+Таз высоко, опускайте голову между ладоней.
+
+One knee down, press one dumbbell up at a slight angle.
+Eén knie op de grond, duw één dumbbell schuin omhoog.
+Bir diz yerde, tek dambılı hafif açıyla it.
+Ein Knie am Boden, eine Hantel leicht schräg drücken.
+Una rodilla abajo, empuja una mancuerna con ligero ángulo.
+单膝跪地，单只哑铃略带角度上推。
+Одно колено на полу, жмите гантель под небольшим углом.
+
+Hinge forward, pull the bar to your belly, no swinging.
+Buig voorover, trek de stang naar je buik, niet zwaaien.
+Öne eğil, barı karnına çek, sallanma.
+Vorbeugen, Stange zum Bauch ziehen, ohne Schwung.
+Inclínate, tira de la barra al abdomen, sin balanceo.
+屈髋俯身，把杠拉向腹部，不借力摆动。
+Наклонитесь, тяните гриф к животу без раскачки.
+
+Hand and knee on a bench, pull the dumbbell to your hip.
+Hand en knie op een bank, trek de dumbbell naar je heup.
+Bir el ve diz sehpada, dambılı kalçaya çek.
+Hand und Knie auf der Bank, Hantel zur Hüfte ziehen.
+Mano y rodilla en un banco, lleva la mancuerna a la cadera.
+手和膝撑在凳上，把哑铃拉向髋部。
+Рука и колено на скамье, тяните гантель к бедру.
+
+Chest up, pull to your belly, let your shoulders stretch forward.
+Borst op, trek naar je buik, laat je schouders naar voren rekken.
+Göğüs dik, karna çek, omuzların öne uzamasına izin ver.
+Brust raus, zum Bauch ziehen, Schultern nach vorn strecken lassen.
+Pecho arriba, tira al abdomen y deja que los hombros se estiren adelante.
+挺胸，拉向腹部，让肩膀向前伸展。
+Грудь вверх, тяните к животу, давайте плечам тянуться вперёд.
+
+Lie face-down on an incline bench and row; protects the lower back.
+Buiklig op een schuine bank en roei; spaart de onderrug.
+Eğimli sehpada yüzüstü row yap; beli korur.
+Bäuchlings auf der Schrägbank rudern; schont den unteren Rücken.
+Boca abajo en banco inclinado y rema; protege la zona lumbar.
+俯卧在斜凳上划船；保护下背。
+Лёжа грудью на наклонной скамье; бережёт поясницу.
+
+Lie under a sturdy table or low bar and pull your chest up.
+Lig onder een stevige tafel of lage stang en trek je borst omhoog.
+Sağlam bir masanın veya alçak barın altına yat, göğsünü çek.
+Unter einen stabilen Tisch oder eine tiefe Stange legen und Brust hochziehen.
+Túmbate bajo una mesa firme o barra baja y sube el pecho.
+躺在结实的桌子或低杠下，把胸拉上去。
+Лягте под крепкий стол или низкую перекладину и подтяните грудь.
+
+Band around a door anchor, pull to your belly.
+Band om een deuranker, trek naar je buik.
+Lastiği kapı bağlantısına tak, karna çek.
+Band am Türanker, zum Bauch ziehen.
+Banda en un anclaje de puerta, tira al abdomen.
+弹力带固定在门上，拉向腹部。
+Резинка на дверном креплении, тяните к животу.
+
+Full hang to chin over bar. Can't do one yet? Do slow negatives: jump up, lower in 5 seconds.
+Van volledig hangen tot kin boven de stang. Lukt het nog niet? Doe langzame negatieven: spring omhoog, zak in 5 seconden.
+Tam asılıştan çene barın üstüne. Henüz yapamıyor musun? Yavaş negatif yap: zıpla, 5 saniyede in.
+Aus dem Hang bis Kinn über die Stange. Noch nicht möglich? Langsame Negative: hochspringen, in 5 Sekunden ablassen.
+De colgado hasta la barbilla sobre la barra. ¿Aún no puedes? Haz negativas lentas: salta arriba y baja en 5 segundos.
+从完全悬垂到下巴过杠。还做不到？做慢速离心：跳上去，5 秒放下。
+Из полного виса до подбородка над перекладиной. Пока не выходит? Медленные негативы: запрыгните и опускайтесь 5 секунд.
+
+Pull to your upper chest, elbows down and in.
+Trek naar de bovenborst, ellebogen omlaag en naar binnen.
+Üst göğse çek, dirsekler aşağı ve içe.
+Zur oberen Brust ziehen, Ellbogen nach unten innen.
+Tira al pecho superior, codos abajo y hacia dentro.
+拉向上胸，手肘向下向内。
+Тяните к верху груди, локти вниз и внутрь.
+
+Machine or band assistance; reduce it over time.
+Hulp van machine of band; bouw die langzaam af.
+Makine veya lastik desteği; zamanla azalt.
+Hilfe durch Maschine oder Band; mit der Zeit reduzieren.
+Ayuda de máquina o banda; redúcela con el tiempo.
+器械或弹力带辅助；逐渐减少。
+Помощь тренажёра или резинки; постепенно уменьшайте.
+
+Palms facing you, also hits the biceps.
+Palmen naar je toe, traint ook de biceps.
+Avuçlar sana dönük, pazıyı da çalıştırır.
+Handflächen zu dir, trainiert auch den Bizeps.
+Palmas hacia ti, también trabaja el bíceps.
+掌心朝自己，同时练肱二头肌。
+Ладони к себе, работает и бицепс.
+
+Band anchored high, pull down to your chest.
+Band hoog bevestigd, trek naar je borst.
+Lastik yüksekte bağlı, göğse çek.
+Band hoch befestigt, zur Brust ziehen.
+Banda anclada arriba, tira al pecho.
+弹力带高位固定，下拉至胸前。
+Резинка закреплена высоко, тяните к груди.
+
+Lie face-down, arms overhead, pull your elbows down to your sides and squeeze your back.
+Buiklig, armen boven je hoofd, trek je ellebogen naar je zij en knijp je rug samen.
+Yüzüstü, kollar baş üstünde, dirsekleri yanlarına çek ve sırtını sık.
+Bauchlage, Arme über Kopf, Ellbogen zu den Seiten ziehen und Rücken anspannen.
+Boca abajo, brazos arriba, lleva los codos a los costados y aprieta la espalda.
+俯卧，双臂过头，手肘拉向身体两侧并夹紧背部。
+Лёжа на животе, руки над головой, тяните локти к бокам и сводите спину.
+
+Lie across a bench, lower one dumbbell behind your head with slightly bent arms.
+Dwars op een bank, laat één dumbbell achter je hoofd zakken met licht gebogen armen.
+Sehpaya enine yat, hafif bükülü kollarla dambılı başın arkasına indir.
+Quer auf der Bank, Hantel mit leicht gebeugten Armen hinter den Kopf senken.
+Atravesado en un banco, baja una mancuerna tras la cabeza con los brazos algo flexionados.
+横躺在凳上，手臂微屈，把哑铃放到头后。
+Лягте поперёк скамьи, опускайте гантель за голову, чуть согнув руки.
+
+Back foot on a bench, go straight down.
+Achterste voet op een bank, recht omlaag.
+Arka ayak sehpada, dik in.
+Hinterer Fuß auf der Bank, gerade nach unten.
+Pie trasero en un banco, baja recto.
+后脚放凳上，垂直下蹲。
+Задняя нога на скамье, опускайтесь прямо вниз.
+
+Step back, front shin vertical; easier on the knees than forward lunges.
+Stap achteruit, voorste scheen verticaal; vriendelijker voor de knieën dan naar voren.
+Geri adım at, ön kaval dik; dizler için öne lunge'dan kolay.
+Schritt zurück, vorderes Schienbein senkrecht; knieschonender als nach vorn.
+Paso atrás, espinilla delantera vertical; más suave para las rodillas que hacia delante.
+后撤一步，前小腿垂直；比前弓步对膝盖友好。
+Шаг назад, передняя голень вертикально; коленям легче, чем выпады вперёд.
+
+Long steps, torso upright.
+Grote stappen, romp rechtop.
+Uzun adımlar, gövde dik.
+Lange Schritte, Oberkörper aufrecht.
+Pasos largos, torso erguido.
+大步走，上身挺直。
+Длинные шаги, корпус прямо.
+
+Push through the whole front foot, control the way down.
+Duw door de hele voorste voet, beheerst omlaag.
+Ön ayağın tamamından it, inişi kontrol et.
+Durch den ganzen vorderen Fuß drücken, kontrolliert zurück.
+Empuja con todo el pie delantero, controla la bajada.
+前脚全掌发力，下来时要控制。
+Толкайтесь всей передней стопой, спускайтесь подконтрольно.
+
+Slow and controlled, pause at the top.
+Langzaam en beheerst, pauzeer bovenin.
+Yavaş ve kontrollü, tepede bekle.
+Langsam und kontrolliert, oben kurz halten.
+Lento y controlado, pausa arriba.
+缓慢可控，顶端停顿。
+Медленно и подконтрольно, пауза вверху.
+
+Band behind your knees, sit back: quad work that's gentle on the knee.
+Band achter je knieën, ga zitten: quadwerk dat zacht is voor de knie.
+Lastik diz arkasında, geri otur: dize nazik ön bacak çalışması.
+Band hinter die Knie, zurücksetzen: knieschonendes Quadrizepstraining.
+Banda tras las rodillas, siéntate atrás: cuádriceps sin castigar la rodilla.
+弹力带套在膝后，向后坐：护膝地练股四头肌。
+Резинка под коленями, садитесь назад: квадрицепс без нагрузки на сустав.
+
+Back on a wall, thighs parallel, hold for time (count seconds as reps).
+Rug tegen de muur, dijen evenwijdig, houd vast (tel seconden als herhalingen).
+Sırt duvarda, uyluklar paralel, tut (saniyeleri tekrar say).
+Rücken an der Wand, Oberschenkel waagerecht, halten (Sekunden als Wdh.).
+Espalda en la pared, muslos paralelos, aguanta (cuenta segundos como repeticiones).
+背靠墙，大腿平行地面，保持（按秒当次数）。
+Спина к стене, бёдра параллельно полу, держите (секунды считайте как повторы).
+
+Hips down, curl and lower slowly.
+Heupen omlaag, krul en laat langzaam zakken.
+Kalça aşağıda, bük ve yavaş indir.
+Hüfte unten, beugen und langsam ablassen.
+Cadera abajo, flexiona y baja despacio.
+髋部贴紧，弯举后慢放。
+Таз прижат, сгибайте и медленно опускайте.
+
+Lie on your back, heels on a towel, lift hips and curl in.
+Op je rug, hielen op een handdoek, heupen omhoog en intrekken.
+Sırtüstü, topuklar havluda, kalçayı kaldır ve çek.
+Rückenlage, Fersen auf dem Handtuch, Hüfte heben und heranziehen.
+Boca arriba, talones en una toalla, sube la cadera y recoge.
+仰卧，脚跟踩毛巾，抬髋并收腿。
+Лёжа на спине, пятки на полотенце, поднимите таз и подтяните ноги.
+
+Feet anchored, lower yourself slowly, push back up with your hands.
+Voeten vast, laat jezelf langzaam zakken en duw terug met je handen.
+Ayaklar sabit, yavaşça in, ellerinle geri it.
+Füße fixiert, langsam absenken, mit den Händen zurückdrücken.
+Pies anclados, baja despacio y vuelve empujando con las manos.
+固定双脚，缓慢前倾下放，用手推回。
+Стопы зафиксированы, медленно опускайтесь, возвращайтесь, отталкиваясь руками.
+
+Kick back and slightly out, squeeze the glute.
+Trap naar achter en iets opzij, knijp de bil samen.
+Geriye ve hafif dışa tekmele, kalçayı sık.
+Nach hinten und leicht außen kicken, Po anspannen.
+Patea atrás y un poco afuera, aprieta el glúteo.
+向后略向外踢，夹紧臀部。
+Отводите назад и чуть в сторону, сжимая ягодицу.
+
+Lean slightly forward, push your knees out, pause.
+Leun iets naar voren, duw je knieën naar buiten, pauzeer.
+Hafif öne eğil, dizleri dışa it, bekle.
+Leicht vorlehnen, Knie nach außen drücken, halten.
+Inclínate un poco, abre las rodillas, pausa.
+略前倾，膝盖向外推，停顿。
+Слегка наклонитесь, разводите колени, пауза.
+
+Soles together, knees out, short fast hip bridges.
+Voetzolen tegen elkaar, knieën open, korte snelle heupbrugjes.
+Ayak tabanları birleşik, dizler dışa, kısa hızlı kalça köprüleri.
+Fußsohlen aneinander, Knie außen, kurze schnelle Brücken.
+Plantas juntas, rodillas abiertas, puentes cortos y rápidos.
+脚掌相对、膝盖打开，做短快臀桥。
+Подошвы вместе, колени врозь, короткие быстрые мостики.
+
+Full stretch at the bottom, pause at the top. On a step for more range.
+Volledige rek onderin, pauze bovenin. Op een trede voor meer bereik.
+Altta tam esneme, tepede bekleme. Daha geniş hareket için basamakta.
+Unten voll dehnen, oben halten. Auf einer Stufe für mehr Weg.
+Estira del todo abajo, pausa arriba. En un escalón para más recorrido.
+底部充分拉伸，顶端停顿。站台阶上幅度更大。
+Полное растяжение внизу, пауза вверху. На ступеньке амплитуда больше.
+
+Knees under the pad, full stretch, pause at the top.
+Knieën onder het kussen, volledige rek, pauze bovenin.
+Dizler pedin altında, tam esneme, tepede bekle.
+Knie unter dem Polster, voll dehnen, oben halten.
+Rodillas bajo el apoyo, estiramiento completo, pausa arriba.
+膝盖顶在垫下，充分拉伸，顶端停顿。
+Колени под валиком, полное растяжение, пауза вверху.
+
+Slight bend in the elbows, hug a big tree.
+Ellebogen licht gebogen, alsof je een dikke boom omhelst.
+Dirsekler hafif bükülü, kalın bir ağaca sarılır gibi.
+Ellbogen leicht gebeugt, wie einen dicken Baum umarmen.
+Codos algo flexionados, como abrazando un árbol grande.
+手肘微屈，像抱一棵大树。
+Локти чуть согнуты, будто обнимаете большое дерево.
+
+Elbows slightly bent, squeeze your chest in the middle.
+Ellebogen licht gebogen, knijp je borst in het midden samen.
+Dirsekler hafif bükülü, göğsü ortada sık.
+Ellbogen leicht gebeugt, Brust in der Mitte zusammendrücken.
+Codos algo flexionados, aprieta el pecho en el centro.
+手肘微屈，在中间挤压胸肌。
+Локти чуть согнуты, сжимайте грудь в центре.
+
+Lower only to where your chest stretches, not further.
+Zak alleen tot je borst rekt, niet verder.
+Yalnızca göğsün esnediği yere kadar in, daha fazla değil.
+Nur bis zur Brustdehnung senken, nicht weiter.
+Baja solo hasta que estire el pecho, no más.
+下放到胸部有拉伸即可，不要更低。
+Опускайте лишь до растяжения груди, не дальше.
+
+Raise to shoulder height, lead with the elbows, light weight.
+Hef tot schouderhoogte, leid met de ellebogen, licht gewicht.
+Omuz hizasına kaldır, dirsek önde, hafif ağırlık.
+Bis Schulterhöhe heben, Ellbogen führen, leichtes Gewicht.
+Sube a la altura del hombro, guía con los codos, poco peso.
+抬至肩高，手肘带动，用轻重量。
+Поднимайте до уровня плеч, ведите локтями, вес лёгкий.
+
+Cable from the side, smooth and constant tension.
+Kabel van opzij, vloeiende en constante spanning.
+Kablo yandan, akıcı ve sabit gerilim.
+Kabel von der Seite, gleichmäßige Spannung.
+Polea desde el lado, tensión suave y constante.
+绳索从侧面，平稳持续发力。
+Блок сбоку, плавное постоянное напряжение.
+
+Stand on the band, raise to shoulder height.
+Sta op de band, hef tot schouderhoogte.
+Lastiğin üstüne bas, omuz hizasına kaldır.
+Auf das Band stellen, bis Schulterhöhe heben.
+Pisa la banda y sube hasta los hombros.
+踩住弹力带，抬至肩高。
+Встаньте на резинку, поднимайте до плеч.
+
+Two full 1.5 L bottles or a light bag in each hand; slow and controlled.
+In elke hand een volle fles van 1,5 l of een lichte tas; langzaam en beheerst.
+Her elde dolu 1,5 L şişe veya hafif çanta; yavaş ve kontrollü.
+In jeder Hand eine volle 1,5-l-Flasche oder leichte Tasche; langsam und kontrolliert.
+Una botella llena de 1,5 l o bolsa ligera en cada mano; lento y controlado.
+双手各持一个装满的 1.5 升瓶子或轻袋；缓慢可控。
+В каждой руке полная бутылка 1,5 л или лёгкая сумка; медленно и подконтрольно.
+
+Rope to your forehead, pull apart; great for posture.
+Touw naar je voorhoofd, trek uit elkaar; goed voor je houding.
+Halatı alnına çek, iki yana ayır; duruş için harika.
+Seil zur Stirn, auseinanderziehen; super für die Haltung.
+Cuerda a la frente, sepárala; genial para la postura.
+绳索拉向额头并分开；对体态很好。
+Тяните канат ко лбу, разводя концы; отлично для осанки.
+
+Arms almost straight, open out to the sides, squeeze your shoulder blades.
+Armen bijna gestrekt, open naar opzij, schouderbladen samen.
+Kollar neredeyse düz, yanlara aç, kürekleri sık.
+Arme fast gestreckt, seitlich öffnen, Schulterblätter zusammen.
+Brazos casi rectos, abre a los lados, junta las escápulas.
+手臂近乎伸直向两侧打开，夹紧肩胛。
+Руки почти прямые, разводите в стороны, сводя лопатки.
+
+Hinge forward, raise the dumbbells out to the sides.
+Buig voorover, hef de dumbbells zijwaarts.
+Öne eğil, dambılları yanlara kaldır.
+Vorbeugen, Hanteln seitlich heben.
+Inclínate y sube las mancuernas a los lados.
+俯身，将哑铃向两侧抬起。
+Наклонитесь, поднимайте гантели в стороны.
+
+Arms straight, pull the band apart to your chest.
+Armen gestrekt, trek de band uit elkaar tot je borst.
+Kollar düz, lastiği göğse kadar aç.
+Arme gestreckt, Band zur Brust auseinanderziehen.
+Brazos rectos, abre la banda hasta el pecho.
+手臂伸直，把弹力带拉开至胸前。
+Руки прямые, растягивайте резинку к груди.
+
+Lie face-down, raise your arms in a Y, thumbs up.
+Buiklig, hef je armen in een Y, duimen omhoog.
+Yüzüstü, kolları Y şeklinde kaldır, baş parmaklar yukarı.
+Bauchlage, Arme im Y heben, Daumen hoch.
+Boca abajo, sube los brazos en Y, pulgares arriba.
+俯卧，双臂呈 Y 形上抬，拇指朝上。
+Лёжа на животе, поднимайте руки буквой Y, большие пальцы вверх.
+
+Elbows still, no swinging.
+Ellebogen stil, niet zwaaien.
+Dirsekler sabit, sallanma.
+Ellbogen ruhig, kein Schwung.
+Codos quietos, sin balanceo.
+手肘固定，不借力。
+Локти неподвижны, без раскачки.
+
+Palms facing each other; also builds the forearm.
+Palmen naar elkaar; traint ook de onderarm.
+Avuçlar birbirine; ön kolu da geliştirir.
+Handflächen zueinander; baut auch den Unterarm auf.
+Palmas enfrentadas; también trabaja el antebrazo.
+掌心相对；同时练前臂。
+Ладони друг к другу; растит и предплечья.
+
+Lie back on an incline bench, arms hanging, curl without moving your elbows forward.
+Achterover op een schuine bank, armen hangend, krul zonder je ellebogen naar voren te brengen.
+Eğimli sehpaya yaslan, kollar sarkık, dirsekleri öne almadan bük.
+Auf der Schrägbank zurücklehnen, Arme hängen, curlen ohne Ellbogen nach vorn.
+Recostado en banco inclinado, brazos colgando, flexiona sin adelantar los codos.
+后靠斜凳，手臂下垂，弯举时手肘不前移。
+Откиньтесь на наклонной скамье, руки висят, сгибайте, не выводя локти вперёд.
+
+Constant tension, squeeze at the top.
+Constante spanning, knijp bovenin samen.
+Sabit gerilim, tepede sık.
+Konstante Spannung, oben anspannen.
+Tensión constante, aprieta arriba.
+持续发力，顶端收紧。
+Постоянное напряжение, сжимайте вверху.
+
+Upper arms on the pad, lower all the way down slowly.
+Bovenarmen op het kussen, langzaam helemaal laten zakken.
+Üst kollar pedde, yavaşça tam indir.
+Oberarme auf dem Polster, langsam ganz ablassen.
+Brazos sobre el apoyo, baja despacio del todo.
+上臂贴垫，缓慢放到底。
+Плечи на подушке, медленно опускайте до конца.
+
+Elbows pinned to your sides.
+Ellebogen tegen je zij.
+Dirsekler yanlara yapışık.
+Ellbogen an den Seiten fixiert.
+Codos pegados a los costados.
+手肘紧贴身体两侧。
+Локти прижаты к бокам.
+
+Stand on the band, curl up slowly.
+Sta op de band, krul langzaam omhoog.
+Lastiğe bas, yavaşça bük.
+Auf das Band stellen, langsam curlen.
+Pisa la banda y flexiona despacio.
+踩住弹力带，缓慢弯举。
+Встаньте на резинку, медленно сгибайте.
+
+Curl a loaded backpack by the handle, elbows still.
+Krul een volle rugzak aan het handvat, ellebogen stil.
+Dolu çantayı sapından bük, dirsekler sabit.
+Vollen Rucksack am Griff curlen, Ellbogen ruhig.
+Flexiona con una mochila cargada por el asa, codos quietos.
+提背包提手做弯举，手肘固定。
+Сгибайте руки с рюкзаком за петлю, локти неподвижны.
+
+Use a chin-up for biceps: lower in 4 seconds.
+Een chin-up voor biceps: zak in 4 seconden.
+Pazı için chin-up: 4 saniyede in.
+Untergriff-Klimmzug für den Bizeps: in 4 Sekunden ablassen.
+Dominada supina para bíceps: baja en 4 segundos.
+用反握引体练二头：4 秒下放。
+Подтягивание на бицепс: опускайтесь 4 секунды.
+
+Elbows pinned, push down and squeeze.
+Ellebogen vast, duw omlaag en knijp samen.
+Dirsekler sabit, aşağı it ve sık.
+Ellbogen fest, nach unten drücken und anspannen.
+Codos fijos, empuja abajo y aprieta.
+手肘固定，下压并收紧。
+Локти прижаты, жмите вниз и сжимайте.
+
+Face away from the cable, elbows by your head, straighten your arms.
+Rug naar de kabel, ellebogen bij je hoofd, strek je armen.
+Kabloya sırtını dön, dirsekler başın yanında, kolları aç.
+Mit dem Rücken zum Kabel, Ellbogen am Kopf, Arme strecken.
+De espaldas a la polea, codos junto a la cabeza, estira los brazos.
+背对绳索，手肘靠近头部，伸直手臂。
+Спиной к блоку, локти у головы, разгибайте руки.
+
+One dumbbell with both hands behind your head, elbows forward.
+Eén dumbbell met beide handen achter je hoofd, ellebogen naar voren.
+İki elle bir dambıl başın arkasında, dirsekler önde.
+Eine Hantel beidhändig hinter dem Kopf, Ellbogen nach vorn.
+Una mancuerna con las dos manos tras la cabeza, codos adelante.
+双手握一只哑铃置于头后，手肘朝前。
+Одна гантель двумя руками за головой, локти вперёд.
+
+Lower the weight to your forehead or just behind, elbows still.
+Gewicht naar je voorhoofd of net erachter, ellebogen stil.
+Ağırlığı alnına veya hemen gerisine indir, dirsekler sabit.
+Gewicht zur Stirn oder knapp dahinter, Ellbogen ruhig.
+Baja el peso a la frente o justo detrás, codos quietos.
+把重量放到额头或略后方，手肘不动。
+Опускайте вес ко лбу или чуть за него, локти неподвижны.
+
+Lean slightly forward, lower until your shoulders are level with your elbows.
+Leun iets naar voren, zak tot schouders op elleboogniveau.
+Hafif öne eğil, omuzlar dirsek hizasına gelene dek in.
+Leicht vorlehnen, bis Schultern auf Ellbogenhöhe senken.
+Inclínate un poco, baja hasta hombros a la altura de codos.
+略前倾，下放至肩与肘同高。
+Чуть наклонитесь, опускайтесь до уровня плеч с локтями.
+
+Hands under your shoulders, elbows close to your body.
+Handen onder je schouders, ellebogen dicht bij je lichaam.
+Eller omuz altında, dirsekler gövdeye yakın.
+Hände unter den Schultern, Ellbogen eng am Körper.
+Manos bajo los hombros, codos pegados al cuerpo.
+双手在肩下方，手肘贴近身体。
+Ладони под плечами, локти близко к телу.
+
+Hands on a bench behind you, lower until elbows reach 90°.
+Handen op een bank achter je, zak tot de ellebogen 90° zijn.
+Eller arkandaki sehpada, dirsekler 90° olana dek in.
+Hände auf der Bank hinter dir, bis 90° im Ellbogen senken.
+Manos en un banco detrás, baja hasta codos a 90°.
+双手撑在身后的凳上，下放至手肘 90°。
+Руки на скамье сзади, опускайтесь до 90° в локтях.
+
+Band anchored high, push down.
+Band hoog bevestigd, duw omlaag.
+Lastik yüksekte bağlı, aşağı it.
+Band hoch befestigt, nach unten drücken.
+Banda anclada arriba, empuja abajo.
+弹力带高位固定，下压。
+Резинка закреплена высоко, жмите вниз.
+
+Hinge forward, elbow by your side, straighten your arm back.
+Buig voorover, elleboog langs je zij, strek je arm naar achter.
+Öne eğil, dirsek yanda, kolu geriye aç.
+Vorbeugen, Ellbogen an der Seite, Arm nach hinten strecken.
+Inclínate, codo al costado, estira el brazo atrás.
+俯身，手肘贴体侧，手臂向后伸直。
+Наклонитесь, локоть у бока, разгибайте руку назад.
+
+Straight line from head to heels; count seconds as reps.
+Rechte lijn van hoofd tot hielen; tel seconden als herhalingen.
+Baştan topuğa düz çizgi; saniyeleri tekrar say.
+Gerade Linie von Kopf bis Ferse; Sekunden als Wiederholungen zählen.
+Línea recta de cabeza a talones; cuenta segundos como repeticiones.
+头到脚跟成直线；按秒当次数。
+Прямая линия от головы до пят; секунды считайте как повторы.
+
+Lower back pressed into the floor, move opposite arm and leg slowly.
+Onderrug tegen de vloer, beweeg tegengestelde arm en been langzaam.
+Bel yere bastırılı, çapraz kol ve bacağı yavaş hareket ettir.
+Unteren Rücken in den Boden drücken, Gegenarm und -bein langsam bewegen.
+Lumbar pegada al suelo, mueve despacio brazo y pierna contrarios.
+下背贴地，缓慢移动对侧手脚。
+Поясница прижата к полу, медленно двигайте противоположные руку и ногу.
+
+Hang from the bar, bring your knees up without swinging.
+Hang aan de stang, knieën omhoog zonder zwaaien.
+Bara asıl, sallanmadan dizleri çek.
+An der Stange hängen, Knie ohne Schwung hochziehen.
+Cuélgate y sube las rodillas sin balanceo.
+悬垂在杠上，提膝不摆动。
+Вис на перекладине, поднимайте колени без раскачки.
+
+Kneel, crunch your ribs towards your hips.
+Kniel, breng je ribben richting heupen.
+Diz çök, kaburgaları kalçaya doğru kapat.
+Knien, Rippen Richtung Hüfte rollen.
+De rodillas, acerca las costillas a la cadera.
+跪姿，肋骨向髋部卷。
+На коленях, скручивайтесь рёбрами к тазу.
+
+From your knees, roll out only as far as your back stays flat.
+Vanaf je knieën, rol alleen zo ver als je rug vlak blijft.
+Dizlerden, sırt düz kaldığı kadar yuvarlan.
+Von den Knien nur so weit rollen, wie der Rücken gerade bleibt.
+Desde las rodillas, rueda solo hasta donde la espalda siga plana.
+跪姿滚出，只到背部仍能保持平直处。
+С колен выкатывайтесь, пока спина остаётся ровной.
+
+Resist the cable or band pulling you sideways; great for the lower back.
+Weersta de kabel of band die je opzij trekt; prima voor de onderrug.
+Kablonun veya lastiğin yana çekmesine diren; bel için harika.
+Dem seitlichen Zug von Kabel oder Band widerstehen; gut für den unteren Rücken.
+Resiste que la polea o banda te tire de lado; genial para la lumbar.
+抵抗绳索或弹力带的侧向拉力；对下背很好。
+Сопротивляйтесь тяге блока или резинки вбок; отлично для поясницы.
+
+Hips high, hold each side.
+Heupen hoog, houd elke kant vast.
+Kalça yukarıda, iki tarafta da tut.
+Hüfte hoch, jede Seite halten.
+Cadera alta, aguanta cada lado.
+髋部抬高，两侧分别保持。
+Таз высоко, держите каждую сторону.
+
+Rotate from your hips and upper back with long arms, control it back.
+Draai vanuit heupen en bovenrug met lange armen, beheerst terug.
+Kalça ve üst sırttan uzun kollarla dön, kontrollü geri gel.
+Aus Hüfte und oberem Rücken mit langen Armen drehen, kontrolliert zurück.
+Rota desde cadera y espalda alta con brazos largos, vuelve controlando.
+手臂伸长，从髋和上背发力旋转，控制还原。
+Поворачивайтесь тазом и верхом спины с прямыми руками, возвращайтесь плавно.
+
+Heavy dumbbell in one hand, walk tall without leaning to the side.
+Zware dumbbell in één hand, loop rechtop zonder opzij te leunen.
+Tek elde ağır dambıl, yana eğilmeden dik yürü.
+Schwere Hantel in einer Hand, aufrecht gehen ohne zu kippen.
+Mancuerna pesada en una mano, camina erguido sin inclinarte.
+单手提重哑铃，挺直行走不侧倾。
+Тяжёлая гантель в одной руке, идите прямо, не кренясь.
+
+Slowly: elbow towards the opposite knee, lower back pressed down.
+Langzaam: elleboog naar de andere knie, onderrug aangedrukt.
+Yavaşça: dirsek karşı dize, bel yere bastırılı.
+Langsam: Ellbogen zum Gegenknie, unterer Rücken am Boden.
+Despacio: codo a la rodilla contraria, lumbar pegada.
+放慢：手肘去碰对侧膝盖，下背贴地。
+Медленно: локоть к противоположному колену, поясница прижата.
+
+Hang and raise your knees up to one side, then the other.
+Hang en hef je knieën naar één kant, dan de andere.
+Asıl, dizleri önce bir yana sonra diğer yana kaldır.
+Hängen und Knie erst zur einen, dann zur anderen Seite heben.
+Cuélgate y sube las rodillas a un lado y luego al otro.
+悬垂提膝向一侧，再换另一侧。
+В висе поднимайте колени в одну сторону, потом в другую.
+
+Breathe in and brace your stomach before each rep
+Adem in en span je buik aan vóór elke herhaling
+Her tekrardan önce nefes al ve karnını sık
+Vor jeder Wiederholung einatmen und den Bauch anspannen
+Inspira y aprieta el abdomen antes de cada repetición
+每次动作前吸气并收紧腹部
+Перед каждым повтором вдохните и напрягите живот
+
+Keep your whole foot on the floor
+Houd je hele voet op de vloer
+Ayağın tamamı yerde kalsın
+Den ganzen Fuß am Boden lassen
+Mantén todo el pie en el suelo
+整个脚掌踩地
+Вся стопа остаётся на полу
+
+Knees caving inward
+Knieën die naar binnen vallen
+Dizlerin içe çökmesi
+Knie knicken nach innen
+Rodillas que se van hacia dentro
+膝盖内扣
+Колени заваливаются внутрь
+
+Heels lifting or the back rounding at the bottom
+Hielen die loskomen of een ronde rug onderin
+Altta topukların kalkması veya sırtın yuvarlanması
+Fersen heben ab oder Rücken rundet sich unten
+Talones que se levantan o espalda redondeada abajo
+底部脚跟离地或弓背
+Пятки отрываются или спина округляется внизу
+
+Sit back to the box and stay tight on it
+Ga naar achter op de kist en blijf gespannen
+Kutuya geriye otur ve gergin kal
+Nach hinten auf die Box setzen und Spannung halten
+Siéntate atrás en el cajón sin perder tensión
+向后坐到箱上并保持紧张
+Садитесь назад на тумбу, сохраняя напряжение
+
+Push the floor away to stand
+Duw de vloer weg om op te staan
+Kalkmak için yeri it
+Zum Aufstehen den Boden wegdrücken
+Empuja el suelo para levantarte
+蹬地站起
+Вставая, отталкивайте пол
+
+Dropping onto the box
+Op de kist ploffen
+Kutuya kendini bırakmak
+Auf die Box fallen
+Dejarte caer sobre el cajón
+砸坐到箱子上
+Плюхаться на тумбу
+
+Rocking forward to get up
+Naar voren wiegen om op te staan
+Kalkmak için öne sallanmak
+Zum Aufstehen Schwung nach vorn holen
+Balancearte hacia delante para subir
+靠前后摇晃起身
+Раскачиваться вперёд, чтобы встать
+
+Keep your hips and lower back on the pad
+Houd heupen en onderrug tegen het kussen
+Kalça ve beli pede yaslı tut
+Hüfte und unteren Rücken am Polster halten
+Mantén cadera y lumbar en el respaldo
+髋部和下背贴紧靠垫
+Таз и поясница прижаты к спинке
+
+Push through mid-foot and heel
+Duw door het midden van de voet en de hiel
+Ayak ortası ve topuktan it
+Durch Mittelfuß und Ferse drücken
+Empuja con medio pie y talón
+用脚掌中部和脚跟发力
+Толкайте серединой стопы и пяткой
+
+Going so deep that your lower back curls up
+Zo diep gaan dat je onderrug opkrult
+Belin kıvrılacağı kadar derine inmek
+So tief gehen, dass sich der untere Rücken einrollt
+Bajar tanto que se curva la lumbar
+下得太深导致下背卷起
+Опускаться так низко, что поясница отрывается
+
+Locking the knees hard at the top
+Knieën bovenin hard op slot
+Tepede dizleri sertçe kilitlemek
+Knie oben hart durchdrücken
+Bloquear fuerte las rodillas arriba
+顶端猛锁膝盖
+Резко выпрямлять колени вверху
+
+Elbows point down, chest tall
+Ellebogen wijzen omlaag, borst hoog
+Dirsekler aşağı baksın, göğüs dik
+Ellbogen zeigen nach unten, Brust aufrecht
+Codos hacia abajo, pecho alto
+手肘朝下，胸部挺起
+Локти вниз, грудь высоко
+
+Take 2 seconds on the way down
+Neem 2 seconden voor het zakken
+İnişi 2 saniyede yap
+2 Sekunden fürs Absenken nehmen
+Tarda 2 segundos en bajar
+下放用 2 秒
+Опускайтесь 2 секунды
+
+Letting the weight pull you forward
+Je door het gewicht naar voren laten trekken
+Ağırlığın seni öne çekmesine izin vermek
+Sich vom Gewicht nach vorn ziehen lassen
+Dejar que el peso te lleve adelante
+被重量带着前倾
+Позволять весу тянуть вас вперёд
+
+Cutting the depth short
+De diepte inkorten
+Derinliği kısa kesmek
+Die Tiefe abkürzen
+Acortar el recorrido
+蹲得不够深
+Неполная глубина
+
+# TropGym: guide, part 2
+
+Back and hips stay flat on the pad
+Rug en heupen blijven plat tegen het kussen
+Sırt ve kalça pede yapışık kalsın
+Rücken und Hüfte bleiben flach am Polster
+Espalda y cadera pegadas al respaldo
+背和髋始终贴紧靠垫
+Спина и таз прижаты к подушке
+
+Knees track over your toes
+Knieën volgen je tenen
+Dizler ayak parmakları yönünde
+Knie bewegen sich über den Zehen
+Las rodillas siguen la línea de los pies
+膝盖顺着脚尖方向
+Колени идут по носкам
+
+Heels coming off the platform
+Hielen komen los van het platform
+Topukların platformdan kalkması
+Fersen heben von der Plattform ab
+Talones que se despegan de la plataforma
+脚跟离开踏板
+Пятки отрываются от платформы
+
+Bouncing out of the bottom
+Terugveren onderin
+Alttan yaylanarak çıkmak
+Unten abfedern
+Rebotar abajo
+底部借弹力反弹
+Пружинить в нижней точке
+
+Arms forward help you balance
+Armen naar voren helpen je balans
+Öne uzatılan kollar dengeye yardım eder
+Arme nach vorn helfen beim Gleichgewicht
+Los brazos al frente ayudan al equilibrio
+手臂前伸帮助平衡
+Руки вперёд помогают держать равновесие
+
+Count the seconds out loud
+Tel de seconden hardop
+Saniyeleri sesli say
+Sekunden laut zählen
+Cuenta los segundos en voz alta
+大声数秒
+Считайте секунды вслух
+
+Rushing the way down
+Te snel omlaag gaan
+İnişi aceleye getirmek
+Zu schnell runtergehen
+Bajar con prisas
+下放过快
+Спешить при опускании
+
+Use a sturdy chair against a wall
+Gebruik een stevige stoel tegen een muur
+Duvara dayalı sağlam bir sandalye kullan
+Einen stabilen Stuhl an der Wand nutzen
+Usa una silla firme contra la pared
+用靠墙的结实椅子
+Возьмите крепкий стул у стены
+
+Reach your arms forward as you sit
+Reik met je armen naar voren terwijl je zit
+Otururken kollarını öne uzat
+Beim Setzen die Arme nach vorn strecken
+Extiende los brazos al frente al sentarte
+坐下时手臂前伸
+Садясь, тяните руки вперёд
+
+Plonking down
+Neerploffen
+Pat diye oturmak
+Hinplumpsen
+Dejarte caer
+一屁股坐下
+Плюхаться
+
+Pushing off your thighs with your hands
+Met je handen van je dijen afzetten
+Ellerle uyluktan itmek
+Sich mit den Händen von den Schenkeln abdrücken
+Empujarte en los muslos con las manos
+用手撑大腿起身
+Отталкиваться руками от бёдер
+
+Pull the slack out of the bar before lifting
+Trek de speling uit de stang voor je tilt
+Kaldırmadan önce barın boşluğunu al
+Vor dem Heben die Spannung aus der Stange nehmen
+Quita la holgura de la barra antes de levantar
+起杠前先把杠绷紧
+Перед подъёмом выберите люфт грифа
+
+Keep the bar touching your legs
+Houd de stang tegen je benen
+Barı bacaklara değdirerek tut
+Stange an den Beinen halten
+Mantén la barra pegada a las piernas
+杠始终贴着腿
+Ведите гриф вплотную к ногам
+
+Rounding your back
+Een ronde rug maken
+Sırtı yuvarlamak
+Rücken rund machen
+Redondear la espalda
+弓背
+Округлять спину
+
+Jerking the bar off the floor or leaning back at the top
+De stang van de vloer rukken of bovenin achterover leunen
+Barı yerden sertçe çekmek veya tepede geriye yaslanmak
+Die Stange vom Boden reißen oder oben zurücklehnen
+Tirar de golpe o echarse atrás arriba
+猛拽起杠或顶端后仰
+Рвать гриф с пола или отклоняться назад вверху
+
+The bar slides down your thighs
+De stang glijdt langs je dijen
+Bar uyluklardan aşağı kayar
+Die Stange gleitet die Schenkel hinab
+La barra se desliza por los muslos
+杠沿大腿下滑
+Гриф скользит по бёдрам
+
+Stop when your hips can't go further back
+Stop als je heupen niet verder naar achter kunnen
+Kalça daha geri gidemeyince dur
+Stopp, wenn die Hüfte nicht weiter zurück kann
+Para cuando la cadera no pueda ir más atrás
+臀部无法再后移时停住
+Остановитесь, когда таз дальше не отходит
+
+Turning it into a squat
+Er een squat van maken
+Hareketi squat'a çevirmek
+Eine Kniebeuge daraus machen
+Convertirlo en una sentadilla
+做成了深蹲
+Превращать в приседание
+
+Reaching for the floor with a rounded back
+Met een ronde rug naar de vloer reiken
+Yuvarlak sırtla yere uzanmak
+Mit rundem Rücken zum Boden greifen
+Buscar el suelo con la espalda redonda
+弓背去够地面
+Тянуться к полу с круглой спиной
+
+Chin tucked, ribs down
+Kin ingetrokken, ribben omlaag
+Çene içeride, kaburgalar aşağıda
+Kinn einziehen, Rippen runter
+Mentón recogido, costillas abajo
+收下巴，肋骨下沉
+Подбородок подтянут, рёбра вниз
+
+Shins vertical at the top; pad the bar
+Schenen verticaal bovenin; dek de stang af
+Tepede kaval dik; bara ped koy
+Schienbeine oben senkrecht; Stange polstern
+Espinillas verticales arriba; acolcha la barra
+顶端小腿垂直；杠上加垫
+Голени вертикально вверху; подложите под гриф подушку
+
+Arching your lower back to get higher
+Je onderrug hol trekken om hoger te komen
+Daha yükseğe çıkmak için beli kavislendirmek
+Ins Hohlkreuz gehen, um höher zu kommen
+Arquear la lumbar para subir más
+为抬更高而塌腰
+Прогибать поясницу, чтобы подняться выше
+
+Pushing through your toes
+Door je tenen duwen
+Parmak uçlarından itmek
+Über die Zehen drücken
+Empujar con los dedos
+用脚尖发力
+Толкаться носками
+
+Set the pad just below your hips
+Zet het kussen net onder je heupen
+Pedi kalçanın hemen altına ayarla
+Polster knapp unter die Hüfte stellen
+Pon el apoyo justo bajo la cadera
+靠垫调到髋部略下方
+Валик чуть ниже таза
+
+Move slowly both ways
+Beweeg in beide richtingen langzaam
+İki yönde de yavaş hareket et
+In beide Richtungen langsam bewegen
+Muévete despacio en ambos sentidos
+来回都要慢
+Двигайтесь медленно в обе стороны
+
+Swinging up with momentum
+Met zwaai omhoog komen
+Savurarak yukarı çıkmak
+Mit Schwung hochreißen
+Subir a base de impulso
+借惯性甩起
+Взлетать рывком
+
+Going past a straight line and arching
+Voorbij een rechte lijn gaan en hol trekken
+Düz çizgiyi geçip bel vermek
+Über die gerade Linie hinaus ins Hohlkreuz
+Pasar de la línea recta y arquear
+超过直线并塌腰
+Уходить за прямую линию и прогибаться
+
+Step far enough out that the weight doesn't touch
+Stap ver genoeg weg zodat het gewicht niet raakt
+Ağırlık değmeyecek kadar öne çık
+Weit genug weg treten, damit das Gewicht nicht aufsetzt
+Aléjate lo bastante para que el peso no toque
+走远些，让配重片不碰底
+Отойдите так, чтобы груз не касался
+
+Arms stay long, they're only hooks
+Armen blijven lang, het zijn alleen haken
+Kollar uzun kalır, sadece kancadır
+Arme bleiben lang, sie sind nur Haken
+Brazos largos, solo son ganchos
+手臂保持伸长，只当挂钩
+Руки прямые, это лишь крюки
+
+Squatting instead of hinging
+Squatten in plaats van buigen vanuit de heup
+Kalçadan eğilmek yerine çömelmek
+Beugen statt Hüfte abkippen
+Sentarte en vez de hacer bisagra
+做成下蹲而非屈髋
+Приседать вместо наклона в тазу
+
+Pulling with your arms
+Met je armen trekken
+Kollarla çekmek
+Mit den Armen ziehen
+Tirar con los brazos
+用手臂拉
+Тянуть руками
+
+Hold something with your free hand if you wobble
+Houd iets vast met je vrije hand als je wiebelt
+Sallanırsan boş elinle bir yere tutun
+Bei Wackeln mit der freien Hand festhalten
+Si te tambaleas, agárrate con la mano libre
+不稳就用空手扶住东西
+Если шатает, держитесь свободной рукой
+
+Reach the back leg long behind you
+Strek het achterste been ver naar achter
+Arka bacağı geriye uzun uzat
+Das hintere Bein weit nach hinten strecken
+Estira bien atrás la pierna libre
+后腿向后伸长
+Тяните свободную ногу далеко назад
+
+Opening your hip towards the side
+Je heup opzij opendraaien
+Kalçayı yana açmak
+Die Hüfte zur Seite aufdrehen
+Abrir la cadera hacia un lado
+髋部向侧面打开
+Разворачивать таз в сторону
+
+Rounding your back to reach lower
+Je rug rond maken om lager te komen
+Aşağı uzanmak için sırtı yuvarlamak
+Rücken runden, um tiefer zu kommen
+Redondear la espalda para llegar más abajo
+弓背以够得更低
+Округлять спину, чтобы достать ниже
+
+Heels close to your bottom
+Hielen dicht bij je billen
+Topuklar kalçaya yakın
+Fersen nah am Po
+Talones cerca de los glúteos
+脚跟靠近臀部
+Пятки близко к ягодицам
+
+Squeeze for a full second at the top
+Knijp bovenin een volle seconde
+Tepede tam bir saniye sık
+Oben eine volle Sekunde anspannen
+Aprieta un segundo entero arriba
+顶端夹紧整整一秒
+Вверху сжимайте целую секунду
+
+Arching your lower back
+Je onderrug hol trekken
+Beli kavislendirmek
+Ins Hohlkreuz gehen
+Arquear la lumbar
+塌腰
+Прогибать поясницу
+
+Letting your knees fall apart or in
+Je knieën uit elkaar of naar binnen laten vallen
+Dizlerin dışa veya içe düşmesi
+Knie nach außen oder innen fallen lassen
+Dejar que las rodillas se abran o cierren
+膝盖外翻或内扣
+Давать коленям разваливаться или сходиться
+
+Wrists stacked over elbows
+Polsen boven de ellebogen
+Bilekler dirseklerin üstünde
+Handgelenke über den Ellbogen
+Muñecas sobre los codos
+手腕在手肘正上方
+Запястья над локтями
+
+Use a spotter or safety pins on heavy sets
+Gebruik een spotter of veiligheidspinnen bij zware sets
+Ağır setlerde yardımcı veya emniyet pimi kullan
+Bei schweren Sätzen Spotter oder Sicherheitsbolzen nutzen
+Usa un compañero o topes en series pesadas
+大重量时请保护者或用安全栓
+В тяжёлых подходах страхующий или упоры
+
+Elbows flared straight out
+Ellebogen recht naar buiten
+Dirseklerin dümdüz yana açılması
+Ellbogen gerade nach außen
+Codos abiertos del todo
+手肘完全外展
+Локти разведены прямо в стороны
+
+Bouncing the bar off your chest or lifting your hips
+De stang van je borst laten stuiteren of je heupen optillen
+Barı göğüsten sektirmek veya kalçayı kaldırmak
+Stange von der Brust prallen lassen oder Hüfte heben
+Rebotar la barra en el pecho o levantar la cadera
+杠在胸口反弹或抬臀
+Отбивать гриф от груди или отрывать таз
+
+Kick the dumbbells up with your knees
+Schop de dumbbells met je knieën omhoog
+Dambılları dizlerle yukarı it
+Hanteln mit den Knien hochkicken
+Sube las mancuernas con las rodillas
+用膝盖把哑铃顶上去
+Забрасывайте гантели коленями
+
+Lower to just beside your chest
+Zak tot vlak naast je borst
+Göğsün hemen yanına indir
+Bis knapp neben die Brust senken
+Baja hasta los lados del pecho
+下放到胸侧
+Опускайте до уровня боков груди
+
+Clanking the weights together
+De gewichten tegen elkaar slaan
+Ağırlıkları çarpıştırmak
+Die Gewichte aneinanderschlagen
+Chocar las pesas
+哑铃相撞
+Стучать снарядами
+
+Cutting the bottom half short
+De onderste helft overslaan
+Alt yarıyı kısa kesmek
+Die untere Hälfte auslassen
+Recortar la mitad inferior
+下半程缩短
+Срезать нижнюю половину
+
+Set the seat so handles are at mid-chest
+Stel de zitting zo in dat de grepen op borsthoogte zijn
+Koltuğu tutamaçlar göğüs ortasında olacak şekilde ayarla
+Sitz so einstellen, dass die Griffe auf Brustmitte sind
+Ajusta el asiento con los agarres a media altura del pecho
+调节座椅使手柄在胸中部
+Настройте сиденье: рукоятки на середине груди
+
+Keep your back on the pad
+Houd je rug tegen het kussen
+Sırtın pedde kalsın
+Rücken am Polster lassen
+Mantén la espalda en el respaldo
+背部贴紧靠垫
+Спина прижата к спинке
+
+Shoulders rolling forward at the end
+Schouders rollen naar voren aan het eind
+Sonda omuzların öne dönmesi
+Schultern rollen am Ende nach vorn
+Hombros que se van adelante al final
+末端肩膀前扣
+Плечи выкатываются вперёд в конце
+
+Letting the stack slam down
+Het gewichtenblok laten knallen
+Ağırlık bloğunu çarptırmak
+Den Gewichtsblock fallen lassen
+Dejar caer de golpe las placas
+让配重块砸下
+Ронять плитки
+
+Keep your shoulder blades squeezed back
+Houd je schouderbladen naar achter
+Kürek kemiklerini geride tut
+Schulterblätter hinten zusammenhalten
+Mantén las escápulas atrás
+肩胛保持后收
+Держите лопатки сведёнными
+
+Press up and slightly in
+Duw omhoog en iets naar binnen
+Yukarı ve hafif içe it
+Nach oben und leicht innen drücken
+Empuja arriba y algo hacia dentro
+向上略向内推
+Жмите вверх и чуть внутрь
+
+Bench set too steep, so it becomes a shoulder press
+Bank te steil, dan wordt het een shoulder press
+Sehpa çok dik, omuz press'e döner
+Bank zu steil, dann wird's Schulterdrücken
+Banco muy inclinado: se vuelve press de hombro
+凳子太陡，变成了肩推
+Слишком крутая скамья превращает в жим плечами
+
+Arching your back off the bench
+Je rug hol van de bank trekken
+Sırtı sehpadan kavislendirmek
+Ins Hohlkreuz von der Bank
+Arquear la espalda separándola del banco
+背部拱起离凳
+Выгибать спину над скамьёй
+
+Grip a little wider than your shoulders
+Greep iets breder dan je schouders
+Tutuş omuzdan biraz geniş
+Griff etwas breiter als schulterbreit
+Agarre algo más ancho que los hombros
+握距略宽于肩
+Хват чуть шире плеч
+
+Touch high on the chest
+Raak hoog op de borst
+Göğsün üst kısmına değdir
+Hoch auf der Brust aufsetzen
+Toca alto en el pecho
+杠触上胸
+Касайтесь верха груди
+
+Bouncing the bar
+De stang laten stuiteren
+Barı sektirmek
+Stange abprallen lassen
+Rebotar la barra
+杠反弹
+Отбивать гриф
+
+Elbows flaring straight out
+Ellebogen die recht naar buiten staan
+Dirseklerin yana fırlaması
+Ellbogen stehen gerade ab
+Codos abiertos en cruz
+手肘向两侧大张
+Локти торчат в стороны
+
+Squeeze your glutes and stomach
+Span je billen en buik aan
+Kalça ve karnı sık
+Po und Bauch anspannen
+Aprieta glúteos y abdomen
+夹紧臀部和腹部
+Напрягите ягодицы и живот
+
+Elbows about 45° from your body
+Ellebogen ongeveer 45° van je lichaam
+Dirsekler gövdeden yaklaşık 45°
+Ellbogen etwa 45° vom Körper
+Codos a unos 45° del cuerpo
+手肘与身体约成 45°
+Локти примерно под 45° к телу
+
+Hips sagging or sticking up
+Heupen die doorzakken of omhoog steken
+Kalçanın sarkması veya havaya kalkması
+Hüfte hängt durch oder ragt hoch
+Cadera hundida o levantada
+塌腰或撅臀
+Таз провисает или торчит вверх
+
+Half reps with your head dipping instead of your chest
+Halve herhalingen waarbij je hoofd zakt in plaats van je borst
+Göğüs yerine başın indiği yarım tekrarlar
+Halbe Wiederholungen: Kopf statt Brust sinkt
+Medias repeticiones bajando la cabeza y no el pecho
+只低头不沉胸的半程动作
+Неполные повторы: опускается голова, а не грудь
+
+Keep wrists straight and knuckles down
+Houd polsen recht en knokkels omlaag
+Bilekler düz, boğumlar aşağıda
+Handgelenke gerade, Knöchel nach unten
+Muñecas rectas y nudillos abajo
+手腕伸直，指节朝下
+Запястья прямые, костяшки вниз
+
+Use a folded towel under your fists
+Leg een gevouwen handdoek onder je vuisten
+Yumrukların altına katlı havlu koy
+Gefaltetes Handtuch unter die Fäuste
+Pon una toalla doblada bajo los puños
+拳下垫折叠毛巾
+Подложите под кулаки сложенное полотенце
+
+Wrists bending sideways
+Polsen die opzij knikken
+Bileklerin yana bükülmesi
+Handgelenke knicken seitlich
+Muñecas que se doblan de lado
+手腕侧歪
+Запястья заваливаются вбок
+
+Hips sagging
+Doorzakkende heupen
+Sarkan kalça
+Durchhängende Hüfte
+Cadera hundida
+塌腰
+Провисающий таз
+
+Check the table can't slide or tip
+Controleer dat de tafel niet kan schuiven of kantelen
+Masanın kaymadığından, devrilmediğinden emin ol
+Prüfen, dass der Tisch nicht rutscht oder kippt
+Comprueba que la mesa no resbale ni vuelque
+确认桌子不会滑动或翻倒
+Проверьте, что стол не скользит и не опрокинется
+
+Lower the surface as you get stronger
+Ga lager naarmate je sterker wordt
+Güçlendikçe yüzeyi alçalt
+Mit mehr Kraft eine tiefere Fläche wählen
+Baja la superficie según ganes fuerza
+变强后换更低的支撑面
+Становясь сильнее, берите опору ниже
+
+Bending at the hips
+Buigen in de heupen
+Kalçadan bükülmek
+In der Hüfte einknicken
+Doblarse por la cadera
+髋部弯折
+Сгибаться в тазу
+
+Shrugging your shoulders to your ears
+Je schouders naar je oren optrekken
+Omuzları kulaklara çekmek
+Schultern zu den Ohren ziehen
+Encoger los hombros hacia las orejas
+耸肩靠近耳朵
+Поднимать плечи к ушам
+
+Pack books or bottles tightly so nothing shifts
+Pak boeken of flessen stevig in zodat niets schuift
+Kitap veya şişeleri kaymayacak şekilde sıkı yerleştir
+Bücher oder Flaschen fest packen, damit nichts verrutscht
+Aprieta libros o botellas para que no se muevan
+书或瓶子塞紧，避免晃动
+Плотно уложите книги или бутылки, чтобы не сдвигались
+
+Pause when your elbows touch
+Pauzeer als je ellebogen de vloer raken
+Dirsekler yere değince bekle
+Kurz halten, wenn die Ellbogen den Boden berühren
+Pausa cuando los codos toquen
+手肘触地时停顿
+Пауза, когда локти касаются пола
+
+Dropping your elbows onto the floor
+Je ellebogen op de vloer laten vallen
+Dirsekleri yere çarptırmak
+Ellbogen auf den Boden fallen lassen
+Dejar caer los codos al suelo
+手肘砸向地面
+Ронять локти на пол
+
+Wrists bending back
+Polsen die achterover buigen
+Bileklerin geriye bükülmesi
+Handgelenke knicken nach hinten
+Muñecas dobladas hacia atrás
+手腕后折
+Запястья прогибаются назад
+
+Brace harder than in a normal push-up
+Span harder aan dan bij een gewone opdruk
+Normal şınavdan daha sıkı kasıl
+Stärker anspannen als beim normalen Liegestütz
+Tensa más que en una flexión normal
+比普通俯卧撑绷得更紧
+Напрягайтесь сильнее, чем в обычных отжиманиях
+
+Start with a low step
+Begin met een lage opstap
+Alçak bir basamakla başla
+Mit niedriger Stufe beginnen
+Empieza con un escalón bajo
+从低台阶开始
+Начните с низкой ступеньки
+
+Lower back sagging
+Doorzakkende onderrug
+Belin sarkması
+Durchhängender unterer Rücken
+Lumbar hundida
+下背下塌
+Провисающая поясница
+
+Head reaching to the floor first
+Eerst met je hoofd naar de vloer
+Önce başın yere uzanması
+Kopf zuerst zum Boden
+La cabeza busca el suelo primero
+头先够地
+Тянуться к полу головой
+
+Move your head back to let the bar pass, then through
+Beweeg je hoofd naar achter zodat de stang passeert, dan erdoor
+Bar geçsin diye başı geri çek, sonra öne getir
+Kopf zurück, damit die Stange vorbeikommt, dann hindurch
+Echa la cabeza atrás para pasar la barra y luego adelántala
+头后让使杠通过，再前移
+Отведите голову, пропуская гриф, затем верните вперёд
+
+Forearms vertical at the start
+Onderarmen verticaal bij de start
+Başlangıçta ön kollar dik
+Unterarme zu Beginn senkrecht
+Antebrazos verticales al empezar
+起始时前臂垂直
+В начале предплечья вертикальны
+
+Leaning back and arching
+Achterover leunen en hol trekken
+Geriye yaslanıp bel vermek
+Zurücklehnen und ins Hohlkreuz
+Echarse atrás y arquear
+后仰塌腰
+Отклоняться и прогибаться
+
+Using your legs to bounce it up
+Met je benen omhoog veren
+Bacaklarla yaylanarak itmek
+Mit den Beinen nachfedern
+Usar las piernas para impulsar
+借腿部弹力
+Помогать себе ногами
+
+Start with dumbbells at ear height
+Begin met de dumbbells op oorhoogte
+Dambılları kulak hizasında başlat
+Mit Hanteln auf Ohrhöhe starten
+Empieza con las mancuernas a la altura de las orejas
+哑铃从耳侧高度开始
+Начинайте с гантелями на уровне ушей
+
+Elbows slightly in front of you
+Ellebogen iets voor je
+Dirsekler hafif önde
+Ellbogen leicht vor dem Körper
+Codos un poco por delante
+手肘略在身前
+Локти чуть впереди
+
+Arching away from the backrest
+Van de rugleuning af buigen
+Sırtlıktan uzaklaşıp kavislenmek
+Von der Lehne weg überstrecken
+Arquearse separándose del respaldo
+拱背离开靠背
+Выгибаться от спинки
+
+Stopping halfway down
+Halverwege stoppen
+Yarı yolda durmak
+Auf halbem Weg stoppen
+Quedarse a medio camino
+下到一半就停
+Останавливаться на полпути
+
+Adjust the seat first
+Stel eerst de zitting af
+Önce koltuğu ayarla
+Zuerst den Sitz einstellen
+Ajusta primero el asiento
+先调座椅
+Сначала настройте сиденье
+
+Press smoothly, lower slower
+Duw vloeiend, zak langzamer
+Akıcı it, daha yavaş indir
+Gleichmäßig drücken, langsamer senken
+Empuja fluido, baja más lento
+平稳上推，下放更慢
+Жмите плавно, опускайте медленнее
+
+Shrugging to finish the rep
+Schouders optrekken om de herhaling af te maken
+Tekrarı bitirmek için omuz silkmek
+Schultern hochziehen, um die Wdh. zu schaffen
+Encoger hombros para acabar
+耸肩完成动作
+Дожимать, поднимая плечи
+
+Lower back coming off the pad
+Onderrug komt los van het kussen
+Belin pedden ayrılması
+Unterer Rücken löst sich vom Polster
+La lumbar se despega
+下背离开靠垫
+Поясница отрывается от спинки
+
+Stagger your feet for balance
+Zet je voeten in spreidstand voor balans
+Denge için ayakları öne arkaya koy
+Füße versetzt für Balance
+Pies escalonados para equilibrio
+双脚前后分开保持平衡
+Поставьте ноги разножкой для равновесия
+
+Lean in slightly and reach at the top
+Leun iets mee en reik bovenin
+Hafif öne eğil ve tepede uzan
+Leicht mitgehen und oben nachstrecken
+Inclínate un poco y alarga arriba
+略前倾，顶端向前送
+Чуть подайтесь вперёд и вытянитесь вверху
+
+Twisting your body to push
+Je lichaam draaien om te duwen
+İtmek için gövdeyi döndürmek
+Den Körper eindrehen, um zu drücken
+Girar el cuerpo para empujar
+靠扭身推起
+Выкручивать корпус при жиме
+
+Flaring the elbow out
+De elleboog naar buiten laten gaan
+Dirseği yana açmak
+Ellbogen nach außen stellen
+Abrir el codo hacia fuera
+手肘外张
+Отводить локоть в сторону
+
+Make a triangle with head and hands
+Vorm een driehoek met hoofd en handen
+Baş ve ellerle üçgen oluştur
+Kopf und Hände bilden ein Dreieck
+Forma un triángulo con cabeza y manos
+头和双手形成三角形
+Голова и ладони образуют треугольник
+
+Raise your feet when it gets easy
+Zet je voeten hoger als het makkelijk wordt
+Kolaylaşınca ayakları yükselt
+Füße höher, wenn es leicht wird
+Eleva los pies cuando sea fácil
+变轻松后垫高双脚
+Когда станет легко, поднимите ноги выше
+
+Letting hips drop into a normal push-up
+Heupen laten zakken tot een gewone opdruk
+Kalçayı indirip normal şınava dönmek
+Hüfte absinken lassen zum normalen Liegestütz
+Bajar la cadera hasta una flexión normal
+髋下沉成了普通俯卧撑
+Опускать таз до обычных отжиманий
+
+Elbows flaring wide
+Ellebogen wijd uit
+Dirseklerin iyice açılması
+Ellbogen weit abgespreizt
+Codos muy abiertos
+手肘大幅外张
+Локти широко врозь
+
+Squeeze the glute of the kneeling leg
+Knijp de bil van het knielende been samen
+Dizlenen bacağın kalçasını sık
+Po des knienden Beins anspannen
+Aprieta el glúteo de la pierna apoyada
+夹紧跪地腿的臀部
+Напрягите ягодицу опорного колена
+
+Pad your knee
+Leg iets zachts onder je knie
+Dizinin altına yumuşak bir şey koy
+Knie polstern
+Acolcha la rodilla
+膝下垫软物
+Подложите под колено мягкое
+
+Leaning to the side
+Opzij leunen
+Yana yatmak
+Zur Seite lehnen
+Inclinarse de lado
+身体侧倾
+Крениться вбок
+
+Set your back flat before the first pull
+Zet je rug vlak voor de eerste trek
+İlk çekişten önce sırtı düzelt
+Vor dem ersten Zug den Rücken gerade stellen
+Coloca la espalda plana antes del primer tirón
+第一次拉前先摆平背部
+Перед первой тягой выпрямите спину
+
+Elbows drive back past your ribs
+Ellebogen gaan naar achter, langs je ribben
+Dirsekler kaburgaların gerisine gider
+Ellbogen ziehen hinter die Rippen
+Codos atrás, más allá de las costillas
+手肘后拉越过肋部
+Локти уходят назад за рёбра
+
+Standing up a bit more each rep
+Elke herhaling iets meer rechtop komen
+Her tekrarda biraz daha doğrulmak
+Mit jeder Wdh. etwas aufrichten
+Irte incorporando en cada repetición
+一次比一次站得直
+С каждым повтором всё сильнее выпрямляться
+
+Yanking with your lower back
+Rukken met je onderrug
+Belden asılmak
+Mit dem unteren Rücken reißen
+Dar tirones con la lumbar
+用下背猛拽
+Дёргать поясницей
+
+Let the shoulder stretch at the bottom
+Laat de schouder onderin rekken
+Altta omuzun esnemesine izin ver
+Unten die Schulter dehnen lassen
+Deja estirar el hombro abajo
+底部让肩膀伸展
+Внизу дайте плечу растянуться
+
+Keep your hips square
+Houd je heupen recht
+Kalçayı düz tut
+Hüfte gerade halten
+Mantén la cadera nivelada
+髋部保持摆正
+Таз держите ровно
+
+Rotating your body to swing it up
+Je lichaam draaien om omhoog te zwaaien
+Savurmak için gövdeyi döndürmek
+Körper drehen, um Schwung zu holen
+Girar el cuerpo para impulsar
+靠转体甩起
+Крутить корпусом для замаха
+
+Curling it to your chest
+Naar je borst krullen
+Göğse doğru bükmek
+Zur Brust curlen
+Llevarla al pecho
+往胸口弯
+Подтягивать к груди
+
+Start each pull with your shoulder blades
+Begin elke trek met je schouderbladen
+Her çekişe kürek kemikleriyle başla
+Jeden Zug mit den Schulterblättern beginnen
+Empieza cada tirón con las escápulas
+每次拉动从肩胛开始
+Каждую тягу начинайте лопатками
+
+Pause when the handle touches
+Pauzeer als het handvat je raakt
+Tutamaç değince bekle
+Halten, wenn der Griff berührt
+Pausa cuando el agarre toque
+手柄触身时停顿
+Пауза, когда рукоять коснётся
+
+Rocking far back and forth
+Ver heen en weer wiegen
+Fazlaca öne arkaya sallanmak
+Weit vor und zurück wippen
+Balancearse mucho
+前后大幅摇晃
+Сильно раскачиваться
+
+Shrugging your shoulders up
+Je schouders optrekken
+Omuzları yukarı çekmek
+Schultern hochziehen
+Encoger los hombros
+耸肩
+Поднимать плечи
+
+Keep your chest on the bench
+Houd je borst op de bank
+Göğsün sehpada kalsın
+Brust auf der Bank lassen
+Mantén el pecho en el banco
+胸部贴住凳子
+Грудь не отрывайте от скамьи
+
+Squeeze for a second at the top
+Knijp bovenin een seconde samen
+Tepede bir saniye sık
+Oben eine Sekunde anspannen
+Aprieta un segundo arriba
+顶端收紧一秒
+Вверху сожмите на секунду
+
+Lifting your chest to cheat
+Valsspelen door je borst op te tillen
+Göğsü kaldırarak hile yapmak
+Schummeln durch Anheben der Brust
+Hacer trampa levantando el pecho
+抬胸借力
+Жульничать, отрывая грудь
+
+Jerking the weights up
+De gewichten omhoog rukken
+Ağırlıkları sertçe çekmek
+Die Gewichte hochreißen
+Subir las pesas a tirones
+猛拽起重量
+Дёргать вес
+
+Test that the table can't tip before you pull
+Test dat de tafel niet kan kantelen voor je trekt
+Çekmeden önce masanın devrilmeyeceğini dene
+Vor dem Ziehen prüfen, dass der Tisch nicht kippt
+Prueba que la mesa no vuelque antes de tirar
+拉之前确认桌子不会翻
+Проверьте, что стол не опрокинется
+
+Bend your knees to make it easier
+Buig je knieën om het makkelijker te maken
+Kolaylaştırmak için dizleri bük
+Knie beugen, um es leichter zu machen
+Flexiona las rodillas para hacerlo más fácil
+屈膝可降低难度
+Согните колени, чтобы облегчить
+
+Chin reaching up while your chest stays low
+Kin reikt omhoog terwijl je borst laag blijft
+Göğüs aşağıdayken çeneyi uzatmak
+Kinn reckt hoch, Brust bleibt unten
+El mentón sube pero el pecho no
+下巴上够而胸没上去
+Тянуться подбородком, а грудь внизу
+
+Check the anchor is solid
+Controleer of het anker stevig is
+Bağlantının sağlam olduğunu kontrol et
+Prüfen, dass der Anker fest ist
+Comprueba que el anclaje aguante
+确认固定点牢靠
+Проверьте надёжность крепления
+
+Step back until there's tension at the start
+Stap achteruit tot er spanning is bij de start
+Başlangıçta gerilim olana dek geri git
+Zurücktreten, bis am Start Spannung ist
+Retrocede hasta notar tensión al empezar
+后退至起始即有张力
+Отойдите, чтобы сразу было натяжение
+
+Letting the band snap back
+De band laten terugschieten
+Lastiğin geri fırlaması
+Das Band zurückschnappen lassen
+Dejar que la banda vuelva de golpe
+让弹力带弹回
+Отпускать резинку рывком
+
+Elbows flaring high
+Ellebogen die hoog uitwaaieren
+Dirseklerin yukarı açılması
+Ellbogen hoch ausgestellt
+Codos altos y abiertos
+手肘高高外张
+Локти задраны в стороны
+
+Start by pulling your shoulders down
+Begin door je schouders omlaag te trekken
+Omuzları aşağı çekerek başla
+Zuerst die Schultern nach unten ziehen
+Empieza bajando los hombros
+先把肩膀下沉
+Начинайте, опуская плечи
+
+Cross your ankles and stay tight
+Kruis je enkels en blijf strak
+Ayak bileklerini çaprazla, sıkı kal
+Knöchel kreuzen und gespannt bleiben
+Cruza los tobillos y mantente firme
+脚踝交叉并绷紧
+Скрестите лодыжки и держите напряжение
+
+Kicking or swinging
+Trappen of zwaaien
+Tekmelemek veya sallanmak
+Strampeln oder schwingen
+Patalear o balancearse
+蹬腿或摆动
+Дрыгать ногами или раскачиваться
+
+Stopping short of a full hang
+Stoppen voor je volledig hangt
+Tam asılmadan durmak
+Vor dem vollen Hang stoppen
+No llegar a colgarte del todo
+没放到完全悬垂
+Не доходить до полного виса
+
+Lock your thighs under the pad
+Zet je dijen vast onder het kussen
+Uylukları pedin altına kilitle
+Oberschenkel unter dem Polster fixieren
+Fija los muslos bajo el apoyo
+大腿卡在垫下
+Зафиксируйте бёдра под валиком
+
+Think elbows to back pockets
+Denk: ellebogen naar je achterzakken
+Dirsekleri arka ceplere götür diye düşün
+Denk: Ellbogen in die Gesäßtaschen
+Piensa: codos a los bolsillos traseros
+想象手肘插向后裤袋
+Ведите локти «в задние карманы»
+
+Pulling behind your neck
+Achter je nek trekken
+Ensenin arkasına çekmek
+Hinter den Nacken ziehen
+Tirar por detrás de la nuca
+拉到颈后
+Тянуть за голову
+
+Leaning far back and using your weight
+Ver achterover leunen en je gewicht gebruiken
+İyice geriye yaslanıp vücut ağırlığını kullanmak
+Weit zurücklehnen und Körpergewicht nutzen
+Echarte muy atrás usando tu peso
+大幅后仰借体重
+Сильно отклоняться и тянуть весом тела
+
+More weight on the stack means more help
+Meer gewicht op de stapel is meer hulp
+Blokta daha çok ağırlık daha çok destek demek
+Mehr Gewicht im Block heißt mehr Hilfe
+Más peso en la pila es más ayuda
+配重越大，辅助越多
+Больше веса в стеке — больше помощи
+
+Lower under control
+Beheerst zakken
+Kontrollü indir
+Kontrolliert ablassen
+Baja con control
+控制下放
+Опускайтесь подконтрольно
+
+Too much help to feel it
+Zoveel hulp dat je niets voelt
+Hissedemeyecek kadar çok destek
+So viel Hilfe, dass man nichts spürt
+Tanta ayuda que no lo notas
+辅助过多没感觉
+Так много помощи, что не чувствуете
+
+Bouncing off the pad at the bottom
+Onderin van het kussen stuiteren
+Altta pedden sekmek
+Unten vom Polster abfedern
+Rebotar en el apoyo abajo
+底部在垫上反弹
+Отпружинивать от валика внизу
+
+Hands shoulder-width, palms to you
+Handen op schouderbreedte, palmen naar je toe
+Eller omuz genişliğinde, avuçlar sana
+Hände schulterbreit, Handflächen zu dir
+Manos al ancho de hombros, palmas hacia ti
+双手与肩同宽，掌心朝己
+Руки на ширине плеч, ладони к себе
+
+Go all the way down
+Ga helemaal omlaag
+Tam aşağı in
+Ganz nach unten gehen
+Baja del todo
+完全放到底
+Опускайтесь до конца
+
+Half reps
+Halve herhalingen
+Yarım tekrarlar
+Halbe Wiederholungen
+Medias repeticiones
+半程动作
+Неполные повторы
+
+Craning your neck over the bar
+Je nek over de stang rekken
+Boynu barın üstüne uzatmak
+Den Hals über die Stange recken
+Estirar el cuello sobre la barra
+伸脖子过杠
+Тянуть шею над перекладиной
+
+Kneel if the anchor is low
+Kniel als het anker laag zit
+Bağlantı alçaksa diz çök
+Knien, wenn der Anker tief ist
+Arrodíllate si el anclaje está bajo
+固定点低就跪姿做
+Если крепление низко, встаньте на колени
+
+Hold the squeeze for a second
+Houd de spanning een seconde vast
+Sıkışı bir saniye tut
+Anspannung eine Sekunde halten
+Aguanta la contracción un segundo
+收紧保持一秒
+Задержите сжатие на секунду
+
+Using your whole body to pull
+Met je hele lichaam trekken
+Tüm vücutla çekmek
+Mit dem ganzen Körper ziehen
+Tirar con todo el cuerpo
+全身借力拉
+Тянуть всем телом
+
+Slack band at the top
+Slappe band bovenin
+Tepede gevşek lastik
+Schlaffes Band oben
+Banda floja arriba
+顶端弹力带松弛
+Провисшая резинка вверху
+
+Forehead on a towel, eyes down
+Voorhoofd op een handdoek, ogen omlaag
+Alın havluda, gözler aşağıda
+Stirn auf ein Handtuch, Blick nach unten
+Frente en una toalla, mirada abajo
+额头垫毛巾，眼看下方
+Лоб на полотенце, взгляд вниз
+
+Lift arms only a few centimetres
+Til armen maar een paar centimeter
+Kolları yalnızca birkaç santim kaldır
+Arme nur wenige Zentimeter heben
+Sube los brazos solo unos centímetros
+手臂只抬几厘米
+Поднимайте руки лишь на несколько сантиметров
+
+Lifting your chest with your lower back
+Je borst optillen met je onderrug
+Göğsü belden kaldırmak
+Die Brust mit dem unteren Rücken anheben
+Levantar el pecho con la lumbar
+用下背抬起胸部
+Поднимать грудь поясницей
+
+Shrugging
+Schouders optrekken
+Omuz silkmek
+Schultern hochziehen
+Encoger hombros
+耸肩
+Задирать плечи
+
+Keep your hips down and ribs in
+Houd je heupen laag en ribben in
+Kalça aşağıda, kaburgalar içeride
+Hüfte unten, Rippen rein
+Cadera abajo y costillas adentro
+髋部下压，肋骨内收
+Таз вниз, рёбра втянуты
+
+Only go as far back as is comfortable
+Ga alleen zo ver naar achter als comfortabel is
+Yalnızca rahat olduğun kadar geri git
+Nur so weit zurück, wie es angenehm ist
+Ve atrás solo hasta donde sea cómodo
+后移到舒适范围即可
+Уходите назад лишь до комфортной точки
+
+Bending the elbows a lot
+De ellebogen veel buigen
+Dirsekleri fazla bükmek
+Die Ellbogen stark beugen
+Doblar mucho los codos
+手肘弯曲过多
+Сильно сгибать локти
+
+Going too heavy and straining the shoulders
+Te zwaar gaan en de schouders overbelasten
+Çok ağır alıp omuzları zorlamak
+Zu schwer gehen und die Schultern belasten
+Cargar de más y forzar los hombros
+重量过大伤肩
+Брать слишком много и перегружать плечи
+
+Find your stance before picking up weights
+Zoek je stand voor je gewichten pakt
+Ağırlık almadan önce duruşunu bul
+Stand finden, bevor du Gewichte nimmst
+Coloca los pies antes de coger peso
+拿重量前先找好站位
+Найдите стойку до того, как взять вес
+
+Put weight on the front heel
+Zet gewicht op de voorste hiel
+Ağırlığı ön topuğa ver
+Gewicht auf die vordere Ferse
+Carga el talón delantero
+重心放前脚跟
+Вес на переднюю пятку
+
+Front foot too close to the bench
+Voorste voet te dicht bij de bank
+Ön ayağın sehpaya çok yakın olması
+Vorderfuß zu nah an der Bank
+Pie delantero muy cerca del banco
+前脚离凳太近
+Передняя нога слишком близко к скамье
+
+Pushing hard off the back foot
+Hard afzetten met de achterste voet
+Arka ayaktan sert itmek
+Stark mit dem hinteren Fuß abdrücken
+Impulsarse fuerte con el pie trasero
+后脚猛蹬
+Сильно толкаться задней ногой
+
+Step back far enough for two right angles
+Stap ver genoeg terug voor twee rechte hoeken
+İki dik açı oluşacak kadar geri adım at
+So weit zurück, dass zwei rechte Winkel entstehen
+Retrocede para formar dos ángulos rectos
+后撤到两膝成直角
+Шагайте так, чтобы получились два прямых угла
+
+Stay tall
+Blijf rechtop
+Dik dur
+Aufrecht bleiben
+Mantente erguido
+保持挺直
+Держитесь прямо
+
+Back knee banging the floor
+Achterste knie tegen de vloer bonken
+Arka dizi yere çarpmak
+Hinteres Knie schlägt auf den Boden
+Golpear el suelo con la rodilla trasera
+后膝磕地
+Стукаться задним коленом о пол
+
+Feet in one line like a tightrope
+Voeten in één lijn als op een koord
+Ayaklar ip cambazı gibi tek çizgide
+Füße in einer Linie wie auf dem Seil
+Pies en línea como en la cuerda floja
+双脚踩成一条线像走钢丝
+Стопы на одной линии, как на канате
+
+Clear a path first
+Maak eerst de weg vrij
+Önce yolu boşalt
+Erst den Weg frei machen
+Despeja antes el camino
+先清出通道
+Сначала освободите путь
+
+Push through the front heel into the next step
+Duw door de voorste hiel naar de volgende stap
+Ön topuktan itip sonraki adıma geç
+Über die vordere Ferse in den nächsten Schritt
+Empuja con el talón delantero al siguiente paso
+用前脚跟蹬地迈下一步
+Отталкивайтесь передней пяткой в следующий шаг
+
+Short steps with the heel lifting
+Korte stappen waarbij de hiel loskomt
+Topuğun kalktığı kısa adımlar
+Kurze Schritte mit abhebender Ferse
+Pasos cortos levantando el talón
+步子小、脚跟抬起
+Короткие шаги с отрывом пятки
+
+Wobbling from rushing
+Wiebelen door haast
+Acele yüzünden sallanmak
+Wackeln durch Hektik
+Tambalearse por las prisas
+急躁导致摇晃
+Шататься из-за спешки
+
+Put your whole foot on the box
+Zet je hele voet op de kist
+Ayağın tamamını kutuya koy
+Den ganzen Fuß auf die Box setzen
+Apoya todo el pie en el cajón
+整脚踩在箱上
+Ставьте на тумбу всю стопу
+
+Do all reps on one leg, then switch
+Doe alle herhalingen op één been, dan wisselen
+Tüm tekrarları tek bacakla yap, sonra değiştir
+Alle Wdh. mit einem Bein, dann wechseln
+Haz todas con una pierna y cambia
+一条腿做完再换
+Все повторы одной ногой, затем смена
+
+Springing off the bottom foot
+Afzetten met de onderste voet
+Alttaki ayakla zıplamak
+Mit dem unteren Fuß abfedern
+Impulsarse con el pie de abajo
+用下面的脚借力蹬起
+Подпрыгивать нижней ногой
+
+Knee falling inward
+Knie die naar binnen valt
+Dizin içe düşmesi
+Knie fällt nach innen
+Rodilla que se mete hacia dentro
+膝盖内扣
+Колено заваливается внутрь
+
+Line your knee up with the machine's pivot
+Zet je knie in lijn met het draaipunt
+Dizini makinenin eksenine hizala
+Knie auf Höhe der Drehachse
+Alinea la rodilla con el eje de la máquina
+膝盖对准器械转轴
+Колено на одной оси с шарниром
+
+Pad sits just above your ankles
+Het kussen zit net boven je enkels
+Ped bileklerin hemen üstünde
+Polster sitzt knapp über den Knöcheln
+El rodillo va justo sobre los tobillos
+滚垫在脚踝略上方
+Валик чуть выше лодыжек
+
+Kicking the weight up
+Het gewicht omhoog schoppen
+Ağırlığı tekmeyle kaldırmak
+Das Gewicht hochkicken
+Lanzar el peso de una patada
+踢起重量
+Подбрасывать вес ногами
+
+Lifting your hips off the seat
+Je heupen van de zitting tillen
+Kalçayı koltuktan kaldırmak
+Hüfte vom Sitz heben
+Despegar la cadera del asiento
+臀部离开座椅
+Отрывать таз от сиденья
+
+Anchor the band very securely at knee height
+Bevestig de band heel stevig op kniehoogte
+Lastiği diz hizasında çok sağlam sabitle
+Band sehr sicher auf Kniehöhe befestigen
+Ancla la banda muy bien a la altura de la rodilla
+弹力带牢固固定在膝高处
+Очень надёжно закрепите резинку на уровне колен
+
+Shins stay vertical
+Schenen blijven verticaal
+Kaval kemikleri dik kalsın
+Schienbeine bleiben senkrecht
+Espinillas verticales
+小腿保持垂直
+Голени остаются вертикально
+
+Leaning your chest far forward
+Je borst ver naar voren leunen
+Göğsü fazla öne eğmek
+Die Brust weit nach vorn lehnen
+Inclinar mucho el pecho
+上身过度前倾
+Сильно наклонять грудь вперёд
+
+Letting the band slip up your thighs
+De band langs je dijen laten schuiven
+Lastiğin uyluklardan kayması
+Das Band die Schenkel hochrutschen lassen
+Dejar que la banda se suba por los muslos
+让弹力带沿大腿滑动
+Позволять резинке сползать по бёдрам
+
+Feet forward so knees sit over ankles
+Voeten naar voren zodat de knieën boven de enkels zijn
+Dizler bileklerin üstünde olacak şekilde ayaklar önde
+Füße vor, sodass Knie über den Knöcheln sind
+Pies adelante para que las rodillas queden sobre los tobillos
+脚往前放，膝在踝上方
+Стопы вперёд, чтобы колени были над лодыжками
+
+Breathe steadily
+Adem rustig door
+Düzenli nefes al
+Gleichmäßig atmen
+Respira con calma
+均匀呼吸
+Дышите ровно
+
+Resting your hands on your thighs
+Je handen op je dijen laten rusten
+Elleri uyluklara dayamak
+Die Hände auf den Schenkeln abstützen
+Apoyar las manos en los muslos
+双手撑在大腿上
+Опираться руками о бёдра
+
+Holding your breath
+Je adem inhouden
+Nefesi tutmak
+Die Luft anhalten
+Aguantar la respiración
+憋气
+Задерживать дыхание
+
+Knees just past the edge of the pad
+Knieën net over de rand van het kussen
+Dizler pedin kenarını hafif geçsin
+Knie knapp über der Polsterkante
+Rodillas justo pasado el borde
+膝盖略超出垫缘
+Колени чуть за краем подушки
+
+Point your toes up slightly
+Wijs je tenen iets omhoog
+Ayak uçlarını hafif yukarı kaldır
+Zehen leicht anziehen
+Lleva las puntas un poco hacia arriba
+脚尖略上勾
+Носки чуть на себя
+
+Hips lifting off the bench
+Heupen komen los van de bank
+Kalçanın sehpadan kalkması
+Hüfte hebt von der Bank ab
+La cadera se despega del banco
+臀部离开凳面
+Таз отрывается от скамьи
+
+Dropping the weight on the way down
+Het gewicht laten vallen op de weg omlaag
+İnişte ağırlığı bırakmak
+Gewicht beim Ablassen fallen lassen
+Dejar caer el peso al bajar
+下放时让重量坠落
+Ронять вес при опускании
+
+Use a smooth floor
+Gebruik een gladde vloer
+Kaygan bir zemin kullan
+Glatten Boden nutzen
+Usa un suelo liso
+在光滑地面上做
+Нужен гладкий пол
+
+Slide out slowly, that's the hard part
+Schuif langzaam uit, dat is het zware deel
+Yavaşça kaydır, zor kısım bu
+Langsam ausgleiten, das ist der schwere Teil
+Desliza despacio hacia fuera, es lo difícil
+缓慢滑出，这才是难点
+Медленно выезжайте — это самое трудное
+
+Letting your hips drop
+Je heupen laten zakken
+Kalçayı düşürmek
+Die Hüfte absinken lassen
+Dejar caer la cadera
+让髋部下沉
+Ронять таз
+
+Pad your knees and anchor your feet firmly
+Leg iets onder je knieën en zet je voeten stevig vast
+Dizlerin altını yumuşat, ayakları sağlam sabitle
+Knie polstern und Füße fest verankern
+Acolcha las rodillas y ancla bien los pies
+膝下垫软物，双脚固定牢
+Подложите под колени и надёжно зафиксируйте стопы
+
+Stay straight from knees to head
+Blijf recht van knie tot hoofd
+Dizden başa düz kal
+Von Knien bis Kopf gerade bleiben
+Mantente recto de rodillas a cabeza
+膝到头保持成直线
+Держите прямую линию от колен до головы
+
+# TropGym: guide, part 3
+
+Dropping the last half instead of controlling it
+De laatste helft laten vallen in plaats van beheersen
+Son yarıyı kontrol etmeyip bırakmak
+Die letzte Hälfte fallen statt kontrollieren
+Soltar el último tramo sin controlarlo
+后半程直接掉下而不控制
+Бросать последнюю половину без контроля
+
+Hold the frame and keep your back still
+Houd het frame vast en je rug stil
+Gövdeye tutun, sırtı sabit tut
+Am Rahmen festhalten, Rücken ruhig
+Sujétate y mantén quieta la espalda
+扶住器械，背保持不动
+Держитесь за раму, спина неподвижна
+
+Small, controlled swing
+Kleine, beheerste zwaai
+Küçük, kontrollü hareket
+Kleiner, kontrollierter Schwung
+Balanceo corto y controlado
+小幅可控摆动
+Короткий подконтрольный мах
+
+Arching to kick higher
+Hol trekken om hoger te trappen
+Daha yükseğe tekmelemek için bel vermek
+Ins Hohlkreuz, um höher zu kicken
+Arquear para patear más alto
+为踢更高而塌腰
+Прогибаться, чтобы поднять ногу выше
+
+Twisting your hips open
+Je heupen opendraaien
+Kalçayı yana çevirmek
+Die Hüfte aufdrehen
+Abrir la cadera girando
+髋部外翻
+Разворачивать таз
+
+Push with your knees, not your feet
+Duw met je knieën, niet met je voeten
+Ayakla değil dizlerle it
+Mit den Knien drücken, nicht mit den Füßen
+Empuja con las rodillas, no con los pies
+用膝盖发力，不是脚
+Давите коленями, а не стопами
+
+Return slowly
+Keer langzaam terug
+Yavaşça geri dön
+Langsam zurück
+Vuelve despacio
+缓慢还原
+Возвращайтесь медленно
+
+Letting the plates crash
+De schijven laten knallen
+Plakaları çarptırmak
+Die Platten krachen lassen
+Dejar que las placas choquen
+配重片撞击
+Грохотать плитками
+
+Using a tiny range
+Een piepklein bereik gebruiken
+Çok dar hareket aralığı
+Winzigen Bewegungsumfang nutzen
+Usar un recorrido mínimo
+幅度过小
+Крошечная амплитуда
+
+Press the outsides of your feet together
+Duw de buitenkanten van je voeten tegen elkaar
+Ayakların dış kenarlarını birbirine bastır
+Die Außenseiten der Füße zusammendrücken
+Junta presionando los bordes externos de los pies
+双脚外侧互相贴紧
+Прижмите стопы внешними краями
+
+Tuck your chin
+Kin intrekken
+Çeneyi içeri çek
+Kinn einziehen
+Mete el mentón
+收下巴
+Подтяните подбородок
+
+Arching your back
+Je rug hol trekken
+Sırtı kavislendirmek
+Ins Hohlkreuz gehen
+Arquear la espalda
+塌腰拱背
+Прогибать спину
+
+Rushing with no squeeze
+Haasten zonder te knijpen
+Sıkmadan acele etmek
+Hetzen ohne Anspannung
+Correr sin apretar
+匆忙、没有收缩
+Спешить без сжатия
+
+Hold a wall or rail for balance
+Houd een muur of leuning vast voor balans
+Denge için duvara veya trabzana tutun
+Zur Balance an Wand oder Geländer halten
+Apóyate en una pared o barandilla
+扶墙或扶手保持平衡
+Держитесь за стену или перила
+
+Go up over your big toe
+Kom omhoog over je grote teen
+Baş parmak üzerinden yüksel
+Über den großen Zeh hochdrücken
+Sube sobre el dedo gordo
+经由大脚趾向上顶
+Поднимайтесь через большой палец
+
+Bouncing with a short range
+Veren met een klein bereik
+Kısa aralıkta yaylanmak
+Federn mit kurzem Weg
+Rebotar con recorrido corto
+小幅度弹动
+Пружинить в малой амплитуде
+
+Bending your knees to help
+Je knieën buigen om te helpen
+Yardım için dizleri bükmek
+Die Knie zu Hilfe nehmen
+Flexionar las rodillas para ayudar
+屈膝借力
+Помогать коленями
+
+Balls of your feet on the step
+Bal van je voeten op de trede
+Ayak tarakları basamakta
+Fußballen auf der Stufe
+Puntas de los pies en el escalón
+前脚掌踩台阶
+Подушечки стоп на ступени
+
+Pause at the bottom stretch
+Pauzeer onderin in de rek
+Alttaki esnemede bekle
+Unten in der Dehnung halten
+Pausa abajo en el estiramiento
+底部拉伸处停顿
+Пауза внизу в растяжении
+
+Bouncing
+Veren
+Yaylanmak
+Federn
+Rebotar
+弹动
+Пружинить
+
+Pushing down with your hands
+Met je handen duwen
+Ellerle bastırmak
+Mit den Händen drücken
+Empujar con las manos
+用手下压
+Давить руками
+
+Step forward with one foot
+Stap met één voet naar voren
+Bir ayağı öne al
+Einen Fuß nach vorn stellen
+Adelanta un pie
+一脚向前迈
+Шагните одной ногой вперёд
+
+Stop when your hands meet
+Stop als je handen elkaar raken
+Eller buluşunca dur
+Stopp, wenn sich die Hände treffen
+Para cuando las manos se junten
+双手相触即停
+Остановитесь, когда ладони сойдутся
+
+Turning it into a press by bending the arms
+Er een druk van maken door je armen te buigen
+Kolları büküp prese çevirmek
+Durch Armbeugen ein Drücken daraus machen
+Convertirlo en press al doblar los brazos
+弯臂变成了推
+Сгибать руки и превращать в жим
+
+Letting the arms go far behind you
+Je armen ver naar achter laten gaan
+Kolların çok geriye gitmesi
+Die Arme weit nach hinten lassen
+Dejar los brazos muy atrás
+手臂过度后伸
+Заводить руки далеко назад
+
+Handles at chest height
+Grepen op borsthoogte
+Tutamaçlar göğüs hizasında
+Griffe auf Brusthöhe
+Agarres a la altura del pecho
+手柄与胸同高
+Рукоятки на уровне груди
+
+Open only to a comfortable stretch
+Open alleen tot een prettige rek
+Yalnızca rahat bir esnemeye kadar aç
+Nur bis zur angenehmen Dehnung öffnen
+Abre solo hasta un estiramiento cómodo
+打开到舒适的拉伸即可
+Раскрывайте лишь до комфортного растяжения
+
+Shoulders rolling forward
+Schouders die naar voren rollen
+Omuzların öne dönmesi
+Schultern rollen nach vorn
+Hombros que se adelantan
+肩膀前扣
+Плечи выкатываются вперёд
+
+Slamming the handles together
+De grepen tegen elkaar slaan
+Tutamaçları çarpıştırmak
+Die Griffe zusammenschlagen
+Golpear los agarres
+手柄相撞
+Бить рукоятками друг о друга
+
+Picture this from above: arms open wide, then close
+Stel het je van boven voor: armen wijd open, dan dicht
+Yukarıdan düşün: kollar geniş açılır, sonra kapanır
+Von oben gedacht: Arme weit öffnen, dann schließen
+Visto desde arriba: brazos muy abiertos y luego se cierran
+想象俯视：双臂大开再合拢
+Представьте вид сверху: руки широко врозь, затем свести
+
+Go lighter than you press
+Neem minder gewicht dan bij drukken
+Press'tekinden daha hafif al
+Leichter als beim Drücken
+Usa menos peso que al empujar
+比推举用更轻重量
+Берите легче, чем для жима
+
+Lowering too deep
+Te diep zakken
+Fazla derine inmek
+Zu tief absenken
+Bajar demasiado
+下放过深
+Опускать слишком низко
+
+Straight, locked elbows
+Gestrekte, vergrendelde ellebogen
+Düz, kilitli dirsekler
+Gestreckte, durchgedrückte Ellbogen
+Codos rectos y bloqueados
+手肘伸直锁死
+Прямые заблокированные локти
+
+Slight lean forward
+Licht voorover leunen
+Hafif öne eğil
+Leicht vorlehnen
+Inclínate un poco adelante
+略微前倾
+Слегка наклонитесь вперёд
+
+Lower slowly
+Langzaam zakken
+Yavaş indir
+Langsam absenken
+Baja despacio
+缓慢下放
+Опускайте медленно
+
+Swinging from the hips
+Vanuit de heupen zwaaien
+Kalçadan savurmak
+Aus der Hüfte schwingen
+Balancear desde la cadera
+从髋部甩动
+Раскачиваться тазом
+
+Shrugging the weight up
+Het gewicht omhoog trekken met je schouders
+Ağırlığı omuz silkerek kaldırmak
+Das Gewicht mit den Schultern hochziehen
+Subir el peso encogiendo hombros
+耸肩抬重量
+Тянуть вес плечами вверх
+
+Cable runs in front of or behind your legs
+De kabel loopt voor of achter je benen
+Kablo bacakların önünden veya arkasından geçer
+Kabel läuft vor oder hinter den Beinen
+El cable pasa por delante o detrás de las piernas
+绳索从腿前或腿后走
+Трос идёт перед ногами или за ними
+
+Do both sides equally
+Doe beide kanten gelijk
+İki tarafı eşit çalış
+Beide Seiten gleich trainieren
+Haz los dos lados por igual
+两侧做一样多
+Делайте обе стороны поровну
+
+Leaning away and yanking
+Weg leunen en rukken
+Yana yaslanıp asılmak
+Weglehnen und reißen
+Inclinarse y dar tirones
+身体倾开猛拽
+Отклоняться и дёргать
+
+Raising far above shoulder height
+Ver boven schouderhoogte heffen
+Omuz hizasının çok üstüne kaldırmak
+Weit über Schulterhöhe heben
+Subir muy por encima del hombro
+抬得远高于肩
+Поднимать намного выше плеч
+
+Stand wider to add tension
+Sta breder voor meer spanning
+Daha çok gerilim için geniş dur
+Breiter stehen für mehr Spannung
+Abre más los pies para más tensión
+站宽一些增加张力
+Встаньте шире для большего натяжения
+
+Keep wrists level with elbows
+Houd polsen op elleboogniveau
+Bilekler dirsek hizasında
+Handgelenke auf Ellbogenhöhe
+Muñecas al nivel de los codos
+手腕与手肘同高
+Запястья на уровне локтей
+
+Letting the band yank you down
+Je door de band omlaag laten trekken
+Lastiğin seni aşağı çekmesine izin vermek
+Sich vom Band runterreißen lassen
+Dejar que la banda te arrastre abajo
+被弹力带猛拉下去
+Позволять резинке дёргать вниз
+
+Pause a second at the top
+Pauzeer een seconde bovenin
+Tepede bir saniye bekle
+Oben eine Sekunde halten
+Pausa de un segundo arriba
+顶端停一秒
+Пауза секунду вверху
+
+Add reps before adding weight
+Voeg herhalingen toe vóór gewicht
+Ağırlıktan önce tekrar ekle
+Erst Wiederholungen, dann Gewicht steigern
+Suma repeticiones antes que peso
+先加次数再加重量
+Сначала добавляйте повторы, потом вес
+
+Swinging the bottles
+Met de flessen zwaaien
+Şişeleri savurmak
+Die Flaschen schwingen
+Balancear las botellas
+甩水瓶
+Раскачивать бутылки
+
+Elbows high, at shoulder level or above
+Ellebogen hoog, op schouderhoogte of hoger
+Dirsekler yüksekte, omuz hizasında veya üstünde
+Ellbogen hoch, auf Schulterhöhe oder darüber
+Codos altos, a la altura del hombro o más
+手肘抬高，与肩平或更高
+Локти высоко, на уровне плеч или выше
+
+Finish with knuckles pointing back
+Eindig met knokkels naar achter
+Sonda boğumlar geriye baksın
+Am Ende zeigen die Knöchel nach hinten
+Termina con los nudillos hacia atrás
+结束时指节朝后
+В конце костяшки смотрят назад
+
+Going so heavy you lean back
+Zo zwaar gaan dat je achterover leunt
+Geriye yaslanacak kadar ağır almak
+So schwer, dass du zurücklehnst
+Tanto peso que te echas atrás
+重得身体后仰
+Такой вес, что отклоняетесь назад
+
+Pulling to your chest
+Naar je borst trekken
+Göğse çekmek
+Zur Brust ziehen
+Tirar hacia el pecho
+拉向胸口
+Тянуть к груди
+
+Chest against the pad
+Borst tegen het kussen
+Göğüs pedde
+Brust am Polster
+Pecho contra el apoyo
+胸贴靠垫
+Грудь к подушке
+
+Lead with your elbows
+Leid met je ellebogen
+Dirsekler önden gitsin
+Ellbogen führen
+Guía con los codos
+手肘带动
+Ведите локтями
+
+Using momentum
+Zwaai gebruiken
+Momentum kullanmak
+Schwung nutzen
+Usar impulso
+借惯性
+Использовать инерцию
+
+Hinge until your chest faces the floor
+Buig tot je borst naar de vloer wijst
+Göğüs yere bakana dek eğil
+Vorbeugen, bis die Brust zum Boden zeigt
+Inclínate hasta que el pecho mire al suelo
+俯身至胸口朝地
+Наклонитесь, пока грудь не смотрит в пол
+
+Very light weights work best
+Heel lichte gewichten werken het best
+Çok hafif ağırlık en iyisidir
+Sehr leichte Gewichte wirken am besten
+Funcionan mejor pesos muy ligeros
+很轻的重量效果最好
+Лучше всего очень лёгкий вес
+
+Standing up as you lift
+Rechtop komen terwijl je heft
+Kaldırırken doğrulmak
+Beim Heben aufrichten
+Incorporarte al levantar
+抬起时身体站起
+Выпрямляться при подъёме
+
+Swinging
+Zwaaien
+Savurmak
+Schwingen
+Balancearse
+摆动借力
+Раскачиваться
+
+Keep your ribs down
+Houd je ribben omlaag
+Kaburgalar aşağıda
+Rippen unten halten
+Costillas abajo
+肋骨下沉
+Рёбра вниз
+
+Choose a band you can control
+Kies een band die je kunt beheersen
+Kontrol edebileceğin lastiği seç
+Ein beherrschbares Band wählen
+Elige una banda que controles
+选能控制住的弹力带
+Выбирайте резинку, которую контролируете
+
+Bending your elbows
+Je ellebogen buigen
+Dirsekleri bükmek
+Ellbogen beugen
+Doblar los codos
+手肘弯曲
+Сгибать локти
+
+Forehead resting down
+Voorhoofd rustend omlaag
+Alın yerde dinlensin
+Stirn ablegen
+Frente apoyada abajo
+额头轻贴下方
+Лоб лежит внизу
+
+Arms in a Y, lift just off the floor
+Armen in een Y, net van de vloer tillen
+Kollar Y'de, yerden az kaldır
+Arme im Y, knapp vom Boden heben
+Brazos en Y, apenas separados del suelo
+双臂呈 Y 形，略离地面
+Руки буквой Y, чуть над полом
+
+Heaving your chest up
+Je borst omhoog gooien
+Göğsü hoplatarak kaldırmak
+Die Brust hochwuchten
+Levantar el pecho de golpe
+猛挺胸
+Рывком поднимать грудь
+
+Shrugging towards your ears
+Optrekken naar je oren
+Omuzları kulaklara çekmek
+Zu den Ohren hochziehen
+Encoger hacia las orejas
+耸向耳朵
+Тянуть плечи к ушам
+
+Turn your palms up as you lift
+Draai je palmen omhoog terwijl je heft
+Kaldırırken avuçları yukarı çevir
+Beim Heben Handflächen nach oben drehen
+Gira las palmas hacia arriba al subir
+抬起时掌心转向上
+Поднимая, разворачивайте ладони вверх
+
+Lower for 2 seconds
+Zak in 2 seconden
+2 saniyede indir
+2 Sekunden absenken
+Baja en 2 segundos
+用 2 秒下放
+Опускайте 2 секунды
+
+Elbows drifting forward
+Ellebogen die naar voren glijden
+Dirseklerin öne kayması
+Ellbogen wandern nach vorn
+Codos que se adelantan
+手肘前移
+Локти уезжают вперёд
+
+Leaning back to get it up
+Achterover leunen om het omhoog te krijgen
+Kaldırmak için geriye yaslanmak
+Zurücklehnen, um es hochzubekommen
+Echarte atrás para subirlo
+后仰借力举起
+Отклоняться, чтобы поднять
+
+Thumbs stay on top
+Duimen blijven boven
+Baş parmaklar üstte kalsın
+Daumen bleiben oben
+Los pulgares siguen arriba
+拇指始终朝上
+Большие пальцы сверху
+
+Curl both or alternate
+Krul beide of om en om
+İkisini birden veya sırayla bük
+Beide zugleich oder abwechselnd
+Ambos a la vez o alternando
+双臂同做或交替
+Обе руки сразу или по очереди
+
+Short range at the bottom
+Klein bereik onderin
+Altta kısa hareket
+Kurzer Weg unten
+Recorrido corto abajo
+底部幅度不足
+Неполная амплитуда внизу
+
+Bench around 45–60°
+Bank rond 45–60°
+Sehpa yaklaşık 45–60°
+Bank etwa 45–60°
+Banco a unos 45–60°
+凳子约 45–60°
+Скамья около 45–60°
+
+Let your arms hang fully
+Laat je armen volledig hangen
+Kollar tam sarksın
+Arme ganz hängen lassen
+Deja colgar del todo los brazos
+手臂完全下垂
+Пусть руки свободно свисают
+
+Elbows swinging forward
+Ellebogen die naar voren zwaaien
+Dirseklerin öne savrulması
+Ellbogen schwingen nach vorn
+Codos que oscilan adelante
+手肘向前甩
+Локти болтаются вперёд
+
+Lifting your shoulders off the bench
+Je schouders van de bank tillen
+Omuzları sehpadan kaldırmak
+Schultern von der Bank heben
+Despegar los hombros del banco
+肩膀离开凳面
+Отрывать плечи от скамьи
+
+Stand close, elbows by your sides
+Sta dichtbij, ellebogen langs je zij
+Yakın dur, dirsekler yanlarda
+Nah stehen, Ellbogen an den Seiten
+Ponte cerca, codos a los costados
+靠近站立，手肘贴体侧
+Встаньте близко, локти у боков
+
+Stretch fully at the bottom
+Strek onderin volledig
+Altta tam esnet
+Unten voll strecken
+Estira del todo abajo
+底部完全伸展
+Внизу полностью растягивайтесь
+
+Leaning back against the weight
+Tegen het gewicht achterover leunen
+Ağırlığa karşı geriye yaslanmak
+Sich gegen das Gewicht zurücklehnen
+Echarte atrás contra el peso
+身体后仰对抗重量
+Отклоняться, противовесом тянуть
+
+Wrists curling in
+Polsen die inkrullen
+Bileklerin içe kıvrılması
+Handgelenke rollen ein
+Muñecas que se doblan hacia dentro
+手腕内勾
+Запястья заворачиваются внутрь
+
+Armpits snug on the top of the pad
+Oksels strak op de bovenkant van het kussen
+Koltuk altları pedin üstüne yaslı
+Achseln eng an der Polsteroberkante
+Axilas pegadas a la parte alta del apoyo
+腋下贴紧垫子上缘
+Подмышки плотно на краю подушки
+
+Go lighter than standing curls
+Neem lichter dan bij staande curls
+Ayakta curl'den daha hafif al
+Leichter als bei Curls im Stehen
+Más ligero que en curl de pie
+重量比站姿弯举轻
+Берите легче, чем стоя
+
+Dropping fast into locked elbows
+Snel vallen tot gestrekte ellebogen
+Hızla düşüp dirsekleri kilitlemek
+Schnell in gestreckte Ellbogen fallen
+Caer rápido hasta bloquear los codos
+快速下落锁死手肘
+Резко падать в выпрямленные локти
+
+Lifting your elbows off the pad
+Je ellebogen van het kussen tillen
+Dirsekleri pedden kaldırmak
+Ellbogen vom Polster heben
+Despegar los codos del apoyo
+手肘离开垫子
+Отрывать локти от подушки
+
+Grip shoulder-width
+Greep op schouderbreedte
+Omuz genişliğinde tutuş
+Schulterbreiter Griff
+Agarre al ancho de hombros
+握距与肩同宽
+Хват на ширине плеч
+
+Stand tall with soft knees
+Sta rechtop met zachte knieën
+Dik dur, dizler yumuşak
+Aufrecht stehen, Knie weich
+Erguido con rodillas suaves
+站直，膝微屈
+Стойте прямо, колени мягкие
+
+Hip swing
+Heupzwaai
+Kalça savurma
+Hüftschwung
+Impulso de cadera
+甩髋
+Раскачка тазом
+
+Elbows sliding back or forward
+Ellebogen die naar achter of voren glijden
+Dirseklerin geri veya öne kayması
+Ellbogen rutschen nach hinten oder vorn
+Codos que se van atrás o adelante
+手肘前后移动
+Локти ездят назад или вперёд
+
+Step on the band with both feet for more tension
+Ga met beide voeten op de band voor meer spanning
+Daha çok gerilim için lastiğe iki ayakla bas
+Mit beiden Füßen aufs Band für mehr Spannung
+Pisa la banda con ambos pies para más tensión
+双脚踩带增加张力
+Встаньте на резинку обеими ногами для натяжения
+
+Squeeze at the top
+Knijp bovenin
+Tepede sık
+Oben anspannen
+Aprieta arriba
+顶端收紧
+Сжимайте вверху
+
+Letting it snap down
+Hem omlaag laten klappen
+Birden aşağı bırakmak
+Runterschnappen lassen
+Dejar que baje de golpe
+任其猛地落下
+Давать резко падать
+
+Elbows moving
+Bewegende ellebogen
+Oynayan dirsekler
+Bewegte Ellbogen
+Codos que se mueven
+手肘晃动
+Локти двигаются
+
+Check the handle is strong
+Controleer of het handvat sterk is
+Sapın sağlam olduğunu kontrol et
+Prüfen, dass der Griff stabil ist
+Comprueba que el asa aguante
+确认提手结实
+Проверьте прочность ручки
+
+Add bottles to make it harder
+Voeg flessen toe om het zwaarder te maken
+Zorlaştırmak için şişe ekle
+Flaschen dazu, um es schwerer zu machen
+Añade botellas para que cueste más
+加瓶子增加难度
+Добавьте бутылки, чтобы усложнить
+
+Swinging the bag
+Met de tas zwaaien
+Çantayı savurmak
+Die Tasche schwingen
+Balancear la bolsa
+甩包
+Раскачивать сумку
+
+Jump or step to the top
+Spring of stap naar boven
+Zıplayarak veya basarak yukarı çık
+Nach oben springen oder steigen
+Salta o sube un escalón hasta arriba
+跳上或踩上到顶端
+Запрыгните или встаньте вверх
+
+Count 4 seconds down
+Tel 4 seconden omlaag
+İnerken 4 saniye say
+4 Sekunden abwärts zählen
+Cuenta 4 segundos al bajar
+下放时数 4 秒
+Считайте 4 секунды вниз
+
+Dropping the last part
+Het laatste stuk laten vallen
+Son kısmı bırakmak
+Das letzte Stück fallen lassen
+Soltar el último tramo
+最后一段直接掉下
+Бросать последний участок
+
+Shrugging at the bottom
+Onderin de schouders optrekken
+Altta omuz silkmek
+Unten die Schultern hochziehen
+Encoger hombros abajo
+底部耸肩
+Задирать плечи внизу
+
+Lean in slightly
+Leun iets naar voren
+Hafif öne eğil
+Leicht nach vorn lehnen
+Inclínate un poco
+略向前倾
+Чуть наклонитесь вперёд
+
+Fully straighten your arms
+Strek je armen volledig
+Kolları tam aç
+Arme ganz strecken
+Estira del todo los brazos
+手臂完全伸直
+Полностью разгибайте руки
+
+Elbows moving up and forward
+Ellebogen die omhoog en naar voren gaan
+Dirseklerin yukarı ve öne gitmesi
+Ellbogen wandern hoch und vor
+Codos que suben y se adelantan
+手肘向前上移动
+Локти уходят вверх и вперёд
+
+Using your body weight to push
+Met je lichaamsgewicht duwen
+Vücut ağırlığıyla bastırmak
+Mit Körpergewicht drücken
+Empujar con el peso del cuerpo
+用体重下压
+Давить весом тела
+
+Stagger your feet
+Zet je voeten in spreidstand
+Ayakları öne arkaya koy
+Füße versetzt stellen
+Coloca los pies escalonados
+双脚前后站立
+Поставьте ноги разножкой
+
+Only your forearms move
+Alleen je onderarmen bewegen
+Yalnızca ön kollar hareket eder
+Nur die Unterarme bewegen sich
+Solo se mueven los antebrazos
+只有前臂在动
+Двигаются только предплечья
+
+Cup the top plate with both hands
+Omvat de bovenste schijf met beide handen
+Üst plakayı iki elle kavra
+Die obere Scheibe mit beiden Händen umfassen
+Sujeta el disco superior con ambas manos
+双手托住上端配重片
+Обхватите верхний диск двумя руками
+
+Sit down if your back arches
+Ga zitten als je rug hol trekt
+Belin kavisleniyorsa otur
+Hinsetzen, wenn der Rücken ins Hohlkreuz geht
+Siéntate si se te arquea la espalda
+塌腰就改坐姿
+Если прогибается спина, сядьте
+
+Elbows drifting apart
+Ellebogen die uit elkaar gaan
+Dirseklerin ayrılması
+Ellbogen driften auseinander
+Codos que se separan
+手肘向外分开
+Локти расходятся
+
+Cutting the stretch short
+De rek inkorten
+Esnemeyi kısa kesmek
+Die Dehnung abkürzen
+Recortar el estiramiento
+拉伸不充分
+Урезать растяжение
+
+Upper arms tilted slightly back
+Bovenarmen iets naar achter gekanteld
+Üst kollar hafif geriye eğik
+Oberarme leicht nach hinten geneigt
+Brazos algo inclinados atrás
+上臂略向后倾
+Плечи чуть отклонены назад
+
+Start light and use a spotter
+Begin licht en gebruik een spotter
+Hafif başla, yardımcı kullan
+Leicht beginnen und Spotter nutzen
+Empieza ligero y con ayuda
+从轻重量开始并请人保护
+Начинайте легко и со страхующим
+
+Elbows flaring
+Uitwaaierende ellebogen
+Açılan dirsekler
+Ausgestellte Ellbogen
+Codos abiertos
+手肘外张
+Локти в стороны
+
+Turning it into a press
+Er een druk van maken
+Prese çevirmek
+Ein Drücken daraus machen
+Convertirlo en un press
+做成了推举
+Превращать в жим
+
+Shoulders down, away from your ears
+Schouders omlaag, weg van je oren
+Omuzlar aşağıda, kulaklardan uzak
+Schultern runter, weg von den Ohren
+Hombros abajo, lejos de las orejas
+肩下沉，远离耳朵
+Плечи вниз, подальше от ушей
+
+Stop at about 90° if your shoulders complain
+Stop rond 90° als je schouders klagen
+Omuz rahatsızsa 90°'de dur
+Bei Schulterbeschwerden bei etwa 90° stoppen
+Para a unos 90° si el hombro protesta
+肩膀不适就在约 90° 停
+Если плечам плохо, стоп около 90°
+
+Sinking very deep
+Heel diep wegzakken
+Çok derine çökmek
+Sehr tief absinken
+Hundirte muy abajo
+下得过深
+Проваливаться очень глубоко
+
+Swinging your legs
+Met je benen zwaaien
+Bacakları savurmak
+Mit den Beinen schwingen
+Balancear las piernas
+甩腿
+Раскачивать ноги
+
+Hands just inside shoulder width
+Handen net binnen schouderbreedte
+Eller omuzdan biraz dar
+Hände etwas enger als schulterbreit
+Manos algo más juntas que los hombros
+双手略窄于肩
+Ладони чуть уже плеч
+
+Elbows brush your ribs
+Ellebogen strijken langs je ribben
+Dirsekler kaburgalara sürtsün
+Ellbogen streifen die Rippen
+Los codos rozan las costillas
+手肘擦着肋部
+Локти скользят вдоль рёбер
+
+Hands touching in a tight diamond, hard on wrists
+Handen tegen elkaar in een smalle ruit, zwaar voor polsen
+Eller dar elmas şeklinde bitişik, bilekleri zorlar
+Hände eng als Raute, belastet die Handgelenke
+Manos juntas en rombo cerrado, duro para las muñecas
+双手拼成小菱形，手腕吃力
+Ладони тесным ромбом — нагрузка на запястья
+
+Keep your back close to the bench
+Houd je rug dicht bij de bank
+Sırtı sehpaya yakın tut
+Rücken nah an der Bank halten
+Mantén la espalda cerca del banco
+背部贴近凳子
+Спина близко к скамье
+
+Going too deep
+Te diep gaan
+Fazla derine inmek
+Zu tief gehen
+Bajar demasiado
+下得太深
+Опускаться слишком глубоко
+
+Anchor above head height
+Bevestig boven hoofdhoogte
+Baş üstünde sabitle
+Über Kopfhöhe befestigen
+Ancla por encima de la cabeza
+固定在高于头顶处
+Крепите выше головы
+
+Squeeze straight for a second
+Knijp gestrekt een seconde
+Kol düzken bir saniye sık
+Gestreckt eine Sekunde anspannen
+Aprieta un segundo con el brazo recto
+伸直时收紧一秒
+В выпрямлении сожмите на секунду
+
+Elbows lifting
+Ellebogen die omhoog komen
+Dirseklerin kalkması
+Ellbogen heben sich
+Codos que se levantan
+手肘抬起
+Локти задираются
+
+Letting the band pull you back fast
+Je snel door de band laten terugtrekken
+Lastiğin seni hızla geri çekmesine izin vermek
+Sich vom Band schnell zurückziehen lassen
+Dejar que la banda te devuelva rápido
+被弹力带快速拉回
+Давать резинке быстро тянуть обратно
+
+Upper arm level with your back
+Bovenarm gelijk met je rug
+Üst kol sırtla aynı hizada
+Oberarm auf Rückenhöhe
+Brazo al nivel de la espalda
+上臂与背齐平
+Плечо вровень со спиной
+
+Straighten fully
+Volledig strekken
+Tam aç
+Ganz strecken
+Estira del todo
+完全伸直
+Разгибайте полностью
+
+Swinging the whole arm
+De hele arm zwaaien
+Tüm kolu savurmak
+Den ganzen Arm schwingen
+Balancear todo el brazo
+整条手臂在甩
+Махать всей рукой
+
+Upper arm dropping
+Zakkende bovenarm
+Üst kolun düşmesi
+Absinkender Oberarm
+El brazo que se cae
+上臂下垂
+Плечо опускается
+
+Elbows under shoulders
+Ellebogen onder je schouders
+Dirsekler omuz altında
+Ellbogen unter den Schultern
+Codos bajo los hombros
+手肘在肩下方
+Локти под плечами
+
+Squeeze glutes and breathe
+Billen aanspannen en ademen
+Kalçayı sık ve nefes al
+Po anspannen und atmen
+Aprieta glúteos y respira
+夹臀并呼吸
+Сожмите ягодицы и дышите
+
+Holding your breath or looking up
+Je adem inhouden of omhoog kijken
+Nefes tutmak veya yukarı bakmak
+Luft anhalten oder hochschauen
+Aguantar la respiración o mirar arriba
+憋气或抬头
+Задерживать дыхание или смотреть вверх
+
+Breathe out as you reach
+Adem uit terwijl je reikt
+Uzanırken nefes ver
+Beim Ausstrecken ausatmen
+Exhala al estirarte
+伸出时呼气
+Выдыхайте, вытягиваясь
+
+Alternate sides
+Wissel van kant
+Tarafları sırayla değiştir
+Seiten abwechseln
+Alterna los lados
+两侧交替
+Чередуйте стороны
+
+Lower back lifting off the floor
+Onderrug komt van de vloer
+Belin yerden kalkması
+Unterer Rücken hebt vom Boden ab
+La lumbar se despega del suelo
+下背离地
+Поясница отрывается от пола
+
+Going fast
+Snel gaan
+Hızlı yapmak
+Schnell machen
+Ir deprisa
+做得太快
+Спешить
+
+Curl your hips up at the top
+Krul bovenin je heupen op
+Tepede kalçayı yukarı kıvır
+Oben die Hüfte einrollen
+Enrosca la cadera arriba
+顶端卷起骨盆
+Вверху подкручивайте таз
+
+Stop any swing before the next rep
+Stop elke zwaai vóór de volgende herhaling
+Sonraki tekrardan önce sallanmayı durdur
+Vor der nächsten Wdh. jedes Pendeln stoppen
+Frena el balanceo antes de la siguiente
+下一次前先停住摆动
+Гасите раскачку перед следующим повтором
+
+Only lifting from the hips with no curl
+Alleen vanuit de heupen heffen zonder te krullen
+Bükmeden yalnız kalçadan kaldırmak
+Nur aus der Hüfte heben ohne Einrollen
+Subir solo desde la cadera sin enroscar
+只抬髋不卷腹
+Поднимать только из таза без скручивания
+
+Hands stay by your head
+Handen blijven bij je hoofd
+Eller başın yanında kalsın
+Hände bleiben am Kopf
+Las manos junto a la cabeza
+双手保持在头侧
+Руки остаются у головы
+
+Curl your spine, don't just bow
+Rol je wervelkolom, niet alleen buigen
+Sadece eğilme, omurgayı kıvır
+Wirbelsäule einrollen, nicht nur beugen
+Enrosca la columna, no solo te inclines
+卷动脊柱，不只是鞠躬
+Скручивайте позвоночник, а не просто кланяйтесь
+
+Sitting back onto your heels
+Op je hielen gaan zitten
+Topuklara oturmak
+Auf die Fersen zurücksetzen
+Sentarte sobre los talones
+坐回脚跟
+Садиться на пятки
+
+Tuck your hips and squeeze your glutes
+Kantel je bekken en knijp je billen samen
+Leğeni içeri al, kalçayı sık
+Becken kippen und Po anspannen
+Mete la cadera y aprieta glúteos
+收骨盆并夹臀
+Подкрутите таз и сожмите ягодицы
+
+Start with a short range
+Begin met een klein bereik
+Kısa bir aralıkla başla
+Mit kleinem Weg beginnen
+Empieza con recorrido corto
+从小幅度开始
+Начните с малой амплитуды
+
+Rolling out further than you can come back
+Verder uitrollen dan je terug kunt
+Geri dönebileceğinden uzağa yuvarlanmak
+Weiter ausrollen, als du zurückkommst
+Rodar más lejos de lo que puedes volver
+滚得太远收不回
+Выкатываться дальше, чем сможете вернуться
+
+Stand side-on to the cable (drawn flat here)
+Sta zijwaarts naar de kabel (hier plat getekend)
+Kabloya yan dur (burada düz çizildi)
+Seitlich zum Kabel stehen (hier flach gezeichnet)
+De lado a la polea (aquí dibujado en plano)
+侧对绳索站立（此处为平面画法）
+Встаньте боком к блоку (здесь нарисовано плоско)
+
+Hold 2 seconds with arms straight
+Houd 2 seconden vast met gestrekte armen
+Kollar düzken 2 saniye tut
+2 Sekunden mit gestreckten Armen halten
+Aguanta 2 segundos con brazos rectos
+手臂伸直保持 2 秒
+Держите 2 секунды с прямыми руками
+
+Letting your body turn
+Je lichaam laten draaien
+Gövdenin dönmesine izin vermek
+Den Körper mitdrehen lassen
+Dejar que el cuerpo gire
+任身体跟着转
+Позволять корпусу поворачиваться
+
+Leaning away from the anchor
+Van het anker weg leunen
+Bağlantıdan uzağa yaslanmak
+Vom Anker weglehnen
+Inclinarte alejándote del anclaje
+身体倾离固定点
+Отклоняться от крепления
+
+Elbow under shoulder
+Elleboog onder de schouder
+Dirsek omuz altında
+Ellbogen unter der Schulter
+Codo bajo el hombro
+手肘在肩下
+Локоть под плечом
+
+Hips dropping
+Zakkende heupen
+Düşen kalça
+Absinkende Hüfte
+Cadera que se cae
+髋部下沉
+Таз проседает
+
+Rolling forward or back
+Naar voren of achter rollen
+Öne veya arkaya devrilmek
+Nach vorn oder hinten kippen
+Rodar adelante o atrás
+身体前后翻
+Заваливаться вперёд или назад
+
+Turn your back foot as you rotate
+Draai je achterste voet mee terwijl je roteert
+Dönerken arka ayağı da çevir
+Beim Drehen den hinteren Fuß mitdrehen
+Gira el pie de atrás al rotar
+旋转时后脚跟着转
+Поворачивая корпус, разворачивайте заднюю стопу
+
+Do both sides
+Doe beide kanten
+İki tarafı da yap
+Beide Seiten machen
+Haz los dos lados
+两侧都做
+Делайте обе стороны
+
+Pulling with the arms only
+Alleen met de armen trekken
+Yalnız kollarla çekmek
+Nur mit den Armen ziehen
+Tirar solo con los brazos
+只用手臂拉
+Тянуть только руками
+
+Twisting from the lower back
+Vanuit de onderrug draaien
+Belden dönmek
+Aus dem unteren Rücken drehen
+Girar desde la lumbar
+从下背扭转
+Крутиться поясницей
+
+Walk slowly with short steps
+Loop langzaam met korte stappen
+Kısa adımlarla yavaş yürü
+Langsam mit kurzen Schritten gehen
+Camina despacio con pasos cortos
+小步慢走
+Идите медленно короткими шагами
+
+Switch hands each length
+Wissel elke baan van hand
+Her turda el değiştir
+Jede Bahn die Hand wechseln
+Cambia de mano en cada largo
+每走一趟换手
+Меняйте руку на каждом отрезке
+
+Leaning away from the weight
+Van het gewicht weg leunen
+Ağırlığın tersine yaslanmak
+Vom Gewicht weglehnen
+Inclinarte alejándote del peso
+身体向重量反侧倾
+Отклоняться от веса
+
+Shrugging the loaded shoulder
+De belaste schouder optrekken
+Yüklü omuzu kaldırmak
+Die belastete Schulter hochziehen
+Encoger el hombro cargado
+负重侧耸肩
+Задирать нагруженное плечо
+
+Hands lightly behind your ears
+Handen licht achter je oren
+Eller hafifçe kulak arkasında
+Hände locker hinter den Ohren
+Manos suaves detrás de las orejas
+双手轻放耳后
+Ладони слегка за ушами
+
+Turn from your ribs
+Draai vanuit je ribben
+Kaburgalardan dön
+Aus den Rippen drehen
+Gira desde las costillas
+从胸廓转动
+Поворачивайтесь грудной клеткой
+
+Pulling on your neck
+Aan je nek trekken
+Boynu çekmek
+Am Nacken ziehen
+Tirar del cuello
+拉拽脖子
+Тянуть себя за шею
+
+Pedalling fast with no control
+Snel trappen zonder controle
+Kontrolsüz hızlı pedal çevirmek
+Schnell strampeln ohne Kontrolle
+Pedalear rápido sin control
+失控快蹬
+Быстро крутить без контроля
+
+Grip firmly and start with small reps
+Houd stevig vast en begin met kleine herhalingen
+Sıkı tut ve küçük tekrarlarla başla
+Fest greifen und klein beginnen
+Agarra fuerte y empieza con repeticiones cortas
+握紧，从小幅度开始
+Крепко держитесь и начинайте с малой амплитуды
+
+Lift towards one armpit
+Til naar één oksel toe
+Tek koltuk altına doğru kaldır
+Richtung eine Achsel heben
+Sube hacia una axila
+向一侧腋下方向抬
+Поднимайте к одной подмышке
+
+Swinging side to side
+Van links naar rechts zwaaien
+Sağa sola sallanmak
+Seitlich hin und her schwingen
+Balancearte de lado a lado
+左右摇摆
+Раскачиваться из стороны в сторону
+
