@@ -1938,3 +1938,1605 @@ Wofür steht „USB“?
 “USB”是什么的缩写？
 Как расшифровывается «USB»?
 
+# TropGames: trivia questions 2
+
+Which programming language is mainly used to style web pages?
+Welke programmeertaal gebruik je vooral om webpagina's op te maken?
+Web sayfalarını biçimlendirmek için başlıca hangi dil kullanılır?
+Welche Sprache nutzt man vor allem zum Gestalten von Webseiten?
+¿Qué lenguaje se usa sobre todo para dar estilo a las páginas web?
+网页样式主要用哪种语言编写？
+Какой язык в основном задаёт стиль веб-страниц?
+
+What was the first widely used graphical web browser (1993)?
+Wat was de eerste veelgebruikte grafische webbrowser (1993)?
+Yaygın kullanılan ilk grafik web tarayıcısı (1993) hangisiydi?
+Welcher war der erste weit verbreitete grafische Webbrowser (1993)?
+¿Cuál fue el primer navegador gráfico muy usado (1993)?
+第一款广泛使用的图形网页浏览器（1993 年）是什么？
+Какой был первый популярный графический браузер (1993)?
+
+In computing, what does "RAM" stand for?
+Waar staat "RAM" in de informatica voor?
+Bilişimde "RAM" neyin kısaltmasıdır?
+Wofür steht „RAM“ in der Informatik?
+En informática, ¿qué significa "RAM"?
+计算机中的“RAM”是什么的缩写？
+Как расшифровывается «RAM» в информатике?
+
+Which number system do computers use at their lowest level?
+Welk talstelsel gebruiken computers op het laagste niveau?
+Bilgisayarlar en alt düzeyde hangi sayı sistemini kullanır?
+Welches Zahlensystem nutzen Computer auf unterster Ebene?
+¿Qué sistema numérico usan las computadoras en el nivel más bajo?
+计算机最底层使用哪种数制？
+Какую систему счисления компьютеры используют на самом низком уровне?
+
+Python, the programming language, is named after…
+De programmeertaal Python is genoemd naar…
+Python programlama dili adını neyden alır?
+Die Programmiersprache Python ist benannt nach …
+El lenguaje Python debe su nombre a…
+编程语言 Python 得名于……
+Язык программирования Python назван в честь…
+
+What does "GPS" stand for?
+Waar staat "GPS" voor?
+"GPS" neyin kısaltmasıdır?
+Wofür steht „GPS“?
+¿Qué significa "GPS"?
+“GPS”是什么的缩写？
+Как расшифровывается «GPS»?
+
+Who created the Python programming language?
+Wie bedacht de programmeertaal Python?
+Python programlama dilini kim yarattı?
+Wer erfand die Programmiersprache Python?
+¿Quién creó el lenguaje Python?
+谁创造了 Python 语言？
+Кто создал язык Python?
+
+Who painted the Mona Lisa?
+Wie schilderde de Mona Lisa?
+Mona Lisa'yı kim yaptı?
+Wer malte die Mona Lisa?
+¿Quién pintó la Mona Lisa?
+《蒙娜丽莎》是谁画的？
+Кто написал «Мону Лизу»?
+
+Who painted "The Starry Night"?
+Wie schilderde "De sterrennacht"?
+"Yıldızlı Gece"yi kim yaptı?
+Wer malte „Die Sternennacht“?
+¿Quién pintó "La noche estrellada"?
+《星夜》是谁画的？
+Кто написал «Звёздную ночь»?
+
+Who wrote "Romeo and Juliet"?
+Wie schreef "Romeo en Julia"?
+"Romeo ve Juliet"i kim yazdı?
+Wer schrieb „Romeo und Julia“?
+¿Quién escribió "Romeo y Julieta"?
+《罗密欧与朱丽叶》是谁写的？
+Кто написал «Ромео и Джульетту»?
+
+Which composer became deaf but kept composing?
+Welke componist werd doof maar bleef componeren?
+Sağır olduğu halde beste yapmaya devam eden besteci kimdir?
+Welcher Komponist wurde taub und komponierte weiter?
+¿Qué compositor quedó sordo pero siguió componiendo?
+哪位作曲家失聪后仍继续创作？
+Какой композитор оглох, но продолжал сочинять?
+
+Who painted "Girl with a Pearl Earring"?
+Wie schilderde "Meisje met de parel"?
+"İnci Küpeli Kız"ı kim yaptı?
+Wer malte „Das Mädchen mit dem Perlenohrring“?
+¿Quién pintó "La joven de la perla"?
+《戴珍珠耳环的少女》是谁画的？
+Кто написал «Девушку с жемчужной серёжкой»?
+
+How many keys does a standard piano have?
+Hoeveel toetsen heeft een gewone piano?
+Standart bir piyanoda kaç tuş vardır?
+Wie viele Tasten hat ein normales Klavier?
+¿Cuántas teclas tiene un piano estándar?
+标准钢琴有多少个琴键？
+Сколько клавиш у стандартного фортепиано?
+
+Which art movement is Salvador Dalí famous for?
+Bij welke kunststroming hoort Salvador Dalí?
+Salvador Dalí hangi sanat akımıyla ünlüdür?
+Für welche Kunstrichtung ist Salvador Dalí berühmt?
+¿Por qué movimiento artístico es famoso Salvador Dalí?
+萨尔瓦多·达利以哪个艺术流派闻名？
+Каким направлением в искусстве прославился Сальвадор Дали?
+
+Who wrote "Don Quixote"?
+Wie schreef "Don Quichot"?
+"Don Kişot"u kim yazdı?
+Wer schrieb „Don Quijote“?
+¿Quién escribió "Don Quijote"?
+《堂吉诃德》是谁写的？
+Кто написал «Дон Кихота»?
+
+Who is the author of "1984"?
+Wie is de auteur van "1984"?
+"1984"ün yazarı kimdir?
+Wer ist der Autor von „1984“?
+¿Quién es el autor de "1984"?
+《1984》的作者是谁？
+Кто автор романа «1984»?
+
+Piet Mondrian is famous for paintings with…
+Piet Mondriaan is beroemd om schilderijen met…
+Piet Mondrian hangi tür resimlerle ünlüdür?
+Piet Mondrian ist berühmt für Bilder mit …
+Piet Mondrian es famoso por cuadros con…
+蒙德里安以什么样的画作闻名？
+Пит Мондриан известен картинами с…
+
+The Louvre museum is in which city?
+In welke stad staat het Louvre?
+Louvre Müzesi hangi şehirdedir?
+In welcher Stadt ist der Louvre?
+¿En qué ciudad está el Louvre?
+卢浮宫在哪座城市？
+В каком городе находится Лувр?
+
+Which instrument has 47 strings and pedals in a concert version?
+Welk instrument heeft in de concertversie 47 snaren en pedalen?
+Konser versiyonunda 47 teli ve pedalları olan çalgı hangisidir?
+Welches Instrument hat in der Konzertversion 47 Saiten und Pedale?
+¿Qué instrumento tiene 47 cuerdas y pedales en su versión de concierto?
+哪种乐器的音乐会型号有 47 根弦和踏板？
+У какого инструмента в концертной версии 47 струн и педали?
+
+Who composed "The Four Seasons"?
+Wie componeerde "De vier jaargetijden"?
+"Dört Mevsim"i kim besteledi?
+Wer komponierte „Die vier Jahreszeiten“?
+¿Quién compuso "Las cuatro estaciones"?
+《四季》是谁创作的？
+Кто сочинил «Времена года»?
+
+Which Greek poet is credited with the Iliad and the Odyssey?
+Aan welke Griekse dichter worden de Ilias en de Odyssee toegeschreven?
+İlyada ve Odysseia hangi Yunan şaire atfedilir?
+Welchem griechischen Dichter werden Ilias und Odyssee zugeschrieben?
+¿A qué poeta griego se atribuyen la Ilíada y la Odisea?
+《伊利亚特》和《奥德赛》相传是哪位希腊诗人所作？
+Какому греческому поэту приписывают «Илиаду» и «Одиссею»?
+
+What is the capital of Japan?
+Wat is de hoofdstad van Japan?
+Japonya'nın başkenti neresidir?
+Was ist die Hauptstadt Japans?
+¿Cuál es la capital de Japón?
+日本的首都是哪里？
+Какая столица Японии?
+
+Which continent has the most countries?
+Welk werelddeel heeft de meeste landen?
+En çok ülkeye sahip kıta hangisidir?
+Welcher Kontinent hat die meisten Länder?
+¿Qué continente tiene más países?
+哪个大洲的国家最多？
+На каком континенте больше всего стран?
+
+What is the deepest known point in the ocean?
+Wat is het diepste bekende punt in de oceaan?
+Okyanusta bilinen en derin nokta neresidir?
+Was ist der tiefste bekannte Punkt im Ozean?
+¿Cuál es el punto más profundo conocido del océano?
+海洋中已知最深处是哪里？
+Какая самая глубокая известная точка океана?
+
+What is the freezing point of water in Kelvin, roughly?
+Wat is ongeveer het vriespunt van water in Kelvin?
+Suyun donma noktası yaklaşık kaç Kelvin'dir?
+Wo liegt der Gefrierpunkt von Wasser ungefähr in Kelvin?
+¿Cuál es aproximadamente el punto de congelación del agua en kelvin?
+水的冰点大约是多少开尔文？
+При какой примерно температуре в кельвинах замерзает вода?
+
+Which particle in an atom carries a negative charge?
+Welk deeltje in een atoom heeft een negatieve lading?
+Atomda negatif yük taşıyan parçacık hangisidir?
+Welches Teilchen im Atom ist negativ geladen?
+¿Qué partícula del átomo tiene carga negativa?
+原子中带负电荷的粒子是什么？
+Какая частица атома заряжена отрицательно?
+
+What is the powerhouse of the cell?
+Wat is de energiecentrale van de cel?
+Hücrenin enerji santrali nedir?
+Was ist das Kraftwerk der Zelle?
+¿Cuál es la central energética de la célula?
+细胞的“发电站”是什么？
+Что называют «электростанцией» клетки?
+
+Which animal is called the “ship of the desert”?
+Welk dier heet het “schip van de woestijn”?
+“Çöl gemisi” denen hayvan hangisidir?
+Welches Tier nennt man das „Schiff der Wüste“?
+¿Qué animal se llama el "barco del desierto"?
+哪种动物被称为“沙漠之舟”？
+Какое животное называют «кораблём пустыни»?
+
+Which dwarf planet was reclassified from planet in 2006?
+Welke dwergplaneet verloor in 2006 zijn status als planeet?
+2006'da gezegenlikten cüce gezegene indirilen hangisidir?
+Welcher Zwergplanet verlor 2006 den Planetenstatus?
+¿Qué planeta enano dejó de ser planeta en 2006?
+哪颗矮行星在 2006 年被取消行星资格？
+Какую карликовую планету в 2006 году лишили статуса планеты?
+
+In basketball, how many points is a shot from behind the arc?
+Hoeveel punten is een schot van achter de driepuntslijn waard in basketbal?
+Basketbolda yayın gerisinden atılan basket kaç sayıdır?
+Wie viele Punkte zählt im Basketball ein Wurf hinter der Dreierlinie?
+En baloncesto, ¿cuántos puntos vale un tiro tras el arco?
+篮球三分线外投篮得几分？
+Сколько очков в баскетболе даёт бросок из-за дуги?
+
+Poutine (fries, cheese curds and gravy) comes from which country?
+Uit welk land komt poutine (friet, kaaskorrels en jus)?
+Poutine (patates, peynir lorları ve sos) hangi ülkenindir?
+Aus welchem Land kommt Poutine (Pommes, Käsebruch, Soße)?
+¿De qué país es la poutine (patatas, cuajada y salsa)?
+肉汁奶酪薯条（poutine）来自哪个国家？
+Из какой страны путин (картофель фри, сырные зёрна и подлива)?
+
+Which language is an official language in the most South American countries?
+Welke taal is in de meeste Zuid-Amerikaanse landen een officiële taal?
+Güney Amerika'da en çok ülkede resmî olan dil hangisidir?
+Welche Sprache ist in den meisten Ländern Südamerikas Amtssprache?
+¿Qué idioma es oficial en más países de Sudamérica?
+南美洲最多国家的官方语言是哪种？
+Какой язык официален в большинстве стран Южной Америки?
+
+What does "AI" stand for?
+Waar staat "AI" voor?
+"AI" neyin kısaltmasıdır?
+Wofür steht „AI“?
+¿Qué significa "AI"?
+“AI”是什么的缩写？
+Как расшифровывается «AI»?
+
+Which famous Norwegian painting shows a figure holding its face?
+Welk beroemd Noors schilderij toont een figuur die zijn gezicht vasthoudt?
+Yüzünü elleriyle tutan bir figürü gösteren ünlü Norveç tablosu hangisidir?
+Welches berühmte norwegische Gemälde zeigt eine Figur, die ihr Gesicht hält?
+¿Qué famoso cuadro noruego muestra una figura sujetándose la cara?
+哪幅挪威名画描绘了一个捂着脸的人？
+Какая знаменитая норвежская картина изображает фигуру, схватившуюся за лицо?
+
+Which country has the city of Kyoto?
+In welk land ligt de stad Kyoto?
+Kyoto şehri hangi ülkededir?
+In welchem Land liegt Kyoto?
+¿En qué país está la ciudad de Kioto?
+京都市在哪个国家？
+В какой стране находится город Киото?
+
+What is the capital of Spain?
+Wat is de hoofdstad van Spanje?
+İspanya'nın başkenti neresidir?
+Was ist die Hauptstadt Spaniens?
+¿Cuál es la capital de España?
+西班牙的首都是哪里？
+Какая столица Испании?
+
+What do bees collect to feed their larvae besides nectar?
+Wat verzamelen bijen naast nectar om hun larven te voeden?
+Arılar larvalarını beslemek için nektardan başka ne toplar?
+Was sammeln Bienen außer Nektar, um ihre Larven zu füttern?
+Además de néctar, ¿qué recogen las abejas para sus larvas?
+除花蜜外，蜜蜂还采集什么喂养幼虫？
+Что кроме нектара собирают пчёлы для личинок?
+
+Which metal is liquid at room temperature?
+Welk metaal is vloeibaar bij kamertemperatuur?
+Oda sıcaklığında sıvı olan metal hangisidir?
+Welches Metall ist bei Raumtemperatur flüssig?
+¿Qué metal es líquido a temperatura ambiente?
+哪种金属在室温下是液态？
+Какой металл жидкий при комнатной температуре?
+
+Which ancient wonder stood in the harbour of Rhodes?
+Welk wereldwonder stond in de haven van Rhodos?
+Rodos limanında hangi antik harika dururdu?
+Welches antike Weltwunder stand im Hafen von Rhodos?
+¿Qué maravilla antigua estaba en el puerto de Rodas?
+哪个古代奇迹矗立在罗德港？
+Какое чудо света стояло в гавани Родоса?
+
+Who was the first woman to win a Nobel Prize?
+Wie was de eerste vrouw die een Nobelprijs won?
+Nobel Ödülü kazanan ilk kadın kimdi?
+Wer war die erste Frau mit einem Nobelpreis?
+¿Quién fue la primera mujer en ganar un Nobel?
+第一位获得诺贝尔奖的女性是谁？
+Кто первой из женщин получил Нобелевскую премию?
+
+How many legs does an insect have?
+Hoeveel poten heeft een insect?
+Bir böceğin kaç bacağı vardır?
+Wie viele Beine hat ein Insekt?
+¿Cuántas patas tiene un insecto?
+昆虫有几条腿？
+Сколько ног у насекомого?
+
+What do caterpillars turn into?
+Waarin veranderen rupsen?
+Tırtıllar neye dönüşür?
+In was verwandeln sich Raupen?
+¿En qué se convierten las orugas?
+毛毛虫会变成什么？
+В кого превращаются гусеницы?
+
+What is the name of Earth's natural satellite?
+Hoe heet de natuurlijke satelliet van de aarde?
+Dünya'nın doğal uydusunun adı nedir?
+Wie heißt der natürliche Satellit der Erde?
+¿Cómo se llama el satélite natural de la Tierra?
+地球的天然卫星叫什么？
+Как называется естественный спутник Земли?
+
+In which sport would you use a shuttlecock?
+In welke sport gebruik je een shuttle?
+Tüy top hangi sporda kullanılır?
+In welcher Sportart benutzt man einen Federball?
+¿En qué deporte se usa un volante?
+哪项运动使用羽毛球？
+В каком спорте используют волан?
+
+How many squares are on a chessboard?
+Hoeveel velden heeft een schaakbord?
+Satranç tahtasında kaç kare vardır?
+Wie viele Felder hat ein Schachbrett?
+¿Cuántas casillas tiene un tablero de ajedrez?
+国际象棋棋盘有多少个格子？
+Сколько клеток на шахматной доске?
+
+What is the opposite of "ancient"?
+Wat is het tegenovergestelde van "oeroud"?
+"Antik" kelimesinin zıttı nedir?
+Was ist das Gegenteil von „uralt“?
+¿Qué es lo contrario de "antiguo"?
+“古老”的反义词是什么？
+Какое слово противоположно «древнему»?
+
+Which company makes the Android operating system?
+Welk bedrijf maakt het besturingssysteem Android?
+Android işletim sistemini hangi şirket yapar?
+Welche Firma entwickelt das Betriebssystem Android?
+¿Qué empresa crea el sistema operativo Android?
+Android 操作系统是哪家公司开发的？
+Какая компания делает операционную систему Android?
+
+Which instrument did Jimi Hendrix famously play?
+Welk instrument bespeelde Jimi Hendrix vooral?
+Jimi Hendrix hangi çalgıyla ünlüydü?
+Welches Instrument spielte Jimi Hendrix berühmt?
+¿Qué instrumento tocaba Jimi Hendrix?
+吉米·亨德里克斯以演奏哪种乐器闻名？
+На каком инструменте играл Джими Хендрикс?
+
+What is the capital of Egypt?
+Wat is de hoofdstad van Egypte?
+Mısır'ın başkenti neresidir?
+Was ist die Hauptstadt Ägyptens?
+¿Cuál es la capital de Egipto?
+埃及的首都是哪里？
+Какая столица Египта?
+
+Which is the longest river in Africa?
+Wat is de langste rivier van Afrika?
+Afrika'nın en uzun nehri hangisidir?
+Welcher ist der längste Fluss Afrikas?
+¿Cuál es el río más largo de África?
+非洲最长的河流是哪条？
+Какая река самая длинная в Африке?
+
+What is the capital of Argentina?
+Wat is de hoofdstad van Argentinië?
+Arjantin'in başkenti neresidir?
+Was ist die Hauptstadt Argentiniens?
+¿Cuál es la capital de Argentina?
+阿根廷的首都是哪里？
+Какая столица Аргентины?
+
+Which country has the largest area in the world?
+Welk land heeft het grootste oppervlak ter wereld?
+Dünyada yüzölçümü en büyük ülke hangisidir?
+Welches Land ist flächenmäßig das größte der Welt?
+¿Qué país tiene la mayor superficie del mundo?
+世界上面积最大的国家是哪个？
+Какая страна самая большая по площади?
+
+Which mountain range is traditionally seen as the border between Europe and Asia in Russia?
+Welke bergketen geldt in Rusland als grens tussen Europa en Azië?
+Rusya'da Avrupa ile Asya sınırı sayılan dağ sırası hangisidir?
+Welches Gebirge gilt in Russland als Grenze zwischen Europa und Asien?
+¿Qué cordillera se considera la frontera entre Europa y Asia en Rusia?
+在俄罗斯，哪条山脉被视为欧亚分界？
+Какой хребет в России считают границей Европы и Азии?
+
+What is the capital of India?
+Wat is de hoofdstad van India?
+Hindistan'ın başkenti neresidir?
+Was ist die Hauptstadt Indiens?
+¿Cuál es la capital de la India?
+印度的首都是哪里？
+Какая столица Индии?
+
+Since 2023, which country has the largest population in the world?
+Welk land heeft sinds 2023 de grootste bevolking ter wereld?
+2023'ten beri dünyanın en kalabalık ülkesi hangisidir?
+Welches Land hat seit 2023 die größte Bevölkerung der Welt?
+Desde 2023, ¿qué país tiene más habitantes del mundo?
+2023 年起，世界人口最多的国家是哪个？
+Какая страна с 2023 года самая населённая в мире?
+
+The Strait of Gibraltar separates Spain from which country?
+De Straat van Gibraltar scheidt Spanje van welk land?
+Cebelitarık Boğazı İspanya'yı hangi ülkeden ayırır?
+Die Straße von Gibraltar trennt Spanien von welchem Land?
+¿De qué país separa a España el estrecho de Gibraltar?
+直布罗陀海峡把西班牙与哪个国家隔开？
+От какой страны Гибралтарский пролив отделяет Испанию?
+
+What is the largest island in the world (not counting Australia)?
+Wat is het grootste eiland ter wereld (Australië niet meegerekend)?
+Dünyanın en büyük adası hangisidir (Avustralya hariç)?
+Welche ist die größte Insel der Welt (ohne Australien)?
+¿Cuál es la isla más grande del mundo (sin contar Australia)?
+世界上最大的岛屿是哪个（不算澳大利亚）？
+Какой самый большой остров в мире (не считая Австралии)?
+
+Which US state is made up entirely of islands?
+Welke Amerikaanse staat bestaat volledig uit eilanden?
+Tamamen adalardan oluşan ABD eyaleti hangisidir?
+Welcher US-Bundesstaat besteht nur aus Inseln?
+¿Qué estado de EE. UU. está formado solo por islas?
+美国哪个州完全由岛屿组成？
+Какой штат США целиком состоит из островов?
+
+What is the capital of Kenya?
+Wat is de hoofdstad van Kenia?
+Kenya'nın başkenti neresidir?
+Was ist die Hauptstadt Kenias?
+¿Cuál es la capital de Kenia?
+肯尼亚的首都是哪里？
+Какая столица Кении?
+
+Lake Titicaca lies on the border of Peru and which country?
+Het Titicacameer ligt op de grens van Peru en welk land?
+Titicaca Gölü Peru ile hangi ülkenin sınırındadır?
+Der Titicacasee liegt an der Grenze von Peru und welchem Land?
+El lago Titicaca está entre Perú y ¿qué país?
+的的喀喀湖位于秘鲁与哪个国家的边界？
+Озеро Титикака лежит на границе Перу и какой страны?
+
+Which is the largest country in South America?
+Wat is het grootste land van Zuid-Amerika?
+Güney Amerika'nın en büyük ülkesi hangisidir?
+Welches ist das größte Land Südamerikas?
+¿Cuál es el país más grande de Sudamérica?
+南美洲最大的国家是哪个？
+Какая страна самая большая в Южной Америке?
+
+What is the capital of Thailand?
+Wat is de hoofdstad van Thailand?
+Tayland'ın başkenti neresidir?
+Was ist die Hauptstadt Thailands?
+¿Cuál es la capital de Tailandia?
+泰国的首都是哪里？
+Какая столица Таиланда?
+
+Which body of water is so salty that people float in it easily?
+Welk water is zo zout dat je er makkelijk in drijft?
+İnsanların kolayca yüzdüğü kadar tuzlu olan su kütlesi hangisidir?
+Welches Gewässer ist so salzig, dass man leicht darin treibt?
+¿Qué masa de agua es tan salada que se flota fácilmente?
+哪片水域咸到人能轻松浮起？
+Какой водоём настолько солёный, что в нём легко держаться на воде?
+
+The Andes run along which side of South America?
+Langs welke kant van Zuid-Amerika lopen de Andes?
+And Dağları Güney Amerika'nın hangi kıyısı boyunca uzanır?
+An welcher Seite Südamerikas verlaufen die Anden?
+¿Por qué lado de Sudamérica corren los Andes?
+安第斯山脉沿南美洲哪一侧延伸？
+Вдоль какой стороны Южной Америки тянутся Анды?
+
+Which African country used to be called Abyssinia?
+Welk Afrikaans land heette vroeger Abessinië?
+Eskiden Habeşistan denen Afrika ülkesi hangisidir?
+Welches afrikanische Land hieß früher Abessinien?
+¿Qué país africano se llamaba antes Abisinia?
+哪个非洲国家旧称阿比西尼亚？
+Какая африканская страна раньше называлась Абиссинией?
+
+What is the capital of Mexico?
+Wat is de hoofdstad van Mexico?
+Meksika'nın başkenti neresidir?
+Was ist die Hauptstadt Mexikos?
+¿Cuál es la capital de México?
+墨西哥的首都是哪里？
+Какая столица Мексики?
+
+Which is the largest lake in Africa?
+Wat is het grootste meer van Afrika?
+Afrika'nın en büyük gölü hangisidir?
+Welcher ist der größte See Afrikas?
+¿Cuál es el lago más grande de África?
+非洲最大的湖泊是哪个？
+Какое озеро самое большое в Африке?
+
+What is the capital of Portugal?
+Wat is de hoofdstad van Portugal?
+Portekiz'in başkenti neresidir?
+Was ist die Hauptstadt Portugals?
+¿Cuál es la capital de Portugal?
+葡萄牙的首都是哪里？
+Какая столица Португалии?
+
+Which waterfall on the Zambia–Zimbabwe border is called "the smoke that thunders"?
+Welke waterval op de grens van Zambia en Zimbabwe heet "de donderende rook"?
+Zambiya–Zimbabve sınırında "gürleyen duman" denen şelale hangisidir?
+Welcher Wasserfall an der Grenze Sambia–Simbabwe heißt „donnernder Rauch“?
+¿Qué catarata entre Zambia y Zimbabue se llama "el humo que truena"?
+赞比亚与津巴布韦边境哪个瀑布被称为“轰鸣的烟雾”？
+Какой водопад на границе Замбии и Зимбабве зовут «гремящим дымом»?
+
+In which country is the Great Barrier Reef?
+In welk land ligt het Groot Barrièrerif?
+Büyük Set Resifi hangi ülkededir?
+In welchem Land liegt das Great Barrier Reef?
+¿En qué país está la Gran Barrera de Coral?
+大堡礁在哪个国家？
+В какой стране Большой Барьерный риф?
+
+What is the capital of Norway?
+Wat is de hoofdstad van Noorwegen?
+Norveç'in başkenti neresidir?
+Was ist die Hauptstadt Norwegens?
+¿Cuál es la capital de Noruega?
+挪威的首都是哪里？
+Какая столица Норвегии?
+
+Which country is completely surrounded by South Africa?
+Welk land is volledig omsloten door Zuid-Afrika?
+Tamamen Güney Afrika ile çevrili ülke hangisidir?
+Welches Land ist vollständig von Südafrika umgeben?
+¿Qué país está totalmente rodeado por Sudáfrica?
+哪个国家完全被南非包围？
+Какая страна полностью окружена ЮАР?
+
+What is the highest waterfall in the world?
+Wat is de hoogste waterval ter wereld?
+Dünyanın en yüksek şelalesi hangisidir?
+Welcher ist der höchste Wasserfall der Welt?
+¿Cuál es la cascada más alta del mundo?
+世界上最高的瀑布是哪个？
+Какой водопад самый высокий в мире?
+
+What is the capital of Vietnam?
+Wat is de hoofdstad van Vietnam?
+Vietnam'ın başkenti neresidir?
+Was ist die Hauptstadt Vietnams?
+¿Cuál es la capital de Vietnam?
+越南的首都是哪里？
+Какая столица Вьетнама?
+
+What is the chemical symbol for iron?
+Wat is het chemische symbool voor ijzer?
+Demirin kimyasal sembolü nedir?
+Was ist das chemische Zeichen für Eisen?
+¿Cuál es el símbolo químico del hierro?
+铁的化学符号是什么？
+Каков химический символ железа?
+
+What is the most common element in the universe?
+Wat is het meest voorkomende element in het heelal?
+Evrende en bol element hangisidir?
+Welches Element ist im Universum am häufigsten?
+¿Cuál es el elemento más común del universo?
+宇宙中含量最多的元素是什么？
+Какой элемент самый распространённый во Вселенной?
+
+What is the SI unit of force?
+Wat is de SI-eenheid van kracht?
+Kuvvetin SI birimi nedir?
+Was ist die SI-Einheit der Kraft?
+¿Cuál es la unidad SI de fuerza?
+力的国际单位是什么？
+Какова единица силы в СИ?
+
+What is the chemical symbol for sodium?
+Wat is het chemische symbool voor natrium?
+Sodyumun kimyasal sembolü nedir?
+Was ist das chemische Zeichen für Natrium?
+¿Cuál es el símbolo químico del sodio?
+钠的化学符号是什么？
+Каков химический символ натрия?
+
+Which organ pumps blood around the body?
+Welk orgaan pompt bloed door het lichaam?
+Kanı vücuda pompalayan organ hangisidir?
+Welches Organ pumpt das Blut durch den Körper?
+¿Qué órgano bombea la sangre por el cuerpo?
+哪个器官把血液泵送到全身？
+Какой орган качает кровь по телу?
+
+Who developed the theory of relativity?
+Wie ontwikkelde de relativiteitstheorie?
+Görelilik kuramını kim geliştirdi?
+Wer entwickelte die Relativitätstheorie?
+¿Quién desarrolló la teoría de la relatividad?
+相对论是谁提出的？
+Кто создал теорию относительности?
+
+Which part of the eye changes size to control how much light gets in?
+Welk deel van het oog verandert van grootte om het licht te regelen?
+Gözün hangi kısmı içeri giren ışığı ayarlamak için büyüyüp küçülür?
+Welcher Teil des Auges ändert seine Größe, um das Licht zu regeln?
+¿Qué parte del ojo cambia de tamaño para regular la luz?
+眼睛哪个部分通过改变大小控制进光量？
+Какая часть глаза меняет размер, регулируя свет?
+
+What is the smallest bone in the human body?
+Wat is het kleinste botje van het menselijk lichaam?
+İnsan vücudundaki en küçük kemik hangisidir?
+Welches ist der kleinste Knochen des Menschen?
+¿Cuál es el hueso más pequeño del cuerpo humano?
+人体最小的骨头是什么？
+Какая кость человека самая маленькая?
+
+What is normal human body temperature, roughly?
+Wat is ongeveer de normale lichaamstemperatuur van de mens?
+Normal insan vücut sıcaklığı yaklaşık kaçtır?
+Wie hoch ist ungefähr die normale Körpertemperatur?
+¿Cuál es aproximadamente la temperatura corporal normal?
+人体正常体温大约是多少？
+Какова примерно нормальная температура тела?
+
+What kind of energy does a moving object have?
+Wat voor energie heeft een bewegend voorwerp?
+Hareket eden bir cisim hangi enerjiye sahiptir?
+Welche Energie hat ein bewegter Körper?
+¿Qué tipo de energía tiene un objeto en movimiento?
+运动中的物体具有什么能？
+Какая энергия есть у движущегося тела?
+
+Who is famous for the theory of evolution by natural selection?
+Wie is beroemd om de evolutietheorie door natuurlijke selectie?
+Doğal seçilimle evrim kuramıyla ünlü kimdir?
+Wer ist berühmt für die Evolutionstheorie durch natürliche Selektion?
+¿Quién es famoso por la teoría de la evolución por selección natural?
+谁以自然选择进化论闻名？
+Кто известен теорией эволюции путём естественного отбора?
+
+What is the chemical symbol for potassium?
+Wat is het chemische symbool voor kalium?
+Potasyumun kimyasal sembolü nedir?
+Was ist das chemische Zeichen für Kalium?
+¿Cuál es el símbolo químico del potasio?
+钾的化学符号是什么？
+Каков химический символ калия?
+
+How many teeth does an adult usually have, including wisdom teeth?
+Hoeveel tanden heeft een volwassene gewoonlijk, met verstandskiezen?
+Bir yetişkinde yirmi yaş dişleri dahil genelde kaç diş vardır?
+Wie viele Zähne hat ein Erwachsener meist, inklusive Weisheitszähne?
+¿Cuántos dientes suele tener un adulto, con las muelas del juicio?
+成年人通常有多少颗牙（含智齿）？
+Сколько зубов обычно у взрослого, включая зубы мудрости?
+
+Which blood cells fight infections?
+Welke bloedcellen bestrijden infecties?
+Enfeksiyonlarla savaşan kan hücreleri hangileridir?
+Welche Blutzellen bekämpfen Infektionen?
+¿Qué células de la sangre combaten las infecciones?
+哪种血细胞抵抗感染？
+Какие клетки крови борются с инфекциями?
+
+At sea level, water boils at what temperature in Celsius?
+Bij welke temperatuur in Celsius kookt water op zeeniveau?
+Deniz seviyesinde su kaç santigratta kaynar?
+Bei wie viel Grad Celsius siedet Wasser auf Meereshöhe?
+A nivel del mar, ¿a cuántos grados Celsius hierve el agua?
+在海平面，水的沸点是多少摄氏度？
+При какой температуре по Цельсию кипит вода на уровне моря?
+
+Which gas makes up about 21 % of the air?
+Welk gas vormt ongeveer 21 % van de lucht?
+Havanın yaklaşık %21'ini oluşturan gaz hangisidir?
+Welches Gas macht etwa 21 % der Luft aus?
+¿Qué gas forma cerca del 21 % del aire?
+哪种气体约占空气的 21%？
+Какой газ составляет около 21% воздуха?
+
+Who created the periodic table in 1869?
+Wie maakte in 1869 het periodiek systeem?
+1869'da periyodik tabloyu kim oluşturdu?
+Wer erstellte 1869 das Periodensystem?
+¿Quién creó la tabla periódica en 1869?
+1869 年谁创制了元素周期表？
+Кто в 1869 году создал периодическую таблицу?
+
+What is the largest internal organ of the human body?
+Wat is het grootste inwendige orgaan van de mens?
+İnsan vücudunun en büyük iç organı hangisidir?
+Welches ist das größte innere Organ des Menschen?
+¿Cuál es el órgano interno más grande del cuerpo?
+人体最大的内脏器官是什么？
+Какой внутренний орган человека самый крупный?
+
+What does a seismograph record?
+Wat registreert een seismograaf?
+Sismograf neyi kaydeder?
+Was zeichnet ein Seismograf auf?
+¿Qué registra un sismógrafo?
+地震仪记录什么？
+Что регистрирует сейсмограф?
+
+Citrus fruits are famous for which vitamin?
+Om welke vitamine zijn citrusvruchten bekend?
+Narenciyeler hangi vitaminiyle ünlüdür?
+Für welches Vitamin sind Zitrusfrüchte bekannt?
+¿Por qué vitamina son famosos los cítricos?
+柑橘类水果以富含哪种维生素闻名？
+Каким витамином славятся цитрусовые?
+
+What is the study of earthquakes called?
+Hoe heet de studie van aardbevingen?
+Deprem bilimine ne denir?
+Wie heißt die Erdbebenkunde?
+¿Cómo se llama el estudio de los terremotos?
+研究地震的学科叫什么？
+Как называется наука о землетрясениях?
+
+What is the centre of an atom called?
+Hoe heet het midden van een atoom?
+Atomun merkezine ne denir?
+Wie heißt das Zentrum eines Atoms?
+¿Cómo se llama el centro del átomo?
+原子的中心叫什么？
+Как называется центр атома?
+
+Which instrument is used to look at very small things like cells?
+Met welk instrument bekijk je heel kleine dingen zoals cellen?
+Hücre gibi çok küçük şeylere hangi araçla bakılır?
+Mit welchem Gerät betrachtet man winzige Dinge wie Zellen?
+¿Con qué instrumento se ven cosas muy pequeñas como las células?
+观察细胞等微小物体用什么仪器？
+Каким прибором рассматривают очень мелкое, например клетки?
+
+What does a doctor use a stethoscope for?
+Waarvoor gebruikt een arts een stethoscoop?
+Doktor stetoskopu ne için kullanır?
+Wozu benutzt ein Arzt ein Stethoskop?
+¿Para qué usa un médico el estetoscopio?
+医生用听诊器做什么？
+Зачем врачу стетоскоп?
+
+Which metal is the best common conductor of electricity?
+Welk metaal geleidt elektriciteit het best (van de gewone metalen)?
+Yaygın metaller içinde elektriği en iyi ileten hangisidir?
+Welches gängige Metall leitet Strom am besten?
+¿Qué metal común conduce mejor la electricidad?
+常见金属中导电性最好的是哪种？
+Какой из обычных металлов лучше всего проводит ток?
+
+What is the name for animals that eat both plants and meat?
+Hoe heten dieren die zowel planten als vlees eten?
+Hem bitki hem et yiyen hayvanlara ne denir?
+Wie nennt man Tiere, die Pflanzen und Fleisch fressen?
+¿Cómo se llaman los animales que comen plantas y carne?
+既吃植物又吃肉的动物叫什么？
+Как называют животных, едящих растения и мясо?
+
+Who was the first President of the United States?
+Wie was de eerste president van de Verenigde Staten?
+ABD'nin ilk başkanı kimdi?
+Wer war der erste Präsident der USA?
+¿Quién fue el primer presidente de EE. UU.?
+美国第一任总统是谁？
+Кто был первым президентом США?
+
+In which year did World War I begin?
+In welk jaar begon de Eerste Wereldoorlog?
+Birinci Dünya Savaşı hangi yıl başladı?
+In welchem Jahr begann der Erste Weltkrieg?
+¿En qué año empezó la Primera Guerra Mundial?
+第一次世界大战在哪一年爆发？
+В каком году началась Первая мировая война?
+
+Which French emperor was defeated at Waterloo in 1815?
+Welke Franse keizer werd in 1815 bij Waterloo verslagen?
+1815'te Waterloo'da yenilen Fransız imparatoru kimdi?
+Welcher französische Kaiser wurde 1815 bei Waterloo geschlagen?
+¿Qué emperador francés fue derrotado en Waterloo en 1815?
+1815 年在滑铁卢战败的法国皇帝是谁？
+Какой французский император проиграл при Ватерлоо в 1815 году?
+
+Which Roman city was buried by the eruption of Mount Vesuvius in 79 AD?
+Welke Romeinse stad werd in 79 n.Chr. bedolven door de Vesuvius?
+MS 79'da Vezüv'ün patlamasıyla gömülen Roma şehri hangisidir?
+Welche römische Stadt wurde 79 n. Chr. vom Vesuv verschüttet?
+¿Qué ciudad romana sepultó el Vesubio en el año 79?
+公元 79 年被维苏威火山掩埋的罗马城市是哪座？
+Какой римский город засыпал Везувий в 79 году?
+
+Who was the first female Prime Minister of the United Kingdom?
+Wie was de eerste vrouwelijke premier van het Verenigd Koninkrijk?
+Birleşik Krallık'ın ilk kadın başbakanı kimdi?
+Wer war die erste Premierministerin Großbritanniens?
+¿Quién fue la primera mujer primer ministro del Reino Unido?
+英国第一位女首相是谁？
+Кто стала первой женщиной-премьером Великобритании?
+
+The Cold War was mainly between the United States and…
+De Koude Oorlog was vooral tussen de Verenigde Staten en…
+Soğuk Savaş esas olarak ABD ile kim arasındaydı?
+Der Kalte Krieg fand vor allem zwischen den USA und … statt
+La Guerra Fría fue principalmente entre EE. UU. y…
+冷战主要发生在美国与……之间
+Холодная война шла в основном между США и…
+
+Who led India's non-violent struggle for independence?
+Wie leidde India's geweldloze strijd voor onafhankelijkheid?
+Hindistan'ın şiddetsiz bağımsızlık mücadelesine kim önderlik etti?
+Wer führte Indiens gewaltlosen Unabhängigkeitskampf?
+¿Quién lideró la lucha no violenta por la independencia de la India?
+谁领导了印度的非暴力独立运动？
+Кто возглавил ненасильственную борьбу Индии за независимость?
+
+Nelson Mandela became president of which country in 1994?
+Van welk land werd Nelson Mandela in 1994 president?
+Nelson Mandela 1994'te hangi ülkenin devlet başkanı oldu?
+Von welchem Land wurde Nelson Mandela 1994 Präsident?
+¿De qué país fue presidente Nelson Mandela en 1994?
+1994 年纳尔逊·曼德拉成为哪个国家的总统？
+Президентом какой страны стал Нельсон Мандела в 1994 году?
+
+Who built the Colosseum?
+Wie bouwden het Colosseum?
+Kolezyum'u kim inşa etti?
+Wer baute das Kolosseum?
+¿Quiénes construyeron el Coliseo?
+斗兽场是谁建造的？
+Кто построил Колизей?
+
+In which year did people first land on the Moon?
+In welk jaar landden er voor het eerst mensen op de maan?
+İnsanlar Ay'a ilk kez hangi yıl indi?
+In welchem Jahr landeten erstmals Menschen auf dem Mond?
+¿En qué año llegaron las primeras personas a la Luna?
+人类首次登月是在哪一年？
+В каком году люди впервые высадились на Луну?
+
+Which English queen ruled when the Spanish Armada was defeated in 1588?
+Welke Engelse koningin regeerde toen de Spaanse Armada in 1588 werd verslagen?
+1588'de İspanyol Armadası yenildiğinde İngiltere'de hangi kraliçe vardı?
+Welche englische Königin regierte, als die Armada 1588 besiegt wurde?
+¿Qué reina inglesa gobernaba cuando cayó la Armada en 1588?
+1588 年西班牙无敌舰队战败时在位的英国女王是谁？
+Какая королева правила Англией при разгроме Армады в 1588 году?
+
+Whose assassination in Sarajevo in 1914 sparked World War I?
+Wiens moord in Sarajevo in 1914 leidde tot de Eerste Wereldoorlog?
+1914'te Saraybosna'da kimin suikastı Birinci Dünya Savaşı'nı başlattı?
+Wessen Ermordung 1914 in Sarajevo löste den Ersten Weltkrieg aus?
+¿El asesinato de quién en Sarajevo en 1914 desató la I Guerra Mundial?
+1914 年谁在萨拉热窝遇刺引发了一战？
+Чьё убийство в Сараеве в 1914 году стало поводом к Первой мировой?
+
+In which country did the Renaissance begin?
+In welk land begon de renaissance?
+Rönesans hangi ülkede başladı?
+In welchem Land begann die Renaissance?
+¿En qué país comenzó el Renacimiento?
+文艺复兴起源于哪个国家？
+В какой стране началось Возрождение?
+
+Whose expedition was the first to sail around the world (1519–1522)?
+Wiens expeditie voer als eerste de wereld rond (1519–1522)?
+Dünyanın çevresini ilk dolaşan sefer kime aitti (1519–1522)?
+Wessen Expedition umsegelte als erste die Welt (1519–1522)?
+¿De quién fue la primera expedición que dio la vuelta al mundo (1519–1522)?
+首次环球航行（1519–1522）是谁的探险队？
+Чья экспедиция первой обошла вокруг света (1519–1522)?
+
+Which ship carried the Pilgrims to North America in 1620?
+Welk schip bracht in 1620 de Pilgrims naar Noord-Amerika?
+1620'de Hacıları Kuzey Amerika'ya hangi gemi taşıdı?
+Welches Schiff brachte 1620 die Pilgerväter nach Nordamerika?
+¿Qué barco llevó a los Peregrinos a América en 1620?
+1620 年哪艘船把清教徒送到北美？
+Какой корабль доставил пилигримов в Америку в 1620 году?
+
+Who led the Soviet Union during World War II?
+Wie leidde de Sovjet-Unie tijdens de Tweede Wereldoorlog?
+İkinci Dünya Savaşı'nda Sovyetler Birliği'ni kim yönetti?
+Wer führte die Sowjetunion im Zweiten Weltkrieg?
+¿Quién dirigió la URSS durante la II Guerra Mundial?
+二战期间苏联的领导人是谁？
+Кто возглавлял СССР во Второй мировой войне?
+
+What was the ancient trade route between China and the Mediterranean called?
+Hoe heette de oude handelsroute tussen China en de Middellandse Zee?
+Çin ile Akdeniz arasındaki eski ticaret yoluna ne denirdi?
+Wie hieß der alte Handelsweg zwischen China und dem Mittelmeer?
+¿Cómo se llamaba la antigua ruta comercial entre China y el Mediterráneo?
+连接中国与地中海的古代商路叫什么？
+Как называли древний торговый путь из Китая к Средиземному морю?
+
+Which US president issued the Emancipation Proclamation?
+Welke Amerikaanse president vaardigde de Emancipatieproclamatie uit?
+Kölelerin özgürlüğü bildirisini hangi ABD başkanı yayımladı?
+Welcher US-Präsident erließ die Emanzipationsproklamation?
+¿Qué presidente de EE. UU. firmó la Proclamación de Emancipación?
+哪位美国总统发布了《解放黑人奴隶宣言》？
+Какой президент США издал Прокламацию об освобождении рабов?
+
+In which year was the American Declaration of Independence signed?
+In welk jaar werd de Amerikaanse Onafhankelijkheidsverklaring ondertekend?
+Amerikan Bağımsızlık Bildirgesi hangi yıl imzalandı?
+In welchem Jahr wurde die US-Unabhängigkeitserklärung unterzeichnet?
+¿En qué año se firmó la Declaración de Independencia de EE. UU.?
+美国《独立宣言》在哪一年签署？
+В каком году подписали Декларацию независимости США?
+
+Which Egyptian queen allied with Julius Caesar and Mark Antony?
+Welke Egyptische koningin verbond zich met Julius Caesar en Marcus Antonius?
+Julius Caesar ve Marcus Antonius ile ittifak kuran Mısır kraliçesi kimdi?
+Welche ägyptische Königin verbündete sich mit Caesar und Marcus Antonius?
+¿Qué reina egipcia se alió con Julio César y Marco Antonio?
+哪位埃及女王与凯撒和安东尼结盟？
+Какая царица Египта была союзницей Цезаря и Марка Антония?
+
+The Magna Carta of 1215 was agreed in which country?
+In welk land werd de Magna Carta van 1215 overeengekomen?
+1215 tarihli Magna Carta hangi ülkede kabul edildi?
+In welchem Land wurde 1215 die Magna Carta vereinbart?
+¿En qué país se acordó la Carta Magna de 1215?
+1215 年的《大宪章》在哪个国家订立？
+В какой стране приняли Великую хартию вольностей 1215 года?
+
+Which civilisation invented cuneiform writing?
+Welke beschaving vond het spijkerschrift uit?
+Çivi yazısını hangi uygarlık icat etti?
+Welche Kultur erfand die Keilschrift?
+¿Qué civilización inventó la escritura cuneiforme?
+楔形文字是哪个文明发明的？
+Какая цивилизация изобрела клинопись?
+
+Which famous emperor of France crowned himself in 1804?
+Welke beroemde keizer van Frankrijk kroonde zichzelf in 1804?
+1804'te kendi kendine taç giyen ünlü Fransız imparatoru kimdi?
+Welcher berühmte Kaiser Frankreichs krönte sich 1804 selbst?
+¿Qué famoso emperador francés se coronó a sí mismo en 1804?
+哪位法国皇帝在 1804 年自己加冕？
+Какой французский император сам себя короновал в 1804 году?
+
+What was the name of the plague that killed millions in Europe in the 1340s?
+Hoe heette de plaag die in de jaren 1340 miljoenen Europeanen doodde?
+1340'larda Avrupa'da milyonlarca kişiyi öldüren salgının adı neydi?
+Wie hieß die Seuche, die in den 1340ern Millionen in Europa tötete?
+¿Cómo se llamó la peste que mató a millones en Europa en los años 1340?
+14 世纪 40 年代导致欧洲数百万人死亡的瘟疫叫什么？
+Как называлась чума, унёсшая миллионы в Европе в 1340-х?
+
+Which wall in China was built over centuries to keep out invaders?
+Welke muur in China werd eeuwenlang gebouwd om indringers buiten te houden?
+İşgalcileri uzak tutmak için Çin'de yüzyıllarca hangi set inşa edildi?
+Welche Mauer wurde in China jahrhundertelang gegen Eindringlinge gebaut?
+¿Qué muralla se construyó durante siglos en China contra invasores?
+中国历经数百年修筑以抵御入侵者的是哪道墙？
+Какую стену веками строили в Китае от захватчиков?
+
+The Aztec Empire was centred in which present-day country?
+In welk huidig land lag het hart van het Azteekse rijk?
+Aztek İmparatorluğu bugünkü hangi ülke merkezliydi?
+In welchem heutigen Land lag das Zentrum des Aztekenreichs?
+¿En qué país actual estaba el centro del Imperio azteca?
+阿兹特克帝国的中心在今天哪个国家？
+На территории какой современной страны был центр империи ацтеков?
+
+What is the largest land animal?
+Wat is het grootste landdier?
+En büyük kara hayvanı hangisidir?
+Welches ist das größte Landtier?
+¿Cuál es el animal terrestre más grande?
+陆地上最大的动物是什么？
+Какое животное на суше самое крупное?
+
+How many legs does a crab have, counting its claws?
+Hoeveel poten heeft een krab, met de scharen mee?
+Bir yengecin kıskaçlar dahil kaç bacağı vardır?
+Wie viele Beine hat eine Krabbe, Scheren mitgezählt?
+¿Cuántas patas tiene un cangrejo, contando las pinzas?
+螃蟹连钳子在内有几条腿？
+Сколько ног у краба, считая клешни?
+
+Which animal is known as the "king of the jungle"?
+Welk dier heet de "koning van de jungle"?
+"Ormanlar kralı" denen hayvan hangisidir?
+Welches Tier heißt „König des Dschungels“?
+¿Qué animal es el "rey de la selva"?
+哪种动物被称为“丛林之王”？
+Кого называют «царём джунглей»?
+
+What is a baby frog called?
+Hoe heet een babykikker?
+Yavru kurbağaya ne denir?
+Wie heißt ein junger Frosch?
+¿Cómo se llama la cría de la rana?
+青蛙的幼体叫什么？
+Как называется детёныш лягушки?
+
+Which mammal lays eggs?
+Welk zoogdier legt eieren?
+Yumurtlayan memeli hangisidir?
+Welches Säugetier legt Eier?
+¿Qué mamífero pone huevos?
+哪种哺乳动物会下蛋？
+Какое млекопитающее откладывает яйца?
+
+Which bird is a symbol of peace?
+Welke vogel is een symbool van vrede?
+Barışın simgesi olan kuş hangisidir?
+Welcher Vogel ist ein Friedenssymbol?
+¿Qué ave es símbolo de la paz?
+哪种鸟是和平的象征？
+Какая птица — символ мира?
+
+Which insect produces silk?
+Welk insect produceert zijde?
+İpek üreten böcek hangisidir?
+Welches Insekt erzeugt Seide?
+¿Qué insecto produce la seda?
+哪种昆虫吐丝？
+Какое насекомое производит шёлк?
+
+How many arms does a starfish usually have?
+Hoeveel armen heeft een zeester meestal?
+Bir deniz yıldızının genelde kaç kolu vardır?
+Wie viele Arme hat ein Seestern meist?
+¿Cuántos brazos suele tener una estrella de mar?
+海星通常有几条腕？
+Сколько лучей обычно у морской звезды?
+
+What do herbivores eat?
+Wat eten planteneters?
+Otçullar ne yer?
+Was fressen Pflanzenfresser?
+¿Qué comen los herbívoros?
+食草动物吃什么？
+Что едят травоядные?
+
+Which reptile is famous for changing colour?
+Welk reptiel staat bekend om het veranderen van kleur?
+Renk değiştirmesiyle ünlü sürüngen hangisidir?
+Welches Reptil ist für Farbwechsel berühmt?
+¿Qué reptil es famoso por cambiar de color?
+哪种爬行动物以变色闻名？
+Какая рептилия известна сменой цвета?
+
+Which is the largest species of penguin?
+Wat is de grootste pinguïnsoort?
+En büyük penguen türü hangisidir?
+Welche ist die größte Pinguinart?
+¿Cuál es la especie de pingüino más grande?
+体型最大的企鹅是哪种？
+Какой вид пингвинов самый крупный?
+
+What is the largest wild cat of the Americas?
+Wat is de grootste wilde kat van Amerika?
+Amerika kıtasının en büyük yaban kedisi hangisidir?
+Welche ist die größte Wildkatze Amerikas?
+¿Cuál es el felino salvaje más grande de América?
+美洲最大的野生猫科动物是什么？
+Какая дикая кошка самая крупная в Америке?
+
+Which tree's leaf is on the flag of Canada?
+Het blad van welke boom staat op de vlag van Canada?
+Kanada bayrağında hangi ağacın yaprağı vardır?
+Das Blatt welches Baumes ziert Kanadas Flagge?
+¿La hoja de qué árbol está en la bandera de Canadá?
+加拿大国旗上是哪种树的叶子？
+Лист какого дерева на флаге Канады?
+
+What is the fastest bird in a dive?
+Wat is de snelste vogel in duikvlucht?
+Dalışta en hızlı kuş hangisidir?
+Welcher Vogel ist im Sturzflug am schnellsten?
+¿Cuál es el ave más rápida en picado?
+俯冲速度最快的鸟是什么？
+Какая птица самая быстрая в пикировании?
+
+A group of lions is called a…
+Een groep leeuwen heet in het Engels een…
+Aslan grubuna İngilizcede ne denir?
+Eine Gruppe Löwen heißt auf Englisch …
+Un grupo de leones se llama en inglés…
+一群狮子在英语里叫……
+Группа львов по-английски называется…
+
+Which African animal has black-and-white stripes?
+Welk Afrikaans dier heeft zwart-witte strepen?
+Siyah-beyaz çizgili Afrika hayvanı hangisidir?
+Welches afrikanische Tier hat schwarz-weiße Streifen?
+¿Qué animal africano tiene rayas blancas y negras?
+哪种非洲动物有黑白条纹？
+У какого африканского животного чёрно-белые полосы?
+
+What do koalas mainly eat?
+Wat eten koala's vooral?
+Koalalar başlıca ne yer?
+Was fressen Koalas hauptsächlich?
+¿Qué comen sobre todo los koalas?
+考拉主要吃什么？
+Чем в основном питаются коалы?
+
+Which sea animal has eight arms and no tentacles?
+Welk zeedier heeft acht armen en geen tentakels?
+Sekiz kolu olan ama dokunacı olmayan deniz canlısı hangisidir?
+Welches Meerestier hat acht Arme und keine Tentakel?
+¿Qué animal marino tiene ocho brazos y ningún tentáculo?
+哪种海洋动物有八条腕而没有触手？
+У какого морского животного восемь рук и нет щупалец?
+
+Which is the largest primate?
+Wat is de grootste primaat?
+En büyük primat hangisidir?
+Welcher ist der größte Primat?
+¿Cuál es el primate más grande?
+体型最大的灵长类动物是什么？
+Какой примат самый крупный?
+
+An animal that is active at night is called…
+Een dier dat 's nachts actief is heet…
+Gece etkin olan hayvana ne denir?
+Ein nachts aktives Tier heißt …
+Un animal activo de noche se llama…
+夜间活动的动物称为……
+Животное, активное ночью, называют…
+
+Which part of a plant makes most of its food by photosynthesis?
+Welk deel van een plant maakt het meeste voedsel via fotosynthese?
+Bitkinin fotosentezle en çok besin üreten kısmı hangisidir?
+Welcher Pflanzenteil bildet durch Photosynthese die meiste Nahrung?
+¿Qué parte de la planta produce la mayor parte del alimento?
+植物的哪个部分通过光合作用制造最多养分？
+Какая часть растения производит больше всего пищи фотосинтезом?
+
+Which tree species grows the tallest?
+Welke boomsoort wordt het hoogst?
+En uzun boya ulaşan ağaç türü hangisidir?
+Welche Baumart wird am höchsten?
+¿Qué especie de árbol crece más alto?
+哪种树长得最高？
+Какой вид деревьев самый высокий?
+
+What does a caterpillar make before it becomes a butterfly?
+Wat maakt een rups voordat hij een vlinder wordt?
+Tırtıl kelebek olmadan önce ne yapar?
+Was bildet eine Raupe, bevor sie zum Schmetterling wird?
+¿Qué forma una oruga antes de ser mariposa?
+毛毛虫变蝴蝶前会结什么？
+Что делает гусеница, прежде чем стать бабочкой?
+
+What was the first artificial satellite, launched in 1957?
+Wat was de eerste kunstmaan, gelanceerd in 1957?
+1957'de fırlatılan ilk yapay uydu hangisiydi?
+Was war der erste künstliche Satellit (1957)?
+¿Cuál fue el primer satélite artificial, lanzado en 1957?
+1957 年发射的第一颗人造卫星是什么？
+Какой был первый искусственный спутник (1957)?
+
+Which planet is famous for its Great Red Spot?
+Welke planeet is beroemd om zijn Grote Rode Vlek?
+Büyük Kırmızı Leke'siyle ünlü gezegen hangisidir?
+Welcher Planet ist für seinen Großen Roten Fleck berühmt?
+¿Qué planeta es famoso por su Gran Mancha Roja?
+哪颗行星以“大红斑”闻名？
+Какая планета известна Большим красным пятном?
+
+Which planet is farthest from the Sun?
+Welke planeet staat het verst van de zon?
+Güneş'e en uzak gezegen hangisidir?
+Welcher Planet ist am weitesten von der Sonne entfernt?
+¿Qué planeta está más lejos del Sol?
+离太阳最远的行星是哪颗？
+Какая планета дальше всех от Солнца?
+
+What is the boundary around a black hole beyond which nothing can escape?
+Wat is de grens rond een zwart gat waarvoorbij niets kan ontsnappen?
+Kara deliğin çevresinde hiçbir şeyin kaçamadığı sınır nedir?
+Wie heißt die Grenze um ein Schwarzes Loch, hinter der nichts entkommt?
+¿Cómo se llama el límite de un agujero negro del que nada escapa?
+黑洞周围任何东西都无法逃脱的边界叫什么？
+Как называется граница чёрной дыры, из-за которой ничто не вырвется?
+
+Which planet is known to have the most moons?
+Van welke planeet zijn de meeste manen bekend?
+En çok uydusu bilinen gezegen hangisidir?
+Von welchem Planeten sind die meisten Monde bekannt?
+¿Qué planeta tiene más lunas conocidas?
+已知卫星最多的行星是哪颗？
+У какой планеты известно больше всего спутников?
+
+What was the name of NASA's programme that landed people on the Moon?
+Hoe heette het NASA-programma dat mensen op de maan zette?
+İnsanları Ay'a indiren NASA programının adı neydi?
+Wie hieß das NASA-Programm, das Menschen auf den Mond brachte?
+¿Cómo se llamó el programa de la NASA que llevó personas a la Luna?
+NASA 载人登月计划叫什么？
+Как называлась программа НАСА, высадившая людей на Луну?
+
+Who was the first woman in space?
+Wie was de eerste vrouw in de ruimte?
+Uzaya çıkan ilk kadın kimdi?
+Wer war die erste Frau im All?
+¿Quién fue la primera mujer en el espacio?
+第一位进入太空的女性是谁？
+Кто была первой женщиной в космосе?
+
+What is a "shooting star" really?
+Wat is een "vallende ster" eigenlijk?
+"Kayan yıldız" aslında nedir?
+Was ist eine „Sternschnuppe“ wirklich?
+¿Qué es en realidad una "estrella fugaz"?
+“流星”其实是什么？
+Что такое «падающая звезда» на самом деле?
+
+Which planet is the brightest in the night sky?
+Welke planeet is het helderst aan de nachthemel?
+Gece gökyüzünde en parlak gezegen hangisidir?
+Welcher Planet leuchtet am Nachthimmel am hellsten?
+¿Qué planeta brilla más en el cielo nocturno?
+夜空中最亮的行星是哪颗？
+Какая планета ярче всех на ночном небе?
+
+How long does Earth take to go once around the Sun?
+Hoe lang doet de aarde over één rondje om de zon?
+Dünya Güneş'in çevresini ne kadar sürede döner?
+Wie lange braucht die Erde für eine Runde um die Sonne?
+¿Cuánto tarda la Tierra en dar una vuelta al Sol?
+地球绕太阳一圈需要多久？
+За сколько Земля делает оборот вокруг Солнца?
+
+What is the nearest large spiral galaxy to the Milky Way?
+Wat is het dichtstbijzijnde grote spiraalstelsel bij de Melkweg?
+Samanyolu'na en yakın büyük sarmal galaksi hangisidir?
+Welche große Spiralgalaxie ist der Milchstraße am nächsten?
+¿Cuál es la gran galaxia espiral más cercana a la Vía Láctea?
+离银河系最近的大型旋涡星系是哪个？
+Какая крупная спиральная галактика ближе всего к Млечному Пути?
+
+What is the Sun mainly made of?
+Waaruit bestaat de zon vooral?
+Güneş başlıca neden oluşur?
+Woraus besteht die Sonne hauptsächlich?
+¿De qué está hecho principalmente el Sol?
+太阳主要由什么构成？
+Из чего в основном состоит Солнце?
+
+Which planet takes longer to spin around once than to go around the Sun?
+Welke planeet doet er langer over om te draaien dan om de zon te gaan?
+Kendi çevresinde dönüşü Güneş turundan uzun süren gezegen hangisidir?
+Welcher Planet braucht für eine Drehung länger als für den Sonnenumlauf?
+¿Qué planeta tarda más en girar sobre sí mismo que en orbitar el Sol?
+哪颗行星自转一周比公转一周还久？
+Какая планета вращается вокруг оси дольше, чем обращается вокруг Солнца?
+
+Roughly how high above Earth does the International Space Station orbit?
+Hoe hoog boven de aarde draait het ISS ongeveer?
+Uluslararası Uzay İstasyonu yaklaşık ne kadar yüksekte döner?
+In welcher Höhe kreist die ISS ungefähr?
+¿A qué altura aproximada orbita la Estación Espacial Internacional?
+国际空间站大约在地球上方多高的轨道运行？
+На какой примерно высоте летает МКС?
+
+Which mission first landed people on the Moon?
+Welke missie zette de eerste mensen op de maan?
+İnsanları Ay'a ilk indiren görev hangisiydi?
+Welche Mission brachte die ersten Menschen auf den Mond?
+¿Qué misión llevó a las primeras personas a la Luna?
+哪次任务首次载人登月？
+Какая миссия впервые высадила людей на Луну?
+
+What is the huge explosion of a dying star called?
+Hoe heet de enorme explosie van een stervende ster?
+Ölen bir yıldızın dev patlamasına ne denir?
+Wie heißt die gewaltige Explosion eines sterbenden Sterns?
+¿Cómo se llama la enorme explosión de una estrella moribunda?
+垂死恒星的剧烈爆炸叫什么？
+Как называется мощный взрыв умирающей звезды?
+
+Which planet is called Earth's "twin" because of its similar size?
+Welke planeet heet de "tweeling" van de aarde door zijn vergelijkbare grootte?
+Benzer boyutu nedeniyle Dünya'nın "ikizi" denen gezegen hangisidir?
+Welcher Planet gilt wegen seiner Größe als „Zwilling“ der Erde?
+¿Qué planeta se llama el "gemelo" de la Tierra por su tamaño?
+哪颗行星因大小相近被称为地球的“孪生兄弟”？
+Какую планету из-за схожего размера зовут «близнецом» Земли?
+
+What is the largest object in the asteroid belt?
+Wat is het grootste object in de planetoïdengordel?
+Asteroit kuşağındaki en büyük cisim hangisidir?
+Was ist das größte Objekt im Asteroidengürtel?
+¿Cuál es el objeto más grande del cinturón de asteroides?
+小行星带中最大的天体是什么？
+Какой объект самый крупный в поясе астероидов?
+
+Halley's Comet comes back into view about every…
+De komeet van Halley wordt weer zichtbaar ongeveer om de…
+Halley kuyrukluyıldızı yaklaşık kaç yılda bir görünür?
+Der Halleysche Komet erscheint etwa alle …
+El cometa Halley vuelve a verse aproximadamente cada…
+哈雷彗星大约每隔多久回归一次？
+Комета Галлея возвращается примерно каждые…
+
+Which spacecraft is the most distant human-made object?
+Welk ruimtevaartuig is het verst verwijderde door mensen gemaakte object?
+İnsan yapımı en uzak cisim hangi uzay aracıdır?
+Welche Raumsonde ist das am weitesten entfernte Objekt von Menschenhand?
+¿Qué nave es el objeto humano más distante?
+哪艘航天器是离地球最远的人造物体？
+Какой аппарат — самый далёкий созданный человеком объект?
+
+What do we call a group of stars that forms a pattern in the sky?
+Hoe noem je een groep sterren die een patroon vormt?
+Gökyüzünde desen oluşturan yıldız grubuna ne denir?
+Wie nennt man eine Sterngruppe, die ein Muster bildet?
+¿Cómo se llama un grupo de estrellas que forma una figura?
+组成图案的一群星星叫什么？
+Как называют группу звёзд, образующую фигуру?
+
+How many players does each basketball team have on the court?
+Hoeveel spelers heeft elk basketbalteam op het veld?
+Basketbolda her takımda sahada kaç oyuncu olur?
+Wie viele Spieler hat jedes Basketballteam auf dem Feld?
+¿Cuántos jugadores tiene cada equipo de baloncesto en la cancha?
+篮球每队场上几人？
+Сколько игроков каждой баскетбольной команды на площадке?
+
+Which country developed the sport of judo?
+Welk land ontwikkelde de sport judo?
+Judo sporunu hangi ülke geliştirdi?
+In welchem Land wurde Judo entwickelt?
+¿Qué país creó el judo?
+柔道是哪个国家发明的？
+Какая страна создала дзюдо?
+
+The Stanley Cup is the top prize in which sport?
+In welke sport is de Stanley Cup de hoofdprijs?
+Stanley Kupası hangi sporun en büyük ödülüdür?
+In welcher Sportart ist der Stanley Cup der höchste Preis?
+¿En qué deporte es la Copa Stanley el máximo trofeo?
+斯坦利杯是哪项运动的最高奖项？
+В каком спорте главный трофей — Кубок Стэнли?
+
+How many holes are in a standard round of golf?
+Hoeveel holes telt een standaard golfronde?
+Standart bir golf turunda kaç çukur vardır?
+Wie viele Löcher hat eine normale Golfrunde?
+¿Cuántos hoyos tiene una ronda estándar de golf?
+一轮标准高尔夫有几个洞？
+Сколько лунок в стандартном раунде гольфа?
+
+Which tennis Grand Slam is played on grass in London?
+Welke tennisgrandslam wordt in Londen op gras gespeeld?
+Londra'da çimde oynanan tenis Grand Slam turnuvası hangisidir?
+Welches Grand-Slam-Turnier wird in London auf Rasen gespielt?
+¿Qué Grand Slam se juega sobre hierba en Londres?
+在伦敦草地上举行的网球大满贯是哪项？
+Какой турнир «Большого шлема» играют на траве в Лондоне?
+
+How many players does a volleyball team have on court?
+Hoeveel spelers heeft een volleybalteam in het veld?
+Voleybolda bir takımda sahada kaç oyuncu olur?
+Wie viele Spieler hat ein Volleyballteam auf dem Feld?
+¿Cuántos jugadores tiene un equipo de voleibol en la pista?
+排球每队场上几人？
+Сколько игроков волейбольной команды на площадке?
+
+The Ryder Cup is a team competition in which sport?
+In welke sport is de Ryder Cup een teamcompetitie?
+Ryder Cup hangi sporun takım yarışmasıdır?
+In welcher Sportart ist der Ryder Cup ein Teamwettbewerb?
+¿En qué deporte es la Ryder Cup una competición por equipos?
+莱德杯是哪项运动的团体赛？
+В каком спорте разыгрывают командный Кубок Райдера?
+
+What colour jersey does the overall leader of the Tour de France wear?
+Welke kleur trui draagt de klassementsleider in de Tour de France?
+Fransa Bisiklet Turu'nda genel lider hangi renk mayo giyer?
+Welche Trikotfarbe trägt der Gesamtführende der Tour de France?
+¿De qué color es el maillot del líder del Tour de Francia?
+环法自行车赛总成绩领先者穿什么颜色的领骑衫？
+Какого цвета майка лидера общего зачёта «Тур де Франс»?
+
+How many balls are in a standard over in cricket?
+Hoeveel ballen zitten er in een standaard over bij cricket?
+Kriket'te standart bir over kaç toptur?
+Wie viele Bälle hat ein normales Over beim Cricket?
+¿Cuántas bolas tiene un over estándar en críquet?
+板球中一个标准回合（over）投几个球？
+Сколько подач в стандартном овере в крикете?
+
+Which country hosted the 2016 Summer Olympics?
+Welk land organiseerde de Olympische Zomerspelen van 2016?
+2016 Yaz Olimpiyatları'na hangi ülke ev sahipliği yaptı?
+Welches Land richtete die Olympischen Sommerspiele 2016 aus?
+¿Qué país organizó los Juegos Olímpicos de 2016?
+2016 年夏季奥运会由哪个国家主办？
+Какая страна принимала летнюю Олимпиаду 2016 года?
+
+Which boxer called himself "The Greatest"?
+Welke bokser noemde zichzelf "The Greatest"?
+Kendine "En Büyük" diyen boksör kimdi?
+Welcher Boxer nannte sich „The Greatest“?
+¿Qué boxeador se llamaba a sí mismo "El más grande"?
+哪位拳击手自称“最伟大的人”？
+Какой боксёр называл себя «Величайшим»?
+
+How many points is a field goal worth in American football?
+Hoeveel punten is een fieldgoal waard in American football?
+Amerikan futbolunda field goal kaç sayıdır?
+Wie viele Punkte zählt ein Field Goal im American Football?
+¿Cuántos puntos vale un gol de campo en fútbol americano?
+美式橄榄球射门得几分？
+Сколько очков даёт филд-гол в американском футболе?
+
+How many players does each team have on the field in rugby union?
+Hoeveel spelers heeft elk rugby-unionteam op het veld?
+Rugby union'da her takımda sahada kaç oyuncu olur?
+Wie viele Spieler hat jedes Team im Rugby Union auf dem Feld?
+¿Cuántos jugadores tiene cada equipo de rugby union en el campo?
+联合式橄榄球每队场上几人？
+Сколько игроков в команде регби-15 на поле?
+
+Which swimmer has won the most Olympic medals?
+Welke zwemmer won de meeste olympische medailles?
+En çok olimpiyat madalyası kazanan yüzücü kimdir?
+Welcher Schwimmer gewann die meisten olympischen Medaillen?
+¿Qué nadador ha ganado más medallas olímpicas?
+哪位游泳运动员赢得的奥运奖牌最多？
+Какой пловец завоевал больше всех олимпийских медалей?
+
+Usain Bolt is famous for which event?
+Met welk onderdeel is Usain Bolt beroemd geworden?
+Usain Bolt hangi dalda ünlüdür?
+Für welche Disziplin ist Usain Bolt berühmt?
+¿Por qué prueba es famoso Usain Bolt?
+尤塞恩·博尔特以哪个项目闻名？
+Какой дисциплиной прославился Усэйн Болт?
+
+In baseball, how many strikes make an out?
+Hoeveel strikes maken een uit bij honkbal?
+Beyzbolda kaç strike bir out eder?
+Wie viele Strikes ergeben beim Baseball ein Out?
+¿Cuántos strikes hacen un out en béisbol?
+棒球中几个好球算出局？
+Сколько страйков дают аут в бейсболе?
+
+In which sport do players hit a puck?
+In welke sport slaan spelers tegen een puck?
+Oyuncular hangi sporda pak'a vurur?
+In welcher Sportart schlagen die Spieler einen Puck?
+¿En qué deporte los jugadores golpean un disco (puck)?
+哪项运动中选手击打冰球？
+В каком спорте бьют по шайбе?
+
+How long is an Olympic swimming pool?
+Hoe lang is een olympisch zwembad?
+Olimpik yüzme havuzu kaç metredir?
+Wie lang ist ein olympisches Schwimmbecken?
+¿Cuánto mide una piscina olímpica?
+奥运会游泳池有多长？
+Какова длина олимпийского бассейна?
+
+Which country won the first FIFA World Cup in 1930?
+Welk land won in 1930 het eerste WK voetbal?
+1930'daki ilk FIFA Dünya Kupası'nı hangi ülke kazandı?
+Welches Land gewann 1930 die erste Fußball-WM?
+¿Qué país ganó el primer Mundial en 1930?
+1930 年首届世界杯冠军是哪个国家？
+Какая страна выиграла первый чемпионат мира по футболу (1930)?
+
+Which traditional Japanese sport features very heavy wrestlers in a ring?
+Welke traditionele Japanse sport heeft heel zware worstelaars in een ring?
+Ringde çok iri güreşçilerin yer aldığı geleneksel Japon sporu hangisidir?
+Welcher traditionelle japanische Sport hat sehr schwere Ringer im Ring?
+¿Qué deporte tradicional japonés tiene luchadores muy pesados en un ring?
+哪项日本传统运动有体型巨大的力士在土俵上较量？
+В каком японском традиционном спорте борются очень тяжёлые борцы?
+
+In which sport can you score a try?
+In welke sport kun je een try scoren?
+Hangi sporda try yapılır?
+In welcher Sportart kann man einen Versuch (Try) legen?
+¿En qué deporte se puede anotar un ensayo (try)?
+哪项运动可以“达阵”（try）？
+В каком спорте можно занести попытку (try)?
+
+How many minutes is a standard football (soccer) match, not counting added time?
+Hoeveel minuten duurt een gewone voetbalwedstrijd, zonder blessuretijd?
+Normal bir futbol maçı uzatmalar hariç kaç dakikadır?
+Wie viele Minuten dauert ein Fußballspiel ohne Nachspielzeit?
+¿Cuántos minutos dura un partido de fútbol sin el descuento?
+一场常规足球比赛（不含补时）多少分钟？
+Сколько минут длится футбольный матч без добавленного времени?
+
+Which country is the home of pizza?
+Welk land is de bakermat van pizza?
+Pizzanın anavatanı hangi ülkedir?
+Welches Land ist die Heimat der Pizza?
+¿Qué país es la cuna de la pizza?
+比萨的故乡是哪个国家？
+Какая страна — родина пиццы?
+
+What kind of food is brie?
+Wat voor soort eten is brie?
+Brie nasıl bir yiyecektir?
+Was für ein Lebensmittel ist Brie?
+¿Qué tipo de alimento es el brie?
+布里（brie）是哪类食物？
+Что за продукт бри?
+
+Which fruit has its seeds on the outside?
+Welke vrucht heeft zijn zaadjes aan de buitenkant?
+Çekirdekleri dışında olan meyve hangisidir?
+Welche Frucht trägt ihre Samen außen?
+¿Qué fruta tiene las semillas por fuera?
+哪种水果的种子长在外面？
+У какого плода семена снаружи?
+
+Which vegetable is used to make sauerkraut?
+Van welke groente wordt zuurkool gemaakt?
+Lahana turşusu (sauerkraut) hangi sebzeden yapılır?
+Aus welchem Gemüse wird Sauerkraut gemacht?
+¿Con qué verdura se hace el chucrut?
+德国酸菜是用什么蔬菜做的？
+Из какого овоща делают квашеную капусту по-немецки?
+
+Corn tortillas come from the cooking of which country?
+Maïstortilla's komen uit de keuken van welk land?
+Mısır tortillaları hangi ülkenin mutfağındandır?
+Aus der Küche welchen Landes kommen Maistortillas?
+¿De la cocina de qué país vienen las tortillas de maíz?
+玉米薄饼出自哪国菜？
+Из кухни какой страны кукурузные тортильи?
+
+What is the main herb in traditional Genoese pesto?
+Wat is het belangrijkste kruid in traditionele Genuese pesto?
+Geleneksel Ceneviz pestosunun ana otu hangisidir?
+Was ist das Hauptkraut im traditionellen Pesto genovese?
+¿Cuál es la hierba principal del pesto genovés tradicional?
+传统热那亚青酱的主要香草是什么？
+Какая главная трава в традиционном генуэзском песто?
+
+Which drink is made from fermented grapes?
+Welke drank wordt van gegiste druiven gemaakt?
+Fermente üzümden hangi içecek yapılır?
+Welches Getränk entsteht aus vergorenen Trauben?
+¿Qué bebida se hace con uvas fermentadas?
+哪种饮料由葡萄发酵制成？
+Какой напиток делают из перебродившего винограда?
+
+Which country produces the most coffee?
+Welk land produceert de meeste koffie?
+En çok kahve üreten ülke hangisidir?
+Welches Land produziert am meisten Kaffee?
+¿Qué país produce más café?
+哪个国家咖啡产量最高？
+Какая страна производит больше всего кофе?
+
