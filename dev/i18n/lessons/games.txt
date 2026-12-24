@@ -25610,3 +25610,1085 @@ Fila {n}, columna {n1}, {x}
 第 {n} 行第 {n1} 列，{x}
 Строка {n}, столбец {n1}, {x}
 
+# TropGames: timeline events
+
+The first recorded ancient Olympic Games
+De eerste opgetekende antieke Olympische Spelen
+Kayıtlı ilk antik Olimpiyat Oyunları
+Die ersten belegten antiken Olympischen Spiele
+Los primeros Juegos Olímpicos antiguos registrados
+有记录的首届古代奥运会
+Первые известные античные Олимпийские игры
+
+Rome is founded, by tradition
+Rome wordt gesticht, volgens de overlevering
+Roma'nın geleneksel kuruluşu
+Rom wird der Überlieferung nach gegründet
+Se funda Roma, según la tradición
+传说中的罗马建城
+Основание Рима, по преданию
+
+The Battle of Marathon
+De slag bij Marathon
+Maraton Savaşı
+Die Schlacht bei Marathon
+La batalla de Maratón
+马拉松战役
+Марафонская битва
+
+Alexander the Great dies
+Alexander de Grote sterft
+Büyük İskender ölür
+Alexander der Große stirbt
+Muere Alejandro Magno
+亚历山大大帝去世
+Смерть Александра Македонского
+
+Julius Caesar is murdered
+Julius Caesar wordt vermoord
+Jül Sezar suikasta uğrar
+Julius Caesar wird ermordet
+Julio César es asesinado
+恺撒遇刺
+Убийство Юлия Цезаря
+
+Vesuvius buries Pompeii
+De Vesuvius bedelft Pompeï
+Vezüv, Pompeii'yi gömer
+Der Vesuv begräbt Pompeji
+El Vesubio sepulta Pompeya
+维苏威火山掩埋庞贝
+Везувий погребает Помпеи
+
+The last Western Roman emperor falls
+De laatste West-Romeinse keizer valt
+Son Batı Roma imparatoru devrilir
+Der letzte weströmische Kaiser wird abgesetzt
+Cae el último emperador romano de Occidente
+西罗马末代皇帝被废
+Свергнут последний западноримский император
+
+Muhammad moves to Medina, year 1 of the Islamic calendar
+Mohammed trekt naar Medina, jaar 1 van de islamitische kalender
+Muhammed Medine'ye hicret eder, Hicri takvimin 1. yılı
+Mohammed zieht nach Medina, Jahr 1 des islamischen Kalenders
+Mahoma se traslada a Medina, año 1 del calendario islámico
+穆罕默德迁往麦地那，伊斯兰历元年
+Мухаммед переселяется в Медину, 1-й год хиджры
+
+Charlemagne is crowned emperor
+Karel de Grote wordt tot keizer gekroond
+Şarlman imparator olarak taç giyer
+Karl der Große wird zum Kaiser gekrönt
+Carlomagno es coronado emperador
+查理曼加冕为皇帝
+Карл Великий коронован императором
+
+The Battle of Hastings
+De slag bij Hastings
+Hastings Savaşı
+Die Schlacht bei Hastings
+La batalla de Hastings
+黑斯廷斯战役
+Битва при Гастингсе
+
+The University of Bologna is founded, by tradition
+De universiteit van Bologna wordt gesticht, volgens de overlevering
+Bologna Üniversitesi kurulur (geleneksel tarih)
+Die Universität Bologna wird der Überlieferung nach gegründet
+Se funda la Universidad de Bolonia, según la tradición
+传说中的博洛尼亚大学创立
+Основан Болонский университет, по преданию
+
+Magna Carta is sealed
+De Magna Carta wordt bezegeld
+Magna Carta mühürlenir
+Die Magna Carta wird besiegelt
+Se sella la Carta Magna
+《大宪章》盖印
+Скреплена Великая хартия вольностей
+
+Marco Polo sets off for China
+Marco Polo vertrekt naar China
+Marco Polo Çin'e yola çıkar
+Marco Polo bricht nach China auf
+Marco Polo parte hacia China
+马可·波罗启程前往中国
+Марко Поло отправляется в Китай
+
+Tenochtitlan is founded, by tradition
+Tenochtitlan wordt gesticht, volgens de overlevering
+Tenochtitlan kurulur (geleneksel tarih)
+Tenochtitlan wird der Überlieferung nach gegründet
+Se funda Tenochtitlan, según la tradición
+传说中的特诺奇蒂特兰建城
+Основан Теночтитлан, по преданию
+
+The Black Death reaches Europe
+De Zwarte Dood bereikt Europa
+Kara Ölüm Avrupa'ya ulaşır
+Der Schwarze Tod erreicht Europa
+La peste negra llega a Europa
+黑死病传到欧洲
+Чёрная смерть достигает Европы
+
+Joan of Arc is executed
+Jeanne d'Arc wordt terechtgesteld
+Jeanne d'Arc idam edilir
+Jeanne d'Arc wird hingerichtet
+Juana de Arco es ejecutada
+圣女贞德被处死
+Казнь Жанны д’Арк
+
+Constantinople falls to the Ottomans
+Constantinopel valt in handen van de Ottomanen
+Konstantinopolis Osmanlıların eline geçer
+Konstantinopel fällt an die Osmanen
+Constantinopla cae ante los otomanos
+君士坦丁堡被奥斯曼攻陷
+Константинополь пал перед османами
+
+Columbus reaches the Americas
+Columbus bereikt Amerika
+Kolomb Amerika'ya ulaşır
+Kolumbus erreicht Amerika
+Colón llega a América
+哥伦布到达美洲
+Колумб достигает Америки
+
+Vasco da Gama reaches India by sea
+Vasco da Gama bereikt India over zee
+Vasco da Gama denizden Hindistan'a ulaşır
+Vasco da Gama erreicht Indien auf dem Seeweg
+Vasco da Gama llega a la India por mar
+达·伽马经海路到达印度
+Васко да Гама достигает Индии морем
+
+Martin Luther publishes his 95 Theses
+Maarten Luther publiceert zijn 95 stellingen
+Martin Luther 95 Tez'ini yayımlar
+Martin Luther veröffentlicht seine 95 Thesen
+Martín Lutero publica sus 95 tesis
+马丁·路德发表《九十五条论纲》
+Мартин Лютер обнародует 95 тезисов
+
+The first voyage around the world is completed
+De eerste reis om de wereld wordt voltooid
+İlk dünya turu tamamlanır
+Die erste Weltumsegelung wird vollendet
+Se completa la primera vuelta al mundo
+首次环球航行完成
+Завершено первое кругосветное плавание
+
+Copernicus puts the Sun in the centre
+Copernicus zet de zon in het middelpunt
+Kopernik Güneş'i merkeze koyar
+Kopernikus stellt die Sonne in die Mitte
+Copérnico pone el Sol en el centro
+哥白尼提出日心说
+Коперник ставит Солнце в центр
+
+The Spanish Armada is defeated
+De Spaanse Armada wordt verslagen
+İspanyol Armadası yenilir
+Die Spanische Armada wird besiegt
+La Armada Invencible es derrotada
+西班牙无敌舰队战败
+Разгром Испанской армады
+
+The Dutch East India Company is founded
+De Verenigde Oost-Indische Compagnie wordt opgericht
+Hollanda Doğu Hindistan Şirketi kurulur
+Die Niederländische Ostindien-Kompanie wird gegründet
+Se funda la Compañía Neerlandesa de las Indias Orientales
+荷兰东印度公司成立
+Основана Голландская Ост-Индская компания
+
+Galileo first points a telescope at the sky
+Galilei richt voor het eerst een telescoop op de hemel
+Galileo teleskopu ilk kez göğe çevirir
+Galilei richtet erstmals ein Fernrohr an den Himmel
+Galileo apunta por primera vez un telescopio al cielo
+伽利略首次用望远镜观天
+Галилей впервые направляет телескоп в небо
+
+Shakespeare dies
+Shakespeare sterft
+Shakespeare ölür
+Shakespeare stirbt
+Muere Shakespeare
+莎士比亚去世
+Смерть Шекспира
+
+Work starts on the Taj Mahal
+De bouw van de Taj Mahal begint
+Tac Mahal'in yapımı başlar
+Baubeginn des Taj Mahal
+Comienzan las obras del Taj Mahal
+泰姬陵开始动工
+Начато строительство Тадж-Махала
+
+Rembrandt finishes The Night Watch
+Rembrandt voltooit De Nachtwacht
+Rembrandt Gece Devriyesi'ni bitirir
+Rembrandt vollendet die Nachtwache
+Rembrandt termina La ronda de noche
+伦勃朗完成《夜巡》
+Рембрандт заканчивает «Ночной дозор»
+
+The Great Fire of London
+De Grote Brand van Londen
+Büyük Londra Yangını
+Der Große Brand von London
+El gran incendio de Londres
+伦敦大火
+Великий лондонский пожар
+
+Newton publishes his laws of motion
+Newton publiceert zijn bewegingswetten
+Newton hareket yasalarını yayımlar
+Newton veröffentlicht seine Bewegungsgesetze
+Newton publica sus leyes del movimiento
+牛顿发表运动定律
+Ньютон публикует законы движения
+
+St Petersburg is founded
+Sint-Petersburg wordt gesticht
+St. Petersburg kurulur
+Sankt Petersburg wird gegründet
+Se funda San Petersburgo
+圣彼得堡建城
+Основан Санкт-Петербург
+
+An earthquake destroys Lisbon
+Een aardbeving verwoest Lissabon
+Deprem Lizbon'u yıkar
+Ein Erdbeben zerstört Lissabon
+Un terremoto destruye Lisboa
+里斯本大地震
+Землетрясение разрушает Лиссабон
+
+Mozart, aged six, plays for the Austrian empress
+De zesjarige Mozart speelt voor de Oostenrijkse keizerin
+Altı yaşındaki Mozart Avusturya imparatoriçesine çalar
+Der sechsjährige Mozart spielt vor der Kaiserin
+Mozart, con seis años, toca ante la emperatriz de Austria
+六岁的莫扎特为奥地利女皇演奏
+Шестилетний Моцарт играет перед императрицей
+
+The US Declaration of Independence
+De Amerikaanse Onafhankelijkheidsverklaring
+ABD Bağımsızlık Bildirgesi
+Die Unabhängigkeitserklärung der USA
+La Declaración de Independencia de EE. UU.
+美国《独立宣言》
+Декларация независимости США
+
+The first manned balloon flight
+De eerste bemande ballonvaart
+İlk insanlı balon uçuşu
+Die erste bemannte Ballonfahrt
+El primer vuelo tripulado en globo
+首次载人气球飞行
+Первый полёт человека на воздушном шаре
+
+The storming of the Bastille
+De bestorming van de Bastille
+Bastille Baskını
+Der Sturm auf die Bastille
+La toma de la Bastilla
+攻占巴士底狱
+Взятие Бастилии
+
+Mozart dies
+Mozart sterft
+Mozart ölür
+Mozart stirbt
+Muere Mozart
+莫扎特去世
+Смерть Моцарта
+
+Edward Jenner gives the first smallpox vaccine
+Edward Jenner geeft de eerste pokkenvaccinatie
+Edward Jenner ilk çiçek aşısını yapar
+Edward Jenner impft erstmals gegen Pocken
+Edward Jenner pone la primera vacuna contra la viruela
+詹纳接种首剂天花疫苗
+Эдвард Дженнер делает первую прививку от оспы
+
+Napoleon crowns himself emperor
+Napoleon kroont zichzelf tot keizer
+Napolyon kendini imparator ilan edip taç giyer
+Napoleon krönt sich selbst zum Kaiser
+Napoleón se corona emperador
+拿破仑加冕称帝
+Наполеон коронует себя императором
+
+The Battle of Waterloo
+De slag bij Waterloo
+Waterloo Savaşı
+Die Schlacht bei Waterloo
+La batalla de Waterloo
+滑铁卢战役
+Битва при Ватерлоо
+
+Frankenstein is published
+Frankenstein verschijnt
+Frankenstein yayımlanır
+„Frankenstein“ erscheint
+Se publica Frankenstein
+《弗兰肯斯坦》出版
+Выходит «Франкенштейн»
+
+Beethoven's Ninth Symphony is first performed
+Beethovens Negende Symfonie wordt voor het eerst uitgevoerd
+Beethoven'in 9. Senfonisi ilk kez seslendirilir
+Uraufführung von Beethovens Neunter
+Se estrena la Novena Sinfonía de Beethoven
+贝多芬第九交响曲首演
+Премьера Девятой симфонии Бетховена
+
+The Liverpool to Manchester railway opens
+De spoorlijn Liverpool–Manchester wordt geopend
+Liverpool–Manchester demiryolu açılır
+Die Bahn Liverpool–Manchester wird eröffnet
+Se inaugura el ferrocarril Liverpool–Mánchester
+利物浦至曼彻斯特铁路通车
+Открыта железная дорога Ливерпуль — Манчестер
+
+The first postage stamp, the Penny Black
+De eerste postzegel, de Penny Black
+İlk posta pulu: Penny Black
+Die erste Briefmarke, die Penny Black
+El primer sello de correos, el Penny Black
+首枚邮票“黑便士”
+Первая почтовая марка — «Чёрный пенни»
+
+Moby-Dick is published
+Moby-Dick verschijnt
+Moby Dick yayımlanır
+„Moby-Dick“ erscheint
+Se publica Moby Dick
+《白鲸》出版
+Выходит «Моби Дик»
+
+Darwin publishes On the Origin of Species
+Darwin publiceert Het ontstaan van soorten
+Darwin Türlerin Kökeni'ni yayımlar
+Darwin veröffentlicht „Die Entstehung der Arten“
+Darwin publica El origen de las especies
+达尔文发表《物种起源》
+Дарвин публикует «Происхождение видов»
+
+The first underground railway opens in London
+De eerste ondergrondse spoorlijn opent in Londen
+İlk metro Londra'da açılır
+Die erste U-Bahn wird in London eröffnet
+Se abre en Londres el primer metro
+伦敦开通首条地铁
+В Лондоне открыто первое метро
+
+The US abolishes slavery
+De VS schaft de slavernij af
+ABD köleliği kaldırır
+Die USA schaffen die Sklaverei ab
+EE. UU. abole la esclavitud
+美国废除奴隶制
+США отменяют рабство
+
+The Suez Canal opens
+Het Suezkanaal wordt geopend
+Süveyş Kanalı açılır
+Der Suezkanal wird eröffnet
+Se inaugura el canal de Suez
+苏伊士运河通航
+Открыт Суэцкий канал
+
+Yellowstone becomes the first national park
+Yellowstone wordt het eerste nationale park
+Yellowstone ilk millî park olur
+Yellowstone wird erster Nationalpark
+Yellowstone es el primer parque nacional
+黄石成为首个国家公园
+Йеллоустон — первый национальный парк
+
+Alexander Graham Bell patents the telephone
+Alexander Graham Bell patenteert de telefoon
+Alexander Graham Bell telefonun patentini alır
+Alexander Graham Bell patentiert das Telefon
+Alexander Graham Bell patenta el teléfono
+贝尔获得电话专利
+Белл патентует телефон
+
+Krakatoa erupts
+De Krakatau barst uit
+Krakatoa patlar
+Der Krakatau bricht aus
+Entra en erupción el Krakatoa
+喀拉喀托火山爆发
+Извержение Кракатау
+
+The Statue of Liberty is dedicated
+Het Vrijheidsbeeld wordt onthuld
+Özgürlük Heykeli açılır
+Die Freiheitsstatue wird eingeweiht
+Se inaugura la Estatua de la Libertad
+自由女神像落成
+Открыта статуя Свободы
+
+The Eiffel Tower opens
+De Eiffeltoren wordt geopend
+Eyfel Kulesi açılır
+Der Eiffelturm wird eröffnet
+Se inaugura la torre Eiffel
+埃菲尔铁塔开放
+Открыта Эйфелева башня
+
+New Zealand gives women the vote
+Nieuw-Zeeland geeft vrouwen stemrecht
+Yeni Zelanda kadınlara oy hakkı tanır
+Neuseeland führt das Frauenwahlrecht ein
+Nueva Zelanda concede el voto a las mujeres
+新西兰赋予女性投票权
+Новая Зеландия даёт женщинам право голоса
+
+The first modern Olympic Games
+De eerste moderne Olympische Spelen
+İlk modern Olimpiyat Oyunları
+Die ersten modernen Olympischen Spiele
+Los primeros Juegos Olímpicos modernos
+首届现代奥运会
+Первые Олимпийские игры современности
+
+The first Nobel Prizes are awarded
+De eerste Nobelprijzen worden uitgereikt
+İlk Nobel Ödülleri verilir
+Die ersten Nobelpreise werden vergeben
+Se entregan los primeros premios Nobel
+首届诺贝尔奖颁发
+Вручены первые Нобелевские премии
+
+The Wright brothers' first powered flight
+De eerste gemotoriseerde vlucht van de gebroeders Wright
+Wright kardeşlerin ilk motorlu uçuşu
+Der erste Motorflug der Brüder Wright
+El primer vuelo con motor de los hermanos Wright
+莱特兄弟首次动力飞行
+Первый полёт самолёта братьев Райт
+
+Einstein publishes special relativity
+Einstein publiceert de speciale relativiteitstheorie
+Einstein özel göreliliği yayımlar
+Einstein veröffentlicht die spezielle Relativitätstheorie
+Einstein publica la relatividad especial
+爱因斯坦发表狭义相对论
+Эйнштейн публикует специальную теорию относительности
+
+The first Ford Model T
+De eerste Ford Model T
+İlk Ford Model T
+Das erste Ford Modell T
+El primer Ford T
+首辆福特 T 型车
+Первый Ford Model T
+
+Amundsen reaches the South Pole
+Amundsen bereikt de Zuidpool
+Amundsen Güney Kutbu'na ulaşır
+Amundsen erreicht den Südpol
+Amundsen llega al Polo Sur
+阿蒙森到达南极点
+Амундсен достигает Южного полюса
+
+The Titanic sinks
+De Titanic zinkt
+Titanik batar
+Die Titanic sinkt
+Se hunde el Titanic
+泰坦尼克号沉没
+Гибель «Титаника»
+
+The First World War starts
+De Eerste Wereldoorlog begint
+Birinci Dünya Savaşı başlar
+Der Erste Weltkrieg beginnt
+Estalla la Primera Guerra Mundial
+第一次世界大战爆发
+Начало Первой мировой войны
+
+The Russian Revolution
+De Russische Revolutie
+Rus Devrimi
+Die Russische Revolution
+La Revolución rusa
+俄国革命
+Русская революция
+
+Tutankhamun's tomb is found
+Het graf van Toetanchamon wordt gevonden
+Tutankamon'un mezarı bulunur
+Das Grab Tutanchamuns wird entdeckt
+Se descubre la tumba de Tutankamón
+发现图坦卡蒙墓
+Найдена гробница Тутанхамона
+
+Winnie-the-Pooh is published
+Winnie de Poeh verschijnt
+Winnie-the-Pooh yayımlanır
+„Pu der Bär“ erscheint
+Se publica Winnie-the-Pooh
+《小熊维尼》出版
+Выходит «Винни-Пух»
+
+Alexander Fleming discovers penicillin
+Alexander Fleming ontdekt penicilline
+Alexander Fleming penisilini keşfeder
+Alexander Fleming entdeckt das Penicillin
+Alexander Fleming descubre la penicilina
+弗莱明发现青霉素
+Флеминг открывает пенициллин
+
+The Wall Street Crash
+De beurskrach van Wall Street
+Wall Street Çöküşü
+Der Börsenkrach an der Wall Street
+El crac de Wall Street
+华尔街股灾
+Биржевой крах на Уолл-стрит
+
+The first football World Cup
+Het eerste WK voetbal
+İlk futbol Dünya Kupası
+Die erste Fußball-WM
+El primer Mundial de fútbol
+首届足球世界杯
+Первый чемпионат мира по футболу
+
+The Empire State Building opens
+Het Empire State Building wordt geopend
+Empire State Binası açılır
+Das Empire State Building wird eröffnet
+Se inaugura el Empire State
+帝国大厦启用
+Открыт Эмпайр-стейт-билдинг
+
+King Kong first climbs the Empire State Building on film
+King Kong beklimt voor het eerst het Empire State Building op film
+King Kong filmde Empire State'e ilk kez tırmanır
+King Kong klettert erstmals im Film aufs Empire State Building
+King Kong escala por primera vez el Empire State en el cine
+电影中金刚首次爬上帝国大厦
+Кинг-Конг впервые в кино взбирается на Эмпайр-стейт
+
+The Golden Gate Bridge opens
+De Golden Gate Bridge wordt geopend
+Golden Gate Köprüsü açılır
+Die Golden Gate Bridge wird eröffnet
+Se inaugura el puente Golden Gate
+金门大桥通车
+Открыт мост Золотые Ворота
+
+The Second World War starts
+De Tweede Wereldoorlog begint
+İkinci Dünya Savaşı başlar
+Der Zweite Weltkrieg beginnt
+Estalla la Segunda Guerra Mundial
+第二次世界大战爆发
+Начало Второй мировой войны
+
+The Lascaux cave paintings are found
+De grotschilderingen van Lascaux worden gevonden
+Lascaux mağara resimleri bulunur
+Die Höhlenmalereien von Lascaux werden entdeckt
+Se descubren las pinturas de Lascaux
+发现拉斯科洞窟壁画
+Найдены росписи пещеры Ласко
+
+The Little Prince is published
+De kleine prins verschijnt
+Küçük Prens yayımlanır
+„Der kleine Prinz“ erscheint
+Se publica El principito
+《小王子》出版
+Выходит «Маленький принц»
+
+The United Nations is founded
+De Verenigde Naties worden opgericht
+Birleşmiş Milletler kurulur
+Die Vereinten Nationen werden gegründet
+Se funda la ONU
+联合国成立
+Основана ООН
+
+India becomes independent
+India wordt onafhankelijk
+Hindistan bağımsız olur
+Indien wird unabhängig
+La India se independiza
+印度独立
+Индия обретает независимость
+
+George Orwell publishes 1984
+George Orwell publiceert 1984
+George Orwell 1984'ü yayımlar
+George Orwell veröffentlicht „1984“
+George Orwell publica 1984
+奥威尔出版《1984》
+Оруэлл публикует «1984»
+
+The Catcher in the Rye is published
+The Catcher in the Rye verschijnt
+Çavdar Tarlasında Çocuklar yayımlanır
+„Der Fänger im Roggen“ erscheint
+Se publica El guardián entre el centeno
+《麦田里的守望者》出版
+Выходит «Над пропастью во ржи»
+
+Hillary and Tenzing climb Everest
+Hillary en Tenzing beklimmen de Everest
+Hillary ve Tenzing Everest'e tırmanır
+Hillary und Tenzing besteigen den Everest
+Hillary y Tenzing coronan el Everest
+希拉里和丹增登顶珠峰
+Хиллари и Тенцинг покоряют Эверест
+
+Disneyland opens
+Disneyland gaat open
+Disneyland açılır
+Disneyland wird eröffnet
+Abre Disneyland
+迪士尼乐园开业
+Открыт Диснейленд
+
+Sputnik, the first satellite, is launched
+Spoetnik, de eerste satelliet, wordt gelanceerd
+İlk uydu Sputnik fırlatılır
+Sputnik, der erste Satellit, startet
+Se lanza el Sputnik, el primer satélite
+首颗人造卫星斯普特尼克发射
+Запущен первый спутник
+
+The Barbie doll goes on sale
+De Barbiepop komt in de winkel
+Barbie bebek satışa çıkar
+Die Barbiepuppe kommt in den Handel
+Sale a la venta la muñeca Barbie
+芭比娃娃上市
+В продажу поступает кукла Барби
+
+Yuri Gagarin is the first human in space
+Joeri Gagarin is de eerste mens in de ruimte
+Yuri Gagarin uzaydaki ilk insan olur
+Juri Gagarin ist der erste Mensch im All
+Yuri Gagarin, primer ser humano en el espacio
+加加林成为首位进入太空的人
+Гагарин — первый человек в космосе
+
+The Cuban Missile Crisis
+De Cubacrisis
+Küba Füze Krizi
+Die Kubakrise
+La crisis de los misiles de Cuba
+古巴导弹危机
+Карибский кризис
+
+Martin Luther King says "I have a dream"
+Martin Luther King zegt "I have a dream"
+Martin Luther King "Bir hayalim var" der
+Martin Luther King sagt „I have a dream“
+Martin Luther King dice "Tengo un sueño"
+马丁·路德·金发表《我有一个梦想》
+Мартин Лютер Кинг: «У меня есть мечта»
+
+England wins the World Cup
+Engeland wint het WK
+İngiltere Dünya Kupası'nı kazanır
+England wird Weltmeister
+Inglaterra gana el Mundial
+英格兰赢得世界杯
+Англия выигрывает чемпионат мира
+
+The first human heart transplant
+De eerste harttransplantatie bij de mens
+İlk insan kalp nakli
+Die erste Herztransplantation beim Menschen
+El primer trasplante de corazón humano
+首例人体心脏移植
+Первая пересадка сердца человеку
+
+People walk on the Moon
+Mensen lopen op de maan
+İnsanlar Ay'da yürür
+Menschen betreten den Mond
+El ser humano camina sobre la Luna
+人类登上月球
+Люди ступают на Луну
+
+The first e-mail is sent
+De eerste e-mail wordt verstuurd
+İlk e-posta gönderilir
+Die erste E-Mail wird verschickt
+Se envía el primer correo electrónico
+首封电子邮件发出
+Отправлено первое электронное письмо
+
+The Sydney Opera House opens
+Het operahuis van Sydney wordt geopend
+Sidney Opera Binası açılır
+Das Opernhaus Sydney wird eröffnet
+Se inaugura la Ópera de Sídney
+悉尼歌剧院启用
+Открыта Сиднейская опера
+
+The Terracotta Army is found
+Het terracottaleger wordt gevonden
+Toprak Ordu bulunur
+Die Terrakotta-Armee wird entdeckt
+Se descubre el ejército de terracota
+发现兵马俑
+Найдена терракотовая армия
+
+Jaws is in cinemas
+Jaws draait in de bioscoop
+Jaws sinemalarda
+„Der weiße Hai“ läuft im Kino
+Tiburón llega a los cines
+《大白鲨》上映
+«Челюсти» в кинотеатрах
+
+Apple is founded
+Apple wordt opgericht
+Apple kurulur
+Apple wird gegründet
+Se funda Apple
+苹果公司成立
+Основана Apple
+
+The first Star Wars film
+De eerste Star Wars-film
+İlk Yıldız Savaşları filmi
+Der erste Star-Wars-Film
+La primera película de Star Wars
+首部《星球大战》电影
+Первый фильм «Звёздных войн»
+
+The Sony Walkman goes on sale
+De Sony Walkman komt in de winkel
+Sony Walkman satışa çıkar
+Der Sony Walkman kommt auf den Markt
+Sale a la venta el Walkman de Sony
+索尼 Walkman 上市
+В продаже плеер Sony Walkman
+
+Pac-Man is released
+Pac-Man verschijnt
+Pac-Man çıkar
+Pac-Man erscheint
+Sale Pac-Man
+《吃豆人》发行
+Выходит Pac-Man
+
+The first Space Shuttle flight
+De eerste vlucht van een spaceshuttle
+İlk uzay mekiği uçuşu
+Der erste Flug eines Space Shuttle
+El primer vuelo del transbordador espacial
+航天飞机首飞
+Первый полёт шаттла
+
+Michael Jackson releases Thriller
+Michael Jackson brengt Thriller uit
+Michael Jackson Thriller'ı yayımlar
+Michael Jackson veröffentlicht „Thriller“
+Michael Jackson publica Thriller
+迈克尔·杰克逊发行《Thriller》
+Майкл Джексон выпускает «Thriller»
+
+Tetris is created
+Tetris wordt bedacht
+Tetris yaratılır
+Tetris wird erfunden
+Se crea el Tetris
+《俄罗斯方块》诞生
+Создан «Тетрис»
+
+Live Aid
+Live Aid
+Live Aid
+Live Aid
+Live Aid
+“拯救生命”演唱会
+Концерт Live Aid
+
+The Chernobyl disaster
+De ramp in Tsjernobyl
+Çernobil faciası
+Die Katastrophe von Tschernobyl
+El desastre de Chernóbil
+切尔诺贝利事故
+Чернобыльская катастрофа
+
+The Berlin Wall falls
+De Berlijnse Muur valt
+Berlin Duvarı yıkılır
+Die Berliner Mauer fällt
+Cae el Muro de Berlín
+柏林墙倒塌
+Падение Берлинской стены
+
+Nelson Mandela is freed
+Nelson Mandela komt vrij
+Nelson Mandela serbest bırakılır
+Nelson Mandela kommt frei
+Nelson Mandela es liberado
+曼德拉获释
+Освобождён Нельсон Мандела
+
+The Soviet Union breaks up
+De Sovjet-Unie valt uiteen
+Sovyetler Birliği dağılır
+Die Sowjetunion zerfällt
+Se disuelve la Unión Soviética
+苏联解体
+Распад СССР
+
+The first text message is sent
+Het eerste sms-bericht wordt verstuurd
+İlk SMS gönderilir
+Die erste SMS wird verschickt
+Se envía el primer SMS
+首条短信发出
+Отправлено первое SMS
+
+Jurassic Park is in cinemas
+Jurassic Park draait in de bioscoop
+Jurassic Park sinemalarda
+„Jurassic Park“ läuft im Kino
+Jurassic Park llega a los cines
+《侏罗纪公园》上映
+«Парк юрского периода» в кино
+
+The Channel Tunnel opens
+De Kanaaltunnel wordt geopend
+Manş Tüneli açılır
+Der Eurotunnel wird eröffnet
+Se inaugura el Eurotúnel
+英吉利海峡隧道通车
+Открыт тоннель под Ла-Маншем
+
+Toy Story, the first fully computer-animated feature film
+Toy Story, de eerste volledig computergeanimeerde speelfilm
+Tamamen bilgisayar animasyonlu ilk uzun film: Oyuncak Hikâyesi
+Toy Story, der erste komplett computeranimierte Spielfilm
+Toy Story, el primer largometraje hecho por ordenador
+首部全电脑动画长片《玩具总动员》
+«История игрушек» — первый полностью компьютерный фильм
+
+Dolly the sheep is born
+Het schaap Dolly wordt geboren
+Koyun Dolly doğar
+Klonschaf Dolly wird geboren
+Nace la oveja Dolly
+克隆羊多利出生
+Родилась овечка Долли
+
+The first Harry Potter book
+Het eerste Harry Potter-boek
+İlk Harry Potter kitabı
+Das erste Harry-Potter-Buch
+El primer libro de Harry Potter
+首部《哈利·波特》
+Первая книга о Гарри Поттере
+
+Google is founded
+Google wordt opgericht
+Google kurulur
+Google wird gegründet
+Se funda Google
+谷歌成立
+Основана Google
+
+SpongeBob SquarePants starts
+SpongeBob SquarePants begint
+SüngerBob KarePantolon başlar
+SpongeBob Schwammkopf startet
+Empieza Bob Esponja
+《海绵宝宝》开播
+Стартует «Губка Боб»
+
+The International Space Station gets its first crew
+Het internationale ruimtestation krijgt zijn eerste bemanning
+Uluslararası Uzay İstasyonu'na ilk mürettebat gelir
+Die ISS bekommt ihre erste Besatzung
+La Estación Espacial recibe su primera tripulación
+国际空间站迎来首批宇航员
+На МКС прибыл первый экипаж
+
+Wikipedia is launched
+Wikipedia wordt gelanceerd
+Vikipedi yayına girer
+Wikipedia geht online
+Se lanza Wikipedia
+维基百科上线
+Запущена «Википедия»
+
+Euro coins and notes arrive
+De euromunten en -biljetten komen
+Avro madeni para ve banknotları gelir
+Das Euro-Bargeld kommt
+Llegan las monedas y billetes de euro
+欧元现钞流通
+Введены наличные евро
+
+Concorde makes its last flight
+De Concorde maakt zijn laatste vlucht
+Concorde son uçuşunu yapar
+Die Concorde macht ihren letzten Flug
+El Concorde hace su último vuelo
+协和式客机最后一次飞行
+Последний рейс «Конкорда»
+
+Facebook is launched
+Facebook wordt gelanceerd
+Facebook kurulur
+Facebook geht online
+Se lanza Facebook
+Facebook 上线
+Запущен Facebook
+
+YouTube is launched
+YouTube wordt gelanceerd
+YouTube yayına girer
+YouTube geht online
+Se lanza YouTube
+YouTube 上线
+Запущен YouTube
+
+The first iPhone
+De eerste iPhone
+İlk iPhone
+Das erste iPhone
+El primer iPhone
+第一代 iPhone
+Первый iPhone
+
+The Bitcoin paper is published
+Het bitcoin-paper wordt gepubliceerd
+Bitcoin makalesi yayımlanır
+Das Bitcoin-Papier erscheint
+Se publica el documento de Bitcoin
+比特币白皮书发布
+Опубликована статья о биткойне
+
+Usain Bolt runs 100 metres in 9.58 seconds
+Usain Bolt loopt de 100 meter in 9,58 seconden
+Usain Bolt 100 metreyi 9,58 saniyede koşar
+Usain Bolt läuft die 100 m in 9,58 Sekunden
+Usain Bolt corre los 100 m en 9,58 segundos
+博尔特百米跑出 9.58 秒
+Болт пробегает 100 м за 9,58 с
+
+The Burj Khalifa opens
+De Burj Khalifa wordt geopend
+Burj Halife açılır
+Der Burj Khalifa wird eröffnet
+Se inaugura el Burj Khalifa
+哈利法塔启用
+Открыта Бурдж-Халифа
+
+Minecraft is officially released
+Minecraft verschijnt officieel
+Minecraft resmî olarak çıkar
+Minecraft erscheint offiziell
+Sale oficialmente Minecraft
+《我的世界》正式发布
+Официальный релиз Minecraft
+
+The Mars rover Curiosity lands
+De Marswagen Curiosity landt
+Mars aracı Curiosity iner
+Der Marsrover Curiosity landet
+Aterriza en Marte el Curiosity
+“好奇号”火星车着陆
+Посадка марсохода Curiosity
+
+Frozen is in cinemas
+Frozen draait in de bioscoop
+Karlar Ülkesi sinemalarda
+„Die Eiskönigin“ läuft im Kino
+Frozen llega a los cines
+《冰雪奇缘》上映
+«Холодное сердце» в кино
+
+A spacecraft flies past Pluto for the first time
+Een ruimtesonde vliegt voor het eerst langs Pluto
+Bir uzay aracı ilk kez Plüton'un yanından geçer
+Erstmals fliegt eine Sonde an Pluto vorbei
+Una nave sobrevuela Plutón por primera vez
+探测器首次飞掠冥王星
+Зонд впервые пролетает мимо Плутона
+
+Pokémon GO is released
+Pokémon GO verschijnt
+Pokémon GO çıkar
+Pokémon GO erscheint
+Sale Pokémon GO
+《Pokémon GO》发布
+Выходит Pokémon GO
+
+France wins its second World Cup
+Frankrijk wint zijn tweede WK
+Fransa ikinci Dünya Kupası'nı kazanır
+Frankreich wird zum zweiten Mal Weltmeister
+Francia gana su segundo Mundial
+法国第二次夺得世界杯
+Франция во второй раз выигрывает чемпионат мира
+
+Notre-Dame burns, and the first photo of a black hole is shown
+De Notre-Dame brandt, en de eerste foto van een zwart gat wordt getoond
+Notre-Dame yanar ve ilk kara delik fotoğrafı gösterilir
+Notre-Dame brennt, und das erste Foto eines Schwarzen Lochs wird gezeigt
+Arde Notre-Dame y se muestra la primera foto de un agujero negro
+巴黎圣母院失火；首张黑洞照片公布
+Горит Нотр-Дам; показано первое фото чёрной дыры
+
+The Summer Olympics are postponed for the first time
+De Olympische Zomerspelen worden voor het eerst uitgesteld
+Yaz Olimpiyatları ilk kez ertelenir
+Die Sommerspiele werden erstmals verschoben
+Los Juegos de verano se aplazan por primera vez
+夏季奥运会首次延期
+Летние Олимпийские игры впервые перенесены
+
+The James Webb Space Telescope is launched
+De James Webb-ruimtetelescoop wordt gelanceerd
+James Webb Uzay Teleskobu fırlatılır
+Das James-Webb-Teleskop startet
+Se lanza el telescopio James Webb
+韦伯太空望远镜发射
+Запущен телескоп «Джеймс Уэбб»
+
+ChatGPT is released
+ChatGPT verschijnt
+ChatGPT yayınlanır
+ChatGPT wird veröffentlicht
+Se lanza ChatGPT
+ChatGPT 发布
+Выпущен ChatGPT
+
+India is the first to land near the Moon's south pole
+India landt als eerste bij de zuidpool van de maan
+Hindistan Ay'ın güney kutbu yakınına ilk inen ülke olur
+Indien landet als Erstes nahe dem Mondsüdpol
+La India es la primera en alunizar cerca del polo sur lunar
+印度首个在月球南极附近着陆
+Индия первой садится у южного полюса Луны
+
+Notre-Dame reopens
+De Notre-Dame gaat weer open
+Notre-Dame yeniden açılır
+Notre-Dame öffnet wieder
+Reabre Notre-Dame
+巴黎圣母院重新开放
+Нотр-Дам вновь открыт
+
