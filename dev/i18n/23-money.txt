@@ -40,7 +40,9 @@ Split
 Split
 Split
 
-Save
+# the savings section, not the button: its English carries an invisible mark (U+200B)
+
+Save​
 Sparen
 Biriktir
 Sparen

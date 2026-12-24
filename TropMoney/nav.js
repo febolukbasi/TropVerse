@@ -1,7 +1,7 @@
 /* TropMoney: the strip that switches between the sections. Each section loads only its own code. */
 (() => {
   "use strict";
-  const PAGES = [["", "Start"], ["tally", "Tally"], ["split", "Split"], ["save", "Save"], ["budget", "Budget"], ["margin", "Margin"]];
+  const PAGES = [["", "Start"], ["tally", "Tally"], ["split", "Split"], ["save", "Save\u200b"], ["budget", "Budget"], ["margin", "Margin"]];
   const here = location.pathname.replace(/index\.html$/, "").split("/").filter(Boolean).pop();
   const nav = document.createElement("nav");
   nav.className = "c-nav";
