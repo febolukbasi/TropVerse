@@ -14296,3 +14296,1157 @@ Mejor mirador de {x}
 {x}最佳观景点
 Лучшая смотровая в {x}
 
+# TravelTropia: trivia, explore and sharing screens
+
+Practice round
+Oefenronde
+Alıştırma turu
+Übungsrunde
+Ronda de práctica
+练习局
+Тренировочный раунд
+
+one question a day – click the map to answer
+één vraag per dag: klik op de kaart om te antwoorden
+günde bir soru; cevap için haritaya tıkla
+eine Frage pro Tag – zum Antworten auf die Karte klicken
+una pregunta al día: responde haciendo clic en el mapa
+每天一题，点击地图作答
+один вопрос в день — отвечайте кликом по карте
+
+Just for fun – practice rounds don't count towards your score
+Voor de lol: oefenrondes tellen niet mee voor je score
+Eğlence için: alıştırma turları puana sayılmaz
+Nur zum Spaß – Übungsrunden zählen nicht
+Solo por diversión: no puntúan
+仅供娱乐，练习不计分
+Просто для удовольствия — тренировки не в счёт
+
+Hint (−100 pts)
+Hint (−100 ptn)
+İpucu (−100 puan)
+Tipp (−100 Pkt.)
+Pista (−100 pts)
+提示（−100 分）
+Подсказка (−100 очков)
+
+spot on!
+precies raak!
+tam isabet!
+Volltreffer!
+¡en el blanco!
+正中目标！
+точно в цель!
+
+· hint used
+· hint gebruikt
+· ipucu kullanıldı
+· Tipp genutzt
+· pista usada
+· 已用提示
+· с подсказкой
+
+New question in ~{x}.
+Nieuwe vraag over ~{x}.
+Yeni soru yaklaşık {x} sonra.
+Neue Frage in ~{x}.
+Nueva pregunta en ~{x}.
+约 {x} 后出新题。
+Новый вопрос примерно через {x}.
+
+Next practice question
+Volgende oefenvraag
+Sonraki alıştırma sorusu
+Nächste Übungsfrage
+Siguiente pregunta de práctica
+下一道练习题
+Следующий вопрос
+
+Play a practice round
+Speel een oefenronde
+Alıştırma turu oyna
+Übungsrunde spielen
+Jugar una ronda de práctica
+玩一局练习
+Сыграть тренировку
+
+Guess placed – you can still move it.
+Gok geplaatst; je kunt hem nog verplaatsen.
+Tahmin kondu; hâlâ taşıyabilirsin.
+Tipp gesetzt – du kannst ihn noch verschieben.
+Respuesta colocada: aún puedes moverla.
+已标记，还可以移动。
+Отметка поставлена — её ещё можно сдвинуть.
+
+Guess placed – click again to move it, then lock it in.
+Gok geplaatst; klik opnieuw om te verplaatsen en zet hem dan vast.
+Tahmin kondu; taşımak için tekrar tıkla, sonra kilitle.
+Tipp gesetzt – erneut klicken zum Verschieben, dann festlegen.
+Colocada: haz clic de nuevo para moverla y luego confírmala.
+已标记，再次点击可移动，然后锁定。
+Отметка стоит: кликните, чтобы сдвинуть, затем подтвердите.
+
+Levels & XP
+Niveaus & XP
+Seviyeler ve XP
+Level & XP
+Niveles y XP
+等级与 XP
+Уровни и XP
+
+You have
+Je hebt
+Sende
+Du hast
+Tienes
+你有
+У вас
+
+Max level reached!
+Maximaal niveau bereikt!
+En üst seviye!
+Höchstes Level erreicht!
+¡Nivel máximo!
+已达最高等级！
+Достигнут максимальный уровень!
+
+Visit a country or territory
+Een land of gebied bezoeken
+Bir ülke veya bölge gez
+Ein Land oder Gebiet besuchen
+Visitar un país o territorio
+访问一个国家或地区
+Посетить страну или территорию
+
+Complete a trip
+Een reis voltooien
+Bir geziyi tamamla
+Eine Reise abschließen
+Completar un viaje
+完成一次旅行
+Завершить поездку
+
+Comfort-zone challenge
+Comfortzone-uitdaging
+Konfor alanı meydan okuması
+Komfortzonen-Challenge
+Reto de zona de confort
+舒适区挑战
+Вызов из зоны комфорта
+
+Tick off a dare in your itinerary
+Een uitdaging in je reisplan afvinken
+Planındaki bir meydan okumayı işaretle
+Eine Mutprobe im Plan abhaken
+Marcar un reto del itinerario
+在行程中完成一个挑战
+Отметить вызов в маршруте
+
+See all achievements
+Alle prestaties bekijken
+Tüm başarımları gör
+Alle Erfolge ansehen
+Ver todos los logros
+查看全部成就
+Все достижения
+
+Unplanned days
+Niet-ingeplande dagen
+Planlanmamış günler
+Unverplante Tage
+Días sin planear
+未安排的天数
+Незапланированные дни
+
+Add or remove days per place – new days are filled with fresh activities automatically.
+Voeg dagen per plek toe of haal ze weg; nieuwe dagen worden automatisch gevuld.
+Yer başına gün ekle veya çıkar; yeni günler otomatik doldurulur.
+Tage pro Ort hinzufügen oder entfernen – neue Tage werden automatisch gefüllt.
+Añade o quita días por lugar: los nuevos se rellenan solos.
+按地点增减天数，新的一天会自动安排活动。
+Добавляйте и убирайте дни — новые заполнятся сами.
+
++{n} new day(s)
++{n} nieuwe dag(en)
++{n} yeni gün
++{n} neue(r) Tag(e)
++{n} día(s) nuevo(s)
+新增 {n} 天
++{n} новых дней
+
+−{n} day(s)
+−{n} dag(en)
+−{n} gün
+−{n} Tag(e)
+−{n} día(s)
+减少 {n} 天
+−{n} дней
+
+Add stop
+Stop toevoegen
+Durak ekle
+Stopp hinzufügen
+Añadir parada
+添加站点
+Добавить остановку
+
+Update itinerary
+Reisplan bijwerken
+Planı güncelle
+Plan aktualisieren
+Actualizar itinerario
+更新行程
+Обновить маршрут
+
+Simple, well-located hotel
+Eenvoudig, goed gelegen hotel
+Sade, konumu iyi otel
+Einfaches, gut gelegenes Hotel
+Hotel sencillo y bien ubicado
+简洁、位置好的酒店
+Простой отель в удобном месте
+
+Local museum or gallery
+Lokaal museum of galerie
+Yerel müze veya galeri
+Lokales Museum oder Galerie
+Museo o galería local
+当地博物馆或美术馆
+Местный музей или галерея
+
+Craft or cooking workshop
+Ambacht- of kookworkshop
+El sanatı veya yemek atölyesi
+Handwerks- oder Kochkurs
+Taller de artesanía o cocina
+手工或烹饪工作坊
+Мастер-класс по ремеслу или кухне
+
+Bike or e-scooter tour
+Fiets- of e-steptocht
+Bisiklet veya e-scooter turu
+Rad- oder E-Scooter-Tour
+Ruta en bici o patinete
+骑行或滑板车之旅
+Поездка на велосипеде или самокате
+
+Picnic in the park
+Picknick in het park
+Parkta piknik
+Picknick im Park
+Pícnic en el parque
+公园野餐
+Пикник в парке
+
+Itinerary updated
+Reisplan bijgewerkt
+Plan güncellendi
+Plan aktualisiert
+Itinerario actualizado
+行程已更新
+Маршрут обновлён
+
+Local prices
+Lokale prijzen
+Yerel fiyatlar
+Lokale Preise
+Precios locales
+当地物价
+Местные цены
+
+Back to my home city
+Terug naar mijn woonplaats
+Kendi şehrime dön
+Zurück zu meiner Heimatstadt
+Volver a mi ciudad
+回到我的城市
+В мой город
+
+Nothing fits – raise the maximum or try fewer nights.
+Niets past: verhoog het maximum of kies minder nachten.
+Uyan yok; üst sınırı artır veya geceyi azalt.
+Nichts passt – Maximum erhöhen oder weniger Nächte.
+Nada encaja: sube el máximo o reduce noches.
+没有符合的，提高上限或减少晚数。
+Ничего не подходит — повысьте максимум или сократите ночи.
+
+Bare minimum = return flight (or train/bus when it's close) + the cheapest bed (hostel dorm or budget room) + supermarket food & drinking water + one local transport ticket a day.
+Minimum = retourvlucht (of trein/bus als het dichtbij is) + goedkoopste bed (slaapzaal of budgetkamer) + supermarkteten & water + één ov-kaartje per dag.
+En az = gidiş-dönüş uçuş (yakınsa tren/otobüs) + en ucuz yatak (hostel veya ekonomik oda) + market yemeği ve su + günde bir ulaşım bileti.
+Minimum = Hin- und Rückflug (nah: Zug/Bus) + billigstes Bett + Supermarktessen & Wasser + ein Ticket pro Tag.
+Mínimo = vuelo de ida y vuelta (o tren/bus si está cerca) + la cama más barata + comida de súper y agua + un billete de transporte al día.
+最低标准 = 往返机票（近则火车/巴士）+ 最便宜床位 + 超市食品和饮水 + 每天一张交通票。
+Минимум = билеты туда-обратно (или поезд/автобус, если близко) + самое дешёвое место + еда из супермаркета и вода + один билет на транспорт в день.
+
+– click a destination and use “Check real fares” for live prices.
+– klik op een bestemming en gebruik “Echte tarieven checken” voor actuele prijzen.
+– güncel fiyat için bir yere tıkla ve “Gerçek fiyatlara bak”ı kullan.
+– Ziel anklicken und „Echte Preise prüfen“ für Live-Preise nutzen.
+– elige un destino y usa «Ver tarifas reales» para precios en vivo.
+—点击目的地并用“查看实时票价”获取实时价格。
+— нажмите на место и «Проверить цены», чтобы узнать актуальные.
+
+Rates by Exchange Rate API
+Koersen via Exchange Rate API
+Kurlar: Exchange Rate API
+Kurse von Exchange Rate API
+Cambios de Exchange Rate API
+汇率来自 Exchange Rate API
+Курсы: Exchange Rate API
+
+You fly from
+Je vliegt vanaf
+Kalkış:
+Du fliegst ab
+Sales desde
+出发地
+Вылет из
+
+Return flight
+Retourvlucht
+Gidiş-dönüş uçuş
+Hin- und Rückflug
+Vuelo de ida y vuelta
+往返机票
+Перелёт туда-обратно
+
+Return train/bus
+Retour trein/bus
+Gidiş-dönüş tren/otobüs
+Zug/Bus hin und zurück
+Tren/bus ida y vuelta
+往返火车/巴士
+Поезд/автобус туда-обратно
+
+Total per person
+Totaal per persoon
+Kişi başı toplam
+Gesamt pro Person
+Total por persona
+每人合计
+Итого на человека
+
+Plan this trip
+Deze reis plannen
+Bu geziyi planla
+Diese Reise planen
+Planear este viaje
+规划此行
+Спланировать эту поездку
+
+Check real fares
+Echte tarieven checken
+Gerçek fiyatlara bak
+Echte Preise prüfen
+Ver tarifas reales
+查看实时票价
+Проверить цены
+
+All prices
+Alle prijzen
+Tüm fiyatlar
+Alle Preise
+Todos los precios
+全部价格
+Все цены
+
+Prices in {x}
+Prijzen in {x}
+{x} fiyatları
+Preise in {x}
+Precios en {x}
+{x}物价
+Цены: {x}
+
+Ski lift pass / day
+Skipas per dag
+Kayak lifti / gün
+Skipass pro Tag
+Forfait de esquí / día
+滑雪缆车日票
+Ски-пасс на день
+
+Local currency: {x}
+Lokale munt: {x}
+Yerel para birimi: {x}
+Landeswährung: {x}
+Moneda local: {x}
+当地货币：{x}
+Местная валюта: {x}
+
+Plan a trip here
+Plan hier een reis
+Buraya gezi planla
+Reise hierher planen
+Planear viaje aquí
+在这里规划旅行
+Спланировать поездку сюда
+
+Explore – flights & costs
+Verken: vluchten & kosten
+Keşfet: uçuş ve maliyet
+Erkunden – Flüge & Kosten
+Explorar: vuelos y costes
+探索：机票与费用
+Обзор: перелёты и расходы
+
+Passport & profile
+Paspoort & profiel
+Pasaport ve profil
+Pass & Profil
+Pasaporte y perfil
+护照与资料
+Паспорт и профиль
+
+Fly from here
+Vlieg vanaf hier
+Buradan uç
+Von hier fliegen
+Volar desde aquí
+从这里出发
+Лететь отсюда
+
+No matches for “{x}”. Try the English spelling, or a bigger city nearby.
+Niets gevonden voor “{x}”. Probeer de Engelse spelling of een grotere stad in de buurt.
+“{x}” için sonuç yok. İngilizce yazımı veya yakındaki büyük bir şehri dene.
+Nichts zu „{x}“. Probiere die englische Schreibweise oder eine größere Stadt.
+Sin resultados para «{x}». Prueba en inglés o una ciudad grande cercana.
+没有“{x}”的结果，请用英文拼写或换附近大城市。
+По запросу «{x}» ничего. Попробуйте английское написание или крупный город рядом.
+
+Total for {n} nights
+Totaal voor {n} nachten
+{n} gece toplamı
+Gesamt für {n} Nächte
+Total por {n} noches
+{n} 晚合计
+Всего за {n} ночей
+
+Total for {n} night
+Totaal voor {n} nacht
+{n} gece toplamı
+Gesamt für {n} Nacht
+Total por {n} noche
+{n} 晚合计
+Всего за {n} ночь
+
+per person, incl. return trip
+per persoon, incl. heen en terug
+kişi başı, gidiş-dönüş dahil
+pro Person, inkl. Hin- und Rückreise
+por persona, con ida y vuelta
+每人，含往返交通
+на человека, с дорогой туда и обратно
+
+Your budget
+Jouw budget
+Bütçen
+Dein Budget
+Tu presupuesto
+你的预算
+Ваш бюджет
+
+{x} per person
+{x} per persoon
+kişi başı {x}
+{x} pro Person
+{x} por persona
+每人 {x}
+{x} на человека
+
+Fits
+Past
+Uyuyor
+Passt
+Encaja
+符合
+Подходит
+
+the trip there alone is over budget
+alleen de reis erheen is al boven budget
+yalnız yol bile bütçeyi aşıyor
+allein die Anreise sprengt das Budget
+solo el trayecto ya supera el presupuesto
+仅交通费就超预算
+одна дорога уже дороже бюджета
+
+Getting there from {x}
+Erheen vanuit {x}
+{x} çıkışlı ulaşım
+Anreise ab {x}
+Cómo llegar desde {x}
+从{x}前往
+Дорога из {x}
+
+Weather in {x}
+Weer in {x}
+{x} havası
+Wetter im {x}
+Tiempo en {x}
+{x}天气
+Погода: {x}
+
+loading…
+laden…
+yükleniyor…
+lädt…
+cargando…
+加载中…
+загрузка…
+
+Best time to visit
+Beste reistijd
+En iyi ziyaret zamanı
+Beste Reisezeit
+Mejor época
+最佳旅行时间
+Лучшее время
+
+Visa (your passports)
+Visum (jouw paspoorten)
+Vize (pasaportların)
+Visum (deine Pässe)
+Visado (tus pasaportes)
+签证（按你的护照）
+Виза (ваши паспорта)
+
+Time difference
+Tijdverschil
+Saat farkı
+Zeitunterschied
+Diferencia horaria
+时差
+Разница во времени
+
+Language · plug
+Taal · stekker
+Dil · priz
+Sprache · Steckdose
+Idioma · enchufe
+语言 · 插头
+Язык · розетка
+
+Good for
+Goed voor
+Uygun:
+Gut für
+Ideal para
+适合
+Подходит для
+
+Not in our curated list yet – the planner builds a general city plan.
+Nog niet in onze lijst: de planner maakt een algemeen stadsplan.
+Henüz listemizde yok; planlayıcı genel bir şehir planı yapar.
+Noch nicht in unserer Liste – der Planer erstellt einen allgemeinen Stadtplan.
+Aún no está en la lista: se crea un plan urbano general.
+暂未收录，规划器会生成通用城市行程。
+Пока нет в подборке — будет общий план города.
+
+Clear dates
+Data wissen
+Tarihleri temizle
+Daten löschen
+Borrar fechas
+清除日期
+Очистить даты
+
+Clear all
+Alles wissen
+Tümünü temizle
+Alles löschen
+Borrar todo
+全部清除
+Очистить всё
+
+Online trips aren't switched on yet (Firebase rules). Your trips are saved on this device for now.
+Online reizen staan nog niet aan. Je reizen worden voorlopig op dit apparaat bewaard.
+Çevrimiçi geziler henüz açık değil. Geziler şimdilik bu cihazda.
+Online-Reisen sind noch nicht aktiv. Deine Reisen liegen vorerst auf diesem Gerät.
+Los viajes en línea aún no están activos. De momento se guardan en este dispositivo.
+在线行程尚未启用，行程暂存于本设备。
+Онлайн-поездки пока не включены; поездки хранятся на устройстве.
+
+Couldn't connect to the online service – running in offline mode.
+Geen verbinding met de online dienst; offline modus.
+Çevrimiçi hizmete bağlanılamadı; çevrimdışı mod.
+Keine Verbindung zum Onlinedienst – Offline-Modus.
+Sin conexión con el servicio: modo sin conexión.
+无法连接在线服务，已离线运行。
+Нет связи с сервисом — офлайн-режим.
+
+Couldn't sync trips – check your connection
+Synchroniseren mislukt; controleer je verbinding
+Geziler eşitlenemedi; bağlantını kontrol et
+Synchronisieren fehlgeschlagen – Verbindung prüfen
+No se sincronizaron los viajes: revisa la conexión
+无法同步行程，请检查网络
+Не удалось синхронизировать — проверьте связь
+
+You don't have permission to change that.
+Je mag dat niet wijzigen.
+Bunu değiştirme iznin yok.
+Du darfst das nicht ändern.
+No tienes permiso para cambiarlo.
+你没有权限修改。
+У вас нет прав это менять.
+
+Couldn't save online – will retry when you're back online.
+Online opslaan mislukt; opnieuw zodra je online bent.
+Çevrimiçi kaydedilemedi; bağlanınca tekrar denenecek.
+Online-Speichern fehlgeschlagen – neuer Versuch, sobald online.
+No se guardó en línea: se reintentará al reconectar.
+无法在线保存，联网后会重试。
+Не сохранено в сети — повторим при подключении.
+
+Trips made without an account
+Reizen gemaakt zonder account
+Hesapsız oluşturulan geziler
+Ohne Konto erstellte Reisen
+Viajes creados sin cuenta
+未登录时创建的行程
+Поездки без аккаунта
+
+Bring your trips along?
+Je reizen meenemen?
+Gezilerin de gelsin mi?
+Reisen mitnehmen?
+¿Traer tus viajes?
+带上你的行程吗？
+Перенести поездки?
+
+We found TravelTropia data from before. Copy it to your TropVerse account so it's on all your devices.
+We vonden eerdere TravelTropia-gegevens. Kopieer ze naar je TropVerse-account, dan staan ze op al je apparaten.
+Eski TravelTropia verisi bulundu. Tüm cihazlarında olsun diye TropVerse hesabına kopyala.
+Frühere TravelTropia-Daten gefunden. Kopiere sie ins TropVerse-Konto, dann sind sie überall.
+Hay datos anteriores de TravelTropia. Cópialos a tu cuenta TropVerse para tenerlos en todas partes.
+发现之前的 TravelTropia 数据，复制到 TropVerse 账户即可多设备同步。
+Найдены прежние данные TravelTropia. Скопируйте их в аккаунт TropVerse для всех устройств.
+
+No thanks
+Nee, bedankt
+Hayır, teşekkürler
+Nein danke
+No, gracias
+不用了
+Нет, спасибо
+
+Your travel crew
+Je reisgezelschap
+Gezi ekibin
+Deine Reisecrew
+Tu equipo de viaje
+你的旅行团
+Ваша компания
+
+Your handle is
+Je naam is
+Kullanıcı adın:
+Dein Handle ist
+Tu usuario es
+你的用户名是
+Ваше имя:
+
+– share it so friends can add you.
+– deel hem zodat vrienden je kunnen toevoegen.
+– arkadaşların eklesin diye paylaş.
+– teile es, damit Freunde dich hinzufügen.
+– compártelo para que te añadan.
+—分享给好友即可添加你。
+— поделитесь, чтобы вас добавили.
+
+Add friend
+Vriend toevoegen
+Arkadaş ekle
+Freund hinzufügen
+Añadir amigo
+添加好友
+Добавить друга
+
+Someone
+Iemand
+Biri
+Jemand
+Alguien
+某人
+Кто-то
+
+No friends yet – add someone by their @handle.
+Nog geen vrienden; voeg iemand toe via de @naam.
+Henüz arkadaş yok; @kullanıcı adıyla ekle.
+Noch keine Freunde – per @Handle hinzufügen.
+Aún sin amigos: añade a alguien por su @usuario.
+还没有好友，用 @用户名添加。
+Друзей пока нет — добавьте по @имени.
+
+Traveller
+Reiziger
+Gezgin
+Reisender
+Viajero
+旅行者
+Путешественник
+
+No countries marked yet.
+Nog geen landen gemarkeerd.
+Henüz işaretli ülke yok.
+Noch keine Länder markiert.
+Aún no hay países marcados.
+还没有标记国家。
+Стран пока не отмечено.
+
+Plan a trip together
+Samen een reis plannen
+Birlikte gezi planlayın
+Gemeinsam eine Reise planen
+Planear un viaje juntos
+一起规划旅行
+Спланировать поездку вместе
+
+Share this trip
+Deze reis delen
+Bu geziyi paylaş
+Diese Reise teilen
+Compartir este viaje
+分享此行程
+Поделиться поездкой
+
+Send the itinerary as a picture, PDF or text.
+Verstuur het reisplan als afbeelding, pdf of tekst.
+Planı görsel, PDF veya metin olarak gönder.
+Plan als Bild, PDF oder Text senden.
+Envía el itinerario como imagen, PDF o texto.
+以图片、PDF 或文字发送行程。
+Отправьте маршрут картинкой, PDF или текстом.
+
+Sign in to TropVerse to plan together with friends in real time.
+Log in bij TropVerse om live samen met vrienden te plannen.
+Arkadaşlarla anlık planlamak için TropVerse'e giriş yap.
+Bei TropVerse anmelden, um in Echtzeit mit Freunden zu planen.
+Inicia sesión en TropVerse para planear con amigos en tiempo real.
+登录 TropVerse 与好友实时共同规划。
+Войдите в TropVerse, чтобы планировать вместе онлайн.
+
+Share & travel together
+Delen & samen reizen
+Paylaş ve birlikte gez
+Teilen & zusammen reisen
+Compartir y viajar juntos
+分享与结伴
+Делиться и путешествовать вместе
+
+People on this trip
+Mensen op deze reis
+Gezideki kişiler
+Personen auf dieser Reise
+Personas en este viaje
+本行程成员
+Участники поездки
+
+Add a friend to this trip…
+Voeg een vriend aan deze reis toe…
+Bu geziye arkadaş ekle…
+Freund zu dieser Reise hinzufügen…
+Añadir un amigo al viaje…
+添加好友到此行程……
+Добавить друга в поездку…
+
+Add friends on your Passport page to invite them here.
+Voeg vrienden toe op je Paspoort-pagina om ze hier uit te nodigen.
+Buraya davet etmek için Pasaport sayfasından arkadaş ekle.
+Freunde auf der Pass-Seite hinzufügen, um sie hier einzuladen.
+Añade amigos en Pasaporte para invitarlos aquí.
+在护照页添加好友即可邀请。
+Добавьте друзей на странице паспорта, чтобы пригласить.
+
+Everyone on the trip can edit it and chat – changes appear live for all.
+Iedereen op de reis kan bewerken en chatten; wijzigingen zijn direct zichtbaar.
+Gezideki herkes düzenleyip sohbet edebilir; değişiklikler anında görünür.
+Alle können bearbeiten und chatten – Änderungen erscheinen live.
+Todos pueden editar y chatear; los cambios se ven en vivo.
+成员都可编辑和聊天，更改实时同步。
+Все участники могут править и писать; изменения видны сразу.
+
+Public link
+Openbare link
+Herkese açık bağlantı
+Öffentlicher Link
+Enlace público
+公开链接
+Публичная ссылка
+
+Anyone with the link can view (read-only)
+Iedereen met de link kan bekijken (alleen lezen)
+Bağlantıya sahip herkes görür (salt okunur)
+Jeder mit dem Link kann ansehen (nur lesen)
+Cualquiera con el enlace puede verlo (solo lectura)
+持链接者可查看（只读）
+Все по ссылке могут смотреть (только чтение)
+
+Leave this trip
+Deze reis verlaten
+Bu geziden ayrıl
+Diese Reise verlassen
+Salir de este viaje
+退出此行程
+Выйти из поездки
+
+Trip chat works when you're signed in to TropVerse.
+De reischat werkt als je bij TropVerse bent ingelogd.
+Gezi sohbeti TropVerse'e giriş yapınca çalışır.
+Der Reise-Chat funktioniert mit TropVerse-Anmeldung.
+El chat del viaje funciona con sesión en TropVerse.
+登录 TropVerse 后可使用行程聊天。
+Чат поездки работает после входа в TropVerse.
+
+Trip chat
+Reischat
+Gezi sohbeti
+Reise-Chat
+Chat del viaje
+行程聊天
+Чат поездки
+
+Invite friends via Share to chat together
+Nodig vrienden uit via Delen om te chatten
+Sohbet için Paylaş ile arkadaş davet et
+Über Teilen Freunde einladen und chatten
+Invita amigos con Compartir para chatear
+通过“分享”邀请好友一起聊天
+Пригласите друзей через «Поделиться», чтобы общаться
+
+No messages yet – say hi
+Nog geen berichten; zeg hallo
+Henüz mesaj yok; selam ver
+Noch keine Nachrichten – sag Hallo
+Sin mensajes: saluda
+还没有消息，打个招呼吧
+Сообщений пока нет — поздоровайтесь
+
+Today's leaderboard
+Ranglijst van vandaag
+Bugünün sıralaması
+Heutige Bestenliste
+Clasificación de hoy
+今日排行榜
+Рейтинг дня
+
+No scores yet today – be the first!
+Vandaag nog geen scores: wees de eerste!
+Bugün henüz skor yok; ilk sen ol!
+Heute noch keine Punkte – sei der Erste!
+Hoy aún no hay puntos: ¡sé el primero!
+今天还没有成绩，来当第一个！
+Сегодня результатов нет — будьте первым!
+
+Plan your own trip
+Plan je eigen reis
+Kendi gezini planla
+Eigene Reise planen
+Planea tu propio viaje
+规划你自己的旅行
+Спланируйте свою поездку
+
+This trip isn't available
+Deze reis is niet beschikbaar
+Bu gezi kullanılamıyor
+Diese Reise ist nicht verfügbar
+Este viaje no está disponible
+该行程不可用
+Поездка недоступна
+
+It may be private, or the link is wrong.
+Hij is misschien privé, of de link klopt niet.
+Özel olabilir veya bağlantı yanlış.
+Vielleicht privat oder der Link ist falsch.
+Puede ser privado o el enlace es erróneo.
+可能为私密行程，或链接有误。
+Возможно, она частная или ссылка неверна.
+
+Shared itinerary · read-only
+Gedeeld reisplan · alleen lezen
+Paylaşılan plan · salt okunur
+Geteilter Plan · nur lesen
+Itinerario compartido · solo lectura
+共享行程 · 只读
+Общий маршрут · только чтение
+
+Rain
+Regen
+Yağmur
+Regen
+Lluvia
+雨
+Дождь
+
+Flights & transport
+Vluchten & vervoer
+Uçuş ve ulaşım
+Flüge & Transport
+Vuelos y transporte
+机票与交通
+Перелёты и транспорт
+
+Add a country or city to this trip first. Then trip mode can set everything up.
+Voeg eerst een land of stad toe. Daarna kan de reismodus alles klaarzetten.
+Önce bir ülke veya şehir ekle. Sonra gezi modu her şeyi hazırlar.
+Zuerst Land oder Stadt hinzufügen, dann richtet der Reisemodus alles ein.
+Añade primero un país o ciudad; el modo viaje lo preparará todo.
+请先添加国家或城市，旅行模式即可帮你配置。
+Сначала добавьте страну или город — режим поездки всё настроит.
+
+Open the itinerary
+Reisplan openen
+Planı aç
+Plan öffnen
+Abrir itinerario
+打开行程
+Открыть маршрут
+
+a guess from the season
+een schatting op basis van het seizoen
+mevsime göre tahmin
+Schätzung nach Jahreszeit
+estimación según la temporada
+按季节估计
+оценка по сезону
+
+a guess: add dates to use real weather
+een schatting: voeg data toe voor echt weer
+tahmin: gerçek hava için tarih ekle
+Schätzung: Daten für echtes Wetter hinzufügen
+estimación: añade fechas para el tiempo real
+估计值：添加日期以使用实际天气
+оценка: добавьте даты для погоды
+
+checked bag
+ruimbagage
+kayıtlı bagaj
+Aufgabegepäck
+maleta facturada
+托运行李
+багаж
+
+hand luggage only
+alleen handbagage
+yalnız el bagajı
+nur Handgepäck
+solo equipaje de mano
+仅手提行李
+только ручная кладь
+
+with a laundry stop
+met een wasbeurt onderweg
+arada çamaşır molasıyla
+mit Waschstopp
+con parada para lavar
+含一次洗衣
+со стиркой по пути
+
+There's no exchange rate for {x} right now. Try again when you're online.
+Er is nu geen wisselkoers voor {x}. Probeer het online opnieuw.
+Şu an {x} için kur yok. Çevrimiçiyken tekrar dene.
+Derzeit kein Wechselkurs für {x}. Online erneut versuchen.
+No hay tipo de cambio para {x}. Inténtalo con conexión.
+暂无 {x} 汇率，请联网后重试。
+Сейчас нет курса для {x}. Попробуйте онлайн.
+
+My share
+Mijn deel
+Benim payım
+Mein Anteil
+Mi parte
+我的份额
+Моя доля
+
+on your travel date
+op je reisdatum
+gezi tarihinde
+am Reisedatum
+en la fecha del viaje
+在出行日期
+на дату поездки
+
+Expedition ships set their own time, so there's no clock to add.
+Expeditieschepen bepalen hun eigen tijd, dus er is geen klok toe te voegen.
+Keşif gemileri kendi saatini belirler; eklenecek saat yok.
+Expeditionsschiffe haben eigene Zeit – keine Uhr nötig.
+Los barcos de expedición fijan su hora: no hay reloj que añadir.
+探险船自定时间，无需添加时钟。
+Экспедиционные суда живут по своему времени — часы добавлять не нужно.
+
+This trip is in your own time zone, so there's nothing to set up.
+Deze reis is in je eigen tijdzone; niets in te stellen.
+Bu gezi kendi saat diliminde; ayar gerekmez.
+Diese Reise liegt in deiner Zeitzone – nichts einzurichten.
+El viaje está en tu zona horaria: nada que configurar.
+行程与你同一时区，无需设置。
+Поездка в вашем часовом поясе — настраивать нечего.
+
+Tap a language if you'd like a deck of travel phrases.
+Tik op een taal als je een setje reiszinnen wilt.
+Seyahat ifadeleri destesi için bir dile dokun.
+Tippe auf eine Sprache für ein Deck mit Reisesätzen.
+Toca un idioma para un mazo de frases de viaje.
+点一种语言即可生成旅行短语卡组。
+Нажмите на язык, чтобы получить колоду фраз.
+
+You can get by in English here.
+Hier red je je met Engels.
+Burada İngilizceyle idare edersin.
+Hier kommt man mit Englisch durch.
+Aquí te apañas en inglés.
+这里说英语即可应付。
+Здесь можно обойтись английским.
+
+Set up this trip everywhere
+Stel deze reis overal in
+Bu geziyi her yerde hazırla
+Reise überall einrichten
+Prepara el viaje en todas partes
+在各工具中配置此行程
+Настроить поездку везде
+
+Change anything below first if you like.
+Pas hieronder eerst aan wat je wilt.
+İstersen önce aşağıdakileri değiştir.
+Ändere zuerst unten, was du willst.
+Cambia antes lo que quieras abajo.
+可先修改下方内容。
+При желании сначала измените что-то ниже.
+
+Update keeps what you already ticked, spent and learned.
+Bijwerken behoudt wat je al hebt afgevinkt, uitgegeven en geleerd.
+Güncelleme işaretlediklerini, harcamalarını ve öğrendiklerini korur.
+Aktualisieren behält Abgehaktes, Ausgaben und Gelerntes.
+Actualizar conserva lo marcado, gastado y aprendido.
+更新会保留已勾选、已花费和已学内容。
+Обновление сохранит отмеченное, траты и выученное.
+
+Setting up…
+Instellen…
+Hazırlanıyor…
+Wird eingerichtet…
+Preparando…
+正在配置…
+Настройка…
+
+Update my trip
+Mijn reis bijwerken
+Gezimi güncelle
+Reise aktualisieren
+Actualizar mi viaje
+更新我的行程
+Обновить поездку
+
+Set up my trip
+Mijn reis instellen
+Gezimi hazırla
+Reise einrichten
+Preparar mi viaje
+配置我的行程
+Настроить поездку
+
+Trip budget
+Reisbudget
+Gezi bütçesi
+Reisebudget
+Presupuesto del viaje
+旅行预算
+Бюджет поездки
+
+Time zones
+Tijdzones
+Saat dilimleri
+Zeitzonen
+Zonas horarias
+时区
+Часовые пояса
+
+on your clocks
+op je klokken
+saatlerinde
+auf deinen Uhren
+en tus relojes
+已加到时钟
+на ваших часах
+
+Local phrases
+Lokale zinnetjes
+Yerel ifadeler
+Lokale Redewendungen
+Frases locales
+当地短语
+Местные фразы
+
+Set up a trip
+Een reis instellen
+Gezi hazırla
+Reise einrichten
+Preparar un viaje
+配置行程
+Настроить поездку
+
+Your trip is set up
+Je reis is ingesteld
+Gezin hazır
+Deine Reise ist eingerichtet
+Tu viaje está preparado
+行程已配置完成
+Поездка настроена
+
+Visa or entry papers: {x}
+Visum of inreisdocumenten: {x}
+Vize veya giriş belgesi: {x}
+Visum oder Einreisepapiere: {x}
+Visado o documentos: {x}
+签证或入境文件：{x}
+Виза или въездные документы: {x}
+
+Make a simple image or PDF to send to everyone on the trip.
+Maak een eenvoudige afbeelding of pdf om aan iedereen te sturen.
+Gezideki herkese göndermek için basit görsel veya PDF oluştur.
+Einfaches Bild oder PDF für alle Mitreisenden erstellen.
+Crea una imagen o PDF para enviar a todos.
+生成图片或 PDF 发给所有同行者。
+Создайте картинку или PDF для всех участников.
+
+Save & share itinerary
+Reisplan opslaan & delen
+Planı kaydet ve paylaş
+Plan speichern & teilen
+Guardar y compartir itinerario
+保存并分享行程
+Сохранить и отправить маршрут
+
+Include route map
+Routekaart meenemen
+Rota haritasını ekle
+Routenkarte einbeziehen
+Incluir mapa de ruta
+包含路线地图
+Добавить карту маршрута
+
+Full guide (budget, transport, checklist & packing)
+Volledige gids (budget, vervoer, checklist & paklijst)
+Tam rehber (bütçe, ulaşım, kontrol listesi ve bavul)
+Kompletter Guide (Budget, Transport, Checklisten)
+Guía completa (presupuesto, transporte, listas)
+完整指南（预算、交通、清单与打包）
+Полный гид (бюджет, транспорт, чек-лист, вещи)
+
+Rendering preview…
+Voorbeeld maken…
+Önizleme hazırlanıyor…
+Vorschau wird erstellt…
+Generando vista previa…
+正在生成预览…
+Готовим предпросмотр…
+
+Add a start date first
+Voeg eerst een startdatum toe
+Önce başlangıç tarihi ekle
+Zuerst ein Startdatum hinzufügen
+Añade primero la fecha de inicio
+请先添加出发日期
+Сначала добавьте дату начала
+
