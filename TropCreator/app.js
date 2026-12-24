@@ -103,20 +103,20 @@
       copy.setAttribute("aria-label", "Copy: " + x.title);
       row.append(save, copy);
       const text = [el("h2", "", x.title), el("p", "", x.hook), el("p", "twist", x.twist)];
-      text.forEach((e) => e.setAttribute("translate", "no")); // ideas stay in English
       li.append(...text, row);
       return li;
     }));
     paintSaveButtons();
     if (animate) { void ul.offsetWidth; ul.classList.add("in"); }
   }
+  // two text nodes, so each sentence is translated on its own
+  const two = (a, b) => { const e = el("span"); e.append(a, " ", b); return e; };
   function renderSaved() {
     const saved = getSaved();
     $("saved").replaceChildren(...saved.slice().reverse().map((x) => {
       const li = el("li");
       const txt = el("div", "txt");
-      txt.setAttribute("translate", "no");
-      txt.append(el("b", "", x.title), el("span", "", x.hook + " " + x.twist));
+      txt.append(el("b", "", x.title), two(x.hook, x.twist));
       const row = el("div", "tv-row");
       const plan = button("Plan", "plan"), copy = button("Copy", "copy", "tv-btn--ghost"), del = button("Delete", "delete", "tv-btn--danger");
       plan.dataset.id = copy.dataset.id = del.dataset.id = idOf(x);
