@@ -9757,3 +9757,2519 @@ richtig
 correctas
 正确
 верно
+
+# Japanese course and kana drill
+
+a (vowel)
+a (klinker)
+a (ünlü)
+a (Vokal)
+a (vocal)
+a（元音）
+a (гласная)
+
+i (vowel)
+i (klinker)
+i (ünlü)
+i (Vokal)
+i (vocal)
+i（元音）
+i (гласная)
+
+u (vowel)
+u (klinker)
+u (ünlü)
+u (Vokal)
+u (vocal)
+u（元音）
+u (гласная)
+
+e (vowel)
+e (klinker)
+e (ünlü)
+e (Vokal)
+e (vocal)
+e（元音）
+e (гласная)
+
+o (vowel)
+o (klinker)
+o (ünlü)
+o (Vokal)
+o (vocal)
+o（元音）
+o (гласная)
+
+love
+liefde
+sevgi
+Liebe
+amor
+爱
+любовь
+
+house
+huis
+ev
+Haus
+casa
+房子
+дом
+
+no
+nee
+hayır
+nein
+no
+不是
+нет
+
+yes
+ja
+evet
+ja
+sí
+是的
+да
+
+sushi
+sushi
+suşi
+Sushi
+sushi
+寿司
+суши
+
+rice, meal
+rijst, maaltijd
+pirinç, yemek
+Reis, Mahlzeit
+arroz, comida
+米饭、饭
+рис, еда
+
+mountain
+berg
+dağ
+Berg
+montaña
+山
+гора
+
+grandmother
+oma
+büyükanne
+Großmutter
+abuela
+奶奶
+бабушка
+
+stamp
+postzegel
+pul
+Briefmarke
+sello
+邮票
+марка
+
+come
+komen
+gel
+komm
+ven
+来
+приходить
+
+here
+hier
+burada
+hier
+aquí
+这里
+здесь
+
+good morning
+goedemorgen
+günaydın
+guten Morgen
+buenos días
+早上好
+доброе утро
+
+good evening
+goedenavond
+iyi akşamlar
+guten Abend
+buenas tardes
+晚上好
+добрый вечер
+
+excuse me, sorry
+pardon, sorry
+affedersiniz, özür dilerim
+Entschuldigung
+perdón, disculpe
+打扰一下、对不起
+простите, извините
+
+nice to meet you (first time)
+aangenaam (eerste keer)
+memnun oldum (ilk tanışma)
+sehr erfreut (erstes Treffen)
+mucho gusto (primera vez)
+初次见面
+очень приятно (при первой встрече)
+
+I am …
+Ik ben …
+Ben …
+Ich bin …
+Soy …
+我是……
+Я …
+
+pleased to meet you
+aangenaam kennis te maken
+tanıştığımıza memnun oldum
+freut mich sehr
+encantado
+请多关照
+рад знакомству
+
+how are you?
+hoe gaat het?
+nasılsın?
+wie geht es dir?
+¿cómo estás?
+你好吗？
+как дела?
+
+I'm fine
+het gaat goed
+iyiyim
+mir geht's gut
+estoy bien
+我很好
+у меня всё хорошо
+
+toilet
+toilet
+tuvalet
+Toilette
+baño
+厕所
+туалет
+
+card
+kaart
+kart
+Karte
+tarjeta
+卡
+карта
+
+beer
+bier
+bira
+Bier
+cerveza
+啤酒
+пиво
+
+which country are you from?
+uit welk land kom je?
+hangi ülkedensin?
+aus welchem Land kommst du?
+¿de qué país eres?
+你是哪国人？
+из какой вы страны?
+
+what's your job?
+wat voor werk doe je?
+ne iş yapıyorsun?
+was machst du beruflich?
+¿en qué trabajas?
+你做什么工作？
+кем вы работаете?
+
+I'm a student
+ik ben student
+öğrenciyim
+ich studiere
+soy estudiante
+我是学生
+я студент
+
+I'm an office worker
+ik werk op kantoor
+ofis çalışanıyım
+ich bin Büroangestellter
+soy oficinista
+我是公司职员
+я офисный работник
+
+how long are you staying?
+hoe lang blijf je?
+ne kadar kalacaksın?
+wie lange bleibst du?
+¿cuánto tiempo te quedas?
+你要待多久？
+надолго вы здесь?
+
+one week
+een week
+bir hafta
+eine Woche
+una semana
+一周
+одна неделя
+
+I speak English
+ik spreek Engels
+İngilizce konuşuyorum
+ich spreche Englisch
+hablo inglés
+我会说英语
+я говорю по-английски
+
+I'm studying Japanese
+ik leer Japans
+Japonca öğreniyorum
+ich lerne Japanisch
+estoy estudiando japonés
+我在学日语
+я учу японский
+
+your Japanese is good
+je Japans is goed
+Japoncan iyi
+dein Japanisch ist gut
+tu japonés es bueno
+你日语说得好
+вы хорошо говорите по-японски
+
+no, I still have a long way to go
+nee, ik heb nog een lange weg te gaan
+yok, daha çok yolum var
+nein, ich habe noch viel zu lernen
+no, aún me falta mucho
+哪里，还差得远
+нет, мне ещё учиться и учиться
+
+just a little
+een klein beetje
+sadece biraz
+nur ein bisschen
+solo un poco
+只会一点
+совсем немного
+
+family
+familie
+aile
+Familie
+familia
+家人
+семья
+
+my father
+mijn vader
+babam
+mein Vater
+mi padre
+我父亲
+мой отец
+
+my mother
+mijn moeder
+annem
+meine Mutter
+mi madre
+我母亲
+моя мама
+
+my older brother
+mijn oudere broer
+ağabeyim
+mein älterer Bruder
+mi hermano mayor
+我哥哥
+мой старший брат
+
+my older sister
+mijn oudere zus
+ablam
+meine ältere Schwester
+mi hermana mayor
+我姐姐
+моя старшая сестра
+
+what are your hobbies?
+wat zijn je hobby's?
+hobilerin ne?
+was sind deine Hobbys?
+¿qué aficiones tienes?
+你有什么爱好？
+какое у вас хобби?
+
+I like films
+ik hou van films
+film severim
+ich mag Filme
+me gusta el cine
+我喜欢电影
+я люблю кино
+
+travel
+reizen
+seyahat
+Reisen
+viajar
+旅行
+путешествия
+
+go
+gaan
+git
+gehen
+ir
+去
+идти
+
+eat
+eten
+ye
+essen
+comer
+吃
+есть
+
+drink
+drinken
+iç
+trinken
+beber
+喝
+пить
+
+I don't understand
+ik begrijp het niet
+anlamıyorum
+ich verstehe nicht
+no entiendo
+我不明白
+я не понимаю
+
+did you go?
+ben je gegaan?
+gittin mi?
+bist du hingegangen?
+¿fuiste?
+你去了吗？
+вы ездили?
+
+once more, please
+nog een keer, alsjeblieft
+bir daha lütfen
+noch einmal, bitte
+otra vez, por favor
+请再说一遍
+ещё раз, пожалуйста
+
+slowly, please
+langzaam, alsjeblieft
+yavaş lütfen
+langsam, bitte
+despacio, por favor
+请说慢点
+помедленнее, пожалуйста
+
+how do you say … in Japanese?
+hoe zeg je … in het Japans?
+… Japonca nasıl denir?
+wie sagt man … auf Japanisch?
+¿cómo se dice … en japonés?
+……用日语怎么说？
+как по-японски …?
+
+what does it mean?
+wat betekent het?
+ne demek?
+was heißt das?
+¿qué significa?
+是什么意思？
+что это значит?
+
+I understand, got it
+ik begrijp het
+anladım
+verstanden
+entendido
+明白了
+понятно
+
+how much is it?
+hoeveel kost het?
+ne kadar?
+was kostet das?
+¿cuánto cuesta?
+多少钱？
+сколько стоит?
+
+hundred
+honderd
+yüz
+hundert
+cien
+百
+сто
+
+thousand
+duizend
+bin
+tausend
+mil
+千
+тысяча
+
+ten thousand
+tienduizend
+on bin
+zehntausend
+diez mil
+一万
+десять тысяч
+
+yen
+yen
+yen
+Yen
+yen
+日元
+иена
+
+it's expensive
+het is duur
+pahalı
+das ist teuer
+es caro
+很贵
+это дорого
+
+it's cheap
+het is goedkoop
+ucuz
+das ist billig
+es barato
+很便宜
+это дёшево
+
+how many people?
+met hoeveel personen?
+kaç kişisiniz?
+wie viele Personen?
+¿cuántas personas?
+几位？
+сколько человек?
+
+one person
+één persoon
+bir kişi
+eine Person
+una persona
+一位
+один человек
+
+the menu, please
+de kaart, graag
+menü lütfen
+die Karte, bitte
+la carta, por favor
+请给我菜单
+меню, пожалуйста
+
+this one, please
+deze, graag
+bunu lütfen
+das hier, bitte
+esto, por favor
+请给我这个
+вот это, пожалуйста
+
+what do you recommend?
+wat raadt u aan?
+ne tavsiye edersiniz?
+was empfehlen Sie?
+¿qué recomienda?
+有什么推荐？
+что посоветуете?
+
+it's delicious
+het is heerlijk
+çok lezzetli
+das ist lecker
+está delicioso
+很好吃
+очень вкусно
+
+(said before eating)
+(gezegd vóór het eten)
+(yemekten önce söylenir)
+(sagt man vor dem Essen)
+(se dice antes de comer)
+（饭前说）
+(говорят перед едой)
+
+thank you for the meal
+bedankt voor het eten
+eline sağlık
+danke für das Essen
+gracias por la comida
+多谢款待
+спасибо за угощение
+
+do you need a bag?
+wilt u een tasje?
+poşet ister misiniz?
+brauchen Sie eine Tüte?
+¿quiere bolsa?
+需要袋子吗？
+пакет нужен?
+
+I'm fine, no thanks
+nee, dank u
+gerek yok, teşekkürler
+nein danke
+no, gracias
+不用了，谢谢
+нет, спасибо
+
+is card OK?
+kan ik met de kaart betalen?
+kart olur mu?
+geht Kartenzahlung?
+¿puedo pagar con tarjeta?
+可以刷卡吗？
+можно картой?
+
+shall I heat it up?
+zal ik het opwarmen?
+ısıtayım mı?
+soll ich es aufwärmen?
+¿lo caliento?
+要加热吗？
+подогреть?
+
+do you have …?
+hebt u …?
+… var mı?
+haben Sie …?
+¿tiene …?
+有……吗？
+у вас есть …?
+
+where is the station?
+waar is het station?
+istasyon nerede?
+wo ist der Bahnhof?
+¿dónde está la estación?
+车站在哪里？
+где станция?
+
+straight on
+rechtdoor
+dümdüz
+geradeaus
+todo recto
+直走
+прямо
+
+how much to …?
+hoeveel is het naar …?
+… kadar ne kadar?
+was kostet es bis …?
+¿cuánto cuesta hasta …?
+到……多少钱？
+сколько стоит до …?
+
+which platform?
+welk perron?
+hangi peron?
+welches Gleis?
+¿qué andén?
+几号站台？
+какая платформа?
+
+where is the toilet?
+waar is het toilet?
+tuvalet nerede?
+wo ist die Toilette?
+¿dónde está el baño?
+洗手间在哪里？
+где туалет?
+
+I have a reservation
+ik heb gereserveerd
+rezervasyonum var
+ich habe reserviert
+tengo una reserva
+我有预订
+у меня бронь
+
+check-in
+inchecken
+giriş (check-in)
+Check-in
+registro de entrada
+办理入住
+регистрация заезда
+
+what time is check-out?
+hoe laat is de check-out?
+çıkış saati kaçta?
+wann ist Check-out?
+¿a qué hora es la salida?
+几点退房？
+во сколько выезд?
+
+is there Wi-Fi?
+is er wifi?
+Wi-Fi var mı?
+gibt es WLAN?
+¿hay wifi?
+有无线网吗？
+есть Wi-Fi?
+
+please help me
+help me, alsjeblieft
+lütfen yardım edin
+bitte helfen Sie mir
+ayúdeme, por favor
+请帮帮我
+помогите, пожалуйста
+
+I'm lost
+ik ben verdwaald
+kayboldum
+ich habe mich verlaufen
+me he perdido
+我迷路了
+я заблудился
+
+I feel unwell
+ik voel me niet lekker
+kendimi kötü hissediyorum
+mir ist nicht gut
+me encuentro mal
+我不舒服
+мне нехорошо
+
+police
+politie
+polis
+Polizei
+policía
+警察
+полиция
+
+it's fun
+het is leuk
+eğlenceli
+das macht Spaß
+es divertido
+很开心
+это весело
+
+it's beautiful
+het is mooi
+çok güzel
+das ist schön
+es bonito
+很漂亮
+это красиво
+
+I'm tired
+ik ben moe
+yorgunum
+ich bin müde
+estoy cansado
+我累了
+я устал
+
+I'm hungry
+ik heb honger
+acıktım
+ich habe Hunger
+tengo hambre
+我饿了
+я голоден
+
+I think …
+ik denk …
+bence …
+ich denke …
+creo que …
+我想……
+я думаю …
+
+I went to Kyoto
+ik ben naar Kyoto geweest
+Kyoto'ya gittim
+ich war in Kyoto
+fui a Kioto
+我去了京都
+я ездил в Киото
+
+I want to go to Mount Fuji
+ik wil naar de berg Fuji
+Fuji Dağı'na gitmek istiyorum
+ich möchte zum Fuji
+quiero ir al monte Fuji
+我想去富士山
+хочу на гору Фудзи
+
+is that so?
+is dat zo?
+öyle mi?
+ach so?
+¿ah, sí?
+是吗？
+вот как?
+
+really?
+echt?
+gerçekten mi?
+wirklich?
+¿de verdad?
+真的吗？
+правда?
+
+that's nice
+wat leuk
+ne güzel
+das ist schön
+qué bien
+真好啊
+как здорово
+
+why?
+waarom?
+neden?
+warum?
+¿por qué?
+为什么？
+почему?
+
+and then?
+en toen?
+sonra?
+und dann?
+¿y luego?
+然后呢？
+а потом?
+
+let's meet again
+laten we weer afspreken
+tekrar görüşelim
+treffen wir uns wieder
+quedemos otra vez
+下次再见
+давайте ещё встретимся
+
+take care
+het beste
+kendine iyi bak
+pass auf dich auf
+cuídate
+请保重
+берегите себя
+
+Short or long vowel
+Korte of lange klinker
+Kısa mı uzun ünlü mü
+Kurzer oder langer Vokal
+Vocal corta o larga
+短元音还是长元音
+Краткая или долгая гласная
+
+Long vowels last twice as long and change the word. Count the beats: o-ba-sa-n (4) vs o-ba-a-sa-n (5).
+Lange klinkers duren twee keer zo lang en veranderen het woord. Tel de tellen: o-ba-sa-n (4) tegenover o-ba-a-sa-n (5).
+Uzun ünlüler iki kat sürer ve sözcüğü değiştirir. Vuruşları say: o-ba-sa-n (4), o-ba-a-sa-n (5).
+Lange Vokale dauern doppelt so lang und ändern das Wort. Zähle die Takte: o-ba-sa-n (4) vs. o-ba-a-sa-n (5).
+Las vocales largas duran el doble y cambian la palabra. Cuenta: o-ba-sa-n (4) frente a o-ba-a-sa-n (5).
+长元音时长加倍，会改变词义。数拍子：o-ba-sa-n（4 拍）对 o-ba-a-sa-n（5 拍）。
+Долгие гласные вдвое длиннее и меняют слово. Считайте такты: o-ba-sa-n (4) и o-ba-a-sa-n (5).
+
+Small っ
+Kleine っ
+Küçük っ
+Kleines っ
+La っ pequeña
+促音 っ
+Маленькая っ
+
+Small っ is a short silent pause before the consonant, like the gap in “bookcase”.
+De kleine っ is een korte stilte vóór de medeklinker, zoals de pauze in “bookcase”.
+Küçük っ, ünsüzden önce kısa bir duraktır; “bookcase”teki boşluk gibi.
+Das kleine っ ist eine kurze Pause vor dem Konsonanten, wie die Lücke in „bookcase“.
+La っ pequeña es una breve pausa antes de la consonante, como el corte en “bookcase”.
+促音 っ 是辅音前的短暂停顿，像 bookcase 中间的间隔。
+Маленькая っ – короткая пауза перед согласным, как разрыв в «bookcase».
+
+Japanese r
+Japanse r
+Japon r'si
+Japanisches r
+La r japonesa
+日语的 r 音
+Японское r
+
+Japanese r is a quick tap of the tongue, between English r, l and d, like the tt in American “butter”.
+De Japanse r is een snelle tik met de tong, tussen de Engelse r, l en d, zoals de tt in Amerikaans “butter”.
+Japonca r dilin hızlı bir vuruşudur; İngilizce r, l ve d arası, Amerikan “butter”daki tt gibi (Türkçe r'ye yakın).
+Das japanische r ist ein kurzer Zungenschlag zwischen r, l und d, wie tt im amerikanischen „butter“.
+La r japonesa es un toque rápido de la lengua, como la r suave de “pero”.
+日语的 r 是舌尖轻弹，介于英语 r、l、d 之间，像美式 butter 里的 tt。
+Японское r – быстрый удар языком, между r, l и d, как tt в американском «butter».
+
+tsu is like the ts in “cats”. su is a plain s; the u is often almost silent.
+tsu is als de ts in “cats”. su is een gewone s; de u is vaak bijna stil.
+tsu, “cats”teki ts gibidir. su düz bir s'dir; u çoğu kez neredeyse duyulmaz.
+tsu ist wie ts in „cats“. su hat ein normales s; das u ist oft fast stumm.
+tsu es como ts en “cats”. su es una s normal; la u casi no suena.
+tsu 像 cats 里的 ts。su 是普通的 s，u 常常几乎不发音。
+tsu – как «ц». su – обычное «с»; u часто почти не слышно.
+
+Like English “she” and “cheap”, but shorter.
+Zoals Engels “she” en “cheap”, maar korter.
+İngilizce “she” ve “cheap” gibi ama daha kısa.
+Wie englisch „she“ und „cheap“, nur kürzer.
+Como en inglés “she” y “cheap”, pero más corto.
+类似英语 she 和 cheap，但更短。
+Как английские «she» и «cheap», но короче.
+
+ふ is not an English f: blow air gently through rounded lips, like blowing out a candle.
+ふ is geen Engelse f: blaas zacht door ronde lippen, als een kaars uitblazen.
+ふ İngilizce f değildir: yuvarlak dudaklardan mum üfler gibi hafifçe üfle.
+ふ ist kein englisches f: sanft durch gerundete Lippen pusten, wie beim Kerzeausblasen.
+ふ no es una f: sopla suave con los labios redondeados, como al apagar una vela.
+ふ 不是英语的 f：圆唇轻轻吹气，像吹蜡烛。
+ふ – не английское f: мягко подуйте сквозь округлённые губы, как на свечу.
+
+Hello! Which country are you from?
+Hallo! Uit welk land kom je?
+Merhaba! Hangi ülkedensin?
+Hallo! Aus welchem Land kommst du?
+¡Hola! ¿De qué país eres?
+你好！你是哪个国家的人？
+Здравствуйте! Из какой вы страны?
+
+America. Nice to meet you.
+Amerika. Aangenaam.
+Amerika. Memnun oldum.
+Amerika. Freut mich.
+De Estados Unidos. Mucho gusto.
+美国。请多关照。
+Из Америки. Приятно познакомиться.
+
+Nice to meet you. Your Japanese is good!
+Leuk je te ontmoeten. Je Japans is goed!
+Tanıştığımıza sevindim. Japoncan iyi!
+Freut mich. Dein Japanisch ist gut!
+Encantado. ¡Hablas bien japonés!
+很高兴认识你。你日语真好！
+Приятно познакомиться. Вы хорошо говорите по-японски!
+
+No, I still have a long way to go.
+Nee, ik heb nog een lange weg te gaan.
+Yok, daha çok yolum var.
+Nein, ich habe noch viel zu lernen.
+No, aún me falta mucho.
+哪里，还差得远呢。
+Что вы, мне ещё далеко.
+
+What's your job?
+Wat voor werk doe je?
+Ne iş yapıyorsun?
+Was machst du beruflich?
+¿En qué trabajas?
+你是做什么工作的？
+Чем вы занимаетесь?
+
+I'm a student. I'm studying Japanese.
+Ik ben student. Ik studeer Japans.
+Öğrenciyim. Japonca öğreniyorum.
+Ich studiere. Ich lerne Japanisch.
+Soy estudiante. Estudio japonés.
+我是学生，在学日语。
+Я студент. Учу японский.
+
+I see! How long are you staying?
+Aha! Hoe lang blijf je?
+Anladım! Ne kadar kalacaksın?
+Ach so! Wie lange bleibst du?
+¡Ya veo! ¿Cuánto tiempo te quedas?
+原来如此！你要待多久？
+Понятно! Надолго вы здесь?
+
+One week.
+Eén week.
+Bir hafta.
+Eine Woche.
+Una semana.
+一个星期。
+На неделю.
+
+Enjoy it!
+Veel plezier!
+Keyfini çıkar!
+Viel Spaß!
+¡Que lo disfrutes!
+玩得开心！
+Приятного отдыха!
+
+Thank you. Pleased to meet you.
+Dank je. Aangenaam kennis te maken.
+Teşekkürler. Tanıştığıma memnun oldum.
+Danke. Freut mich sehr.
+Gracias. Ha sido un placer.
+谢谢，请多关照。
+Спасибо. Очень приятно.
+
+Welcome! How many people?
+Welkom! Met hoeveel personen?
+Hoş geldiniz! Kaç kişisiniz?
+Willkommen! Wie viele Personen?
+¡Bienvenido! ¿Cuántos son?
+欢迎光临！几位？
+Добро пожаловать! Сколько вас?
+
+Just one.
+Alleen ik.
+Tek kişi.
+Nur ich.
+Solo uno.
+就一位。
+Я один.
+
+This way, please.
+Deze kant op, alstublieft.
+Bu taraftan lütfen.
+Hier entlang, bitte.
+Por aquí, por favor.
+这边请。
+Сюда, пожалуйста.
+
+The menu, please.
+De menukaart, graag.
+Menü lütfen.
+Die Speisekarte, bitte.
+La carta, por favor.
+请给我菜单。
+Меню, пожалуйста.
+
+Here you are.
+Alstublieft.
+Buyurun.
+Bitte sehr.
+Aquí tiene.
+给您。
+Вот, пожалуйста.
+
+What do you recommend?
+Wat raadt u aan?
+Ne önerirsiniz?
+Was empfehlen Sie?
+¿Qué me recomienda?
+您推荐什么？
+Что порекомендуете?
+
+The ramen.
+De ramen.
+Ramen.
+Die Ramen.
+El ramen.
+推荐拉面。
+Рамэн.
+
+Then ramen, please.
+Dan de ramen, graag.
+O zaman ramen lütfen.
+Dann Ramen, bitte.
+Entonces ramen, por favor.
+那就来拉面吧。
+Тогда рамэн, пожалуйста.
+
+Something to drink?
+Iets te drinken?
+İçecek bir şey?
+Etwas zu trinken?
+¿Algo de beber?
+喝点什么？
+Что будете пить?
+
+Water, please.
+Water, graag.
+Su lütfen.
+Wasser, bitte.
+Agua, por favor.
+请给我水。
+Воды, пожалуйста.
+
+Thank you very much!
+Hartelijk dank!
+Çok teşekkürler!
+Vielen Dank!
+¡Muchas gracias!
+非常感谢！
+Большое спасибо!
+
+The bill, please.
+De rekening, graag.
+Hesap lütfen.
+Die Rechnung, bitte.
+La cuenta, por favor.
+请结账。
+Счёт, пожалуйста.
+
+Shop
+Winkel
+Dükkân
+Laden
+Tienda
+商店
+Магазин
+
+Welcome.
+Welkom.
+Hoş geldiniz.
+Willkommen.
+Bienvenido.
+欢迎光临。
+Добро пожаловать.
+
+1,000 yen.
+1.000 yen.
+1.000 yen.
+1.000 Yen.
+1.000 yenes.
+1000 日元。
+1000 иен.
+
+Then I'll take this.
+Dan neem ik dit.
+O zaman bunu alayım.
+Dann nehme ich das.
+Entonces me llevo esto.
+那就要这个。
+Тогда возьму это.
+
+Do you need a bag?
+Wilt u een tasje?
+Poşet ister misiniz?
+Brauchen Sie eine Tüte?
+¿Necesita bolsa?
+需要袋子吗？
+Вам нужен пакет?
+
+No thanks. Is card OK?
+Nee, dank u. Kan ik met de kaart?
+Gerek yok. Kart olur mu?
+Nein danke. Geht Karte?
+No, gracias. ¿Aceptan tarjeta?
+不用。可以刷卡吗？
+Нет, спасибо. Можно картой?
+
+Yes, that's fine.
+Ja, dat kan.
+Evet, olur.
+Ja, das geht.
+Sí, claro.
+可以的。
+Да, можно.
+
+Thank you.
+Dank u.
+Teşekkürler.
+Danke.
+Gracias.
+谢谢您。
+Спасибо.
+
+Train station
+Treinstation
+Tren istasyonu
+Bahnhof
+Estación de tren
+火车站
+Вокзал
+
+Excuse me, where is the station?
+Pardon, waar is het station?
+Affedersiniz, istasyon nerede?
+Entschuldigung, wo ist der Bahnhof?
+Perdone, ¿dónde está la estación?
+请问，车站在哪里？
+Извините, где станция?
+
+Go straight, then it's on the right.
+Ga rechtdoor, dan is het rechts.
+Düz gidin, sağda.
+Gehen Sie geradeaus, dann rechts.
+Siga recto y está a la derecha.
+直走，然后在右边。
+Идите прямо, потом справа.
+
+Slowly, please.
+Langzaam, graag.
+Yavaş lütfen.
+Langsam, bitte.
+Despacio, por favor.
+请慢一点。
+Помедленнее, пожалуйста.
+
+Straight, then right.
+Rechtdoor, dan rechts.
+Düz, sonra sağ.
+Geradeaus, dann rechts.
+Recto y luego a la derecha.
+直走，然后右转。
+Прямо, потом направо.
+
+Got it. Thank you.
+Begrepen. Dank u.
+Anladım. Teşekkürler.
+Verstanden. Danke.
+Entendido. Gracias.
+明白了，谢谢。
+Понял. Спасибо.
+
+You're welcome.
+Graag gedaan.
+Rica ederim.
+Gern geschehen.
+De nada.
+不客气。
+Пожалуйста.
+
+How much to Kyoto?
+Hoeveel is het naar Kyoto?
+Kyoto'ya ne kadar?
+Was kostet es nach Kyoto?
+¿Cuánto cuesta hasta Kioto?
+到京都多少钱？
+Сколько до Киото?
+
+14,000 yen.
+14.000 yen.
+14.000 yen.
+14.000 Yen.
+14.000 yenes.
+14000 日元。
+14 000 иен.
+
+Which platform?
+Welk perron?
+Hangi peron?
+Welches Gleis?
+¿Qué andén?
+在几号站台？
+С какой платформы?
+
+Platform 14.
+Perron 14.
+14. peron.
+Gleis 14.
+Andén 14.
+14 号站台。
+Платформа 14.
+
+Hiragana あ–そ
+Hiragana あ–そ
+Hiragana あ–そ
+Hiragana あ–そ
+Hiragana あ–そ
+平假名 あ–そ
+Хирагана あ–そ
+
+Open the Kana drill and learn あいうえお to さしすせそ.
+Open de kanadrill en leer あいうえお tot さしすせそ.
+Kana alıştırmasını aç; あいうえお'dan さしすせそ'ya kadar öğren.
+Öffne den Kana-Drill und lerne あいうえお bis さしすせそ.
+Abre el drill de kana y aprende de あいうえお a さしすせそ.
+打开假名练习，学 あいうえお 到 さしすせそ。
+Откройте тренажёр каны и выучите от あいうえお до さしすせそ.
+
+Say each sound out loud as you answer.
+Zeg elke klank hardop terwijl je antwoordt.
+Yanıtlarken her sesi yüksek sesle söyle.
+Sprich beim Antworten jeden Laut laut aus.
+Di cada sonido en voz alta al responder.
+作答时大声读出每个音。
+Отвечая, произносите каждый звук вслух.
+
+Hiragana た–ほ
+Hiragana た–ほ
+Hiragana た–ほ
+Hiragana た–ほ
+Hiragana た–ほ
+平假名 た–ほ
+Хирагана た–ほ
+
+Kana drill: たちつてと to はひふへほ.
+Kanadrill: たちつてと tot はひふへほ.
+Kana alıştırması: たちつてと'dan はひふへほ'ya.
+Kana-Drill: たちつてと bis はひふへほ.
+Drill de kana: de たちつてと a はひふへほ.
+假名练习：たちつてと 到 はひふへほ。
+Тренажёр каны: от たちつてと до はひふへほ.
+
+Watch out for し (shi), ち (chi), つ (tsu), ふ (fu).
+Let op し (shi), ち (chi), つ (tsu), ふ (fu).
+し (shi), ち (chi), つ (tsu), ふ (fu)'ya dikkat et.
+Achte auf し (shi), ち (chi), つ (tsu), ふ (fu).
+Ojo con し (shi), ち (chi), つ (tsu), ふ (fu).
+注意 し (shi)、ち (chi)、つ (tsu)、ふ (fu)。
+Обратите внимание на し (shi), ち (chi), つ (tsu), ふ (fu).
+
+Hiragana ま–ん
+Hiragana ま–ん
+Hiragana ま–ん
+Hiragana ま–ん
+Hiragana ま–ん
+平假名 ま–ん
+Хирагана ま–ん
+
+Kana drill: the rest of hiragana, plus ゛ (が, ざ, だ, ば) and ゜ (ぱ).
+Kanadrill: de rest van hiragana, plus ゛ (が, ざ, だ, ば) en ゜ (ぱ).
+Kana alıştırması: kalan hiragana, artı ゛ (が, ざ, だ, ば) ve ゜ (ぱ).
+Kana-Drill: der Rest der Hiragana, dazu ゛ (が, ざ, だ, ば) und ゜ (ぱ).
+Drill de kana: el resto del hiragana, más ゛ (が, ざ, だ, ば) y ゜ (ぱ).
+假名练习：剩下的平假名，加上浊点 ゛（が、ざ、だ、ば）和半浊点 ゜（ぱ）。
+Тренажёр: остальная хирагана, плюс ゛ (が, ざ, だ, ば) и ゜ (ぱ).
+
+Read 20 random kana aloud.
+Lees 20 willekeurige kana hardop.
+Rastgele 20 kanayı sesli oku.
+Lies 20 zufällige Kana laut.
+Lee en voz alta 20 kana al azar.
+大声读 20 个随机假名。
+Прочитайте вслух 20 случайных знаков каны.
+
+Sounds of Japanese
+Klanken van het Japans
+Japoncanın sesleri
+Laute des Japanischen
+Sonidos del japonés
+日语的发音
+Звуки японского
+
+Sounds tab: long vowels, small っ, the r sound. Every syllable gets the same length.
+Tabblad Klanken: lange klinkers, kleine っ, de r-klank. Elke lettergreep duurt even lang.
+Sesler sekmesi: uzun ünlüler, küçük っ, r sesi. Her hece aynı uzunluktadır.
+Tab Laute: lange Vokale, kleines っ, der r-Laut. Jede Silbe ist gleich lang.
+Pestaña Sonidos: vocales largas, っ pequeña, la r. Cada sílaba dura lo mismo.
+“发音”页：长元音、促音 っ、r 音。每个音节时长相同。
+Вкладка «Звуки»: долгие гласные, маленькая っ, звук r. Все слоги равной длины.
+
+Test yourself on each pair.
+Test jezelf op elk paar.
+Her çiftte kendini sına.
+Teste dich bei jedem Paar.
+Ponte a prueba con cada par.
+逐组测试自己。
+Проверьте себя на каждой паре.
+
+Greetings
+Begroetingen
+Selamlaşma
+Begrüßungen
+Saludos
+问候语
+Приветствия
+
+Shadow each phrase 5 times.
+Shadow elke zin 5 keer.
+Her ifadeyi 5 kez tekrarla.
+Shadowe jede Phrase 5-mal.
+Haz shadowing de cada frase 5 veces.
+每句跟读 5 遍。
+Повторите каждую фразу 5 раз.
+
+Say your introduction 10 times.
+Zeg je introductie 10 keer.
+Tanıtımını 10 kez söyle.
+Sag deine Vorstellung 10-mal.
+Di tu presentación 10 veces.
+把自我介绍说 10 遍。
+Повторите рассказ о себе 10 раз.
+
+Review day: 30 minutes. Flashcards plus the kana drill.
+Herhaaldag: 30 minuten. Flashcards plus de kanadrill.
+Tekrar günü: 30 dakika. Kartlar ve kana alıştırması.
+Wiederholungstag: 30 Minuten. Karten und Kana-Drill.
+Día de repaso: 30 minutos. Tarjetas y drill de kana.
+复习日：30 分钟。抽认卡加假名练习。
+День повторения: 30 минут. Карточки и тренажёр каны.
+
+Role-play “Meeting someone”, the first lines.
+Rollenspel “Iemand ontmoeten”, de eerste regels.
+“Biriyle tanışma” rol oyunu, ilk satırlar.
+Rollenspiel „Jemanden treffen“, die ersten Zeilen.
+Juego de rol “Conocer a alguien”, las primeras líneas.
+角色扮演“认识新朋友”，前几句。
+Диалог «Знакомство», первые реплики.
+
+Katakana
+Katakana
+Katakana
+Katakana
+Katakana
+片假名
+Катакана
+
+Kana drill, katakana: it's used for foreign words like コーヒー (coffee).
+Kanadrill, katakana: voor leenwoorden als コーヒー (koffie).
+Kana alıştırması, katakana: コーヒー (kahve) gibi yabancı sözcükler için.
+Kana-Drill, Katakana: für Fremdwörter wie コーヒー (Kaffee).
+Drill de kana, katakana: para extranjerismos como コーヒー (café).
+假名练习（片假名）：用于外来词，如 コーヒー（咖啡）。
+Тренажёр, катакана: для заимствований вроде コーヒー (кофе).
+
+Read the katakana words in today's list.
+Lees de katakanawoorden in de lijst van vandaag.
+Bugünün listesindeki katakana sözcükleri oku.
+Lies die Katakana-Wörter der heutigen Liste.
+Lee las palabras en katakana de la lista de hoy.
+读今天列表里的片假名单词。
+Прочитайте слова катаканой из сегодняшнего списка.
+
+Questions people ask
+Vragen die mensen stellen
+İnsanların sorduğu sorular
+Fragen, die man stellt
+Preguntas que hace la gente
+常被问到的问题
+Что обычно спрашивают
+
+Country, job, how long you're staying.
+Land, werk, hoe lang je blijft.
+Ülke, iş, ne kadar kalacağın.
+Land, Beruf, wie lange du bleibst.
+País, trabajo, cuánto te quedas.
+国家、工作、要待多久。
+Страна, работа, насколько приехали.
+
+Answer each question aloud without looking.
+Beantwoord elke vraag hardop zonder te kijken.
+Her soruyu bakmadan sesli yanıtla.
+Beantworte jede Frage laut, ohne zu schauen.
+Responde cada pregunta en voz alta sin mirar.
+不看提示，大声回答每个问题。
+Отвечайте на каждый вопрос вслух, не подглядывая.
+
+Languages and Japan
+Talen en Japan
+Diller ve Japonya
+Sprachen und Japan
+Idiomas y Japón
+语言与日本
+Языки и Япония
+
+What you speak, that you're learning Japanese, modest replies.
+Wat je spreekt, dat je Japans leert, bescheiden antwoorden.
+Hangi dilleri konuştuğun, Japonca öğrendiğin, alçakgönüllü yanıtlar.
+Was du sprichst, dass du Japanisch lernst, bescheidene Antworten.
+Qué hablas, que aprendes japonés y respuestas modestas.
+你会说什么语言、在学日语、谦虚的回应。
+Какими языками владеете, что учите японский, скромные ответы.
+
+Role-play “Meeting someone”.
+Rollenspel “Iemand ontmoeten”.
+“Biriyle tanışma” rol oyunu.
+Rollenspiel „Jemanden treffen“.
+Juego de rol “Conocer a alguien”.
+角色扮演“认识新朋友”。
+Диалог «Знакомство».
+
+Family and hobbies
+Familie en hobby's
+Aile ve hobiler
+Familie und Hobbys
+Familia y aficiones
+家人与爱好
+Семья и хобби
+
+Family words and what you like doing.
+Familiewoorden en wat je graag doet.
+Aile sözcükleri ve yapmayı sevdiklerin.
+Familienwörter und was du gern tust.
+Vocabulario de familia y lo que te gusta hacer.
+家人称呼和喜欢做的事。
+Слова о семье и ваши увлечения.
+
+Describe your family and hobbies in 5 sentences.
+Beschrijf je familie en hobby's in 5 zinnen.
+Aileni ve hobilerini 5 cümleyle anlat.
+Beschreibe Familie und Hobbys in 5 Sätzen.
+Describe tu familia y aficiones en 5 frases.
+用 5 句话介绍家人和爱好。
+Опишите семью и хобби в 5 предложениях.
+
+です and ます
+です en ます
+です ve ます
+です und ます
+です y ます
+です 与 ます
+です и ます
+
+Polite sentence endings: ～です, ～ます, ～ません, ～ましたか.
+Beleefde zinsuitgangen: ～です, ～ます, ～ません, ～ましたか.
+Kibar cümle sonları: ～です, ～ます, ～ません, ～ましたか.
+Höfliche Satzendungen: ～です, ～ます, ～ません, ～ましたか.
+Terminaciones corteses: ～です, ～ます, ～ません, ～ましたか.
+礼貌句尾：～です、～ます、～ません、～ましたか。
+Вежливые окончания: ～です, ～ます, ～ません, ～ましたか.
+
+Turn 5 sentences into questions with か.
+Maak van 5 zinnen vragen met か.
+5 cümleyi か ile soruya çevir.
+Mach aus 5 Sätzen Fragen mit か.
+Convierte 5 frases en preguntas con か.
+用 か 把 5 个句子改成问句。
+Сделайте из 5 предложений вопросы с か.
+
+What to say when you get lost in a conversation.
+Wat je zegt als je de draad kwijt bent.
+Sohbette kaybolunca ne dersin.
+Was du sagst, wenn du den Faden verlierst.
+Qué decir cuando te pierdes en la conversación.
+聊天听不懂时怎么说。
+Что сказать, если потеряли нить.
+
+Use each rescue phrase once in a chat.
+Gebruik elke reddingszin één keer in een gesprek.
+Her kurtarıcı ifadeyi sohbette bir kez kullan.
+Nutze jeden Rettungssatz einmal im Gespräch.
+Usa cada frase salvavidas una vez en una charla.
+聊天时每个救场句用一次。
+Используйте каждую фразу-выручалку хотя бы раз в разговоре.
+
+“Meeting someone” with English hidden.
+“Iemand ontmoeten” met Engels verborgen.
+İngilizce gizliyken “Biriyle tanışma”.
+„Jemanden treffen“ ohne Englisch.
+“Conocer a alguien” con el inglés oculto.
+隐藏英文练“认识新朋友”。
+«Знакомство» без английского.
+
+Numbers to 10,000 and prices in yen.
+Getallen tot 10.000 en prijzen in yen.
+10.000'e kadar sayılar ve yen fiyatları.
+Zahlen bis 10.000 und Preise in Yen.
+Números hasta 10.000 y precios en yenes.
+10000 以内的数字和日元价格。
+Числа до 10 000 и цены в иенах.
+
+Say 15 random prices aloud.
+Zeg 15 willekeurige prijzen hardop.
+Rastgele 15 fiyatı sesli söyle.
+Sag 15 beliebige Preise laut.
+Di 15 precios al azar.
+大声说 15 个价格。
+Назовите вслух 15 любых цен.
+
+Ordering, asking for the bill.
+Bestellen, om de rekening vragen.
+Sipariş verme, hesap isteme.
+Bestellen, die Rechnung verlangen.
+Pedir y pedir la cuenta.
+点餐、结账。
+Заказ и просьба принести счёт.
+
+Role-play “Restaurant”.
+Rollenspel “Restaurant”.
+“Restoran” rol oyunu.
+Rollenspiel „Restaurant“.
+Juego de rol “Restaurante”.
+角色扮演“餐厅”。
+Диалог «Ресторан».
+
+Convenience store and shops
+Buurtwinkel en winkels
+Market ve dükkânlar
+Konbini und Läden
+Konbini y tiendas
+便利店与商店
+Комбини и магазины
+
+Buying things, bags, paying by card.
+Dingen kopen, tasjes, met de kaart betalen.
+Alışveriş, poşet, kartla ödeme.
+Einkaufen, Tüten, mit Karte zahlen.
+Comprar, bolsas, pagar con tarjeta.
+购物、袋子、刷卡。
+Покупки, пакеты, оплата картой.
+
+Role-play “Shop”.
+Rollenspel “Winkel”.
+“Dükkân” rol oyunu.
+Rollenspiel „Laden“.
+Juego de rol “Tienda”.
+角色扮演“商店”。
+Диалог «Магазин».
+
+Directions and trains
+De weg en treinen
+Yol tarifi ve trenler
+Wege und Züge
+Direcciones y trenes
+问路与电车
+Дорога и поезда
+
+Stations, left, right, which platform.
+Stations, links, rechts, welk perron.
+İstasyonlar, sol, sağ, hangi peron.
+Bahnhöfe, links, rechts, welches Gleis.
+Estaciones, izquierda, derecha, qué andén.
+车站、左右、几号站台。
+Станции, налево, направо, какая платформа.
+
+Role-play “Train station”.
+Rollenspel “Treinstation”.
+“Tren istasyonu” rol oyunu.
+Rollenspiel „Bahnhof“.
+Juego de rol “Estación de tren”.
+角色扮演“火车站”。
+Диалог «Вокзал».
+
+Hotel
+Hotel
+Otel
+Hotel
+Hotel
+酒店
+Отель
+
+Check-in, check-out, Wi-Fi, breakfast.
+Inchecken, uitchecken, wifi, ontbijt.
+Giriş, çıkış, Wi-Fi, kahvaltı.
+Check-in, Check-out, WLAN, Frühstück.
+Entrada, salida, wifi, desayuno.
+入住、退房、无线网、早餐。
+Заезд, выезд, Wi-Fi, завтрак.
+
+Say each hotel sentence 5 times.
+Zeg elke hotelzin 5 keer.
+Her otel cümlesini 5 kez söyle.
+Sag jeden Hotelsatz 5-mal.
+Di cada frase de hotel 5 veces.
+每个酒店句子说 5 遍。
+Каждую гостиничную фразу – 5 раз.
+
+Problems
+Problemen
+Sorunlar
+Probleme
+Problemas
+遇到问题
+Проблемы
+
+Run 3 problem scenarios aloud.
+Speel 3 probleemsituaties hardop door.
+3 sorun senaryosunu sesli canlandır.
+Spiele 3 Problemsituationen laut durch.
+Representa en voz alta 3 situaciones con problemas.
+大声演练 3 个突发场景。
+Проиграйте вслух 3 проблемные ситуации.
+
+Restaurant, Shop and Train role-plays in a row.
+Rollenspellen Restaurant, Winkel en Trein achter elkaar.
+Restoran, Dükkân ve Tren rol oyunları art arda.
+Restaurant, Laden und Zug hintereinander.
+Restaurante, Tienda y Tren seguidos.
+连练餐厅、商店、车站。
+«Ресторан», «Магазин» и «Поезд» подряд.
+
+Delicious, fun, tired, I think…
+Lekker, leuk, moe, ik denk…
+Lezzetli, eğlenceli, yorgun, bence…
+Lecker, lustig, müde, ich denke …
+Delicioso, divertido, cansado, creo que…
+好吃、开心、累、我想……
+Вкусно, весело, устал, я думаю…
+
+Give your opinion on 5 things.
+Geef je mening over 5 dingen.
+5 şey hakkında görüşünü söyle.
+Sag deine Meinung zu 5 Dingen.
+Da tu opinión sobre 5 cosas.
+对 5 件事发表看法。
+Выскажите мнение о 5 вещах.
+
+～ました (did) and ～たいです (want to).
+～ました (deed) en ～たいです (wil).
+～ました (yaptı) ve ～たいです (istiyor).
+～ました (tat) und ～たいです (möchte).
+～ました (hizo) y ～たいです (quiero).
+～ました（做了）和 ～たいです（想做）。
+～ました (сделал) и ～たいです (хочу).
+
+Talk about yesterday and your plans.
+Praat over gisteren en je plannen.
+Dünü ve planlarını anlat.
+Sprich über gestern und deine Pläne.
+Habla de ayer y de tus planes.
+说说昨天和你的计划。
+Расскажите о вчерашнем дне и планах.
+
+Reactions: そうですか, 本当?, いいですね.
+Reacties: そうですか, 本当?, いいですね.
+Tepkiler: そうですか, 本当?, いいですね.
+Reaktionen: そうですか, 本当?, いいですね.
+Reacciones: そうですか, 本当?, いいですね.
+回应：そうですか、本当？、いいですね。
+Реакции: そうですか, 本当?, いいですね.
+
+Role-play with English hidden; react to every line.
+Rollenspel met Engels verborgen; reageer op elke regel.
+İngilizce gizli rol oyunu; her satıra tepki ver.
+Rollenspiel ohne Englisch; reagiere auf jede Zeile.
+Juego de rol sin inglés; reacciona a cada línea.
+隐藏英文做角色扮演，每句都回应。
+Диалог без английского; реагируйте на каждую реплику.
+
+No new words: every travel role-play in one go.
+Geen nieuwe woorden: alle reisrollenspellen in één keer.
+Yeni sözcük yok: tüm seyahat rol oyunları tek seferde.
+Keine neuen Wörter: alle Reise-Rollenspiele am Stück.
+Sin palabras nuevas: todos los juegos de viaje seguidos.
+不学新词：一次练完所有旅行场景。
+Без новых слов: все дорожные диалоги за раз.
+
+English hidden.
+Engels verborgen.
+İngilizce gizli.
+Englisch ausgeblendet.
+Inglés oculto.
+隐藏英文。
+Английский скрыт.
+
+Phrases for ending a chat.
+Zinnen om een gesprek af te sluiten.
+Sohbeti bitirme ifadeleri.
+Sätze zum Beenden eines Gesprächs.
+Frases para terminar una charla.
+结束聊天的句子。
+Фразы, чтобы закончить разговор.
+
+“Meeting someone” twice, then a chat on HelloTalk or Tandem.
+“Iemand ontmoeten” twee keer, daarna een gesprek op HelloTalk of Tandem.
+“Biriyle tanışma”yı iki kez, sonra HelloTalk veya Tandem'de sohbet.
+„Jemanden treffen“ zweimal, dann ein Gespräch auf HelloTalk oder Tandem.
+“Conocer a alguien” dos veces y luego charla en HelloTalk o Tandem.
+“认识新朋友”练两遍，再到 HelloTalk 或 Tandem 聊天。
+«Знакомство» дважды, затем чат в HelloTalk или Tandem.
+
+20 minutes with a native speaker.
+20 minuten met een moedertaalspreker.
+Ana dili konuşuruyla 20 dakika.
+20 Minuten mit Muttersprachlern.
+20 minutos con un nativo.
+和母语者聊 20 分钟。
+20 минут с носителем.
+
+Listening tab, then a short beginner video.
+Tabblad Luisteren, daarna een korte beginnersvideo.
+Dinleme sekmesi, sonra kısa bir başlangıç videosu.
+Tab Hören, dann ein kurzes Anfängervideo.
+Pestaña Escucha y luego un vídeo corto para principiantes.
+“听力”页，再看一段入门短视频。
+Вкладка «Аудирование», потом короткое видео для начинающих.
+
+Flashcards you missed most come first today.
+De flashcards die je het vaakst miste komen vandaag eerst.
+En çok kaçırdığın kartlar bugün önce gelir.
+Am häufigsten verfehlte Karten kommen heute zuerst.
+Hoy salen primero las tarjetas que más fallaste.
+今天先出错得最多的卡。
+Сегодня сначала карточки с самыми частыми ошибками.
+
+Drill your hardest kana.
+Oefen je lastigste kana.
+En zor kanalarını çalış.
+Übe deine schwersten Kana.
+Practica tus kana más difíciles.
+专练最难的假名。
+Отработайте самую трудную кану.
+
+20 minutes Japanese only: small talk plus a travel role-play.
+20 minuten alleen Japans: smalltalk plus een reisrollenspel.
+20 dakika yalnızca Japonca: sohbet ve bir seyahat rol oyunu.
+20 Minuten nur Japanisch: Smalltalk plus ein Reise-Rollenspiel.
+20 minutos solo en japonés: charla y un juego de viaje.
+20 分钟只说日语：闲聊加一个旅行场景。
+20 минут только по-японски: беседа и дорожный диалог.
+
+Week 1 · Kana and first words
+Week 1 · Kana en eerste woorden
+1. hafta · Kana ve ilk sözcükler
+Woche 1 · Kana und erste Wörter
+Semana 1 · Kana y primeras palabras
+第 1 周 · 假名与第一批词
+Неделя 1 · Кана и первые слова
+
+Week 3 · Travelling in Japan
+Week 3 · Reizen in Japan
+3. hafta · Japonya'da seyahat
+Woche 3 · Reisen in Japan
+Semana 3 · Viajar por Japón
+第 3 周 · 在日本旅行
+Неделя 3 · Путешествие по Японии
+
+Checkpoint: you can read hiragana and introduce yourself politely.
+Toetsmoment: je kunt hiragana lezen en jezelf beleefd voorstellen.
+Kontrol noktası: hiragana okuyabilir ve kendini kibarca tanıtabilirsin.
+Zwischenziel: Du kannst Hiragana lesen und dich höflich vorstellen.
+Meta: puedes leer hiragana y presentarte con cortesía.
+检查点：能读平假名并礼貌地自我介绍。
+Проверка: вы читаете хирагану и вежливо представляетесь.
+
+Checkpoint: you can ask and answer name, country, job, languages and hobbies, and ask someone to repeat.
+Toetsmoment: je kunt vragen en antwoorden over naam, land, werk, talen en hobby's, en om herhaling vragen.
+Kontrol noktası: ad, ülke, iş, dil ve hobi sorup yanıtlayabilir, tekrar isteyebilirsin.
+Zwischenziel: Du kannst nach Name, Land, Beruf, Sprachen und Hobbys fragen und antworten und um Wiederholung bitten.
+Meta: puedes preguntar y responder nombre, país, trabajo, idiomas y aficiones, y pedir que repitan.
+检查点：能问答姓名、国家、工作、语言和爱好，并请对方重复。
+Проверка: вы спрашиваете и отвечаете про имя, страну, работу, языки и хобби, просите повторить.
+
+Checkpoint: you can order food, shop, buy a train ticket and check into a hotel.
+Toetsmoment: je kunt eten bestellen, winkelen, een treinkaartje kopen en inchecken in een hotel.
+Kontrol noktası: yemek sipariş edebilir, alışveriş yapabilir, tren bileti alabilir ve otele giriş yapabilirsin.
+Zwischenziel: Du kannst Essen bestellen, einkaufen, eine Fahrkarte kaufen und im Hotel einchecken.
+Meta: puedes pedir comida, comprar, sacar un billete de tren y registrarte en un hotel.
+检查点：能点餐、购物、买车票、办理入住。
+Проверка: вы заказываете еду, делаете покупки, берёте билет на поезд и заселяетесь в отель.
+
+Final checkpoint: a 10-minute chat and a travel day in Japanese, slowly but without English.
+Eindtoets: 10 minuten kletsen en een reisdag in het Japans, langzaam maar zonder Engels.
+Son kontrol: 10 dakikalık sohbet ve Japonca bir seyahat günü; yavaş ama İngilizcesiz.
+Abschlussziel: 10 Minuten plaudern und ein Reisetag auf Japanisch, langsam, aber ohne Englisch.
+Meta final: 10 minutos de charla y un día de viaje en japonés, despacio pero sin inglés.
+最终检查：聊 10 分钟，用日语过一天旅行，可以慢但不用英语。
+Финал: 10 минут беседы и день путешествия по-японски, медленно, но без английского.
+
+river
+rivier
+nehir
+Fluss
+río
+河
+река
+
+rain
+regen
+yağmur
+Regen
+lluvia
+雨
+дождь
+
+flower / nose
+bloem / neus
+çiçek / burun
+Blume / Nase
+flor / nariz
+花 / 鼻子
+цветок / нос
+
+bird
+vogel
+kuş
+Vogel
+pájaro
+鸟
+птица
+
+sea
+zee
+deniz
+Meer
+mar
+海
+море
+
+sky
+lucht, hemel
+gökyüzü
+Himmel
+cielo
+天空
+небо
+
+egg
+ei
+yumurta
+Ei
+huevo
+鸡蛋
+яйцо
+
+cherry blossom
+kersenbloesem
+kiraz çiçeği
+Kirschblüte
+flor de cerezo
+樱花
+сакура
+
+green tea
+groene thee
+yeşil çay
+grüner Tee
+té verde
+绿茶
+зелёный чай
+
+teacher
+leraar
+öğretmen
+Lehrer
+profesor
+老师
+учитель
+
+Japan
+Japan
+Japonya
+Japan
+Japón
+日本
+Япония
+
+photo
+foto
+fotoğraf
+Foto
+foto
+照片
+фото
+
+trip
+uitstapje
+gezi
+Ausflug
+viaje
+一趟旅行
+поездка
+
+rice / meal
+rijst / maaltijd
+pirinç / yemek
+Reis / Mahlzeit
+arroz / comida
+米 / 饭
+рис / еда
+
+hiragana
+hiragana
+hiragana
+Hiragana
+hiragana
+平假名
+хирагана
+
+station
+station
+istasyon
+Bahnhof
+estación
+车站
+станция
+
+desk
+bureau
+sıra, masa
+Schreibtisch
+escritorio
+桌子
+письменный стол
+
+ship
+schip
+gemi
+Schiff
+barco
+船
+корабль
+
+snow
+sneeuw
+kar
+Schnee
+nieve
+雪
+снег
+
+umbrella
+paraplu
+şemsiye
+Regenschirm
+paraguas
+雨伞
+зонт
+
+shoes
+schoenen
+ayakkabı
+Schuhe
+zapatos
+鞋
+обувь
+
+window
+raam
+pencere
+Fenster
+ventana
+窗户
+окно
+
+study
+studie
+ders çalışma
+Lernen
+estudio
+学习
+учёба
+
+matcha
+matcha
+matcha
+Matcha
+matcha
+抹茶
+матча
+
+magazine
+tijdschrift
+dergi
+Zeitschrift
+revista
+杂志
+журнал
+
+moon
+maan
+ay
+Mond
+luna
+月亮
+луна
+
+star
+ster
+yıldız
+Stern
+estrella
+星星
+звезда
+
+face
+gezicht
+yüz
+Gesicht
+cara
+脸
+лицо
+
+ear
+oor
+kulak
+Ohr
+oreja
+耳朵
+ухо
+
+mouth
+mond
+ağız
+Mund
+boca
+嘴
+рот
+
+foot / leg
+voet / been
+ayak / bacak
+Fuß / Bein
+pie / pierna
+脚 / 腿
+стопа / нога
+
+summer
+zomer
+yaz mevsimi
+Sommer
+verano
+夏天
+лето
+
+winter
+winter
+kış
+Winter
+invierno
+冬天
+зима
+
+morning
+ochtend
+sabah
+Morgen
+mañana (parte del día)
+早晨
+утро
+
+bread (usually パン)
+brood (meestal パン)
+ekmek (genelde パン)
+Brot (meist パン)
+pan (normalmente パン)
+面包（常写作 パン）
+хлеб (обычно パン)
+
+bread
+brood
+ekmek
+Brot
+pan
+面包
+хлеб
+
+camera
+camera
+kamera
+Kamera
+cámara
+相机
+фотоаппарат
+
+bus
+bus
+otobüs
+Bus
+autobús
+公交车
+автобус
+
+ice cream
+ijs
+dondurma
+Eis
+helado
+冰淇淋
+мороженое
+
+cake
+taart
+pasta
+Kuchen
+pastel
+蛋糕
+торт
+
+pizza
+pizza
+pizza
+Pizza
+pizza
+比萨
+пицца
+
+game
+spel
+oyun
+Spiel
+juego
+游戏
+игра
+
+e-mail
+e-mail
+e-posta
+E-Mail
+correo electrónico
+电子邮件
+электронная почта
+
+notebook
+schrift
+defter
+Heft
+cuaderno
+笔记本
+тетрадь
+
+pen
+pen
+kalem
+Stift
+bolígrafo
+笔
+ручка
+
+restaurant
+restaurant
+restoran
+Restaurant
+restaurante
+餐厅
+ресторан
+
+smartphone
+smartphone
+akıllı telefon
+Smartphone
+móvil
+智能手机
+смартфон
+
+anime
+anime
+anime
+Anime
+anime
+动漫
+аниме
+
+ramen
+ramen
+ramen
+Ramen
+ramen
+拉面
+рамэн
+
+cheese
+kaas
+peynir
+Käse
+queso
+奶酪
+сыр
+
+juice
+sap
+meyve suyu
+Saft
+zumo
+果汁
+сок
+
+football
+voetbal
+futbol
+Fußball
+fútbol
+足球
+футбол
+
+bed
+bed
+yatak
+Bett
+cama
+床
+кровать
+
+shirt
+shirt
+gömlek
+Hemd
+camisa
+衬衫
+рубашка
+
+knife
+mes
+bıçak
+Messer
+cuchillo
+刀
+нож
+
+banana
+banaan
+muz
+Banane
+plátano
+香蕉
+банан
+
+tomato
+tomaat
+domates
+Tomate
+tomate
+西红柿
+помидор
+
+guitar
+gitaar
+gitar
+Gitarre
+guitarra
+吉他
+гитара
+
+Your browser has no Japanese voice, so audio can't play. Use Chrome or Edge, or add Japanese in your system's speech settings.
+Je browser heeft geen Japanse stem, dus geluid werkt niet. Gebruik Chrome of Edge, of voeg Japans toe in de spraakinstellingen.
+Tarayıcında Japonca ses yok, ses çalınamıyor. Chrome veya Edge kullan ya da sistemin konuşma ayarlarından Japonca ekle.
+Dein Browser hat keine japanische Stimme, Audio geht nicht. Nutze Chrome oder Edge oder füge Japanisch in den Spracheinstellungen hinzu.
+Tu navegador no tiene voz japonesa, no hay audio. Usa Chrome o Edge, o añade japonés en los ajustes de voz.
+浏览器没有日语语音，无法播放。请用 Chrome 或 Edge，或在系统语音设置中添加日语。
+В браузере нет японского голоса, звук не играет. Используйте Chrome или Edge либо добавьте японский в настройках речи.
+
+Kana drill
+Kanadrill
+Kana alıştırması
+Kana-Drill
+Drill de kana
+假名练习
+Тренажёр каны
+
+Say it (English → Japanese)
+Zeg het (Engels → Japans)
+Söyle (İngilizce → Japonca)
+Sag es (Englisch → Japanisch)
+Dilo (inglés → japonés)
+开口说（英 → 日）
+Скажите (англ. → яп.)
+
+Your lines are shown in English. Say them in Japanese, check with the microphone, or show the answer. For a real person to talk to, try HelloTalk or Tandem (both free).
+Jouw regels staan in het Engels. Zeg ze in het Japans, controleer met de microfoon of toon het antwoord. Wil je met een echt persoon praten, probeer HelloTalk of Tandem (beide gratis).
+Senin satırların İngilizce gösterilir. Japonca söyle, mikrofonla kontrol et veya yanıtı göster. Gerçek biriyle konuşmak için HelloTalk ya da Tandem'i dene (ikisi de ücretsiz).
+Deine Zeilen sind auf Englisch. Sag sie auf Japanisch, prüfe mit dem Mikrofon oder zeig die Antwort. Für echte Gesprächspartner: HelloTalk oder Tandem (beide kostenlos).
+Tus frases aparecen en inglés. Dilas en japonés, comprueba con el micrófono o mira la respuesta. Para hablar con alguien real, prueba HelloTalk o Tandem (gratis).
+你的台词用英文显示。用日语说出来，用麦克风检查或查看答案。想和真人聊，可试 HelloTalk 或 Tandem（均免费）。
+Ваши реплики даны по-английски. Произнесите их по-японски, проверьте микрофоном или откройте ответ. Живое общение: HelloTalk или Tandem (бесплатно).
+
+Grammar and pronunciation for beginners
+Grammatica en uitspraak voor beginners
+Yeni başlayanlar için dilbilgisi ve telaffuz
+Grammatik und Aussprache für Anfänger
+Gramática y pronunciación para principiantes
+面向初学者的语法和发音
+Грамматика и произношение для начинающих
+
+Easy listening for beginners
+Makkelijk luisteren voor beginners
+Yeni başlayanlar için kolay dinleme
+Leichtes Hören für Anfänger
+Escucha fácil para principiantes
+适合初学者的简单听力
+Простое аудирование для начинающих
+
+Short lessons and dialogues
+Korte lessen en dialogen
+Kısa dersler ve diyaloglar
+Kurze Lektionen und Dialoge
+Lecciones cortas y diálogos
+短课程和对话
+Короткие уроки и диалоги
+
+Search Japanese, romanization or English
+Zoek Japans, romanisering of Engels
+Japonca, romaji veya İngilizce ara
+Japanisch, Umschrift oder Englisch suchen
+Busca en japonés, romaji o inglés
+搜索日语、罗马字或英文
+Поиск: японский, ромадзи или английский
+
+Japanese day
+Japanse dag
+Japonca günü
+Japanisch-Tag
+Día de japonés
+日语天数
+День японского
+
+Say it in Japanese out loud, then show the answer.
+Zeg het hardop in het Japans en toon dan het antwoord.
+Sesli olarak Japonca söyle, sonra yanıtı göster.
+Sag es laut auf Japanisch, dann Antwort zeigen.
+Dilo en voz alta en japonés y mira la respuesta.
+大声用日语说出来，再看答案。
+Скажите вслух по-японски, затем откройте ответ.
+
+Japanese in 30 days
+Japans in 30 dagen
+30 günde Japonca
+Japanisch in 30 Tagen
+Japonés en 30 días
+30 天日语
+Японский за 30 дней
+
+Your turn. Say this in Japanese:
+Jouw beurt. Zeg dit in het Japans:
+Sıra sende. Bunu Japonca söyle:
+Du bist dran. Sag das auf Japanisch:
+Tu turno. Dilo en japonés:
+轮到你了。用日语说：
+Ваша очередь. Скажите по-японски:
+
+Type romaji
+Typ romaji
+Romaji yaz
+Romaji tippen
+Escribe romaji
+输入罗马字
+Ввод ромадзи
+
+Pick the kana
+Kies de kana
+Kanayı seç
+Kana wählen
+Elige el kana
+选假名
+Выбор каны
+
+Read words
+Woorden lezen
+Sözcük oku
+Wörter lesen
+Leer palabras
+认读单词
+Чтение слов
+
+Show answer (Esc)
+Antwoord tonen (Esc)
+Yanıtı göster (Esc)
+Antwort zeigen (Esc)
+Ver respuesta (Esc)
+显示答案（Esc）
+Показать ответ (Esc)
+
+🔊 Hear it
+🔊 Luister
+🔊 Dinle
+🔊 Hören
+🔊 Escuchar
+🔊 听一听
+🔊 Послушать
+
+Red = you often miss it. Tap to hear.
+Rood = mis je vaak. Tik om te horen.
+Kırmızı = sık kaçırıyorsun. Dinlemek için dokun.
+Rot = oft falsch. Zum Hören tippen.
+Rojo = fallas a menudo. Toca para oír.
+红色 = 常出错。点按可听。
+Красные – часто ошибаетесь. Нажмите, чтобы услышать.
+
+Combos (kya…)
+Combinaties (kya…)
+Birleşimler (kya…)
+Kombinationen (kya …)
+Combinaciones (kya…)
+拗音（kya…）
+Сочетания (kya…)
+
+No {x} words use only the rows you picked yet. Add a few more rows above (or press All).
+Geen {x}woorden gebruiken alleen de rijen die je koos. Voeg hierboven rijen toe (of druk op Alles).
+Yalnızca seçtiğin satırlarla yazılan {x} sözcük yok. Yukarıdan birkaç satır ekle (veya Tümü'ne bas).
+Keine {x}-Wörter nur mit den gewählten Reihen. Füge oben Reihen hinzu (oder drücke Alle).
+No hay palabras en {x} solo con las filas elegidas. Añade filas arriba (o pulsa Todo).
+仅用所选行还组不成{x}单词。请在上方多加几行（或点“全部”）。
+Нет слов ({x}) только из выбранных рядов. Добавьте ряды выше (или нажмите «Все»).
+
+Pick at least one row above.
+Kies hierboven minstens één rij.
+Yukarıdan en az bir satır seç.
+Wähle oben mindestens eine Reihe.
+Elige al menos una fila arriba.
+请在上方至少选一行。
+Выберите выше хотя бы один ряд.
+
+streak {x1} · {x2}% of words read right · {x3} of {x4} words seen
+reeks {x1} · {x2}% van de woorden goed gelezen · {x3} van {x4} woorden gezien
+seri {x1} · sözcüklerin %{x2} doğru okundu · {x4} sözcükten {x3} görüldü
+Serie {x1} · {x2} % der Wörter richtig gelesen · {x3} von {x4} Wörtern gesehen
+racha {x1} · {x2} % de palabras bien leídas · {x3} de {x4} palabras vistas
+连对 {x1} · 单词认读正确率 {x2}% · 已见 {x3}/{x4} 个词
+серия {x1} · верно прочитано {x2}% слов · увидено {x3} из {x4}
+
+streak {x1} · {x2}% right overall
+reeks {x1} · {x2}% goed in totaal
+seri {x1} · toplam %{x2} doğru
+Serie {x1} · {x2} % richtig insgesamt
+racha {x1} · {x2} % de aciertos
+连对 {x1} · 总正确率 {x2}%
+серия {x1} · всего верно {x2}%
+
+Not quite. Read it again, or press Esc to see it.
+Niet helemaal. Lees het nog eens, of druk op Esc om het te zien.
+Tam değil. Tekrar oku ya da görmek için Esc'ye bas.
+Nicht ganz. Lies es nochmal oder drücke Esc.
+Casi. Léelo otra vez o pulsa Esc para verlo.
+不太对。再读一遍，或按 Esc 查看。
+Не совсем. Прочитайте ещё раз или нажмите Esc.
+
+It's
+Het is
+Doğrusu
+Es ist
+Es
+正确答案是
+Это
+
+. Type it to go on.
+. Typ het om door te gaan.
+. Devam etmek için yaz.
+. Tippe es, um fortzufahren.
+. Escríbelo para seguir.
+。输入它即可继续。
+. Напечатайте, чтобы продолжить.
+
+# Japanese pair labels
+
+tsu or su
+tsu of su
+tsu mu su mu
+tsu oder su
+tsu o su
+tsu 和 su
+tsu или su
+
+shi or chi
+shi of chi
+shi mi chi mi
+shi oder chi
+shi o chi
+shi 和 chi
+shi или chi
+
+fu or hu
+fu of hu
+fu mu hu mu
+fu oder hu
+fu o hu
+fu 和 hu
+fu или hu
+
+Hiragana あ
+Hiragana あ
+Hiragana あ
+Hiragana あ
+Hiragana あ
+平假名 あ
+Хирагана あ
+
+Katakana ア
+Katakana ア
+Katakana ア
+Katakana ア
+Katakana ア
+片假名 ア
+Катакана ア
