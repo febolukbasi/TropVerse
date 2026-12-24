@@ -648,7 +648,7 @@
     const lower = /squat|hinge|lunge/.test(d.exs[0]?.pat || "") || ["lower", "legs"].includes(d.kind);
     const first = d.exs.find((x) => x.tier === 1) || d.exs[0];
     const moves = lower ? "leg swings ×10 each side, hip circles, 10 bodyweight squats, 10 glute bridges" : "arm circles, 15 band pull-aparts or wall slides, 10 push-ups (or on a bench), 10 scapular pull-ups or hangs";
-    const ramp = first ? `Then ramp up on ${first.name.toLowerCase()}: about 40% × 10, 60% × 5, 80% × 2–3 of your work weight, then start your work sets.` : "";
+    const ramp = first ? `Then ramp up on ${window.TropI18n ? first.name : first.name.toLowerCase()}: about 40% × 10, 60% × 5, 80% × 2–3 of your work weight, then start your work sets.` : "";
     return `5 min easy cardio to get warm, then ${moves}. ${ramp}`;
   }
   function cooldown(d) {

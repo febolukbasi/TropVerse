@@ -16,20 +16,20 @@
       "A simple two-day start if barbells feel like too much for now.", DOUBLE, [
       ["Machines A", "Leg press|3|10–12|90; Machine chest press|3|10–12|75; Seated cable row|3|10–12|75; Leg curl|2|10–12|60; Triceps pushdown|2|10–15|60"],
       ["Machines B", "Leg extension|3|10–12|60; Lat pulldown|3|10–12|75; Machine shoulder press|3|10–12|75; Hip abduction machine|2|12–15|60; Cable curl|2|10–15|60"]]),
-    lift("home-start", "Home start: no equipment", "Home", "Beginner", "No equipment", 30, ["A", "", "B", "", "A", "", ""],
+    lift("home-start", "Home start: no equipment", "At home", "Beginner", "No equipment", 30, ["A", "", "B", "", "A", "", ""],
       "No kit needed, only a chair and a sturdy table or step. Test that the table can't tip before you row under it.", BW, [
       ["Home A", "Box squat to a chair|3|8–15|60; Incline push-up on fists (hands on a table)|3|6–12|60; Glute bridge|3|10–20|45; Prone W-raise (floor pulldown)|3|8–15|45; Dead bug|2|8–12|45"],
       ["Home B", "Reverse lunge|3|6–10 each leg|60; Push-up on handles or fists|3|5–12|75; Inverted row (under a table or bar)|3|5–10|75; Standing calf raise|2|12–20|45; Side plank|2|15–30 s each side|45"]]),
-    lift("home-full", "Home, no equipment: level 2", "Home", "Intermediate", "No equipment", 40, ["A", "B", "", "A", "B", "", ""],
+    lift("home-full", "Home, no equipment: level 2", "At home", "Intermediate", "No equipment", 40, ["A", "B", "", "A", "B", "", ""],
       "Four harder bodyweight days for when 15 easy push-ups are no longer a challenge.", BW, [
       ["Upper body", "Decline push-up (feet up)|4|6–15|90; Inverted row (under a table or bar)|4|6–12|90; Pike push-up|3|5–12|90; Close-grip push-up|3|6–15|60; Prone Y-raise|3|8–15|45; Backpack curl|3|8–20|45"],
       ["Legs and core", "Bulgarian split squat|4|8–15 each leg|90; Single-leg Romanian deadlift|3|8–12 each leg|60; Nordic curl (assisted)|3|3–8|90; Wall sit|2|30–60 s|60; Standing calf raise|3|12–20|45; Bicycle crunch|3|10–20|45"]]),
-    lift("db", "Dumbbells and a bench", "Home", "Beginner", "Dumbbells and a bench", 45, ["A", "", "B", "", "C", "", ""],
+    lift("db", "Dumbbells and a bench", "At home", "Beginner", "Dumbbells and a bench", 45, ["A", "", "B", "", "C", "", ""],
       "A full home program with one pair of adjustable dumbbells.", DOUBLE, [
       ["Day A", "Goblet squat|3|8–15|90; Dumbbell bench press|3|8–12|90; One-arm dumbbell row|3|8–12 each arm|75; Lateral raise|2|12–20|45; Dead bug|2|8–12|45"],
       ["Day B", "Romanian deadlift|3|8–12|90; Seated dumbbell shoulder press|3|8–12|90; Chest-supported row|3|8–12|75; Bulgarian split squat|2|8–12 each leg|75; Hammer curl|2|10–15|60"],
       ["Day C", "Reverse lunge|3|8–12 each leg|75; Incline dumbbell press|3|8–12|90; Dumbbell pullover|3|10–15|60; Hip thrust|3|8–15|75; Overhead dumbbell extension|2|10–15|60; Suitcase carry|2|30–40 s each side|45"]]),
-    lift("bands", "Resistance bands anywhere", "Home", "Beginner", "Resistance bands", 30, ["A", "", "B", "", "A", "", ""],
+    lift("bands", "Resistance bands anywhere", "At home", "Beginner", "Resistance bands", 30, ["A", "", "B", "", "A", "", ""],
       "Light enough for a suitcase. Check your bands for nicks before each session and anchor them firmly.", "Use a band that makes the last reps hard. Add reps each week, then move to a thicker band or stand further from the anchor.", [
       ["Bands A", "Spanish squat (band)|3|10–20|60; Push-up|3|5–15|75; Band row|3|10–20|60; Band lateral raise|2|12–20|45; Pallof press|2|8–12 each side|45"],
       ["Bands B", "Reverse lunge|3|8–12 each leg|60; Band pulldown|3|10–20|60; Band pull-apart|3|12–20|45; Band curl|2|12–20|45; Band pushdown|2|12–20|45; Glute bridge|3|12–20|45"]]),

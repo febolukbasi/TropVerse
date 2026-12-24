@@ -7384,3 +7384,2155 @@ Recomendado
 推荐
 Рекомендуется
 
+# TropGym: screens
+
+📅 Today
+📅 Vandaag
+📅 Bugün
+📅 Heute
+📅 Hoy
+📅 今天
+📅 Сегодня
+
+kg · cm
+kg · cm
+kg · cm
+kg · cm
+kg · cm
+公斤 · 厘米
+кг · см
+
+lb · ft
+lb · ft
+lb · ft
+lb · ft
+lb · ft
+磅 · 英尺
+фунты · футы
+
+Weight (kg)
+Gewicht (kg)
+Kilo (kg)
+Gewicht (kg)
+Peso (kg)
+体重（公斤）
+Вес (кг)
+
+e.g. 6000
+bv. 6000
+örn. 6000
+z. B. 6000
+p. ej. 6000
+例如 6000
+напр. 6000
+
+The look you're going for <1>(optional, pick any)</1>
+De look die je wilt <1>(optioneel, kies vrij)</1>
+İstediğin görünüm <1>(isteğe bağlı)</1>
+Dein Wunsch-Look <1>(optional, beliebig viele)</1>
+El aspecto que buscas <1>(opcional, elige varios)</1>
+想要的体型<1>（可选，可多选）</1>
+Желаемый облик <1>(по желанию, любые)</1>
+
+Use the recommended pace
+Gebruik het aanbevolen tempo
+Önerilen hızı kullan
+Empfohlenes Tempo nutzen
+Usar el ritmo recomendado
+使用推荐速度
+Рекомендуемый темп
+
+Intermediate (6 months – 2 years)
+Gevorderd (6 maanden – 2 jaar)
+Orta (6 ay – 2 yıl)
+Fortgeschritten (6 Monate – 2 Jahre)
+Intermedio (6 meses – 2 años)
+中级（6 个月–2 年）
+Средний (6 месяцев – 2 года)
+
+Advanced (2+ years)
+Ervaren (2+ jaar)
+İleri (2+ yıl)
+Profi (2+ Jahre)
+Avanzado (2+ años)
+高级（2 年以上）
+Опытный (2+ года)
+
+5 min: no cooking
+5 min: niet koken
+5 dk: pişirme yok
+5 Min: ohne Kochen
+5 min: sin cocinar
+5 分钟：不开火
+5 мин: без готовки
+
+3 meals
+3 maaltijden
+3 öğün
+3 Mahlzeiten
+3 comidas
+3 餐
+3 приёма пищи
+
+3 meals + 1 snack
+3 maaltijden + 1 snack
+3 öğün + 1 ara
+3 Mahlzeiten + 1 Snack
+3 comidas + 1 tentempié
+3 餐 + 1 次加餐
+3 приёма + 1 перекус
+
+3 meals + 2 snacks
+3 maaltijden + 2 snacks
+3 öğün + 2 ara
+3 Mahlzeiten + 2 Snacks
+3 comidas + 2 tentempiés
+3 餐 + 2 次加餐
+3 приёма + 2 перекуса
+
+Want to improve <1>(gets extra work)</1>
+Wil je verbeteren <1>(krijgt extra werk)</1>
+Geliştirmek istediğin <1>(ekstra çalışılır)</1>
+Verbessern <1>(bekommt Extraarbeit)</1>
+Quieres mejorar <1>(recibe trabajo extra)</1>
+想加强<1>（增加训练量）</1>
+Хочу улучшить <1>(больше нагрузки)</1>
+
+Already strong or big <1>(kept, but less extra work)</1>
+Al sterk of groot <1>(behouden, minder extra)</1>
+Zaten güçlü veya iri <1>(korunur, az ekstra)</1>
+Schon stark oder groß <1>(wird gehalten, weniger Extra)</1>
+Ya fuerte o grande <1>(se mantiene, menos extra)</1>
+已经强壮或够大<1>（保持，少加量）</1>
+Уже сильное или крупное <1>(поддерживаем)</1>
+
+Anything that hurts or needs care? <1>(optional)</1>
+Iets dat pijn doet of zorg nodig heeft? <1>(optioneel)</1>
+Ağrıyan veya dikkat isteyen bir yer? <1>(isteğe bağlı)</1>
+Tut etwas weh oder braucht Schonung? <1>(optional)</1>
+¿Algo que duela o necesite cuidado? <1>(opcional)</1>
+有疼痛或需注意的部位吗？<1>（可选）</1>
+Что-то болит или требует осторожности? <1>(по желанию)</1>
+
+Cardio you like <1>(pick any)</1>
+Cardio die je leuk vindt <1>(kies vrij)</1>
+Sevdiğin kardiyo <1>(istediğin kadar)</1>
+Cardio, die du magst <1>(beliebig viele)</1>
+Cardio que te gusta <1>(elige varios)</1>
+喜欢的有氧<1>（可多选）</1>
+Любимое кардио <1>(любые)</1>
+
+Allergies and rules <1>(never in your plan)</1>
+Allergieën en regels <1>(nooit in je plan)</1>
+Alerjiler ve kurallar <1>(planda asla)</1>
+Allergien und Regeln <1>(nie im Plan)</1>
+Alergias y normas <1>(nunca en tu plan)</1>
+过敏与禁忌<1>（计划中绝不出现）</1>
+Аллергии и правила <1>(никогда в плане)</1>
+
+Foods you love and foods you won't eat <1></1>
+Wat je lekker vindt en niet eet <1></1>
+Sevdiklerin ve yemediklerin <1></1>
+Was du liebst und was du nicht isst <1></1>
+Lo que te encanta y lo que no comes <1></1>
+爱吃和不吃的食物<1></1>
+Любимое и то, что не едите <1></1>
+
+e.g. I have good legs but small arms, I want my first pull-up, my left knee hurts on lunges, I hate running but love cycling, no cottage cheese or yoghurt, I love chicken and rice, allergic to prawns, I skip breakfast (16:8), I want to lose 8 kg
+bv. goede benen maar dunne armen, ik wil mijn eerste pull-up, mijn linkerknie doet pijn bij lunges, ik haat hardlopen maar fiets graag, geen hüttenkäse of yoghurt, dol op kip en rijst, allergisch voor garnalen, ik sla ontbijt over (16:8), ik wil 8 kg afvallen
+örn. bacaklarım iyi ama kollarım ince, ilk barfiksimi istiyorum, sol dizim lunge'da ağrıyor, koşmayı sevmem ama bisiklete bayılırım, lor ve yoğurt yok, tavuk pilav severim, karidese alerjim var, kahvaltı atlarım (16:8), 8 kg vermek istiyorum
+z. B. gute Beine, aber dünne Arme, ich will meinen ersten Klimmzug, linkes Knie schmerzt bei Ausfallschritten, Laufen hasse ich, Radfahren liebe ich, kein Hüttenkäse oder Joghurt, ich liebe Hähnchen mit Reis, Garnelenallergie, ich lasse das Frühstück aus (16:8), ich will 8 kg abnehmen
+p. ej. buenas piernas pero brazos finos, quiero mi primera dominada, me duele la rodilla izquierda en zancadas, odio correr pero me encanta la bici, nada de requesón ni yogur, me encanta el pollo con arroz, alergia a las gambas, no desayuno (16:8), quiero perder 8 kg
+例如：腿不错但手臂细，想做第一个引体向上，弓步时左膝疼，讨厌跑步喜欢骑车，不吃茅屋奶酪和酸奶，爱鸡肉米饭，虾过敏，不吃早餐（16:8），想减 8 公斤
+напр. ноги хорошие, а руки тонкие, хочу первое подтягивание, левое колено болит на выпадах, бег ненавижу, велосипед люблю, без творога и йогурта, обожаю курицу с рисом, аллергия на креветки, пропускаю завтрак (16:8), хочу сбросить 8 кг
+
+Answer the questions above and press <1>Make my plan</1>. Your day will show up here: today's workout, cardio, meals and what's left to eat.
+Beantwoord de vragen hierboven en druk op <1>Maak mijn plan</1>. Je dag verschijnt hier: training, cardio, maaltijden en wat je nog mag eten.
+Yukarıdaki soruları yanıtla ve <1>Planımı yap</1>'a bas. Günün burada görünür: antrenman, kardiyo, öğünler ve kalan yiyecek.
+Beantworte die Fragen oben und drücke <1>Plan erstellen</1>. Hier erscheint dein Tag: Training, Cardio, Mahlzeiten und was noch zu essen ist.
+Responde a las preguntas y pulsa <1>Crear mi plan</1>. Aquí verás tu día: entreno, cardio, comidas y lo que te queda por comer.
+回答上面的问题并点<1>生成我的计划</1>。你的一天会显示在这里：训练、有氧、三餐和剩余可吃量。
+Ответьте на вопросы и нажмите <1>Составить план</1>. Здесь появится ваш день: тренировка, кардио, еда и остаток.
+
+{n} kg / week <1>{x}</1>
+{n} kg / week <1>{x}</1>
+{n} kg / hafta <1>{x}</1>
+{n} kg / Woche <1>{x}</1>
+{n} kg / semana <1>{x}</1>
+每周 {n} 公斤 <1>{x}</1>
+{n} кг в неделю <1>{x}</1>
+
+{n} weeks · {x}
+{n} weken · {x}
+{n} hafta · {x}
+{n} Wochen · {x}
+{n} semanas · {x}
+{n} 周 · {x}
+{n} нед. · {x}
+
+<1>{n} kcal a day</1> (you burn about {n1}). That's {n2}% of your weight a week. Recommended for you: {n3} kg a week.
+<1>{n} kcal per dag</1> (je verbrandt ca. {n1}). Dat is {n2}% van je gewicht per week. Aanbevolen: {n3} kg per week.
+<1>Günde {n} kcal</1> (yaklaşık {n1} yakıyorsun). Haftada kilonun %{n2}'i. Sana önerilen: haftada {n3} kg.
+<1>{n} kcal am Tag</1> (du verbrauchst etwa {n1}). Das sind {n2}% deines Gewichts pro Woche. Empfohlen: {n3} kg pro Woche.
+<1>{n} kcal al día</1> (gastas unas {n1}). Es un {n2}% de tu peso por semana. Recomendado: {n3} kg por semana.
+<1>每天 {n} 千卡</1>（你约消耗 {n1}）。相当于每周体重的 {n2}%。建议：每周 {n3} 公斤。
+<1>{n} ккал в день</1> (вы тратите около {n1}). Это {n2}% веса в неделю. Рекомендуем: {n3} кг в неделю.
+
+📅 Goal <1>{x}</1> around <2>{x1}</2>.
+📅 Doel <1>{x}</1> rond <2>{x1}</2>.
+📅 Hedef <1>{x}</1>, yaklaşık <2>{x1}</2>.
+📅 Ziel <1>{x}</1> etwa am <2>{x1}</2>.
+📅 Objetivo <1>{x}</1> hacia el <2>{x1}</2>.
+📅 预计 <2>{x1}</2> 达到目标 <1>{x}</1>。
+📅 Цель <1>{x}</1> примерно <2>{x1}</2>.
+
+Now: <1>{x}</1> → goal <2>{x1}</2> ({x2}). Healthy range for your height: {n} kg–{n1} kg (BMI 18.5–25; muscular people can be above it and still be lean).
+Nu: <1>{x}</1> → doel <2>{x1}</2> ({x2}). Gezond bereik voor je lengte: {n}–{n1} kg (BMI 18,5–25; gespierde mensen kunnen erboven zitten en toch slank zijn).
+Şimdi: <1>{x}</1> → hedef <2>{x1}</2> ({x2}). Boyuna göre sağlıklı aralık: {n}–{n1} kg (BMI 18,5–25; kaslı kişiler üstünde olup yine yağsız olabilir).
+Jetzt: <1>{x}</1> → Ziel <2>{x1}</2> ({x2}). Gesunder Bereich für deine Größe: {n}–{n1} kg (BMI 18,5–25; Muskulöse können darüber liegen und trotzdem schlank sein).
+Ahora: <1>{x}</1> → objetivo <2>{x1}</2> ({x2}). Rango sano para tu altura: {n}–{n1} kg (IMC 18,5–25; la gente musculada puede superarlo y estar definida).
+当前：<1>{x}</1> → 目标 <2>{x1}</2>（{x2}）。你身高的健康范围：{n}–{n1} 公斤（BMI 18.5–25；肌肉多的人可超出但仍精瘦）。
+Сейчас: <1>{x}</1> → цель <2>{x1}</2> ({x2}). Здоровый диапазон для вашего роста: {n}–{n1} кг (ИМТ 18,5–25; у мускулистых может быть выше без жира).
+
+<1>Week {n}: learn the moves.</1> Pick weights that feel easy-ish: stop each set with about 3 reps left. Focus on form and getting into a routine.
+<1>Week {n}: leer de bewegingen.</1> Kies gewichten die redelijk licht voelen: stop elke set met zo'n 3 herhalingen over. Let op techniek en routine.
+<1>{n}. hafta: hareketleri öğren.</1> Kolayca gelen ağırlıklar seç: her seti yaklaşık 3 tekrar kala bitir. Forma ve düzene odaklan.
+<1>Woche {n}: Bewegungen lernen.</1> Eher leichte Gewichte: jeden Satz mit etwa 3 Reserven beenden. Fokus auf Technik und Routine.
+<1>Semana {n}: aprende los movimientos.</1> Pesos cómodos: acaba cada serie con unas 3 repeticiones en reserva. Céntrate en la técnica y la rutina.
+<1>第 {n} 周：学动作。</1>选偏轻的重量：每组留约 3 次余力。专注姿势、养成习惯。
+<1>Неделя {n}: осваиваем движения.</1> Берите лёгковатый вес: заканчивайте с запасом около 3 повторов. Техника и привычка — главное.
+
+<1>Rest day.</1> Recovery is when you get stronger.
+<1>Rustdag.</1> Je wordt sterker tijdens herstel.
+<1>Dinlenme günü.</1> Güç toparlanırken gelir.
+<1>Ruhetag.</1> Stärker wirst du in der Erholung.
+<1>Día de descanso.</1> Te haces más fuerte al recuperar.
+<1>休息日。</1>力量在恢复中增长。
+<1>День отдыха.</1> Сила растёт во время восстановления.
+
+Cat-cow × {n}
+Kat-koe × {n}
+Kedi-inek × {n}
+Katze-Kuh × {n}
+Gato-vaca × {n}
+猫牛式 × {n}
+Кошка-корова × {n}
+
+World's greatest stretch × {n} each side
+World's greatest stretch × {n} per kant
+World's greatest stretch × her yana {n}
+World's Greatest Stretch × {n} je Seite
+World's greatest stretch × {n} por lado
+世界最伟大拉伸 × 每侧 {n}
+«Лучшая растяжка» × {n} на сторону
+
+90/90 hip switches × {n}
+90/90-heupwissels × {n}
+90/90 kalça geçişi × {n}
+90/90-Hüftwechsel × {n}
+Cambios de cadera 90/90 × {n}
+90/90 髋部转换 × {n}
+Смены бёдер 90/90 × {n}
+
+Thoracic rotations × {n} each side
+Borstwervelrotaties × {n} per kant
+Göğüs omurgası dönüşü × her yana {n}
+Brustwirbel-Rotationen × {n} je Seite
+Rotaciones torácicas × {n} por lado
+胸椎旋转 × 每侧 {n}
+Ротации грудного отдела × {n} на сторону
+
+Couch stretch {n} s each side
+Couch stretch {n} s per kant
+Couch stretch her yana {n} sn
+Couch Stretch {n} s je Seite
+Estiramiento del sofá {n} s por lado
+沙发拉伸 每侧 {n} 秒
+Растяжка у дивана {n} с на сторону
+
+Dead hang {n} s
+Vrij hangen {n} s
+Barda asılı kalma {n} sn
+Freier Hang {n} s
+Colgarse {n} s
+悬垂 {n} 秒
+Вис {n} с
+
+Same protein as on training days, 7–9 hours of sleep. Tomorrow: {x}.
+Evenveel eiwit als op trainingsdagen, 7–9 uur slaap. Morgen: {x}.
+Antrenman günleriyle aynı protein, 7–9 saat uyku. Yarın: {x}.
+Gleich viel Eiweiß wie an Trainingstagen, 7–9 Stunden Schlaf. Morgen: {x}.
+Misma proteína que en días de entreno, 7–9 h de sueño. Mañana: {x}.
+蛋白质与训练日相同，睡 7–9 小时。明天：{x}。
+Белка столько же, сколько в тренировочные дни, 7–9 часов сна. Завтра: {x}.
+
+👣 Steps today: <1>{n}</1> (rest days get more).
+👣 Stappen vandaag: <1>{n}</1> (rustdagen iets meer).
+👣 Bugünkü adım: <1>{n}</1> (dinlenme günleri daha çok).
+👣 Schritte heute: <1>{n}</1> (an Ruhetagen mehr).
+👣 Pasos hoy: <1>{n}</1> (más en descanso).
+👣 今日步数：<1>{n}</1>（休息日更多）。
+👣 Шаги сегодня: <1>{n}</1> (в дни отдыха больше).
+
+Tick a meal when you eat it, or log what you had.
+Vink een maaltijd af als je hem eet, of noteer wat je at.
+Yediğin öğünü işaretle ya da ne yediğini yaz.
+Hake eine Mahlzeit beim Essen ab oder trage ein, was du hattest.
+Marca cada comida al tomarla o anota lo que comiste.
+吃完打勾，或记录实际吃的。
+Отмечайте съеденное или записывайте своё.
+
+7-day average: <1>{x}</1>. Goal {x1} around <2>{x2}</2>.
+7-daags gemiddelde: <1>{x}</1>. Doel {x1} rond <2>{x2}</2>.
+7 günlük ortalama: <1>{x}</1>. Hedef {x1}, yaklaşık <2>{x2}</2>.
+7-Tage-Schnitt: <1>{x}</1>. Ziel {x1} etwa am <2>{x2}</2>.
+Media de 7 días: <1>{x}</1>. Objetivo {x1} hacia el <2>{x2}</2>.
+7 日均值：<1>{x}</1>。预计 <2>{x2}</2> 达到 {x1}。
+Среднее за 7 дней: <1>{x}</1>. Цель {x1} примерно <2>{x2}</2>.
+
+Today's weight
+Gewicht vandaag
+Bugünkü kilo
+Heutiges Gewicht
+Peso de hoy
+今日体重
+Вес сегодня
+
+You changed your answers. Press <1>Make my plan</1> again to update the plan.
+Je hebt je antwoorden gewijzigd. Druk weer op <1>Maak mijn plan</1>.
+Yanıtlarını değiştirdin. Planı güncellemek için yine <1>Planımı yap</1>'a bas.
+Du hast Antworten geändert. Drücke erneut <1>Plan erstellen</1>.
+Has cambiado respuestas. Pulsa otra vez <1>Crear mi plan</1>.
+答案已修改。再点<1>生成我的计划</1>更新。
+Ответы изменены. Нажмите <1>Составить план</1> ещё раз.
+
+Your week · {x}
+Jouw week · {x}
+Haftan · {x}
+Deine Woche · {x}
+Tu semana · {x}
+你的一周 · {x}
+Ваша неделя · {x}
+
+{n} training days · about {n1} min of lifting each
+{n} trainingsdagen · elk ca. {n1} min krachttraining
+{n} antrenman günü · her biri yaklaşık {n1} dk ağırlık
+{n} Trainingstage · je etwa {n1} Min Krafttraining
+{n} días de entreno · unos {n1} min de pesas cada uno
+{n} 个训练日 · 每次力量约 {n1} 分钟
+{n} тренировочных дня · по {n1} мин силовой
+
+<1>Week {n}: learn the moves:</1> aim for <2>{n1} reps in reserve</2> (RIR: how many more reps you could have done). Pick weights that feel easy-ish: stop each set with about {n2} reps left. Focus on form and getting into a routine.
+<1>Week {n}: leer de bewegingen:</1> mik op <2>{n1} herhalingen over</2> (RIR: hoeveel je er nog had gekund). Kies redelijk lichte gewichten: stop met zo'n {n2} over. Let op techniek en routine.
+<1>{n}. hafta: hareketleri öğren:</1> hedef <2>depoda {n1} tekrar</2> (RIR: daha kaç yapabilirdin). Kolay gelen ağırlık seç: yaklaşık {n2} tekrar kala bitir. Forma ve düzene odaklan.
+<1>Woche {n}: Bewegungen lernen:</1> Ziel <2>{n1} Wiederholungen Reserve</2> (RIR: wie viele noch gegangen wären). Eher leicht: mit etwa {n2} Reserven stoppen. Technik und Routine.
+<1>Semana {n}: aprende los movimientos:</1> apunta a <2>{n1} repeticiones en reserva</2> (RIR: cuántas más podrías). Pesos cómodos: para con unas {n2} en reserva. Técnica y rutina.
+<1>第 {n} 周：学动作：</1>目标<2>留 {n1} 次余力</2>（RIR：还能多做几次）。选偏轻重量：留约 {n2} 次。专注姿势与习惯。
+<1>Неделя {n}: осваиваем движения:</1> цель — <2>{n1} повтора в запасе</2> (RIR: сколько ещё смогли бы). Вес лёгковатый: запас около {n2}. Техника и привычка.
+
+<1>Week {n}: learn the moves:</1> about {n1} reps in reserve. Pick weights that feel easy-ish: stop each set with about {n2} reps left. Focus on form and getting into a routine.
+<1>Week {n}: leer de bewegingen:</1> zo'n {n1} herhalingen over. Kies redelijk lichte gewichten: stop met zo'n {n2} over. Let op techniek en routine.
+<1>{n}. hafta: hareketleri öğren:</1> depoda yaklaşık {n1} tekrar. Kolay gelen ağırlık seç: {n2} tekrar kala bitir. Forma ve düzene odaklan.
+<1>Woche {n}: Bewegungen lernen:</1> etwa {n1} Reserven. Eher leicht: mit etwa {n2} Reserven stoppen. Technik und Routine.
+<1>Semana {n}: aprende los movimientos:</1> unas {n1} en reserva. Pesos cómodos: para con unas {n2}. Técnica y rutina.
+<1>第 {n} 周：学动作：</1>留约 {n1} 次余力。选偏轻重量：留约 {n2} 次。专注姿势与习惯。
+<1>Неделя {n}: осваиваем движения:</1> около {n1} в запасе. Вес лёгковатый: запас около {n2}. Техника и привычка.
+
+~{n} min
+~{n} min
+~{n} dk
+~{n} Min
+~{n} min
+约 {n} 分钟
+~{n} мин
+
+rest · today
+rust · vandaag
+dinlenme · bugün
+Ruhe · heute
+descanso · hoy
+休息 · 今天
+отдых · сегодня
+
+Monday <1>{x}</1>
+Maandag <1>{x}</1>
+Pazartesi <1>{x}</1>
+Montag <1>{x}</1>
+Lunes <1>{x}</1>
+周一 <1>{x}</1>
+Понедельник <1>{x}</1>
+
+Tuesday <1>{x}</1>
+Dinsdag <1>{x}</1>
+Salı <1>{x}</1>
+Dienstag <1>{x}</1>
+Martes <1>{x}</1>
+周二 <1>{x}</1>
+Вторник <1>{x}</1>
+
+Wednesday <1>{x}</1>
+Woensdag <1>{x}</1>
+Çarşamba <1>{x}</1>
+Mittwoch <1>{x}</1>
+Miércoles <1>{x}</1>
+周三 <1>{x}</1>
+Среда <1>{x}</1>
+
+Thursday <1>{x}</1>
+Donderdag <1>{x}</1>
+Perşembe <1>{x}</1>
+Donnerstag <1>{x}</1>
+Jueves <1>{x}</1>
+周四 <1>{x}</1>
+Четверг <1>{x}</1>
+
+Friday <1>{x}</1>
+Vrijdag <1>{x}</1>
+Cuma <1>{x}</1>
+Freitag <1>{x}</1>
+Viernes <1>{x}</1>
+周五 <1>{x}</1>
+Пятница <1>{x}</1>
+
+Saturday <1>{x}</1>
+Zaterdag <1>{x}</1>
+Cumartesi <1>{x}</1>
+Samstag <1>{x}</1>
+Sábado <1>{x}</1>
+周六 <1>{x}</1>
+Суббота <1>{x}</1>
+
+Sunday <1>{x}</1>
+Zondag <1>{x}</1>
+Pazar <1>{x}</1>
+Sonntag <1>{x}</1>
+Domingo <1>{x}</1>
+周日 <1>{x}</1>
+Воскресенье <1>{x}</1>
+
+5 min easy cardio to get warm, then leg swings ×10 each side, hip circles, 10 bodyweight squats, 10 glute bridges. Then ramp up on {x}: about 40% × 10, 60% × 5, 80% × 2–3 of your work weight, then start your work sets.
+5 min rustige cardio, dan beenzwaaien ×10 per kant, heupcirkels, 10 squats, 10 glute bridges. Bouw dan op bij {x}: ca. 40% × 10, 60% × 5, 80% × 2–3 van je werkgewicht, daarna de werksets.
+Isınmak için 5 dk hafif kardiyo, sonra her yana 10 bacak savurma, kalça çevirme, 10 squat, 10 kalça köprüsü. Sonra {x} ile yüklen: çalışma ağırlığının %40×10, %60×5, %80×2–3'ü, ardından çalışma setleri.
+5 Min lockeres Cardio, dann Beinschwünge ×10 je Seite, Hüftkreise, 10 Kniebeugen, 10 Glute Bridges. Dann Aufwärmsätze bei {x}: etwa 40 % × 10, 60 % × 5, 80 % × 2–3 des Arbeitsgewichts, dann die Arbeitssätze.
+5 min de cardio suave, balanceos de pierna ×10 por lado, círculos de cadera, 10 sentadillas y 10 puentes. Luego sube en {x}: 40 % × 10, 60 % × 5, 80 % × 2–3 del peso de trabajo y empieza las series.
+先做 5 分钟轻松有氧，每侧摆腿 10 次、绕髋、自重深蹲 10 次、臀桥 10 次。然后{x}递增热身：正式重量的 40%×10、60%×5、80%×2–3，再开始正式组。
+5 минут лёгкого кардио, махи ногами по 10, круги тазом, 10 приседаний, 10 мостиков. Затем разминка в «{x}»: 40% × 10, 60% × 5, 80% × 2–3 рабочего веса и рабочие подходы.
+
+{x} Rest {n} min. RIR {n1}.
+{x} Rust {n} min. RIR {n1}.
+{x} Dinlenme {n} dk. RIR {n1}.
+{x} Pause {n} Min. RIR {n1}.
+{x} Descanso {n} min. RIR {n1}.
+{x} 休息 {n} 分钟。RIR {n1}。
+{x} Отдых {n} мин. RIR {n1}.
+
+{x} Rest {n} s. RIR {n1}.
+{x} Rust {n} s. RIR {n1}.
+{x} Dinlenme {n} sn. RIR {n1}.
+{x} Pause {n} s. RIR {n1}.
+{x} Descanso {n} s. RIR {n1}.
+{x} 休息 {n} 秒。RIR {n1}。
+{x} Отдых {n} с. RIR {n1}.
+
+{x} Rest {n} s. Last set can go close to failure.
+{x} Rust {n} s. De laatste set mag bijna tot falen.
+{x} Dinlenme {n} sn. Son set tükenişe yakın olabilir.
+{x} Pause {n} s. Letzter Satz darf nah ans Versagen.
+{x} Descanso {n} s. La última serie puede acercarse al fallo.
+{x} 休息 {n} 秒。最后一组可接近力竭。
+{x} Отдых {n} с. Последний подход — почти до отказа.
+
+Swap for another {x} exercise
+Wissel voor een andere oefening ({x})
+Başka bir {x} hareketiyle değiştir
+Gegen andere Übung tauschen ({x})
+Cambiar por otro ejercicio de {x}
+换一个{x}动作
+Заменить другим упражнением ({x})
+
+chest press
+borstdruk
+göğüs press
+Brustdrücken
+press de pecho
+推胸
+жим от груди
+
+incline press
+schuine press
+eğimli press
+Schrägdrücken
+press inclinado
+上斜推
+жим на наклонной
+
+shoulder press
+schouderpress
+omuz press
+Schulterdrücken
+press de hombro
+肩推
+жим плечами
+
+row
+roeien
+row
+Rudern
+remo
+划船
+тяга
+
+pull-down / pull-up
+pulldown / pull-up
+pulldown / barfiks
+Latzug / Klimmzug
+jalón / dominada
+下拉/引体
+тяга сверху / подтягивания
+
+single-leg
+eenbenig
+tek bacak
+einbeinig
+a una pierna
+单腿
+на одной ноге
+
+squat
+squat
+squat
+Kniebeuge
+sentadilla
+深蹲
+присед
+
+hinge
+heupbuiging
+kalça menteşesi
+Hüftbeuge
+bisagra de cadera
+髋铰链
+наклон
+
+side delts
+zijschouders
+yan omuz
+seitliche Schulter
+deltoides laterales
+侧束
+средние дельты
+
+rear delts
+achterschouders
+arka omuz
+hintere Schulter
+deltoides posteriores
+后束
+задние дельты
+
+biceps
+biceps
+pazı
+Bizeps
+bíceps
+二头肌
+бицепс
+
+triceps
+triceps
+arka kol
+Trizeps
+tríceps
+三头肌
+трицепс
+
+core
+core
+core
+Rumpf
+core
+核心
+кор
+
+glutes
+billen
+kalça
+Po
+glúteos
+臀部
+ягодицы
+
+hamstrings
+hamstrings
+arka bacak
+Beinbeuger
+isquios
+腘绳肌
+задняя поверхность бедра
+
+quads
+quadriceps
+ön bacak
+Quadrizeps
+cuádriceps
+股四头肌
+квадрицепсы
+
+calves
+kuiten
+baldır
+Waden
+gemelos
+小腿
+икры
+
+chest
+borst
+göğüs
+Brust
+pecho
+胸部
+грудь
+
+obliques
+schuine buikspieren
+yan karın
+schräge Bauchmuskeln
+oblicuos
+腹斜肌
+косые
+
+Never suggest this one
+Deze nooit voorstellen
+Bunu bir daha önerme
+Nie wieder vorschlagen
+No sugerir este
+不再推荐此项
+Больше не предлагать
+
+👣 {n} steps today.
+👣 {n} stappen vandaag.
+👣 Bugün {n} adım.
+👣 {n} Schritte heute.
+👣 {n} pasos hoy.
+👣 今天 {n} 步。
+👣 {n} шагов сегодня.
+
+3–5 min: hip flexor stretch, hamstring stretch, couch stretch or pigeon, 30–45 s each side. Breathe slowly.
+3–5 min: heupbuigers, hamstrings, couch stretch of duifhouding, 30–45 s per kant. Adem rustig.
+3–5 dk: kalça fleksörü, arka bacak, couch stretch veya güvercin, her yan 30–45 sn. Yavaş nefes al.
+3–5 Min: Hüftbeuger, Beinbeuger, Couch Stretch oder Taube, je Seite 30–45 s. Ruhig atmen.
+3–5 min: flexores de cadera, isquios, estiramiento del sofá o paloma, 30–45 s por lado. Respira lento.
+3–5 分钟：髋屈肌、腘绳肌、沙发拉伸或鸽子式，每侧 30–45 秒。缓慢呼吸。
+3–5 мин: сгибатели бедра, задняя поверхность, растяжка у дивана или «голубь», по 30–45 с. Дышите медленно.
+
+<1>🫀 Easy {x} · {n} min</1>{x1}<2>Zone 2: {n1}–{n2} bpm. You can still talk in full sentences.</2>
+<1>🫀 Rustig: {x} · {n} min</1>{x1}<2>Zone 2: {n1}–{n2} bpm. Je kunt nog in hele zinnen praten.</2>
+<1>🫀 Hafif {x} · {n} dk</1>{x1}<2>2. bölge: {n1}–{n2} atım/dk. Hâlâ tam cümle kurabilirsin.</2>
+<1>🫀 Locker: {x} · {n} Min</1>{x1}<2>Zone 2: {n1}–{n2} bpm. Du kannst noch in ganzen Sätzen reden.</2>
+<1>🫀 Suave: {x} · {n} min</1>{x1}<2>Zona 2: {n1}–{n2} ppm. Aún puedes hablar con frases completas.</2>
+<1>🫀 轻松{x} · {n} 分钟</1>{x1}<2>2 区：{n1}–{n2} 次/分。仍能说完整句子。</2>
+<1>🫀 Легко: {x} · {n} мин</1>{x1}<2>Зона 2: {n1}–{n2} уд/мин. Можно говорить целыми фразами.</2>
+
+incline walk
+wandelen op helling
+eğimli yürüyüş
+Bergaufgehen
+caminata en pendiente
+爬坡走
+ходьба в гору
+
+bike
+fietsen
+bisiklet
+Rad
+bici
+骑车
+велосипед
+
+Treadmill at 4.5–5.5 km/h and 6–12% incline, or a brisk walk with hills.
+Loopband op 4,5–5,5 km/u en 6–12% helling, of stevig wandelen met heuvels.
+Koşu bandında 4,5–5,5 km/s ve %6–12 eğim, ya da yokuşlu tempolu yürüyüş.
+Laufband mit 4,5–5,5 km/h und 6–12 % Steigung oder zügiges Gehen mit Hügeln.
+Cinta a 4,5–5,5 km/h con 6–12 % de pendiente, o caminata rápida con cuestas.
+跑步机 4.5–5.5 km/h、坡度 6–12%，或在有坡处快走。
+Дорожка 4,5–5,5 км/ч с уклоном 6–12% или быстрая ходьба по холмам.
+
+Steady cycling, light to medium resistance, 80–90 rpm.
+Gelijkmatig fietsen, lichte tot middelmatige weerstand, 80–90 rpm.
+Sabit pedal, hafif-orta direnç, 80–90 devir.
+Gleichmäßig treten, leichter bis mittlerer Widerstand, 80–90 U/min.
+Pedaleo constante, resistencia baja a media, 80–90 rpm.
+匀速踩踏，轻到中阻力，80–90 转。
+Ровно, лёгкое–среднее сопротивление, 80–90 об/мин.
+
+<1>👣 {n} steps</1> today: rest days are for moving gently, not for the sofa.
+<1>👣 {n} stappen</1> vandaag: rustdagen zijn voor rustig bewegen, niet voor de bank.
+Bugün <1>👣 {n} adım</1>: dinlenme günü kanepe için değil, hafif hareket içindir.
+Heute <1>👣 {n} Schritte</1>: Ruhetage sind für sanfte Bewegung, nicht fürs Sofa.
+Hoy <1>👣 {n} pasos</1>: los descansos son para moverse suave, no para el sofá.
+今天 <1>👣 {n} 步</1>：休息日要轻度活动，别赖沙发。
+Сегодня <1>👣 {n} шагов</1>: в день отдыха мягко двигайтесь, а не лежите.
+
+<1>👣 {n} steps</1> today: rest days are for moving gently, not for the sofa. Optional: a 30–45 min walk or easy bike ride if you feel fresh.
+<1>👣 {n} stappen</1> vandaag: rustig bewegen, niet op de bank. Optioneel: 30–45 min wandelen of rustig fietsen als je fit bent.
+Bugün <1>👣 {n} adım</1>: hafif hareket et. İsteğe bağlı: dinçsen 30–45 dk yürüyüş veya hafif bisiklet.
+Heute <1>👣 {n} Schritte</1>: sanft bewegen. Optional: 30–45 Min Spaziergang oder lockeres Radeln, wenn du frisch bist.
+Hoy <1>👣 {n} pasos</1>: muévete suave. Opcional: 30–45 min de paseo o bici suave si estás fresco.
+今天 <1>👣 {n} 步</1>：轻度活动。状态好可选：走路或轻松骑车 30–45 分钟。
+Сегодня <1>👣 {n} шагов</1>: мягко двигайтесь. По желанию: 30–45 мин прогулки или велосипеда.
+
+🍽️ Same protein as on training days. 😴 7–9 hours of sleep. Sore? Light movement helps more than sitting still.
+🍽️ Evenveel eiwit als op trainingsdagen. 😴 7–9 uur slaap. Spierpijn? Licht bewegen helpt meer dan stilzitten.
+🍽️ Antrenman günleriyle aynı protein. 😴 7–9 saat uyku. Ağrın mı var? Hafif hareket oturmaktan iyidir.
+🍽️ Gleich viel Eiweiß wie an Trainingstagen. 😴 7–9 Stunden Schlaf. Muskelkater? Leichte Bewegung hilft mehr als Sitzen.
+🍽️ Misma proteína que en días de entreno. 😴 7–9 h de sueño. ¿Agujetas? Moverte suave ayuda más que estar quieto.
+🍽️ 蛋白质与训练日相同。😴 睡 7–9 小时。酸痛？轻度活动比久坐更有效。
+🍽️ Белка столько же. 😴 7–9 часов сна. Болят мышцы? Лёгкое движение лучше сидения.
+
+<1>Double progression:</1> when you hit the top of the rep range (e.g. 10 of “6–10”) on all sets, add the smallest weight step next time (2.5 kg on big lifts, 1–2 kg on dumbbells) and build the reps back up. The Workouts tab tells you what to try.
+<1>Dubbele progressie:</1> haal je in alle sets de bovenkant (bv. 10 van “6–10”), doe dan de kleinste stap erbij (2,5 kg bij grote oefeningen, 1–2 kg bij dumbbells) en bouw de herhalingen weer op. Het tabblad Trainingen zegt wat je kunt proberen.
+<1>Çift ilerleme:</1> tüm setlerde üst sınıra ulaşınca (ör. “6–10”un 10'u) en küçük ağırlık adımını ekle (büyük hareketlerde 2,5 kg, dambılda 1–2 kg) ve tekrarları yeniden artır. Antrenmanlar sekmesi ne deneyeceğini söyler.
+<1>Doppelte Progression:</1> Erreichst du in allen Sätzen das obere Ende (z. B. 10 bei „6–10“), nächstes Mal den kleinsten Gewichtssprung (2,5 kg bei Grundübungen, 1–2 kg Hanteln) und Wiederholungen neu aufbauen. Der Tab Training zeigt, was du versuchen kannst.
+<1>Doble progresión:</1> al llegar al máximo del rango (p. ej. 10 de «6–10») en todas las series, sube el menor salto (2,5 kg en básicos, 1–2 kg con mancuernas) y vuelve a sumar repeticiones. La pestaña Entrenos te dice qué probar.
+<1>双重进阶：</1>当每组都达到次数上限（如“6–10”的 10 次），下次加最小重量（大动作 2.5 公斤，哑铃 1–2 公斤），再把次数练上去。“训练”页会提示。
+<1>Двойная прогрессия:</1> когда во всех подходах берёте верх диапазона (напр. 10 из «6–10»), добавьте минимальный шаг (2,5 кг в базовых, 1–2 кг в гантелях) и снова наращивайте повторы. Вкладка «Тренировки» подскажет.
+
+<1>Reps in reserve (RIR):</1> stop a set when you could still do {n} more good reps. This week's target is in the box above.
+<1>Herhalingen over (RIR):</1> stop een set als je er nog {n} goede had gekund. Het weekdoel staat in het vak hierboven.
+<1>Yedek tekrar (RIR):</1> {n} temiz tekrar daha yapabilecekken seti bitir. Haftanın hedefi yukarıdaki kutuda.
+<1>Wiederholungen in Reserve (RIR):</1> Satz beenden, wenn noch {n} saubere gingen. Das Wochenziel steht im Kasten oben.
+<1>Repeticiones en reserva (RIR):</1> para cuando aún podrías hacer {n} buenas más. El objetivo semanal está arriba.
+<1>余力次数（RIR）：</1>还能标准完成 {n} 次时就停。本周目标见上方框。
+<1>Повторы в запасе (RIR):</1> заканчивайте, когда могли бы ещё {n} чистых. Цель недели — в рамке выше.
+
+<1>Every {n}th week</1> is lighter: same exercises, half the sets, about 10% less weight. It's built into the plan.
+<1>Elke {n}e week</1> is lichter: dezelfde oefeningen, half zoveel sets, ca. 10% minder gewicht. Zit al in het plan.
+<1>Her {n}. hafta</1> hafiftir: aynı hareketler, yarı set, ~%10 az ağırlık. Planda hazır.
+<1>Jede {n}. Woche</1> ist leichter: gleiche Übungen, halbe Sätze, etwa 10 % weniger Gewicht. Im Plan enthalten.
+<1>Cada {n} semanas</1> hay una ligera: mismos ejercicios, mitad de series, un 10 % menos. Ya está en el plan.
+<1>每第 {n} 周</1>减量：动作相同、组数减半、重量约减 10%。已写进计划。
+<1>Каждая {n}-я неделя</1> легче: те же упражнения, вдвое меньше подходов, вес на 10% меньше. Уже в плане.
+
+<1>Pain is a stop sign.</1> Muscle burn and soreness are fine; sharp or joint pain isn't. Tap 🔁 swap on that exercise and, if it lasts, see a physio.
+<1>Pijn is een stopteken.</1> Brandende spieren en spierpijn zijn oké; scherpe of gewrichtspijn niet. Tik 🔁 wissel en ga bij aanhouden naar de fysio.
+<1>Ağrı dur işaretidir.</1> Kas yanması ve sızısı normal; keskin veya eklem ağrısı değil. 🔁 ile değiştir, sürerse fizyoterapiste git.
+<1>Schmerz ist ein Stoppschild.</1> Brennen und Muskelkater sind okay, stechende oder Gelenkschmerzen nicht. 🔁 Tauschen und bei Anhalten zur Physio.
+<1>El dolor es un stop.</1> El ardor y las agujetas están bien; el dolor agudo o articular no. Pulsa 🔁 y, si sigue, ve al fisio.
+<1>疼痛就是停止信号。</1>肌肉灼热和酸痛正常，刺痛或关节痛不正常。点 🔁 换动作，持续就看理疗师。
+<1>Боль — сигнал стоп.</1> Жжение и крепатура — норма, острая или суставная боль — нет. Замените 🔁, а если не проходит — к физиотерапевту.
+
+{n} cardio sessions a week ({x}), placed on the days below. Easy sessions build your heart and burn calories without hurting recovery; intervals are short and hard.
+{n} cardiosessies per week ({x}), op de dagen hieronder. Rustige sessies trainen je hart en verbranden calorieën zonder herstel te schaden; intervallen zijn kort en zwaar.
+Haftada {n} kardiyo ({x}), aşağıdaki günlerde. Hafif seanslar kalbi geliştirir ve toparlanmayı bozmadan kalori yakar; intervaller kısa ve serttir.
+{n} Cardio-Einheiten pro Woche ({x}), an den Tagen unten. Lockere Einheiten stärken das Herz und verbrennen Kalorien ohne die Erholung zu stören; Intervalle sind kurz und hart.
+{n} sesiones de cardio por semana ({x}), en los días de abajo. Las suaves fortalecen el corazón y queman sin frenar la recuperación; los intervalos son cortos y duros.
+每周 {n} 次有氧（{x}），安排在下列日子。轻松有氧强心燃脂不影响恢复；间歇短而猛。
+{n} кардио в неделю ({x}), в дни ниже. Лёгкие укрепляют сердце и жгут калории без вреда восстановлению; интервалы короткие и жёсткие.
+
+Your estimated max heart rate is {n} bpm (208 − 0.7 × age). Zone 2 is {n1}–{n2} bpm. No watch? Use the talk test.
+Je geschatte maximale hartslag is {n} (208 − 0,7 × leeftijd). Zone 2 is {n1}–{n2}. Geen horloge? Doe de praattest.
+Tahmini azami nabzın {n} (208 − 0,7 × yaş). 2. bölge {n1}–{n2}. Saatin yok mu? Konuşma testini kullan.
+Geschätzter Maximalpuls {n} (208 − 0,7 × Alter). Zone 2: {n1}–{n2}. Keine Uhr? Sprechtest.
+Tu FC máxima estimada es {n} (208 − 0,7 × edad). Zona 2: {n1}–{n2}. ¿Sin reloj? Usa la prueba del habla.
+估计最大心率 {n}（208 − 0.7 × 年龄）。2 区为 {n1}–{n2}。没手表？用说话测试。
+Расчётный максимум пульса {n} (208 − 0,7 × возраст). Зона 2: {n1}–{n2}. Нет часов? Разговорный тест.
+
+Steps: {n} on training days, {n1} on rest days. It's the easiest way to burn more without tiring your legs for the gym.
+Stappen: {n} op trainingsdagen, {n1} op rustdagen. De makkelijkste manier om meer te verbranden zonder je benen te vermoeien.
+Adım: antrenman günü {n}, dinlenme günü {n1}. Bacakları yormadan daha çok yakmanın en kolay yolu.
+Schritte: {n} an Trainingstagen, {n1} an Ruhetagen. Der einfachste Weg, mehr zu verbrennen, ohne die Beine zu ermüden.
+Pasos: {n} en días de entreno, {n1} en descanso. La forma más fácil de gastar más sin cansar las piernas.
+步数：训练日 {n}，休息日 {n1}。多消耗又不累腿的最简单办法。
+Шаги: {n} в тренировочные дни, {n1} в дни отдыха. Самый простой способ тратить больше, не утомляя ноги.
+
+<1>Sleep 7–9 hours.</1> It's when you actually build muscle and recover.
+<1>Slaap 7–9 uur.</1> Dan bouw je spier op en herstel je.
+<1>7–9 saat uyu.</1> Kas asıl o zaman yapılır ve toparlanırsın.
+<1>Schlaf 7–9 Stunden.</1> Dann baust du Muskeln auf und erholst dich.
+<1>Duerme 7–9 horas.</1> Es cuando construyes músculo y te recuperas.
+<1>睡 7–9 小时。</1>增肌和恢复就在这时。
+<1>Спите 7–9 часов.</1> Именно тогда растут мышцы и идёт восстановление.
+
+<1>Eat enough protein</1> every day; see the Meal plan tab.
+<1>Eet elke dag genoeg eiwit</1>; zie het tabblad Eetplan.
+Her gün <1>yeterli protein al</1>; Beslenme sekmesine bak.
+<1>Iss täglich genug Eiweiß</1>; siehe Tab Ernährungsplan.
+<1>Toma suficiente proteína</1> cada día; mira la pestaña de comidas.
+每天<1>吃够蛋白质</1>；见饮食计划页。
+<1>Ешьте достаточно белка</1> каждый день; см. вкладку питания.
+
+<1>Week {n} is for learning.</1> Use light weights, tap 📖 how to on each exercise, and write down what you lift.
+<1>Week {n} is om te leren.</1> Gebruik lichte gewichten, tik op 📖 uitleg bij elke oefening en noteer wat je tilt.
+<1>{n}. hafta öğrenme haftası.</1> Hafif ağırlık kullan, her harekette 📖 nasıl'a dokun ve kaldırdığını yaz.
+<1>Woche {n} ist zum Lernen.</1> Leichte Gewichte, bei jeder Übung auf 📖 Anleitung tippen und Gewichte notieren.
+<1>La semana {n} es para aprender.</1> Pesos ligeros, pulsa 📖 cómo en cada ejercicio y apunta lo que levantas.
+<1>第 {n} 周用来学习。</1>用轻重量，每个动作点 📖 看做法，记下重量。
+<1>Неделя {n} — для учёбы.</1> Лёгкие веса, жмите 📖 у каждого упражнения и записывайте вес.
+
+<1>Choosing a weight:</1> pick one you can lift for the reps with good form and 2–3 reps left. Too easy? Go up next set. Too hard? Go down. Two sessions in, you'll know.
+<1>Gewicht kiezen:</1> neem iets dat de herhalingen netjes haalt met 2–3 over. Te licht? Volgende set omhoog. Te zwaar? Omlaag. Na twee trainingen weet je het.
+<1>Ağırlık seçimi:</1> tekrarları düzgün yapıp 2–3 yedek bırakabildiğin ağırlığı al. Kolay mı? Sonraki sette artır. Zor mu? Azalt. İki seansta anlarsın.
+<1>Gewicht wählen:</1> so, dass die Wiederholungen sauber gehen mit 2–3 Reserve. Zu leicht? Nächster Satz schwerer. Zu schwer? Leichter. Nach zwei Einheiten weißt du es.
+<1>Elegir peso:</1> uno con el que hagas las repeticiones bien y sobren 2–3. ¿Fácil? Sube. ¿Duro? Baja. En dos sesiones lo sabrás.
+<1>选重量：</1>能标准完成次数并留 2–3 次。太轻下组加，太重就减。练两次就有数了。
+<1>Выбор веса:</1> такой, чтобы сделать повторы чисто с запасом 2–3. Легко? Добавьте. Тяжело? Убавьте. Через две тренировки поймёте.
+
+<1>Sets × reps:</1> “3 × 8–12” means 3 rounds of 8 to 12 repetitions, resting the time shown in between.
+<1>Sets × herhalingen:</1> “3 × 8–12” is 3 rondes van 8 tot 12, met de getoonde rust ertussen.
+<1>Set × tekrar:</1> “3 × 8–12”, aralarda gösterilen süre dinlenerek 8–12 tekrarlık 3 set demektir.
+<1>Sätze × Wiederholungen:</1> „3 × 8–12“ heißt 3 Runden mit 8 bis 12 Wiederholungen und der angezeigten Pause.
+<1>Series × repeticiones:</1> «3 × 8–12» son 3 series de 8 a 12, con el descanso indicado.
+<1>组×次：</1>“3 × 8–12” 表示做 3 组，每组 8–12 次，组间按所示休息。
+<1>Подходы × повторы:</1> «3 × 8–12» — 3 подхода по 8–12 повторов с указанным отдыхом.
+
+<1>Soreness</1> for 1–3 days after the first sessions is normal and fades quickly. Keep moving.
+<1>Spierpijn</1> 1–3 dagen na de eerste trainingen is normaal en trekt snel weg. Blijf bewegen.
+İlk seanslardan sonra 1–3 gün <1>kas ağrısı</1> normaldir, hızla geçer. Hareket et.
+<1>Muskelkater</1> 1–3 Tage nach den ersten Einheiten ist normal und vergeht schnell. Bleib in Bewegung.
+Las <1>agujetas</1> de 1–3 días al empezar son normales y pasan pronto. Sigue moviéndote.
+最初几次训练后<1>酸痛</1> 1–3 天很正常，很快消退。保持活动。
+<1>Крепатура</1> 1–3 дня после первых тренировок нормальна и быстро проходит. Двигайтесь.
+
+<1>Machines vs free weights:</1> both build muscle. Machines are easier to learn; free weights train balance too.
+<1>Machines of losse gewichten:</1> beide bouwen spier. Machines leer je sneller; losse gewichten trainen ook balans.
+<1>Makine mi serbest ağırlık mı:</1> ikisi de kas yapar. Makine daha kolay öğrenilir; serbest ağırlık dengeyi de çalıştırır.
+<1>Maschinen oder freie Gewichte:</1> beides baut Muskeln. Maschinen lernt man leichter, freie Gewichte trainieren auch Balance.
+<1>Máquinas o peso libre:</1> ambos dan músculo. Las máquinas se aprenden antes; el peso libre entrena equilibrio.
+<1>器械还是自由重量：</1>都能增肌。器械更易上手；自由重量还练平衡。
+<1>Тренажёры или свободные веса:</1> мышцы растят оба. Тренажёры проще освоить, веса тренируют и баланс.
+
+<1>Gym manners:</1> re-rack your weights, wipe the bench, and ask “how many sets do you have left?” if you want to share.
+<1>Gymetiquette:</1> ruim gewichten op, veeg de bank af en vraag “hoeveel sets nog?” als je wilt delen.
+<1>Salon adabı:</1> ağırlıkları yerine koy, sehpayı sil, paylaşmak istersen “kaç setin kaldı?” diye sor.
+<1>Studio-Etikette:</1> Gewichte zurücklegen, Bank abwischen und fragen „Wie viele Sätze noch?“, wenn du mitnutzen willst.
+<1>Modales en el gym:</1> recoge las pesas, limpia el banco y pregunta «¿cuántas series te quedan?» si quieres compartir.
+<1>健身房礼仪：</1>归位器械、擦凳子，想合用就问“还剩几组？”
+<1>Этикет зала:</1> верните веса, протрите скамью и спросите «сколько подходов осталось?», если хотите делить.
+
+<1>Bring</1> water, a towel, your phone with this plan, and shoes with a flat sole for squats and deadlifts.
+<1>Neem mee:</1> water, handdoek, je telefoon met dit plan en schoenen met platte zool voor squats en deadlifts.
+<1>Yanına al:</1> su, havlu, planın olduğu telefon ve squat/deadlift için düz tabanlı ayakkabı.
+<1>Mitnehmen:</1> Wasser, Handtuch, Handy mit diesem Plan und flache Schuhe für Kniebeugen und Kreuzheben.
+<1>Lleva</1> agua, toalla, el móvil con el plan y zapatillas de suela plana para sentadillas y peso muerto.
+<1>带上</1>水、毛巾、存有计划的手机，以及深蹲硬拉用的平底鞋。
+<1>Возьмите</1> воду, полотенце, телефон с планом и обувь с плоской подошвой для приседа и тяги.
+
+You burn about <1>{n} kcal</1> a day: {n1} at rest, {n2} for daily life and digestion, {n3} for lifting and {x} for cardio (averaged over the week). This plan is a deficit to lose about {x1} a week ({x2}% of your weight), about {x3} a week. You reach {x4} around <2>{x5}</2> ({x6} weeks).
+Je verbrandt zo'n <1>{n} kcal</1> per dag: {n1} in rust, {n2} dagelijks leven en vertering, {n3} krachttraining en {x} cardio (weekgemiddelde). Dit plan is een tekort om ca. {x1} per week te verliezen ({x2}% van je gewicht), ongeveer {x3} per week. Je haalt {x4} rond <2>{x5}</2> ({x6} weken).
+Günde yaklaşık <1>{n} kcal</1> yakıyorsun: {n1} dinlenirken, {n2} günlük yaşam ve sindirim, {n3} ağırlık, {x} kardiyo (haftalık ortalama). Bu plan haftada yaklaşık {x1} vermek için açıktır (kilonun %{x2}'i), haftada {x3}. {x4} hedefine <2>{x5}</2> civarı ulaşırsın ({x6} hafta).
+Du verbrauchst etwa <1>{n} kcal</1> am Tag: {n1} in Ruhe, {n2} Alltag und Verdauung, {n3} Krafttraining, {x} Cardio (Wochenschnitt). Der Plan ist ein Defizit für etwa {x1} pro Woche ({x2} % deines Gewichts), etwa {x3} pro Woche. {x4} erreichst du etwa am <2>{x5}</2> ({x6} Wochen).
+Gastas unas <1>{n} kcal</1> al día: {n1} en reposo, {n2} vida diaria y digestión, {n3} pesas y {x} cardio (media semanal). El plan es un déficit para perder unos {x1} por semana ({x2} % de tu peso), unos {x3}. Llegarás a {x4} hacia el <2>{x5}</2> ({x6} semanas).
+你每天约消耗 <1>{n} 千卡</1>：静息 {n1}，日常与消化 {n2}，力量 {n3}，有氧 {x}（按周平均）。本计划制造热量缺口，每周约减 {x1}（体重的 {x2}%），约 {x3}。预计 <2>{x5}</2> 达到 {x4}（{x6} 周）。
+Вы тратите около <1>{n} ккал</1> в день: {n1} в покое, {n2} быт и пищеварение, {n3} силовые, {x} кардио (в среднем за неделю). План — дефицит, чтобы терять около {x1} в неделю ({x2}% веса), примерно {x3}. Достигнете {x4} около <2>{x5}</2> ({x6} нед.).
+
+These are estimates. Log your weight 3–4 mornings a week in Body & goal: after 2 weeks TropGym compares your real trend with the plan and suggests a correction.
+Dit zijn schattingen. Weeg 3–4 ochtenden per week bij Lichaam & doel: na 2 weken vergelijkt TropGym je trend met het plan en stelt een correctie voor.
+Bunlar tahmindir. Vücut ve hedef'te haftada 3–4 sabah tartıl: 2 hafta sonra TropGym gerçek eğilimini planla karşılaştırıp düzeltme önerir.
+Das sind Schätzungen. Wiege dich 3–4 Morgen pro Woche unter Körper & Ziel: nach 2 Wochen vergleicht TropGym deinen Trend mit dem Plan und schlägt eine Korrektur vor.
+Son estimaciones. Anota tu peso 3–4 mañanas por semana en Cuerpo y meta: a las 2 semanas TropGym compara tu tendencia y sugiere un ajuste.
+以上为估算。每周 3 到 4 个早晨在“身体与目标”记录体重：2 周后 TropGym 对比实际趋势并建议调整。
+Это оценки. Записывайте вес 3–4 утра в неделю в «Тело и цель»: через 2 недели TropGym сравнит тренд с планом и предложит поправку.
+
+Mon 🏋️
+Ma 🏋️
+Pzt 🏋️
+Mo 🏋️
+Lun 🏋️
+周一 🏋️
+Пн 🏋️
+
+Wed 🏋️
+Wo 🏋️
+Çar 🏋️
+Mi 🏋️
+Mié 🏋️
+周三 🏋️
+Ср 🏋️
+
+Fri 🏋️
+Vr 🏋️
+Cum 🏋️
+Fr 🏋️
+Vie 🏋️
+周五 🏋️
+Пт 🏋️
+
+Thu · today
+Do · vandaag
+Per · bugün
+Do · heute
+Jue · hoy
+周四 · 今天
+Чт · сегодня
+
+Thursday · rest day · wake {x} · bed {x1} · cooking up to {n} min
+Donderdag · rustdag · op {x} · bed {x1} · koken tot {n} min
+Perşembe · dinlenme · kalkış {x} · yatış {x1} · en çok {n} dk yemek
+Donnerstag · Ruhetag · auf {x} · Bett {x1} · kochen bis {n} Min
+Jueves · descanso · despertar {x} · dormir {x1} · cocina hasta {n} min
+周四 · 休息日 · 起床 {x} · 就寝 {x1} · 做饭最多 {n} 分钟
+Четверг · отдых · подъём {x} · сон {x1} · готовка до {n} мин
+
+⏱ {n} min
+⏱ {n} min
+⏱ {n} dk
+⏱ {n} Min
+⏱ {n} min
+⏱ {n} 分钟
+⏱ {n} мин
+
+{x} — {n} g
+{x} — {n} g
+{x} — {n} g
+{x} — {n} g
+{x} — {n} g
+{x} — {n} 克
+{x} — {n} г
+
+{x} — {n} ml
+{x} — {n} ml
+{x} — {n} ml
+{x} — {n} ml
+{x} — {n} ml
+{x} — {n} 毫升
+{x} — {n} мл
+
+{x} — {n} g (≈ {n1} {x1})
+{x} — {n} g (≈ {n1} {x1})
+{x} — {n} g (≈ {n1} {x1})
+{x} — {n} g (≈ {n1} {x1})
+{x} — {n} g (≈ {n1} {x1})
+{x} — {n} 克（≈ {n1} {x1}）
+{x} — {n} г (≈ {n1} {x1})
+
+{x} — {n} {x1}
+{x} — {n} {x1}
+{x} — {n} {x1}
+{x} — {n} {x1}
+{x} — {n} {x1}
+{x} — {n} {x1}
+{x} — {n} {x1}
+
+{x} — {n} {x1} ({n1} g)
+{x} — {n} {x1} ({n1} g)
+{x} — {n} {x1} ({n1} g)
+{x} — {n} {x1} ({n1} g)
+{x} — {n} {x1} ({n1} g)
+{x} — {n} {x1}（{n1} 克）
+{x} — {n} {x1} ({n1} г)
+
+slice
+snee
+dilim
+Scheibe
+rebanada
+片
+ломтик
+
+slices
+sneetjes
+dilim
+Scheiben
+rebanadas
+片
+ломтика
+
+scoop
+schep
+ölçek
+Messlöffel
+cacito
+勺
+мерная ложка
+
+scoops
+schepjes
+ölçek
+Messlöffel
+cacitos
+勺
+мерные ложки
+
+rice cake
+rijstwafel
+pirinç patlağı
+Reiswaffel
+tortita de arroz
+块米饼
+хлебец
+
+rice cakes
+rijstwafels
+pirinç patlağı
+Reiswaffeln
+tortitas de arroz
+块米饼
+хлебца
+
+egg
+ei
+yumurta
+Ei
+huevo
+个鸡蛋
+яйцо
+
+banana
+banaan
+muz
+Banane
+plátano
+根香蕉
+банан
+
+apple
+appel
+elma
+Apfel
+manzana
+个苹果
+яблоко
+
+glass
+glas
+bardak
+Glas
+vaso
+杯
+стакан
+
+glasses
+glazen
+bardak
+Gläser
+vasos
+杯
+стакана
+
+bagel
+bagel
+bagel
+Bagel
+bagel
+个贝果
+бейгл
+
+wrap
+wrap
+dürüm
+Wrap
+wrap
+张饼
+лепёшка
+
+wraps
+wraps
+dürüm
+Wraps
+wraps
+张饼
+лепёшки
+
+tin
+blik
+kutu
+Dose
+lata
+罐
+банка
+
+date
+dadel
+hurma
+Dattel
+dátil
+颗椰枣
+финик
+
+dates
+dadels
+hurma
+Datteln
+dátiles
+颗椰枣
+финика
+
+eggs
+eieren
+yumurta
+Eier
+huevos
+个鸡蛋
+яйца
+
+bananas
+bananen
+muz
+Bananen
+plátanos
+根香蕉
+банана
+
+{n} {x1}
+{n} {x1}
+{n} {x1}
+{n} {x1}
+{n} {x1}
+{n} {x1}
+{n} {x1}
+
+{n} kcal
+{n} kcal
+{n} kcal
+{n} kcal
+{n} kcal
+{n} 千卡
+{n} ккал
+
+{n} g protein
+{n} g eiwit
+{n} g protein
+{n} g Eiweiß
+{n} g de proteína
+{n} 克蛋白质
+{n} г белка
+
+{n} g carbs
+{n} g koolhydraten
+{n} g karbonhidrat
+{n} g Kohlenhydrate
+{n} g de hidratos
+{n} 克碳水
+{n} г углеводов
+
+{n} g fat
+{n} g vet
+{n} g yağ
+{n} g Fett
+{n} g de grasa
+{n} 克脂肪
+{n} г жиров
+
+Extra: {x}
+Extra: {x}
+Ek: {x}
+Extra: {x}
+Extra: {x}
+额外：{x}
+Дополнительно: {x}
+
+Day total: {n} kcal · {n1} g protein · {n2} g carbs · {n3} g fat (target {x})
+Dagtotaal: {n} kcal · {n1} g eiwit · {n2} g koolhydraten · {n3} g vet (doel {x})
+Gün toplamı: {n} kcal · {n1} g protein · {n2} g karb · {n3} g yağ (hedef {x})
+Tagessumme: {n} kcal · {n1} g Eiweiß · {n2} g KH · {n3} g Fett (Ziel {x})
+Total del día: {n} kcal · {n1} g proteína · {n2} g hidratos · {n3} g grasa (meta {x})
+全天合计：{n} 千卡 · 蛋白质 {n1} 克 · 碳水 {n2} 克 · 脂肪 {n3} 克（目标 {x}）
+Итого: {n} ккал · белки {n1} г · углеводы {n2} г · жиры {n3} г (цель {x})
+
+{x}: {n} g
+{x}: {n} g
+{x}: {n} g
+{x}: {n} g
+{x}: {n} g
+{x}：{n} 克
+{x}: {n} г
+
+{x}: {n} L
+{x}: {n} L
+{x}: {n} L
+{x}: {n} L
+{x}: {n} L
+{x}：{n} 升
+{x}: {n} л
+
+{x}: {n} slices
+{x}: {n} sneetjes
+{x}: {n} dilim
+{x}: {n} Scheiben
+{x}: {n} rebanadas
+{x}：{n} 片
+{x}: {n} ломтиков
+
+{x}: {n}
+{x}: {n}
+{x}: {n}
+{x}: {n}
+{x}: {n}
+{x}：{n}
+{x}: {n}
+
+All optional and picked for your plan. Tick what you want on your shopping list.
+Allemaal optioneel en gekozen voor jouw plan. Vink aan wat op je boodschappenlijst moet.
+Hepsi isteğe bağlı ve planına göre seçildi. Alışveriş listene istediklerini işaretle.
+Alles optional und für deinen Plan ausgewählt. Hake an, was auf die Einkaufsliste soll.
+Todo opcional y elegido para tu plan. Marca lo que quieras en la lista.
+均为可选，按你的计划挑选。勾选要加入购物清单的。
+Всё по желанию и подобрано под план. Отметьте, что добавить в список покупок.
+
+1 scoop (about 25 g protein) on days you're short; most people need 0–2 a day.
+1 schep (ca. 25 g eiwit) op dagen dat je tekortkomt; meestal 0–2 per dag.
+Eksik kaldığın günlerde 1 ölçek (~25 g protein); çoğu kişiye günde 0–2 yeter.
+1 Messlöffel (etwa 25 g Eiweiß) an Tagen mit Lücke; meist 0–2 täglich.
+1 cacito (unos 25 g de proteína) si te falta; lo normal es 0–2 al día.
+蛋白不够时 1 勺（约 25 克蛋白质）；多数人每天 0–2 勺。
+1 мерная ложка (около 25 г белка), если не добираете; обычно 0–2 в день.
+
+Food first, but a shake makes {n} g of protein a day much easier, after training or as a snack.
+Eerst eten, maar een shake maakt {n} g eiwit per dag veel makkelijker, na de training of als snack.
+Önce yemek, ama shake günde {n} g proteini çok kolaylaştırır; antrenman sonrası veya ara öğün.
+Essen zuerst, aber ein Shake macht {n} g Eiweiß täglich viel leichter, nach dem Training oder als Snack.
+Primero comida, pero un batido facilita mucho llegar a {n} g al día, tras entrenar o de tentempié.
+食物优先，但奶昔让每天 {n} 克蛋白质轻松很多，练后或加餐喝。
+Сначала еда, но коктейль сильно упрощает {n} г белка в день — после тренировки или перекусом.
+
+Flavour tip: chocolate or vanilla also works in oats, skyr or quark and smoothies; unflavoured goes into cooking.
+Smaaktip: chocolade of vanille werkt ook in havermout, skyr, kwark en smoothies; naturel kan in gerechten.
+Tat önerisi: çikolata veya vanilya yulaf, skyr, lor ve smoothie'ye de yakışır; aromasız yemeğe girer.
+Tipp: Schoko oder Vanille passt auch zu Hafer, Skyr, Quark und Smoothies; neutral zum Kochen.
+Sabor: chocolate o vainilla van bien en avena, skyr, quark y batidos; el neutro, para cocinar.
+口味建议：巧克力或香草味也可加进燕麦、冰岛酸奶、夸克和思慕雪；原味可入菜。
+Совет: шоколадный или ванильный подходит к овсянке, скиру, творогу и смузи; без вкуса — в готовку.
+
+Flavour drops or sugar-free flavour powder
+Smaakdruppels of suikervrij smaakpoeder
+Aroma damlası veya şekersiz aroma tozu
+Aromatropfen oder zuckerfreies Geschmackspulver
+Gotas o polvo de sabor sin azúcar
+调味滴剂或无糖调味粉
+Капли-ароматизаторы или порошок без сахара
+
+A few drops or a teaspoon.
+Een paar druppels of een theelepel.
+Birkaç damla veya bir çay kaşığı.
+Ein paar Tropfen oder ein Teelöffel.
+Unas gotas o una cucharadita.
+几滴或一茶匙。
+Пара капель или чайная ложка.
+
+Turns plain quark, skyr, oats and water into dessert for almost 0 kcal. It helps a lot in a deficit.
+Maakt van kwark, skyr, havermout en water een toetje voor bijna 0 kcal. Helpt veel bij een tekort.
+Sade lor, skyr, yulaf ve suyu neredeyse 0 kcal ile tatlıya çevirir. Açıkta çok işe yarar.
+Macht aus Quark, Skyr, Hafer und Wasser ein Dessert mit fast 0 kcal. Hilft im Defizit sehr.
+Convierte quark, skyr, avena y agua en postre con casi 0 kcal. Ayuda mucho en déficit.
+几乎零热量让原味夸克、酸奶、燕麦和水变甜品。减脂期很有帮助。
+Превращает творог, скир, овсянку и воду в десерт почти без калорий. Очень помогает в дефиците.
+
+Creatine monohydrate
+Creatinemonohydraat
+Kreatin monohidrat
+Kreatinmonohydrat
+Creatina monohidrato
+一水肌酸
+Моногидрат креатина
+
+3–5 g every day, any time, with water. No loading phase or breaks needed.
+3–5 g elke dag, op elk moment, met water. Geen laadfase of pauzes nodig.
+Her gün 3–5 g, herhangi bir saatte, suyla. Yükleme veya ara gerekmez.
+Täglich 3–5 g, jederzeit, mit Wasser. Keine Ladephase oder Pausen nötig.
+3–5 g al día, a cualquier hora, con agua. Sin carga ni descansos.
+每天 3–5 克，任何时间用水送服。无需冲击期或停用。
+3–5 г ежедневно в любое время с водой. Без загрузки и перерывов.
+
+The best-researched supplement for strength and muscle. You may gain 1–2 kg of water in your muscles at the start: that's not fat.
+Het best onderzochte supplement voor kracht en spier. In het begin 1–2 kg water in je spieren kan: dat is geen vet.
+Güç ve kas için en çok araştırılmış takviye. Başta kaslarda 1–2 kg su tutabilirsin: yağ değil.
+Das am besten erforschte Supplement für Kraft und Muskeln. Anfangs evtl. 1–2 kg Wasser in den Muskeln: kein Fett.
+El suplemento más estudiado para fuerza y músculo. Al principio puedes retener 1–2 kg de agua muscular: no es grasa.
+力量与增肌研究最充分的补剂。起初肌肉可能多存 1–2 公斤水：不是脂肪。
+Самая изученная добавка для силы и мышц. Вначале в мышцах может задержаться 1–2 кг воды: это не жир.
+
+Skip it with kidney disease, and check with your doctor if you take medication.
+Niet bij nierziekte, en overleg met je arts als je medicijnen gebruikt.
+Böbrek hastalığında kullanma; ilaç alıyorsan doktoruna danış.
+Bei Nierenerkrankung weglassen; bei Medikamenten den Arzt fragen.
+Evítalo con enfermedad renal y consulta al médico si tomas medicación.
+肾病者勿用；服药者请咨询医生。
+Не при болезнях почек; если принимаете лекарства, спросите врача.
+
+Vitamin D3
+Vitamine D3
+D3 vitamini
+Vitamin D3
+Vitamina D3
+维生素 D3
+Витамин D3
+
+10–25 µg (400–1,000 IU) a day from October to March.
+10–25 µg (400–1.000 IE) per dag van oktober t/m maart.
+Ekim–Mart arası günde 10–25 µg (400–1.000 IU).
+10–25 µg (400–1.000 IE) täglich von Oktober bis März.
+10–25 µg (400–1.000 UI) al día de octubre a marzo.
+10 月至次年 3 月每天 10–25 微克（400–1000 IU）。
+10–25 мкг (400–1000 МЕ) в день с октября по март.
+
+In northern Europe the winter sun is too weak to make enough, and low vitamin D is common.
+In Noord-Europa is de winterzon te zwak om genoeg aan te maken; een tekort komt veel voor.
+Kuzey Avrupa'da kış güneşi yetersizdir; D vitamini eksikliği yaygındır.
+In Nordeuropa ist die Wintersonne zu schwach; Vitamin-D-Mangel ist häufig.
+En el norte de Europa el sol de invierno no basta y la falta es común.
+北欧冬季阳光太弱，维生素 D 缺乏常见。
+На севере Европы зимнего солнца не хватает, дефицит D распространён.
+
+Caffeine before training (optional)
+Cafeïne vóór de training (optioneel)
+Antrenman öncesi kafein (isteğe bağlı)
+Koffein vor dem Training (optional)
+Cafeína antes de entrenar (opcional)
+练前咖啡因（可选）
+Кофеин перед тренировкой (по желанию)
+
+You train at {x} and sleep at {x1}, less than {n} hours apart: skip it or go decaf. Sleep matters more.
+Je traint om {x} en slaapt om {x1}, minder dan {n} uur ertussen: sla over of neem cafeïnevrij. Slaap is belangrijker.
+{x}'de antrenman, {x1}'de uyku; arada {n} saatten az: atla veya kafeinsiz al. Uyku daha önemli.
+Training um {x}, Schlaf um {x1}, unter {n} Stunden Abstand: weglassen oder entkoffeiniert. Schlaf ist wichtiger.
+Entrenas a las {x} y duermes a las {x1}, menos de {n} horas: sáltalo o descafeinado. Dormir importa más.
+{x} 训练、{x1} 睡觉，间隔不足 {n} 小时：别喝或喝低因。睡眠更重要。
+Тренировка в {x}, сон в {x1} — меньше {n} часов: пропустите или без кофеина. Сон важнее.
+
+Makes training feel easier and can add a rep or two. Most pre-workouts are mostly caffeine at a higher price.
+Laat trainen lichter voelen en kan een herhaling of twee opleveren. De meeste pre-workouts zijn vooral dure cafeïne.
+Antrenmanı kolaylaştırır, bir iki tekrar ekletebilir. Çoğu pre-workout pahalı kafeindir.
+Macht das Training leichter und bringt ein, zwei Wiederholungen. Die meisten Booster sind teures Koffein.
+Hace el entreno más llevadero y puede sumar una o dos repeticiones. La mayoría de preentrenos son cafeína cara.
+让训练感觉轻松，可能多做一两次。多数练前产品就是高价咖啡因。
+Тренировка кажется легче, можно сделать на пару повторов больше. Большинство предтреников — дорогой кофеин.
+
+Kitchen scale
+Keukenweegschaal
+Mutfak tartısı
+Küchenwaage
+Báscula de cocina
+厨房秤
+Кухонные весы
+
+Weigh rice, pasta, oil and peanut butter for a week or two.
+Weeg rijst, pasta, olie en pindakaas een week of twee.
+Bir iki hafta pirinç, makarna, yağ ve fıstık ezmesini tart.
+Ein, zwei Wochen Reis, Nudeln, Öl und Erdnussbutter abwiegen.
+Pesa arroz, pasta, aceite y crema de cacahuete una o dos semanas.
+称一两周米、面、油和花生酱。
+Неделю-две взвешивайте рис, пасту, масло и арахисовую пасту.
+
+Portions by eye are often 20–30% off. A cheap scale makes the food log and this plan accurate.
+Op het oog zit je er vaak 20–30% naast. Een goedkope weegschaal maakt log en plan nauwkeurig.
+Göz kararı çoğu zaman %20–30 şaşar. Ucuz bir tartı kaydı ve planı doğrular.
+Nach Augenmaß liegt man oft 20–30 % daneben. Eine günstige Waage macht Protokoll und Plan genau.
+A ojo se falla un 20–30 %. Una báscula barata hace precisos el registro y el plan.
+目测常偏差 20–30%。便宜的秤让记录和计划更准。
+На глаз ошибка часто 20–30%. Дешёвые весы делают дневник и план точными.
+
+Shaker bottle
+Shakebeker
+Shaker
+Shaker
+Coctelera
+摇杯
+Шейкер
+
+Lump-free shakes in 10 seconds, also for creatine.
+Klontvrije shakes in 10 seconden, ook voor creatine.
+10 saniyede topaksız shake, kreatin için de.
+Klümpchenfreie Shakes in 10 Sekunden, auch für Kreatin.
+Batidos sin grumos en 10 segundos, también para la creatina.
+10 秒摇匀无结块，冲肌酸也行。
+Коктейль без комков за 10 секунд, и для креатина.
+
+Not medical advice. Pregnant, on medication or with a health condition? Ask your doctor or pharmacist first.
+Geen medisch advies. Zwanger, medicijnen of een aandoening? Vraag eerst je arts of apotheker.
+Tıbbi tavsiye değildir. Hamile misin, ilaç veya hastalığın mı var? Önce doktor veya eczacıya sor.
+Keine medizinische Beratung. Schwanger, Medikamente oder Erkrankung? Erst Arzt oder Apotheke fragen.
+No es consejo médico. ¿Embarazo, medicación o enfermedad? Consulta antes a tu médico o farmacéutico.
+非医疗建议。怀孕、服药或有疾病？请先问医生或药师。
+Не медицинский совет. Беременность, лекарства, болезни? Сначала спросите врача или фармацевта.
+
+<1>Protein</1> spread over the day (about {n} g per meal) builds more muscle than one big serving.
+<1>Eiwit</1> verdeeld over de dag (ca. {n} g per maaltijd) bouwt meer spier dan één grote portie.
+Güne yayılmış <1>protein</1> (öğün başı ~{n} g) tek büyük porsiyondan daha çok kas yapar.
+<1>Eiweiß</1> über den Tag verteilt (etwa {n} g pro Mahlzeit) baut mehr Muskeln als eine große Portion.
+La <1>proteína</1> repartida (unos {n} g por comida) construye más músculo que una sola toma grande.
+<1>蛋白质</1>分散到全天（每餐约 {n} 克）比一次大量更增肌。
+<1>Белок</1>, распределённый по дню (около {n} г за приём), растит мышцы лучше одной большой порции.
+
+<1>Before training</1> eat carbs and some protein 1.5–3 hours before. <2>After</2>, a normal meal with protein within a couple of hours is enough.
+<1>Vóór de training</1> 1,5–3 uur van tevoren koolhydraten en wat eiwit. <2>Erna</2> is een gewone maaltijd met eiwit binnen een paar uur genoeg.
+<1>Antrenman öncesi</1> 1,5–3 saat önce karbonhidrat ve biraz protein. <2>Sonrasında</2> birkaç saat içinde proteinli normal öğün yeter.
+<1>Vor dem Training</1> 1,5–3 Stunden vorher Kohlenhydrate und etwas Eiweiß. <2>Danach</2> reicht eine normale eiweißhaltige Mahlzeit in ein paar Stunden.
+<1>Antes de entrenar</1>, hidratos y algo de proteína 1,5–3 h antes. <2>Después</2> basta una comida normal con proteína en un par de horas.
+<1>练前</1> 1.5–3 小时吃碳水加些蛋白质。<2>练后</2>几小时内正常吃含蛋白的一餐即可。
+<1>Перед тренировкой</1> за 1,5–3 часа углеводы и немного белка. <2>После</2> достаточно обычной еды с белком в пару часов.
+
+<1>Swapping:</1> any meal with similar protein and calories works. 🔁 shows options that fit your numbers.
+<1>Wisselen:</1> elke maaltijd met vergelijkbaar eiwit en calorieën kan. 🔁 toont passende opties.
+<1>Değiştirme:</1> benzer protein ve kalorili her öğün olur. 🔁 sana uyan seçenekleri gösterir.
+<1>Tauschen:</1> Jede Mahlzeit mit ähnlich viel Eiweiß und Kalorien passt. 🔁 zeigt Passendes.
+<1>Cambios:</1> vale cualquier comida con proteína y calorías parecidas. 🔁 muestra opciones que encajan.
+<1>替换：</1>蛋白质和热量相近的餐都行。🔁 显示符合你数值的选项。
+<1>Замена:</1> подойдёт любое блюдо с похожими белком и калориями. 🔁 покажет варианты.
+
+<1>Weekends count</1>: the weekly average matters more than one perfect day.
+<1>Weekenden tellen mee</1>: het weekgemiddelde telt meer dan één perfecte dag.
+<1>Hafta sonu da sayılır</1>: haftalık ortalama tek kusursuz günden önemlidir.
+<1>Wochenenden zählen</1>: Der Wochenschnitt ist wichtiger als ein perfekter Tag.
+<1>Los findes cuentan</1>: la media semanal importa más que un día perfecto.
+<1>周末也算</1>：周平均比某一天完美更重要。
+<1>Выходные считаются</1>: средняя за неделю важнее одного идеального дня.
+
+This is general guidance, not medical advice. With a health condition, pregnancy or an eating disorder history, talk to a doctor or dietitian first.
+Dit is algemene informatie, geen medisch advies. Bij een aandoening, zwangerschap of eetstoornis in het verleden: eerst arts of diëtist.
+Bu genel bilgidir, tıbbi tavsiye değil. Hastalık, hamilelik veya yeme bozukluğu geçmişi varsa önce doktor ya da diyetisyene danış.
+Allgemeine Hinweise, keine medizinische Beratung. Bei Erkrankung, Schwangerschaft oder früherer Essstörung erst Arzt oder Ernährungsberatung.
+Es orientación general, no consejo médico. Con enfermedad, embarazo o antecedentes de trastorno alimentario, consulta antes.
+仅为一般建议，非医疗意见。有疾病、怀孕或进食障碍史请先咨询医生或营养师。
+Это общие советы, не медицинские. При болезнях, беременности или РПП в прошлом сначала к врачу или диетологу.
+
+g / ml
+g / ml
+g / ml
+g / ml
+g / ml
+克 / 毫升
+г / мл
+
+＋ {x}
+＋ {x}
+＋ {x}
+＋ {x}
+＋ {x}
+＋ {x}
+＋ {x}
+
+Mon · {x}
+Ma · {x}
+Pzt · {x}
+Mo · {x}
+Lun · {x}
+周一 · {x}
+Пн · {x}
+
+Wed · {x}
+Wo · {x}
+Çar · {x}
+Mi · {x}
+Mié · {x}
+周三 · {x}
+Ср · {x}
+
+Fri · {x}
+Vr · {x}
+Cum · {x}
+Fr · {x}
+Vie · {x}
+周五 · {x}
+Пт · {x}
+
+{x}: {n} sets
+{x}: {n} sets
+{x}: {n} set
+{x}: {n} Sätze
+{x}: {n} series
+{x}：{n} 组
+{x}: {n} подх.
+
+<1></1>missed
+<1></1>gemist
+<1></1>kaçırıldı
+<1></1>verpasst
+<1></1>perdido
+<1></1>未完成
+<1></1>пропущено
+
+<1></1>under 6 sets
+<1></1>minder dan 6 sets
+<1></1>6 setin altı
+<1></1>unter 6 Sätze
+<1></1>menos de 6 series
+<1></1>少于 6 组
+<1></1>меньше 6 подходов
+
+<1></1>6 sets or more
+<1></1>6 sets of meer
+<1></1>6 set ve üstü
+<1></1>6 Sätze oder mehr
+<1></1>6 series o más
+<1></1>6 组及以上
+<1></1>6 подходов и больше
+
+Most reps
+Meeste herhalingen
+En çok tekrar
+Meiste Wiederholungen
+Más repeticiones
+最多次数
+Больше всего повторов
+
+Waist (cm, optional)
+Taille (cm, optioneel)
+Bel (cm, isteğe bağlı)
+Taille (cm, optional)
+Cintura (cm, opcional)
+腰围（厘米，可选）
+Талия (см, по желанию)
+
+Goal {x} around {x1}
+Doel {x} rond {x1}
+Hedef {x}, yaklaşık {x1}
+Ziel {x} etwa {x1}
+Meta {x} hacia {x1}
+目标 {x}，约 {x1}
+Цель {x} около {x1}
+
+{x} · 7-day avg {x1}
+{x} · 7-daags gem. {x1}
+{x} · 7 gün ort. {x1}
+{x} · 7-Tage-Schnitt {x1}
+{x} · media 7 días {x1}
+{x} · 7 日均 {x1}
+{x} · ср. за 7 дней {x1}
+
+Pace: <1>{x}</1> <2>{x1}</2> · {n} kcal a day.
+Tempo: <1>{x}</1> <2>{x1}</2> · {n} kcal per dag.
+Hız: <1>{x}</1> <2>{x1}</2> · günde {n} kcal.
+Tempo: <1>{x}</1> <2>{x1}</2> · {n} kcal am Tag.
+Ritmo: <1>{x}</1> <2>{x1}</2> · {n} kcal al día.
+速度：<1>{x}</1> <2>{x1}</2> · 每天 {n} 千卡。
+Темп: <1>{x}</1> <2>{x1}</2> · {n} ккал в день.
+
+📅 You reach <1>{x}</1> around <2>{x1}</2>, in about {n} weeks.
+📅 Je haalt <1>{x}</1> rond <2>{x1}</2>, over zo'n {n} weken.
+📅 <1>{x}</1> hedefine <2>{x1}</2> civarı, yaklaşık {n} haftada ulaşırsın.
+📅 <1>{x}</1> erreichst du etwa am <2>{x1}</2>, in rund {n} Wochen.
+📅 Llegarás a <1>{x}</1> hacia el <2>{x1}</2>, en unas {n} semanas.
+📅 预计约 {n} 周后（<2>{x1}</2>）达到 <1>{x}</1>。
+📅 <1>{x}</1> примерно <2>{x1}</2>, через {n} нед.
+
+{n} kg around {x}
+{n} kg rond {x}
+{x} civarı {n} kg
+{n} kg etwa {x}
+{n} kg hacia {x}
+{x} 左右 {n} 公斤
+{n} кг около {x}
+
+Healthy weight for your height: {n} kg–{n1} kg (BMI 18.5–25).
+Gezond gewicht voor je lengte: {n}–{n1} kg (BMI 18,5–25).
+Boyuna göre sağlıklı kilo: {n}–{n1} kg (BMI 18,5–25).
+Gesundes Gewicht für deine Größe: {n}–{n1} kg (BMI 18,5–25).
+Peso sano para tu altura: {n}–{n1} kg (IMC 18,5–25).
+你身高的健康体重：{n}–{n1} 公斤（BMI 18.5–25）。
+Здоровый вес для вашего роста: {n}–{n1} кг (ИМТ 18,5–25).
+
+⬜ Food logged on {n} of {n1} days
+⬜ Eten genoteerd op {n} van {n1} dagen
+⬜ {n1} günün {n}'inde yemek kaydı
+⬜ Essen an {n} von {n1} Tagen notiert
+⬜ Comida anotada {n} de {n1} días
+⬜ 饮食记录 {n}/{n1} 天
+⬜ Еда записана {n} из {n1} дней
+
+# TropGym: eating out and messages
+
+Estimates for one portion; real meals often differ by a few hundred kcal. Always tell the staff about allergies.
+Schatting per portie; echte maaltijden verschillen vaak honderden kcal. Meld allergieën altijd aan het personeel.
+Tek porsiyon tahmini; gerçek yemekler sık sık birkaç yüz kcal farklı olur. Alerjini mutlaka personele söyle.
+Schätzungen pro Portion; echte Gerichte weichen oft um ein paar hundert kcal ab. Allergien immer dem Personal sagen.
+Estimaciones por ración; las comidas reales suelen variar cientos de kcal. Avisa siempre al personal de tus alergias.
+按一份估算；实际常相差几百千卡。过敏请务必告知店员。
+Оценки на порцию; реальные блюда часто отличаются на сотни ккал. Всегда сообщайте персоналу об аллергии.
+
+Estimates for one portion; real meals often differ by a few hundred kcal. Always tell the staff about allergies. Check that meat is halal.
+Schatting per portie; echte maaltijden verschillen vaak honderden kcal. Meld allergieën altijd aan het personeel. Controleer of het vlees halal is.
+Tek porsiyon tahmini; gerçek yemekler sık sık birkaç yüz kcal farklı olur. Alerjini mutlaka personele söyle. Etin helal olduğunu kontrol et.
+Schätzungen pro Portion; echte Gerichte weichen oft um ein paar hundert kcal ab. Allergien immer dem Personal sagen. Prüfe, ob das Fleisch halal ist.
+Estimaciones por ración; las comidas reales suelen variar cientos de kcal. Avisa siempre al personal de tus alergias. Comprueba que la carne sea halal.
+按一份估算；实际常相差几百千卡。过敏请务必告知店员。请确认肉类是清真的。
+Оценки на порцию; реальные блюда часто отличаются на сотни ккал. Всегда сообщайте персоналу об аллергии. Проверяйте, халяльное ли мясо.
+
+Estimates for one portion; real meals often differ by a few hundred kcal. {n} dishes hidden because of your diet, allergies or foods you won't eat. Always tell the staff about allergies.
+Schatting per portie; echte maaltijden verschillen vaak honderden kcal. {n} gerechten verborgen door je dieet, allergieën of wat je niet eet. Meld allergieën altijd aan het personeel.
+Tek porsiyon tahmini; gerçek yemekler sık sık birkaç yüz kcal farklı olur. Diyetin, alerjin veya yemediklerin yüzünden {n} yemek gizlendi. Alerjini mutlaka personele söyle.
+Schätzungen pro Portion; echte Gerichte weichen oft um ein paar hundert kcal ab. {n} Gerichte ausgeblendet wegen Ernährung, Allergien oder Abneigungen. Allergien immer dem Personal sagen.
+Estimaciones por ración; las comidas reales suelen variar cientos de kcal. {n} platos ocultos por tu dieta, alergias o lo que no comes. Avisa siempre al personal de tus alergias.
+按一份估算；实际常相差几百千卡。因饮食、过敏或忌口隐藏了 {n} 道菜。过敏请务必告知店员。
+Оценки на порцию; реальные блюда часто отличаются на сотни ккал. Скрыто блюд: {n} — из-за диеты, аллергии или того, что вы не едите. Всегда сообщайте персоналу об аллергии.
+
+Estimates for one portion; real meals often differ by a few hundred kcal. {n} dishes hidden because of your diet, allergies or foods you won't eat. Always tell the staff about allergies. Check that meat is halal.
+Schatting per portie; echte maaltijden verschillen vaak honderden kcal. {n} gerechten verborgen door je dieet, allergieën of wat je niet eet. Meld allergieën altijd aan het personeel. Controleer of het vlees halal is.
+Tek porsiyon tahmini; gerçek yemekler sık sık birkaç yüz kcal farklı olur. Diyetin, alerjin veya yemediklerin yüzünden {n} yemek gizlendi. Alerjini mutlaka personele söyle. Etin helal olduğunu kontrol et.
+Schätzungen pro Portion; echte Gerichte weichen oft um ein paar hundert kcal ab. {n} Gerichte ausgeblendet wegen Ernährung, Allergien oder Abneigungen. Allergien immer dem Personal sagen. Prüfe, ob das Fleisch halal ist.
+Estimaciones por ración; las comidas reales suelen variar cientos de kcal. {n} platos ocultos por tu dieta, alergias o lo que no comes. Avisa siempre al personal de tus alergias. Comprueba que la carne sea halal.
+按一份估算；实际常相差几百千卡。因饮食、过敏或忌口隐藏了 {n} 道菜。过敏请务必告知店员。请确认肉类是清真的。
+Оценки на порцию; реальные блюда часто отличаются на сотни ккал. Скрыто блюд: {n} — из-за диеты, аллергии или того, что вы не едите. Всегда сообщайте персоналу об аллергии. Проверяйте, халяльное ли мясо.
+
+Add as
+Toevoegen als
+Şu öğüne ekle
+Hinzufügen als
+Añadir como
+添加为
+Добавить как
+
+pizza, sushi, Subway…
+pizza, sushi, Subway…
+pizza, suşi, Subway…
+Pizza, Sushi, Subway…
+pizza, sushi, Subway…
+披萨、寿司、Subway…
+пицца, суши, Subway…
+
+✓ Added
+✓ Toegevoegd
+✓ Eklendi
+✓ Hinzugefügt
+✓ Añadido
+✓ 已添加
+✓ Добавлено
+
+Nothing matches. Use Quick add for anything else.
+Niets gevonden. Gebruik Snel toevoegen.
+Eşleşme yok. Diğerleri için Hızlı ekle'yi kullan.
+Nichts gefunden. Nutze Schnell hinzufügen.
+Sin resultados. Usa Añadido rápido.
+没有匹配项。用“快速添加”。
+Ничего не найдено. Используйте быстрое добавление.
+
+~{n} kcal · P {n1} · C {n2} · F {n3}
+~{n} kcal · E {n1} · KH {n2} · V {n3}
+~{n} kcal · P {n1} · K {n2} · Y {n3}
+~{n} kcal · E {n1} · KH {n2} · F {n3}
+~{n} kcal · P {n1} · H {n2} · G {n3}
+~{n} 千卡 · 蛋白 {n1} · 碳水 {n2} · 脂肪 {n3}
+~{n} ккал · Б {n1} · У {n2} · Ж {n3}
+
+Burger chains
+Hamburgerketens
+Burger zincirleri
+Burgerketten
+Hamburgueserías
+汉堡连锁
+Бургерные
+
+Sandwiches
+Broodjes
+Sandviçler
+Sandwiches
+Bocadillos
+三明治
+Сэндвичи
+
+Chicken
+Kip
+Tavuk
+Hähnchen
+Pollo
+鸡肉
+Курица
+
+Kebab & Middle Eastern
+Kebab en Midden-Oosters
+Kebap ve Orta Doğu
+Kebab & Orientalisch
+Kebab y Oriente Medio
+烤肉与中东菜
+Кебаб и ближневосточное
+
+Asian
+Aziatisch
+Asya
+Asiatisch
+Asiático
+亚洲菜
+Азиатское
+
+Chinese takeaway
+Chinese afhaal
+Çin yemeği paket
+China-Imbiss
+Chino para llevar
+中餐外卖
+Китайская еда навынос
+
+Indian takeaway
+Indiase afhaal
+Hint yemeği paket
+Indischer Imbiss
+Indio para llevar
+印度外卖
+Индийская еда навынос
+
+Coffee shop
+Koffiebar
+Kafe
+Café
+Cafetería
+咖啡店
+Кофейня
+
+McDonald's medium fries
+McDonald's medium friet
+McDonald's orta patates
+McDonald's mittlere Pommes
+McDonald's patatas medianas
+麦当劳中薯
+McDonald's средний картофель фри
+
+Burger and chips (pub or restaurant)
+Burger met friet (café of restaurant)
+Burger ve patates (restoran)
+Burger mit Pommes (Lokal)
+Hamburguesa con patatas (bar)
+汉堡配薯条（餐厅）
+Бургер с картошкой (кафе)
+
+Subway 6-inch Chicken Breast
+Subway 15 cm kipfilet
+Subway 15 cm tavuk göğsü
+Subway 15 cm Hähnchenbrust
+Subway 15 cm pechuga de pollo
+赛百味 6 寸鸡胸
+Subway 15 см с куриной грудкой
+
+Subway 6-inch Turkey
+Subway 15 cm kalkoen
+Subway 15 cm hindi
+Subway 15 cm Truthahn
+Subway 15 cm pavo
+赛百味 6 寸火鸡
+Subway 15 см с индейкой
+
+Subway 6-inch Veggie Delite
+Subway 15 cm Veggie Delite
+Subway 15 cm Veggie Delite
+Subway 15 cm Veggie Delite
+Subway 15 cm Veggie Delite
+赛百味 6 寸蔬菜
+Subway 15 см овощной
+
+Subway 6-inch Tuna
+Subway 15 cm tonijn
+Subway 15 cm ton balığı
+Subway 15 cm Thunfisch
+Subway 15 cm atún
+赛百味 6 寸金枪鱼
+Subway 15 см с тунцом
+
+Subway 6-inch Italian B.M.T.
+Subway 15 cm Italian B.M.T.
+Subway 15 cm Italian B.M.T.
+Subway 15 cm Italian B.M.T.
+Subway 15 cm Italian B.M.T.
+赛百味 6 寸意式 B.M.T.
+Subway 15 см Italian B.M.T.
+
+Chicken salad sandwich (café)
+Broodje kipsalade
+Tavuk salatalı sandviç
+Sandwich mit Hähnchensalat
+Sándwich de ensalada de pollo
+鸡肉沙拉三明治
+Сэндвич с куриным салатом
+
+Egg mayo sandwich (café)
+Broodje eiersalade
+Yumurtalı mayonezli sandviç
+Eiersalat-Sandwich
+Sándwich de huevo y mayonesa
+蛋黄酱鸡蛋三明治
+Сэндвич с яйцом и майонезом
+
+Grilled quarter chicken (breast), no sides
+Kwart gegrilde kip (borst), zonder bijgerecht
+Izgara çeyrek tavuk (göğüs), garnitürsüz
+Gegrilltes Viertelhähnchen (Brust), ohne Beilage
+Cuarto de pollo a la brasa (pechuga), solo
+烤鸡四分之一（胸），无配菜
+Четверть курицы гриль (грудка), без гарнира
+
+Fried chicken, 2 pieces
+Gefrituurde kip, 2 stuks
+Kızarmış tavuk, 2 parça
+Frittiertes Hähnchen, 2 Stück
+Pollo frito, 2 piezas
+炸鸡 2 块
+Жареная курица, 2 куска
+
+Rotisserie chicken half, with skin
+Halve kip van het spit, met vel
+Yarım piliç çevirme, derili
+Halbes Grillhähnchen mit Haut
+Medio pollo asado con piel
+半只烤鸡（带皮）
+Половина курицы гриль с кожей
+
+Margherita, whole medium pizza
+Margherita, hele medium pizza
+Margherita, orta boy tam pizza
+Margherita, ganze mittlere Pizza
+Margarita, pizza mediana entera
+玛格丽塔，整张中号
+Маргарита, целая средняя
+
+Margherita, 2 slices
+Margherita, 2 punten
+Margherita, 2 dilim
+Margherita, 2 Stücke
+Margarita, 2 porciones
+玛格丽塔 2 块
+Маргарита, 2 куска
+
+Pepperoni, 2 slices
+Pepperoni, 2 punten
+Pepperoni, 2 dilim
+Pepperoni, 2 Stücke
+Pepperoni, 2 porciones
+辣香肠披萨 2 块
+Пепперони, 2 куска
+
+Chicken shish in pitta with salad
+Kipspies in pita met sla
+Pidede tavuk şiş ve salata
+Hähnchenspieß im Pita mit Salat
+Brocheta de pollo en pita con ensalada
+鸡肉串皮塔配沙拉
+Куриный шашлык в пите с салатом
+
+Doner kebab in pitta with salad and sauce
+Döner in pita met sla en saus
+Pidede döner, salata ve sos
+Döner im Pita mit Salat und Soße
+Döner en pita con ensalada y salsa
+旋转烤肉皮塔配沙拉酱汁
+Донер в пите с салатом и соусом
+
+Falafel wrap with hummus
+Falafelwrap met hummus
+Humuslu falafel dürüm
+Falafel-Wrap mit Hummus
+Wrap de falafel con hummus
+法拉费鹰嘴豆泥卷
+Ролл с фалафелем и хумусом
+
+Salmon and tuna sushi box (about 10 pieces)
+Sushibox zalm en tonijn (ca. 10 stuks)
+Somon ve ton balıklı suşi (~10 parça)
+Sushibox Lachs und Thunfisch (ca. 10 Stück)
+Sushi de salmón y atún (unas 10 piezas)
+三文鱼金枪鱼寿司盒（约 10 个）
+Суши с лососем и тунцом (около 10 шт.)
+
+Vegetable sushi box (about 10 pieces)
+Groentesushibox (ca. 10 stuks)
+Sebzeli suşi (~10 parça)
+Gemüse-Sushibox (ca. 10 Stück)
+Sushi vegetal (unas 10 piezas)
+蔬菜寿司盒（约 10 个）
+Овощные суши (около 10 шт.)
+
+Chicken teriyaki with rice
+Kip teriyaki met rijst
+Pirinçli teriyaki tavuk
+Teriyaki-Hähnchen mit Reis
+Pollo teriyaki con arroz
+照烧鸡饭
+Курица терияки с рисом
+
+Salmon poke bowl
+Pokébowl met zalm
+Somonlu poke kasesi
+Lachs-Poke-Bowl
+Poke de salmón
+三文鱼波奇饭
+Поке с лососем
+
+Chicken pad thai
+Pad thai met kip
+Tavuklu pad thai
+Pad Thai mit Hähnchen
+Pad thai de pollo
+鸡肉泰式炒河粉
+Пад тай с курицей
+
+Prawn pad thai
+Pad thai met garnalen
+Karidesli pad thai
+Pad Thai mit Garnelen
+Pad thai de gambas
+虾仁泰式炒河粉
+Пад тай с креветками
+
+Chicken noodle soup (pho)
+Kip-noedelsoep (pho)
+Tavuklu erişte çorbası (pho)
+Hühner-Nudelsuppe (Pho)
+Sopa de fideos con pollo (pho)
+鸡肉河粉汤
+Куриный суп с лапшой (фо)
+
+Chicken ramen
+Ramen met kip
+Tavuklu ramen
+Hähnchen-Ramen
+Ramen de pollo
+鸡肉拉面
+Рамен с курицей
+
+Tofu and vegetable stir-fry with rice
+Roerbak tofu en groente met rijst
+Pirinçli tofu-sebze sote
+Tofu-Gemüse-Pfanne mit Reis
+Salteado de tofu y verduras con arroz
+豆腐时蔬盖饭
+Тофу с овощами и рисом
+
+Sweet and sour chicken with egg fried rice
+Zoetzure kip met eiergebakken rijst
+Tatlı-ekşi tavuk ve yumurtalı pilav
+Hähnchen süßsauer mit Eierreis
+Pollo agridulce con arroz frito
+糖醋鸡配蛋炒饭
+Курица в кисло-сладком соусе с рисом
+
+Chicken chow mein
+Chow mein met kip
+Tavuklu chow mein
+Chow Mein mit Hähnchen
+Chow mein de pollo
+鸡肉炒面
+Чоу мейн с курицей
+
+Chicken tikka masala with pilau rice
+Kip tikka masala met pilavrijst
+Pilavlı tikka masala
+Chicken Tikka Masala mit Pilaureis
+Pollo tikka masala con arroz
+香料鸡块咖喱配抓饭
+Тикка масала с рисом
+
+Tandoori chicken with salad and raita
+Tandoorikip met sla en raita
+Tandoori tavuk, salata ve raita
+Tandoori-Hähnchen mit Salat und Raita
+Pollo tandoori con ensalada y raita
+坦都里烤鸡配沙拉酸奶酱
+Курица тандури с салатом и райтой
+
+Chana masala (chickpea curry) with rice
+Chana masala (kikkererwtencurry) met rijst
+Pirinçli nohut körisi
+Chana Masala (Kichererbsencurry) mit Reis
+Chana masala (curry de garbanzos) con arroz
+鹰嘴豆咖喱饭
+Чана масала с рисом
+
+Plain naan
+Naturel naan
+Sade naan
+Naan natur
+Naan natural
+原味馕
+Простой наан
+
+Chicken burrito bowl with rice and beans
+Burritobowl met kip, rijst en bonen
+Pirinçli fasulyeli tavuk burrito kasesi
+Burrito-Bowl mit Hähnchen, Reis, Bohnen
+Burrito bowl de pollo, arroz y alubias
+鸡肉米豆墨西哥碗
+Буррито-боул с курицей, рисом и фасолью
+
+Chicken burrito with cheese and sour cream
+Kipburrito met kaas en zure room
+Peynirli ekşi kremalı tavuk burrito
+Hähnchen-Burrito mit Käse und Sauerrahm
+Burrito de pollo con queso y nata agria
+芝士酸奶油鸡肉卷饼
+Буррито с курицей, сыром и сметаной
+
+Veggie burrito bowl with beans
+Vegaburritobowl met bonen
+Fasulyeli sebze burrito kasesi
+Veggie-Burrito-Bowl mit Bohnen
+Burrito bowl vegetal con alubias
+豆类素墨西哥碗
+Овощной буррито-боул с фасолью
+
+Spaghetti bolognese
+Spaghetti bolognese
+Bolonez spagetti
+Spaghetti Bolognese
+Espaguetis boloñesa
+肉酱意面
+Спагетти болоньезе
+
+Tomato pasta (arrabbiata)
+Pasta arrabbiata
+Domatesli makarna (arrabbiata)
+Tomatenpasta (Arrabbiata)
+Pasta arrabbiata
+番茄辣意面
+Паста арраббьята
+
+Chicken Caesar salad with dressing
+Caesarsalade met kip en dressing
+Soslu tavuklu Sezar salata
+Caesar Salad mit Hähnchen und Dressing
+Ensalada César de pollo con salsa
+凯撒鸡肉沙拉（含酱）
+Цезарь с курицей и соусом
+
+Fish and chips
+Fish-and-chips
+Balık ve patates
+Fish and Chips
+Pescado con patatas fritas
+炸鱼薯条
+Фиш-энд-чипс
+
+Steak with chips and salad
+Biefstuk met friet en sla
+Patates ve salatalı biftek
+Steak mit Pommes und Salat
+Filete con patatas y ensalada
+牛排配薯条沙拉
+Стейк с картошкой и салатом
+
+Grilled salmon with potatoes and vegetables
+Gegrilde zalm met aardappelen en groente
+Patates ve sebzeli ızgara somon
+Gegrillter Lachs mit Kartoffeln und Gemüse
+Salmón a la plancha con patatas y verduras
+烤三文鱼配土豆蔬菜
+Лосось гриль с картофелем и овощами
+
+Latte, medium, semi-skimmed milk
+Latte, medium, halfvolle melk
+Orta latte, yarım yağlı süt
+Latte, mittel, fettarme Milch
+Latte mediano con leche semi
+中杯拿铁（半脱脂）
+Латте средний, молоко 1,5%
+
+Porridge with milk
+Havermout met melk
+Sütlü yulaf lapası
+Porridge mit Milch
+Gachas con leche
+牛奶燕麦粥
+Овсянка на молоке
+
+Croissant
+Croissant
+Kruvasan
+Croissant
+Cruasán
+可颂
+Круассан
+
+eating out, estimate
+buiten gegeten, schatting
+dışarıda, tahmin
+auswärts, Schätzung
+fuera, estimado
+外食估算
+вне дома, оценка
+
+Copied {n} item
+{n} item gekopieerd
+{n} öğe kopyalandı
+{n} Eintrag kopiert
+{n} elemento copiado
+已复制 {n} 项
+Скопирована {n} запись
+
+Calories up {n} kcal a day
+Calorieën {n} kcal per dag omhoog
+Kalori günde {n} kcal arttı
+Kalorien +{n} kcal pro Tag
+Calorías +{n} kcal al día
+每天热量增加 {n} 千卡
+Калории +{n} ккал в день
+
+Calories down {n} kcal a day
+Calorieën {n} kcal per dag omlaag
+Kalori günde {n} kcal azaldı
+Kalorien −{n} kcal pro Tag
+Calorías −{n} kcal al día
+每天热量减少 {n} 千卡
+Калории −{n} ккал в день
+
+{x} added to today
+{x} aan vandaag toegevoegd
+{x} bugüne eklendi
+{x} zu heute hinzugefügt
+{x} añadido a hoy
+{x} 已加到今天
+{x} — добавлено на сегодня
+
+{x} added to this day
+{x} aan deze dag toegevoegd
+{x} bu güne eklendi
+{x} zu diesem Tag hinzugefügt
+{x} añadido a este día
+{x} 已加到这一天
+{x} — добавлено в этот день
+
+{x} added to today (lighter week: half the sets)
+{x} aan vandaag toegevoegd (lichte week: helft van de sets)
+{x} bugüne eklendi (hafif hafta: yarı set)
+{x} zu heute hinzugefügt (leichte Woche: halbe Sätze)
+{x} añadido a hoy (semana ligera: mitad de series)
+{x} 已加到今天（减量周：组数减半）
+{x} — на сегодня (лёгкая неделя: половина подходов)
+
+Saved: it won't come back next time. No other option for this slot right now.
+Opgeslagen: komt niet meer terug. Nu geen andere optie.
+Kaydedildi: bir daha gelmeyecek. Şu an başka seçenek yok.
+Gespeichert: kommt nicht wieder. Gerade keine Alternative.
+Guardado: no volverá. Ahora no hay otra opción.
+已记下：下次不再出现。暂无其他选项。
+Сохранено: больше не появится. Сейчас замены нет.
+
+No other exercise fits this slot with your equipment.
+Geen andere oefening past met jouw materiaal.
+Ekipmanınla bu yere uyan başka hareket yok.
+Keine andere Übung passt zu deiner Ausrüstung.
+No hay otro ejercicio con tu equipo.
+按你的器械没有别的动作。
+С вашим оборудованием замены нет.
+
+{x} → {x1}
+{x} → {x1}
+{x} → {x1}
+{x} → {x1}
+{x} → {x1}
+{x} → {x1}
+{x} → {x1}
+
+Tap the picture to pause or play. Works: {x}.
+Tik op de afbeelding voor pauze of start. Traint: {x}.
+Durdurmak/oynatmak için resme dokun. Çalışan: {x}.
+Bild antippen für Pause/Start. Trainiert: {x}.
+Toca la imagen para pausar. Trabaja: {x}.
+点图片暂停或播放。锻炼：{x}。
+Нажмите на картинку для паузы. Работают: {x}.
+
+Tap the picture to pause or play. Works: {x}; also {x1}.
+Tik op de afbeelding voor pauze of start. Traint: {x}; ook {x1}.
+Durdurmak/oynatmak için resme dokun. Çalışan: {x}; ayrıca {x1}.
+Bild antippen für Pause/Start. Trainiert: {x}; auch {x1}.
+Toca la imagen para pausar. Trabaja: {x}; también {x1}.
+点图片暂停或播放。锻炼：{x}；另有 {x1}。
+Нажмите на картинку для паузы. Работают: {x}; также {x1}.
+
+lower back
+onderrug
+bel
+unterer Rücken
+lumbares
+下背
+поясница
+
+# TropGym: home plans
+
+
+
