@@ -4024,3 +4024,1204 @@ Tatil fotoğraflarım tek başına bir arkadaşımı oyunu denemeye ikna eder mi
 ¿Bastarán mis fotos para convencer a alguien de probar el juego?
 光靠旅游照能说服朋友试玩吗？
 Убедят ли одни фото друга попробовать игру?
+
+# video ideas
+The Guidebook From 1998 Run
+De gids-uit-1998-run
+1998 Rehberiyle Oyun
+Der Lösungsbuch-von-1998-Run
+La partida con la guía de 1998
+照着 1998 年攻略通关
+Прохождение по гайду 1998 года
+
+I beat a game using only a printed strategy guide of its era.
+Ik speelde een spel uit met alleen een gedrukte strategiegids uit die tijd.
+Bir oyunu yalnızca döneminin basılı strateji rehberiyle bitirdim.
+Ich schaffte ein Spiel nur mit einem gedruckten Lösungsbuch seiner Zeit.
+Terminé un juego usando solo una guía impresa de su época.
+我只靠当年的纸质攻略书通关。
+Я прошёл игру с одним лишь печатным гайдом тех лет.
+
+What if the guide's most confident tip is simply wrong?
+Wat als de stelligste tip van de gids gewoon fout is?
+Ya rehberin en emin ipucu düpedüz yanlışsa?
+Was, wenn der selbstsicherste Tipp schlicht falsch ist?
+¿Y si el consejo más seguro de la guía está mal?
+要是攻略里最笃定的建议根本是错的呢？
+А вдруг самый уверенный совет гайда просто неверен?
+
+Blind Co-op Architect
+Blinde co-oparchitect
+Kör Ortak Mimar
+Blinder Koop-Architekt
+Arquitecto cooperativo a ciegas
+盲建搭档
+Слепой кооп-архитектор
+
+I describe a build over voice while my friend cannot see the reference.
+Ik beschrijf een bouwwerk via voice terwijl mijn vriend het voorbeeld niet ziet.
+Arkadaşım örneği görmezken yapıyı sesli olarak tarif ediyorum.
+Ich beschreibe per Sprachchat einen Bau, dessen Vorlage nur ich sehe.
+Describo por voz una construcción sin que mi amigo vea la referencia.
+我语音描述建筑，朋友看不到参考图。
+Я голосом описываю постройку, а друг не видит образца.
+
+If our build looks nothing like the reference, we have to open it to the public anyway.
+Lijkt ons bouwwerk in niets op het voorbeeld, dan moeten we het toch openstellen voor publiek.
+Yapımız örneğe hiç benzemese de onu herkese açmak zorundayız.
+Sieht unser Bau der Vorlage gar nicht ähnlich, müssen wir ihn trotzdem öffentlich machen.
+Si no se parece en nada, tendremos que abrirlo al público igualmente.
+就算建得跟参考图毫无关系，也得对外开放。
+Даже если выйдет совсем не похоже, придётся открыть это для всех.
+
+Lowest Score Possible
+Zo laag mogelijke score
+Mümkün Olan En Düşük Puan
+Der niedrigstmögliche Score
+La puntuación más baja posible
+最低分挑战
+Минимально возможный счёт
+
+I tried to finish a level while scoring as few points as the game allows.
+Ik probeerde een level te halen met zo weinig punten als het spel toelaat.
+Bir bölümü oyunun izin verdiği en az puanla bitirmeyi denedim.
+Ich versuchte, ein Level mit so wenig Punkten wie möglich zu beenden.
+Intenté acabar un nivel sumando los menos puntos que permite el juego.
+我试着用游戏允许的最低分过关。
+Я пытался пройти уровень, набрав минимум очков.
+
+How do you dodge coins in a game designed to make you collect them?
+Hoe ontwijk je munten in een spel dat je ze wil laten verzamelen?
+Seni para toplamaya iten bir oyunda paralardan nasıl kaçarsın?
+Wie weicht man Münzen aus in einem Spiel, das zum Sammeln gebaut ist?
+¿Cómo esquivas monedas en un juego hecho para que las cojas?
+在逼你吃金币的游戏里怎么躲开金币？
+Как уклоняться от монет в игре, созданной, чтобы их собирать?
+
+The Soundtrack-Only Challenge
+De soundtrack-uitdaging
+Sadece Müzikle Meydan Okuma
+Die Nur-Soundtrack-Challenge
+El reto de la banda sonora
+听音乐猜游戏
+Угадай по саундтреку
+
+Viewers and I guess games from two seconds of music.
+Kijkers en ik raden games aan de hand van twee seconden muziek.
+İzleyiciler ve ben iki saniyelik müzikten oyun tahmin ediyoruz.
+Publikum und ich raten Spiele nach zwei Sekunden Musik.
+El público y yo adivinamos juegos con dos segundos de música.
+观众和我听两秒音乐猜游戏。
+Мы со зрителями угадываем игры по двум секундам музыки.
+
+The final round is me humming: will anyone get a single one?
+In de laatste ronde neurie ik zelf: raadt iemand er ook maar een?
+Son turda ben mırıldanıyorum: biri tek bir tanesini bilecek mi?
+In der letzten Runde summe ich: Errät jemand auch nur eines?
+En la ronda final tarareo yo: ¿acertará alguien una sola?
+决胜轮我亲自哼：有人能猜中一个吗？
+В финале напеваю я сам: угадают ли хоть одну?
+
+My First Game vs Me Now
+Mijn eerste game vs ik nu
+İlk Oyunum, Şimdiki Bana Karşı
+Mein erstes Spiel gegen mich heute
+Mi primer juego contra mi yo actual
+初代游戏对决现在的我
+Моя первая игра против меня нынешнего
+
+I replayed the first game I ever finished with a timer running.
+Ik speelde de eerste game die ik ooit uitspeelde opnieuw, met een timer.
+Bitirdiğim ilk oyunu süre tutarak yeniden oynadım.
+Ich spielte mein erstes durchgespieltes Spiel noch einmal mit Timer.
+Rejugué con cronómetro el primer juego que terminé.
+我开着计时器重玩人生第一款通关游戏。
+Я переиграл первую пройденную игру на время.
+
+Can I beat the save file I made as a child, or was I simply better then?
+Versla ik het savebestand van toen ik kind was, of was ik toen gewoon beter?
+Çocukken yaptığım kaydı geçebilir miyim, yoksa o zaman daha mı iyiydim?
+Schlage ich den Spielstand aus der Kindheit, oder war ich damals einfach besser?
+¿Superaré la partida que hice de niño, o entonces era sencillamente mejor?
+能超过小时候的存档吗，还是当年就是更强？
+Побью ли детское сохранение, или тогда я просто играл лучше?
+
+The Cosy Game Stress Test
+Stresstest voor cosy games
+Huzurlu Oyun Stres Testi
+Der Cosy-Game-Stresstest
+Prueba de estrés al juego relajante
+治愈游戏压力测试
+Стресс-тест уютной игры
+
+I turned a relaxing farming game into a ruthless corporate empire.
+Ik veranderde een ontspannen boerderijgame in een meedogenloos bedrijfsimperium.
+Sakin bir çiftlik oyununu acımasız bir şirket imparatorluğuna çevirdim.
+Ich machte aus einem gemütlichen Farmspiel ein skrupelloses Konzernimperium.
+Convertí un juego de granja relajante en un imperio empresarial despiadado.
+我把悠闲农场游戏玩成了无情商业帝国。
+Я превратил мирную ферму в безжалостную корпорацию.
+
+Will the turnips make me rich before the villagers turn the game joyless?
+Maken de knollen me rijk voor de dorpelingen het spel vreugdeloos maken?
+Köylüler oyunun tadını kaçırmadan şalgamlar beni zengin eder mi?
+Machen die Rüben mich reich, bevor die Dorfleute das Spiel freudlos machen?
+¿Me harán rico los nabos antes de que los aldeanos amarguen la partida?
+在村民让游戏变无聊前，萝卜能让我发财吗？
+Разбогатею ли на репе раньше, чем жители отравят всю радость?
+
+Chess With Invisible Pieces
+Schaken met onzichtbare stukken
+Görünmez Taşlarla Satranç
+Schach mit unsichtbaren Figuren
+Ajedrez con piezas invisibles
+隐形棋子国际象棋
+Шахматы с невидимыми фигурами
+
+Two friends play a board where some pieces exist only in memory.
+Twee vrienden spelen op een bord waar sommige stukken alleen in het geheugen bestaan.
+İki arkadaş, bazı taşların yalnızca hafızada olduğu bir tahtada oynuyor.
+Zwei spielen an einem Brett, auf dem manche Figuren nur im Gedächtnis existieren.
+Dos amigos juegan en un tablero donde algunas piezas solo existen en la memoria.
+两个朋友下棋，有些棋子只存在于记忆里。
+Двое играют на доске, где часть фигур есть только в памяти.
+
+What happens when both players swear the same square is theirs?
+Wat gebeurt er als beide spelers zweren dat hetzelfde veld van hen is?
+İki oyuncu da aynı karenin kendisinde olduğuna yemin ederse ne olur?
+Was, wenn beide schwören, dasselbe Feld gehöre ihnen?
+¿Qué pasa cuando ambos juran que la misma casilla es suya?
+双方都发誓同一格是自己的，怎么办？
+Что, если оба клянутся, что клетка их?
+
+The Cardboard Console
+De kartonnen console
+Karton Konsol
+Die Pappkonsole
+La consola de cartón
+纸板游戏机
+Картонная приставка
+
+I rebuilt a favourite level as a physical board game.
+Ik bouwde een lievelingslevel na als fysiek bordspel.
+Sevdiğim bir bölümü gerçek bir masa oyunu olarak yeniden kurdum.
+Ich baute ein Lieblingslevel als echtes Brettspiel nach.
+Reconstruí un nivel favorito como juego de mesa.
+我把最爱的一关做成实体桌游。
+Я воссоздал любимый уровень в виде настольной игры.
+
+Will someone who never played the original understand my rules at all?
+Snapt iemand die het origineel nooit speelde mijn regels überhaupt?
+Orijinali hiç oynamamış biri kurallarımı anlayacak mı?
+Versteht jemand, der das Original nie spielte, meine Regeln überhaupt?
+¿Entenderá mis reglas alguien que nunca jugó al original?
+没玩过原作的人能看懂我的规则吗？
+Поймёт ли мои правила тот, кто не играл в оригинал?
+
+Narrator Lets Play
+Verteller-let's-play
+Anlatıcılı Oynanış
+Let's Play mit Erzähler
+Partida con narrador
+解说支配实况
+Летсплей с рассказчиком
+
+A friend narrates my gameplay like a nature documentary and I must obey.
+Een vriend vertelt mijn gameplay als natuurdocumentaire en ik moet gehoorzamen.
+Arkadaşım oynanışımı belgesel gibi anlatıyor, ben de uymak zorundayım.
+Jemand kommentiert mein Spiel wie eine Naturdoku, und ich muss gehorchen.
+Un amigo narra mi partida como un documental de naturaleza y debo obedecer.
+朋友像解说自然纪录片一样讲我的操作，我必须照做。
+Друг озвучивает мою игру как фильм о природе, а я подчиняюсь.
+
+I must obey every line, even if the narrator leaves me foraging while the villain waits.
+Ik moet elke regel gehoorzamen, ook als de verteller me laat bessen zoeken terwijl de schurk wacht.
+Kötü adam beklerken anlatıcı beni ot toplatsa da her cümleye uymalıyım.
+Ich folge jeder Zeile, auch wenn ich Beeren sammle, während der Schurke wartet.
+Debo obedecer cada frase, aunque me deje recogiendo bayas mientras el villano espera.
+每句都得照办，哪怕反派在等、解说却让我采野果。
+Слушаюсь каждой фразы, даже если злодей ждёт, а я по воле рассказчика собираю ягоды.
+
+The Side Quest Loyalist
+De zijmissie-loyalist
+Yan Görev Sadığı
+Der Nebenquest-Treue
+El leal a las secundarias
+支线忠实派
+Верный побочным квестам
+
+I refused to start the main story until every villager was happy.
+Ik weigerde aan het hoofdverhaal te beginnen tot elke dorpeling tevreden was.
+Her köylü mutlu olana dek ana hikâyeye başlamayı reddettim.
+Ich begann die Hauptstory erst, als alle im Dorf glücklich waren.
+Me negué a empezar la historia hasta que todos los aldeanos estuvieran felices.
+村民没全部满意之前，我拒绝推主线。
+Я не начинал основной сюжет, пока не осчастливил всех жителей.
+
+Will the final villain still be a challenge after all that helping?
+Is de eindschurk na al dat helpen nog een uitdaging?
+Bunca yardımdan sonra son kötü hâlâ zorlayacak mı?
+Ist der Endgegner nach all dem Helfen noch eine Herausforderung?
+¿Seguirá siendo un reto el villano tras tanta ayuda?
+帮了这么多忙后，最终反派还有难度吗？
+Останется ли финальный злодей вызовом после такой помощи?
+
+Keyboard of Doom Racing
+Toetsenbordracen des doods
+Kıyamet Klavyesi Yarışı
+Tastatur-Chaos-Rennen
+Carreras con teclado infernal
+分键赛车
+Гонки на клавиатуре судьбы
+
+Each passenger controls one key of the same racing car.
+Elke passagier bedient één toets van dezelfde raceauto.
+Her yolcu aynı yarış arabasının bir tuşunu kontrol ediyor.
+Alle steuern je eine Taste desselben Rennwagens.
+Cada pasajero controla una tecla del mismo coche.
+每个人只控制同一辆赛车的一个键。
+Каждый управляет одной клавишей общей машины.
+
+Can four people finish one lap before the friendship ends?
+Halen vier mensen één ronde voor de vriendschap voorbij is?
+Dört kişi dostluk bitmeden bir tur atabilir mi?
+Schaffen vier eine Runde, bevor die Freundschaft endet?
+¿Completarán cuatro una vuelta antes de que acabe la amistad?
+四个人能在友谊破裂前跑完一圈吗？
+Проедут ли четверо круг до конца дружбы?
+
+Speedrunning the Tutorial
+De tutorial speedrunnen
+Eğitim Bölümünde Speedrun
+Tutorial-Speedrun
+Speedrun del tutorial
+速通新手教程
+Спидран обучения
+
+Everyone skips tutorials, so I raced them competitively.
+Iedereen slaat tutorials over, dus racete ik ze als wedstrijd.
+Herkes eğitimi atlar; ben de onu yarışa çevirdim.
+Alle überspringen Tutorials, also fuhr ich sie als Wettkampf.
+Todo el mundo salta los tutoriales, así que competí en ellos.
+大家都跳过教程，我偏要拿它竞速。
+Все пропускают обучение, а я устроил на нём гонку.
+
+Can I resist reading the signs long enough to set a time?
+Kan ik de bordjes lang genoeg negeren om een tijd neer te zetten?
+Tabelaları okumadan derece yapacak kadar dayanabilir miyim?
+Kann ich den Schildern lange genug widerstehen, um eine Zeit zu setzen?
+¿Resistiré sin leer los carteles lo bastante para marcar un tiempo?
+能忍住不看提示牌、跑出成绩吗？
+Удержусь ли от чтения табличек, чтобы показать время?
+
+The Forgotten Demo Disc
+De vergeten demoschijf
+Unutulan Demo Diski
+Die vergessene Demo-CD
+El disco de demos olvidado
+被遗忘的试玩光盘
+Забытый диск с демками
+
+I played every demo on an old magazine disc from start to finish.
+Ik speelde elke demo op een oude tijdschriftschijf van begin tot eind.
+Eski bir dergi diskindeki her demoyu baştan sona oynadım.
+Ich spielte jede Demo einer alten Heft-CD komplett durch.
+Jugué todas las demos de un viejo disco de revista de principio a fin.
+我把一张旧杂志光盘里的试玩全打完。
+Я прошёл все демки со старого журнального диска.
+
+What if the best demo on it was never finished?
+Wat als de beste demo nooit is afgemaakt?
+Ya en iyi demo hiç tamamlanmadıysa?
+Was, wenn die beste Demo nie fertiggestellt wurde?
+¿Y si la mejor demo nunca llegó a terminarse?
+要是最好的那个试玩最终没做完呢？
+А вдруг лучшую демку так и не доделали?
+
+Draw the Monster First
+Teken eerst het monster
+Önce Canavarı Çiz
+Erst das Monster zeichnen
+Primero dibuja el monstruo
+先画怪物
+Сначала нарисуй монстра
+
+My friend drew enemies from my descriptions before I showed them.
+Mijn vriend tekende vijanden op basis van mijn beschrijvingen voor ik ze liet zien.
+Arkadaşım düşmanları göstermeden önce tariflerimden çizdi.
+Jemand zeichnete Gegner nach meiner Beschreibung, bevor ich sie zeigte.
+Mi amiga dibujó enemigos según mis descripciones antes de verlos.
+在看到真身前，朋友按我的描述画敌人。
+Друг рисовал врагов по моим описаниям до того, как увидел их.
+
+Whose version will be scarier: my friend's drawing or the real boss?
+Wiens versie is enger: de tekening of de echte eindbaas?
+Hangisi daha korkunç: arkadaşımın çizimi mi, gerçek boss mu?
+Was ist gruseliger: die Zeichnung oder der echte Boss?
+¿Qué dará más miedo: el dibujo o el jefe real?
+哪个更吓人：朋友的画还是真正的 Boss？
+Что страшнее: рисунок друга или настоящий босс?
+
+Real-Life Inventory
+Inventaris in het echt
+Gerçek Hayatta Envanter
+Inventar im echten Leben
+Inventario en la vida real
+现实版背包格子
+Инвентарь в реальной жизни
+
+I could only carry as many real items as my game character has slots.
+Ik mocht net zoveel echte spullen dragen als mijn personage vakjes heeft.
+Oyun karakterimin yuva sayısı kadar gerçek eşya taşıyabildim.
+Ich durfte nur so viele echte Dinge tragen, wie meine Figur Slots hat.
+Solo podía llevar tantos objetos reales como huecos tiene mi personaje.
+现实中只能带和游戏角色格子一样多的东西。
+Я мог нести столько вещей, сколько слотов у персонажа.
+
+What do I leave behind when the errands need one more slot?
+Wat laat ik achter als de boodschappen nog een vakje vragen?
+İşler bir yuva daha gerektirince neyi geride bırakacağım?
+Was lasse ich zurück, wenn die Erledigungen noch einen Slot brauchen?
+¿Qué dejo cuando los recados piden un hueco más?
+办事多需要一格时，我该丢下什么？
+Что оставить, когда делам нужен ещё один слот?
+
+The Same Level, Ten Difficulties
+Eén level, tien moeilijkheden
+Aynı Bölüm, On Zorluk
+Dasselbe Level, zehn Schwierigkeiten
+El mismo nivel, diez dificultades
+同一关，十种难度
+Один уровень, десять сложностей
+
+I made custom versions of one level from trivial to unfair.
+Ik maakte versies van één level, van triviaal tot oneerlijk.
+Tek bir bölümün çocuk oyuncağından haksıza uzanan sürümlerini yaptım.
+Ich baute Varianten eines Levels von trivial bis unfair.
+Creé versiones de un nivel desde trivial hasta injusta.
+我把同一关做成从送分到离谱的多个版本。
+Я сделал версии одного уровня от пустяковой до нечестной.
+
+I must finish the hardest one myself before the video can end.
+Ik moet de moeilijkste zelf halen voor de video mag eindigen.
+Video bitmeden en zorunu kendim geçmem gerek.
+Die schwerste muss ich selbst schaffen, bevor das Video enden darf.
+Tengo que superar la más difícil antes de acabar el vídeo.
+视频结束前，我必须亲自打通最难版。
+Пока не пройду самую сложную сам, ролик не закончится.
+
+Permadeath Bake-Off
+Permadeath-bakwedstrijd
+Kalıcı Ölümlü Pasta
+Permadeath-Backen
+Repostería con muerte permanente
+永久死亡烘焙赛
+Выпечка с вечной смертью
+
+Every death in game means removing one ingredient from the cake I am baking.
+Elke dood in het spel betekent één ingrediënt minder in mijn taart.
+Oyundaki her ölüm, pişirdiğim pastadan bir malzeme eksiltiyor.
+Jeder Tod im Spiel streicht eine Zutat aus meinem Kuchen.
+Cada muerte en el juego quita un ingrediente de mi tarta.
+游戏里每死一次，蛋糕就少一种配料。
+Каждая смерть в игре убирает ингредиент из моего торта.
+
+If I die too often, I serve guests a cake with nothing but flour and hope.
+Ga ik te vaak dood, dan serveer ik een taart van alleen bloem en hoop.
+Çok ölürsem misafirlere yalnızca un ve umuttan pasta sunacağım.
+Sterbe ich zu oft, serviere ich Kuchen aus Mehl und Hoffnung.
+Si muero demasiado, serviré una tarta de harina y esperanza.
+要是死太多次，客人只能吃“面粉加希望”蛋糕。
+Если умирать слишком часто, гостям достанется торт из муки и надежды.
+
+The Speaking-Only-In-Game-Lines Stream
+De alleen-gamecitaten-stream
+Yalnızca Oyun Replikli Yayın
+Der Stream nur mit Spielzitaten
+El directo solo con frases del juego
+只说游戏台词的直播
+Стрим только репликами из игр
+
+I played with friends using only quotes from characters.
+Ik speelde met vrienden en we mochten alleen personages citeren.
+Arkadaşlarımla yalnızca karakter replikleriyle konuşarak oynadık.
+Ich spielte mit Freunden, und wir sprachen nur in Figurenzitaten.
+Jugué con amigos hablando solo con citas de personajes.
+我和朋友打游戏只准用角色台词交流。
+Мы с друзьями играли, говоря только цитатами персонажей.
+
+Can we plan an ambush when nobody can say "left"?
+Kunnen we een hinderlaag plannen als niemand "links" kan zeggen?
+Kimse "sol" diyemezken pusu planlayabilir miyiz?
+Kann man einen Hinterhalt planen, wenn niemand „links“ sagen kann?
+¿Se puede planear una emboscada si nadie puede decir «izquierda»?
+没人能说“左边”时还能策划伏击吗？
+Спланируем ли засаду, если никто не может сказать «слева»?
+
+The Dusty Board Game Revival
+Het stoffige bordspel herleeft
+Tozlu Masa Oyununu Canlandırma
+Das staubige Brettspiel lebt wieder
+La resurrección del juego de mesa
+落灰桌游复活
+Воскрешение пыльной настолки
+
+I found a board game with missing rules at a charity shop.
+Ik vond in de kringloop een bordspel zonder spelregels.
+Bir hayır dükkânında kuralları eksik bir masa oyunu buldum.
+Ich fand im Secondhandladen ein Brettspiel ohne Anleitung.
+Encontré en una tienda solidaria un juego de mesa sin reglas.
+我在慈善商店找到一盒缺规则的桌游。
+В благотворительной лавке я нашёл настолку без правил.
+
+If we find the real rules later, will they beat the ones we invented?
+Vinden we later de echte regels, zijn die dan beter dan de onze?
+Gerçek kuralları sonradan bulursak bizim uydurduklarımızdan iyi mi olacak?
+Falls wir die echten Regeln finden: Schlagen sie unsere?
+Si luego hallamos las reglas reales, ¿superarán a las nuestras?
+以后找到原版规则，会比我们编的好吗？
+Если найдём настоящие правила, превзойдут ли они наши?
+
+Retro High Score Hunt
+Jacht op de retro-highscore
+Retro Rekor Avı
+Retro-Highscore-Jagd
+A la caza del récord retro
+复古高分争夺战
+Охота за ретро-рекордом
+
+I challenged the reigning champion of a local arcade machine.
+Ik daagde de heersende kampioen van een plaatselijke arcadekast uit.
+Yerel bir oyun makinesinin şampiyonuna meydan okudum.
+Ich forderte den Champion eines Automaten in der Nähe heraus.
+Reté al campeón de una máquina recreativa local.
+我向本地一台街机的擂主发起挑战。
+Я бросил вызов чемпиону местного автомата.
+
+If the champion will not teach me, can I find the trick before my coins run out?
+Als de kampioen niets wil leren, vind ik de truc dan voor mijn munten op zijn?
+Şampiyon öğretmezse, jetonlarım bitmeden numarayı bulabilir miyim?
+Wenn der Champion nichts verrät – finde ich den Trick, bevor die Münzen alle sind?
+Si no quiere enseñarme, ¿daré con el truco antes de quedarme sin monedas?
+擂主不肯教的话，币花光前能摸出窍门吗？
+Если чемпион не научит, найду ли приём, пока есть монеты?
+
+The Accessibility Run
+De toegankelijkheidsrun
+Erişilebilirlik Turu
+Der Barrierefrei-Run
+La partida accesible
+无障碍挑战
+Забег с настройками доступности
+
+I replayed a favourite game using only one hand and its accessibility settings.
+Ik speelde een lievelingsgame met één hand en de toegankelijkheidsopties.
+Sevdiğim bir oyunu tek elle ve erişilebilirlik ayarlarıyla yeniden oynadım.
+Ich spielte ein Lieblingsspiel einhändig mit Bedienungshilfen.
+Rejugué un favorito con una sola mano y sus opciones de accesibilidad.
+我单手加无障碍设置重玩最爱的游戏。
+Я переиграл любимую игру одной рукой с настройками доступности.
+
+Which part becomes almost impossible with one hand, and which setting saves it?
+Welk deel wordt bijna onmogelijk met één hand, en welke instelling redt het?
+Tek elle hangi kısım neredeyse imkânsızlaşır ve hangi ayar kurtarır?
+Was wird einhändig fast unmöglich, und welche Einstellung rettet es?
+¿Qué parte se vuelve casi imposible con una mano y qué ajuste la salva?
+哪一段单手几乎过不去，哪个设置救场？
+Что почти невозможно одной рукой и какая настройка спасает?
+
+My Friend Is the Physics Engine
+Mijn vriend is de physics-engine
+Arkadaşım Fizik Motoru
+Mein Freund ist die Physik-Engine
+Mi amigo es el motor de físicas
+朋友就是物理引擎
+Мой друг — физический движок
+
+We act out game glitches in real life with cushions and editing.
+We spelen gameglitches in het echt na met kussens en montage.
+Oyun hatalarını yastıklar ve kurguyla gerçekte canlandırıyoruz.
+Wir spielen Game-Glitches mit Kissen und Schnitt in echt nach.
+Representamos fallos de videojuego con cojines y montaje.
+我们用靠垫和剪辑在现实中复刻游戏 Bug。
+Разыгрываем игровые баги вживую с подушками и монтажом.
+
+Can cushions and editing make a glitch look real?
+Kunnen kussens en montage een glitch echt laten lijken?
+Yastıklar ve kurgu bir hatayı gerçek gösterebilir mi?
+Lassen Kissen und Schnitt einen Glitch echt aussehen?
+¿Lograrán cojines y montaje que un fallo parezca real?
+靠垫加剪辑能让 Bug 看起来像真的吗？
+Смогут ли подушки и монтаж сделать баг правдоподобным?
+
+The Last Stop Lottery
+De eindhalteloterij
+Son Durak Piyangosu
+Die Endstationen-Lotterie
+La lotería de la última parada
+终点站抽签
+Лотерея конечной остановки
+
+I rolled a die to pick a bus line and rode it to the very end.
+Ik gooide een dobbelsteen voor een buslijn en reed tot het allerlaatste punt.
+Bir otobüs hattı için zar atıp en son durağa kadar gittim.
+Ich würfelte eine Buslinie aus und fuhr bis ganz zum Ende.
+Tiré un dado para elegir línea de autobús y fui hasta el final.
+我掷骰子选公交线，一直坐到终点。
+Я выбрал автобус кубиком и доехал до самого конца.
+
+What if there is nothing at the end of the line but a turning circle?
+Wat als er aan het eind niets is behalve een keerlus?
+Ya hattın sonunda bir dönüş alanından başka bir şey yoksa?
+Was, wenn am Ende nur eine Wendeschleife ist?
+¿Y si al final de la línea solo hay una rotonda para dar la vuelta?
+要是终点只有个掉头的空地呢？
+А вдруг в конце лишь разворотный круг?
+
+One Postcode, One Holiday
+Eén postcode, één vakantie
+Tek Posta Kodu, Tek Tatil
+Eine Postleitzahl, ein Urlaub
+Un código postal, unas vacaciones
+一个邮编度完一个假期
+Один индекс — целый отпуск
+
+I spent a full holiday within ten minutes of home.
+Ik bracht een hele vakantie door binnen tien minuten van huis.
+Koca bir tatili evden on dakikalık mesafede geçirdim.
+Ich verbrachte einen ganzen Urlaub im Umkreis von zehn Minuten.
+Pasé unas vacaciones enteras a diez minutos de casa.
+我整个假期都没离家超过十分钟路程。
+Весь отпуск я провёл в десяти минутах от дома.
+
+Can a hotel night round the corner feel like being away at all?
+Voelt een hotelnacht om de hoek ook maar een beetje als weg zijn?
+Köşedeki bir otelde bir gece uzakta olma hissi verir mi?
+Fühlt sich eine Hotelnacht um die Ecke überhaupt nach Weg-Sein an?
+¿Puede una noche de hotel a la vuelta de la esquina saber a viaje?
+在街角酒店住一晚能有出门的感觉吗？
+Почувствуется ли поездкой ночь в отеле за углом?
+
+The Alphabet Walk
+De alfabetwandeling
+Alfabe Yürüyüşü
+Der Alphabet-Spaziergang
+El paseo alfabético
+字母表漫步
+Прогулка по алфавиту
+
+I walked through town finding places in alphabetical order.
+Ik liep door de stad en zocht plekken in alfabetische volgorde.
+Kasabada alfabe sırasıyla yerler bularak yürüdüm.
+Ich lief durch die Stadt und fand Orte in alphabetischer Reihenfolge.
+Recorrí el pueblo buscando sitios en orden alfabético.
+我按字母顺序在镇上找地点。
+Я шёл по городу, находя места по алфавиту.
+
+What do I do when I reach X and the town has nothing?
+Wat doe ik als ik bij de X ben en de stad niets heeft?
+X'e gelince kasabada hiçbir şey yoksa ne yaparım?
+Was tue ich beim X, wenn die Stadt nichts hat?
+¿Qué hago al llegar a la X si el pueblo no tiene nada?
+走到 X 时镇上什么都没有怎么办？
+Что делать на букве X, если в городе ничего?
+
+Airport-Free World Tour
+Wereldreis zonder vliegveld
+Havaalanısız Dünya Turu
+Weltreise ohne Flughafen
+Vuelta al mundo sin aeropuertos
+不坐飞机环游世界
+Кругосветка без аэропортов
+
+I ate, listened and shopped my way through ten countries in one city.
+Ik at, luisterde en winkelde me door tien landen in één stad.
+Tek şehirde yiyerek, dinleyerek ve alışveriş yaparak on ülke gezdim.
+Ich aß, hörte und kaufte mich in einer Stadt durch zehn Länder.
+Comí, escuché y compré diez países sin salir de una ciudad.
+我在一座城里靠吃、听、逛走遍十个国家。
+Я ел, слушал и покупал по десяти странам в одном городе.
+
+What if someone from one of those countries tells me I did it all wrong?
+Wat als iemand uit een van die landen zegt dat ik alles fout deed?
+Ya o ülkelerden biri her şeyi yanlış yaptığımı söylerse?
+Was, wenn jemand aus einem dieser Länder sagt, ich hätte alles falsch gemacht?
+¿Y si alguien de uno de esos países me dice que lo hice todo mal?
+要是其中某国人说我全搞错了呢？
+А вдруг кто-то из этих стран скажет, что всё не так?
+
+The Sunrise Meridian
+De meridiaan van de zonsopgang
+Gün Doğumu Meridyeni
+Der Sonnenaufgangs-Meridian
+El meridiano del amanecer
+追日出的最东点
+Меридиан рассвета
+
+I chose the easternmost point I can reach and watched the sun there first.
+Ik koos het oostelijkste punt dat ik kan bereiken en zag daar de zon als eerste.
+Ulaşabildiğim en doğudaki noktayı seçip güneşi ilk orada izledim.
+Ich wählte den östlichsten erreichbaren Punkt und sah dort zuerst die Sonne.
+Elegí el punto más oriental a mi alcance y vi allí salir el sol el primero.
+我选能到达的最东端，在那儿最先看日出。
+Я выбрал самую восточную доступную точку и встретил там солнце первым.
+
+One cloud bank and the whole early start is wasted.
+Eén wolkenbank en al dat vroege opstaan is voor niets.
+Tek bir bulut kümesi ve bütün erken kalkış boşa gider.
+Eine Wolkenbank, und das frühe Aufstehen war umsonst.
+Un banco de nubes y todo el madrugón se pierde.
+来一片云，早起就全白费。
+Одна гряда облаков — и ранний подъём насмарку.
+
+Navigating With a Hand-Drawn Map
+Navigeren met een handgetekende kaart
+El Çizimi Haritayla Yol Bulma
+Navigieren mit handgezeichneter Karte
+Orientarse con un mapa a mano
+靠手绘地图认路
+Навигация по карте от руки
+
+A stranger who agrees draws me a map and I may use nothing else.
+Een bereidwillige vreemde tekent een kaart en ik mag niets anders gebruiken.
+Kabul eden bir yabancı bana harita çiziyor; başka hiçbir şey kullanamıyorum.
+Eine hilfsbereite Person zeichnet mir eine Karte, sonst darf ich nichts nutzen.
+Un desconocido dispuesto me dibuja un mapa y no puedo usar nada más.
+请愿意帮忙的陌生人画地图，别的一律不准用。
+Незнакомец по согласию рисует мне карту, и больше ничего нельзя.
+
+Can I find a landmark called "the sad horse" before it gets dark?
+Vind ik voor het donker een herkenningspunt genaamd "het droevige paard"?
+Hava kararmadan "üzgün at" adlı işareti bulabilir miyim?
+Finde ich vor Dunkelheit die Landmarke „das traurige Pferd“?
+¿Encontraré antes de anochecer un punto llamado «el caballo triste»?
+天黑前能找到叫“伤心马”的地标吗？
+Найду ли до темноты ориентир «грустная лошадь»?
+
+The Cheapest Ticket Story
+Het verhaal van het goedkoopste kaartje
+En Ucuz Biletin Hikâyesi
+Die Geschichte vom billigsten Ticket
+La historia del billete más barato
+最便宜车票的故事
+История самого дешёвого билета
+
+I bought the cheapest rail ticket to somewhere I had never heard of.
+Ik kocht het goedkoopste treinkaartje naar een plek waar ik nooit van had gehoord.
+Adını hiç duymadığım bir yere en ucuz tren biletini aldım.
+Ich kaufte das billigste Zugticket an einen nie gehörten Ort.
+Compré el billete de tren más barato a un sitio que no conocía.
+我买了最便宜的火车票，去一个没听过的地方。
+Я купил самый дешёвый билет в место, о котором не слышал.
+
+Does this place have a single claim to fame, and can I find it before the last train?
+Heeft deze plek één claim to fame, en vind ik die voor de laatste trein?
+Bu yerin ünlü olduğu bir şey var mı ve son trenden önce bulabilir miyim?
+Hat der Ort eine Berühmtheit, und finde ich sie vor dem letzten Zug?
+¿Tendrá algo por lo que sea famoso y lo hallaré antes del último tren?
+这地方有一样出名的东西吗，末班车前找得到吗？
+Есть ли у места хоть чем-то слава и найду ли я это до последнего поезда?
+
+Recreating a Vintage Travel Poster
+Een vintage reisposter nabootsen
+Eski Bir Turizm Afişini Canlandırmak
+Ein Vintage-Reiseplakat nachstellen
+Recreando un cartel turístico antiguo
+复刻复古旅游海报
+Воссоздаём старинный туристический плакат
+
+I travelled to the exact view on an old tourism poster.
+Ik reisde naar precies het uitzicht op een oude toerismeposter.
+Eski bir turizm afişindeki manzaranın tam kendisine gittim.
+Ich reiste zur exakten Aussicht eines alten Tourismusplakats.
+Viajé a la vista exacta de un viejo cartel turístico.
+我跑到老旅游海报上的同一视角。
+Я поехал точно к виду со старого туристического плаката.
+
+Did the artist move a mountain to make the view prettier?
+Verplaatste de tekenaar een berg om het mooier te maken?
+Ressam manzara güzelleşsin diye bir dağı mı taşımış?
+Hat der Künstler für die Schönheit einen Berg versetzt?
+¿Movería el artista una montaña para embellecer la vista?
+画师是不是为了好看挪了一座山？
+Не передвинул ли художник гору ради красоты?
+
+The Souvenir Budget Duel
+Het souvenirbudgetduel
+Hediyelik Bütçe Düellosu
+Das Souvenir-Budget-Duell
+Duelo de recuerdos con presupuesto
+纪念品预算对决
+Дуэль сувениров на мелочь
+
+Two of us had the same tiny budget to find the best souvenir.
+Twee van ons kregen hetzelfde piepkleine budget voor het beste souvenir.
+İkimizin en iyi hediyelik için aynı minik bütçesi vardı.
+Wir bekamen zu zweit dasselbe Minibudget für das beste Souvenir.
+Los dos tuvimos el mismo presupuesto mínimo para el mejor recuerdo.
+我们两人拿同样的小钱，比谁买到最好的纪念品。
+Нам двоим дали одинаковые гроши на лучший сувенир.
+
+Who wins when the judge has never heard of the place?
+Wie wint als de jury nooit van de plek heeft gehoord?
+Jüri orayı hiç duymamışsa kim kazanır?
+Wer gewinnt, wenn die Jury den Ort gar nicht kennt?
+¿Quién gana si el juez nunca ha oído hablar del sitio?
+评委根本没听过那地方，谁赢？
+Кто победит, если судья о месте не слышал?
+
+48 Hours of Local Advice
+48 uur lokaal advies
+48 Saat Yerel Tavsiye
+48 Stunden Tipps von Einheimischen
+48 horas de consejos locales
+48 小时听当地人的
+48 часов советов местных
+
+Every next stop is chosen by the last person who recommended something.
+Elke volgende stop wordt gekozen door wie het laatst iets aanraadde.
+Her sonraki durağı en son tavsiye veren kişi belirliyor.
+Jeden nächsten Halt bestimmt, wer zuletzt etwas empfohlen hat.
+Cada parada la elige la última persona que recomendó algo.
+下一站由上一个给推荐的人决定。
+Каждую следующую остановку выбирает последний советчик.
+
+What happens if someone's recommendation is closed, or nobody has one?
+Wat als de aanbeveling dicht is, of niemand er een heeft?
+Ya önerilen yer kapalıysa ya da kimsenin önerisi yoksa?
+Was, wenn der Tipp geschlossen ist oder niemand einen hat?
+¿Qué pasa si está cerrado o nadie recomienda nada?
+推荐的地方关门、或没人有推荐怎么办？
+Что, если рекомендованное закрыто или советов нет?
+
+Smallest Town With the Biggest Thing
+Kleinste dorp met het grootste ding
+En Büyük Şeyli En Küçük Kasaba
+Kleinstes Dorf mit dem größten Ding
+El pueblo más pequeño con la cosa más grande
+小镇大物件
+Маленький городок с огромной штукой
+
+Some places build giant fruit, chairs or spoons, so I visited one.
+Sommige plaatsen bouwen reusachtig fruit, stoelen of lepels, dus ging ik kijken.
+Kimi yerler dev meyveler, sandalyeler veya kaşıklar diker; birini gezdim.
+Manche Orte bauen Riesenobst, -stühle oder -löffel; ich besuchte einen.
+Algunos sitios construyen frutas, sillas o cucharas gigantes; visité uno.
+有些地方造巨型水果、椅子或勺子，我去看了一个。
+Кое-где строят гигантские фрукты, стулья или ложки — я съездил.
+
+Will the giant thing be as giant as the photos promised?
+Is het reuzending zo reusachtig als de foto's beloofden?
+Dev şey fotoğrafların vaat ettiği kadar dev mi?
+Ist das Riesending so riesig, wie die Fotos versprachen?
+¿Será el gigante tan gigante como prometían las fotos?
+那个巨物有照片里那么巨吗？
+Так ли огромна громадина, как обещали фото?
+
+The Night Train Film
+De nachttreinfilm
+Gece Treni Filmi
+Der Nachtzug-Film
+La película del tren nocturno
+夜车短片
+Фильм из ночного поезда
+
+I made a short film shot entirely during one sleeper journey.
+Ik maakte een korte film, volledig gefilmd tijdens één slaaptreinreis.
+Tamamı tek bir yataklı tren yolculuğunda çekilen kısa bir film yaptım.
+Ich drehte einen Kurzfilm komplett während einer Schlafwagenfahrt.
+Rodé un corto entero durante un solo viaje en coche cama.
+我在一趟卧铺旅程里拍完整部短片。
+Я снял короткометражку целиком за одну поездку в спальном вагоне.
+
+What is my ending if the dining car is empty at breakfast?
+Wat is mijn einde als de restauratiewagen bij het ontbijt leeg is?
+Kahvaltıda yemek vagonu boşsa finalim ne olacak?
+Was ist mein Ende, wenn der Speisewagen beim Frühstück leer ist?
+¿Qué final tendré si el vagón restaurante está vacío al desayunar?
+要是早餐时餐车空无一人，结尾怎么办？
+Какой будет финал, если за завтраком вагон-ресторан пуст?
+
+Follow the River
+Volg de rivier
+Irmağı Takip Et
+Dem Fluss folgen
+Sigue el río
+沿河寻源
+Вдоль реки
+
+I walked a local stream from a street drain back towards its source on public paths.
+Ik liep over openbare paden een beekje terug van een straatput naar de bron.
+Bir dereyi sokak mazgalından kaynağına doğru halka açık yollardan yürüdüm.
+Ich folgte einem Bach auf öffentlichen Wegen vom Gully zurück zur Quelle.
+Seguí un arroyo desde un desagüe hacia su nacimiento por caminos públicos.
+我沿公共步道从排水口往上游走，寻找小溪源头。
+Я прошёл по общественным тропам вдоль ручья от стока к истоку.
+
+What if the source turns out to be a drain?
+Wat als de bron een afvoerpijp blijkt?
+Ya kaynak bir gider borusu çıkarsa?
+Was, wenn die Quelle sich als Abfluss entpuppt?
+¿Y si el nacimiento resulta ser un desagüe?
+要是源头原来是个下水管呢？
+А вдруг истоком окажется труба?
+
+The Phrasebook Time Warp
+De taalgids-tijdsprong
+Eski Konuşma Kılavuzu
+Zeitsprung mit dem Sprachführer
+El salto temporal del manual de frases
+旧会话手册穿越记
+Разговорник из прошлого
+
+I travelled with a decades-old phrasebook and tried polite lines on willing locals.
+Ik reisde met een taalgids van decennia oud en probeerde beleefde zinnen op welwillende locals.
+Onlarca yıllık bir konuşma kılavuzuyla gezip kibar cümleleri istekli yerlilerde denedim.
+Ich reiste mit jahrzehntealtem Sprachführer und testete Höflichkeiten an willigen Einheimischen.
+Viajé con un manual de hace décadas y probé frases corteses con locales dispuestos.
+我带着几十年前的会话手册，对愿意配合的当地人说客套话。
+С разговорником многолетней давности я пробовал вежливые фразы на согласных местных.
+
+Which polite line will sound completely ridiculous today?
+Welke beleefde zin klinkt vandaag volslagen belachelijk?
+Hangi kibar cümle bugün tamamen gülünç kaçacak?
+Welche Höflichkeit klingt heute völlig lächerlich?
+¿Qué frase cortés sonará hoy totalmente ridícula?
+哪句客套话今天听来最滑稽？
+Какая вежливая фраза сегодня прозвучит нелепо?
+
+Packing List by Strangers
+Inpaklijst van vreemden
+Yabancıların Hazırladığı Bavul
+Packliste von Fremden
+La maleta que eligen desconocidos
+网友决定行李清单
+Багаж по списку незнакомцев
+
+Viewers chose ten items and that is all I packed.
+Kijkers kozen tien dingen en meer pakte ik niet in.
+İzleyiciler on eşya seçti; yalnızca onları aldım.
+Das Publikum wählte zehn Dinge, mehr kam nicht mit.
+El público eligió diez cosas y no llevé nada más.
+观众选十件东西，我只带这些。
+Зрители выбрали десять вещей — больше я ничего не взял.
+
+I may only use what viewers chose, even when it rains.
+Ik mag alleen gebruiken wat kijkers kozen, ook als het regent.
+Yağmur yağsa bile yalnızca izleyicilerin seçtiklerini kullanabilirim.
+Ich darf nur nutzen, was gewählt wurde, auch bei Regen.
+Solo puedo usar lo elegido por el público, incluso si llueve.
+就算下雨，也只能用观众选的东西。
+Пользоваться можно только выбранным, даже в дождь.
+
+The Ferry Loop Office
+Kantoor op het heen-en-weerveer
+Vapurda Ofis
+Büro auf der Pendelfähre
+La oficina en el ferri
+渡轮办公室
+Офис на пароме
+
+I worked a whole day on a local ferry going back and forth.
+Ik werkte een hele dag op een veerpont die heen en weer voer.
+Bütün gün gidip gelen bir yerel feribotta çalıştım.
+Ich arbeitete einen ganzen Tag auf einer hin- und herfahrenden Fähre.
+Trabajé un día entero en un ferri que iba y venía.
+我在来回摆渡的轮渡上工作了一整天。
+Я целый день работал на пароме, ходящем туда-сюда.
+
+Can I get a day's work done with no desk, patchy signal and a moving floor?
+Krijg ik een werkdag af zonder bureau, met slecht bereik en een bewegende vloer?
+Masa yok, sinyal zayıf, zemin sallanırken günlük işi bitirebilir miyim?
+Schaffe ich ein Tagwerk ohne Schreibtisch, mit Wackelempfang und schwankendem Boden?
+¿Sacaré el trabajo sin mesa, con mala señal y el suelo moviéndose?
+没桌子、信号差、地板还晃，能干完一天活吗？
+Успею ли поработать без стола, с плохой связью и качающимся полом?
+
+Find My Name on the Map
+Zoek mijn naam op de kaart
+Haritada Adımı Bul
+Finde meinen Namen auf der Karte
+Busca mi nombre en el mapa
+地图上找我的名字
+Найди моё имя на карте
+
+I visited a street, shop or hill that shares my name.
+Ik bezocht een straat, winkel of heuvel die mijn naam draagt.
+Adımı taşıyan bir sokak, dükkân ya da tepeye gittim.
+Ich besuchte eine Straße, einen Laden oder Hügel mit meinem Namen.
+Visité una calle, tienda o colina que lleva mi nombre.
+我去了一条和我同名的街道、商店或小山。
+Я съездил на улицу, в лавку или на холм с моим именем.
+
+Is there a local who knows why it has my name?
+Weet een local waarom die mijn naam heeft?
+Neden adımı taşıdığını bilen bir yerli var mı?
+Weiß jemand vor Ort, warum es meinen Namen trägt?
+¿Sabrá algún vecino por qué lleva mi nombre?
+有当地人知道它为什么叫这个名吗？
+Знает ли кто из местных, почему оно носит моё имя?
+
+The Borderline Picnic
+De grenspicknick
+Sınırda Piknik
+Das Grenzpicknick
+El pícnic fronterizo
+边境野餐
+Пикник на границе
+
+At an open, legal border I set a picnic table with each leg in its own spot.
+Op een open, legale grens zette ik een picknicktafel met elke poot op zijn eigen plek.
+Açık ve yasal bir sınıra, ayakları ayrı taraflarda kalan bir piknik masası kurdum.
+An einer offenen, legalen Grenze stellte ich einen Tisch auf, jedes Bein woanders.
+En una frontera abierta y legal puse una mesa con cada pata en su sitio.
+在开放合法的边境上，我摆张桌子让桌腿分处两边。
+На открытой легальной границе я поставил стол так, что ножки по разные стороны.
+
+How formal does passing the salt become when it crosses a border?
+Hoe formeel wordt het zout doorgeven als het een grens overgaat?
+Tuz sınır geçerken uzatılınca ne kadar resmî olur?
+Wie förmlich wird Salzreichen, wenn es über eine Grenze geht?
+¿Cuán formal es pasar la sal cuando cruza una frontera?
+隔着国界递盐瓶得多正式？
+Насколько официально передавать соль через границу?
+
+Tourist in My Own Town
+Toerist in eigen stad
+Kendi Kasabamda Turist
+Tourist in der eigenen Stadt
+Turista en mi propio pueblo
+在家乡当游客
+Турист в родном городе
+
+I booked the official guided tour of the place I grew up.
+Ik boekte de officiële gidstour van de plek waar ik opgroeide.
+Büyüdüğüm yerin resmî rehberli turunu ayırttım.
+Ich buchte die offizielle Führung durch meinen Heimatort.
+Reservé la visita guiada oficial del lugar donde crecí.
+我报了自己长大之地的官方导览。
+Я записался на официальную экскурсию по родным местам.
+
+Will the guide know my home better than I do?
+Kent de gids mijn thuis beter dan ik?
+Rehber memleketimi benden iyi mi biliyor?
+Kennt die Führung meine Heimat besser als ich?
+¿Conocerá el guía mi tierra mejor que yo?
+导游会比我更懂我的家乡吗？
+Знает ли гид мой дом лучше меня?
+
+The Echo Hunt
+De echojacht
+Yankı Avı
+Die Echo-Jagd
+A la caza del eco
+寻找回声
+Охота за эхом
+
+I searched for the best natural echo I can legally reach.
+Ik zocht de beste natuurlijke echo die ik legaal kan bereiken.
+Yasal olarak ulaşabileceğim en iyi doğal yankıyı aradım.
+Ich suchte das beste natürliche Echo, das legal erreichbar ist.
+Busqué el mejor eco natural al que puedo llegar legalmente.
+我寻找能合法到达的最好的天然回声。
+Я искал лучшее природное эхо, куда можно попасть законно.
+
+What if the famous echo only works for someone with a louder voice?
+Wat als de beroemde echo alleen werkt voor een luidere stem?
+Ya ünlü yankı yalnızca daha gür bir sese yanıt veriyorsa?
+Was, wenn das berühmte Echo nur bei lauteren Stimmen antwortet?
+¿Y si el famoso eco solo funciona con una voz más potente?
+要是那著名回声只回应大嗓门呢？
+А вдруг знаменитое эхо отвечает только громкому голосу?
+
+Coin-Flip Road Trip
+Roadtrip met kop of munt
+Yazı Tura Yolculuğu
+Münzwurf-Roadtrip
+Viaje a cara o cruz
+抛硬币自驾
+Поездка по монетке
+
+At every junction a coin decides left or right.
+Op elk kruispunt beslist een munt links of rechts.
+Her kavşakta sağa mı sola mı, para karar veriyor.
+An jeder Kreuzung entscheidet eine Münze: links oder rechts.
+En cada cruce una moneda decide izquierda o derecha.
+每个路口抛硬币决定左右。
+На каждой развязке монета решает: налево или направо.
+
+What if the coin sends us round the same roundabout all afternoon?
+Wat als de munt ons de hele middag over dezelfde rotonde stuurt?
+Ya para bizi bütün öğleden sonra aynı kavşakta döndürürse?
+Was, wenn die Münze uns den ganzen Nachmittag im Kreisverkehr hält?
+¿Y si la moneda nos tiene toda la tarde en la misma rotonda?
+要是硬币让我们整个下午绕同一个环岛呢？
+А вдруг монета весь день гоняет нас по одному кольцу?
+
+The Museum Speed Date
+Speeddaten in het museum
+Müzede Hızlı Tanışma
+Speed-Dating im Museum
+Cita rápida en el museo
+博物馆速配
+Быстрые свидания в музее
+
+I gave each museum room sixty seconds and chose one object to marry.
+Ik gaf elke zaal zestig seconden en koos één voorwerp om mee te trouwen.
+Her salona altmış saniye verip evlenmek için bir nesne seçtim.
+Jeder Saal bekam 60 Sekunden, dann wählte ich ein Objekt zum Heiraten.
+Di sesenta segundos a cada sala y elegí un objeto para casarme.
+每个展厅给 60 秒，挑一件展品“结婚”。
+Каждому залу — минута, и один экспонат я «беру в супруги».
+
+Can I choose a life partner in sixty seconds, and will I regret it at closing time?
+Kan ik in zestig seconden een levenspartner kiezen, en heb ik spijt bij sluitingstijd?
+Altmış saniyede hayat arkadaşı seçebilir miyim; kapanışta pişman olur muyum?
+Kann ich in 60 Sekunden wählen, und bereue ich es zum Feierabend?
+¿Puedo elegir pareja en sesenta segundos y me arrepentiré al cierre?
+60 秒能定终身吗，闭馆时会后悔吗？
+Можно ли выбрать спутника за минуту и не пожалею ли к закрытию?
+
+Eat Only What I Can't Pronounce
+Alleen eten wat ik niet kan uitspreken
+Yalnızca Söyleyemediğimi Yemek
+Nur essen, was ich nicht aussprechen kann
+Comer solo lo que no sé pronunciar
+只点念不出名字的菜
+Ем только то, что не могу выговорить
+
+At a market I ordered dishes whose names I could not say.
+Op een markt bestelde ik gerechten waarvan ik de naam niet kon zeggen.
+Bir pazarda adını söyleyemediğim yemekleri sipariş ettim.
+Auf einem Markt bestellte ich Gerichte, deren Namen ich nicht aussprechen konnte.
+En un mercado pedí platos cuyos nombres no sabía decir.
+我在市场专点念不出名字的菜。
+На рынке я заказывал блюда, названия которых не мог произнести.
+
+No dessert until I can say the name of every dish I ordered.
+Geen toetje tot ik de naam van elk besteld gerecht kan zeggen.
+Sipariş ettiğim her yemeğin adını söyleyene dek tatlı yok.
+Kein Dessert, bis ich jeden Gerichtnamen aussprechen kann.
+No hay postre hasta que sepa decir el nombre de cada plato.
+不会念全部菜名就没有甜点。
+Без десерта, пока не выговорю все названия.
+
+The Window Seat Orchestra
+Het raamplaatsorkest
+Cam Kenarı Orkestrası
+Das Fensterplatz-Orchester
+La orquesta de la ventanilla
+靠窗座位乐团
+Оркестр у окна
+
+I composed a track from sounds recorded across one journey.
+Ik componeerde een track uit geluiden van één reis.
+Tek bir yolculukta kaydettiğim seslerden bir parça besteledim.
+Ich komponierte einen Track aus Geräuschen einer Reise.
+Compuse un tema con sonidos grabados en un solo viaje.
+我用一趟旅途录到的声音编曲。
+Я сочинил трек из звуков одной поездки.
+
+Can one journey's rattles and announcements really become a song?
+Kunnen de rammels en omroepberichten van één reis echt een lied worden?
+Bir yolculuğun tıkırtıları ve anonsları gerçekten şarkı olabilir mi?
+Werden Rattern und Durchsagen einer Fahrt wirklich ein Lied?
+¿Pueden traqueteos y avisos de un viaje convertirse en canción?
+一路的咣当声和广播真能变成歌吗？
+Станут ли стук и объявления одной поездки песней?
+
+Hotel Room Cooking Show
+Kookshow op de hotelkamer
+Otel Odasında Yemek Programı
+Kochshow im Hotelzimmer
+Programa de cocina en el hotel
+酒店房间料理秀
+Кулинарное шоу в номере
+
+A kettle and hotel supplies are my only kitchen.
+Een waterkoker en hotelspullen zijn mijn enige keuken.
+Tek mutfağım bir su ısıtıcı ve otel malzemeleri.
+Wasserkocher und Hotelausstattung sind meine einzige Küche.
+Un hervidor y lo que hay en el hotel son mi única cocina.
+一个热水壶和酒店用品就是我全部厨房。
+Вся моя кухня — чайник и гостиничные мелочи.
+
+Will my travel partner agree to taste it?
+Wil mijn reisgenoot het proeven?
+Yol arkadaşım tatmayı kabul edecek mi?
+Wird meine Reisebegleitung probieren?
+¿Accederá a probarlo quien viaja conmigo?
+旅伴肯尝吗？
+Согласится ли попутчик это попробовать?
+
+The Lighthouse That Lets You In
+De vuurtoren die je binnenlaat
+İçine Girilebilen Deniz Feneri
+Der Leuchtturm, der dich reinlässt
+El faro que te deja entrar
+可以进去的灯塔
+Маяк, в который пускают
+
+I visited a lighthouse open to the public and climbed every step.
+Ik bezocht een voor publiek open vuurtoren en beklom elke trede.
+Ziyarete açık bir deniz fenerine gidip her basamağını çıktım.
+Ich besuchte einen öffentlichen Leuchtturm und stieg jede Stufe hoch.
+Visité un faro abierto al público y subí cada escalón.
+我参观对外开放的灯塔，爬完每一级台阶。
+Я побывал на открытом для публики маяке и прошёл все ступени.
+
+What is the strangest thing they have found washed up, if they will show me?
+Wat is het vreemdste dat ze aangespoeld vonden, als ze het me willen tonen?
+Kıyıya vuran en tuhaf buluntuları ne, gösterirler mi?
+Was war ihr seltsamstes Strandgut – falls sie es zeigen?
+¿Qué es lo más raro que les ha traído el mar, si me lo enseñan?
+他们捡到过最怪的漂来物是什么，肯给我看吗？
+Что самое странное им выносило море, если покажут?
+
+The Rain Itinerary
+Het regenreisplan
+Yağmur Gezi Planı
+Der Regen-Reiseplan
+El itinerario para la lluvia
+雨天行程
+Маршрут для дождя
+
+I planned a trip that only works if the weather is terrible.
+Ik plande een reis die alleen werkt bij verschrikkelijk weer.
+Yalnızca berbat havada işleyen bir gezi planladım.
+Ich plante eine Reise, die nur bei scheußlichem Wetter funktioniert.
+Planeé un viaje que solo funciona si hace un tiempo horrible.
+我策划了一场只有天气糟透才成立的旅行。
+Я спланировал поездку, которая работает лишь в ужасную погоду.
+
+A sunny forecast would wreck the entire plan.
+Een zonnige voorspelling verpest het hele plan.
+Güneşli bir tahmin bütün planı mahveder.
+Eine sonnige Vorhersage würde den ganzen Plan ruinieren.
+Un pronóstico soleado arruinaría todo el plan.
+天气预报放晴，计划就全毁了。
+Солнечный прогноз разрушит весь план.
+
+Return to a Childhood Photo
+Terug naar een jeugdfoto
+Çocukluk Fotoğrafına Dönüş
+Zurück zum Kindheitsfoto
+Regreso a una foto de infancia
+重返童年照片
+Назад к детскому снимку
+
+I recreated family holiday pictures in the same places with the same poses.
+Ik maakte familievakantiefoto's na op dezelfde plekken in dezelfde houdingen.
+Aile tatili fotoğraflarını aynı yerlerde aynı pozlarla yeniden çektim.
+Ich stellte Familienurlaubsfotos an denselben Orten in denselben Posen nach.
+Recreé fotos de vacaciones familiares en los mismos sitios y posturas.
+我在原地摆原姿势复刻全家旅行照。
+Я повторил семейные фото в тех же местах и позах.
+
+Can the same people still fit the same poses without anyone getting hurt?
+Passen dezelfde mensen nog in dezelfde houdingen zonder blessures?
+Aynı insanlar kimse incinmeden aynı pozlara sığabilir mi?
+Passen dieselben Leute verletzungsfrei in dieselben Posen?
+¿Cabrán las mismas personas en las mismas posturas sin lesionarse?
+同一批人摆同样姿势还能不扭伤吗？
+Уместятся ли те же люди в те же позы без травм?
