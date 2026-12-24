@@ -15450,3 +15450,229 @@ Añade primero la fecha de inicio
 请先添加出发日期
 Сначала добавьте дату начала
 
+# TravelTropia: privacy page
+
+Last updated
+Laatst bijgewerkt
+Son güncelleme
+Zuletzt aktualisiert
+Última actualización
+最后更新
+Обновлено
+
+22 December 2026
+22 december 2026
+22 Aralık 2026
+22. Dezember 2026
+22 de diciembre de 2026
+2026 年 12 月 22 日
+22 декабря 2026
+
+Privacy policy
+Privacybeleid
+Gizlilik politikası
+Datenschutzerklärung
+Política de privacidad
+隐私政策
+Политика конфиденциальности
+
+Privacy – TravelTropia
+Privacy – TravelTropia
+Gizlilik – TravelTropia
+Datenschutz – TravelTropia
+Privacidad – TravelTropia
+隐私 – TravelTropia
+Конфиденциальность – TravelTropia
+
+TravelTropia is run by
+TravelTropia wordt beheerd door
+TravelTropia'yı işleten:
+TravelTropia wird betrieben von
+TravelTropia está gestionado por
+TravelTropia 的运营方：
+TravelTropia управляется:
+
+, Netherlands. Questions or requests:
+, Nederland. Vragen of verzoeken:
+, Hollanda. Soru ve talepler:
+, Niederlande. Fragen oder Anliegen:
+, Países Bajos. Preguntas o solicitudes:
+，荷兰。问题或请求请联系：
+, Нидерланды. Вопросы и запросы:
+
+What we store
+Wat we bewaren
+Neleri saklıyoruz
+Was wir speichern
+Qué guardamos
+我们存储什么
+Что мы храним
+
+– the e-mail address of your TropVerse account. TravelTropia uses the same account as the other TropVerse tools.
+– het e-mailadres van je TropVerse-account. TravelTropia gebruikt hetzelfde account als de andere TropVerse-tools.
+– TropVerse hesabının e-posta adresi. TravelTropia diğer TropVerse araçlarıyla aynı hesabı kullanır.
+– die E-Mail-Adresse deines TropVerse-Kontos. TravelTropia nutzt dasselbe Konto wie die anderen Tools.
+– el correo de tu cuenta TropVerse. TravelTropia usa la misma cuenta que las demás herramientas.
+——你的 TropVerse 账户邮箱。TravelTropia 与其他 TropVerse 工具共用账户。
+— эл. адрес вашего аккаунта TropVerse. TravelTropia использует тот же аккаунт, что и другие инструменты.
+
+– handle, avatar or photo, home country, passports you add, age if you enter it.
+– gebruikersnaam, avatar of foto, thuisland, toegevoegde paspoorten en leeftijd als je die invult.
+– kullanıcı adı, avatar veya fotoğraf, yaşadığın ülke, eklediğin pasaportlar ve girersen yaşın.
+– Handle, Avatar oder Foto, Heimatland, hinzugefügte Pässe, Alter falls angegeben.
+– usuario, avatar o foto, país, pasaportes añadidos y edad si la indicas.
+——用户名、头像或照片、所在国家、添加的护照，以及你填写的年龄。
+— имя пользователя, аватар или фото, страна, добавленные паспорта и возраст, если указан.
+
+Your travel data
+Je reisgegevens
+Seyahat verilerin
+Deine Reisedaten
+Tus datos de viaje
+你的旅行数据
+Данные о поездках
+
+– trips, notes, expenses, visited countries, wishlist, trivia scores and badges.
+– reizen, notities, uitgaven, bezochte landen, verlanglijst, quizscores en badges.
+– geziler, notlar, harcamalar, gezilen ülkeler, istek listesi, yarışma puanları ve rozetler.
+– Reisen, Notizen, Ausgaben, besuchte Länder, Wunschliste, Quizpunkte und Abzeichen.
+– viajes, notas, gastos, países visitados, deseos, puntuaciones e insignias.
+——行程、备注、开销、去过的国家、愿望清单、问答分数和徽章。
+— поездки, заметки, траты, посещённые страны, список желаний, очки и значки.
+
+Things you share
+Wat je deelt
+Paylaştıkların
+Was du teilst
+Lo que compartes
+你分享的内容
+То, чем вы делитесь
+
+– trip chat messages, meet-ups you post or join, and friend connections.
+– berichten in reischats, ontmoetingen die je plaatst of bijwoont en vriendschappen.
+– gezi sohbeti mesajları, paylaştığın veya katıldığın buluşmalar ve arkadaşlıklar.
+– Chatnachrichten, gepostete oder besuchte Treffen und Freundschaften.
+– mensajes del chat, encuentros que publicas o a los que te unes y amistades.
+——行程聊天消息、发布或参加的聚会以及好友关系。
+— сообщения в чате, встречи и дружеские связи.
+
+Who can see it
+Wie het kan zien
+Kimler görebilir
+Wer es sehen kann
+Quién puede verlo
+谁能看到
+Кто это видит
+
+Your trips: you and the people you add to a trip. If you switch on a public link, anyone with that link can view the trip (read-only).
+Je reizen: jij en wie je aan een reis toevoegt. Zet je een openbare link aan, dan kan iedereen met die link de reis bekijken (alleen lezen).
+Gezilerin: sen ve geziye eklediklerin. Herkese açık bağlantı açarsan bağlantıya sahip herkes geziyi görür (salt okunur).
+Deine Reisen: du und hinzugefügte Personen. Mit öffentlichem Link kann jeder mit dem Link die Reise ansehen (nur lesen).
+Tus viajes: tú y quienes añadas. Con un enlace público, cualquiera con él puede ver el viaje (solo lectura).
+行程：你和你添加的人。开启公开链接后，持链接者可查看（只读）。
+Поездки: вы и добавленные люди. При публичной ссылке любой с ней видит поездку (только чтение).
+
+Your public profile (name, handle, avatar, level, visited countries): signed-in TravelTropia users, so friends can find you.
+Je openbare profiel (naam, gebruikersnaam, avatar, niveau, bezochte landen): ingelogde gebruikers, zodat vrienden je vinden.
+Herkese açık profilin (ad, kullanıcı adı, avatar, seviye, ülkeler): arkadaşların bulabilsin diye giriş yapmış kullanıcılar.
+Öffentliches Profil (Name, Handle, Avatar, Level, Länder): angemeldete Nutzer, damit Freunde dich finden.
+Tu perfil público (nombre, usuario, avatar, nivel, países): usuarios con sesión, para que te encuentren.
+公开资料（名称、用户名、头像、等级、去过的国家）：已登录用户可见，便于好友找到你。
+Публичный профиль (имя, ник, аватар, уровень, страны): вошедшие пользователи, чтобы друзья вас нашли.
+
+Meet-ups and daily trivia scores: signed-in TravelTropia users.
+Ontmoetingen en dagscores: ingelogde gebruikers.
+Buluşmalar ve günlük puanlar: giriş yapmış kullanıcılar.
+Treffen und tägliche Quizpunkte: angemeldete Nutzer.
+Encuentros y puntuaciones diarias: usuarios con sesión.
+聚会和每日问答分数：已登录用户可见。
+Встречи и очки викторины: вошедшие пользователи.
+
+Passports, age, notes and expenses are only visible inside trips you share.
+Paspoorten, leeftijd, notities en uitgaven zijn alleen zichtbaar binnen reizen die je deelt.
+Pasaport, yaş, not ve harcamalar yalnızca paylaştığın gezilerde görünür.
+Pässe, Alter, Notizen und Ausgaben sind nur in geteilten Reisen sichtbar.
+Pasaportes, edad, notas y gastos solo se ven en los viajes compartidos.
+护照、年龄、备注和开销仅在你分享的行程内可见。
+Паспорта, возраст, заметки и траты видны только в общих поездках.
+
+Where it is stored
+Waar het wordt bewaard
+Nerede saklanır
+Wo es gespeichert wird
+Dónde se guarda
+存储位置
+Где хранится
+
+Data is stored with Google Firebase (Authentication and Cloud Firestore), which processes it on our behalf. The website is hosted on GitHub Pages. If you use TravelTropia without signing in, your trips stay in your own browser.
+Gegevens staan bij Google Firebase (Authentication en Cloud Firestore), dat ze namens ons verwerkt. De site draait op GitHub Pages. Gebruik je TravelTropia zonder inloggen, dan blijven je reizen in je eigen browser.
+Veriler bizim adımıza işleyen Google Firebase'de (Authentication ve Cloud Firestore) saklanır. Site GitHub Pages'te barınır. Giriş yapmadan kullanırsan geziler kendi tarayıcında kalır.
+Daten liegen bei Google Firebase (Authentication, Cloud Firestore), das sie in unserem Auftrag verarbeitet. Die Website läuft auf GitHub Pages. Ohne Anmeldung bleiben deine Reisen im Browser.
+Los datos se guardan en Google Firebase (Authentication y Cloud Firestore), que los trata por nosotros. La web está en GitHub Pages. Sin iniciar sesión, tus viajes quedan en tu navegador.
+数据存储于 Google Firebase（Authentication 与 Cloud Firestore），由其代为处理。网站托管于 GitHub Pages。未登录使用时，行程保存在你自己的浏览器中。
+Данные хранятся в Google Firebase (Authentication и Cloud Firestore), который обрабатывает их по нашему поручению. Сайт размещён на GitHub Pages. Без входа поездки остаются в вашем браузере.
+
+Other services the app talks to
+Andere diensten waarmee de app praat
+Uygulamanın konuştuğu diğer hizmetler
+Weitere Dienste der App
+Otros servicios que usa la app
+应用连接的其他服务
+Другие сервисы приложения
+
+To show maps, weather and exchange rates, your browser loads data directly from: OpenStreetMap (map tiles), Open-Meteo (weather and place search) and ExchangeRate-API (currency rates). They receive your IP address and the place or map area requested – never your account details. Flight and hotel buttons open Google Flights, Skyscanner, Booking.com or Airbnb in a new tab. “Ask Claude” copies your question and the trip details you choose, then opens your own Claude chat; TravelTropia sends nothing to Claude itself. “Map” buttons open Google Maps with the place name.
+Voor kaarten, weer en wisselkoersen haalt je browser gegevens rechtstreeks bij OpenStreetMap (kaarttegels), Open-Meteo (weer en plaatsen zoeken) en ExchangeRate-API (koersen). Zij krijgen je IP-adres en de gevraagde plek of kaartuitsnede, nooit je accountgegevens. De vlucht- en hotelknoppen openen Google Flights, Skyscanner, Booking.com of Airbnb in een nieuw tabblad. “Vraag Claude” kopieert je vraag en de gekozen reisgegevens en opent je eigen Claude-chat; TravelTropia stuurt zelf niets naar Claude. “Kaart”-knoppen openen Google Maps met de plaatsnaam.
+Harita, hava ve kur için tarayıcın verileri doğrudan şuralardan yükler: OpenStreetMap (harita), Open-Meteo (hava ve yer arama) ve ExchangeRate-API (kurlar). IP adresini ve istenen yeri alırlar; hesap bilgilerini asla. Uçuş ve otel düğmeleri Google Flights, Skyscanner, Booking.com veya Airbnb'yi yeni sekmede açar. “Claude'a sor” sorunu ve seçtiğin gezi bilgilerini kopyalar, sonra kendi Claude sohbetini açar; TravelTropia Claude'a kendisi bir şey göndermez. “Harita” düğmeleri Google Haritalar'ı yer adıyla açar.
+Für Karten, Wetter und Kurse lädt dein Browser Daten direkt von OpenStreetMap (Kacheln), Open-Meteo (Wetter und Ortssuche) und ExchangeRate-API (Kurse). Sie erhalten deine IP-Adresse und den angefragten Ort, nie Kontodaten. Flug- und Hotelbuttons öffnen Google Flights, Skyscanner, Booking.com oder Airbnb in neuem Tab. „Claude fragen“ kopiert Frage und gewählte Reisedaten und öffnet deinen Claude-Chat; TravelTropia sendet selbst nichts an Claude. „Karte“ öffnet Google Maps mit dem Ortsnamen.
+Para mapas, tiempo y cambios, tu navegador carga datos directamente de OpenStreetMap (mapas), Open-Meteo (tiempo y búsqueda) y ExchangeRate-API (divisas). Reciben tu IP y el lugar solicitado, nunca los datos de tu cuenta. Los botones de vuelos y hoteles abren Google Flights, Skyscanner, Booking.com o Airbnb en otra pestaña. «Preguntar a Claude» copia tu pregunta y los datos que elijas y abre tu chat; TravelTropia no envía nada a Claude. «Mapa» abre Google Maps con el nombre del lugar.
+为显示地图、天气和汇率，浏览器直接从 OpenStreetMap（地图瓦片）、Open-Meteo（天气与地点搜索）和 ExchangeRate-API（汇率）加载数据。它们只获得你的 IP 和所请求的地点或区域，绝无账户信息。机票和酒店按钮在新标签页打开 Google Flights、Skyscanner、Booking.com 或 Airbnb。“问 Claude”复制你的问题和所选行程信息，再打开你自己的 Claude 对话；TravelTropia 本身不向 Claude 发送任何内容。“地图”按钮用地名打开 Google 地图。
+Для карт, погоды и курсов браузер напрямую загружает данные из OpenStreetMap (карты), Open-Meteo (погода и поиск мест) и ExchangeRate-API (курсы). Они получают ваш IP и запрошенное место, но не данные аккаунта. Кнопки перелётов и отелей открывают Google Flights, Skyscanner, Booking.com или Airbnb в новой вкладке. «Спросить Claude» копирует вопрос и выбранные данные и открывает ваш чат; сам TravelTropia ничего в Claude не отправляет. Кнопки «Карта» открывают Google Maps с названием места.
+
+Why
+Waarom
+Neden
+Warum
+Por qué
+为什么
+Зачем
+
+Only to run the service you asked for: saving and syncing your trips, letting you plan with friends, and showing leaderboards. We don't sell data, show ads or use tracking cookies. Your browser's local storage is used to remember your session and settings.
+Alleen om de dienst te leveren waar je om vraagt: reizen bewaren en synchroniseren, samen plannen en ranglijsten tonen. We verkopen geen gegevens, tonen geen advertenties en gebruiken geen trackingcookies. De lokale opslag van je browser onthoudt je sessie en instellingen.
+Yalnızca istediğin hizmeti sunmak için: gezileri kaydetmek ve eşitlemek, arkadaşlarla planlamak ve sıralama göstermek. Veri satmıyor, reklam göstermiyor, izleme çerezi kullanmıyoruz. Oturum ve ayarlar tarayıcının yerel depolamasında tutulur.
+Nur um den gewünschten Dienst zu betreiben: Reisen speichern und synchronisieren, gemeinsam planen, Bestenlisten zeigen. Wir verkaufen keine Daten, zeigen keine Werbung, nutzen keine Tracking-Cookies. Der lokale Speicher merkt sich Sitzung und Einstellungen.
+Solo para prestar el servicio: guardar y sincronizar viajes, planear con amigos y mostrar clasificaciones. No vendemos datos, no hay anuncios ni cookies de rastreo. El almacenamiento local recuerda tu sesión y ajustes.
+仅用于提供你请求的服务：保存同步行程、与好友共同规划和显示排行榜。我们不出售数据、不投放广告、不使用跟踪 Cookie。浏览器本地存储用于记住会话和设置。
+Только для работы сервиса: сохранять и синхронизировать поездки, планировать с друзьями, показывать рейтинги. Мы не продаём данные, не показываем рекламу и не используем трекинговые cookie. Локальное хранилище браузера запоминает сеанс и настройки.
+
+Your rights
+Je rechten
+Hakların
+Deine Rechte
+Tus derechos
+你的权利
+Ваши права
+
+You can see and edit your data in the app, export a backup in Settings, and delete your account at any time (Settings → Delete account). That removes your whole TropVerse account, including what the other tools synced. If you're in the EU/EEA you also have the right to access, correct, port and erase your data and to complain to your data protection authority (in the Netherlands: the Autoriteit Persoonsgegevens).
+Je kunt je gegevens in de app bekijken en aanpassen, een back-up exporteren in Instellingen en je account altijd verwijderen (Instellingen → Account verwijderen). Dat verwijdert je hele TropVerse-account, ook wat andere tools hebben gesynchroniseerd. In de EU/EER heb je ook recht op inzage, correctie, overdracht en verwijdering en kun je klagen bij de toezichthouder (in Nederland: de Autoriteit Persoonsgegevens).
+Verilerini uygulamada görüp düzenleyebilir, Ayarlar'dan yedek alabilir ve hesabını istediğin zaman silebilirsin (Ayarlar → Hesabı sil). Bu, diğer araçların eşitledikleri dahil tüm TropVerse hesabını siler. AB/AEA'daysan erişim, düzeltme, taşıma ve silme hakkın ile veri koruma kurumuna (Hollanda'da Autoriteit Persoonsgegevens) şikâyet hakkın vardır.
+Du kannst deine Daten in der App ansehen und ändern, in den Einstellungen sichern und dein Konto jederzeit löschen (Einstellungen → Konto löschen). Das entfernt das ganze TropVerse-Konto samt Daten anderer Tools. In EU/EWR hast du Rechte auf Auskunft, Berichtigung, Übertragung, Löschung und Beschwerde bei der Aufsicht (NL: Autoriteit Persoonsgegevens).
+Puedes ver y editar tus datos en la app, exportar una copia en Ajustes y borrar tu cuenta cuando quieras (Ajustes → Eliminar cuenta). Se borra toda la cuenta TropVerse, también lo sincronizado por otras herramientas. En la UE/EEE tienes derecho de acceso, rectificación, portabilidad y supresión, y a reclamar ante la autoridad (en Países Bajos: Autoriteit Persoonsgegevens).
+你可在应用中查看和编辑数据，在设置中导出备份，并随时删除账户（设置 → 删除账户）。这会删除整个 TropVerse 账户及其他工具同步的数据。若在欧盟/欧洲经济区，你还有访问、更正、迁移、删除数据及向数据保护机构投诉的权利（荷兰为 Autoriteit Persoonsgegevens）。
+Данные можно смотреть и менять в приложении, выгружать копию в настройках и в любой момент удалить аккаунт (Настройки → Удалить аккаунт). Удаляется весь аккаунт TropVerse, включая данные других инструментов. В ЕС/ЕЭЗ у вас есть права на доступ, исправление, перенос и удаление данных и на жалобу в надзорный орган (в Нидерландах — Autoriteit Persoonsgegevens).
+
+Children
+Kinderen
+Çocuklar
+Kinder
+Menores
+儿童
+Дети
+
+Accounts are for people aged 16 and over. Younger travellers can be added to a trip by an adult without having an account.
+Accounts zijn voor 16 jaar en ouder. Jongere reizigers kan een volwassene zonder account aan een reis toevoegen.
+Hesaplar 16 yaş ve üzeri içindir. Daha küçük yolcuları bir yetişkin hesapsız olarak geziye ekleyebilir.
+Konten sind ab 16 Jahren. Jüngere Reisende kann ein Erwachsener ohne Konto hinzufügen.
+Las cuentas son para mayores de 16. Un adulto puede añadir a menores sin cuenta.
+账户仅限 16 岁及以上。更小的旅行者可由成人无账户添加到行程。
+Аккаунты — с 16 лет. Младших путешественников взрослый может добавить без аккаунта.
+
