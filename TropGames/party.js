@@ -39,7 +39,8 @@
     host.querySelector("input").focus({ preventScroll: true });
     host.querySelector("form").addEventListener("submit", (e) => {
       e.preventDefault(); const v = host.querySelector("input").value.trim(); if (!v) return;
-      if (TG.same(v, word)) return done(true, v);
+      const local = window.TropI18n ? window.TropI18n.t(word) : word, flat = (x) => x.trim().toLowerCase(); // the word shows translated, so that counts too
+      if (TG.same(v, word) || TG.same(v, local) || flat(v) === flat(local)) return done(true, v);
       host.innerHTML = box(`<p>${esc(name)} said <b>${esc(v)}</b>.</p><h2>It was ${esc(word)}</h2><div class="tv-row mid"><button class="tv-btn tv-btn--primary" type="button" data-r="0">Wrong</button><button class="tv-btn" type="button" data-r="1">Close enough, count it</button></div>`);
       on(host, "[data-r]", (b) => done(b.dataset.r === "1", v));
     });

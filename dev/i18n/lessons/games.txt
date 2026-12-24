@@ -30312,3 +30312,2831 @@ Una cara hecha solo de líneas rectas
 只用直线画的脸
 Лицо из одних прямых линий
 
+# TropGames: party words
+
+Coffee
+Koffie
+Kahve
+Kaffee
+Café
+咖啡
+Кофе
+
+Tea
+Thee
+Çay
+Tee
+Té
+茶
+Чай
+
+Swimming pool
+Zwembad
+Yüzme havuzu
+Schwimmbad
+Piscina
+游泳池
+Бассейн
+
+Dog
+Hond
+Köpek
+Hund
+Perro
+狗
+Собака
+
+Wolf
+Wolf
+Kurt
+Wolf
+Lobo
+狼
+Волк
+
+Guitar
+Gitaar
+Gitar
+Gitarre
+Guitarra
+吉他
+Гитара
+
+Pizza
+Pizza
+Pizza
+Pizza
+Pizza
+披萨
+Пицца
+
+Train
+Trein
+Tren
+Zug
+Tren
+火车
+Поезд
+
+Metro
+Metro
+Metro
+U-Bahn
+Metro
+地铁
+Метро
+
+Christmas
+Kerstmis
+Noel
+Weihnachten
+Navidad
+圣诞节
+Рождество
+
+Birthday
+Verjaardag
+Doğum günü
+Geburtstag
+Cumpleaños
+生日
+День рождения
+
+Doctor
+Dokter
+Doktor
+Arzt
+Médico
+医生
+Врач
+
+Dentist
+Tandarts
+Diş hekimi
+Zahnarzt
+Dentista
+牙医
+Стоматолог
+
+Pear
+Peer
+Armut
+Birne
+Pera
+梨
+Груша
+
+Moon
+Maan
+Ay
+Mond
+Luna
+月亮
+Луна
+
+Castle
+Kasteel
+Şato
+Burg
+Castillo
+城堡
+Замок
+
+Palace
+Paleis
+Saray
+Palast
+Palacio
+宫殿
+Дворец
+
+River
+Rivier
+Nehir
+Fluss
+Río
+河
+Река
+
+Canal
+Kanaal
+Kanal
+Kanal
+Canal
+运河
+Канал
+
+Pen
+Pen
+Tükenmez kalem
+Kugelschreiber
+Bolígrafo
+钢笔
+Ручка
+
+Shark
+Haai
+Köpek balığı
+Hai
+Tiburón
+鲨鱼
+Акула
+
+Cinema
+Bioscoop
+Sinema
+Kino
+Cine
+电影院
+Кинотеатр
+
+Theatre
+Theater
+Tiyatro
+Theater
+Teatro
+剧院
+Театр
+
+Snow
+Sneeuw
+Kar
+Schnee
+Nieve
+雪
+Снег
+
+Hail
+Hagel
+Dolu
+Hagel
+Granizo
+冰雹
+Град
+
+Bus
+Bus
+Otobüs
+Bus
+Autobús
+公交车
+Автобус
+
+Tram
+Tram
+Tramvay
+Straßenbahn
+Tranvía
+有轨电车
+Трамвай
+
+Hotel
+Hotel
+Otel
+Hotel
+Hotel
+酒店
+Отель
+
+Campsite
+Camping
+Kamp alanı
+Campingplatz
+Camping
+露营地
+Кемпинг
+
+Vampire
+Vampier
+Vampir
+Vampir
+Vampiro
+吸血鬼
+Вампир
+
+Zombie
+Zombie
+Zombi
+Zombie
+Zombi
+僵尸
+Зомби
+
+Sofa
+Bank
+Koltuk
+Sofa
+Sofá
+沙发
+Диван
+
+Bed
+Bed
+Yatak
+Bett
+Cama
+床
+Кровать
+
+Window
+Raam
+Pencere
+Fenster
+Ventana
+窗户
+Окно
+
+Teacher
+Leraar
+Öğretmen
+Lehrer
+Profesor
+老师
+Учитель
+
+Coach
+Coach
+Antrenör
+Trainer
+Entrenador
+教练
+Тренер
+
+Library
+Bibliotheek
+Kütüphane
+Bibliothek
+Biblioteca
+图书馆
+Библиотека
+
+Bookshop
+Boekwinkel
+Kitapçı
+Buchhandlung
+Librería
+书店
+Книжный магазин
+
+Ketchup
+Ketchup
+Ketçap
+Ketchup
+Kétchup
+番茄酱
+Кетчуп
+
+Mayonnaise
+Mayonaise
+Mayonez
+Mayonnaise
+Mayonesa
+蛋黄酱
+Майонез
+
+Shower
+Douche
+Duş
+Dusche
+Ducha
+淋浴
+Душ
+
+Bath
+Bad
+Küvet
+Badewanne
+Bañera
+浴缸
+Ванна
+
+Bee
+Bij
+Arı
+Biene
+Abeja
+蜜蜂
+Пчела
+
+Wasp
+Wesp
+Yaban arısı
+Wespe
+Avispa
+黄蜂
+Оса
+
+Mountain
+Berg
+Dağ
+Berg
+Montaña
+山
+Гора
+
+Helicopter
+Helikopter
+Helikopter
+Hubschrauber
+Helicóptero
+直升机
+Вертолёт
+
+Drone
+Drone
+Dron
+Drohne
+Dron
+无人机
+Дрон
+
+Lemon
+Citroen
+Limon
+Zitrone
+Limón
+柠檬
+Лимон
+
+Wizard
+Tovenaar
+Büyücü
+Zauberer
+Mago
+巫师
+Волшебник
+
+Ghost
+Spook
+Hayalet
+Gespenst
+Fantasma
+幽灵
+Привидение
+
+Hamburger
+Hamburger
+Hamburger
+Hamburger
+Hamburguesa
+汉堡
+Гамбургер
+
+Hot dog
+Hotdog
+Sosisli sandviç
+Hotdog
+Perrito caliente
+热狗
+Хот-дог
+
+Boxing
+Boksen
+Boks
+Boxen
+Boxeo
+拳击
+Бокс
+
+Snowboard
+Snowboard
+Snowboard
+Snowboard
+Snowboard
+单板滑雪板
+Сноуборд
+
+Surfboard
+Surfplank
+Sörf tahtası
+Surfbrett
+Tabla de surf
+冲浪板
+Доска для сёрфинга
+
+Watch
+Horloge
+Kol saati
+Armbanduhr
+Reloj de pulsera
+手表
+Наручные часы
+
+Clock
+Klok
+Saat
+Uhr
+Reloj
+时钟
+Часы
+
+Chef
+Kok
+Aşçı
+Koch
+Chef
+厨师
+Повар
+
+Waiter
+Ober
+Garson
+Kellner
+Camarero
+服务员
+Официант
+
+Gloves
+Handschoenen
+Eldiven
+Handschuhe
+Guantes
+手套
+Перчатки
+
+Raincoat
+Regenjas
+Yağmurluk
+Regenmantel
+Impermeable
+雨衣
+Дождевик
+
+Rabbit
+Konijn
+Tavşan
+Kaninchen
+Conejo
+兔子
+Кролик
+
+Hamster
+Hamster
+Hamster
+Hamster
+Hámster
+仓鼠
+Хомяк
+
+Island
+Eiland
+Ada
+Insel
+Isla
+岛屿
+Остров
+
+Desert
+Woestijn
+Çöl
+Wüste
+Desierto
+沙漠
+Пустыня
+
+Karaoke
+Karaoke
+Karaoke
+Karaoke
+Karaoke
+卡拉OK
+Караоке
+
+Concert
+Concert
+Konser
+Konzert
+Concierto
+音乐会
+Концерт
+
+Chocolate
+Chocolade
+Çikolata
+Schokolade
+Chocolate
+巧克力
+Шоколад
+
+Museum
+Museum
+Müze
+Museum
+Museo
+博物馆
+Музей
+
+Bicycle
+Fiets
+Bisiklet
+Fahrrad
+Bicicleta
+自行车
+Велосипед
+
+Scooter
+Scooter
+Skuter
+Roller
+Patinete
+滑板车
+Самокат
+
+Sushi
+Sushi
+Suşi
+Sushi
+Sushi
+寿司
+Суши
+
+Tacos
+Taco's
+Tako
+Tacos
+Tacos
+墨西哥卷饼
+Тако
+
+Camping
+Kamperen
+Kamp yapmak
+Zelten
+Acampar
+露营
+Кемпинг с палаткой
+
+Fireworks
+Vuurwerk
+Havai fişek
+Feuerwerk
+Fuegos artificiales
+烟花
+Фейерверк
+
+Thunderstorm
+Onweer
+Gök gürültülü fırtına
+Gewitter
+Tormenta
+雷雨
+Гроза
+
+King
+Koning
+Kral
+König
+Rey
+国王
+Король
+
+President
+President
+Cumhurbaşkanı
+Präsident
+Presidente
+总统
+Президент
+
+Pirate
+Piraat
+Korsan
+Pirat
+Pirata
+海盗
+Пират
+
+Viking
+Viking
+Viking
+Wikinger
+Vikingo
+维京人
+Викинг
+
+Elevator
+Lift
+Asansör
+Aufzug
+Ascensor
+电梯
+Лифт
+
+Stairs
+Trap
+Merdiven
+Treppe
+Escaleras
+楼梯
+Лестница
+
+Ice cream
+IJs
+Dondurma
+Eis
+Helado
+冰淇淋
+Мороженое
+
+Yoghurt
+Yoghurt
+Yoğurt
+Joghurt
+Yogur
+酸奶
+Йогурт
+
+Frog
+Kikker
+Kurbağa
+Frosch
+Rana
+青蛙
+Лягушка
+
+Glasses
+Bril
+Gözlük
+Brille
+Gafas
+眼镜
+Очки
+
+Contact lenses
+Contactlenzen
+Kontakt lens
+Kontaktlinsen
+Lentillas
+隐形眼镜
+Контактные линзы
+
+Wedding
+Bruiloft
+Düğün
+Hochzeit
+Boda
+婚礼
+Свадьба
+
+Funeral
+Begrafenis
+Cenaze
+Beerdigung
+Funeral
+葬礼
+Похороны
+
+Potato
+Aardappel
+Patates
+Kartoffel
+Patata
+土豆
+Картофель
+
+Trousers
+Broek
+Pantolon
+Hose
+Pantalones
+裤子
+Брюки
+
+Skirt
+Rok
+Etek
+Rock
+Falda
+裙子
+Юбка
+
+Astronaut
+Astronaut
+Astronot
+Astronaut
+Astronauta
+宇航员
+Космонавт
+
+Pilot
+Piloot
+Pilot
+Pilot
+Piloto
+飞行员
+Пилот
+
+Laptop
+Laptop
+Dizüstü bilgisayar
+Laptop
+Portátil
+笔记本电脑
+Ноутбук
+
+Tablet
+Tablet
+Tablet
+Tablet
+Tableta
+平板电脑
+Планшет
+
+Lighthouse
+Vuurtoren
+Deniz feneri
+Leuchtturm
+Faro
+灯塔
+Маяк
+
+Tower
+Toren
+Kule
+Turm
+Torre
+塔
+Башня
+
+Cake
+Taart
+Pasta
+Kuchen
+Tarta
+蛋糕
+Торт
+
+Spider
+Spin
+Örümcek
+Spinne
+Araña
+蜘蛛
+Паук
+
+Zoo
+Dierentuin
+Hayvanat bahçesi
+Zoo
+Zoológico
+动物园
+Зоопарк
+
+Circus
+Circus
+Sirk
+Zirkus
+Circo
+马戏团
+Цирк
+
+Tattoo
+Tatoeage
+Dövme
+Tattoo
+Tatuaje
+纹身
+Татуировка
+
+Piercing
+Piercing
+Piercing
+Piercing
+Piercing
+穿孔首饰
+Пирсинг
+
+Jam
+Jam
+Reçel
+Marmelade
+Mermelada
+果酱
+Варенье
+
+Airport
+Luchthaven
+Havalimanı
+Flughafen
+Aeropuerto
+机场
+Аэропорт
+
+Train station
+Treinstation
+Tren garı
+Bahnhof
+Estación de tren
+火车站
+Вокзал
+
+Gold
+Goud
+Altın
+Gold
+Oro
+黄金
+Золото
+
+Moustache
+Snor
+Bıyık
+Schnurrbart
+Bigote
+小胡子
+Усы
+
+Beard
+Baard
+Sakal
+Bart
+Barba
+胡子
+Борода
+
+Draughts
+Dammen
+Dama
+Dame
+Damas
+跳棋
+Шашки
+
+Oven
+Oven
+Fırın
+Backofen
+Horno
+烤箱
+Духовка
+
+Microwave
+Magnetron
+Mikrodalga
+Mikrowelle
+Microondas
+微波炉
+Микроволновка
+
+Pancake
+Pannenkoek
+Krep
+Pfannkuchen
+Crepe
+煎饼
+Блин
+
+Waffle
+Wafel
+Waffle
+Waffel
+Gofre
+华夫饼
+Вафля
+
+Newspaper
+Krant
+Gazete
+Zeitung
+Periódico
+报纸
+Газета
+
+Magazine
+Tijdschrift
+Dergi
+Zeitschrift
+Revista
+杂志
+Журнал
+
+Candle
+Kaars
+Mum
+Kerze
+Vela
+蜡烛
+Свеча
+
+Torch
+Zaklamp
+El feneri
+Taschenlampe
+Linterna
+手电筒
+Фонарик
+
+Gym
+Sportschool
+Spor salonu
+Fitnessstudio
+Gimnasio
+健身房
+Тренажёрный зал
+
+Sauna
+Sauna
+Sauna
+Sauna
+Sauna
+桑拿
+Сауна
+
+Robot
+Robot
+Robot
+Roboter
+Robot
+机器人
+Робот
+
+Alien
+Alien
+Uzaylı
+Außerirdischer
+Extraterrestre
+外星人
+Инопланетянин
+
+Suitcase
+Koffer
+Bavul
+Koffer
+Maleta
+行李箱
+Чемодан
+
+Backpack
+Rugzak
+Sırt çantası
+Rucksack
+Mochila
+背包
+Рюкзак
+
+Popcorn
+Popcorn
+Patlamış mısır
+Popcorn
+Palomitas
+爆米花
+Попкорн
+
+Crisps
+Chips
+Cips
+Chips
+Patatas fritas de bolsa
+薯片
+Чипсы
+
+Perfume
+Parfum
+Parfüm
+Parfüm
+Perfume
+香水
+Духи
+
+Soap
+Zeep
+Sabun
+Seife
+Jabón
+肥皂
+Мыло
+
+Neighbour
+Buurman
+Komşu
+Nachbar
+Vecino
+邻居
+Сосед
+
+Roommate
+Huisgenoot
+Ev arkadaşı
+Mitbewohner
+Compañero de piso
+室友
+Сосед по комнате
+
+Nightmare
+Nachtmerrie
+Kâbus
+Albtraum
+Pesadilla
+噩梦
+Кошмар
+
+Dream
+Droom
+Rüya
+Traum
+Sueño
+梦
+Сон
+
+Photographer
+Fotograaf
+Fotoğrafçı
+Fotograf
+Fotógrafo
+摄影师
+Фотограф
+
+Painter
+Schilder
+Ressam
+Maler
+Pintor
+画家
+Художник
+
+Ferry
+Veerboot
+Feribot
+Fähre
+Ferri
+渡轮
+Паром
+
+Cruise ship
+Cruiseschip
+Yolcu gemisi
+Kreuzfahrtschiff
+Crucero
+邮轮
+Круизный лайнер
+
+Skeleton
+Skelet
+İskelet
+Skelett
+Esqueleto
+骷髅
+Скелет
+
+Mummy
+Mummie
+Mumya
+Mumie
+Momia
+木乃伊
+Мумия
+
+Balloon
+Ballon
+Balon
+Ballon
+Globo
+气球
+Воздушный шар
+
+Kite
+Vlieger
+Uçurtma
+Drachen
+Cometa
+风筝
+Воздушный змей
+
+Hairdresser
+Kapper
+Kuaför
+Friseur
+Peluquero
+理发师
+Парикмахер
+
+Squirrel
+Eekhoorn
+Sincap
+Eichhörnchen
+Ardilla
+松鼠
+Белка
+
+Mouse
+Muis
+Fare
+Maus
+Ratón
+老鼠
+Мышь
+
+Toothbrush
+Tandenborstel
+Diş fırçası
+Zahnbürste
+Cepillo de dientes
+牙刷
+Зубная щётка
+
+Comb
+Kam
+Tarak
+Kamm
+Peine
+梳子
+Расчёска
+
+Salad
+Salade
+Salata
+Salat
+Ensalada
+沙拉
+Салат
+
+Soup
+Soep
+Çorba
+Suppe
+Sopa
+汤
+Суп
+
+Detective
+Detective
+Dedektif
+Detektiv
+Detective
+侦探
+Сыщик
+
+Spy
+Spion
+Casus
+Spion
+Espía
+间谍
+Шпион
+
+cat
+kat
+kedi
+Katze
+gato
+猫
+кошка
+
+elephant
+olifant
+fil
+Elefant
+elefante
+大象
+слон
+
+giraffe
+giraf
+zürafa
+Giraffe
+jirafa
+长颈鹿
+жираф
+
+snail
+slak
+salyangoz
+Schnecke
+caracol
+蜗牛
+улитка
+
+octopus
+octopus
+ahtapot
+Krake
+pulpo
+章鱼
+осьминог
+
+crab
+krab
+yengeç
+Krabbe
+cangrejo
+螃蟹
+краб
+
+butterfly
+vlinder
+kelebek
+Schmetterling
+mariposa
+蝴蝶
+бабочка
+
+penguin
+pinguïn
+penguen
+Pinguin
+pingüino
+企鹅
+пингвин
+
+snake
+slang
+yılan
+Schlange
+serpiente
+蛇
+змея
+
+turtle
+schildpad
+kaplumbağa
+Schildkröte
+tortuga
+乌龟
+черепаха
+
+hedgehog
+egel
+kirpi
+Igel
+erizo
+刺猬
+ёж
+
+duck
+eend
+ördek
+Ente
+pato
+鸭子
+утка
+
+kangaroo
+kangoeroe
+kanguru
+Känguru
+canguro
+袋鼠
+кенгуру
+
+spider
+spin
+örümcek
+Spinne
+araña
+蜘蛛
+паук
+
+shark
+haai
+köpek balığı
+Hai
+tiburón
+鲨鱼
+акула
+
+rabbit
+konijn
+tavşan
+Kaninchen
+conejo
+兔子
+кролик
+
+flamingo
+flamingo
+flamingo
+Flamingo
+flamenco
+火烈鸟
+фламинго
+
+camel
+kameel
+deve
+Kamel
+camello
+骆驼
+верблюд
+
+bee
+bij
+arı
+Biene
+abeja
+蜜蜂
+пчела
+
+crocodile
+krokodil
+timsah
+Krokodil
+cocodrilo
+鳄鱼
+крокодил
+
+banana
+banaan
+muz
+Banane
+plátano
+香蕉
+банан
+
+pizza
+pizza
+pizza
+Pizza
+pizza
+披萨
+пицца
+
+ice cream
+ijs
+dondurma
+Eis
+helado
+冰淇淋
+мороженое
+
+hamburger
+hamburger
+hamburger
+Hamburger
+hamburguesa
+汉堡
+гамбургер
+
+carrot
+wortel
+havuç
+Karotte
+zanahoria
+胡萝卜
+морковь
+
+egg
+ei
+yumurta
+Ei
+huevo
+鸡蛋
+яйцо
+
+cake
+taart
+pasta
+Kuchen
+tarta
+蛋糕
+торт
+
+cheese
+kaas
+peynir
+Käse
+queso
+奶酪
+сыр
+
+pineapple
+ananas
+ananas
+Ananas
+piña
+菠萝
+ананас
+
+sushi
+sushi
+suşi
+Sushi
+sushi
+寿司
+суши
+
+mushroom
+paddenstoel
+mantar
+Pilz
+seta
+蘑菇
+гриб
+
+popcorn
+popcorn
+patlamış mısır
+Popcorn
+palomitas
+爆米花
+попкорн
+
+sandwich
+sandwich
+sandviç
+Sandwich
+sándwich
+三明治
+сэндвич
+
+lollipop
+lolly
+lolipop
+Lutscher
+piruleta
+棒棒糖
+леденец на палочке
+
+grapes
+druiven
+üzüm
+Weintrauben
+uvas
+葡萄
+виноград
+
+watermelon
+watermeloen
+karpuz
+Wassermelone
+sandía
+西瓜
+арбуз
+
+spaghetti
+spaghetti
+spagetti
+Spaghetti
+espaguetis
+意大利细面
+спагетти
+
+doughnut
+donut
+donut
+Donut
+dónut
+甜甜圈
+пончик
+
+Around the house
+In huis
+Evin içinde
+Rund ums Haus
+Por casa
+家居物品
+В доме
+
+chair
+stoel
+sandalye
+Stuhl
+silla
+椅子
+стул
+
+lamp
+lamp
+lamba
+Lampe
+lámpara
+台灯
+лампа
+
+toilet
+toilet
+tuvalet
+Toilette
+váter
+马桶
+унитаз
+
+key
+sleutel
+anahtar
+Schlüssel
+llave
+钥匙
+ключ
+
+bed
+bed
+yatak
+Bett
+cama
+床
+кровать
+
+stairs
+trap
+merdiven
+Treppe
+escaleras
+楼梯
+лестница
+
+teapot
+theepot
+demlik
+Teekanne
+tetera
+茶壶
+заварочный чайник
+
+scissors
+schaar
+makas
+Schere
+tijeras
+剪刀
+ножницы
+
+umbrella
+paraplu
+şemsiye
+Regenschirm
+paraguas
+雨伞
+зонт
+
+clock
+klok
+saat
+Uhr
+reloj
+时钟
+часы
+
+candle
+kaars
+mum
+Kerze
+vela
+蜡烛
+свеча
+
+fridge
+koelkast
+buzdolabı
+Kühlschrank
+nevera
+冰箱
+холодильник
+
+mirror
+spiegel
+ayna
+Spiegel
+espejo
+镜子
+зеркало
+
+washing machine
+wasmachine
+çamaşır makinesi
+Waschmaschine
+lavadora
+洗衣机
+стиральная машина
+
+toothbrush
+tandenborstel
+diş fırçası
+Zahnbürste
+cepillo de dientes
+牙刷
+зубная щётка
+
+frying pan
+koekenpan
+tava
+Bratpfanne
+sartén
+平底锅
+сковорода
+
+sofa
+bank
+koltuk
+Sofa
+sofá
+沙发
+диван
+
+vacuum cleaner
+stofzuiger
+elektrikli süpürge
+Staubsauger
+aspiradora
+吸尘器
+пылесос
+
+aeroplane
+vliegtuig
+uçak
+Flugzeug
+avión
+飞机
+самолёт
+
+tent
+tent
+çadır
+Zelt
+tienda de campaña
+帐篷
+палатка
+
+sailing boat
+zeilboot
+yelkenli
+Segelboot
+velero
+帆船
+парусник
+
+bicycle
+fiets
+bisiklet
+Fahrrad
+bicicleta
+自行车
+велосипед
+
+suitcase
+koffer
+bavul
+Koffer
+maleta
+行李箱
+чемодан
+
+passport
+paspoort
+pasaport
+Reisepass
+pasaporte
+护照
+паспорт
+
+palm tree
+palmboom
+palmiye
+Palme
+palmera
+棕榈树
+пальма
+
+volcano
+vulkaan
+yanardağ
+Vulkan
+volcán
+火山
+вулкан
+
+bridge
+brug
+köprü
+Brücke
+puente
+桥
+мост
+
+lighthouse
+vuurtoren
+deniz feneri
+Leuchtturm
+faro
+灯塔
+маяк
+
+train
+trein
+tren
+Zug
+tren
+火车
+поезд
+
+hot-air balloon
+luchtballon
+sıcak hava balonu
+Heißluftballon
+globo aerostático
+热气球
+аэростат
+
+map
+landkaart
+harita
+Landkarte
+mapa
+地图
+карта
+
+camera
+camera
+fotoğraf makinesi
+Kamera
+cámara
+相机
+фотоаппарат
+
+igloo
+iglo
+i̇glo
+Iglu
+iglú
+冰屋
+иглу
+
+traffic light
+stoplicht
+trafik lambası
+Ampel
+semáforo
+红绿灯
+светофор
+
+helicopter
+helikopter
+helikopter
+Hubschrauber
+helicóptero
+直升机
+вертолёт
+
+pyramid
+piramide
+piramit
+Pyramide
+pirámide
+金字塔
+пирамида
+
+People and jobs
+Mensen en beroepen
+İnsanlar ve meslekler
+Menschen und Berufe
+Gente y oficios
+人物与职业
+Люди и профессии
+
+pirate
+piraat
+korsan
+Pirat
+pirata
+海盗
+пират
+
+chef
+kok
+aşçı
+Koch
+chef
+厨师
+повар
+
+astronaut
+astronaut
+astronot
+Astronaut
+astronauta
+宇航员
+космонавт
+
+clown
+clown
+palyaço
+Clown
+payaso
+小丑
+клоун
+
+king
+koning
+kral
+König
+rey
+国王
+король
+
+firefighter
+brandweerman
+i̇tfaiyeci
+Feuerwehrmann
+bombero
+消防员
+пожарный
+
+ballerina
+ballerina
+balerin
+Ballerina
+bailarina
+芭蕾舞者
+балерина
+
+wizard
+tovenaar
+büyücü
+Zauberer
+mago
+巫师
+волшебник
+
+dentist
+tandarts
+diş hekimi
+Zahnarzt
+dentista
+牙医
+стоматолог
+
+mermaid
+zeemeermin
+deniz kızı
+Meerjungfrau
+sirena
+美人鱼
+русалка
+
+cowboy
+cowboy
+kovboy
+Cowboy
+vaquero
+牛仔
+ковбой
+
+painter
+schilder
+ressam
+Maler
+pintor
+画家
+художник
+
+baby
+baby
+bebek
+Baby
+bebé
+婴儿
+малыш
+
+knight
+ridder
+şövalye
+Ritter
+caballero
+骑士
+рыцарь
+
+vampire
+vampier
+vampir
+Vampir
+vampiro
+吸血鬼
+вампир
+
+snowman
+sneeuwpop
+kardan adam
+Schneemann
+muñeco de nieve
+雪人
+снеговик
+
+Fun and sport
+Plezier en sport
+Eğlence ve spor
+Spaß und Sport
+Ocio y deporte
+娱乐与运动
+Развлечения и спорт
+
+football
+voetbal
+futbol
+Fußball
+fútbol
+足球
+футбол
+
+guitar
+gitaar
+gitar
+Gitarre
+guitarra
+吉他
+гитара
+
+drum
+trommel
+davul
+Trommel
+tambor
+鼓
+барабан
+
+kite
+vlieger
+uçurtma
+Drachen
+cometa
+风筝
+воздушный змей
+
+skateboard
+skateboard
+kaykay
+Skateboard
+monopatín
+滑板
+скейтборд
+
+trophy
+beker
+kupa
+Pokal
+trofeo
+奖杯
+кубок
+
+dice
+dobbelstenen
+zar
+Würfel
+dados
+骰子
+игральные кости
+
+playing cards
+speelkaarten
+i̇skambil kâğıtları
+Spielkarten
+naipes
+扑克牌
+игральные карты
+
+drum kit
+drumstel
+bateri
+Schlagzeug
+batería
+架子鼓
+ударная установка
+
+swing
+schommel
+salıncak
+Schaukel
+columpio
+秋千
+качели
+
+roller coaster
+achtbaan
+hız treni
+Achterbahn
+montaña rusa
+过山车
+американские горки
+
+basketball
+basketbal
+basketbol
+Basketball
+baloncesto
+篮球
+баскетбол
+
+fishing rod
+hengel
+olta
+Angel
+caña de pescar
+鱼竿
+удочка
+
+surfboard
+surfplank
+sörf tahtası
+Surfbrett
+tabla de surf
+冲浪板
+доска для сёрфинга
+
+balloon
+ballon
+balon
+Ballon
+globo
+气球
+воздушный шар
+
+trampoline
+trampoline
+trambolin
+Trampolin
+cama elástica
+蹦床
+батут
+
+bowling
+bowling
+bowling
+Bowling
+bolos
+保龄球
+боулинг
+
+rainbow
+regenboog
+gökkuşağı
+Regenbogen
+arcoíris
+彩虹
+радуга
+
+cactus
+cactus
+kaktüs
+Kaktus
+cactus
+仙人掌
+кактус
+
+moon
+maan
+ay
+Mond
+luna
+月亮
+луна
+
+tornado
+tornado
+hortum
+Tornado
+tornado
+龙卷风
+торнадо
+
+snowflake
+sneeuwvlok
+kar tanesi
+Schneeflocke
+copo de nieve
+雪花
+снежинка
+
+mountain
+berg
+dağ
+Berg
+montaña
+山
+гора
+
+tree
+boom
+ağaç
+Baum
+árbol
+树
+дерево
+
+sunflower
+zonnebloem
+ayçiçeği
+Sonnenblume
+girasol
+向日葵
+подсолнух
+
+cloud
+wolk
+bulut
+Wolke
+nube
+云
+облако
+
+island
+eiland
+ada
+Insel
+isla
+岛屿
+остров
+
+campfire
+kampvuur
+kamp ateşi
+Lagerfeuer
+hoguera
+篝火
+костёр
+
+waterfall
+waterval
+şelale
+Wasserfall
+cascada
+瀑布
+водопад
+
+lightning
+bliksem
+şimşek
+Blitz
+rayo
+闪电
+молния
+
+star
+ster
+yıldız
+Stern
+estrella
+星星
+звезда
+
+shell
+schelp
+deniz kabuğu
+Muschel
+concha
+贝壳
+ракушка
+
+river
+rivier
+nehir
+Fluss
+río
+河
+река
+
+# TropGames: hot potato and categories
+
+Things you find in a fridge
+Dingen die je in een koelkast vindt
+Buzdolabında bulunan şeyler
+Dinge im Kühlschrank
+Cosas que hay en la nevera
+冰箱里的东西
+Что лежит в холодильнике
+
+Animals with four legs
+Dieren met vier poten
+Dört ayaklı hayvanlar
+Tiere mit vier Beinen
+Animales de cuatro patas
+四条腿的动物
+Животные на четырёх лапах
+
+Things you take on holiday
+Dingen die je meeneemt op vakantie
+Tatile götürülen şeyler
+Dinge für den Urlaub
+Cosas que te llevas de vacaciones
+度假带的东西
+Что берут в отпуск
+
+Countries in Europe
+Landen in Europa
+Avrupa ülkeleri
+Länder in Europa
+Países de Europa
+欧洲国家
+Страны Европы
+
+Things that are red
+Dingen die rood zijn
+Kırmızı şeyler
+Rote Dinge
+Cosas rojas
+红色的东西
+Красные вещи
+
+Kinds of fruit
+Soorten fruit
+Meyve çeşitleri
+Obstsorten
+Tipos de fruta
+水果种类
+Виды фруктов
+
+Musical instruments
+Muziekinstrumenten
+Müzik aletleri
+Musikinstrumente
+Instrumentos musicales
+乐器
+Музыкальные инструменты
+
+Sports with a ball
+Sporten met een bal
+Topla oynanan sporlar
+Sportarten mit Ball
+Deportes con pelota
+球类运动
+Игры с мячом
+
+Pizza toppings
+Pizzabeleg
+Pizza malzemeleri
+Pizzabeläge
+Ingredientes de pizza
+披萨配料
+Начинки для пиццы
+
+Things in a bathroom
+Dingen in de badkamer
+Banyodaki şeyler
+Dinge im Badezimmer
+Cosas del baño
+浴室里的东西
+Что есть в ванной
+
+Capital cities
+Hoofdsteden
+Başkentler
+Hauptstädte
+Capitales
+首都
+Столицы
+
+Things that fly
+Dingen die vliegen
+Uçan şeyler
+Dinge, die fliegen
+Cosas que vuelan
+会飞的东西
+Что летает
+
+Jobs
+Beroepen
+Meslekler
+Berufe
+Oficios
+职业
+Профессии
+
+Things with wheels
+Dingen met wielen
+Tekerlekli şeyler
+Dinge mit Rädern
+Cosas con ruedas
+带轮子的东西
+Вещи с колёсами
+
+Superheroes
+Superhelden
+Süper kahramanlar
+Superhelden
+Superhéroes
+超级英雄
+Супергерои
+
+Football clubs
+Voetbalclubs
+Futbol kulüpleri
+Fußballvereine
+Clubes de fútbol
+足球俱乐部
+Футбольные клубы
+
+Vegetables
+Groenten
+Sebzeler
+Gemüsesorten
+Verduras
+蔬菜
+Овощи
+
+Things you do in the morning
+Dingen die je 's ochtends doet
+Sabahları yapılan şeyler
+Dinge, die man morgens tut
+Cosas que haces por la mañana
+早上做的事
+Что делают утром
+
+Car brands
+Automerken
+Araba markaları
+Automarken
+Marcas de coches
+汽车品牌
+Марки машин
+
+Sea animals
+Zeedieren
+Deniz hayvanları
+Meerestiere
+Animales marinos
+海洋动物
+Морские животные
+
+Things that smell bad
+Dingen die stinken
+Kötü kokan şeyler
+Dinge, die stinken
+Cosas que huelen mal
+难闻的东西
+Что плохо пахнет
+
+Singers and bands
+Zangers en bands
+Şarkıcılar ve gruplar
+Sänger und Bands
+Cantantes y grupos
+歌手和乐队
+Певцы и группы
+
+Things in a school bag
+Dingen in een schooltas
+Okul çantasındaki şeyler
+Dinge im Schulranzen
+Cosas en la mochila del cole
+书包里的东西
+Что в школьном рюкзаке
+
+Films
+Films
+Filmler
+Filme
+Películas
+电影
+Фильмы
+
+Ice cream flavours
+IJssmaken
+Dondurma çeşitleri
+Eissorten
+Sabores de helado
+冰淇淋口味
+Вкусы мороженого
+
+Things that are round
+Dingen die rond zijn
+Yuvarlak şeyler
+Runde Dinge
+Cosas redondas
+圆的东西
+Круглые вещи
+
+Board games and card games
+Bordspellen en kaartspellen
+Kutu ve kâğıt oyunları
+Brett- und Kartenspiele
+Juegos de mesa y de cartas
+桌游和纸牌游戏
+Настольные и карточные игры
+
+Excuses for being late
+Smoesjes om te laat te komen
+Geç kalma bahaneleri
+Ausreden fürs Zuspätkommen
+Excusas por llegar tarde
+迟到的借口
+Отговорки за опоздание
+
+Things you plug in
+Dingen die je in het stopcontact steekt
+Fişe takılan şeyler
+Dinge, die man einstöpselt
+Cosas que se enchufan
+要插电的东西
+Что включают в розетку
+
+Countries outside Europe
+Landen buiten Europa
+Avrupa dışındaki ülkeler
+Länder außerhalb Europas
+Países fuera de Europa
+欧洲以外的国家
+Страны вне Европы
+
+Things that make noise
+Dingen die lawaai maken
+Ses çıkaran şeyler
+Dinge, die Lärm machen
+Cosas que hacen ruido
+会发出声音的东西
+Что шумит
+
+Words that rhyme with "day"
+Engelse woorden die rijmen op "day"
+"day" ile kafiyeli İngilizce kelimeler
+Englische Wörter, die sich auf „day“ reimen
+Palabras en inglés que riman con "day"
+与 "day" 押韵的英文单词
+Английские слова в рифму к "day"
+
+Cartoon characters
+Tekenfilmfiguren
+Çizgi film karakterleri
+Zeichentrickfiguren
+Personajes de dibujos animados
+卡通角色
+Герои мультфильмов
+
+Things at an airport
+Dingen op een luchthaven
+Havalimanındaki şeyler
+Dinge am Flughafen
+Cosas de un aeropuerto
+机场里的东西
+Что есть в аэропорту
+
+Things you shouldn't say to your boss
+Dingen die je niet tegen je baas moet zeggen
+Patrona söylenmemesi gereken şeyler
+Dinge, die man dem Chef nicht sagen sollte
+Cosas que no debes decirle a tu jefe
+不该对老板说的话
+Чего не стоит говорить начальнику
+
+Birds
+Vogels
+Kuşlar
+Vögel
+Aves
+鸟类
+Птицы
+
+Things made of wood
+Dingen van hout
+Tahtadan yapılan şeyler
+Dinge aus Holz
+Cosas de madera
+木制的东西
+Деревянные вещи
+
+Breakfast foods
+Ontbijtgerechten
+Kahvaltılıklar
+Frühstücksspeisen
+Comida de desayuno
+早餐食物
+Еда на завтрак
+
+Things you find on a beach
+Dingen op het strand
+Plajda bulunan şeyler
+Dinge am Strand
+Cosas que hay en la playa
+沙滩上的东西
+Что найдёшь на пляже
+
+Parts of the body
+Lichaamsdelen
+Vücut bölümleri
+Körperteile
+Partes del cuerpo
+身体部位
+Части тела
+
+Apps on a phone
+Apps op een telefoon
+Telefon uygulamaları
+Handy-Apps
+Apps del móvil
+手机应用
+Приложения в телефоне
+
+Things in space
+Dingen in de ruimte
+Uzaydaki şeyler
+Dinge im Weltraum
+Cosas del espacio
+太空里的东西
+Что есть в космосе
+
+Desserts
+Toetjes
+Tatlılar
+Desserts
+Postres
+甜点
+Десерты
+
+Things you can break
+Dingen die je kunt breken
+Kırılabilen şeyler
+Dinge, die man kaputtmachen kann
+Cosas que se pueden romper
+能弄坏的东西
+Что можно сломать
+
+Video games
+Videogames
+Video oyunları
+Videospiele
+Videojuegos
+电子游戏
+Видеоигры
+
+Famous buildings
+Beroemde gebouwen
+Ünlü yapılar
+Berühmte Gebäude
+Edificios famosos
+著名建筑
+Знаменитые здания
+
+Things that are cold
+Dingen die koud zijn
+Soğuk şeyler
+Kalte Dinge
+Cosas frías
+冷的东西
+Холодные вещи
+
+An animal
+Een dier
+Bir hayvan
+Ein Tier
+Un animal
+一种动物
+Животное
+
+A country
+Een land
+Bir ülke
+Ein Land
+Un país
+一个国家
+Страна
+
+A city
+Een stad
+Bir şehir
+Eine Stadt
+Una ciudad
+一座城市
+Город
+
+A food
+Iets te eten
+Bir yiyecek
+Ein Essen
+Una comida
+一种食物
+Еда
+
+A drink
+Een drankje
+Bir içecek
+Ein Getränk
+Una bebida
+一种饮料
+Напиток
+
+A first name
+Een voornaam
+Bir ad
+Ein Vorname
+Un nombre de pila
+一个名字
+Имя
+
+A job
+Een beroep
+Bir meslek
+Ein Beruf
+Un oficio
+一种职业
+Профессия
+
+A sport or game
+Een sport of spel
+Bir spor veya oyun
+Ein Sport oder Spiel
+Un deporte o juego
+一项运动或游戏
+Спорт или игра
+
+Something in the kitchen
+Iets in de keuken
+Mutfaktaki bir şey
+Etwas in der Küche
+Algo de la cocina
+厨房里的东西
+Что-то на кухне
+
+Something you wear
+Iets dat je draagt
+Giyilen bir şey
+Etwas zum Anziehen
+Algo que se lleva puesto
+穿戴的东西
+То, что носят
+
+A film or series
+Een film of serie
+Bir film veya dizi
+Ein Film oder eine Serie
+Una película o serie
+一部电影或剧集
+Фильм или сериал
+
+A singer or band
+Een zanger of band
+Bir şarkıcı veya grup
+Ein Sänger oder eine Band
+Un cantante o grupo
+一位歌手或一支乐队
+Певец или группа
+
+Something in a supermarket
+Iets in de supermarkt
+Süpermarketteki bir şey
+Etwas im Supermarkt
+Algo del supermercado
+超市里的东西
+Что-то в супермаркете
+
+Something you can find outside
+Iets dat je buiten vindt
+Dışarıda bulunan bir şey
+Etwas, das man draußen findet
+Algo que se encuentra fuera
+户外能找到的东西
+Что-то на улице
+
+A brand
+Een merk
+Bir marka
+Eine Marke
+Una marca
+一个品牌
+Бренд
+
+Something in a classroom
+Iets in een klaslokaal
+Sınıftaki bir şey
+Etwas im Klassenzimmer
+Algo del aula
+教室里的东西
+Что-то в классе
+
+A hobby
+Een hobby
+Bir hobi
+Ein Hobby
+Una afición
+一种爱好
+Хобби
+
+Something you pack for a trip
+Iets dat je inpakt voor een reis
+Yolculuk için bavula konan bir şey
+Etwas, das man für eine Reise packt
+Algo que metes en la maleta
+旅行要带的东西
+Что берут в поездку
+
+A body part
+Een lichaamsdeel
+Bir vücut bölümü
+Ein Körperteil
+Una parte del cuerpo
+一个身体部位
+Часть тела
+
+A thing you can hold in one hand
+Iets dat in één hand past
+Tek elle tutulabilen bir şey
+Etwas, das man in einer Hand halten kann
+Algo que cabe en una mano
+能单手拿的东西
+То, что можно держать в одной руке
+
+Something that makes noise
+Iets dat geluid maakt
+Ses çıkaran bir şey
+Etwas, das Lärm macht
+Algo que hace ruido
+会发声的东西
+То, что шумит
+
+A famous person
+Een bekend persoon
+Ünlü bir kişi
+Eine berühmte Person
+Una persona famosa
+一位名人
+Знаменитость
+
+A verb
+Een werkwoord
+Bir fiil
+Ein Verb
+Un verbo
+一个动词
+Глагол
+
+Something bigger than a car
+Iets groters dan een auto
+Arabadan büyük bir şey
+Etwas Größeres als ein Auto
+Algo más grande que un coche
+比汽车大的东西
+То, что больше машины
+
+Something you'd find at a party
+Iets dat je op een feest vindt
+Partide bulunan bir şey
+Etwas, das man auf einer Party findet
+Algo que hay en una fiesta
+聚会上能见到的东西
+Что бывает на вечеринке
+
+A plant or tree
+Een plant of boom
+Bir bitki veya ağaç
+Eine Pflanze oder ein Baum
+Una planta o árbol
+一种植物或树
+Растение или дерево
+
+Something you can buy for under 5 euros
+Iets dat minder dan 5 euro kost
+5 eurodan ucuza alınan bir şey
+Etwas für unter 5 Euro
+Algo que cuesta menos de 5 euros
+不到 5 欧元能买到的东西
+Что-то дешевле 5 евро
+
+Something in a hospital
+Iets in een ziekenhuis
+Hastanedeki bir şey
+Etwas im Krankenhaus
+Algo de un hospital
+医院里的东西
+Что-то в больнице
+
+A character from a film or book
+Een personage uit een film of boek
+Bir film veya kitap karakteri
+Eine Figur aus Film oder Buch
+Un personaje de película o libro
+影视或书中角色
+Персонаж фильма или книги
+
+Something that can annoy you
+Iets dat je kan ergeren
+Sinir bozabilen bir şey
+Etwas, das nerven kann
+Algo que puede molestarte
+让人恼火的东西
+То, что раздражает
+
