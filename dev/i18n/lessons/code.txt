@@ -33658,3 +33658,4433 @@ Zusatzprojekt
 Proyecto extra
 附加项目
 Дополнительный проект
+
+# JavaScript short lessons, glossary and older games
+
+Variables and types
+Variabelen en typen
+Değişkenler ve türler
+Variablen und Typen
+Variables y tipos
+变量与类型
+Переменные и типы
+
+A variable is a name for a value.
+Een variabele is een naam voor een waarde.
+Değişken, bir değere verilen addır.
+Eine Variable ist ein Name für einen Wert.
+Una variable es un nombre para un valor.
+变量是一个值的名字。
+Переменная — это имя для значения.
+
+<1>const</1> keeps the same value. <2>let</2> can change.
+<1>const</1> houdt dezelfde waarde. <2>let</2> kan veranderen.
+<1>const</1> aynı değeri korur. <2>let</2> değişebilir.
+<1>const</1> behält denselben Wert. <2>let</2> kann sich ändern.
+<1>const</1> mantiene el mismo valor. <2>let</2> puede cambiar.
+<1>const</1> 保持同一个值。<2>let</2> 可以改变。
+<1>const</1> хранит одно значение. <2>let</2> может меняться.
+
+Text is a <1>string</1>. <2>5</2> is a <3>number</3>. <4>true</4> is a <5>boolean</5>.
+Tekst is een <1>string</1>. <2>5</2> is een <3>number</3>. <4>true</4> is een <5>boolean</5>.
+Metin bir <1>string</1>'tir. <2>5</2> bir <3>number</3>'dır. <4>true</4> bir <5>boolean</5>'dır.
+Text ist ein <1>string</1>. <2>5</2> ist eine <3>number</3>. <4>true</4> ist ein <5>boolean</5>.
+El texto es un <1>string</1>. <2>5</2> es un <3>number</3>. <4>true</4> es un <5>boolean</5>.
+文本是 <1>string</1>。<2>5</2> 是 <3>number</3>。<4>true</4> 是 <5>boolean</5>。
+Текст — это <1>string</1>. <2>5</2> — это <3>number</3>. <4>true</4> — это <5>boolean</5>.
+
+<1>typeof</1> tells you the type.
+<1>typeof</1> vertelt je het type.
+<1>typeof</1> sana türü söyler.
+<1>typeof</1> verrät dir den Typ.
+<1>typeof</1> te dice el tipo.
+<1>typeof</1> 告诉你类型。
+<1>typeof</1> показывает тип.
+
+Use const unless the value changes
+Gebruik const tenzij de waarde verandert
+Değer değişmiyorsa const kullan
+Nutze const, außer der Wert ändert sich
+Usa const salvo que el valor cambie
+除非值会变，否则用 const
+Берите const, если значение не меняется
+
+Text needs quotes, numbers don't
+Tekst heeft aanhalingstekens nodig, getallen niet
+Metin tırnak ister, sayılar istemez
+Text braucht Anführungszeichen, Zahlen nicht
+El texto lleva comillas, los números no
+文本要加引号，数字不用
+Тексту нужны кавычки, числам — нет
+
+Functions and arrow functions
+Functies en arrow functions
+Fonksiyonlar ve ok fonksiyonları
+Funktionen und Pfeilfunktionen
+Funciones y funciones flecha
+函数与箭头函数
+Функции и стрелочные функции
+
+A function is a set of steps with a name.
+Een functie is een reeks stappen met een naam.
+Fonksiyon, adı olan bir adımlar dizisidir.
+Eine Funktion ist eine benannte Folge von Schritten.
+Una función es un conjunto de pasos con nombre.
+函数是一组有名字的步骤。
+Функция — это набор шагов с именем.
+
+You give it inputs. <1>return</1> gives back a result.
+Je geeft er invoer aan. <1>return</1> geeft een resultaat terug.
+Ona girdi verirsin. <1>return</1> sonucu geri verir.
+Du gibst ihr Eingaben. <1>return</1> liefert ein Ergebnis zurück.
+Le das entradas. <1>return</1> devuelve un resultado.
+你给它输入。<1>return</1> 返回结果。
+Ей передают данные. <1>return</1> возвращает результат.
+
+An arrow function is a shorter way to write it.
+Een arrow function is een kortere schrijfwijze.
+Ok fonksiyonu daha kısa bir yazım biçimidir.
+Eine Pfeilfunktion ist eine kürzere Schreibweise.
+Una función flecha es una forma más corta.
+箭头函数是更简短的写法。
+Стрелочная функция — более короткая запись.
+
+return hands a value back
+return geeft een waarde terug
+return bir değer döndürür
+return gibt einen Wert zurück
+return devuelve un valor
+return 把值交回来
+return отдаёт значение обратно
+
+Call a function with brackets: area(3, 4)
+Roep een functie aan met haakjes: area(3, 4)
+Fonksiyonu parantezle çağır: area(3, 4)
+Rufe eine Funktion mit Klammern auf: area(3, 4)
+Llama a una función con paréntesis: area(3, 4)
+用括号调用函数：area(3, 4)
+Вызывайте функцию со скобками: area(3, 4)
+
+Arrays and their methods
+Arrays en hun methoden
+Diziler ve metotları
+Arrays und ihre Methoden
+Arrays y sus métodos
+数组及其方法
+Массивы и их методы
+
+An array is a list.
+Een array is een lijst.
+Dizi bir listedir.
+Ein Array ist eine Liste.
+Un array es una lista.
+数组就是列表。
+Массив — это список.
+
+<1>push</1> adds to the end. <2>map</2> changes every item. <3>filter</3> keeps some.
+<1>push</1> voegt achteraan toe. <2>map</2> verandert elk item. <3>filter</3> houdt er een paar.
+<1>push</1> sona ekler. <2>map</2> her öğeyi değiştirir. <3>filter</3> bazılarını tutar.
+<1>push</1> hängt hinten an. <2>map</2> ändert jedes Element. <3>filter</3> behält manche.
+<1>push</1> añade al final. <2>map</2> cambia cada elemento. <3>filter</3> conserva algunos.
+<1>push</1> 添加到末尾。<2>map</2> 改变每一项。<3>filter</3> 保留一部分。
+<1>push</1> добавляет в конец. <2>map</2> меняет каждый элемент. <3>filter</3> оставляет часть.
+
+The first item is list[0]
+Het eerste item is list[0]
+İlk öğe list[0]'dır
+Das erste Element ist list[0]
+El primer elemento es list[0]
+第一项是 list[0]
+Первый элемент — list[0]
+
+map and filter make new arrays
+map en filter maken nieuwe arrays
+map ve filter yeni dizi oluşturur
+map und filter erzeugen neue Arrays
+map y filter crean arrays nuevos
+map 和 filter 生成新数组
+map и filter создают новые массивы
+
+Objects and destructuring
+Objecten en destructuring
+Nesneler ve yapı bozma
+Objekte und Destructuring
+Objetos y desestructuración
+对象与解构
+Объекты и деструктуризация
+
+An object holds named values.
+Een object bevat waarden met een naam.
+Nesne, adlandırılmış değerler tutar.
+Ein Objekt enthält benannte Werte.
+Un objeto guarda valores con nombre.
+对象保存带名字的值。
+Объект хранит именованные значения.
+
+Read one with a dot: <1>user.name</1>.
+Lees er een met een punt: <1>user.name</1>.
+Birini nokta ile oku: <1>user.name</1>.
+Lies einen mit Punkt: <1>user.name</1>.
+Lee uno con un punto: <1>user.name</1>.
+用点号读取：<1>user.name</1>。
+Читайте через точку: <1>user.name</1>.
+
+Destructuring copies values into variables in one step.
+Destructuring kopieert waarden in één stap naar variabelen.
+Yapı bozma, değerleri tek adımda değişkenlere kopyalar.
+Destructuring kopiert Werte in einem Schritt in Variablen.
+La desestructuración copia valores a variables en un paso.
+解构一步把值复制到变量里。
+Деструктуризация за один шаг копирует значения в переменные.
+
+Keys are names, values are anything
+Sleutels zijn namen, waarden zijn alles
+Anahtarlar addır, değerler her şey olabilir
+Schlüssel sind Namen, Werte beliebig
+Las claves son nombres; los valores, lo que sea
+键是名字，值可以是任何东西
+Ключи — имена, значения — что угодно
+
+const { age } = user takes out age
+const { age } = user haalt age eruit
+const { age } = user, age'i çıkarır
+const { age } = user holt age heraus
+const { age } = user saca age
+const { age } = user 取出 age
+const { age } = user достаёт age
+
+Equality and coercion
+Gelijkheid en typeconversie
+Eşitlik ve tür dönüşümü
+Gleichheit und Typumwandlung
+Igualdad y coerción
+相等与类型转换
+Равенство и приведение типов
+
+<1>===</1> asks: same type and same value?
+<1>===</1> vraagt: zelfde type en zelfde waarde?
+<1>===</1> sorar: aynı tür ve aynı değer mi?
+<1>===</1> fragt: gleicher Typ und gleicher Wert?
+<1>===</1> pregunta: ¿mismo tipo y mismo valor?
+<1>===</1> 问：类型和值都相同吗？
+<1>===</1> спрашивает: тот же тип и то же значение?
+
+<1>==</1> converts types first. That causes surprises.
+<1>==</1> zet eerst types om. Dat geeft verrassingen.
+<1>==</1> önce türleri dönüştürür. Bu sürprizlere yol açar.
+<1>==</1> wandelt zuerst Typen um. Das sorgt für Überraschungen.
+<1>==</1> convierte los tipos primero. Eso da sorpresas.
+<1>==</1> 会先转换类型，容易出意外。
+<1>==</1> сначала приводит типы. Отсюда сюрпризы.
+
+So use <1>===</1>.
+Gebruik dus <1>===</1>.
+O yüzden <1>===</1> kullan.
+Also nimm <1>===</1>.
+Así que usa <1>===</1>.
+所以用 <1>===</1>。
+Поэтому используйте <1>===</1>.
+
+Prefer === and !==
+Kies liever === en !==
+=== ve !== tercih et
+Bevorzuge === und !==
+Prefiere === y !==
+优先用 === 和 !==
+Предпочитайте === и !==
+
++ with text joins, - does maths
++ met tekst plakt samen, - rekent
+Metinle + birleştirir, - hesap yapar
++ mit Text verbindet, - rechnet
++ con texto une, - calcula
++ 遇到文本会拼接，- 做运算
++ с текстом склеивает, - считает
+
+Async code: promises and await
+Async code: promises en await
+Asenkron kod: promise'ler ve await
+Async-Code: Promises und await
+Código asíncrono: promesas y await
+异步代码：promise 与 await
+Асинхронный код: промисы и await
+
+Some work takes time, like loading from the web.
+Sommige dingen kosten tijd, zoals laden van het web.
+Bazı işler zaman alır, örneğin web'den yükleme.
+Manches dauert, etwa das Laden aus dem Web.
+Algunas tareas tardan, como cargar de la web.
+有些事需要时间，比如从网络加载。
+Некоторые вещи требуют времени, например загрузка из сети.
+
+A promise is a value that arrives later.
+Een promise is een waarde die later komt.
+Promise, sonradan gelecek bir değerdir.
+Ein Promise ist ein Wert, der später kommt.
+Una promesa es un valor que llega más tarde.
+promise 是稍后才到的值。
+Промис — значение, которое придёт позже.
+
+Inside an <1>async</1> function, <2>await</2> waits for it.
+In een <1>async</1>-functie wacht <2>await</2> erop.
+<1>async</1> bir fonksiyonda <2>await</2> onu bekler.
+In einer <1>async</1>-Funktion wartet <2>await</2> darauf.
+Dentro de una función <1>async</1>, <2>await</2> la espera.
+在 <1>async</1> 函数里，<2>await</2> 会等它。
+Внутри <1>async</1>-функции <2>await</2> ждёт его.
+
+await works inside async functions
+await werkt binnen async-functies
+await async fonksiyonlarda çalışır
+await funktioniert in async-Funktionen
+await funciona en funciones async
+await 在 async 函数内使用
+await работает внутри async-функций
+
+Use try and catch for errors
+Gebruik try en catch voor fouten
+Hatalar için try ve catch kullan
+Nutze try und catch für Fehler
+Usa try y catch para errores
+用 try 和 catch 处理错误
+Для ошибок используйте try и catch
+
+Hoisting
+Hoisting
+Hoisting (yukarı taşıma)
+Hoisting
+Hoisting (elevación)
+变量提升
+Поднятие (hoisting)
+
+Declarations are moved to the top of their scope before code runs
+Declaraties gaan naar het begin van hun scope voordat de code draait
+Bildirimler, kod çalışmadan önce kapsamın başına taşınır
+Deklarationen wandern vor der Ausführung an den Anfang ihres Gültigkeitsbereichs
+Las declaraciones suben al inicio de su ámbito antes de ejecutar
+代码运行前，声明会被提升到作用域顶部
+Объявления поднимаются в начало области до выполнения кода
+
+Closure
+Closure
+Closure (kapanış)
+Closure
+Clausura
+闭包
+Замыкание
+
+A function that remembers variables from where it was created
+Een functie die variabelen onthoudt van waar ze gemaakt is
+Oluşturulduğu yerin değişkenlerini hatırlayan fonksiyon
+Eine Funktion, die sich Variablen ihres Entstehungsorts merkt
+Una función que recuerda variables de donde se creó
+记住创建处变量的函数
+Функция, помнящая переменные места своего создания
+
+An object representing a value that will be ready later
+Een object voor een waarde die later klaar is
+Sonradan hazır olacak değeri temsil eden nesne
+Ein Objekt für einen Wert, der später bereit ist
+Un objeto que representa un valor que llegará
+代表稍后就绪的值的对象
+Объект для значения, которое будет готово позже
+
+Callback
+Callback
+Geri çağırma
+Callback
+Retrollamada
+回调
+Колбэк
+
+A function passed into another function to be called later
+Een functie die je aan een andere geeft om later aan te roepen
+Sonra çağrılmak üzere başka fonksiyona verilen fonksiyon
+Eine Funktion, die einer anderen übergeben und später aufgerufen wird
+Función que se pasa a otra para llamarla después
+传给另一个函数、稍后调用的函数
+Функция, переданная другой для вызова позже
+
+Event loop
+Event loop
+Olay döngüsü
+Event-Loop
+Bucle de eventos
+事件循环
+Цикл событий
+
+Runs queued tasks one at a time after the current code finishes
+Voert wachtende taken één voor één uit na de huidige code
+Sıradaki işleri, mevcut kod bitince tek tek çalıştırır
+Führt wartende Aufgaben nacheinander nach dem aktuellen Code aus
+Ejecuta tareas en cola una a una al acabar el código actual
+当前代码结束后逐个执行排队任务
+Выполняет задачи из очереди по одной после текущего кода
+
+Unpacking values: const { a } = obj
+Waarden uitpakken: const { a } = obj
+Değerleri açma: const { a } = obj
+Werte entpacken: const { a } = obj
+Desempaquetar valores: const { a } = obj
+解包值：const { a } = obj
+Распаковка значений: const { a } = obj
+
+Spread syntax
+Spread-syntax
+Spread sözdizimi
+Spread-Syntax
+Sintaxis spread
+展开语法
+Spread-синтаксис
+
+... expands an array or object in place
+... spreidt een array of object ter plekke uit
+... bir diziyi veya nesneyi yerinde açar
+... entfaltet ein Array oder Objekt an Ort und Stelle
+... expande un array u objeto en su sitio
+... 就地展开数组或对象
+... разворачивает массив или объект на месте
+
+Template literal
+Template literal
+Şablon dizgesi
+Template-Literal
+Plantilla literal
+模板字符串
+Шаблонная строка
+
+A backtick string that can hold ${expressions}
+Een backtick-string die ${expressies} kan bevatten
+${ifade} tutabilen ters tırnaklı dizge
+Ein Backtick-String mit ${Ausdrücken}
+Cadena con acentos graves que admite ${expresiones}
+可嵌入 ${表达式} 的反引号字符串
+Строка в обратных кавычках с ${выражениями}
+
+Arrow function
+Arrow function
+Ok fonksiyonu
+Pfeilfunktion
+Función flecha
+箭头函数
+Стрелочная функция
+
+Short function syntax: (a) => a * 2
+Korte functiesyntax: (a) => a * 2
+Kısa fonksiyon yazımı: (a) => a * 2
+Kurze Funktionssyntax: (a) => a * 2
+Sintaxis corta de función: (a) => a * 2
+简短函数写法：(a) => a * 2
+Краткая запись функции: (a) => a * 2
+
+Truthy
+Truthy
+Doğru sayılan
+Truthy
+Verdadero (truthy)
+真值
+Истинное (truthy)
+
+A value that counts as true in a condition
+Een waarde die in een voorwaarde als waar telt
+Koşulda doğru sayılan değer
+Ein Wert, der in Bedingungen als wahr gilt
+Un valor que cuenta como verdadero en una condición
+在条件中视为真的值
+Значение, считающееся истинным в условии
+
+The tree of objects a browser builds from HTML
+De boom van objecten die een browser uit HTML bouwt
+Tarayıcının HTML'den kurduğu nesne ağacı
+Der Objektbaum, den ein Browser aus HTML baut
+El árbol de objetos que el navegador crea del HTML
+浏览器根据 HTML 构建的对象树
+Дерево объектов, которое браузер строит из HTML
+
+A text format for data: {"a": 1}
+Een tekstformaat voor data: {"a": 1}
+Veri için metin biçimi: {"a": 1}
+Ein Textformat für Daten: {"a": 1}
+Formato de texto para datos: {"a": 1}
+一种数据文本格式：{"a": 1}
+Текстовый формат данных: {"a": 1}
+
+Declares a block-scoped variable that can change
+Declareert een blokgebonden variabele die kan veranderen
+Değişebilen, blok kapsamlı bir değişken tanımlar
+Deklariert eine blockgebundene, änderbare Variable
+Declara una variable de bloque que puede cambiar
+声明可改变的块级变量
+Объявляет блочную переменную, которую можно менять
+
+Declares a block-scoped binding that can't be reassigned
+Declareert een blokgebonden binding die niet opnieuw kan worden toegewezen
+Yeniden atanamayan blok kapsamlı bağ tanımlar
+Deklariert eine blockgebundene, nicht neu zuweisbare Bindung
+Declara un enlace de bloque que no se puede reasignar
+声明不可重新赋值的块级绑定
+Объявляет блочную привязку без переназначения
+
+Types
+Typen
+Türler
+Typen
+Tipos
+类型
+Типы
+
+JavaScript has a single number type for integers and decimals. typeof returns the lowercase string "number".
+JavaScript heeft één getaltype voor gehele en kommagetallen. typeof geeft de string "number" in kleine letters.
+JavaScript'te tam ve ondalık sayılar için tek sayı türü vardır. typeof küçük harfli "number" dizgesini döndürür.
+JavaScript hat nur einen Zahlentyp für Ganz- und Kommazahlen. typeof liefert den kleingeschriebenen String "number".
+JavaScript tiene un solo tipo numérico para enteros y decimales. typeof devuelve la cadena en minúsculas "number".
+JavaScript 的整数和小数是同一种数字类型。typeof 返回小写字符串 "number"。
+В JavaScript один числовой тип для целых и дробных. typeof возвращает строку "number" строчными.
+
+Coercion
+Typeconversie
+Tür dönüşümü
+Typumwandlung
+Coerción
+类型转换
+Приведение типов
+
+If either side of + is a string, JavaScript converts the other side to a string and concatenates.
+Is een kant van + een string, dan maakt JavaScript van de andere ook een string en plakt ze samen.
++ işaretinin bir tarafı dizgeyse JavaScript diğerini de dizgeye çevirip birleştirir.
+Ist eine Seite von + ein String, wandelt JavaScript die andere um und verkettet.
+Si un lado de + es una cadena, JavaScript convierte el otro y los concatena.
+只要 + 一侧是字符串，JavaScript 就把另一侧转成字符串并拼接。
+Если одна сторона + — строка, JavaScript превращает вторую в строку и склеивает.
+
+- only works on numbers, so "5" is converted to 5. Only + has the special string behaviour.
+- werkt alleen op getallen, dus "5" wordt 5. Alleen + heeft het speciale stringgedrag.
+- yalnızca sayılarla çalışır, bu yüzden "5" 5'e çevrilir. Özel dizge davranışı yalnızca +'dadır.
+- funktioniert nur mit Zahlen, also wird "5" zu 5. Nur + verhält sich bei Strings besonders.
+- solo funciona con números, así que "5" se convierte en 5. Solo + trata las cadenas de forma especial.
+- 只用于数字，所以 "5" 会转成 5。只有 + 有字符串特殊行为。
+- работает только с числами, поэтому "5" станет 5. Особое поведение со строками есть только у +.
+
+push adds to the end of the array. const stops you reassigning a, but the array itself can still change.
+push voegt achteraan de array toe. const voorkomt opnieuw toewijzen van a, maar de array zelf kan wel veranderen.
+push dizinin sonuna ekler. const a'nın yeniden atanmasını engeller ama dizinin kendisi değişebilir.
+push hängt ans Ende an. const verhindert Neuzuweisung von a, das Array selbst kann sich aber ändern.
+push añade al final. const impide reasignar a, pero el array sí puede cambiar.
+push 在数组末尾添加。const 禁止给 a 重新赋值，但数组本身仍可改变。
+push добавляет в конец. const запрещает переназначить a, но сам массив меняться может.
+
+% returns the remainder: 10 = 4 * 2 + 2.
+% geeft de rest: 10 = 4 * 2 + 2.
+% kalanı döndürür: 10 = 4 * 2 + 2.
+% liefert den Rest: 10 = 4 * 2 + 2.
+% devuelve el resto: 10 = 4 * 2 + 2.
+% 返回余数：10 = 4 * 2 + 2。
+% возвращает остаток: 10 = 4 * 2 + 2.
+
+Backtick strings are template literals: ${...} inserts the value of the expression.
+Backtick-strings zijn template literals: ${...} voegt de waarde van de expressie in.
+Ters tırnaklı dizgeler şablondur: ${...} ifadenin değerini yerleştirir.
+Backtick-Strings sind Template-Literale: ${...} fügt den Wert des Ausdrucks ein.
+Las cadenas con acentos graves son plantillas: ${...} inserta el valor.
+反引号字符串是模板字符串：${...} 插入表达式的值。
+Строки в обратных кавычках — шаблоны: ${...} вставляет значение выражения.
+
+Booleans
+Booleans
+Mantıksal değerler
+Booleans
+Booleanos
+布尔值
+Логические значения
+
+The empty string is falsy, along with 0, NaN, null, undefined and false.
+De lege string is falsy, net als 0, NaN, null, undefined en false.
+Boş dizge; 0, NaN, null, undefined ve false gibi yanlış sayılır.
+Der leere String ist falsy, wie 0, NaN, null, undefined und false.
+La cadena vacía es falsa, como 0, NaN, null, undefined y false.
+空字符串是假值，0、NaN、null、undefined、false 也一样。
+Пустая строка — ложна, как 0, NaN, null, undefined и false.
+
+map makes a new array by calling the function on every item; join glues the items with a comma.
+map maakt een nieuwe array door de functie op elk item te zetten; join plakt ze met een komma.
+map her öğede fonksiyonu çağırıp yeni dizi yapar; join öğeleri virgülle birleştirir.
+map erzeugt ein neues Array, indem es die Funktion je Element aufruft; join verbindet mit Komma.
+map crea un array nuevo aplicando la función a cada elemento; join los une con coma.
+map 对每项调用函数生成新数组；join 用逗号连接。
+map создаёт новый массив, вызывая функцию для каждого; join склеивает запятой.
+
+Numbers are binary floating point, so 0.1 + 0.2 is 0.30000000000000004. Compare with a small tolerance instead.
+Getallen zijn binaire kommagetallen, dus 0.1 + 0.2 is 0.30000000000000004. Vergelijk met een kleine marge.
+Sayılar ikili kayan noktalıdır, bu yüzden 0.1 + 0.2 = 0.30000000000000004. Küçük bir toleransla karşılaştır.
+Zahlen sind binäre Gleitkommazahlen, daher ist 0.1 + 0.2 = 0.30000000000000004. Vergleiche mit kleiner Toleranz.
+Los números son de coma flotante binaria: 0.1 + 0.2 es 0.30000000000000004. Compara con una tolerancia pequeña.
+数字是二进制浮点数，所以 0.1 + 0.2 是 0.30000000000000004。请用小误差比较。
+Числа — двоичные с плавающей точкой, поэтому 0.1 + 0.2 = 0.30000000000000004. Сравнивайте с допуском.
+
+Equality
+Gelijkheid
+Eşitlik
+Gleichheit
+Igualdad
+相等
+Равенство
+
+== converts types before comparing; === requires the same type and value. Prefer === to avoid surprises.
+== zet types om vóór het vergelijken; === eist hetzelfde type en dezelfde waarde. Kies === om verrassingen te vermijden.
+== karşılaştırmadan önce türleri dönüştürür; === aynı tür ve değer ister. Sürprizden kaçınmak için === kullan.
+== wandelt Typen vor dem Vergleich um; === verlangt gleichen Typ und Wert. Nimm ===, um Überraschungen zu vermeiden.
+== convierte tipos antes de comparar; === exige mismo tipo y valor. Usa === para evitar sorpresas.
+== 比较前会转换类型；=== 要求类型和值都相同。用 === 避免意外。
+== приводит типы перед сравнением; === требует тот же тип и значение. Берите ===, чтобы не удивляться.
+
+A famous historical bug kept for compatibility: typeof null is "object". Check for null with x === null.
+Een beroemde oude bug die voor compatibiliteit blijft: typeof null is "object". Controleer op null met x === null.
+Uyumluluk için korunan ünlü eski bir hata: typeof null "object" verir. null'ı x === null ile kontrol et.
+Ein berühmter alter Fehler, aus Kompatibilität behalten: typeof null ist "object". Prüfe null mit x === null.
+Un famoso error histórico que se mantiene: typeof null es "object". Comprueba null con x === null.
+为兼容而保留的著名历史 bug：typeof null 是 "object"。用 x === null 检查 null。
+Знаменитый старый баг ради совместимости: typeof null — "object". Проверяйте x === null.
+
+By default sort compares items as strings, and "10" comes before "3". Pass (a, b) => a - b to sort numbers.
+Standaard vergelijkt sort items als strings, en "10" komt vóór "3". Geef (a, b) => a - b mee om getallen te sorteren.
+sort varsayılan olarak öğeleri dizge gibi karşılaştırır ve "10" "3"ten önce gelir. Sayıları sıralamak için (a, b) => a - b ver.
+Standardmäßig vergleicht sort als Strings, "10" kommt vor "3". Für Zahlen (a, b) => a - b übergeben.
+Por defecto sort compara como texto, y "10" va antes que "3". Pasa (a, b) => a - b para números.
+sort 默认按字符串比较，"10" 排在 "3" 前。数字排序请传 (a, b) => a - b。
+По умолчанию sort сравнивает как строки, и "10" идёт раньше "3". Для чисел передайте (a, b) => a - b.
+
+A declared variable with no value is undefined. null is only there when you assign it yourself.
+Een gedeclareerde variabele zonder waarde is undefined. null krijg je alleen als je het zelf toewijst.
+Değeri olmayan tanımlı değişken undefined'dır. null yalnızca sen atarsan olur.
+Eine deklarierte Variable ohne Wert ist undefined. null gibt es nur, wenn du es zuweist.
+Una variable declarada sin valor es undefined. null solo existe si tú lo asignas.
+声明了但没赋值的变量是 undefined。只有自己赋值才是 null。
+Объявленная переменная без значения — undefined. null бывает, только если присвоить самому.
+
+filter keeps items where the callback is truthy. n % 2 is 1 (truthy) for odd numbers and 0 (falsy) for even.
+filter houdt items waarvoor de callback truthy is. n % 2 is 1 (truthy) voor oneven en 0 (falsy) voor even getallen.
+filter, geri çağırımın doğru döndüğü öğeleri tutar. n % 2 tekler için 1 (doğru), çiftler için 0 (yanlış) olur.
+filter behält Elemente, bei denen der Callback truthy ist. n % 2 ist 1 (truthy) bei ungeraden, 0 (falsy) bei geraden Zahlen.
+filter conserva los elementos en que la función da verdadero. n % 2 es 1 para impares y 0 para pares.
+filter 保留回调为真的项。奇数时 n % 2 是 1（真），偶数时是 0（假）。
+filter оставляет элементы, где колбэк истинен. n % 2 равно 1 для нечётных и 0 для чётных.
+
+References
+Referenties
+Referanslar
+Referenzen
+Referencias
+引用
+Ссылки
+
+Objects are passed by reference: o and p point to the same object. Copy with { ...o } if you need a separate one.
+Objecten worden per referentie doorgegeven: o en p wijzen naar hetzelfde object. Kopieer met { ...o } als je een aparte nodig hebt.
+Nesneler referansla geçer: o ve p aynı nesneyi gösterir. Ayrı kopya gerekiyorsa { ...o } kullan.
+Objekte werden als Referenz übergeben: o und p zeigen aufs selbe Objekt. Kopiere mit { ...o }.
+Los objetos se pasan por referencia: o y p apuntan al mismo. Copia con { ...o } si necesitas otro.
+对象按引用传递：o 和 p 指向同一对象。需要独立副本用 { ...o }。
+Объекты передаются по ссылке: o и p указывают на один. Для копии используйте { ...o }.
+
+Operators
+Operatoren
+Operatörler
+Operatoren
+Operadores
+运算符
+Операторы
+
+|| falls back on any falsy value, including 0. ?? only falls back on null or undefined, so 0 is kept.
+|| valt terug bij elke falsy waarde, ook 0. ?? alleen bij null of undefined, dus 0 blijft.
+||, 0 dahil her yanlış değerde yedeğe geçer. ?? yalnızca null veya undefined'da geçer, 0 korunur.
+|| greift bei jedem falsy-Wert, auch 0. ?? nur bei null oder undefined, 0 bleibt also.
+|| usa el alternativo con cualquier valor falso, incluido 0. ?? solo con null o undefined, así que 0 se conserva.
+|| 遇到任何假值（含 0）都取备选；?? 只在 null 或 undefined 时取备选，0 保留。
+|| берёт запасное при любом ложном, включая 0. ?? — только при null или undefined, 0 останется.
+
+var is function-scoped, so all three callbacks share one i. They run after the loop finishes, when i is 3. With let you'd get 0, 1, 2.
+var is functiegebonden, dus alle drie callbacks delen één i. Ze draaien na de lus, als i 3 is. Met let krijg je 0, 1, 2.
+var fonksiyon kapsamlıdır, üç geri çağırım tek i'yi paylaşır. Döngü bitince, i 3 iken çalışırlar. let ile 0, 1, 2 alırdın.
+var gilt für die ganze Funktion, alle drei Callbacks teilen ein i. Sie laufen nach der Schleife, wenn i 3 ist. Mit let wäre es 0, 1, 2.
+var tiene ámbito de función: las tres funciones comparten una i y corren al acabar el bucle, con i = 3. Con let saldría 0, 1, 2.
+var 是函数作用域，三个回调共用一个 i，循环结束后运行时 i 为 3。用 let 会得到 0、1、2。
+var действует на всю функцию, у трёх колбэков общий i; они выполняются после цикла, когда i = 3. С let было бы 0, 1, 2.
+
+NaN is the only value not equal to itself. Use Number.isNaN(x) to test for it.
+NaN is de enige waarde die niet gelijk is aan zichzelf. Test met Number.isNaN(x).
+NaN kendine eşit olmayan tek değerdir. Number.isNaN(x) ile test et.
+NaN ist der einzige Wert, der nicht sich selbst gleicht. Teste mit Number.isNaN(x).
+NaN es el único valor distinto de sí mismo. Usa Number.isNaN(x).
+NaN 是唯一不等于自身的值。用 Number.isNaN(x) 检测。
+NaN — единственное значение, не равное себе. Проверяйте Number.isNaN(x).
+
++ turns both arrays into strings ("" each) and concatenates them, so the result is the empty string.
++ maakt van beide arrays strings (elk "") en plakt ze samen, dus het resultaat is de lege string.
++ iki diziyi de dizgeye çevirip (her biri "") birleştirir; sonuç boş dizgedir.
++ macht beide Arrays zu Strings (je "") und verkettet sie, also ist das Ergebnis leer.
++ convierte ambos arrays en cadenas ("" cada uno) y las une: el resultado es la cadena vacía.
++ 把两个数组都转成字符串（各为 ""）再拼接，结果是空字符串。
++ превращает оба массива в строки ("") и склеивает, получается пустая строка.
+
+The rest pattern collects every property that wasn't picked out by name.
+Het restpatroon verzamelt elke eigenschap die niet bij naam is uitgepakt.
+Rest kalıbı, adıyla alınmayan tüm özellikleri toplar.
+Das Rest-Muster sammelt alle nicht namentlich entnommenen Eigenschaften.
+El patrón rest recoge toda propiedad no extraída por nombre.
+剩余模式收集所有未按名字取出的属性。
+Rest-шаблон собирает все свойства, не взятые по имени.
+
++"a" is the unary plus: it tries to turn "a" into a number and gets NaN, which is then joined as text.
++"a" is de unaire plus: hij probeert "a" een getal te maken en krijgt NaN, dat dan als tekst wordt geplakt.
++"a" tekli artıdır: "a"yı sayıya çevirmeyi dener, NaN alır ve sonra metin olarak eklenir.
++"a" ist das unäre Plus: Es will "a" zur Zahl machen, erhält NaN, das dann als Text angehängt wird.
++"a" es el más unario: intenta convertir "a" en número, da NaN y luego se une como texto.
++"a" 是一元加号：尝试把 "a" 转成数字得到 NaN，再作为文本拼接。
++"a" — унарный плюс: пытается сделать из "a" число, получает NaN и склеивает его как текст.
+
+Synchronous code runs first (1, 4). Then the microtask queue (promise callbacks) runs before the next macrotask (setTimeout).
+Synchrone code draait eerst (1, 4). Dan de microtask-wachtrij (promise-callbacks), vóór de volgende macrotask (setTimeout).
+Önce eşzamanlı kod çalışır (1, 4). Sonra mikro görev kuyruğu (promise geri çağırımları), sonraki makro görevden (setTimeout) önce.
+Zuerst läuft synchroner Code (1, 4). Dann die Microtask-Queue (Promise-Callbacks) vor der nächsten Macrotask (setTimeout).
+Primero el código síncrono (1, 4). Luego la cola de microtareas (promesas), antes de la siguiente macrotarea (setTimeout).
+先执行同步代码（1、4），再执行微任务队列（promise 回调），然后才是下一个宏任务（setTimeout）。
+Сначала синхронный код (1, 4). Затем очередь микрозадач (колбэки промисов), и только потом макрозадача (setTimeout).
+
+Function declarations are hoisted with their body, so they can be used before the line that defines them.
+Functiedeclaraties worden met body gehoist, dus je kunt ze vóór de definitieregel gebruiken.
+Fonksiyon bildirimleri gövdeleriyle yukarı taşınır, tanımlandığı satırdan önce kullanılabilir.
+Funktionsdeklarationen werden samt Rumpf gehoben und sind vor ihrer Zeile nutzbar.
+Las declaraciones de función se elevan con su cuerpo: se pueden usar antes de definirlas.
+函数声明连同函数体一起提升，所以可以在定义行之前使用。
+Объявления функций поднимаются целиком, их можно вызывать до строки определения.
+
+Closures
+Closures
+Closure'lar
+Closures
+Clausuras
+闭包
+Замыкания
+
+The inner function closes over c, which survives between calls. The first call makes it 1, the second 2.
+De binnenste functie sluit c in, die tussen aanroepen blijft bestaan. De eerste maakt 1, de tweede 2.
+İçteki fonksiyon c'yi kapsar; c çağrılar arasında yaşar. İlk çağrı 1, ikinci 2 yapar.
+Die innere Funktion umschließt c, das zwischen Aufrufen bleibt. Der erste macht 1, der zweite 2.
+La función interna captura c, que sobrevive entre llamadas. La primera lo pone en 1 y la segunda en 2.
+内层函数捕获 c，它在调用之间保留。第一次变 1，第二次变 2。
+Внутренняя функция замыкает c, он живёт между вызовами: первый даёт 1, второй 2.
+
+Sum the array
+Tel de array op
+Diziyi topla
+Summiere das Array
+Suma el array
+数组求和
+Сумма массива
+
+Should print 6.
+Moet 6 afdrukken.
+6 yazdırmalı.
+Sollte 6 ausgeben.
+Debe imprimir 6.
+应输出 6。
+Должно вывести 6.
+
+The last valid index is length - 1. With <= the loop reads nums[3], which is undefined, and the total becomes NaN.
+De laatste geldige index is length - 1. Met <= leest de lus nums[3], dat undefined is, en wordt het totaal NaN.
+Son geçerli indis length - 1'dir. <= ile döngü undefined olan nums[3]'ü okur ve toplam NaN olur.
+Der letzte gültige Index ist length - 1. Mit <= liest die Schleife nums[3] (undefined), und die Summe wird NaN.
+El último índice válido es length - 1. Con <= el bucle lee nums[3], que es undefined, y el total queda NaN.
+最后一个有效下标是 length - 1。用 <= 会读到 nums[3]（undefined），总和变 NaN。
+Последний индекс — length - 1. С <= цикл читает nums[3] (undefined), и сумма становится NaN.
+
+Should print "Hello, Ada!".
+Moet "Hello, Ada!" afdrukken.
+"Hello, Ada!" yazdırmalı.
+Sollte "Hello, Ada!" ausgeben.
+Debe imprimir "Hello, Ada!".
+应输出 "Hello, Ada!"。
+Должно вывести "Hello, Ada!".
+
+${...} only works inside backtick strings. In single quotes it's printed literally.
+${...} werkt alleen in backtick-strings. In enkele aanhalingstekens wordt het letterlijk afgedrukt.
+${...} yalnızca ters tırnaklı dizgede çalışır. Tek tırnakta olduğu gibi yazılır.
+${...} wirkt nur in Backtick-Strings. In einfachen Anführungszeichen wird es wörtlich ausgegeben.
+${...} solo funciona con acentos graves. En comillas simples se imprime tal cual.
+${...} 只在反引号字符串中生效，单引号里会原样输出。
+${...} работает только в обратных кавычках. В одинарных печатается как есть.
+
+Changing a constant
+Een constante wijzigen
+Sabiti değiştirmek
+Eine Konstante ändern
+Cambiar una constante
+修改常量
+Изменение константы
+
+Should print 15.
+Moet 15 afdrukken.
+15 yazdırmalı.
+Sollte 15 ausgeben.
+Debe imprimir 15.
+应输出 15。
+Должно вывести 15.
+
+const can't be reassigned. Use let for values that change.
+const kan niet opnieuw worden toegewezen. Gebruik let voor waarden die veranderen.
+const yeniden atanamaz. Değişen değerler için let kullan.
+const kann nicht neu zugewiesen werden. Nimm let für veränderliche Werte.
+const no se puede reasignar. Usa let para valores que cambian.
+const 不能重新赋值。会变的值用 let。
+const нельзя переназначить. Для меняющихся значений берите let.
+
+Text vs number
+Tekst of getal
+Metin mi sayı mı
+Text oder Zahl
+Texto frente a número
+文本与数字
+Текст или число
+
+Should print "seven".
+Moet "seven" afdrukken.
+"seven" yazdırmalı.
+Sollte "seven" ausgeben.
+Debe imprimir "seven".
+应输出 "seven"。
+Должно вывести "seven".
+
+Values from forms and prompts are strings. === doesn't convert types, so convert the string first.
+Waarden uit formulieren en prompts zijn strings. === zet geen types om, dus zet de string eerst om.
+Formlardan ve prompt'tan gelen değerler dizgedir. === tür dönüştürmez, önce dizgeyi çevir.
+Werte aus Formularen und Prompts sind Strings. === wandelt nicht um, also erst konvertieren.
+Los valores de formularios y prompts son cadenas. === no convierte, así que convierte primero.
+表单和 prompt 的值是字符串。=== 不转换类型，所以要先转换。
+Значения из форм и prompt — строки. === не приводит типы, сначала преобразуйте.
+
+Sorting numbers
+Getallen sorteren
+Sayı sıralama
+Zahlen sortieren
+Ordenar números
+数字排序
+Сортировка чисел
+
+Should print 1,3,10.
+Moet 1,3,10 afdrukken.
+1,3,10 yazdırmalı.
+Sollte 1,3,10 ausgeben.
+Debe imprimir 1,3,10.
+应输出 1,3,10。
+Должно вывести 1,3,10.
+
+The default sort compares strings. A compare function that returns a - b sorts numerically.
+De standaard sort vergelijkt strings. Een vergelijkfunctie die a - b geeft sorteert numeriek.
+Varsayılan sort dizge karşılaştırır. a - b döndüren karşılaştırıcı sayısal sıralar.
+Das Standard-sort vergleicht Strings. Eine Vergleichsfunktion mit a - b sortiert numerisch.
+El sort por defecto compara cadenas. Una función que devuelva a - b ordena numéricamente.
+默认 sort 按字符串比较。返回 a - b 的比较函数按数值排序。
+sort по умолчанию сравнивает строки. Функция, возвращающая a - b, сортирует числа.
+
+Arrow function body
+Body van arrow function
+Ok fonksiyonu gövdesi
+Rumpf einer Pfeilfunktion
+Cuerpo de función flecha
+箭头函数体
+Тело стрелочной функции
+
+Should print 8.
+Moet 8 afdrukken.
+8 yazdırmalı.
+Sollte 8 ausgeben.
+Debe imprimir 8.
+应输出 8。
+Должно вывести 8.
+
+With curly braces an arrow function needs an explicit return. Without braces the expression is returned automatically.
+Met accolades heeft een arrow function een expliciete return nodig. Zonder accolades wordt de expressie automatisch teruggegeven.
+Süslü parantezle ok fonksiyonu açık return ister. Parantezsiz ifade otomatik döner.
+Mit geschweiften Klammern braucht eine Pfeilfunktion ein explizites return. Ohne wird der Ausdruck automatisch zurückgegeben.
+Con llaves, una flecha necesita return explícito. Sin ellas, la expresión se devuelve sola.
+带花括号的箭头函数需要显式 return；不带花括号时表达式自动返回。
+С фигурными скобками нужен явный return. Без них выражение возвращается само.
+
+Loop closures
+Closures in lussen
+Döngüde closure
+Closures in Schleifen
+Clausuras en bucles
+循环中的闭包
+Замыкания в цикле
+
+Should print 0,1,2.
+Moet 0,1,2 afdrukken.
+0,1,2 yazdırmalı.
+Sollte 0,1,2 ausgeben.
+Debe imprimir 0,1,2.
+应输出 0,1,2。
+Должно вывести 0,1,2.
+
+var creates one shared variable. let creates a fresh binding for each loop iteration.
+var maakt één gedeelde variabele. let maakt per lusronde een nieuwe binding.
+var tek paylaşılan değişken oluşturur. let her turda yeni bağ oluşturur.
+var erzeugt eine gemeinsame Variable. let eine neue Bindung pro Durchlauf.
+var crea una variable compartida. let crea una nueva en cada vuelta.
+var 只创建一个共享变量；let 每次循环创建新绑定。
+var создаёт одну общую переменную. let — новую на каждой итерации.
+
+Forgotten await
+Vergeten await
+Unutulan await
+Vergessenes await
+await olvidado
+忘记 await
+Забытый await
+
+Should print 43.
+Moet 43 afdrukken.
+43 yazdırmalı.
+Sollte 43 ausgeben.
+Debe imprimir 43.
+应输出 43。
+Должно вывести 43.
+
+Async functions return promises. Without await, v is a Promise and v + 1 becomes the text "[object Promise]1".
+Async-functies geven promises terug. Zonder await is v een Promise en wordt v + 1 de tekst "[object Promise]1".
+Async fonksiyonlar promise döndürür. await olmadan v bir Promise olur ve v + 1 "[object Promise]1" metnine döner.
+Async-Funktionen liefern Promises. Ohne await ist v ein Promise, und v + 1 wird zum Text "[object Promise]1".
+Las funciones async devuelven promesas. Sin await, v es una promesa y v + 1 da "[object Promise]1".
+async 函数返回 promise。没有 await 时 v 是 Promise，v + 1 变成文本 "[object Promise]1"。
+Async-функции возвращают промисы. Без await v — это Promise, и v + 1 даст "[object Promise]1".
+
+Lost this
+Kwijtgeraakte this
+Kaybolan this
+Verlorenes this
+this perdido
+丢失的 this
+Потерянный this
+
+Should print 3.
+Moet 3 afdrukken.
+3 yazdırmalı.
+Sollte 3 ausgeben.
+Debe imprimir 3.
+应输出 3。
+Должно вывести 3.
+
+A regular function gets its own this. Arrow functions keep the this of the surrounding method.
+Een gewone functie krijgt een eigen this. Arrow functions houden de this van de omliggende methode.
+Normal fonksiyon kendi this'ini alır. Ok fonksiyonları çevreleyen metodun this'ini korur.
+Eine normale Funktion bekommt ein eigenes this. Pfeilfunktionen behalten das der umgebenden Methode.
+Una función normal tiene su propio this. Las flecha conservan el del método que las rodea.
+普通函数有自己的 this；箭头函数沿用外层方法的 this。
+У обычной функции свой this. Стрелочные берут this окружающего метода.
+
+Print Hi to the console.
+Druk Hi af in de console.
+Konsola Hi yazdır.
+Gib Hi in der Konsole aus.
+Imprime Hi en la consola.
+在控制台输出 Hi。
+Выведите Hi в консоль.
+
+console.log writes values to the browser console or terminal.
+console.log schrijft waarden naar de browserconsole of terminal.
+console.log değerleri tarayıcı konsoluna veya terminale yazar.
+console.log schreibt Werte in die Browserkonsole oder das Terminal.
+console.log escribe valores en la consola o terminal.
+console.log 把值写到浏览器控制台或终端。
+console.log пишет значения в консоль браузера или терминал.
+
+Declare a variable.
+Declareer een variabele.
+Bir değişken tanımla.
+Deklariere eine Variable.
+Declara una variable.
+声明一个变量。
+Объявите переменную.
+
+Use const by default, let when the value will change. var is the old, function-scoped way.
+Gebruik standaard const, let als de waarde verandert. var is de oude, functiegebonden manier.
+Varsayılan const, değer değişecekse let kullan. var eski, fonksiyon kapsamlı yoldur.
+Standardmäßig const, let bei Änderungen. var ist der alte, funktionsweite Weg.
+Usa const por defecto y let si cambia. var es la forma antigua.
+默认用 const，值会变用 let。var 是旧的函数作用域写法。
+По умолчанию const, а let — если значение меняется. var — старый способ.
+
+Add mango to the end of the array.
+Voeg mango achteraan de array toe.
+Dizinin sonuna mango ekle.
+Füge mango am Ende des Arrays an.
+Añade mango al final del array.
+把 mango 添加到数组末尾。
+Добавьте mango в конец массива.
+
+push adds items to the end and returns the new length.
+push voegt achteraan toe en geeft de nieuwe lengte terug.
+push sona ekler ve yeni uzunluğu döndürür.
+push hängt an und gibt die neue Länge zurück.
+push añade al final y devuelve la nueva longitud.
+push 在末尾添加并返回新长度。
+push добавляет в конец и возвращает новую длину.
+
+Send the value back from the function.
+Geef de waarde terug uit de functie.
+Değeri fonksiyondan geri döndür.
+Gib den Wert aus der Funktion zurück.
+Devuelve el valor desde la función.
+从函数返回该值。
+Верните значение из функции.
+
+return ends the function and hands a value back to the caller.
+return beëindigt de functie en geeft een waarde aan de aanroeper.
+return fonksiyonu bitirir ve değeri çağırana verir.
+return beendet die Funktion und gibt den Wert an den Aufrufer.
+return termina la función y entrega un valor a quien la llamó.
+return 结束函数并把值交给调用者。
+return завершает функцию и отдаёт значение вызвавшему.
+
+Double every number.
+Verdubbel elk getal.
+Her sayıyı ikiye katla.
+Verdopple jede Zahl.
+Duplica cada número.
+把每个数字翻倍。
+Удвойте каждое число.
+
+map transforms each item and returns a new array of the same length.
+map zet elk item om en geeft een nieuwe array van dezelfde lengte.
+map her öğeyi dönüştürür ve aynı uzunlukta yeni dizi döndürür.
+map wandelt jedes Element um und liefert ein gleich langes neues Array.
+map transforma cada elemento y devuelve un array nuevo igual de largo.
+map 转换每一项，返回长度相同的新数组。
+map преобразует каждый элемент и возвращает новый массив той же длины.
+
+Pull name out of the object.
+Haal name uit het object.
+Nesneden name'i çıkar.
+Hole name aus dem Objekt.
+Saca name del objeto.
+从对象中取出 name。
+Достаньте name из объекта.
+
+Object destructuring creates variables named after the properties you list.
+Object destructuring maakt variabelen met de namen van de eigenschappen die je noemt.
+Nesne yapı bozma, listelediğin özelliklerin adıyla değişken oluşturur.
+Object-Destructuring erzeugt Variablen mit den Namen der genannten Eigenschaften.
+La desestructuración crea variables con los nombres de las propiedades.
+对象解构按你列出的属性名创建变量。
+Деструктуризация создаёт переменные по именам свойств.
+
+Add the numbers up.
+Tel de getallen op.
+Sayıları topla.
+Addiere die Zahlen.
+Suma los números.
+把数字加起来。
+Сложите числа.
+
+reduce carries an accumulator through the array; 0 is the starting value.
+reduce neemt een tussenstand mee door de array; 0 is de startwaarde.
+reduce dizi boyunca bir birikeç taşır; 0 başlangıç değeridir.
+reduce führt einen Akkumulator durchs Array; 0 ist der Startwert.
+reduce lleva un acumulador por el array; 0 es el valor inicial.
+reduce 带着累加器遍历数组；0 是初始值。
+reduce несёт накопитель по массиву; 0 — начальное значение.
+
+Use strict equality.
+Gebruik strikte gelijkheid.
+Katı eşitlik kullan.
+Nutze strikte Gleichheit.
+Usa la igualdad estricta.
+使用严格相等。
+Используйте строгое равенство.
+
+=== compares type and value without conversion, so the number 5 and the string "5" are different.
+=== vergelijkt type en waarde zonder conversie, dus het getal 5 en de string "5" verschillen.
+=== dönüşümsüz tür ve değer karşılaştırır; 5 sayısı ile "5" dizgesi farklıdır.
+=== vergleicht Typ und Wert ohne Umwandlung: Zahl 5 und String "5" sind verschieden.
+=== compara tipo y valor sin convertir: el número 5 y la cadena "5" son distintos.
+=== 不转换地比较类型和值：数字 5 与字符串 "5" 不同。
+=== сравнивает тип и значение без преобразования: 5 и "5" различны.
+
+Wait for the promise.
+Wacht op de promise.
+Promise'i bekle.
+Warte auf das Promise.
+Espera la promesa.
+等待 promise。
+Дождитесь промиса.
+
+await pauses an async function until the promise settles and gives you its value.
+await pauzeert een async-functie tot de promise klaar is en geeft de waarde.
+await, promise sonuçlanana dek async fonksiyonu duraklatır ve değerini verir.
+await pausiert eine async-Funktion, bis das Promise erfüllt ist, und liefert den Wert.
+await pausa la función async hasta que la promesa se resuelve y da su valor.
+await 暂停 async 函数直到 promise 完成，并给出值。
+await приостанавливает async-функцию до готовности промиса и даёт значение.
+
+Spread the inner array.
+Spreid de binnenste array uit.
+İç diziyi yay.
+Entfalte das innere Array.
+Expande el array interior.
+展开内层数组。
+Разверните внутренний массив.
+
+The spread operator ... expands an array's items in place.
+De spread-operator ... spreidt de items van een array ter plekke uit.
+Spread operatörü ... dizinin öğelerini yerinde açar.
+Der Spread-Operator ... entfaltet die Elemente eines Arrays an Ort und Stelle.
+El operador ... expande los elementos de un array en su sitio.
+展开运算符 ... 就地展开数组元素。
+Оператор ... разворачивает элементы массива на месте.
+
+Name the method that runs on new.
+Noem de methode die bij new draait.
+new ile çalışan metodun adını yaz.
+Benenne die Methode, die bei new läuft.
+Nombra el método que se ejecuta con new.
+写出 new 时运行的方法名。
+Назовите метод, выполняющийся при new.
+
+constructor runs once when you create an object with new.
+constructor draait één keer als je een object maakt met new.
+constructor, new ile nesne oluşturulunca bir kez çalışır.
+constructor läuft einmal beim Erzeugen mit new.
+constructor se ejecuta una vez al crear un objeto con new.
+用 new 创建对象时 constructor 运行一次。
+constructor выполняется один раз при создании через new.
+
+Create a promise.
+Maak een promise.
+Bir promise oluştur.
+Erzeuge ein Promise.
+Crea una promesa.
+创建一个 promise。
+Создайте промис.
+
+new Promise(executor) creates a promise; calling resolve fulfils it.
+new Promise(executor) maakt een promise; resolve aanroepen vervult die.
+new Promise(executor) promise oluşturur; resolve çağrısı onu yerine getirir.
+new Promise(executor) erzeugt ein Promise; resolve erfüllt es.
+new Promise(executor) crea una promesa; llamar a resolve la cumple.
+new Promise(executor) 创建 promise；调用 resolve 使其完成。
+new Promise(executor) создаёт промис; вызов resolve его выполняет.
+
+Count to three
+Tel tot drie
+Üçe kadar say
+Bis drei zählen
+Cuenta hasta tres
+数到三
+Считаем до трёх
+
+Print 1, 2, 3 on separate lines
+Druk 1, 2, 3 op aparte regels af
+1, 2, 3'ü ayrı satırlara yazdır
+Gib 1, 2, 3 in eigenen Zeilen aus
+Imprime 1, 2, 3 en líneas separadas
+分行输出 1、2、3
+Выведите 1, 2, 3 на отдельных строках
+
+Define, then call
+Definiëren, dan aanroepen
+Tanımla, sonra çağır
+Definieren, dann aufrufen
+Define y luego llama
+先定义再调用
+Определить и вызвать
+
+Filter big numbers
+Grote getallen filteren
+Büyük sayıları süz
+Große Zahlen filtern
+Filtra números grandes
+筛出大数
+Отфильтровать большие числа
+
+Print 12 8
+Druk 12 8 af
+12 8 yazdır
+Gib 12 8 aus
+Imprime 12 8
+输出 12 8
+Выведите 12 8
+
+Loop an object
+Door een object lussen
+Nesnede döngü
+Über ein Objekt iterieren
+Recorre un objeto
+遍历对象
+Обход объекта
+
+Print each name with its score
+Druk elke naam met score af
+Her adı puanıyla yazdır
+Gib jeden Namen mit Punktzahl aus
+Imprime cada nombre con su puntuación
+输出每个名字及分数
+Выведите каждое имя с баллом
+
+Promise chain
+Promise-keten
+Promise zinciri
+Promise-Kette
+Cadena de promesas
+promise 链
+Цепочка промисов
+
+Print 21
+Druk 21 af
+21 yazdır
+Gib 21 aus
+Imprime 21
+输出 21
+Выведите 21
+
+Class and instance
+Klasse en instantie
+Sınıf ve örnek
+Klasse und Instanz
+Clase e instancia
+类与实例
+Класс и экземпляр
+
+Print Woof from Rex
+Druk Woof from Rex af
+Woof from Rex yazdır
+Gib Woof from Rex aus
+Imprime Woof from Rex
+输出 Woof from Rex
+Выведите Woof from Rex
+
+Add two numbers
+Twee getallen optellen
+İki sayıyı topla
+Zwei Zahlen addieren
+Suma dos números
+两数相加
+Сложить два числа
+
+Write sum(a, b) that returns a + b.
+Schrijf sum(a, b) die a + b teruggeeft.
+a + b döndüren sum(a, b) yaz.
+Schreibe sum(a, b), das a + b zurückgibt.
+Escribe sum(a, b) que devuelva a + b.
+编写返回 a + b 的 sum(a, b)。
+Напишите sum(a, b), возвращающую a + b.
+
+Is it even?
+Is het even?
+Çift mi?
+Ist es gerade?
+¿Es par?
+是偶数吗？
+Чётное ли?
+
+Write isEven(n) that returns true for even numbers.
+Schrijf isEven(n) die true geeft voor even getallen.
+Çift sayılarda true döndüren isEven(n) yaz.
+Schreibe isEven(n), das für gerade Zahlen true liefert.
+Escribe isEven(n) que devuelva true para pares.
+编写 isEven(n)，偶数返回 true。
+Напишите isEven(n), возвращающую true для чётных.
+
+Reverse a string
+Een string omkeren
+Dizgeyi ters çevir
+String umkehren
+Invierte una cadena
+反转字符串
+Перевернуть строку
+
+Write reverseString(s). reverseString("abc") gives "cba".
+Schrijf reverseString(s). reverseString("abc") geeft "cba".
+reverseString(s) yaz. reverseString("abc") "cba" verir.
+Schreibe reverseString(s). reverseString("abc") ergibt "cba".
+Escribe reverseString(s). reverseString("abc") da "cba".
+编写 reverseString(s)。reverseString("abc") 得到 "cba"。
+Напишите reverseString(s). reverseString("abc") даёт "cba".
+
+Largest number
+Grootste getal
+En büyük sayı
+Größte Zahl
+Número mayor
+最大的数
+Наибольшее число
+
+Write maxOf(nums) that returns the biggest number in a non-empty array.
+Schrijf maxOf(nums) die het grootste getal in een niet-lege array geeft.
+Boş olmayan dizideki en büyüğü döndüren maxOf(nums) yaz.
+Schreibe maxOf(nums), das die größte Zahl eines nicht leeren Arrays liefert.
+Escribe maxOf(nums) que devuelva el mayor de un array no vacío.
+编写 maxOf(nums)，返回非空数组的最大数。
+Напишите maxOf(nums), возвращающую максимум непустого массива.
+
+Count words
+Woorden tellen
+Kelime say
+Wörter zählen
+Cuenta palabras
+统计单词
+Подсчёт слов
+
+Write countWords(text) that returns an object of lowercase word counts. countWords("Hi hi you") gives {"hi": 2, "you": 1}.
+Schrijf countWords(text) die een object met aantallen woorden in kleine letters geeft. countWords("Hi hi you") geeft {"hi": 2, "you": 1}.
+Küçük harfli kelime sayılarını nesne olarak döndüren countWords(text) yaz. countWords("Hi hi you") {"hi": 2, "you": 1} verir.
+Schreibe countWords(text), das ein Objekt mit Wortzahlen in Kleinschreibung liefert. countWords("Hi hi you") ergibt {"hi": 2, "you": 1}.
+Escribe countWords(text) que devuelva un objeto con recuentos en minúsculas. countWords("Hi hi you") da {"hi": 2, "you": 1}.
+编写 countWords(text)，返回小写单词计数对象。countWords("Hi hi you") 得到 {"hi": 2, "you": 1}。
+Напишите countWords(text), возвращающую счётчики слов в нижнем регистре. countWords("Hi hi you") даёт {"hi": 2, "you": 1}.
+
+Unique values
+Unieke waarden
+Benzersiz değerler
+Eindeutige Werte
+Valores únicos
+唯一值
+Уникальные значения
+
+Write unique(arr) that removes duplicates but keeps the first-seen order.
+Schrijf unique(arr) die dubbele verwijdert maar de volgorde van eerste voorkomen houdt.
+Tekrarları silip ilk görülme sırasını koruyan unique(arr) yaz.
+Schreibe unique(arr), das Duplikate entfernt und die Reihenfolge behält.
+Escribe unique(arr) que quite duplicados conservando el primer orden.
+编写 unique(arr)，去重并保持首次出现顺序。
+Напишите unique(arr): убрать дубли, сохранив порядок первого появления.
+
+Write titleCase(s). titleCase("hello big world") gives "Hello Big World".
+Schrijf titleCase(s). titleCase("hello big world") geeft "Hello Big World".
+titleCase(s) yaz. titleCase("hello big world") "Hello Big World" verir.
+Schreibe titleCase(s). titleCase("hello big world") ergibt "Hello Big World".
+Escribe titleCase(s). titleCase("hello big world") da "Hello Big World".
+编写 titleCase(s)。titleCase("hello big world") 得到 "Hello Big World"。
+Напишите titleCase(s). titleCase("hello big world") даёт "Hello Big World".
+
+Chunk an array
+Een array opdelen
+Diziyi parçala
+Array zerteilen
+Trocea un array
+数组分块
+Разбить массив
+
+Write chunk(arr, size) that splits arr into groups of size. chunk([1,2,3,4,5], 2) gives [[1,2],[3,4],[5]].
+Schrijf chunk(arr, size) die arr in groepen van size splitst. chunk([1,2,3,4,5], 2) geeft [[1,2],[3,4],[5]].
+arr'ı size boyutlu gruplara bölen chunk(arr, size) yaz. chunk([1,2,3,4,5], 2) [[1,2],[3,4],[5]] verir.
+Schreibe chunk(arr, size), das arr in Gruppen teilt. chunk([1,2,3,4,5], 2) ergibt [[1,2],[3,4],[5]].
+Escribe chunk(arr, size) que divida en grupos. chunk([1,2,3,4,5], 2) da [[1,2],[3,4],[5]].
+编写 chunk(arr, size)，按 size 分组。chunk([1,2,3,4,5], 2) 得到 [[1,2],[3,4],[5]]。
+Напишите chunk(arr, size), делящую на группы. chunk([1,2,3,4,5], 2) даёт [[1,2],[3,4],[5]].
+
+Deep flatten
+Diep platmaken
+Derin düzleştirme
+Tief abflachen
+Aplanado profundo
+深度扁平化
+Глубокое выравнивание
+
+Write deepFlatten(arr) that flattens any level of nesting. deepFlatten([1,[2,[3,[4]]]]) gives [1,2,3,4].
+Schrijf deepFlatten(arr) die elk niveau van nesting platmaakt. deepFlatten([1,[2,[3,[4]]]]) geeft [1,2,3,4].
+Her iç içe düzeyi düzleştiren deepFlatten(arr) yaz. deepFlatten([1,[2,[3,[4]]]]) [1,2,3,4] verir.
+Schreibe deepFlatten(arr), das jede Verschachtelung auflöst. deepFlatten([1,[2,[3,[4]]]]) ergibt [1,2,3,4].
+Escribe deepFlatten(arr) que aplane cualquier nivel. deepFlatten([1,[2,[3,[4]]]]) da [1,2,3,4].
+编写 deepFlatten(arr)，展平任意嵌套。deepFlatten([1,[2,[3,[4]]]]) 得到 [1,2,3,4]。
+Напишите deepFlatten(arr), убирающую любую вложенность. deepFlatten([1,[2,[3,[4]]]]) даёт [1,2,3,4].
+
+Curry
+Curry
+Currying
+Currying
+Currificación
+柯里化
+Каррирование
+
+Write curry(fn) so that curry(f)(a)(b)(c) equals f(a, b, c) for any number of parameters (use fn.length).
+Schrijf curry(fn) zodat curry(f)(a)(b)(c) gelijk is aan f(a, b, c) voor elk aantal parameters (gebruik fn.length).
+curry(f)(a)(b)(c), her parametre sayısında f(a, b, c)'ye eşit olacak şekilde curry(fn) yaz (fn.length kullan).
+Schreibe curry(fn), sodass curry(f)(a)(b)(c) für beliebig viele Parameter f(a, b, c) entspricht (nutze fn.length).
+Escribe curry(fn) para que curry(f)(a)(b)(c) equivalga a f(a, b, c) con cualquier número de parámetros (usa fn.length).
+编写 curry(fn)，使 curry(f)(a)(b)(c) 等于 f(a, b, c)，适用任意参数个数（用 fn.length）。
+Напишите curry(fn), чтобы curry(f)(a)(b)(c) равнялось f(a, b, c) при любом числе параметров (fn.length).
+
+Group by
+Groeperen op
+Gruplama
+Gruppieren nach
+Agrupar por
+分组
+Группировка
+
+Write groupBy(arr, fn) returning an object whose keys are fn(item). groupBy([1,2,3,4], n => n % 2 ? "odd" : "even") gives {"odd": [1,3], "even": [2,4]}.
+Schrijf groupBy(arr, fn) die een object geeft met sleutels fn(item). groupBy([1,2,3,4], n => n % 2 ? "odd" : "even") geeft {"odd": [1,3], "even": [2,4]}.
+Anahtarları fn(item) olan nesne döndüren groupBy(arr, fn) yaz. groupBy([1,2,3,4], n => n % 2 ? "odd" : "even") {"odd": [1,3], "even": [2,4]} verir.
+Schreibe groupBy(arr, fn), das ein Objekt mit den Schlüsseln fn(item) liefert. groupBy([1,2,3,4], n => n % 2 ? "odd" : "even") ergibt {"odd": [1,3], "even": [2,4]}.
+Escribe groupBy(arr, fn) que devuelva un objeto con claves fn(item). groupBy([1,2,3,4], n => n % 2 ? "odd" : "even") da {"odd": [1,3], "even": [2,4]}.
+编写 groupBy(arr, fn)，返回以 fn(item) 为键的对象。groupBy([1,2,3,4], n => n % 2 ? "odd" : "even") 得到 {"odd": [1,3], "even": [2,4]}。
+Напишите groupBy(arr, fn), возвращающую объект с ключами fn(item). groupBy([1,2,3,4], n => n % 2 ? "odd" : "even") даёт {"odd": [1,3], "even": [2,4]}.
+
+#info should show Score 0 · Lives 3.
+#info moet Score 0 · Lives 3 tonen.
+#info, Score 0 · Lives 3 göstermeli.
+#info sollte Score 0 · Lives 3 zeigen.
+#info debe mostrar Score 0 · Lives 3.
+#info 应显示 Score 0 · Lives 3。
+#info должно показывать Score 0 · Lives 3.
+
+The info line should show Best 7.
+De inforegel moet Best 7 tonen.
+Bilgi satırı Best 7 göstermeli.
+Die Infozeile sollte Best 7 zeigen.
+La línea de información debe mostrar Best 7.
+信息行应显示 Best 7。
+Строка информации должна показывать Best 7.
+
+Rock, paper, scissors
+Steen, papier, schaar
+Taş, kâğıt, makas
+Schere, Stein, Papier
+Piedra, papel o tijera
+石头剪刀布
+Камень, ножницы, бумага
+
+The page and buttons are ready. You write who wins, make the computer choose and keep score.
+De pagina en knoppen staan klaar. Jij schrijft wie wint, laat de computer kiezen en houdt de score bij.
+Sayfa ve düğmeler hazır. Kimin kazandığını sen yaz, bilgisayara seçtir ve skoru tut.
+Seite und Knöpfe sind fertig. Du schreibst, wer gewinnt, lässt den Computer wählen und zählst mit.
+La página y los botones están listos. Tú escribes quién gana, haces elegir al ordenador y llevas la puntuación.
+页面和按钮已备好。你来写谁赢、让电脑出拳并记分。
+Страница и кнопки готовы. Напишите, кто выигрывает, выбор компьютера и счёт.
+
+Who wins?
+Wie wint?
+Kim kazanır?
+Wer gewinnt?
+¿Quién gana?
+谁赢？
+Кто победил?
+
+Write <1>winner(you, them)</1>. Both are <2>"rock"</2>, <3>"paper"</3> or <4>"scissors"</4>. Return <5>"draw"</5>, <6>"you"</6> or <7>"them"</7>.
+Schrijf <1>winner(you, them)</1>. Beide zijn <2>"rock"</2>, <3>"paper"</3> of <4>"scissors"</4>. Geef <5>"draw"</5>, <6>"you"</6> of <7>"them"</7> terug.
+<1>winner(you, them)</1> yaz. İkisi de <2>"rock"</2>, <3>"paper"</3> veya <4>"scissors"</4> olur. <5>"draw"</5>, <6>"you"</6> veya <7>"them"</7> döndür.
+Schreibe <1>winner(you, them)</1>. Beide sind <2>"rock"</2>, <3>"paper"</3> oder <4>"scissors"</4>. Gib <5>"draw"</5>, <6>"you"</6> oder <7>"them"</7> zurück.
+Escribe <1>winner(you, them)</1>. Ambos son <2>"rock"</2>, <3>"paper"</3> o <4>"scissors"</4>. Devuelve <5>"draw"</5>, <6>"you"</6> o <7>"them"</7>.
+编写 <1>winner(you, them)</1>。两者为 <2>"rock"</2>、<3>"paper"</3> 或 <4>"scissors"</4>。返回 <5>"draw"</5>、<6>"you"</6> 或 <7>"them"</7>。
+Напишите <1>winner(you, them)</1>. Оба — <2>"rock"</2>, <3>"paper"</3> или <4>"scissors"</4>. Верните <5>"draw"</5>, <6>"you"</6> или <7>"them"</7>.
+
+An object can say what each choice beats: <1>{ rock: "scissors", ... }</1>.
+Een object kan zeggen wat elke keuze verslaat: <1>{ rock: "scissors", ... }</1>.
+Bir nesne her seçimin neyi yendiğini söyleyebilir: <1>{ rock: "scissors", ... }</1>.
+Ein Objekt kann sagen, was jede Wahl schlägt: <1>{ rock: "scissors", ... }</1>.
+Un objeto puede decir a qué gana cada opción: <1>{ rock: "scissors", ... }</1>.
+可用对象表示每种出法胜过什么：<1>{ rock: "scissors", ... }</1>。
+Объект может хранить, что бьёт каждый выбор: <1>{ rock: "scissors", ... }</1>.
+
+All nine pairs are judged right
+Alle negen paren worden goed beoordeeld
+Dokuz çiftin hepsi doğru değerlendiriliyor
+Alle neun Paare werden richtig bewertet
+Las nueve parejas se juzgan bien
+九种组合都判定正确
+Все девять пар оценены верно
+
+Play a round
+Speel een ronde
+Bir tur oyna
+Eine Runde spielen
+Juega una ronda
+玩一轮
+Сыграть раунд
+
+Write <1>play(you)</1>: pick a random choice for the computer, show it and the result in <2>#result</2>, and return the result.
+Schrijf <1>play(you)</1>: kies willekeurig voor de computer, toon die keuze en het resultaat in <2>#result</2>, en geef het resultaat terug.
+<1>play(you)</1> yaz: bilgisayara rastgele seçtir, seçimi ve sonucu <2>#result</2>'ta göster ve sonucu döndür.
+Schreibe <1>play(you)</1>: wähle zufällig für den Computer, zeige Wahl und Ergebnis in <2>#result</2> und gib das Ergebnis zurück.
+Escribe <1>play(you)</1>: elige al azar para el ordenador, muéstralo con el resultado en <2>#result</2> y devuelve el resultado.
+编写 <1>play(you)</1>：为电脑随机出拳，在 <2>#result</2> 显示其选择和结果，并返回结果。
+Напишите <1>play(you)</1>: случайный выбор компьютера, покажите его и итог в <2>#result</2> и верните итог.
+
+Clicking a button plays that choice.
+Op een knop klikken speelt die keuze.
+Düğmeye tıklamak o seçimi oynar.
+Ein Klick auf einen Knopf spielt diese Wahl.
+Al pulsar un botón se juega esa opción.
+点击按钮就出该选项。
+Клик по кнопке играет этим выбором.
+
+play returns a result
+play geeft een resultaat terug
+play bir sonuç döndürüyor
+play liefert ein Ergebnis
+play devuelve un resultado
+play 返回结果
+play возвращает результат
+
+play should return draw, you or them.
+play moet draw, you of them teruggeven.
+play, draw, you veya them döndürmeli.
+play sollte draw, you oder them zurückgeben.
+play debe devolver draw, you o them.
+play 应返回 draw、you 或 them。
+play должна вернуть draw, you или them.
+
+A click shows the round
+Een klik toont de ronde
+Tıklama turu gösteriyor
+Ein Klick zeigt die Runde
+Un clic muestra la ronda
+点击显示本轮
+Клик показывает раунд
+
+Show the computer's choice in #result.
+Toon de keuze van de computer in #result.
+Bilgisayarın seçimini #result'ta göster.
+Zeige die Wahl des Computers in #result.
+Muestra la elección del ordenador en #result.
+在 #result 中显示电脑的选择。
+Покажите выбор компьютера в #result.
+
+Count your wins and show them in <1>#score</1> as <2>Wins: 2</2>, updated after every round.
+Tel je overwinningen en toon ze in <1>#score</1> als <2>Wins: 2</2>, bijgewerkt na elke ronde.
+Galibiyetlerini say ve her turdan sonra güncelleyerek <1>#score</1>'da <2>Wins: 2</2> biçiminde göster.
+Zähle deine Siege und zeige sie in <1>#score</1> als <2>Wins: 2</2>, nach jeder Runde aktualisiert.
+Cuenta tus victorias y muéstralas en <1>#score</1> como <2>Wins: 2</2>, tras cada ronda.
+统计胜场，每轮后在 <1>#score</1> 以 <2>Wins: 2</2> 显示。
+Считайте победы и показывайте в <1>#score</1> как <2>Wins: 2</2> после каждого раунда.
+
+Keep <1>let wins = 0;</1> outside the function.
+Zet <1>let wins = 0;</1> buiten de functie.
+<1>let wins = 0;</1> satırını fonksiyonun dışında tut.
+Halte <1>let wins = 0;</1> außerhalb der Funktion.
+Pon <1>let wins = 0;</1> fuera de la función.
+把 <1>let wins = 0;</1> 放在函数外。
+Держите <1>let wins = 0;</1> вне функции.
+
+The score counts only your wins
+De score telt alleen jouw overwinningen
+Skor yalnızca senin galibiyetlerini sayıyor
+Der Stand zählt nur deine Siege
+El marcador cuenta solo tus victorias
+比分只计你的胜场
+Счёт учитывает только ваши победы
+
+Wins:
+Wins:
+Wins:
+Wins:
+Wins:
+Wins:
+Wins:
+
+Shopping basket
+Winkelmandje
+Alışveriş sepeti
+Einkaufskorb
+Cesta de la compra
+购物篮
+Корзина покупок
+
+A basket that adds items, totals the price and lets you take things out again.
+Een mandje dat producten toevoegt, de prijs optelt en je dingen weer laat verwijderen.
+Ürün ekleyen, fiyatı toplayan ve çıkarmana izin veren bir sepet.
+Ein Korb, der Artikel hinzufügt, den Preis summiert und wieder entfernen lässt.
+Una cesta que añade artículos, suma el precio y permite quitarlos.
+可以添加商品、计算总价并移除商品的购物篮。
+Корзина: добавляет товары, считает сумму и позволяет убрать.
+
+Add it up
+Optellen
+Topla
+Addieren
+Súmalo
+求和
+Посчитать сумму
+
+Make an empty array <1>basket</1>, and write <2>totalOf(items)</2> that adds up the <3>price</3> of every item.
+Maak een lege array <1>basket</1> en schrijf <2>totalOf(items)</2> die de <3>price</3> van elk item optelt.
+Boş bir <1>basket</1> dizisi oluştur ve her öğenin <3>price</3> değerini toplayan <2>totalOf(items)</2> yaz.
+Lege ein leeres Array <1>basket</1> an und schreibe <2>totalOf(items)</2>, das <3>price</3> aller Artikel summiert.
+Crea un array vacío <1>basket</1> y escribe <2>totalOf(items)</2> que sume el <3>price</3> de cada artículo.
+创建空数组 <1>basket</1>，编写 <2>totalOf(items)</2> 把各项的 <3>price</3> 相加。
+Создайте пустой массив <1>basket</1> и <2>totalOf(items)</2>, складывающую <3>price</3> всех товаров.
+
+totalOf adds the prices
+totalOf telt de prijzen op
+totalOf fiyatları topluyor
+totalOf summiert die Preise
+totalOf suma los precios
+totalOf 累加价格
+totalOf складывает цены
+
+When the form is submitted, push <1>{ name, price }</1> to <2>basket</2>, list it in <3>#list</3> as <4>Milk: 1.20</4>, and show <5>Total: 1.20</5> in <6>#total</6>.
+Als het formulier wordt verzonden, push <1>{ name, price }</1> naar <2>basket</2>, toon het in <3>#list</3> als <4>Milk: 1.20</4> en toon <5>Total: 1.20</5> in <6>#total</6>.
+Form gönderilince <1>{ name, price }</1> değerini <2>basket</2>'e ekle, <3>#list</3>'te <4>Milk: 1.20</4> olarak listele ve <6>#total</6>'da <5>Total: 1.20</5> göster.
+Beim Absenden <1>{ name, price }</1> in <2>basket</2> einfügen, in <3>#list</3> als <4>Milk: 1.20</4> anzeigen und <5>Total: 1.20</5> in <6>#total</6>.
+Al enviar el formulario, haz push de <1>{ name, price }</1> a <2>basket</2>, muéstralo en <3>#list</3> como <4>Milk: 1.20</4> y <5>Total: 1.20</5> en <6>#total</6>.
+提交表单时把 <1>{ name, price }</1> push 进 <2>basket</2>，在 <3>#list</3> 显示 <4>Milk: 1.20</4>，在 <6>#total</6> 显示 <5>Total: 1.20</5>。
+При отправке формы добавьте <1>{ name, price }</1> в <2>basket</2>, покажите в <3>#list</3> как <4>Milk: 1.20</4> и <5>Total: 1.20</5> в <6>#total</6>.
+
+Ignore an empty name or a price of 0 or less.
+Negeer een lege naam of een prijs van 0 of lager.
+Boş adı veya 0 ve altı fiyatı yok say.
+Ignoriere leere Namen oder Preise von 0 oder weniger.
+Ignora un nombre vacío o un precio de 0 o menos.
+忽略空名称或价格不大于 0 的输入。
+Игнорируйте пустое имя и цену 0 или меньше.
+
+Listen for <1>submit</1> on <2>#add</2> and call <3>event.preventDefault()</3>.
+Luister naar <1>submit</1> op <2>#add</2> en roep <3>event.preventDefault()</3> aan.
+<2>#add</2> üzerinde <1>submit</1> olayını dinle ve <3>event.preventDefault()</3> çağır.
+Höre auf <1>submit</1> bei <2>#add</2> und rufe <3>event.preventDefault()</3> auf.
+Escucha <1>submit</1> en <2>#add</2> y llama a <3>event.preventDefault()</3>.
+监听 <2>#add</2> 的 <1>submit</1> 并调用 <3>event.preventDefault()</3>。
+Слушайте <1>submit</1> на <2>#add</2> и вызывайте <3>event.preventDefault()</3>.
+
+Items are listed with the total
+Items staan in de lijst met het totaal
+Öğeler toplamla listeleniyor
+Artikel werden mit Summe aufgelistet
+Los artículos se listan con el total
+列出商品和总价
+Товары показаны с итогом
+
+Empty entries are ignored
+Lege invoer wordt genegeerd
+Boş girişler yok sayılıyor
+Leere Eingaben werden ignoriert
+Se ignoran las entradas vacías
+忽略空输入
+Пустые записи игнорируются
+
+The number of items
+Het aantal items
+Öğe sayısı
+Die Anzahl der Artikel
+El número de artículos
+商品数量
+Число товаров
+
+Take it out
+Eruit halen
+Çıkar
+Wieder herausnehmen
+Sácalo
+移除
+Убрать
+
+Give every item a <1>Remove</1> button that takes it out of the basket and updates the total.
+Geef elk item een <1>Remove</1>-knop die het uit het mandje haalt en het totaal bijwerkt.
+Her öğeye onu sepetten çıkarıp toplamı güncelleyen bir <1>Remove</1> düğmesi ver.
+Gib jedem Artikel einen <1>Remove</1>-Knopf, der ihn entfernt und die Summe aktualisiert.
+Pon a cada artículo un botón <1>Remove</1> que lo quite y actualice el total.
+给每项加 <1>Remove</1> 按钮，移除并更新总价。
+Дайте каждому товару кнопку <1>Remove</1>, убирающую его и обновляющую итог.
+
+<1>basket.splice(basket.indexOf(item), 1)</1>, then draw the list again.
+<1>basket.splice(basket.indexOf(item), 1)</1>, daarna de lijst opnieuw tekenen.
+<1>basket.splice(basket.indexOf(item), 1)</1>, ardından listeyi yeniden çiz.
+<1>basket.splice(basket.indexOf(item), 1)</1>, dann die Liste neu zeichnen.
+<1>basket.splice(basket.indexOf(item), 1)</1> y vuelve a pintar la lista.
+<1>basket.splice(basket.indexOf(item), 1)</1>，然后重画列表。
+<1>basket.splice(basket.indexOf(item), 1)</1>, затем перерисуйте список.
+
+Remove takes the item out
+Remove haalt het item eruit
+Remove öğeyi çıkarıyor
+Remove entfernt den Artikel
+Remove saca el artículo
+Remove 移除该项
+Remove убирает товар
+
+# Python short lessons, glossary and older games
+
+A variable is a name pointing at a value. You create one with =, and Python works out the type from the value itself: no type declarations needed.
+Een variabele is een naam die naar een waarde wijst. Je maakt er een met =, en Python leidt het type af uit de waarde: typedeclaraties zijn niet nodig.
+Değişken, bir değeri gösteren addır. = ile oluşturursun; Python türü değerden çıkarır, tür bildirimi gerekmez.
+Eine Variable ist ein Name, der auf einen Wert zeigt. Du legst sie mit = an, Python erkennt den Typ am Wert: Deklarationen sind unnötig.
+Una variable es un nombre que apunta a un valor. Se crea con = y Python deduce el tipo del valor: no hay que declararlo.
+变量是指向某个值的名字。用 = 创建，Python 根据值推断类型，无需声明。
+Переменная — это имя, указывающее на значение. Создаётся через =, Python сам определяет тип: объявлять не нужно.
+
+The core types are int (whole numbers), float (decimals), str (text), bool (True/False) and None. Use type(x) to check what you have, and int(), float(), str() to convert between them.
+De basistypen zijn int (gehele getallen), float (kommagetallen), str (tekst), bool (True/False) en None. Gebruik type(x) om te kijken en int(), float(), str() om te converteren.
+Temel türler int (tam sayı), float (ondalık), str (metin), bool (True/False) ve None'dır. type(x) ile bak, int(), float(), str() ile dönüştür.
+Die Grundtypen sind int (ganze Zahlen), float (Dezimalzahlen), str (Text), bool (True/False) und None. Mit type(x) prüfen, mit int(), float(), str() umwandeln.
+Los tipos básicos son int (enteros), float (decimales), str (texto), bool (True/False) y None. Usa type(x) para comprobar e int(), float(), str() para convertir.
+基本类型有 int（整数）、float（小数）、str（文本）、bool（True/False）和 None。用 type(x) 查看，用 int()、float()、str() 转换。
+Основные типы: int (целые), float (дробные), str (текст), bool (True/False) и None. type(x) покажет тип, int(), float(), str() преобразуют.
+
+Python is strongly typed: '5' + 5 is an error rather than a guess. Convert explicitly so your intent is clear.
+Python is sterk getypeerd: '5' + 5 is een fout, geen gok. Converteer expliciet zodat je bedoeling duidelijk is.
+Python güçlü tiplidir: '5' + 5 tahmin değil hatadır. Niyetin net olsun diye açıkça dönüştür.
+Python ist stark typisiert: '5' + 5 ist ein Fehler, kein Raten. Wandle ausdrücklich um, damit klar ist, was du meinst.
+Python es de tipado fuerte: '5' + 5 es un error, no una suposición. Convierte explícitamente.
+Python 是强类型语言：'5' + 5 会报错而不是猜测。请显式转换，意图才清楚。
+Python строго типизирован: '5' + 5 — ошибка, а не догадка. Преобразуйте явно.
+
+= assigns, == compares
+= wijst toe, == vergelijkt
+= atar, == karşılaştırır
+= weist zu, == vergleicht
+= asigna, == compara
+= 赋值，== 比较
+= присваивает, == сравнивает
+
+/ always gives a float; // floors
+/ geeft altijd een float; // rondt naar beneden
+/ her zaman float verir; // aşağı yuvarlar
+/ liefert immer float; // rundet ab
+/ siempre da float; // redondea hacia abajo
+/ 总是得 float；// 向下取整
+/ всегда даёт float; // — деление нацело
+
+Strings use quotes, single or double
+Strings krijgen enkele of dubbele aanhalingstekens
+Dizgelerde tek veya çift tırnak kullanılır
+Strings in einfachen oder doppelten Anführungszeichen
+Las cadenas usan comillas simples o dobles
+字符串用单引号或双引号
+Строки пишут в одинарных или двойных кавычках
+
+Convert with int(), float(), str()
+Converteer met int(), float(), str()
+int(), float(), str() ile dönüştür
+Umwandeln mit int(), float(), str()
+Convierte con int(), float(), str()
+用 int()、float()、str() 转换
+Преобразуйте через int(), float(), str()
+
+Strings are sequences of characters. You can index them (s[0]), slice them (s[1:4]) and loop over them. They are immutable: methods like upper() return a new string.
+Strings zijn reeksen tekens. Je kunt ze indexeren (s[0]), snijden (s[1:4]) en doorlopen. Ze zijn onveranderlijk: methoden als upper() geven een nieuwe string.
+Dizgeler karakter dizileridir. İndeksleyebilir (s[0]), dilimleyebilir (s[1:4]) ve dolaşabilirsin. Değiştirilemezler: upper() yeni dizge döndürür.
+Strings sind Zeichenfolgen. Man kann sie indizieren (s[0]), slicen (s[1:4]) und durchlaufen. Sie sind unveränderlich: upper() liefert einen neuen String.
+Las cadenas son secuencias de caracteres. Se pueden indexar (s[0]), cortar (s[1:4]) y recorrer. Son inmutables: upper() devuelve una nueva.
+字符串是字符序列。可以索引（s[0]）、切片（s[1:4]）和遍历。它们不可变：upper() 等方法返回新字符串。
+Строки — последовательности символов: индексы (s[0]), срезы (s[1:4]), обход. Они неизменяемы: upper() возвращает новую.
+
+f-strings are the modern way to build text: put any expression in braces inside f'...'. Format specs after a colon control decimals and alignment, like {price:.2f}.
+f-strings zijn de moderne manier om tekst te bouwen: zet elke expressie tussen accolades in f'...'. Na een dubbele punt regel je decimalen en uitlijning, zoals {price:.2f}.
+f-string metin oluşturmanın modern yoludur: f'...' içinde süslü parantezle istediğin ifadeyi yaz. İki nokta sonrası ondalık ve hizayı ayarlar: {price:.2f}.
+f-Strings sind der moderne Weg: beliebige Ausdrücke in Klammern in f'...'. Nach dem Doppelpunkt stellt man Nachkommastellen und Ausrichtung ein, z. B. {price:.2f}.
+Las f-strings son la forma moderna: pon cualquier expresión entre llaves en f'...'. Tras dos puntos se controlan decimales y alineación, como {price:.2f}.
+f-string 是现代的文本拼接方式：在 f'...' 的花括号里写任意表达式。冒号后控制小数位和对齐，如 {price:.2f}。
+f-строки — современный способ: любое выражение в фигурных скобках внутри f'...'. После двоеточия — знаки и выравнивание: {price:.2f}.
+
+Indexes start at 0; -1 is the last
+Indexen beginnen bij 0; -1 is de laatste
+İndeksler 0'dan başlar; -1 sonuncudur
+Indizes beginnen bei 0; -1 ist das letzte
+Los índices empiezan en 0; -1 es el último
+下标从 0 开始；-1 是最后一个
+Индексы с 0; -1 — последний
+
+Slices stop before the end index
+Slices stoppen vóór de eindindex
+Dilimler bitiş indeksinden önce durur
+Slices enden vor dem Endindex
+Los cortes paran antes del índice final
+切片不含结束下标
+Срез останавливается перед конечным индексом
+
+Strings can't be changed in place
+Strings kun je niet ter plekke wijzigen
+Dizgeler yerinde değiştirilemez
+Strings lassen sich nicht an Ort und Stelle ändern
+Las cadenas no se pueden modificar en su sitio
+字符串不能原地修改
+Строки нельзя менять на месте
+
+Use f-strings for formatting
+Gebruik f-strings om op te maken
+Biçimlendirme için f-string kullan
+Nutze f-Strings zum Formatieren
+Usa f-strings para dar formato
+用 f-string 做格式化
+Для форматирования берите f-строки
+
+Lists, tuples, dicts and sets
+Lists, tuples, dicts en sets
+List, tuple, dict ve set
+Listen, Tupel, Dicts und Sets
+Listas, tuplas, dicts y sets
+列表、元组、字典和集合
+Списки, кортежи, словари и множества
+
+Lists hold an ordered sequence you can change: append, remove, sort. Tuples are like lists that can't change, handy for fixed pairs. Dictionaries map keys to values for fast lookup. Sets store unique items.
+Lists bevatten een geordende reeks die je kunt wijzigen: append, remove, sort. Tuples zijn lists die niet kunnen veranderen, handig voor vaste paren. Dictionaries koppelen sleutels aan waarden. Sets bewaren unieke items.
+List, değiştirebildiğin sıralı bir dizidir: append, remove, sort. Tuple değişmeyen listedir, sabit çiftler için kullanışlı. Dictionary anahtarı değere eşler. Set benzersiz öğeler tutar.
+Listen sind geordnete, änderbare Folgen: append, remove, sort. Tupel sind unveränderliche Listen, praktisch für feste Paare. Dictionaries ordnen Schlüsseln Werte zu. Sets speichern Eindeutiges.
+Las listas son secuencias ordenadas que puedes cambiar: append, remove, sort. Las tuplas no cambian, útiles para pares fijos. Los diccionarios asocian claves con valores. Los sets guardan elementos únicos.
+列表是可修改的有序序列：append、remove、sort。元组是不可变的列表，适合固定的成对数据。字典把键映射到值。集合保存不重复元素。
+Списки — упорядоченные и изменяемые: append, remove, sort. Кортежи не меняются, удобны для пар. Словари сопоставляют ключи значениям. Множества хранят уникальное.
+
+Remember that assigning a list to another name doesn't copy it: both names share one list. Use .copy() or list(x) when you need an independent copy.
+Een list aan een andere naam toewijzen kopieert niet: beide namen delen één list. Gebruik .copy() of list(x) voor een losse kopie.
+Listeyi başka ada atamak onu kopyalamaz: iki ad aynı listeyi paylaşır. Bağımsız kopya için .copy() veya list(x) kullan.
+Eine Liste einem anderen Namen zuzuweisen kopiert sie nicht: beide teilen sie. Für eine eigene Kopie .copy() oder list(x).
+Asignar una lista a otro nombre no la copia: ambos comparten la misma. Usa .copy() o list(x) para una independiente.
+把列表赋给另一个名字并不会复制：两个名字共享同一个列表。需要独立副本请用 .copy() 或 list(x)。
+Присваивание списка другому имени не копирует его: список общий. Для копии — .copy() или list(x).
+
+Lists are mutable, tuples are not
+Lists zijn veranderlijk, tuples niet
+List değişebilir, tuple değişmez
+Listen sind änderbar, Tupel nicht
+Las listas son mutables, las tuplas no
+列表可变，元组不可变
+Списки изменяемы, кортежи нет
+
+dict.get(key, default) avoids KeyError
+dict.get(key, default) voorkomt KeyError
+dict.get(key, default) KeyError'u önler
+dict.get(key, default) vermeidet KeyError
+dict.get(key, default) evita KeyError
+dict.get(key, default) 可避免 KeyError
+dict.get(key, default) избавляет от KeyError
+
+Sets remove duplicates
+Sets verwijderen dubbele
+Set tekrarları kaldırır
+Sets entfernen Duplikate
+Los sets quitan duplicados
+集合会去重
+Множества убирают дубли
+
+b = a shares, b = a.copy() copies
+b = a deelt, b = a.copy() kopieert
+b = a paylaşır, b = a.copy() kopyalar
+b = a teilt, b = a.copy() kopiert
+b = a comparte, b = a.copy() copia
+b = a 共享，b = a.copy() 复制
+b = a — общий, b = a.copy() — копия
+
+Control flow and loops
+Besturing en lussen
+Kontrol akışı ve döngüler
+Kontrollfluss und Schleifen
+Control de flujo y bucles
+流程控制与循环
+Ветвления и циклы
+
+if / elif / else choose a branch. Indentation (4 spaces) shows which lines belong to each block, so it matters in Python.
+if / elif / else kiezen een tak. Inspringen (4 spaties) laat zien welke regels bij een blok horen en is in Python dus belangrijk.
+if / elif / else bir dal seçer. Girinti (4 boşluk) hangi satırların bloğa ait olduğunu gösterir; Python'da önemlidir.
+if / elif / else wählen einen Zweig. Die Einrückung (4 Leerzeichen) zeigt den Block und ist in Python wichtig.
+if / elif / else eligen una rama. La sangría (4 espacios) indica el bloque, así que en Python importa.
+if / elif / else 选择分支。缩进（4 个空格）表明哪些行属于哪个代码块，在 Python 中很重要。
+if / elif / else выбирают ветку. Отступ (4 пробела) показывает блок, в Python это важно.
+
+for loops walk over any iterable: a list, a string, range(n) or dict.items(). while loops repeat while a condition holds. break leaves a loop early, continue skips to the next round.
+for-lussen lopen door elk iterabel: list, string, range(n) of dict.items(). while-lussen herhalen zolang een voorwaarde geldt. break stopt eerder, continue slaat over naar de volgende ronde.
+for döngüsü her yinelenebiliri gezer: liste, dizge, range(n), dict.items(). while koşul doğruyken tekrarlar. break erken çıkar, continue sonraki tura atlar.
+for-Schleifen laufen über alles Iterierbare: Liste, String, range(n) oder dict.items(). while wiederholt, solange die Bedingung gilt. break bricht ab, continue springt weiter.
+Los bucles for recorren cualquier iterable: lista, cadena, range(n) o dict.items(). while repite mientras se cumpla. break sale antes y continue pasa a la siguiente vuelta.
+for 循环遍历任何可迭代对象：列表、字符串、range(n) 或 dict.items()。while 在条件成立时重复。break 提前退出，continue 跳到下一轮。
+for обходит любой итерируемый объект: список, строку, range(n), dict.items(). while повторяет, пока условие истинно. break выходит, continue переходит к следующему шагу.
+
+range(n) gives 0..n-1
+range(n) geeft 0..n-1
+range(n) 0..n-1 verir
+range(n) liefert 0..n-1
+range(n) da 0..n-1
+range(n) 给出 0..n-1
+range(n) даёт 0..n-1
+
+Use enumerate() for index + item
+Gebruik enumerate() voor index + item
+İndeks + öğe için enumerate() kullan
+enumerate() für Index + Element
+Usa enumerate() para índice + elemento
+需要下标和元素时用 enumerate()
+Для индекса и элемента — enumerate()
+
+Empty values are falsy
+Lege waarden zijn falsy
+Boş değerler yanlış sayılır
+Leere Werte sind falsy
+Los valores vacíos son falsos
+空值视为假
+Пустые значения ложны
+
+Avoid changing a list while looping over it
+Wijzig geen list terwijl je erdoorheen loopt
+Dolaşırken listeyi değiştirme
+Ändere keine Liste, während du sie durchläufst
+No cambies una lista mientras la recorres
+遍历时不要修改列表
+Не меняйте список во время обхода
+
+Functions package logic behind a name. Define them with def, return a value with return. Parameters can have defaults, and callers can pass arguments by name.
+Functies verpakken logica achter een naam. Definieer ze met def en geef een waarde terug met return. Parameters kunnen standaardwaarden hebben, en argumenten kun je op naam meegeven.
+Fonksiyonlar mantığı bir ad altında toplar. def ile tanımla, return ile değer döndür. Parametrelerin varsayılanı olabilir; argümanlar adla verilebilir.
+Funktionen bündeln Logik unter einem Namen. Mit def definieren, mit return zurückgeben. Parameter können Standardwerte haben, Argumente lassen sich benennen.
+Las funciones agrupan lógica con un nombre. Se definen con def y devuelven con return. Los parámetros pueden tener valores por defecto y los argumentos pasarse por nombre.
+函数把逻辑封装在名字后面。用 def 定义，用 return 返回值。参数可以有默认值，调用时可按名称传参。
+Функции прячут логику за именем: def объявляет, return возвращает. У параметров бывают значения по умолчанию, аргументы можно передавать по имени.
+
+Default values are created once, when the function is defined. That's why a mutable default like [] is shared between calls; use None and create the list inside instead.
+Standaardwaarden worden één keer gemaakt, bij het definiëren. Daarom wordt een veranderlijke standaard als [] gedeeld tussen aanroepen; gebruik None en maak de list binnenin.
+Varsayılanlar fonksiyon tanımlanırken bir kez oluşturulur. Bu yüzden [] gibi değişebilir varsayılan çağrılar arasında paylaşılır; None kullanıp listeyi içeride oluştur.
+Standardwerte entstehen einmal bei der Definition. Darum wird ein änderbarer Standard wie [] geteilt; nimm None und erzeuge die Liste innen.
+Los valores por defecto se crean una sola vez, al definir. Por eso un [] se comparte entre llamadas; usa None y crea la lista dentro.
+默认值只在定义函数时创建一次，所以像 [] 这样的可变默认值会在多次调用间共享；应使用 None 并在内部创建列表。
+Значения по умолчанию создаются один раз при определении. Поэтому [] будет общим для вызовов: берите None и создавайте список внутри.
+
+*args collects extra positional arguments into a tuple and **kwargs collects keyword arguments into a dict.
+*args verzamelt extra positionele argumenten in een tuple en **kwargs verzamelt benoemde argumenten in een dict.
+*args fazladan konumsal argümanları tuple'da, **kwargs adlandırılmışları dict'te toplar.
+*args sammelt zusätzliche Positionsargumente in einem Tupel, **kwargs benannte in einem Dict.
+*args recoge los argumentos posicionales extra en una tupla y **kwargs los nombrados en un dict.
+*args 把多余的位置参数收集成元组，**kwargs 把关键字参数收集成字典。
+*args собирает лишние позиционные аргументы в кортеж, **kwargs — именованные в словарь.
+
+A function without return gives None
+Een functie zonder return geeft None
+return'süz fonksiyon None verir
+Eine Funktion ohne return liefert None
+Una función sin return da None
+没有 return 的函数返回 None
+Функция без return возвращает None
+
+Keyword arguments make calls readable
+Benoemde argumenten maken aanroepen leesbaar
+Adlandırılmış argümanlar çağrıyı okunur yapar
+Benannte Argumente machen Aufrufe lesbar
+Los argumentos con nombre hacen legibles las llamadas
+关键字参数让调用更易读
+Именованные аргументы делают вызовы понятными
+
+Never use [] or {} as a default
+Gebruik nooit [] of {} als standaardwaarde
+Varsayılan olarak asla [] veya {} kullanma
+Nimm nie [] oder {} als Standard
+Nunca uses [] o {} por defecto
+默认值不要用 [] 或 {}
+Не используйте [] или {} по умолчанию
+
+Functions are values: you can pass them around
+Functies zijn waarden: je kunt ze doorgeven
+Fonksiyonlar değerdir: aktarabilirsin
+Funktionen sind Werte: man kann sie weitergeben
+Las funciones son valores: puedes pasarlas
+函数是值，可以传递
+Функции — это значения, их можно передавать
+
+Comprehensions, generators and classes
+Comprehensions, generators en klassen
+Comprehension, generator ve sınıflar
+Comprehensions, Generatoren und Klassen
+Comprehensions, generadores y clases
+推导式、生成器和类
+Генераторы списков, генераторы и классы
+
+Comprehensions build collections in one readable line: [x*x for x in nums if x > 0]. Swap the brackets for {} to build a set or dict, or () for a lazy generator.
+Comprehensions bouwen verzamelingen in één leesbare regel: [x*x for x in nums if x > 0]. Met {} krijg je een set of dict, met () een luie generator.
+Comprehension koleksiyonu okunur tek satırda kurar: [x*x for x in nums if x > 0]. {} ile set veya dict, () ile tembel generator olur.
+Comprehensions bauen Sammlungen in einer lesbaren Zeile: [x*x for x in nums if x > 0]. Mit {} entsteht Set oder Dict, mit () ein fauler Generator.
+Las comprehensions crean colecciones en una línea: [x*x for x in nums if x > 0]. Con {} obtienes set o dict, con () un generador perezoso.
+推导式用一行可读代码构建集合：[x*x for x in nums if x > 0]。换成 {} 得到集合或字典，换成 () 得到惰性生成器。
+Генератор списка строит коллекцию в одну строку: [x*x for x in nums if x > 0]. С {} — множество или словарь, с () — ленивый генератор.
+
+Generators produce values on demand with yield, so they use little memory, but you can only iterate them once.
+Generators maken waarden op aanvraag met yield en gebruiken weinig geheugen, maar je kunt ze maar één keer doorlopen.
+Generator değerleri yield ile istendikçe üretir, az bellek kullanır ama yalnızca bir kez gezilebilir.
+Generatoren liefern Werte bei Bedarf mit yield, brauchen wenig Speicher, lassen sich aber nur einmal durchlaufen.
+Los generadores producen valores bajo demanda con yield y gastan poca memoria, pero solo se recorren una vez.
+生成器用 yield 按需产生值，占用内存很少，但只能遍历一次。
+Генераторы выдают значения по запросу через yield и экономят память, но обойти их можно лишь раз.
+
+Classes bundle data and behaviour. __init__ sets up each new object, and self is the object itself.
+Klassen bundelen data en gedrag. __init__ zet elk nieuw object klaar en self is het object zelf.
+Sınıflar veri ve davranışı birleştirir. __init__ her yeni nesneyi hazırlar; self nesnenin kendisidir.
+Klassen bündeln Daten und Verhalten. __init__ richtet jedes neue Objekt ein, self ist das Objekt selbst.
+Las clases unen datos y comportamiento. __init__ prepara cada objeto y self es el propio objeto.
+类把数据和行为打包。__init__ 初始化每个新对象，self 就是对象本身。
+Классы объединяют данные и поведение. __init__ настраивает объект, self — сам объект.
+
+Comprehensions replace append loops
+Comprehensions vervangen append-lussen
+Comprehension append döngülerinin yerini alır
+Comprehensions ersetzen append-Schleifen
+Las comprehensions sustituyen bucles con append
+推导式可替代 append 循环
+Они заменяют циклы с append
+
+Generators are single-use
+Generators zijn eenmalig
+Generator tek kullanımlıktır
+Generatoren sind nur einmal nutzbar
+Los generadores son de un solo uso
+生成器只能用一次
+Генераторы одноразовые
+
+self is passed automatically
+self wordt automatisch meegegeven
+self otomatik geçirilir
+self wird automatisch übergeben
+self se pasa automáticamente
+self 会自动传入
+self передаётся автоматически
+
+Use @dataclass for simple data classes
+Gebruik @dataclass voor eenvoudige dataklassen
+Basit veri sınıfları için @dataclass kullan
+@dataclass für einfache Datenklassen
+Usa @dataclass para clases de datos simples
+简单的数据类用 @dataclass
+Для простых классов данных — @dataclass
+
+Variable
+Variabele
+Değişken
+Variable
+Variable
+变量
+Переменная
+
+A name that refers to a value
+Een naam die naar een waarde verwijst
+Bir değeri gösteren ad
+Ein Name, der auf einen Wert verweist
+Un nombre que se refiere a un valor
+指向某个值的名字
+Имя, ссылающееся на значение
+
+List
+Lijst
+Liste
+Liste
+Lista
+列表
+Список
+
+An ordered, changeable collection: [1, 2, 3]
+Een geordende, veranderlijke verzameling: [1, 2, 3]
+Sıralı, değiştirilebilir koleksiyon: [1, 2, 3]
+Eine geordnete, änderbare Sammlung: [1, 2, 3]
+Colección ordenada y modificable: [1, 2, 3]
+有序、可修改的集合：[1, 2, 3]
+Упорядоченная изменяемая коллекция: [1, 2, 3]
+
+Tuple
+Tuple
+Demet (tuple)
+Tupel
+Tupla
+元组
+Кортеж
+
+An ordered collection that can't be changed: (1, 2)
+Een geordende verzameling die niet kan veranderen: (1, 2)
+Değiştirilemeyen sıralı koleksiyon: (1, 2)
+Eine geordnete, unveränderliche Sammlung: (1, 2)
+Colección ordenada que no cambia: (1, 2)
+有序且不可变的集合：(1, 2)
+Упорядоченная неизменяемая коллекция: (1, 2)
+
+Key-value pairs: {'a': 1}
+Sleutel-waardeparen: {'a': 1}
+Anahtar-değer çiftleri: {'a': 1}
+Schlüssel-Wert-Paare: {'a': 1}
+Pares clave-valor: {'a': 1}
+键值对：{'a': 1}
+Пары «ключ — значение»: {'a': 1}
+
+An unordered collection of unique items
+Een ongeordende verzameling unieke items
+Sırasız, benzersiz öğeler koleksiyonu
+Eine ungeordnete Sammlung eindeutiger Elemente
+Colección desordenada de elementos únicos
+无序的不重复元素集合
+Неупорядоченный набор уникальных элементов
+
+Function
+Functie
+Fonksiyon
+Funktion
+Función
+函数
+Функция
+
+A reusable block defined with def
+Een herbruikbaar blok, gemaakt met def
+def ile tanımlanan yeniden kullanılabilir blok
+Ein wiederverwendbarer Block mit def
+Bloque reutilizable definido con def
+用 def 定义的可复用代码块
+Переиспользуемый блок, объявленный через def
+
+Indentation
+Inspringing
+Girinti
+Einrückung
+Sangría
+缩进
+Отступ
+
+Whitespace that marks which lines belong to a block
+Witruimte die aangeeft welke regels bij een blok horen
+Hangi satırların bloğa ait olduğunu gösteren boşluk
+Leerraum, der zeigt, welche Zeilen zum Block gehören
+Espacio que marca qué líneas forman un bloque
+标明哪些行属于代码块的空白
+Пробелы, показывающие, какие строки входят в блок
+
+A one-line way to build a list: [x*2 for x in xs]
+Een list in één regel bouwen: [x*2 for x in xs]
+Listeyi tek satırda kurma: [x*2 for x in xs]
+Eine Liste in einer Zeile bauen: [x*2 for x in xs]
+Crear una lista en una línea: [x*2 for x in xs]
+一行构建列表：[x*2 for x in xs]
+Список в одну строку: [x*2 for x in xs]
+
+Exception
+Uitzondering
+İstisna
+Ausnahme
+Excepción
+异常
+Исключение
+
+An error raised while the program runs
+Een fout die tijdens het draaien optreedt
+Program çalışırken oluşan hata
+Ein Fehler zur Laufzeit
+Error que surge al ejecutar
+程序运行时抛出的错误
+Ошибка во время выполнения
+
+Module
+Module
+Modül
+Modul
+Módulo
+模块
+Модуль
+
+A .py file you can import
+Een .py-bestand dat je kunt importeren
+İçe aktarılabilen .py dosyası
+Eine importierbare .py-Datei
+Un archivo .py que puedes importar
+可以导入的 .py 文件
+Файл .py, который можно импортировать
+
+Generator
+Generator
+Üreteç
+Generator
+Generador
+生成器
+Генератор
+
+A function that yields values one at a time
+Een functie die waarden één voor één oplevert
+Değerleri tek tek üreten fonksiyon
+Eine Funktion, die Werte einzeln liefert
+Función que entrega valores de uno en uno
+一次产出一个值的函数
+Функция, выдающая значения по одному
+
+Decorator
+Decorator
+Dekoratör
+Dekorator
+Decorador
+装饰器
+Декоратор
+
+A function that wraps another function using @
+Een functie die met @ een andere functie omhult
+@ ile başka fonksiyonu saran fonksiyon
+Eine Funktion, die mit @ eine andere umhüllt
+Función que envuelve otra usando @
+用 @ 包装另一个函数的函数
+Функция, оборачивающая другую через @
+
+A string with {expressions} inside, written f'...'
+Een string met {expressies} erin, geschreven als f'...'
+İçinde {ifadeler} olan, f'...' biçiminde dizge
+Ein String mit {Ausdrücken}, geschrieben f'...'
+Cadena con {expresiones}, escrita f'...'
+内含 {表达式} 的字符串，写作 f'...'
+Строка с {выражениями}, вид f'...'
+
+Python's value for 'nothing'
+Pythons waarde voor 'niets'
+Python'un 'hiçbir şey' değeri
+Pythons Wert für „nichts“
+El valor de Python para «nada»
+Python 表示“无”的值
+Значение Python для «ничего»
+
+// is floor division: it divides and drops the fractional part, giving an int.
+// is gehele deling: het deelt en laat het breukdeel weg, met een int als resultaat.
+// taban bölmesidir: böler, kesirli kısmı atar ve int verir.
+// ist Ganzzahldivision: teilt und verwirft den Bruchteil, Ergebnis int.
+// es división entera: descarta la parte decimal y da un int.
+// 是整除：舍去小数部分，得到 int。
+// — целочисленное деление: дробная часть отбрасывается, результат int.
+
+% gives the remainder. 10 = 3*3 + 1, so the remainder is 1.
+% geeft de rest. 10 = 3*3 + 1, dus de rest is 1.
+% kalanı verir. 10 = 3*3 + 1, kalan 1.
+% liefert den Rest. 10 = 3*3 + 1, Rest 1.
+% da el resto. 10 = 3*3 + 1, así que es 1.
+% 得余数。10 = 3*3 + 1，余数是 1。
+% даёт остаток. 10 = 3*3 + 1, остаток 1.
+
+** is right-associative: 3 ** 2 = 9 is evaluated first, then 2 ** 9 = 512.
+** is rechts-associatief: eerst 3 ** 2 = 9, dan 2 ** 9 = 512.
+** sağdan birleşir: önce 3 ** 2 = 9, sonra 2 ** 9 = 512.
+** ist rechtsassoziativ: erst 3 ** 2 = 9, dann 2 ** 9 = 512.
+** asocia por la derecha: primero 3 ** 2 = 9 y luego 2 ** 9 = 512.
+** 右结合：先算 3 ** 2 = 9，再算 2 ** 9 = 512。
+** правоассоциативна: сначала 3 ** 2 = 9, затем 2 ** 9 = 512.
+
+Multiplying a string by an int repeats it.
+Een string met een int vermenigvuldigen herhaalt hem.
+Dizgeyi int ile çarpmak onu tekrarlar.
+Ein String mal int wiederholt ihn.
+Multiplicar una cadena por un int la repite.
+字符串乘以整数会重复它。
+Умножение строки на int повторяет её.
+
+Negative indexes count from the end; -1 is the last item.
+Negatieve indexen tellen vanaf het einde; -1 is het laatste item.
+Negatif indeksler sondan sayar; -1 son öğedir.
+Negative Indizes zählen vom Ende; -1 ist das letzte.
+Los índices negativos cuentan desde el final; -1 es el último.
+负下标从末尾计数；-1 是最后一项。
+Отрицательные индексы считают с конца; -1 — последний.
+
+Slices include the start index and stop just before the end index: indexes 1, 2, 3.
+Slices nemen de startindex mee en stoppen net vóór de eindindex: indexen 1, 2, 3.
+Dilim başlangıcı alır, bitişten hemen önce durur: 1, 2, 3 indeksleri.
+Slices enthalten den Start- und enden vor dem Endindex: 1, 2, 3.
+El corte incluye el inicio y para antes del final: índices 1, 2, 3.
+切片包含起始下标，在结束下标前停止：下标 1、2、3。
+Срез включает начало и не включает конец: индексы 1, 2, 3.
+
+The / operator always returns a float, even when the division is exact.
+De operator / geeft altijd een float, ook bij een exacte deling.
+/ operatörü bölme tam olsa bile float verir.
+Der Operator / liefert immer float, auch bei glatter Division.
+El operador / siempre da float, aunque la división sea exacta.
+/ 运算总是返回 float，即使能整除。
+Оператор / всегда возвращает float, даже при точном делении.
+
+Empty strings, empty containers, 0 and None are all 'falsy'.
+Lege strings, lege containers, 0 en None zijn allemaal 'falsy'.
+Boş dizge, boş kaplar, 0 ve None hepsi yanlış sayılır.
+Leere Strings, leere Container, 0 und None sind alle „falsy“.
+Las cadenas y colecciones vacías, 0 y None son falsos.
+空字符串、空容器、0 和 None 都视为假。
+Пустые строки и контейнеры, 0 и None — ложны.
+
++ on two strings concatenates them; nothing is converted to numbers.
++ op twee strings plakt ze aan elkaar; niets wordt een getal.
+İki dizgede + onları birleştirir; hiçbir şey sayıya dönüşmez.
++ verkettet zwei Strings; nichts wird zur Zahl.
++ entre dos cadenas las une; nada se convierte en número.
+两个字符串用 + 会拼接，不会转成数字。
++ для двух строк склеивает их, в числа ничего не превращается.
+
+int("5") converts the text to the number 5, so this is 5 + 5.
+int("5") maakt van de tekst het getal 5, dus dit is 5 + 5.
+int("5") metni 5 sayısına çevirir, yani bu 5 + 5'tir.
+int("5") macht aus dem Text die Zahl 5, also 5 + 5.
+int("5") convierte el texto en el número 5: es 5 + 5.
+int("5") 把文本转成数字 5，所以就是 5 + 5。
+int("5") превращает текст в число 5, то есть это 5 + 5.
+
+range(3) yields 0, 1, 2. It stops before 3.
+range(3) geeft 0, 1, 2. Het stopt vóór 3.
+range(3) 0, 1, 2 üretir; 3'ten önce durur.
+range(3) liefert 0, 1, 2 und endet vor 3.
+range(3) da 0, 1, 2. Para antes de 3.
+range(3) 产生 0、1、2，在 3 之前停止。
+range(3) даёт 0, 1, 2 и останавливается перед 3.
+
+x becomes 7, then 7 * 2 = 14.
+x wordt 7, dan 7 * 2 = 14.
+x 7 olur, sonra 7 * 2 = 14.
+x wird 7, dann 7 * 2 = 14.
+x pasa a 7, luego 7 * 2 = 14.
+x 变为 7，然后 7 * 2 = 14。
+x становится 7, затем 7 * 2 = 14.
+
+P-y-t-h-o-n has 6 characters.
+P-y-t-h-o-n heeft 6 tekens.
+P-y-t-h-o-n 6 karakterdir.
+P-y-t-h-o-n hat 6 Zeichen.
+P-y-t-h-o-n tiene 6 caracteres.
+P-y-t-h-o-n 有 6 个字符。
+В P-y-t-h-o-n 6 символов.
+
+in checks whether a substring appears anywhere in the string.
+in controleert of een deelstring ergens in de string staat.
+in, alt dizgenin dizgede geçip geçmediğine bakar.
+in prüft, ob ein Teilstring irgendwo vorkommt.
+in comprueba si una subcadena aparece en la cadena.
+in 检查子串是否出现在字符串中。
+in проверяет, есть ли подстрока в строке.
+
+append adds one item to the end of the list, in place.
+append voegt ter plekke één item achteraan toe.
+append listenin sonuna yerinde tek öğe ekler.
+append hängt an Ort und Stelle ein Element an.
+append añade un elemento al final en el sitio.
+append 原地在末尾添加一项。
+append добавляет один элемент в конец на месте.
+
+== compares values. The int 3 and the float 3.0 are equal in value.
+== vergelijkt waarden. De int 3 en float 3.0 zijn gelijk in waarde.
+== değerleri karşılaştırır. int 3 ile float 3.0 değerce eşittir.
+== vergleicht Werte. int 3 und float 3.0 sind wertgleich.
+== compara valores. El int 3 y el float 3.0 valen lo mismo.
+== 比较值。整数 3 和浮点数 3.0 值相等。
+== сравнивает значения: 3 и 3.0 равны.
+
+Python will not silently mix str and int with +. You must convert one: str(5) or int("5").
+Python mengt str en int niet stilletjes met +. Je moet er een converteren: str(5) of int("5").
+Python + ile str ve int'i sessizce karıştırmaz. Birini dönüştür: str(5) veya int("5").
+Python mischt str und int nicht stillschweigend. Wandle eines um: str(5) oder int("5").
+Python no mezcla str e int con +. Convierte uno: str(5) o int("5").
+Python 不会悄悄地用 + 混合 str 和 int，必须转换其一：str(5) 或 int("5")。
+Python не смешает str и int через + молча: нужно str(5) или int("5").
+
+max returns the largest item.
+max geeft het grootste item.
+max en büyük öğeyi döndürür.
+max liefert das größte Element.
+max devuelve el mayor.
+max 返回最大项。
+max возвращает наибольший элемент.
+
+upper() returns a new string with every letter capitalised.
+upper() geeft een nieuwe string met alle letters als hoofdletter.
+upper() tüm harfleri büyük yeni dizge döndürür.
+upper() liefert einen neuen String in Großbuchstaben.
+upper() devuelve una cadena nueva en mayúsculas.
+upper() 返回全部大写的新字符串。
+upper() возвращает новую строку заглавными.
+
+str(5) turns the number into text, so the two strings join with no space.
+str(5) maakt van het getal tekst, dus de twee strings plakken zonder spatie.
+str(5) sayıyı metne çevirir; iki dizge boşluksuz birleşir.
+str(5) macht die Zahl zu Text, die Strings werden ohne Leerzeichen verbunden.
+str(5) convierte el número en texto y las cadenas se unen sin espacio.
+str(5) 把数字变成文本，两个字符串直接相连、没有空格。
+str(5) делает из числа текст, строки склеиваются без пробела.
+
+Python rounds halves to the nearest even number ('banker's rounding').
+Python rondt helften af naar het dichtstbijzijnde even getal ('bankiersafronding').
+Python buçukları en yakın çift sayıya yuvarlar ('bankacı yuvarlaması').
+Python rundet Halbe zur nächsten geraden Zahl („Banker's Rounding“).
+Python redondea las mitades al par más cercano («redondeo bancario»).
+Python 把 .5 舍入到最近的偶数（“银行家舍入”）。
+Python округляет половины к ближайшему чётному («банковское округление»).
+
+b = a does not copy; both names point to the same list object.
+b = a kopieert niet; beide namen wijzen naar hetzelfde list-object.
+b = a kopyalamaz; iki ad aynı liste nesnesini gösterir.
+b = a kopiert nicht; beide Namen zeigen auf dieselbe Liste.
+b = a no copia; ambos apuntan a la misma lista.
+b = a 不复制；两个名字指向同一个列表对象。
+b = a не копирует: оба имени указывают на один список.
+
+Comprehensions
+Comprehensions
+Comprehension
+Comprehensions
+Comprehensions
+推导式
+Генераторы списков
+
+Only even i (0, 2, 4) pass the filter; their squares are 0, 4, 16.
+Alleen even i (0, 2, 4) komen door het filter; hun kwadraten zijn 0, 4, 16.
+Yalnızca çift i'ler (0, 2, 4) süzgeçten geçer; kareleri 0, 4, 16.
+Nur gerade i (0, 2, 4) passieren den Filter; Quadrate 0, 4, 16.
+Solo las i pares (0, 2, 4) pasan el filtro; sus cuadrados son 0, 4, 16.
+只有偶数 i（0、2、4）通过筛选，平方为 0、4、16。
+Фильтр проходят только чётные i (0, 2, 4); квадраты 0, 4, 16.
+
+Dicts
+Dicts
+Sözlükler
+Dicts
+Diccionarios
+字典
+Словари
+
+get returns the default you pass when the key is missing, instead of raising KeyError.
+get geeft de standaardwaarde als de sleutel ontbreekt, in plaats van KeyError.
+get, anahtar yoksa KeyError yerine verdiğin varsayılanı döndürür.
+get liefert den Standardwert bei fehlendem Schlüssel statt KeyError.
+get devuelve el valor por defecto si falta la clave, sin KeyError.
+键不存在时 get 返回默认值，而不是抛出 KeyError。
+get возвращает значение по умолчанию, если ключа нет, без KeyError.
+
+sorted accepts any iterable and always returns a list.
+sorted accepteert elk iterabel en geeft altijd een list.
+sorted her yinelenebiliri alır ve her zaman list döndürür.
+sorted nimmt jedes Iterable und liefert immer eine Liste.
+sorted acepta cualquier iterable y siempre devuelve una lista.
+sorted 接受任何可迭代对象，总是返回列表。
+sorted принимает любой итерируемый объект и всегда возвращает список.
+
+y defaults to 2 when not passed, so f(3) = 6 and f(3, 3) = 9.
+y is standaard 2, dus f(3) = 6 en f(3, 3) = 9.
+y verilmezse 2'dir; f(3) = 6, f(3, 3) = 9.
+y ist standardmäßig 2, also f(3) = 6 und f(3, 3) = 9.
+y vale 2 si no se pasa: f(3) = 6 y f(3, 3) = 9.
+y 默认为 2，所以 f(3) = 6，f(3, 3) = 9。
+y по умолчанию 2: f(3) = 6, f(3, 3) = 9.
+
+Built-ins
+Ingebouwde functies
+Yerleşik fonksiyonlar
+Eingebaute Funktionen
+Funciones integradas
+内置函数
+Встроенные функции
+
+zip stops at the shortest iterable.
+zip stopt bij het kortste iterabel.
+zip en kısa olanda durur.
+zip endet beim kürzesten Iterable.
+zip para en el iterable más corto.
+zip 在最短的可迭代对象处停止。
+zip останавливается на самом коротком.
+
+Sets keep only unique values.
+Sets houden alleen unieke waarden.
+Set yalnızca benzersiz değerleri tutar.
+Sets behalten nur eindeutige Werte.
+Los sets solo guardan valores únicos.
+集合只保留唯一值。
+Множества хранят только уникальное.
+
+Tuples
+Tuples
+Demetler
+Tupel
+Tuplas
+元组
+Кортежи
+
+The trailing comma makes it a one-element tuple. (1) alone would just be the int 1.
+De komma aan het eind maakt er een tuple van één element van. (1) alleen is gewoon de int 1.
+Sondaki virgül onu tek elemanlı tuple yapar. (1) sadece int 1'dir.
+Das Komma macht daraus ein Ein-Element-Tupel. (1) allein ist nur die int 1.
+La coma final la hace tupla de un elemento. (1) solo sería el int 1.
+末尾逗号使它成为单元素元组；单独的 (1) 只是整数 1。
+Запятая делает кортеж из одного элемента; (1) — просто число 1.
+
+join puts the separator between items, not around them.
+join zet het scheidingsteken tussen items, niet eromheen.
+join ayırıcıyı öğelerin arasına koyar, etrafına değil.
+join setzt das Trennzeichen zwischen Elemente, nicht drumherum.
+join pone el separador entre elementos, no alrededor.
+join 把分隔符放在元素之间，而不是两端。
+join ставит разделитель между элементами, а не вокруг.
+
+Floats are binary approximations: 0.1 + 0.2 is 0.30000000000000004. Use math.isclose.
+Floats zijn binaire benaderingen: 0.1 + 0.2 is 0.30000000000000004. Gebruik math.isclose.
+Float ikili yaklaşıktır: 0.1 + 0.2 = 0.30000000000000004. math.isclose kullan.
+Floats sind binäre Näherungen: 0.1 + 0.2 ist 0.30000000000000004. Nutze math.isclose.
+Los float son aproximaciones binarias: 0.1 + 0.2 es 0.30000000000000004. Usa math.isclose.
+浮点数是二进制近似：0.1 + 0.2 是 0.30000000000000004。请用 math.isclose。
+Float — двоичное приближение: 0.1 + 0.2 = 0.30000000000000004. Используйте math.isclose.
+
+Start at 10, step -3, stop before 0: 10, 7, 4, 1.
+Begin bij 10, stap -3, stop vóór 0: 10, 7, 4, 1.
+10'dan başla, adım -3, 0'dan önce dur: 10, 7, 4, 1.
+Start 10, Schritt -3, Ende vor 0: 10, 7, 4, 1.
+Empieza en 10, paso -3, para antes de 0: 10, 7, 4, 1.
+从 10 开始，步长 -3，在 0 之前停止：10、7、4、1。
+Начало 10, шаг -3, до 0: 10, 7, 4, 1.
+
+Tuples are immutable; item assignment raises TypeError.
+Tuples zijn onveranderlijk; een item toewijzen geeft TypeError.
+Tuple değişmez; öğe atamak TypeError verir.
+Tupel sind unveränderlich; Zuweisung löst TypeError aus.
+Las tuplas son inmutables; asignar un elemento da TypeError.
+元组不可变；给元素赋值会抛 TypeError。
+Кортежи неизменяемы: присваивание элементу даёт TypeError.
+
+'an' appears twice without overlapping: b-AN-AN-a.
+'an' komt twee keer voor zonder overlap: b-AN-AN-a.
+'an' çakışmadan iki kez geçer: b-AN-AN-a.
+'an' kommt zweimal ohne Überlappung vor: b-AN-AN-a.
+'an' aparece dos veces sin solaparse: b-AN-AN-a.
+'an' 不重叠地出现两次：b-AN-AN-a。
+'an' встречается дважды без наложения: b-AN-AN-a.
+
+Unpacking
+Uitpakken
+Açma (unpacking)
+Entpacken
+Desempaquetado
+解包
+Распаковка
+
+The starred name collects the rest of the items into a list.
+De naam met ster verzamelt de overige items in een list.
+Yıldızlı ad kalan öğeleri listede toplar.
+Der Name mit Stern sammelt den Rest in einer Liste.
+El nombre con asterisco recoge el resto en una lista.
+带星号的名字把其余项收进列表。
+Имя со звёздочкой собирает остаток в список.
+
+The except block handles the error, and finally always runs afterwards.
+Het except-blok vangt de fout op, en finally draait altijd daarna.
+except bloğu hatayı işler; finally her zaman sonra çalışır.
+Der except-Block behandelt den Fehler, finally läuft immer danach.
+El bloque except gestiona el error y finally siempre se ejecuta.
+except 块处理错误，finally 之后总会执行。
+except обрабатывает ошибку, а finally выполняется всегда.
+
+any is True if at least one item is truthy; 3 is.
+any is True als minstens één item truthy is; 3 is dat.
+En az bir öğe doğruysa any True olur; 3 doğrudur.
+any ist True, wenn mindestens ein Element truthy ist; 3 ist es.
+any es True si al menos uno es verdadero; 3 lo es.
+只要有一项为真 any 就是 True；3 为真。
+any даёт True, если хоть один элемент истинен; 3 — истинно.
+
+A step of -1 walks the string backwards.
+Een stap van -1 loopt de string achterstevoren af.
+-1 adımı dizgeyi tersten gezer.
+Schrittweite -1 läuft rückwärts durch den String.
+Un paso -1 recorre la cadena al revés.
+步长 -1 反向遍历字符串。
+Шаг -1 идёт по строке задом наперёд.
+
+bool is a subclass of int: True == 1 and False == 0.
+bool is een subklasse van int: True == 1 en False == 0.
+bool, int'in alt sınıfıdır: True == 1, False == 0.
+bool ist eine Unterklasse von int: True == 1, False == 0.
+bool es subclase de int: True == 1 y False == 0.
+bool 是 int 的子类：True == 1，False == 0。
+bool — подкласс int: True == 1, False == 0.
+
+The dict comprehension builds {'x': 1, 'y': 2}.
+De dict-comprehension bouwt {'x': 1, 'y': 2}.
+Dict comprehension {'x': 1, 'y': 2} kurar.
+Die Dict-Comprehension baut {'x': 1, 'y': 2}.
+La dict comprehension crea {'x': 1, 'y': 2}.
+字典推导式生成 {'x': 1, 'y': 2}。
+Генератор словаря строит {'x': 1, 'y': 2}.
+
+Default values are evaluated once, when the function is defined. The same list is reused on every call.
+Standaardwaarden worden één keer berekend, bij het definiëren. Elke aanroep hergebruikt dezelfde list.
+Varsayılanlar tanımlanırken bir kez hesaplanır; her çağrı aynı listeyi kullanır.
+Standardwerte werden einmal bei der Definition ausgewertet; jeder Aufruf nutzt dieselbe Liste.
+Los valores por defecto se evalúan una vez al definir; todas las llamadas reutilizan la lista.
+默认值只在定义时计算一次，每次调用复用同一个列表。
+Значения по умолчанию вычисляются один раз; все вызовы используют тот же список.
+
+Closures capture variables, not values. By the time fs[0] runs, i is 2.
+Closures vangen variabelen, niet waarden. Als fs[0] draait, is i al 2.
+Closure değerleri değil değişkenleri yakalar. fs[0] çalıştığında i 2'dir.
+Closures fangen Variablen, nicht Werte. Wenn fs[0] läuft, ist i 2.
+Las clausuras capturan variables, no valores. Al ejecutar fs[0], i es 2.
+闭包捕获的是变量而非值。fs[0] 运行时 i 已是 2。
+Замыкания захватывают переменные, а не значения: при вызове fs[0] i равно 2.
+
+* 2 on the outer list copies the reference, so both rows are the same inner list.
+* 2 op de buitenste list kopieert de referentie, dus beide rijen zijn dezelfde binnenlist.
+Dış listede * 2 referansı kopyalar; iki satır aynı iç listedir.
+* 2 auf der äußeren Liste kopiert die Referenz, beide Zeilen sind dieselbe Liste.
+* 2 en la lista exterior copia la referencia: ambas filas son la misma lista.
+外层列表 * 2 复制的是引用，所以两行是同一个内层列表。
+* 2 копирует ссылку, обе строки — один и тот же список.
+
+A generator can only be consumed once; the second sum sees nothing.
+Een generator kun je maar één keer gebruiken; de tweede sum ziet niets.
+Generator bir kez tüketilir; ikinci sum hiçbir şey görmez.
+Ein Generator lässt sich nur einmal verbrauchen; das zweite sum sieht nichts.
+Un generador solo se consume una vez; el segundo sum no ve nada.
+生成器只能消费一次，第二次 sum 什么也得不到。
+Генератор расходуется один раз: второй sum ничего не получит.
+
+Assigning B.x creates a new attribute on B; it shadows A.x but does not change it.
+B.x toewijzen maakt een nieuw attribuut op B; het overschaduwt A.x maar wijzigt het niet.
+B.x atamak B'de yeni öznitelik oluşturur; A.x'i gölgeler ama değiştirmez.
+B.x zuzuweisen erzeugt ein neues Attribut auf B; A.x wird verdeckt, nicht geändert.
+Asignar B.x crea un atributo en B; oculta A.x sin cambiarlo.
+给 B.x 赋值会在 B 上新建属性，遮蔽但不改变 A.x。
+Присваивание B.x создаёт атрибут у B: он заслоняет A.x, не меняя его.
+
+The method resolution order of D is D, B, C, A. super() follows the MRO, not just the parent.
+De method resolution order van D is D, B, C, A. super() volgt de MRO, niet alleen de ouder.
+D'nin metod çözümleme sırası D, B, C, A'dır. super() yalnızca ebeveyni değil MRO'yu izler.
+Die Methodenauflösung von D ist D, B, C, A. super() folgt der MRO, nicht nur der Elternklasse.
+El orden de resolución de D es D, B, C, A. super() sigue el MRO, no solo al padre.
+D 的方法解析顺序是 D、B、C、A。super() 按 MRO 查找，而不只是父类。
+Порядок разрешения методов D: D, B, C, A. super() идёт по MRO, а не только к родителю.
+
+The key only decides the order; the original values are returned.
+De key bepaalt alleen de volgorde; de originele waarden komen terug.
+key yalnızca sırayı belirler; özgün değerler döner.
+key bestimmt nur die Reihenfolge; die Originalwerte werden geliefert.
+key solo decide el orden; se devuelven los valores originales.
+key 只决定顺序，返回的仍是原始值。
+key задаёт только порядок, возвращаются исходные значения.
+
+Decorators
+Decorators
+Dekoratörler
+Dekoratoren
+Decoradores
+装饰器
+Декораторы
+
+add is replaced by w, which doubles the original result: (2 + 3) * 2.
+add wordt vervangen door w, die het resultaat verdubbelt: (2 + 3) * 2.
+add yerine w geçer ve sonucu ikiye katlar: (2 + 3) * 2.
+add wird durch w ersetzt, das das Ergebnis verdoppelt: (2 + 3) * 2.
+add se sustituye por w, que duplica el resultado: (2 + 3) * 2.
+add 被 w 替换，w 把原结果翻倍：(2 + 3) * 2。
+add заменяется на w, удваивающую результат: (2 + 3) * 2.
+
+Assigning to x inside f makes x local for the whole function, so reading it first fails. Use global or pass it in.
+x toewijzen binnen f maakt x lokaal voor de hele functie, dus eerst lezen mislukt. Gebruik global of geef het mee.
+f içinde x'e atama x'i tüm fonksiyonda yerel yapar; önce okumak hata verir. global kullan veya parametre ver.
+Eine Zuweisung an x in f macht x in der ganzen Funktion lokal, erst lesen schlägt fehl. Nutze global oder übergib es.
+Asignar x dentro de f la hace local en toda la función, así que leerla antes falla. Usa global o pásala.
+在 f 内给 x 赋值会使 x 在整个函数内成为局部变量，先读就出错。用 global 或传参。
+Присваивание x внутри f делает x локальной во всей функции, и чтение до него падает. Используйте global или передайте параметром.
+
+* unpacks the list into three separate arguments; sep goes between them.
+* pakt de list uit in drie losse argumenten; sep komt ertussen.
+* listeyi üç ayrı argümana açar; aralarına sep gelir.
+* entpackt die Liste in drei Argumente; sep kommt dazwischen.
+* desempaqueta la lista en tres argumentos; sep va entre ellos.
+* 把列表解包成三个参数，sep 放在它们之间。
+* распаковывает список в три аргумента; между ними sep.
+
+Functional
+Functioneel
+Fonksiyonel
+Funktional
+Funcional
+函数式
+Функциональный стиль
+
+reduce folds left: ((1*2)*3)*4 = 24. range(1, 5) stops before 5.
+reduce vouwt van links: ((1*2)*3)*4 = 24. range(1, 5) stopt vóór 5.
+reduce soldan katlar: ((1*2)*3)*4 = 24. range(1, 5) 5'ten önce durur.
+reduce faltet von links: ((1*2)*3)*4 = 24. range(1, 5) endet vor 5.
+reduce pliega por la izquierda: ((1*2)*3)*4 = 24. range(1, 5) para antes de 5.
+reduce 从左折叠：((1*2)*3)*4 = 24。range(1, 5) 在 5 之前停止。
+reduce сворачивает слева: ((1*2)*3)*4 = 24. range(1, 5) до 5 не доходит.
+
+setdefault only inserts the default when the key is missing, then returns the stored value.
+setdefault voegt de standaard alleen in als de sleutel ontbreekt en geeft dan de opgeslagen waarde.
+setdefault varsayılanı yalnızca anahtar yoksa ekler, sonra kayıtlı değeri döndürür.
+setdefault fügt den Standard nur bei fehlendem Schlüssel ein und liefert den gespeicherten Wert.
+setdefault solo inserta si falta la clave y devuelve el valor guardado.
+setdefault 仅在键缺失时插入默认值，然后返回存储的值。
+setdefault вставляет значение только если ключа нет и возвращает сохранённое.
+
+Walrus
+Walrus
+Walrus (mors)
+Walrus
+Morsa
+海象运算符
+Морж (walrus)
+
+:= assigns inside the expression. Doubled values 2, 10, 20; only those above 4 are kept.
+:= wijst toe binnen de expressie. Verdubbelde waarden 2, 10, 20; alleen die boven 4 blijven.
+:= ifade içinde atar. İkiye katlanan değerler 2, 10, 20; yalnızca 4'ten büyükler kalır.
+:= weist im Ausdruck zu. Verdoppelt 2, 10, 20; nur Werte über 4 bleiben.
+:= asigna dentro de la expresión. Duplicados 2, 10, 20; solo quedan los mayores que 4.
+:= 在表达式内赋值。翻倍后为 2、10、20，只保留大于 4 的。
+:= присваивает внутри выражения. Удвоенные 2, 10, 20; остаются большие 4.
+
+Formatting
+Opmaak
+Biçimlendirme
+Formatierung
+Formato
+格式化
+Форматирование
+
+.2f rounds to two decimals; >5 right-aligns in a field 5 characters wide.
+.2f rondt af op twee decimalen; >5 lijnt rechts uit in een veld van 5 tekens.
+.2f iki ondalığa yuvarlar; >5, 5 karakterlik alanda sağa yaslar.
+.2f rundet auf zwei Stellen; >5 richtet rechtsbündig in 5 Zeichen aus.
+.2f redondea a dos decimales; >5 alinea a la derecha en 5 caracteres.
+.2f 保留两位小数；>5 在 5 字符宽度内右对齐。
+.2f округляет до двух знаков; >5 — по правому краю в поле из 5.
+
+Slices never raise IndexError; out-of-range bounds are clipped.
+Slices geven nooit IndexError; grenzen buiten bereik worden afgekapt.
+Dilimler asla IndexError vermez; taşan sınırlar kırpılır.
+Slices werfen nie IndexError; Grenzen werden gekappt.
+Los cortes nunca dan IndexError; los límites se recortan.
+切片永远不会抛 IndexError，越界会被截断。
+Срезы не вызывают IndexError: лишние границы обрезаются.
+
+True == 1 and they hash the same, so they are the same key. The first key object is kept, the last value wins.
+True == 1 met dezelfde hash, dus dezelfde sleutel. Het eerste sleutelobject blijft, de laatste waarde wint.
+True == 1 ve hash'leri aynıdır, yani aynı anahtar. İlk anahtar nesnesi kalır, son değer kazanır.
+True == 1 mit gleichem Hash, also derselbe Schlüssel. Der erste Schlüssel bleibt, der letzte Wert gewinnt.
+True == 1 y comparten hash: misma clave. Se conserva la primera clave y gana el último valor.
+True == 1 且哈希相同，因此是同一个键。保留第一个键对象，取最后的值。
+True == 1 и хеш тот же — это один ключ. Остаётся первый ключ, побеждает последнее значение.
+
+Pattern matching
+Pattern matching
+Desen eşleme
+Pattern Matching
+Coincidencia de patrones
+模式匹配
+Сопоставление с образцом
+
+The first case matches the shape (1, anything) and binds y to 2.
+De eerste case past op de vorm (1, iets) en koppelt y aan 2.
+İlk case (1, herhangi) biçimine uyar ve y'ye 2 bağlar.
+Der erste case passt auf (1, beliebig) und bindet y an 2.
+El primer case coincide con (1, lo que sea) y asigna y = 2.
+第一个 case 匹配 (1, 任意) 的形状，把 y 绑定为 2。
+Первый case подходит под (1, что угодно) и связывает y с 2.
+
+nonlocal lets inc update n in the enclosing scope, so the count persists between calls.
+nonlocal laat inc n in de omliggende scope bijwerken, dus de teller blijft tussen aanroepen.
+nonlocal, inc'in dış kapsamdaki n'i güncellemesini sağlar; sayaç çağrılar arasında korunur.
+Mit nonlocal ändert inc das n im umgebenden Bereich, der Zähler bleibt erhalten.
+nonlocal permite que inc actualice n del ámbito exterior; la cuenta persiste.
+nonlocal 让 inc 更新外层作用域的 n，计数在调用间保留。
+nonlocal позволяет inc менять n из внешней области, счётчик сохраняется.
+
+type is its own metaclass: the type of type is type.
+type is zijn eigen metaklasse: het type van type is type.
+type kendi metasınıfıdır: type'ın türü type'tır.
+type ist seine eigene Metaklasse: der Typ von type ist type.
+type es su propia metaclase: el tipo de type es type.
+type 是自己的元类：type 的类型是 type。
+type — метакласс самого себя: тип type есть type.
+
+bool is a subclass of int, so True behaves like 1 in arithmetic.
+bool is een subklasse van int, dus True telt als 1 in rekenwerk.
+bool int'in alt sınıfıdır; True aritmetikte 1 gibi davranır.
+bool ist Unterklasse von int, True zählt beim Rechnen als 1.
+bool es subclase de int: True vale 1 en operaciones.
+bool 是 int 的子类，所以 True 在运算中当 1。
+bool — подкласс int, поэтому True в арифметике равно 1.
+
+Sum from 1 to n
+Som van 1 tot n
+1'den n'e toplam
+Summe von 1 bis n
+Suma de 1 a n
+1 到 n 求和
+Сумма от 1 до n
+
+total(3) should return 6 (1 + 2 + 3).
+total(3) moet 6 geven (1 + 2 + 3).
+total(3) 6 döndürmeli (1 + 2 + 3).
+total(3) sollte 6 liefern (1 + 2 + 3).
+total(3) debe devolver 6 (1 + 2 + 3).
+total(3) 应返回 6（1 + 2 + 3）。
+total(3) должно вернуть 6 (1 + 2 + 3).
+
+range(n) runs 0..n-1, so n itself is never added.
+range(n) loopt van 0 tot n-1, dus n zelf wordt nooit opgeteld.
+range(n) 0..n-1 çalışır, n hiç eklenmez.
+range(n) läuft 0..n-1, n selbst wird nie addiert.
+range(n) va de 0 a n-1, así que n nunca se suma.
+range(n) 是 0..n-1，所以 n 本身从未加上。
+range(n) идёт 0..n-1, само n не добавляется.
+
+Even or odd
+Even of oneven
+Çift mi tek mi
+Gerade oder ungerade
+Par o impar
+奇偶判断
+Чётное или нечётное
+
+is_even(4) should be True and is_even(3) False.
+is_even(4) moet True zijn en is_even(3) False.
+is_even(4) True, is_even(3) False olmalı.
+is_even(4) sollte True sein, is_even(3) False.
+is_even(4) debe ser True e is_even(3) False.
+is_even(4) 应为 True，is_even(3) 应为 False。
+is_even(4) должно быть True, is_even(3) — False.
+
+Even numbers leave a remainder of 0 when divided by 2.
+Even getallen hebben rest 0 bij delen door 2.
+Çift sayıların 2'ye bölümünden kalan 0'dır.
+Gerade Zahlen haben beim Teilen durch 2 den Rest 0.
+Los pares dejan resto 0 al dividir por 2.
+偶数除以 2 余 0。
+Чётные числа дают остаток 0 при делении на 2.
+
+Age message
+Leeftijdbericht
+Yaş mesajı
+Alters-Nachricht
+Mensaje de edad
+年龄消息
+Сообщение о возрасте
+
+msg should be "I am 30 years old".
+msg moet "I am 30 years old" zijn.
+msg "I am 30 years old" olmalı.
+msg sollte "I am 30 years old" sein.
+msg debe ser "I am 30 years old".
+msg 应为 "I am 30 years old"。
+msg должно быть "I am 30 years old".
+
+You can't add an int to a str; convert it with str() (or use an f-string).
+Je kunt geen int bij een str optellen; converteer met str() (of gebruik een f-string).
+str'ye int eklenemez; str() ile çevir (veya f-string kullan).
+Man kann keine int zu str addieren; mit str() umwandeln (oder f-String).
+No puedes sumar int a str; convierte con str() (o usa f-string).
+不能把 int 加到 str 上；用 str() 转换（或用 f-string）。
+Нельзя прибавить int к str: используйте str() или f-строку.
+
+The last item
+Het laatste item
+Son öğe
+Das letzte Element
+El último elemento
+最后一项
+Последний элемент
+
+last should be "c".
+last moet "c" zijn.
+last "c" olmalı.
+last sollte "c" sein.
+last debe ser "c".
+last 应为 "c"。
+last должно быть "c".
+
+Indexes start at 0, so the last valid index is len - 1. items[-1] is the idiomatic way.
+Indexen beginnen bij 0, dus de laatste is len - 1. items[-1] is de gebruikelijke manier.
+İndeksler 0'dan başlar; son geçerli indeks len - 1'dir. items[-1] yaygın yoldur.
+Indizes beginnen bei 0, der letzte ist len - 1. Üblich ist items[-1].
+Los índices empiezan en 0: el último es len - 1. Lo habitual es items[-1].
+下标从 0 开始，最后一个是 len - 1。惯用写法是 items[-1]。
+Индексы с 0, последний — len - 1. Принято писать items[-1].
+
+Vowel counter
+Klinkerteller
+Sesli harf sayacı
+Vokalzähler
+Contador de vocales
+元音计数器
+Счётчик гласных
+
+vowels("banana") should return 3.
+vowels("banana") moet 3 geven.
+vowels("banana") 3 döndürmeli.
+vowels("banana") sollte 3 liefern.
+vowels("banana") debe dar 3.
+vowels("banana") 应返回 3。
+vowels("banana") должно вернуть 3.
+
+count + 1 computes a value and throws it away. += stores it.
+count + 1 berekent een waarde en gooit die weg. += slaat hem op.
+count + 1 değeri hesaplayıp atar. += saklar.
+count + 1 rechnet und verwirft. += speichert.
+count + 1 calcula y descarta. += lo guarda.
+count + 1 算出值就丢掉了，+= 才会保存。
+count + 1 вычисляет и выбрасывает; += сохраняет.
+
+Missing colon
+Ontbrekende dubbele punt
+Eksik iki nokta
+Fehlender Doppelpunkt
+Faltan los dos puntos
+缺少冒号
+Пропущено двоеточие
+
+greet() should return "Hi friend".
+greet() moet "Hi friend" geven.
+greet() "Hi friend" döndürmeli.
+greet() sollte "Hi friend" liefern.
+greet() debe devolver "Hi friend".
+greet() 应返回 "Hi friend"。
+greet() должна вернуть "Hi friend".
+
+Every def, if, for, while and class line ends with a colon.
+Elke regel met def, if, for, while en class eindigt op een dubbele punt.
+def, if, for, while ve class satırları iki nokta ile biter.
+Jede def-, if-, for-, while- und class-Zeile endet mit Doppelpunkt.
+Toda línea def, if, for, while y class termina en dos puntos.
+每个 def、if、for、while、class 行都以冒号结尾。
+Строки def, if, for, while и class заканчиваются двоеточием.
+
+First three letters
+De eerste drie letters
+İlk üç harf
+Die ersten drei Buchstaben
+Las tres primeras letras
+前三个字母
+Первые три буквы
+
+first_three("python") should return "pyt".
+first_three("python") moet "pyt" geven.
+first_three("python") "pyt" döndürmeli.
+first_three("python") sollte "pyt" liefern.
+first_three("python") debe dar "pyt".
+first_three("python") 应返回 "pyt"。
+first_three("python") должно вернуть "pyt".
+
+Indexes start at 0; s[1:3] skips the first character and takes only two.
+Indexen beginnen bij 0; s[1:3] slaat het eerste teken over en neemt er maar twee.
+İndeks 0'dan başlar; s[1:3] ilk karakteri atlar ve yalnızca iki alır.
+Indizes beginnen bei 0; s[1:3] überspringt das erste Zeichen und nimmt nur zwei.
+Los índices empiezan en 0; s[1:3] salta el primero y toma solo dos.
+下标从 0 开始；s[1:3] 跳过首字符且只取两个。
+Индексы с 0: s[1:3] пропускает первый символ и берёт только два.
+
+average([1, 2]) should be 1.5.
+average([1, 2]) moet 1.5 zijn.
+average([1, 2]) 1.5 olmalı.
+average([1, 2]) sollte 1.5 sein.
+average([1, 2]) debe ser 1.5.
+average([1, 2]) 应为 1.5。
+average([1, 2]) должно быть 1.5.
+
+// floors the result. Use / for true division.
+// rondt naar beneden. Gebruik / voor echte deling.
+// aşağı yuvarlar. Gerçek bölme için / kullan.
+// rundet ab. Für echte Division / nehmen.
+// redondea hacia abajo. Usa / para división real.
+// 向下取整。真除法用 /。
+// округляет вниз. Для обычного деления — /.
+
+Accidental sharing
+Per ongeluk gedeeld
+Kazara paylaşım
+Versehentlich geteilt
+Compartido sin querer
+意外共享
+Случайно общий список
+
+original must stay [1, 2] while result is [1, 2, 3].
+original moet [1, 2] blijven terwijl result [1, 2, 3] is.
+original [1, 2] kalmalı, result [1, 2, 3] olmalı.
+original muss [1, 2] bleiben, result ist [1, 2, 3].
+original debe seguir [1, 2] y result ser [1, 2, 3].
+original 应保持 [1, 2]，result 为 [1, 2, 3]。
+original должен остаться [1, 2], а result — [1, 2, 3].
+
+Assignment doesn't copy a list; both names point to the same object.
+Toewijzen kopieert een list niet; beide namen wijzen naar hetzelfde object.
+Atama listeyi kopyalamaz; iki ad aynı nesneyi gösterir.
+Zuweisung kopiert keine Liste; beide Namen zeigen auf dasselbe Objekt.
+Asignar no copia la lista; ambos apuntan al mismo objeto.
+赋值不复制列表；两个名字指向同一对象。
+Присваивание не копирует список: оба имени — один объект.
+
+Word counter
+Woordenteller
+Kelime sayacı
+Wortzähler
+Contador de palabras
+词频计数
+Счётчик слов
+
+word_count("a b a") should be {"a": 2, "b": 1}.
+word_count("a b a") moet {"a": 2, "b": 1} zijn.
+word_count("a b a") {"a": 2, "b": 1} olmalı.
+word_count("a b a") sollte {"a": 2, "b": 1} sein.
+word_count("a b a") debe ser {"a": 2, "b": 1}.
+word_count("a b a") 应为 {"a": 2, "b": 1}。
+word_count("a b a") должно быть {"a": 2, "b": 1}.
+
+The first time a word is seen it isn't in the dict yet, so += raises KeyError.
+De eerste keer staat het woord nog niet in de dict, dus += geeft KeyError.
+Kelime ilk görüldüğünde dict'te yoktur; += KeyError verir.
+Beim ersten Mal fehlt das Wort im Dict, += löst KeyError aus.
+La primera vez la palabra no está en el dict y += da KeyError.
+单词第一次出现时字典里还没有，+= 会抛 KeyError。
+При первой встрече слова нет в словаре, += даст KeyError.
+
+Remove the evens
+Verwijder de even getallen
+Çiftleri çıkar
+Gerade Zahlen entfernen
+Quita los pares
+删除偶数
+Удалить чётные
+
+nums should end up as [5].
+nums moet uiteindelijk [5] zijn.
+nums sonunda [5] olmalı.
+nums sollte am Ende [5] sein.
+nums debe quedar en [5].
+nums 最后应为 [5]。
+В итоге nums должен быть [5].
+
+Removing from a list while looping over it skips items. Loop over a copy instead.
+Items verwijderen terwijl je door de list loopt slaat er over. Loop over een kopie.
+Dolaşırken silmek öğe atlatır. Kopya üzerinde döngü kur.
+Beim Entfernen während der Schleife werden Elemente übersprungen. Über eine Kopie iterieren.
+Borrar mientras recorres salta elementos. Recorre una copia.
+遍历时删除会跳过元素。请遍历副本。
+Удаление во время обхода пропускает элементы. Обходите копию.
+
+Sticky default
+Plakkende standaardwaarde
+Yapışkan varsayılan
+Klebriger Standardwert
+Valor por defecto pegajoso
+“粘住”的默认值
+«Липкое» значение по умолчанию
+
+add_tag("a") then add_tag("b") should return ["a"] then ["b"].
+add_tag("a") en daarna add_tag("b") moeten ["a"] en dan ["b"] geven.
+add_tag("a") sonra add_tag("b") önce ["a"], sonra ["b"] döndürmeli.
+add_tag("a") dann add_tag("b") sollte ["a"] und dann ["b"] liefern.
+add_tag("a") y add_tag("b") deben dar ["a"] y luego ["b"].
+add_tag("a") 再 add_tag("b") 应返回 ["a"]、["b"]。
+add_tag("a"), затем add_tag("b") должны дать ["a"] и ["b"].
+
+The default list is created once and mutated on every call. Building a new list leaves the default untouched (or use tags=None).
+De standaardlist wordt één keer gemaakt en bij elke aanroep gewijzigd. Een nieuwe list bouwen laat de standaard met rust (of gebruik tags=None).
+Varsayılan liste bir kez oluşturulur ve her çağrıda değişir. Yeni liste kurmak onu korur (veya tags=None kullan).
+Die Standardliste entsteht einmal und wird jedes Mal verändert. Eine neue Liste lässt sie unberührt (oder tags=None).
+La lista por defecto se crea una vez y se modifica siempre. Crear una nueva la deja intacta (o usa tags=None).
+默认列表只创建一次且每次调用都被修改。构建新列表可保持默认值不变（或用 tags=None）。
+Список по умолчанию создаётся один раз и меняется при каждом вызове. Создавайте новый (или tags=None).
+
+Late binding
+Late binding
+Geç bağlama
+Späte Bindung
+Enlace tardío
+延迟绑定
+Позднее связывание
+
+results should be [0, 10, 20].
+results moet [0, 10, 20] zijn.
+results [0, 10, 20] olmalı.
+results sollte [0, 10, 20] sein.
+results debe ser [0, 10, 20].
+results 应为 [0, 10, 20]。
+results должно быть [0, 10, 20].
+
+Each lambda looks up i when called, by then it's 2. A default argument freezes the current value.
+Elke lambda zoekt i op bij het aanroepen, dan is hij 2. Een standaardargument bevriest de huidige waarde.
+Her lambda i'ye çağrıldığında bakar, o an 2'dir. Varsayılan argüman o anki değeri dondurur.
+Jede Lambda schlägt i beim Aufruf nach, dann ist es 2. Ein Standardargument friert den Wert ein.
+Cada lambda busca i al llamarse, y entonces es 2. Un argumento por defecto congela el valor.
+每个 lambda 在调用时才查 i，那时 i 是 2。默认参数可固定当前值。
+Каждая lambda ищет i при вызове, тогда оно 2. Аргумент по умолчанию фиксирует значение.
+
+Used-up generator
+Opgebruikte generator
+Tükenmiş generator
+Verbrauchter Generator
+Generador agotado
+用尽的生成器
+Израсходованный генератор
+
+total should be 14 and biggest 9.
+total moet 14 zijn en biggest 9.
+total 14, biggest 9 olmalı.
+total sollte 14 und biggest 9 sein.
+total debe ser 14 y biggest 9.
+total 应为 14，biggest 应为 9。
+total должно быть 14, а biggest — 9.
+
+A generator is exhausted after sum(); max() then gets an empty sequence. A list can be read many times.
+Na sum() is een generator leeg; max() krijgt dan een lege reeks. Een list kun je vaker lezen.
+sum()'dan sonra generator tükenir; max() boş dizi alır. Liste birçok kez okunabilir.
+Nach sum() ist der Generator leer, max() bekommt nichts. Eine Liste lässt sich oft lesen.
+Tras sum() el generador se agota y max() recibe vacío. Una lista se lee muchas veces.
+sum() 之后生成器已耗尽，max() 得到空序列。列表可多次读取。
+После sum() генератор пуст, и max() получает ничего. Список можно читать много раз.
+
+Instance counter
+Instantieteller
+Örnek sayacı
+Instanzzähler
+Contador de instancias
+实例计数器
+Счётчик экземпляров
+
+Counter.count should be 2 after two instances.
+Counter.count moet 2 zijn na twee instanties.
+İki örnekten sonra Counter.count 2 olmalı.
+Counter.count sollte nach zwei Instanzen 2 sein.
+Counter.count debe ser 2 tras dos instancias.
+创建两个实例后 Counter.count 应为 2。
+После двух экземпляров Counter.count должен быть 2.
+
+self.count += 1 creates an instance attribute and leaves the class attribute at 0.
+self.count += 1 maakt een instantie-attribuut en laat het klasse-attribuut op 0.
+self.count += 1 örnek özniteliği oluşturur, sınıf özniteliği 0 kalır.
+self.count += 1 erzeugt ein Instanzattribut, das Klassenattribut bleibt 0.
+self.count += 1 crea un atributo de instancia y el de clase sigue en 0.
+self.count += 1 创建实例属性，类属性仍是 0。
+self.count += 1 создаёт атрибут экземпляра, а атрибут класса остаётся 0.
+
+Equal lists
+Gelijke lijsten
+Eşit listeler
+Gleiche Listen
+Listas iguales
+相等的列表
+Равные списки
+
+same([1, 2], [1, 2]) should be True.
+same([1, 2], [1, 2]) moet True zijn.
+same([1, 2], [1, 2]) True olmalı.
+same([1, 2], [1, 2]) sollte True sein.
+same([1, 2], [1, 2]) debe ser True.
+same([1, 2], [1, 2]) 应为 True。
+same([1, 2], [1, 2]) должно быть True.
+
+is checks identity (the same object); == checks equal values.
+is controleert identiteit (hetzelfde object); == gelijke waarden.
+is kimliğe bakar (aynı nesne); == eşit değere.
+is prüft Identität (dasselbe Objekt); == gleiche Werte.
+is comprueba identidad; == igualdad de valores.
+is 检查是否同一对象；== 检查值相等。
+is проверяет тождество объектов, == — равенство значений.
+
+Show Hello on the screen.
+Toon Hello op het scherm.
+Ekranda Hello göster.
+Zeige Hello auf dem Bildschirm.
+Muestra Hello en pantalla.
+在屏幕上显示 Hello。
+Выведите Hello на экран.
+
+print() writes text to the output.
+print() schrijft tekst naar de uitvoer.
+print() çıktıya metin yazar.
+print() schreibt Text in die Ausgabe.
+print() escribe texto en la salida.
+print() 把文本写到输出。
+print() пишет текст в вывод.
+
+Count the letters in word.
+Tel de letters in word.
+word içindeki harfleri say.
+Zähle die Buchstaben in word.
+Cuenta las letras de word.
+统计 word 中的字母数。
+Посчитайте буквы в word.
+
+len() returns the number of items, or characters in a string.
+len() geeft het aantal items, of tekens in een string.
+len() öğe sayısını veya dizgedeki karakter sayısını verir.
+len() liefert die Anzahl Elemente bzw. Zeichen.
+len() da el número de elementos o caracteres.
+len() 返回元素个数或字符串字符数。
+len() возвращает число элементов или символов.
+
+Loop five times.
+Loop vijf keer.
+Beş kez döngü kur.
+Fünfmal wiederholen.
+Repite cinco veces.
+循环五次。
+Повторите пять раз.
+
+range(5) produces 0, 1, 2, 3, 4.
+range(5) geeft 0, 1, 2, 3, 4.
+range(5) 0, 1, 2, 3, 4 üretir.
+range(5) erzeugt 0, 1, 2, 3, 4.
+range(5) produce 0, 1, 2, 3, 4.
+range(5) 产生 0、1、2、3、4。
+range(5) даёт 0, 1, 2, 3, 4.
+
+Add a second condition.
+Voeg een tweede voorwaarde toe.
+İkinci bir koşul ekle.
+Füge eine zweite Bedingung hinzu.
+Añade una segunda condición.
+添加第二个条件。
+Добавьте второе условие.
+
+elif ('else if') checks another condition when the previous ones were False.
+elif ('else if') controleert een andere voorwaarde als de vorige False waren.
+elif ('else if') öncekiler False ise başka koşulu denetler.
+elif („else if“) prüft eine weitere Bedingung, wenn die vorigen False waren.
+elif («else if») prueba otra condición si las anteriores fueron False.
+elif（“否则如果”）在前面条件为 False 时检查另一个条件。
+elif («иначе если») проверяет другое условие, если прежние ложны.
+
+Add papaya to the end of the list.
+Voeg papaya achteraan de list toe.
+Listenin sonuna papaya ekle.
+Füge papaya am Listenende an.
+Añade papaya al final de la lista.
+把 papaya 添加到列表末尾。
+Добавьте papaya в конец списка.
+
+list.append(x) adds x to the end.
+list.append(x) voegt x achteraan toe.
+list.append(x) x'i sona ekler.
+list.append(x) hängt x an.
+list.append(x) añade x al final.
+list.append(x) 把 x 加到末尾。
+list.append(x) добавляет x в конец.
+
+Define a function.
+Definieer een functie.
+Bir fonksiyon tanımla.
+Definiere eine Funktion.
+Define una función.
+定义一个函数。
+Объявите функцию.
+
+def starts a function definition.
+def begint een functiedefinitie.
+def fonksiyon tanımını başlatır.
+def beginnt eine Funktionsdefinition.
+def inicia la definición de una función.
+def 开始函数定义。
+def начинает объявление функции.
+
+Turn the text into a number.
+Zet de tekst om in een getal.
+Metni sayıya çevir.
+Wandle den Text in eine Zahl um.
+Convierte el texto en número.
+把文本转成数字。
+Преобразуйте текст в число.
+
+int() converts a string of digits to an integer.
+int() zet een string van cijfers om naar een integer.
+int() rakam dizgesini tam sayıya çevirir.
+int() wandelt eine Ziffernfolge in eine Ganzzahl.
+int() convierte una cadena de dígitos en entero.
+int() 把数字字符串转成整数。
+int() превращает строку цифр в целое.
+
+Both comparisons must be true.
+Beide vergelijkingen moeten waar zijn.
+İki karşılaştırma da doğru olmalı.
+Beide Vergleiche müssen wahr sein.
+Ambas comparaciones deben ser verdaderas.
+两个比较都必须为真。
+Оба сравнения должны быть истинны.
+
+and is True only when both sides are True. (or would also work here.)
+and is alleen True als beide kanten True zijn. (or zou hier ook werken.)
+and yalnızca iki taraf True ise True'dur. (or da burada işe yarar.)
+and ist nur True, wenn beide Seiten True sind. (or ginge hier auch.)
+and es True solo si ambos lados lo son. (or también serviría.)
+and 只有两边都为 True 才是 True。（这里用 or 也行。）
+and истинно, только если обе части истинны. (Здесь подошёл бы и or.)
+
+Loop over keys and values together.
+Loop over sleutels en waarden tegelijk.
+Anahtar ve değerleri birlikte dolaş.
+Schlüssel und Werte zusammen durchlaufen.
+Recorre claves y valores a la vez.
+同时遍历键和值。
+Обойдите ключи и значения вместе.
+
+dict.items() yields (key, value) pairs.
+dict.items() geeft (sleutel, waarde)-paren.
+dict.items() (anahtar, değer) çiftleri verir.
+dict.items() liefert (Schlüssel, Wert)-Paare.
+dict.items() da pares (clave, valor).
+dict.items() 产生 (键, 值) 对。
+dict.items() выдаёт пары (ключ, значение).
+
+Complete the list comprehension.
+Maak de list comprehension af.
+Liste comprehension'ı tamamla.
+Vervollständige die List Comprehension.
+Completa la list comprehension.
+补全列表推导式。
+Допишите генератор списка.
+
+Comprehensions read: [expression for item in iterable if condition].
+Comprehensions lees je: [expressie for item in iterabel if voorwaarde].
+Comprehension şöyle okunur: [ifade for item in yinelenebilir if koşul].
+Lesart: [Ausdruck for item in Iterable if Bedingung].
+Se leen: [expresión for item in iterable if condición].
+推导式读作：[表达式 for item in 可迭代对象 if 条件]。
+Читается: [выражение for item in итерируемое if условие].
+
+Catch the conversion error.
+Vang de conversiefout op.
+Dönüşüm hatasını yakala.
+Fange den Umwandlungsfehler ab.
+Captura el error de conversión.
+捕获转换错误。
+Перехватите ошибку преобразования.
+
+int("abc") raises ValueError. Catch the most specific error you can.
+int("abc") geeft ValueError. Vang de meest specifieke fout die je kunt.
+int("abc") ValueError verir. Olabildiğince özgül hatayı yakala.
+int("abc") wirft ValueError. Fange den möglichst spezifischen Fehler.
+int("abc") lanza ValueError. Captura el error más específico.
+int("abc") 抛 ValueError。尽量捕获最具体的错误。
+int("abc") вызывает ValueError. Ловите самую конкретную ошибку.
+
+Make it an f-string.
+Maak er een f-string van.
+f-string yap.
+Mach daraus einen f-String.
+Conviértela en f-string.
+改成 f-string。
+Сделайте f-строку.
+
+The f prefix lets you put expressions inside {} in a string.
+Met het voorvoegsel f zet je expressies tussen {} in een string.
+f öneki dizgede {} içine ifade koymanı sağlar.
+Mit dem Präfix f darf man Ausdrücke in {} setzen.
+El prefijo f permite expresiones entre {}.
+前缀 f 让你在字符串的 {} 中写表达式。
+Префикс f позволяет писать выражения в {}.
+
+Reverse the string with a slice.
+Keer de string om met een slice.
+Dizgeyi dilimle ters çevir.
+Kehre den String per Slice um.
+Invierte la cadena con un corte.
+用切片反转字符串。
+Переверните строку срезом.
+
+[::-1] means: whole string, step backwards.
+[::-1] betekent: hele string, achterwaarts.
+[::-1]: tüm dizge, geriye doğru.
+[::-1] heißt: ganzer String, rückwärts.
+[::-1] significa: toda la cadena, hacia atrás.
+[::-1] 表示整个字符串反向。
+[::-1] — вся строка, шагом назад.
+
+Write a tiny anonymous function.
+Schrijf een kleine anonieme functie.
+Küçük bir anonim fonksiyon yaz.
+Schreibe eine kleine anonyme Funktion.
+Escribe una pequeña función anónima.
+写一个小的匿名函数。
+Напишите маленькую анонимную функцию.
+
+lambda args: expression creates a small function.
+lambda args: expressie maakt een kleine functie.
+lambda args: ifade küçük bir fonksiyon oluşturur.
+lambda args: Ausdruck erzeugt eine kleine Funktion.
+lambda args: expresión crea una función pequeña.
+lambda 参数: 表达式 创建一个小函数。
+lambda args: выражение создаёт маленькую функцию.
+
+Sort the words by length.
+Sorteer de woorden op lengte.
+Kelimeleri uzunluğa göre sırala.
+Sortiere die Wörter nach Länge.
+Ordena las palabras por longitud.
+按长度排序单词。
+Отсортируйте слова по длине.
+
+key= gives a function that decides the sort order.
+key= geeft een functie die de sorteervolgorde bepaalt.
+key= sıralamayı belirleyen fonksiyonu verir.
+key= gibt eine Funktion an, die die Reihenfolge bestimmt.
+key= da la función que decide el orden.
+key= 提供决定排序顺序的函数。
+key= задаёт функцию порядка сортировки.
+
+Get each index along with the letter.
+Haal elke index samen met de letter op.
+Her harfi indeksiyle al.
+Hole jeden Index mit dem Buchstaben.
+Obtén cada índice con su letra.
+同时取得下标和字母。
+Получите каждый индекс с буквой.
+
+enumerate yields (index, item) pairs.
+enumerate geeft (index, item)-paren.
+enumerate (indeks, öğe) çiftleri verir.
+enumerate liefert (Index, Element)-Paare.
+enumerate da pares (índice, elemento).
+enumerate 产生 (下标, 元素) 对。
+enumerate выдаёт пары (индекс, элемент).
+
+Turn this into a generator.
+Maak hier een generator van.
+Bunu generator yap.
+Mach daraus einen Generator.
+Convierte esto en un generador.
+把它改成生成器。
+Превратите это в генератор.
+
+yield produces a value and pauses the function until the next value is requested.
+yield levert een waarde en pauzeert de functie tot de volgende wordt gevraagd.
+yield bir değer üretir ve sonraki istenene dek fonksiyonu duraklatır.
+yield liefert einen Wert und pausiert bis zur nächsten Anfrage.
+yield produce un valor y pausa la función hasta que se pida otro.
+yield 产出一个值并暂停函数，直到请求下一个。
+yield выдаёт значение и приостанавливает функцию до следующего запроса.
+
+Apply the decorator.
+Pas de decorator toe.
+Dekoratörü uygula.
+Wende den Dekorator an.
+Aplica el decorador.
+应用装饰器。
+Примените декоратор.
+
+@decorator above a def is shorthand for hi = shout(hi).
+@decorator boven een def is kort voor hi = shout(hi).
+def üstündeki @decorator, hi = shout(hi) kısaltmasıdır.
+@decorator über def ist Kurzform für hi = shout(hi).
+@decorator sobre def equivale a hi = shout(hi).
+def 上方的 @decorator 是 hi = shout(hi) 的简写。
+@decorator над def — краткая запись hi = shout(hi).
+
+Name the constructor.
+Noem de constructor.
+Kurucunun adını yaz.
+Benenne den Konstruktor.
+Nombra el constructor.
+写出构造方法名。
+Назовите конструктор.
+
+__init__ runs when a new instance is created.
+__init__ draait als een nieuwe instantie wordt gemaakt.
+__init__ yeni örnek oluşturulunca çalışır.
+__init__ läuft beim Erzeugen einer Instanz.
+__init__ se ejecuta al crear una instancia.
+创建新实例时运行 __init__。
+__init__ выполняется при создании экземпляра.
+
+Let inc change n from the outer function.
+Laat inc de n van de buitenste functie wijzigen.
+inc, dış fonksiyonun n'ini değiştirsin.
+Lass inc das n der äußeren Funktion ändern.
+Haz que inc cambie la n de la función exterior.
+让 inc 修改外层函数的 n。
+Пусть inc меняет n из внешней функции.
+
+nonlocal binds the name to the enclosing function's variable.
+nonlocal koppelt de naam aan de variabele van de omliggende functie.
+nonlocal adı çevreleyen fonksiyonun değişkenine bağlar.
+nonlocal bindet den Namen an die Variable der umgebenden Funktion.
+nonlocal enlaza el nombre con la variable de la función envolvente.
+nonlocal 把名字绑定到外层函数的变量。
+nonlocal связывает имя с переменной внешней функции.
+
+Make len() work on Box.
+Laat len() werken op Box.
+len() Box üzerinde çalışsın.
+Mach len() für Box nutzbar.
+Haz que len() funcione con Box.
+让 len() 支持 Box。
+Заставьте len() работать с Box.
+
+len(obj) calls obj.__len__().
+len(obj) roept obj.__len__() aan.
+len(obj), obj.__len__() çağırır.
+len(obj) ruft obj.__len__() auf.
+len(obj) llama a obj.__len__().
+len(obj) 调用 obj.__len__()。
+len(obj) вызывает obj.__len__().
+
+Hand control to the with-block.
+Geef de controle aan het with-blok.
+Denetimi with bloğuna ver.
+Übergib die Kontrolle an den with-Block.
+Cede el control al bloque with.
+把控制权交给 with 块。
+Передайте управление блоку with.
+
+In a @contextmanager, the code before yield is setup and the code after is teardown.
+In een @contextmanager is de code vóór yield de opbouw en erna de opruiming.
+@contextmanager'da yield öncesi kurulum, sonrası temizliktir.
+Bei @contextmanager ist der Code vor yield Aufbau, danach Abbau.
+En un @contextmanager, antes de yield es preparación y después limpieza.
+在 @contextmanager 中，yield 前是准备，后是清理。
+В @contextmanager код до yield — подготовка, после — завершение.
+
+Assign and test in one go.
+Toewijzen en testen in één keer.
+Tek seferde ata ve sına.
+In einem Schritt zuweisen und prüfen.
+Asigna y comprueba de una vez.
+一步赋值并判断。
+Присвоить и проверить сразу.
+
+The walrus operator := stores max(nums) in n while comparing it.
+De walrus-operator := slaat max(nums) op in n terwijl je vergelijkt.
+Walrus := karşılaştırırken max(nums)'u n'ye saklar.
+Der Walrus := speichert max(nums) beim Vergleichen in n.
+El operador morsa := guarda max(nums) en n mientras compara.
+海象运算符 := 在比较时把 max(nums) 存入 n。
+Оператор := сохраняет max(nums) в n прямо в сравнении.
+
+Accept any number of arguments.
+Accepteer een willekeurig aantal argumenten.
+İstenen sayıda argüman kabul et.
+Beliebig viele Argumente annehmen.
+Acepta cualquier número de argumentos.
+接受任意数量的参数。
+Принимайте любое число аргументов.
+
+*nums collects extra positional arguments into a tuple.
+*nums verzamelt extra positionele argumenten in een tuple.
+*nums fazladan konumsal argümanları tuple'da toplar.
+*nums sammelt Positionsargumente in einem Tupel.
+*nums recoge argumentos extra en una tupla.
+*nums 把多余位置参数收进元组。
+*nums собирает позиционные аргументы в кортеж.
+
+Print: Hello, Ada
+Druk af: Hello, Ada
+Yazdır: Hello, Ada
+Gib aus: Hello, Ada
+Imprime: Hello, Ada
+输出：Hello, Ada
+Выведите: Hello, Ada
+
+Count, then finish
+Tellen en afsluiten
+Say, sonra bitir
+Zählen, dann beenden
+Cuenta y termina
+计数后结束
+Сосчитать и закончить
+
+Print 0, 1, 2 and then done
+Druk 0, 1, 2 en dan done af
+0, 1, 2 ve sonra done yazdır
+Gib 0, 1, 2 und dann done aus
+Imprime 0, 1, 2 y luego done
+依次输出 0、1、2，然后 done
+Выведите 0, 1, 2, затем done
+
+Define before use
+Definiëren vóór gebruik
+Kullanmadan önce tanımla
+Erst definieren, dann nutzen
+Define antes de usar
+先定义后使用
+Сначала объявить
+
+Print 25
+Druk 25 af
+25 yazdır
+Gib 25 aus
+Imprime 25
+输出 25
+Выведите 25
+
+Filter a dict
+Een dict filteren
+Sözlüğü süz
+Ein Dict filtern
+Filtra un dict
+筛选字典
+Отфильтровать словарь
+
+Print only the names with a score above 4
+Druk alleen de namen met een score boven 4 af
+Yalnızca puanı 4'ten büyük adları yazdır
+Gib nur Namen mit Punktzahl über 4 aus
+Imprime solo los nombres con puntuación mayor que 4
+只输出分数大于 4 的名字
+Выведите только имена с баллом выше 4
+
+A tiny class
+Een kleine klasse
+Küçük bir sınıf
+Eine winzige Klasse
+Una clase diminuta
+一个小类
+Крошечный класс
+
+Create a Dog and print its name
+Maak een Dog en druk zijn naam af
+Bir Dog oluştur ve adını yazdır
+Erzeuge einen Dog und gib den Namen aus
+Crea un Dog e imprime su nombre
+创建 Dog 并输出名字
+Создайте Dog и выведите имя
+
+Generator pipeline
+Generator-pijplijn
+Generator hattı
+Generator-Pipeline
+Tubería de generadores
+生成器管道
+Конвейер генераторов
+
+Print the sum of the squares of 1..3
+Druk de som van de kwadraten van 1..3 af
+1..3 karelerinin toplamını yazdır
+Gib die Quadratsumme von 1..3 aus
+Imprime la suma de los cuadrados de 1..3
+输出 1..3 的平方和
+Выведите сумму квадратов 1..3
+
+Write double(n) that returns n multiplied by 2.
+Schrijf double(n) die n maal 2 teruggeeft.
+n'in 2 katını döndüren double(n) yaz.
+Schreibe double(n), das n mal 2 liefert.
+Escribe double(n) que devuelva n por 2.
+编写返回 n 乘 2 的 double(n)。
+Напишите double(n), возвращающую n·2.
+
+Write greet(name) that returns "Hello, <name>!" — for example greet("Ana") gives "Hello, Ana!".
+Schrijf greet(name) die "Hello, <name>!" teruggeeft — greet("Ana") geeft bijvoorbeeld "Hello, Ana!".
+"Hello, <name>!" döndüren greet(name) yaz — ör. greet("Ana") "Hello, Ana!" verir.
+Schreibe greet(name), das "Hello, <name>!" liefert — greet("Ana") ergibt "Hello, Ana!".
+Escribe greet(name) que devuelva "Hello, <name>!": greet("Ana") da "Hello, Ana!".
+编写返回 "Hello, <name>!" 的 greet(name)，例如 greet("Ana") 得 "Hello, Ana!"。
+Напишите greet(name), возвращающую "Hello, <name>!": greet("Ana") даёт "Hello, Ana!".
+
+Even steven
+Even Steven
+Çift mi çift
+Alles gerade
+Todo par
+偶数判断
+Чётные дела
+
+Write is_even(n) that returns True for even numbers and False for odd ones.
+Schrijf is_even(n) die True geeft voor even en False voor oneven getallen.
+Çiftlerde True, teklerde False döndüren is_even(n) yaz.
+Schreibe is_even(n): True für gerade, False für ungerade Zahlen.
+Escribe is_even(n): True para pares y False para impares.
+编写 is_even(n)，偶数返回 True，奇数返回 False。
+Напишите is_even(n): True для чётных, False для нечётных.
+
+Sum a list
+Een list optellen
+Listeyi topla
+Eine Liste summieren
+Suma una lista
+列表求和
+Сумма списка
+
+Write total(nums) that adds up every number in the list. Try it with a loop, without using sum().
+Schrijf total(nums) die alle getallen in de list optelt. Probeer het met een lus, zonder sum().
+Listedeki tüm sayıları toplayan total(nums) yaz. sum() kullanmadan döngüyle dene.
+Schreibe total(nums), das alle Zahlen addiert. Mit Schleife, ohne sum().
+Escribe total(nums) que sume todos los números. Con un bucle, sin sum().
+编写 total(nums) 累加列表中所有数。试着用循环，不用 sum()。
+Напишите total(nums), складывающую все числа. Циклом, без sum().
+
+Countdown
+Aftellen
+Geri sayım
+Countdown
+Cuenta atrás
+倒计时
+Обратный отсчёт
+
+Write countdown(n) that returns a list from n down to 1. countdown(3) gives [3, 2, 1].
+Schrijf countdown(n) die een list van n tot 1 geeft. countdown(3) geeft [3, 2, 1].
+n'den 1'e liste döndüren countdown(n) yaz. countdown(3) [3, 2, 1] verir.
+Schreibe countdown(n), das eine Liste von n bis 1 liefert. countdown(3) ergibt [3, 2, 1].
+Escribe countdown(n) que devuelva una lista de n a 1. countdown(3) da [3, 2, 1].
+编写 countdown(n)，返回从 n 到 1 的列表。countdown(3) 得 [3, 2, 1]。
+Напишите countdown(n): список от n до 1. countdown(3) даёт [3, 2, 1].
+
+Biggest of three
+De grootste van drie
+Üçünün en büyüğü
+Größte von dreien
+El mayor de tres
+三者最大
+Наибольшее из трёх
+
+Write biggest(a, b, c) that returns the largest of the three numbers.
+Schrijf biggest(a, b, c) die het grootste van de drie geeft.
+Üç sayının en büyüğünü döndüren biggest(a, b, c) yaz.
+Schreibe biggest(a, b, c), das die größte Zahl liefert.
+Escribe biggest(a, b, c) que devuelva el mayor.
+编写 biggest(a, b, c)，返回三数最大值。
+Напишите biggest(a, b, c), возвращающую наибольшее.
+
+FizzBuzz
+FizzBuzz
+FizzBuzz
+FizzBuzz
+FizzBuzz
+FizzBuzz
+FizzBuzz
+
+Write fizzbuzz(n): return "FizzBuzz" if n is divisible by 3 and 5, "Fizz" if by 3, "Buzz" if by 5, otherwise the number as a string.
+Schrijf fizzbuzz(n): geef "FizzBuzz" als n deelbaar is door 3 en 5, "Fizz" door 3, "Buzz" door 5, anders het getal als string.
+fizzbuzz(n) yaz: n 3 ve 5'e bölünüyorsa "FizzBuzz", 3'e ise "Fizz", 5'e ise "Buzz", yoksa sayıyı dizge olarak döndür.
+Schreibe fizzbuzz(n): "FizzBuzz" bei Teilbarkeit durch 3 und 5, "Fizz" durch 3, "Buzz" durch 5, sonst die Zahl als String.
+Escribe fizzbuzz(n): "FizzBuzz" si es divisible por 3 y 5, "Fizz" por 3, "Buzz" por 5, y si no, el número como cadena.
+编写 fizzbuzz(n)：能被 3 和 5 整除返回 "FizzBuzz"，被 3 返回 "Fizz"，被 5 返回 "Buzz"，否则返回数字字符串。
+Напишите fizzbuzz(n): "FizzBuzz" при делении на 3 и 5, "Fizz" — на 3, "Buzz" — на 5, иначе число строкой.
+
+Palindrome
+Palindroom
+Palindrom
+Palindrom
+Palíndromo
+回文
+Палиндром
+
+Write is_palindrome(s) that ignores case and spaces. "Never odd or even" is a palindrome.
+Schrijf is_palindrome(s) die hoofdletters en spaties negeert. "Never odd or even" is een palindroom.
+Büyük harf ve boşlukları yok sayan is_palindrome(s) yaz. "Never odd or even" bir palindromdur.
+Schreibe is_palindrome(s), das Groß/Klein und Leerzeichen ignoriert. "Never odd or even" ist ein Palindrom.
+Escribe is_palindrome(s) sin contar mayúsculas ni espacios. "Never odd or even" es palíndromo.
+编写忽略大小写和空格的 is_palindrome(s)。"Never odd or even" 是回文。
+Напишите is_palindrome(s) без учёта регистра и пробелов. "Never odd or even" — палиндром.
+
+Vowel count
+Klinkers tellen
+Sesli harf sayısı
+Vokale zählen
+Recuento de vocales
+元音计数
+Подсчёт гласных
+
+Write count_vowels(s) that counts a, e, i, o, u in either case.
+Schrijf count_vowels(s) die a, e, i, o, u telt, hoofd- of kleine letters.
+a, e, i, o, u'yu büyük-küçük sayan count_vowels(s) yaz.
+Schreibe count_vowels(s), das a, e, i, o, u in beiden Schreibweisen zählt.
+Escribe count_vowels(s) que cuente a, e, i, o, u en ambas cajas.
+编写 count_vowels(s)，统计大小写的 a、e、i、o、u。
+Напишите count_vowels(s), считающую a, e, i, o, u в любом регистре.
+
+Word frequency
+Woordfrequentie
+Kelime sıklığı
+Worthäufigkeit
+Frecuencia de palabras
+词频
+Частота слов
+
+Write word_freq(text) returning a dict of lowercase word counts. word_freq("Hi hi there") gives {"hi": 2, "there": 1}.
+Schrijf word_freq(text) die een dict met aantallen in kleine letters geeft. word_freq("Hi hi there") geeft {"hi": 2, "there": 1}.
+Küçük harfli kelime sayılarını dict olarak döndüren word_freq(text) yaz. word_freq("Hi hi there") {"hi": 2, "there": 1} verir.
+Schreibe word_freq(text), das ein Dict mit Wortzahlen liefert. word_freq("Hi hi there") ergibt {"hi": 2, "there": 1}.
+Escribe word_freq(text) que devuelva un dict de recuentos. word_freq("Hi hi there") da {"hi": 2, "there": 1}.
+编写 word_freq(text)，返回小写单词计数字典。word_freq("Hi hi there") 得 {"hi": 2, "there": 1}。
+Напишите word_freq(text) со счётчиками слов. word_freq("Hi hi there") даёт {"hi": 2, "there": 1}.
+
+Flatten
+Platmaken
+Düzleştir
+Abflachen
+Aplanar
+扁平化
+Выровнять
+
+Write flatten(lists) that joins a list of lists into one list. flatten([[1, 2], [3], []]) gives [1, 2, 3].
+Schrijf flatten(lists) die een list van lists tot één list maakt. flatten([[1, 2], [3], []]) geeft [1, 2, 3].
+Liste listesini tek listeye birleştiren flatten(lists) yaz. flatten([[1, 2], [3], []]) [1, 2, 3] verir.
+Schreibe flatten(lists), das eine Liste von Listen zusammenfügt. flatten([[1, 2], [3], []]) ergibt [1, 2, 3].
+Escribe flatten(lists) que una listas en una. flatten([[1, 2], [3], []]) da [1, 2, 3].
+编写 flatten(lists)，把嵌套列表合为一个。flatten([[1, 2], [3], []]) 得 [1, 2, 3]。
+Напишите flatten(lists), объединяющую списки. flatten([[1, 2], [3], []]) даёт [1, 2, 3].
+
+Second largest
+Op één na grootste
+İkinci en büyük
+Zweitgrößte
+El segundo mayor
+第二大
+Второе по величине
+
+Write second_largest(nums) returning the second-largest distinct value. second_largest([4, 1, 9, 9, 7]) gives 7.
+Schrijf second_largest(nums) die de op een na grootste unieke waarde geeft. second_largest([4, 1, 9, 9, 7]) geeft 7.
+İkinci en büyük farklı değeri döndüren second_largest(nums) yaz. second_largest([4, 1, 9, 9, 7]) 7 verir.
+Schreibe second_largest(nums) für den zweitgrößten verschiedenen Wert. second_largest([4, 1, 9, 9, 7]) ergibt 7.
+Escribe second_largest(nums) con el segundo valor distinto mayor. second_largest([4, 1, 9, 9, 7]) da 7.
+编写 second_largest(nums)，返回第二大的不同值。second_largest([4, 1, 9, 9, 7]) 得 7。
+Напишите second_largest(nums): второе по величине различное. second_largest([4, 1, 9, 9, 7]) даёт 7.
+
+Fast Fibonacci
+Snelle Fibonacci
+Hızlı Fibonacci
+Schnelle Fibonacci
+Fibonacci rápido
+快速斐波那契
+Быстрые Фибоначчи
+
+Write fib(n) with fib(0) = 0 and fib(1) = 1. It must handle fib(80) instantly, so avoid naive recursion.
+Schrijf fib(n) met fib(0) = 0 en fib(1) = 1. fib(80) moet direct gaan, dus vermijd naïeve recursie.
+fib(0) = 0, fib(1) = 1 olan fib(n) yaz. fib(80) anında çalışmalı; saf özyinelemeden kaçın.
+Schreibe fib(n) mit fib(0) = 0 und fib(1) = 1. fib(80) muss sofort gehen, also keine naive Rekursion.
+Escribe fib(n) con fib(0) = 0 y fib(1) = 1. Debe resolver fib(80) al instante: evita la recursión ingenua.
+编写 fib(n)，fib(0)=0、fib(1)=1。须瞬间算出 fib(80)，避免朴素递归。
+Напишите fib(n), fib(0) = 0, fib(1) = 1. fib(80) должно считаться мгновенно, без наивной рекурсии.
+
+Run-length encoding
+Run-length-codering
+Dizi uzunluğu kodlaması
+Lauflängenkodierung
+Codificación run-length
+游程编码
+Кодирование длин серий
+
+Write rle(s) that compresses runs: rle("aaabcc") gives "a3b1c2".
+Schrijf rle(s) die reeksen comprimeert: rle("aaabcc") geeft "a3b1c2".
+Tekrarları sıkıştıran rle(s) yaz: rle("aaabcc") "a3b1c2" verir.
+Schreibe rle(s), das Läufe komprimiert: rle("aaabcc") ergibt "a3b1c2".
+Escribe rle(s) que comprima repeticiones: rle("aaabcc") da "a3b1c2".
+编写压缩连续字符的 rle(s)：rle("aaabcc") 得 "a3b1c2"。
+Напишите rle(s), сжимающую серии: rle("aaabcc") даёт "a3b1c2".
+
+Balanced brackets
+Gebalanceerde haakjes
+Dengeli parantezler
+Ausgeglichene Klammern
+Paréntesis equilibrados
+括号匹配
+Сбалансированные скобки
+
+Write balanced(s) that checks (), [] and {} are properly nested. balanced("([]{})") is True, balanced("(]") is False.
+Schrijf balanced(s) die controleert of (), [] en {} goed genest zijn. balanced("([]{})") is True, balanced("(]") False.
+(), [] ve {} doğru iç içe mi denetleyen balanced(s) yaz. balanced("([]{})") True, balanced("(]") False.
+Schreibe balanced(s), das prüft, ob (), [] und {} richtig verschachtelt sind. balanced("([]{})") ist True, balanced("(]") False.
+Escribe balanced(s) que compruebe (), [] y {}. balanced("([]{})") es True y balanced("(]") False.
+编写 balanced(s) 检查 ()、[]、{} 嵌套是否正确。balanced("([]{})") 为 True，balanced("(]") 为 False。
+Напишите balanced(s): правильно ли вложены (), [], {}. balanced("([]{})") — True, balanced("(]") — False.
+
+Anagram groups
+Anagramgroepen
+Anagram grupları
+Anagrammgruppen
+Grupos de anagramas
+字母异位词分组
+Группы анаграмм
+
+Write group_anagrams(words): return groups of anagrams, each group sorted, and the list of groups sorted. ["tea", "eat", "bat"] gives [["bat"], ["eat", "tea"]].
+Schrijf group_anagrams(words): geef groepen anagrammen, elke groep gesorteerd en de groepen gesorteerd. ["tea", "eat", "bat"] geeft [["bat"], ["eat", "tea"]].
+group_anagrams(words) yaz: anagram gruplarını, her grup ve grup listesi sıralı döndür. ["tea", "eat", "bat"] [["bat"], ["eat", "tea"]] verir.
+Schreibe group_anagrams(words): Anagrammgruppen, jede und die Liste sortiert. ["tea", "eat", "bat"] ergibt [["bat"], ["eat", "tea"]].
+Escribe group_anagrams(words): grupos de anagramas, cada uno y la lista ordenados. ["tea", "eat", "bat"] da [["bat"], ["eat", "tea"]].
+编写 group_anagrams(words)：返回异位词分组，组内与组间均排序。["tea", "eat", "bat"] 得 [["bat"], ["eat", "tea"]]。
+Напишите group_anagrams(words): группы анаграмм, отсортированные внутри и между собой. ["tea", "eat", "bat"] даёт [["bat"], ["eat", "tea"]].
+
+Transpose
+Transponeren
+Devrik alma
+Transponieren
+Transponer
+矩阵转置
+Транспонирование
+
+Write transpose(m) that flips a matrix (list of rows) over its diagonal. [[1, 2, 3], [4, 5, 6]] gives [[1, 4], [2, 5], [3, 6]].
+Schrijf transpose(m) die een matrix (list van rijen) over de diagonaal spiegelt. [[1, 2, 3], [4, 5, 6]] geeft [[1, 4], [2, 5], [3, 6]].
+Matrisi (satır listesi) köşegene göre çeviren transpose(m) yaz. [[1, 2, 3], [4, 5, 6]] [[1, 4], [2, 5], [3, 6]] verir.
+Schreibe transpose(m), das eine Matrix an der Diagonale spiegelt. [[1, 2, 3], [4, 5, 6]] ergibt [[1, 4], [2, 5], [3, 6]].
+Escribe transpose(m) que voltee una matriz por su diagonal. [[1, 2, 3], [4, 5, 6]] da [[1, 4], [2, 5], [3, 6]].
+编写 transpose(m)，沿对角线翻转矩阵。[[1, 2, 3], [4, 5, 6]] 得 [[1, 4], [2, 5], [3, 6]]。
+Напишите transpose(m), транспонирующую матрицу. [[1, 2, 3], [4, 5, 6]] даёт [[1, 4], [2, 5], [3, 6]].
+
+Memoize
+Memoïzeren
+Belleğe alma
+Memoisieren
+Memoización
+记忆化
+Мемоизация
+
+Write a decorator memo(f) that caches results by argument, so a decorated function only really runs once per input.
+Schrijf een decorator memo(f) die resultaten per argument cachet, zodat de functie per invoer maar één keer echt draait.
+Sonuçları argümana göre önbelleğe alan memo(f) dekoratörü yaz; fonksiyon her girdi için yalnızca bir kez gerçekten çalışsın.
+Schreibe einen Dekorator memo(f), der Ergebnisse je Argument cacht, sodass die Funktion je Eingabe nur einmal läuft.
+Escribe un decorador memo(f) que guarde resultados por argumento, para que la función corra una vez por entrada.
+编写装饰器 memo(f)，按参数缓存结果，使函数对每个输入只真正运行一次。
+Напишите декоратор memo(f), кэширующий результаты по аргументу, чтобы функция выполнялась один раз на вход.
+
+Pocket money tracker
+Zakgeld-tracker
+Harçlık takibi
+Taschengeld-Tracker
+Control de la paga
+零花钱记账
+Учёт карманных денег
+
+A small project in three functions. total(amounts) adds up a list of numbers. biggest(amounts) returns the largest, or 0 for an empty list. summary(name, amounts) returns text like "Ana spent 12 on 3 things".
+Een klein project in drie functies. total(amounts) telt getallen op. biggest(amounts) geeft de grootste, of 0 bij een lege list. summary(name, amounts) geeft tekst als "Ana spent 12 on 3 things".
+Üç fonksiyonlu küçük proje. total(amounts) sayıları toplar. biggest(amounts) en büyüğü, boş listede 0 döndürür. summary(name, amounts) "Ana spent 12 on 3 things" gibi metin döndürür.
+Ein kleines Projekt mit drei Funktionen. total(amounts) summiert. biggest(amounts) liefert die größte Zahl oder 0. summary(name, amounts) liefert Text wie "Ana spent 12 on 3 things".
+Un proyecto pequeño con tres funciones. total(amounts) suma. biggest(amounts) da el mayor, o 0 si está vacía. summary(name, amounts) devuelve texto como "Ana spent 12 on 3 things".
+三个函数的小项目。total(amounts) 求和。biggest(amounts) 返回最大值，空列表返回 0。summary(name, amounts) 返回类似 "Ana spent 12 on 3 things" 的文本。
+Мини-проект из трёх функций. total(amounts) суммирует, biggest(amounts) даёт максимум или 0, summary(name, amounts) возвращает текст вроде "Ana spent 12 on 3 things".
+
+clean_words(text) returns the words in lowercase without . , ! or ? marks. count_words(text) returns a dict of each word and how often it appears. top_word(text) returns the most common word, or None if there are no words.
+clean_words(text) geeft de woorden in kleine letters zonder . , ! of ?. count_words(text) geeft een dict met elk woord en hoe vaak. top_word(text) geeft het meest voorkomende woord, of None.
+clean_words(text) kelimeleri küçük harfle ve . , ! ? olmadan döndürür. count_words(text) her kelimenin sayısını dict verir. top_word(text) en sık kelimeyi, yoksa None döndürür.
+clean_words(text) liefert die Wörter klein ohne . , ! ?. count_words(text) ein Dict mit Häufigkeiten. top_word(text) das häufigste Wort oder None.
+clean_words(text) devuelve las palabras en minúsculas sin . , ! ?. count_words(text) un dict con las veces. top_word(text) la más común, o None.
+clean_words(text) 返回去掉 . , ! ? 的小写单词。count_words(text) 返回词频字典。top_word(text) 返回最常见的词，没有则 None。
+clean_words(text) — слова строчными без . , ! ?. count_words(text) — словарь частот. top_word(text) — самое частое слово или None.
+
+Library desk
+Bibliotheekbalie
+Kütüphane masası
+Bibliothekstheke
+Mostrador de biblioteca
+图书馆服务台
+Библиотечная стойка
+
+Write a class Library. add(title) puts a book on the shelf. lend(title, person) returns True and records the loan if the book is free, otherwise False. give_back(title) returns True if it was on loan, otherwise False. available() returns the free titles in alphabetical order.
+Schrijf een klasse Library. add(title) zet een boek op de plank. lend(title, person) geeft True en noteert de uitlening als het vrij is, anders False. give_back(title) geeft True als het uitgeleend was, anders False. available() geeft de vrije titels alfabetisch.
+Bir Library sınıfı yaz. add(title) rafa kitap koyar. lend(title, person) kitap boşsa True döndürüp kaydeder, yoksa False. give_back(title) ödünçteyse True, yoksa False. available() boş kitapları alfabetik döndürür.
+Schreibe eine Klasse Library. add(title) stellt ein Buch ein. lend(title, person) liefert True und notiert die Ausleihe, falls frei, sonst False. give_back(title) True, falls verliehen, sonst False. available() die freien Titel alphabetisch.
+Escribe una clase Library. add(title) pone un libro. lend(title, person) da True y anota el préstamo si está libre, si no False. give_back(title) da True si estaba prestado. available() devuelve los libres en orden alfabético.
+编写 Library 类。add(title) 上架。lend(title, person) 书可借则返回 True 并记录，否则 False。give_back(title) 若已借出返回 True，否则 False。available() 按字母顺序返回可借书名。
+Напишите класс Library. add(title) ставит книгу на полку. lend(title, person) возвращает True и записывает выдачу, если книга свободна, иначе False. give_back(title) — True, если была выдана. available() — свободные названия по алфавиту.
+
+Ask the questions
+Stel de vragen
+Soruları sor
+Stelle die Fragen
+Haz las preguntas
+提问
+Задайте вопросы
+
+Work it out
+Reken het uit
+Hesapla
+Rechne es aus
+Calcúlalo
+计算
+Вычислить
+
+<1>total = bill * (1 + tip / 100)</1> and <2>print(f"Each pays {each:.2f}")</2>.
+<1>total = bill * (1 + tip / 100)</1> en <2>print(f"Each pays {each:.2f}")</2>.
+<1>total = bill * (1 + tip / 100)</1> ve <2>print(f"Each pays {each:.2f}")</2>.
+<1>total = bill * (1 + tip / 100)</1> und <2>print(f"Each pays {each:.2f}")</2>.
+<1>total = bill * (1 + tip / 100)</1> y <2>print(f"Each pays {each:.2f}")</2>.
+<1>total = bill * (1 + tip / 100)</1> 和 <2>print(f"Each pays {each:.2f}")</2>。
+<1>total = bill * (1 + tip / 100)</1> и <2>print(f"Each pays {each:.2f}")</2>.
+
+Handle silly input
+Omgaan met rare invoer
+Saçma girdiyi ele al
+Unsinnige Eingaben abfangen
+Maneja entradas raras
+处理错误输入
+Обработка странного ввода
+
+Add things
+Dingen toevoegen
+Bir şeyler ekle
+Dinge hinzufügen
+Añadir cosas
+添加内容
+Добавление
+
+Show the list
+De lijst tonen
+Listeyi göster
+Die Liste zeigen
+Mostrar la lista
+显示列表
+Показ списка
+
+Remove things
+Dingen verwijderen
+Bir şeyler sil
+Dinge entfernen
+Quitar cosas
+删除内容
+Удаление
+
+Ask them all
+Alles vragen
+Hepsini sor
+Alles abfragen
+Pregúntalo todo
+全部提问
+Спросить всё
+
+Give a result
+Een resultaat geven
+Sonuç ver
+Ein Ergebnis liefern
+Da un resultado
+给出结果
+Выдать результат
+
+Add expenses safely
+Uitgaven veilig toevoegen
+Harcamaları güvenle ekle
+Ausgaben sicher hinzufügen
+Añade gastos con seguridad
+安全地添加支出
+Безопасное добавление расходов
+
+Summaries
+Samenvattingen
+Özetler
+Zusammenfassungen
+Resúmenes
+汇总
+Сводки
+
+Save and load
+Opslaan en laden
+Kaydet ve yükle
+Speichern und Laden
+Guardar y cargar
+保存与读取
+Сохранение и загрузка
+
+The menu
+Het menu
+Menü
+Das Menü
+El menú
+菜单
+Меню
+
+Rooms
+Kamers
+Odalar
+Räume
+Salas
+房间
+Комнаты
+
+The game
+Het spel
+Oyun
+Das Spiel
+El juego
+游戏
+Игра
+
+Guess the number
+Raad het getal
+Sayıyı tahmin et
+Zahl erraten
+Adivina el número
+猜数字
+Угадай число
+
+The computer holds a secret number and tells you whether each guess is too low or too high.
+De computer heeft een geheim getal en zegt of je gok te laag of te hoog is.
+Bilgisayar gizli bir sayı tutar ve tahminin küçük mü büyük mü söyler.
+Der Computer hat eine Geheimzahl und sagt, ob dein Tipp zu niedrig oder zu hoch ist.
+El ordenador guarda un número secreto y dice si tu intento es bajo o alto.
+电脑记着一个秘密数字，告诉你猜小了还是大了。
+Компьютер загадывает число и говорит, меньше или больше ваша догадка.
+
+One guess
+Eén gok
+Tek tahmin
+Ein Tipp
+Un intento
+猜一次
+Одна попытка
+
+Make <1>secret</1> with the value 42. Ask for a whole number with <2>input</2> and keep it in <3>guess</3>.
+Maak <1>secret</1> met de waarde 42. Vraag een geheel getal met <2>input</2> en bewaar het in <3>guess</3>.
+Değeri 42 olan <1>secret</1> oluştur. <2>input</2> ile tam sayı iste ve <3>guess</3>'te sakla.
+Lege <1>secret</1> mit dem Wert 42 an. Frage mit <2>input</2> eine ganze Zahl ab und speichere sie in <3>guess</3>.
+Crea <1>secret</1> con valor 42. Pide un entero con <2>input</2> y guárdalo en <3>guess</3>.
+创建值为 42 的 <1>secret</1>。用 <2>input</2> 询问整数并存入 <3>guess</3>。
+Создайте <1>secret</1> со значением 42. Запросите целое через <2>input</2> и сохраните в <3>guess</3>.
+
+Print <1>Too low</1>, <2>Too high</2> or <3>Correct!</3>.
+Druk <1>Too low</1>, <2>Too high</2> of <3>Correct!</3> af.
+<1>Too low</1>, <2>Too high</2> veya <3>Correct!</3> yazdır.
+Gib <1>Too low</1>, <2>Too high</2> oder <3>Correct!</3> aus.
+Imprime <1>Too low</1>, <2>Too high</2> o <3>Correct!</3>.
+输出 <1>Too low</1>、<2>Too high</2> 或 <3>Correct!</3>。
+Выведите <1>Too low</1>, <2>Too high</2> или <3>Correct!</3>.
+
+<1>guess = int(input("Guess: "))</1>, then <2>if</2> / <3>elif</3> / <4>else</4>.
+<1>guess = int(input("Guess: "))</1>, daarna <2>if</2> / <3>elif</3> / <4>else</4>.
+<1>guess = int(input("Guess: "))</1>, sonra <2>if</2> / <3>elif</3> / <4>else</4>.
+<1>guess = int(input("Guess: "))</1>, dann <2>if</2> / <3>elif</3> / <4>else</4>.
+<1>guess = int(input("Guess: "))</1>, luego <2>if</2> / <3>elif</3> / <4>else</4>.
+<1>guess = int(input("Guess: "))</1>，然后 <2>if</2> / <3>elif</3> / <4>else</4>。
+<1>guess = int(input("Guess: "))</1>, затем <2>if</2> / <3>elif</3> / <4>else</4>.
+
+Says when a guess is too low or too high
+Zegt wanneer een gok te laag of te hoog is
+Tahmin küçük veya büyükse söylüyor
+Sagt, wenn ein Tipp zu niedrig oder zu hoch ist
+Avisa si el intento es bajo o alto
+猜小或猜大时给出提示
+Говорит, когда мало или много
+
+Says when it is right
+Zegt wanneer het goed is
+Doğruysa söylüyor
+Sagt, wenn es stimmt
+Avisa cuando acierta
+猜中时给出提示
+Говорит, когда верно
+
+Until you get it
+Tot je het hebt
+Bulana kadar
+Bis du es hast
+Hasta que aciertes
+直到猜中
+Пока не угадаете
+
+Keep asking in a <1>while</1> loop until the guess equals the secret.
+Blijf vragen in een <1>while</1>-lus tot de gok gelijk is aan het geheim.
+Tahmin gizli sayıya eşit olana dek <1>while</1> döngüsünde sor.
+Frage in einer <1>while</1>-Schleife, bis der Tipp der Geheimzahl entspricht.
+Sigue preguntando en un bucle <1>while</1> hasta acertar.
+用 <1>while</1> 循环不断询问，直到猜中秘密数字。
+Спрашивайте в цикле <1>while</1>, пока догадка не совпадёт.
+
+Start with <1>guess = 0</1> and loop <2>while guess != secret:</2>.
+Begin met <1>guess = 0</1> en loop <2>while guess != secret:</2>.
+<1>guess = 0</1> ile başla ve <2>while guess != secret:</2> döngüsü kur.
+Beginne mit <1>guess = 0</1> und laufe <2>while guess != secret:</2>.
+Empieza con <1>guess = 0</1> y repite <2>while guess != secret:</2>.
+从 <1>guess = 0</1> 开始，<2>while guess != secret:</2> 循环。
+Начните с <1>guess = 0</1> и цикла <2>while guess != secret:</2>.
+
+Keeps asking until right
+Blijft vragen tot het goed is
+Doğru olana dek soruyor
+Fragt, bis es stimmt
+Pregunta hasta acertar
+一直问到猜中
+Спрашивает, пока не угадают
+
+Count the tries
+Tel de pogingen
+Denemeleri say
+Versuche zählen
+Cuenta los intentos
+统计次数
+Считаем попытки
+
+Count the guesses, and after the loop print <1>Tries: 3</1> with your count.
+Tel de gokken en druk na de lus <1>Tries: 3</1> af met jouw aantal.
+Tahminleri say ve döngüden sonra sayınla <1>Tries: 3</1> yazdır.
+Zähle die Tipps und gib nach der Schleife <1>Tries: 3</1> mit deiner Zahl aus.
+Cuenta los intentos y tras el bucle imprime <1>Tries: 3</1> con tu cuenta.
+统计猜测次数，循环后按实际次数输出 <1>Tries: 3</1>。
+Считайте попытки и после цикла выведите <1>Tries: 3</1> со своим числом.
+
+<1>tries += 1</1> inside the loop.
+<1>tries += 1</1> binnen de lus.
+Döngü içinde <1>tries += 1</1>.
+<1>tries += 1</1> in der Schleife.
+<1>tries += 1</1> dentro del bucle.
+在循环内 <1>tries += 1</1>。
+<1>tries += 1</1> внутри цикла.
+
+Counts every guess
+Telt elke gok
+Her tahmini sayıyor
+Zählt jeden Tipp
+Cuenta cada intento
+每次猜测都计数
+Считает каждую попытку
+
+Grade book
+Cijferboek
+Not defteri
+Notenbuch
+Libro de notas
+成绩册
+Журнал оценок
+
+Turn a list of test scores into an average, a best score and letter grades.
+Maak van een lijst toetsscores een gemiddelde, een beste score en lettercijfers.
+Sınav puanları listesinden ortalama, en iyi puan ve harf notu çıkar.
+Mache aus Testergebnissen Durchschnitt, Bestwert und Noten.
+Convierte una lista de notas en media, mejor nota y letras.
+把考试分数列表变成平均分、最高分和等级。
+Из списка баллов получите среднее, лучший и буквенные оценки.
+
+The average
+Het gemiddelde
+Ortalama
+Der Durchschnitt
+La media
+平均分
+Среднее
+
+Make a list <1>scores</1> with 72, 95, 58 and 84. Work out <2>average</2> and print <3>Average: 77.25</3>.
+Maak een list <1>scores</1> met 72, 95, 58 en 84. Bereken <2>average</2> en druk <3>Average: 77.25</3> af.
+72, 95, 58, 84 içeren <1>scores</1> listesi yap. <2>average</2> hesapla ve <3>Average: 77.25</3> yazdır.
+Lege <1>scores</1> mit 72, 95, 58 und 84 an. Berechne <2>average</2> und gib <3>Average: 77.25</3> aus.
+Crea la lista <1>scores</1> con 72, 95, 58 y 84. Calcula <2>average</2> e imprime <3>Average: 77.25</3>.
+创建含 72、95、58、84 的列表 <1>scores</1>。计算 <2>average</2> 并输出 <3>Average: 77.25</3>。
+Создайте список <1>scores</1>: 72, 95, 58, 84. Найдите <2>average</2> и выведите <3>Average: 77.25</3>.
+
+The average is right
+Het gemiddelde klopt
+Ortalama doğru
+Der Durchschnitt stimmt
+La media es correcta
+平均分正确
+Среднее верное
+
+Prints it
+Drukt het af
+Yazdırıyor
+Gibt es aus
+Lo imprime
+已输出
+Выводит его
+
+The best score
+De beste score
+En iyi puan
+Das beste Ergebnis
+La mejor nota
+最高分
+Лучший балл
+
+Keep the highest score in <1>best</1> and print <2>Best: 95</2>.
+Bewaar de hoogste score in <1>best</1> en druk <2>Best: 95</2> af.
+En yüksek puanı <1>best</1>'te sakla ve <2>Best: 95</2> yazdır.
+Speichere den Höchstwert in <1>best</1> und gib <2>Best: 95</2> aus.
+Guarda la mayor nota en <1>best</1> e imprime <2>Best: 95</2>.
+把最高分存入 <1>best</1> 并输出 <2>Best: 95</2>。
+Сохраните максимум в <1>best</1> и выведите <2>Best: 95</2>.
+
+best is the highest score
+best is de hoogste score
+best en yüksek puan
+best ist der Höchstwert
+best es la nota más alta
+best 是最高分
+best — наибольший балл
+
+Letter grades
+Lettercijfers
+Harf notları
+Buchstabennoten
+Notas con letras
+等级评定
+Буквенные оценки
+
+Write <1>grade(score)</1>: <2>A</2> from 90, <3>B</3> from 70, otherwise <4>C</4>.
+Schrijf <1>grade(score)</1>: <2>A</2> vanaf 90, <3>B</3> vanaf 70, anders <4>C</4>.
+<1>grade(score)</1> yaz: 90'dan itibaren <2>A</2>, 70'ten itibaren <3>B</3>, yoksa <4>C</4>.
+Schreibe <1>grade(score)</1>: <2>A</2> ab 90, <3>B</3> ab 70, sonst <4>C</4>.
+Escribe <1>grade(score)</1>: <2>A</2> desde 90, <3>B</3> desde 70 y si no <4>C</4>.
+编写 <1>grade(score)</1>：90 起为 <2>A</2>，70 起为 <3>B</3>，否则 <4>C</4>。
+Напишите <1>grade(score)</1>: <2>A</2> от 90, <3>B</3> от 70, иначе <4>C</4>.
+
+Then print each score with its grade, like <1>72 B</1>.
+Druk daarna elke score met zijn cijfer af, zoals <1>72 B</1>.
+Sonra her puanı notuyla yazdır, ör. <1>72 B</1>.
+Gib dann jede Punktzahl mit Note aus, z. B. <1>72 B</1>.
+Luego imprime cada nota con su letra, como <1>72 B</1>.
+然后输出每个分数及等级，如 <1>72 B</1>。
+Затем выведите каждый балл с оценкой, например <1>72 B</1>.
+
+Three <1>return</1>s, then a <2>for</2> loop.
+Drie <1>return</1>s, daarna een <2>for</2>-lus.
+Üç <1>return</1>, sonra bir <2>for</2> döngüsü.
+Drei <1>return</1>, dann eine <2>for</2>-Schleife.
+Tres <1>return</1> y luego un bucle <2>for</2>.
+三个 <1>return</1>，然后一个 <2>for</2> 循环。
+Три <1>return</1>, затем цикл <2>for</2>.
+
+grade gives A, B and C
+grade geeft A, B en C
+grade A, B ve C veriyor
+grade liefert A, B und C
+grade da A, B y C
+grade 给出 A、B、C
+grade даёт A, B и C
+
+Prints every score with its grade
+Drukt elke score met cijfer af
+Her puanı notuyla yazdırıyor
+Gibt jede Punktzahl mit Note aus
+Imprime cada puntuación con su letra
+输出每个分数和等级
+Выводит каждый балл с оценкой
+# TropCode learn screens
+
+{n}/{n1} lessons read
+{n}/{n1} lessen gelezen
+{n}/{n1} ders okundu
+{n}/{n1} Lektionen gelesen
+{n}/{n1} lecciones leídas
+已读 {n}/{n1} 课
+Прочитано уроков: {n}/{n1}
+
+Learn {x}
+{x} leren
+{x} öğren
+{x} lernen
+Aprende {x}
+学习 {x}
+Учим {x}
+
+Short lessons with examples. Read one, then practise it in the games.
+Korte lessen met voorbeelden. Lees er een en oefen in de spellen.
+Örnekli kısa dersler. Birini oku, sonra oyunlarda pratik yap.
+Kurze Lektionen mit Beispielen. Lies eine und übe sie in den Spielen.
+Lecciones cortas con ejemplos. Lee una y practícala en los juegos.
+带示例的短课程。读一课，再在游戏里练习。
+Короткие уроки с примерами. Прочтите и потренируйтесь в играх.
+
+Glossary
+Woordenlijst
+Sözlük
+Glossar
+Glosario
+术语表
+Глоссарий
+
+All {n} terms
+Alle {n} termen
+Tüm {n} terim
+Alle {n} Begriffe
+Los {n} términos
+全部 {n} 个术语
+Все {n} терминов
+
+Lesson {n} of {n1}
+Les {n} van {n1}
+Ders {n}/{n1}
+Lektion {n} von {n1}
+Lección {n} de {n1}
+第 {n}/{n1} 课
+Урок {n} из {n1}
+
+Key points
+Kernpunten
+Ana noktalar
+Kernpunkte
+Puntos clave
+要点
+Главное
+
+Try it in the Playground
+Probeer het in de Playground
+Playground'da dene
+Im Playground ausprobieren
+Pruébalo en el Playground
+在练习场试试
+Попробуйте в песочнице
+
+{n}. Variables and types
+{n}. Variabelen en typen
+{n}. Değişkenler ve türler
+{n}. Variablen und Typen
+{n}. Variables y tipos
+{n}. 变量与类型
+{n}. Переменные и типы
+
+{n}. Functions and arrow functions
+{n}. Functies en arrow functions
+{n}. Fonksiyonlar ve ok fonksiyonları
+{n}. Funktionen und Pfeilfunktionen
+{n}. Funciones y funciones flecha
+{n}. 函数与箭头函数
+{n}. Функции и стрелочные функции
+
+{n}. Arrays and their methods
+{n}. Arrays en hun methoden
+{n}. Diziler ve metotları
+{n}. Arrays und ihre Methoden
+{n}. Arrays y sus métodos
+{n}. 数组及其方法
+{n}. Массивы и их методы
+
+{n}. Objects and destructuring
+{n}. Objecten en destructuring
+{n}. Nesneler ve yapı bozma
+{n}. Objekte und Destructuring
+{n}. Objetos y desestructuración
+{n}. 对象与解构
+{n}. Объекты и деструктуризация
+
+{n}. Equality and coercion
+{n}. Gelijkheid en typeconversie
+{n}. Eşitlik ve tür dönüşümü
+{n}. Gleichheit und Typumwandlung
+{n}. Igualdad y coerción
+{n}. 相等与类型转换
+{n}. Равенство и приведение типов
+
+{n}. Async code: promises and await
+{n}. Async code: promises en await
+{n}. Asenkron kod: promise'ler ve await
+{n}. Async-Code: Promises und await
+{n}. Código asíncrono: promesas y await
+{n}. 异步代码：promise 与 await
+{n}. Асинхронный код: промисы и await
+
+{n}. Strings
+{n}. Strings
+{n}. Dizgeler
+{n}. Strings
+{n}. Cadenas
+{n}. 字符串
+{n}. Строки
+
+{n}. Lists, tuples, dicts and sets
+{n}. Lists, tuples, dicts en sets
+{n}. List, tuple, dict ve set
+{n}. Listen, Tupel, Dicts und Sets
+{n}. Listas, tuplas, dicts y sets
+{n}. 列表、元组、字典和集合
+{n}. Списки, кортежи, словари и множества
+
+{n}. Control flow and loops
+{n}. Besturing en lussen
+{n}. Kontrol akışı ve döngüler
+{n}. Kontrollfluss und Schleifen
+{n}. Control de flujo y bucles
+{n}. 流程控制与循环
+{n}. Ветвления и циклы
+
+{n}. Functions
+{n}. Functies
+{n}. Fonksiyonlar
+{n}. Funktionen
+{n}. Funciones
+{n}. 函数
+{n}. Функции
+
+{n}. Comprehensions, generators and classes
+{n}. Comprehensions, generators en klassen
+{n}. Comprehension, generator ve sınıflar
+{n}. Comprehensions, Generatoren und Klassen
+{n}. Comprehensions, generadores y clases
+{n}. 推导式、生成器和类
+{n}. Генераторы списков, генераторы и классы
+
+Mixed
+Gemengd
+Karışık
+Gemischt
+Mixto
+混合
+Смешанное
+
+Jump to any puzzle ({n}/{n1} solved)
+Ga naar een puzzel ({n}/{n1} opgelost)
+Bir bulmacaya atla ({n}/{n1} çözüldü)
+Zu einem Rätsel springen ({n}/{n1} gelöst)
+Ir a un puzzle ({n}/{n1} resueltos)
+跳到任意题目（已解 {n}/{n1}）
+Перейти к задаче (решено {n}/{n1})
+
+Read error messages from the bottom up: the last line usually says what went wrong.
+Lees foutmeldingen van onder naar boven: de laatste regel zegt meestal wat fout ging.
+Hata mesajlarını alttan yukarı oku: genelde son satır sorunu söyler.
+Lies Fehlermeldungen von unten: Die letzte Zeile nennt meist das Problem.
+Lee los errores de abajo arriba: la última línea suele decir qué falló.
+从下往上读错误信息：最后一行通常说明原因。
+Читайте ошибки снизу вверх: последняя строка обычно всё объясняет.
+
