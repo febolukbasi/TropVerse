@@ -38,6 +38,7 @@
   function quiz(box, o) {
     const n = o.n || 10, pass = o.pass || Math.ceil(n * 0.8);
     let i = 0, right = 0, seen = new Set();
+    const code = String(o.id).startsWith("l:");
     const start = () => {
       box.innerHTML = `<h3>${o.title || "Practice"}</h3><p>${n} questions. Get ${pass} right to pass.${o.id && done()[o.id] ? " <b>You have passed this one ✓</b>" : ""}</p>`;
       box.append(btn("Start", "tv-btn--primary", () => { i = 0; right = 0; seen = new Set(); ask(); }));
@@ -54,7 +55,7 @@
         answered = true;
         const ok = tidy(value) === tidy(t.a);
         if (ok) right++;
-        say.innerHTML = ok ? '<b class="ts-ok">✓ Right.</b>' : `<b class="ts-no">✗ Not quite.</b> The answer is <b>${esc(t.a)}</b>.`;
+        say.innerHTML = ok ? '<b class="ts-ok">✓ Right.</b>' : `<b class="ts-no">✗ Not quite.</b> The answer is <b${code ? ' translate="no"' : ""}>${esc(t.a)}</b>.`;
         box.querySelectorAll(".ts-opts button, .ts-type input, .ts-type button").forEach((b) => { b.disabled = true; });
         const next = btn(i + 1 < n ? "Next →" : "See result", "tv-btn--primary", () => { i++; if (i < n) ask(); else end(); });
         box.append(next);
@@ -63,6 +64,7 @@
       let first;
       if (t.options) {
         const row = el("div", "ts-opts");
+        if (code) row.setAttribute("translate", "no"); // the choices are letters, codes and code words
         t.options.forEach((v) => { const b = btn(esc(v), "", () => answer(v)); row.append(b); });
         box.append(row);
         first = row.firstChild;

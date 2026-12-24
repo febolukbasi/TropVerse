@@ -145,6 +145,11 @@
     if (!loose || !tags.length) return false;
     key = norm(key);
     var out = dict[key];
+    // questions with a changing part, "Which letter is <1>{x}</1> ?"
+    for (var p = 0; !out && p < patterns.length; p++) {
+      var hit = patterns[p].re.source.indexOf("<1>") > -1 && patterns[p].re.exec(key);
+      if (hit) out = fill(patterns[p], hit, 0);
+    }
     if (!out) return false;
     if (out === key) return true;
     var frag = document.createDocumentFragment(), re = /<(\d+)>(.*?)<\/\1>/g, last = 0, m;
@@ -180,8 +185,9 @@
       if (m.type === "characterData") textNode(m.target);
       else if (m.type === "attributes") attrs(m.target);
       else {
-        for (var j = 0; j < m.addedNodes.length; j++) walk(m.addedNodes[j]);
+        // the whole sentence first, while its bold words are still in English
         if (m.target.nodeType === 1 && m.addedNodes.length) sentence(m.target);
+        for (var j = 0; j < m.addedNodes.length; j++) if (m.addedNodes[j].parentNode) walk(m.addedNodes[j]);
       }
     }
   });

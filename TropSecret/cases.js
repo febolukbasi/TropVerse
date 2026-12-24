@@ -125,11 +125,11 @@
   function play(box, k) {
     const codes = k.clues.filter((c) => c.code);
     let cracked = done()["c:" + k.id] ? codes.map((c) => c.id) : session(k.id);
-    box.append(card(`<p style="margin:0" translate="no">${k.intro}</p>${done()["c:" + k.id] ? '<p style="margin:10px 0 0"><b class="ts-ok">✓ You have solved this case.</b></p>' : ""}`));
+    box.append(card(`<p style="margin:0">${k.intro}</p>${done()["c:" + k.id] ? '<p style="margin:10px 0 0"><b class="ts-ok">✓ You have solved this case.</b></p>' : ""}`));
 
     box.append(el("h3", "ts-h", "Evidence"));
     k.clues.forEach((clue) => {
-      const c = card(`<div translate="no"><h3>${clue.title}</h3>${clue.text ? `<p>${clue.text}</p>` : ""}</div>`, "ts-clue");
+      const c = card(`<div><h3>${clue.title}</h3>${clue.text ? `<p>${clue.text}</p>` : ""}</div>`, "ts-clue");
       c.dataset.clue = clue.id;
       if (clue.code) {
         const x = clue.code;
@@ -159,11 +159,10 @@
 
     box.append(el("h3", "ts-h", k.question === "Where should the police wait?" ? "Places" : "Suspects"));
     k.suspects.forEach((s) => {
-      const c = card(`<h3>${s.name}</h3><p class="tv-small">${s.role}</p><p>“${s.says}”</p>`, "ts-suspect");
-      c.setAttribute("translate", "no");
+      const c = card(`<h3 translate="no">${s.name}</h3><p class="tv-small">${s.role}</p><p>“<span>${s.says}</span>”</p>`, "ts-suspect");
       s.ask.forEach(([q, a]) => {
         const d = el("details", "ts-ask");
-        d.innerHTML = `<summary>${q}</summary><p>“${a}”</p>`;
+        d.innerHTML = `<summary>${q}</summary><p>“<span>${a}</span>”</p>`;
         c.append(d);
       });
       box.append(c);
@@ -177,7 +176,7 @@
       if (left) return void acc.insertAdjacentHTML("beforeend", `<p style="margin:0">Decode all the coded evidence first: ${left} still to go.</p>`);
       const f = el("form");
       f.innerHTML = `<label><span>${k.question || "Who did it?"}</span><select class="tv-input" data-who><option value="">${k.choose || "Choose a suspect"}</option>${k.suspects.map((s) => `<option value="${s.id}" translate="no">${s.name}</option>`).join("")}</select></label>
-        <label><span>${k.choose ? "Which piece of evidence tells you?" : "Which piece of evidence catches them out?"}</span><select class="tv-input" data-proof><option value="">Choose the evidence</option>${k.clues.map((c) => `<option value="${c.id}" translate="no">${c.title}</option>`).join("")}</select></label>
+        <label><span>${k.choose ? "Which piece of evidence tells you?" : "Which piece of evidence catches them out?"}</span><select class="tv-input" data-proof><option value="">Choose the evidence</option>${k.clues.map((c) => `<option value="${c.id}">${c.title}</option>`).join("")}</select></label>
         <button class="tv-btn tv-btn--primary">Accuse</button>`;
       const say = el("div"); say.setAttribute("role", "status");
       f.addEventListener("change", () => { say.textContent = ""; });
@@ -186,9 +185,9 @@
         const who = f.querySelector("[data-who]").value, proof = f.querySelector("[data-proof]").value;
         const s = k.suspects.find((x) => x.id === who);
         if (!s || !proof) { say.innerHTML = '<p class="ts-no">Choose a suspect and a piece of evidence.</p>'; return; }
-        if (who !== k.culprit) { say.innerHTML = `<p><b class="ts-no">${k.wrongLead || "Wrong person."}</b> <span translate="no">${s.wrong}</span></p>`; return; }
+        if (who !== k.culprit) { say.innerHTML = `<p><b class="ts-no">${k.wrongLead || "Wrong person."}</b> <span>${s.wrong}</span></p>`; return; }
         if (!k.proof.includes(proof)) { say.innerHTML = `<p><b class="ts-no">You may be right, but that doesn't prove it.</b> <span>Which clue settles it?</span></p>`; return; }
-        say.innerHTML = `<p><b class="ts-ok">✓ Case closed.</b> <span translate="no">${k.ending}</span></p><p>${next(k) ? `<a class="tv-btn tv-btn--primary" href="#cases/${next(k).id}">Next chapter →</a>` : `<a class="tv-btn tv-btn--primary" href="#">Back to TropSecret</a>`}</p>`;
+        say.innerHTML = `<p><b class="ts-ok">✓ Case closed.</b> <span>${k.ending}</span></p><p>${next(k) ? `<a class="tv-btn tv-btn--primary" href="#cases/${next(k).id}">Next chapter →</a>` : `<a class="tv-btn tv-btn--primary" href="#">Back to TropSecret</a>`}</p>`;
         f.querySelectorAll("select, button").forEach((x) => { x.disabled = true; });
         complete("c:" + k.id, "Solved: " + k.name);
       });
@@ -202,7 +201,7 @@
   const next = (k) => k.story && chapters(k.story)[k.chapter];
   const locked = (k) => k.chapter > 1 && !done()["c:" + chapters(k.story)[k.chapter - 2].id] && !done()["c:" + k.id];
   const tile = (href, name, sub, extra) => {
-    const li = el("li"), a = el("a", "tv-card tv-card--pad tv-card--link", `<h3 translate="no">${name}</h3><p>${sub}</p>${extra}`);
+    const li = el("li"), a = el("a", "tv-card tv-card--pad tv-card--link", `<h3>${name}</h3><p>${sub}</p>${extra}`);
     a.href = href; li.append(a); return li;
   };
 
