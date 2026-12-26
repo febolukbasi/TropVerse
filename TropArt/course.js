@@ -11,7 +11,6 @@
   const C = () => window.TropCourse, all = () => C().lessons, get = (id) => all().find((l) => l.id === id), nr = (l) => all().indexOf(l) + 1;
   const done = () => host.state.courseDone || {}, isDone = (l) => !!done()[l.id];
   const pic = (l, k, o) => C().picture(l, k, o), last = (l) => l.steps.length - 1;
-  const note = () => (window.TropLang && window.TropLang !== "en" ? `<p class="tv-small cs-note" lang="en" translate="no">The lessons are in English for now.</p>` : "");
 
   function setDone(l, on) {
     const d = { ...done() }; if (on) d[l.id] = true; else delete d[l.id];
@@ -22,13 +21,13 @@
   /* ---------- the list ---------- */
   function home() {
     const n = all().filter(isDone).length, total = all().length, next = all().find((l) => !isDone(l)) || all()[0];
-    $("courseMode").innerHTML = `<section class="tv-card tv-card--pad cs-intro"><div><h2 lang="en" translate="no">Learn to draw, step by step</h2>
-        <p lang="en" translate="no">${total} lessons that start with one line and end with a finished picture. Every step has its own drawing. Blue is what you add in that step.</p>
-        <p lang="en" translate="no">Do them in order if you're new, one or two a day. Press <b>Draw along</b> in a lesson to see the steps next to the drawing board. You can lay each step faintly on the board and trace it first, then try again without.</p>${note()}
+    $("courseMode").innerHTML = `<section class="tv-card tv-card--pad cs-intro"><div><h2>Learn to draw, step by step</h2>
+        <p>${total} lessons that start with one line and end with a finished picture. Every step has its own drawing. Blue is what you add in that step.</p>
+        <p>Do them in order if you're new, one or two a day. Press <b>Draw along</b> in a lesson to see the steps next to the drawing board. You can lay each step faintly on the board and trace it first, then try again without.</p>
         <div class="cs-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${total}" aria-valuenow="${n}" aria-label="Lessons done"><i style="width:${(n / total) * 100}%"></i></div>
-        <div class="bar" style="margin:10px 0 0"><a class="tv-btn tv-btn--primary" href="#course/${next.id}" lang="en" translate="no">${n ? (n === total ? "Start again" : "Continue") : "Start"}: ${next.t}</a><span class="tv-small" lang="en" translate="no">${n} of ${total} done</span></div></div></section>` +
-      C().chapters.map((c) => `<section class="cs-ch" lang="en" translate="no"><h2><span aria-hidden="true">${c.em}</span> ${c.t}</h2><p class="tv-small">${c.d}</p><div class="cs-grid">${all().filter((l) => l.ch === c.id).map((l) => `<a class="cs-card" href="#course/${l.id}"><span class="cs-thumb" data-thumb="${l.id}"></span><span class="cs-name"><b>${nr(l)}. ${l.t}</b><small>${isDone(l) ? '<em>✓ Done</em>' : `${l.steps.length} steps, about ${l.min} min`}</small></span></a>`).join("")}</div></section>`).join("") +
-      `<p class="tv-small" lang="en" translate="no" style="margin:20px 0 0">Want even more practice? <a href="https://drawabox.com" target="_blank" rel="noopener">Drawabox</a> (lines and boxes), <a href="https://www.proko.com" target="_blank" rel="noopener">Proko</a> (people and shading) and <a href="https://www.ctrlpaint.com" target="_blank" rel="noopener">Ctrl+Paint</a> (digital painting) have free lessons too.</p>`;
+        <div class="bar" style="margin:10px 0 0"><a class="tv-btn tv-btn--primary" href="#course/${next.id}">${n ? (n === total ? "Start again" : "Continue") : "Start"}: ${next.t}</a><span class="tv-small">${n} of ${total} done</span></div></div></section>` +
+      C().chapters.map((c) => `<section class="cs-ch"><h2><span aria-hidden="true">${c.em}</span> ${c.t}</h2><p class="tv-small">${c.d}</p><div class="cs-grid">${all().filter((l) => l.ch === c.id).map((l) => `<a class="cs-card" href="#course/${l.id}"><span class="cs-thumb" data-thumb="${l.id}"></span><span class="cs-name"><b>${nr(l)}. ${l.t}</b><small>${isDone(l) ? '<em>✓ Done</em>' : `${l.steps.length} steps, about ${l.min} min`}</small></span></a>`).join("")}</div></section>`).join("") +
+      `<p class="tv-small" style="margin:20px 0 0">Want even more practice? <a href="https://drawabox.com" target="_blank" rel="noopener">Drawabox</a> (lines and boxes), <a href="https://www.proko.com" target="_blank" rel="noopener">Proko</a> (people and shading) and <a href="https://www.ctrlpaint.com" target="_blank" rel="noopener">Ctrl+Paint</a> (digital painting) have free lessons too.</p>`;
     if (seen) seen.disconnect();
     const show = (el) => { const l = get(el.dataset.thumb); el.innerHTML = pic(l, last(l), { all: true }); };
     seen = "IntersectionObserver" in window ? new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { seen.unobserve(e.target); show(e.target); } }), { rootMargin: "500px" }) : null;
@@ -39,23 +38,23 @@
   function lesson(l) {
     const i = nr(l) - 1, prev = all()[i - 1], next = all()[i + 1], ch = C().chapters.find((c) => c.id === l.ch), going = host.state.follow && host.state.follow.id === l.id;
     const draw = `<button class="tv-btn tv-btn--primary" type="button" data-cs="draw">✏️ ${going ? "Go on drawing" : "Draw along"}</button>`;
-    $("courseMode").innerHTML = `<article class="cs-lesson" lang="en" translate="no">
+    $("courseMode").innerHTML = `<article class="cs-lesson">
       <p class="cs-top"><a href="#course">← All lessons</a><span class="tv-small">Lesson ${i + 1} of ${all().length} · ${ch.t}</span></p>
-      <header class="tv-card tv-card--pad cs-hero"><div class="cs-frame">${pic(l, last(l), { all: true })}</div><div><h2>${l.t}</h2><p>${l.why}</p><p class="tv-small">${l.steps.length} steps, about ${l.min} minutes</p><div class="bar" style="margin:0">${draw}</div></div></header>${note()}
+      <header class="tv-card tv-card--pad cs-hero"><div class="cs-frame">${pic(l, last(l), { all: true })}</div><div><h2>${l.t}</h2><p>${l.why}</p><p class="tv-small">${l.steps.length} steps, about ${l.min} minutes</p><div class="bar" style="margin:0">${draw}</div></div></header>
       <ol class="cs-steps">${l.steps.map((s, k) => `<li class="tv-card"><div class="cs-frame">${pic(l, k)}</div><div class="cs-txt"><h3><span class="cs-n">${k + 1}</span>${s[0].replace(/^\d+\. /, "")}</h3><p>${s[1]}</p></div></li>`).join("")}</ol>
       <div class="cs-two"><section class="tv-card tv-card--pad"><h3>Common mistakes</h3><ul>${l.wrong.map((w) => `<li>${w}</li>`).join("")}</ul></section><section class="tv-card tv-card--pad cs-task"><h3>Your turn</h3><p>${l.task}</p></section></div>
       <div class="bar cs-end">${draw}<button class="tv-btn" type="button" data-cs="done">${isDone(l) ? "✓ Done (undo)" : "Mark as done"}</button><span class="tv-spacer"></span>${prev ? `<a class="tv-btn" href="#course/${prev.id}">← ${prev.t}</a>` : ""}${next ? `<a class="tv-btn" href="#course/${next.id}">${next.t} →</a>` : ""}</div></article>`;
     $("courseMode").onclick = (e) => {
       const b = e.target.closest("[data-cs]"); if (!b) return;
       if (b.dataset.cs === "done") { const y = window.scrollY; setDone(l, !isDone(l)); lesson(l); window.scrollTo(0, y); return; }
-      if (!going) { if (!host.fresh(l.t)) return; host.state.follow = { id: l.id, step: 0, trace: false }; pen("sketch"); }
+      if (!going) { if (!host.fresh(TV.t(l.t))) return; host.state.follow = { id: l.id, step: 0, trace: false }; pen("sketch"); }
       host.save(); location.hash = "draw"; follow(); requestAnimationFrame(() => $("follow").scrollIntoView({ block: "start" }));
     };
   }
   function show(id) {
     if (!window.TropCourse || !window.TropCourse.lessons.length) $("courseMode").innerHTML = `<p class="tv-muted">Loading…</p>`;
     load().then(() => { if (host.state.mode !== "course") return; const l = id && get(id); $("courseMode").onclick = null; l ? lesson(l) : home(); window.scrollTo(0, id ? $("modes").getBoundingClientRect().top + window.scrollY - 70 : 0); })
-      .catch(() => { $("courseMode").innerHTML = `<p class="tv-alert" lang="en" translate="no">The course couldn't load. Check your connection and open it again.</p>`; });
+      .catch(() => { $("courseMode").innerHTML = `<p class="tv-alert">The course couldn't load. Check your connection and open it again.</p>`; });
   }
 
   /* ---------- the panel above the drawing board ---------- */

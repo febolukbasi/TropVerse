@@ -67,7 +67,7 @@
     .cs-n { flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--tv-accent); color: var(--tv-accent-ink); font-size: 14px; font-weight: 700; }
     .cs-two { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); } .cs-two h3 { margin: 0 0 8px; font-size: 16px; } .cs-two p { margin: 0; line-height: 1.55; } .cs-two ul { margin: 0; padding-left: 20px; line-height: 1.55; } .cs-two li + li { margin-top: 6px; }
     .cs-task { background: var(--tv-accent-soft); border-color: var(--tv-accent); }
-    .cs-end { margin: 16px 0 0; } .cs-note { margin: 10px 0; }
+    .cs-end { margin: 16px 0 0; }
     #follow { padding: 12px; margin-bottom: 10px; scroll-margin-top: 66px; } #follow p { margin: 0; line-height: 1.5; font-size: 14.5px; }
     .cs-fhead { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; line-height: 1.3; }
     .studio > * { min-width: 0; }
@@ -150,7 +150,7 @@
           <button class="tv-btn" type="button" id="gridBtn" title="Show a grid (not saved in the drawing)">▦ Grid</button>
           <button class="tv-btn" type="button" id="clear">Clear</button>
         </div>
-        <div class="tv-card" id="follow" lang="en" translate="no" hidden></div>
+        <div class="tv-card" id="follow" hidden></div>
         <div class="board" id="board"><canvas id="cv" width="1280" height="800"></canvas><div id="guide" aria-hidden="true"></div><canvas id="grid" width="1280" height="800"></canvas><canvas id="over" width="1280" height="800" aria-label="Drawing canvas"></canvas></div>
         <div class="bar" style="margin-top:10px">
           <input class="tv-input" id="name" placeholder="Untitled drawing" style="max-width:240px" aria-label="Drawing name">
