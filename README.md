@@ -12,7 +12,7 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Money | TropMoney (Tally, Split, Save, Budget and the Margin Calculator) |
 | Health | TropGym (programs, food plans and a workout log) |
 | Travel | TravelTropia, TropPack, TropZone |
-| Design | TropPalette, TropValue, TropQR, TropCSS, TropDraw |
+| Design | TropPalette, TropValue, TropQR, TropCSS, TropArt |
 | Files & text | TropFiles (images, file conversion and PDFs), TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
 | Play | TropGames (with daily challenges, Sudoku and Trivia), TropBench |
@@ -121,6 +121,13 @@ Four in a Row, Battleship and Dots and Boxes for two on one phone are in `TropGa
 now live in `TropGames/sudoku/`, `trivia/` and `daily/`; their old addresses forward and saved data
 keeps its keys.
 
+**December 2026, part 22: TropArt and the drawing course.** TropDraw is now called TropArt (`TropArt/`); `TropDraw/`
+forwards. Its id stays `tropdraw`, so saved drawings, favourites and XP carry over. The Drawing course tab (`#course`, one lesson
+at `#course/box`) has 37 lessons with 228 step pictures. The pictures are drawn by code: the kit is `TropArt/course/kit.js`,
+the lessons are the numbered files next to it, and `TropArt/course.js` shows them. Draw along puts the steps above the
+board, with an optional tracing guide that is never saved in the drawing. The lessons are in English only for now
+(`translate="no"` in `course.js`). To add one: one more `lessons.push` in a chapter file.
+
 **December 2026, part 21: unlockable themes.** Levelling up unlocks colours, logo animations and frames
 for your profile picture: 27 in all, from level 2 to 45. Pick them with the Themes button on the level card
 or in the account window; a locked one can be tried on first. The house style stays the default. A colour
@@ -138,9 +145,9 @@ shapes and word lists are built by `dev/tropdaily/build.cjs`.
 **December 2026, part 19: beats and pixel art.** TropMusic has a Beats tab (`TropMusic/beats.js`):
 drums, bass and melody on a 16-step grid, ten styles, a song made of parts A to D, recording by
 tapping, WAV files and share links (`#beat=…`). Every sound is made in the browser, without samples.
-TropDraw has a Pixel art tab (`TropDraw/pixel.js`, GIF writer in `TropDraw/gif.js`): 8 to 64 pixels
+TropArt has a Pixel art tab (`TropArt/pixel.js`, GIF writer in `TropArt/gif.js`): 8 to 64 pixels
 wide, up to 24 frames, photo to pixels, and PNG, GIF and sprite sheet export. Saved beats sync with
-the account; pixel art stays on the device, like drawings. `TropMusic/#beats` and `TropDraw/#pixel`
+the account; pixel art stays on the device, like drawings. `TropMusic/#beats` and `TropArt/#pixel`
 open them directly.
 
 **December 2026, part 18: trip mode.** Every trip in TravelTropia has a Trip mode tab. One tap makes
@@ -237,7 +244,7 @@ TropTrivia lost its niche questions and gained 207 general-knowledge ones (419 i
 TropPix, FileTrop and TropPDF are now one tool, TropFiles (old links forward). Trally and
 Tralue are now TropTally and TropValue. Smaller additions: Quotes and Code modes in
 TropType, a chmod calculator in TropDev, frequency, force, torque and density in TropUnits,
-drawing lessons in TropDraw, and a much more accurate TravelTropia trip guide.
+drawing lessons in TropArt, and a much more accurate TravelTropia trip guide.
 
 **December 2026, part 6: one place for languages.** TropTones and TropKana moved into
 Tropyglot, together with a new 30-day Mandarin course. Tropyglot has a new Courses page
@@ -296,7 +303,7 @@ TropMusic (piano with scales, chords and recording, metronome, tuner and ear
 training), TropBench (seven reaction and memory tests, like Human Benchmark),
 TropCSS (gradients, shadows, blobs, glass and fluid type), TropSudoku (unique
 puzzles in four levels), TropTrivia (200+ questions, timed, survival and daily
-modes) and TropDraw (drawing board with a gallery).
+modes) and TropArt (drawing board with a gallery).
 
 **December 2026: 30 new tools.** Twenty-eight tools and two in-depth guides
 (GeoGuessr and chess), plus favourites and collections on the home page. The

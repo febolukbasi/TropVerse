@@ -13,7 +13,7 @@ SITES = {
   "TropGym":     ("tropgym", "Gym", "#ff8a5c", "Health", "Gym programs, food plans and a workout log"),
   "TropShop":    ("tropshop", "Sh", "#9be36b", "Organise", "Grocery lists sorted by aisle"),
   "TropDev":     ("tropdev", "{}", "#8fd3c0", "Files & text", "Toolbox for coders: tidy JSON, test regex, decode tokens"),
-  "TropDraw":     ("tropdraw", "Dr", "#7fd6a8", "Design", "Drawing board and pixel art animations"),
+  "TropArt":     ("tropdraw", "Ar", "#7fd6a8", "Design", "Drawing board and pixel art animations"),
   "TropCSS":      ("tropcss", "CSS", "#8fc7ff", "Design", "Gradients, shadows and corners"),
   "TropMusic":    ("tropmusic", "♪", "#d98cff", "Skills", "Piano, beat maker, metronome, tuner and ear training"),
   "TropBench":    ("tropbench", "⚡", "#ffd45c", "Play", "Test your reaction time and memory"),

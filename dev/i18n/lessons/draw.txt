@@ -1,4 +1,4 @@
-# TropDraw: the eight drawing lessons and their practice sheets (loaded only on TropDraw)
+# TropArt: the eight drawing lessons and their practice sheets (loaded only on TropArt)
 
 {n}. {x}
 {n}. {x}
@@ -16,13 +16,29 @@ Siguiente: {x}
 下一课：{x}
 Далее: {x}
 
-Eight short lessons in the order most drawing courses use: lines → ellipses → forms → perspective → light → figures. Each one puts a practice sheet on the canvas – save it to the gallery to watch yourself improve. Go deeper with the free <1>Drawabox</1> course.
-Acht korte lessen in de volgorde van de meeste tekencursussen: lijnen → ellipsen → vormen → perspectief → licht → figuren. Elke les zet een oefenblad op het canvas – bewaar het in de galerij en zie jezelf beter worden. Wil je verder, volg dan de gratis cursus <1>Drawabox</1>.
-Çoğu çizim kursunun izlediği sırayla sekiz kısa ders: çizgiler → elipsler → formlar → perspektif → ışık → figürler. Her biri tuvale bir alıştırma sayfası koyar – gelişimini görmek için galeriye kaydet. Daha ileri gitmek için ücretsiz <1>Drawabox</1> kursuna bak.
-Acht kurze Lektionen in der Reihenfolge der meisten Zeichenkurse: Linien → Ellipsen → Körper → Perspektive → Licht → Figuren. Jede legt ein Übungsblatt auf die Zeichenfläche – speichere es in der Galerie und sieh, wie du besser wirst. Mehr gibt es im kostenlosen Kurs <1>Drawabox</1>.
-Ocho lecciones cortas en el orden de la mayoría de cursos de dibujo: líneas → elipses → volúmenes → perspectiva → luz → figuras. Cada una pone una hoja de práctica en el lienzo: guárdala en la galería y mira cómo mejoras. Profundiza con el curso gratuito <1>Drawabox</1>.
-八节短课，顺序和大多数绘画课程一样：线条 → 椭圆 → 形体 → 透视 → 光影 → 人物。每节课都会在画布上放一张练习纸，保存到画廊就能看到自己的进步。想深入学习，可以看免费的 <1>Drawabox</1> 课程。
-Восемь коротких уроков в том порядке, как в большинстве курсов рисования: линии → эллипсы → формы → перспектива → свет → фигуры. Каждый кладёт на холст лист для практики – сохрани его в галерею и следи за прогрессом. Хочешь глубже – пройди бесплатный курс <1>Drawabox</1>.
+Practice sheets
+Oefenbladen
+Alıştırma sayfaları
+Übungsblätter
+Hojas de práctica
+练习纸
+Листы для практики
+
+Eight warm-ups that put a practice sheet on the canvas. Save it to the gallery to watch yourself improve. For lessons with a picture for every step, open the <1>drawing course</1>.
+Acht opwarmers die een oefenblad op het canvas zetten. Bewaar het in de galerij en zie jezelf beter worden. Voor lessen met een plaatje bij elke stap open je de <1>tekencursus</1>.
+Tuvale bir alıştırma sayfası koyan sekiz ısınma. Gelişimini görmek için galeriye kaydet. Her adımı resimli dersler için <1>çizim kursunu</1> aç.
+Acht Aufwärmübungen, die ein Übungsblatt auf die Zeichenfläche legen. Speichere es in der Galerie und sieh, wie du besser wirst. Lektionen mit einem Bild zu jedem Schritt findest du im <1>Zeichenkurs</1>.
+Ocho calentamientos que ponen una hoja de práctica en el lienzo. Guárdala en la galería y mira cómo mejoras. Para lecciones con una imagen en cada paso, abre el <1>curso de dibujo</1>.
+八个热身练习，会在画布上放一张练习纸。保存到画廊就能看到自己的进步。想看每一步都有配图的课程，请打开<1>绘画课程</1>。
+Восемь разминок, которые кладут на холст лист для практики. Сохраняй его в галерею и следи за прогрессом. Уроки с картинкой к каждому шагу – в <1>курсе рисования</1>.
+
+🎓 Drawing course
+🎓 Tekencursus
+🎓 Çizim kursu
+🎓 Zeichenkurs
+🎓 Curso de dibujo
+🎓 绘画课程
+🎓 Курс рисования
 
 Confident lines
 Zelfverzekerde lijnen

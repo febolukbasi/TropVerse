@@ -1,15 +1,110 @@
-/* TropDraw — Drawing board and pixel art animations. Data stays in this browser (localStorage "tropdraw.v1"). */
-(() => {
-  "use strict";
-  const TV = window.TropVerse;
-  const $ = (id) => document.getElementById(id);
-  const esc = TV.esc;
-  const KEY = "tropdraw.v1";
-  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
-  const pad2 = (n) => String(n).padStart(2, "0");
-  const dayKey = (d = new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
-  const parseDay = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d); };
-
+Draw, sketch and make pixel art | Draw, sketch, | doodle. | A simple drawing board with brush, marker, shapes, text and paint bucket, plus a pixel art maker for small animations you can save as a GIF. Works with mouse, finger or stylus (with pressure) and keeps everything in your own gallery. | Online drawing app: brush with pressure, shapes, arrows, text, fill bucket, undo, pixel art with animated GIF export, and a gallery saved in your browser.
+===STYLE===
+    .studio { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; align-items: start; }
+    @media (max-width: 700px) { .studio { grid-template-columns: 1fr; } .tools { flex-direction: row !important; flex-wrap: wrap; position: static !important; } }
+    .tools { display: flex; flex-direction: column; gap: 6px; position: sticky; top: 70px; }
+    .tool { width: 52px; height: 46px; border-radius: 12px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); font-size: 20px; cursor: pointer; display: grid; place-items: center; }
+    .tool[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
+    .bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 10px; }
+    .sw { display: flex; flex-wrap: wrap; gap: 4px; }
+    .sw button { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--tv-line); cursor: pointer; padding: 0; }
+    .sw button[aria-pressed="true"] { outline: 2px solid var(--tv-accent); outline-offset: 2px; }
+    .rng { display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--tv-text-2); }
+    .rng input { width: 110px; accent-color: var(--tv-accent); }
+    .board { position: relative; width: 100%; aspect-ratio: 1280 / 800; border-radius: 14px; overflow: hidden; border: 1px solid var(--tv-line); box-shadow: 0 6px 24px rgba(0,0,0,.18); background: #fff; touch-action: none; }
+    .board canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #grid { pointer-events: none; }
+    #over { cursor: crosshair; }
+    .txt { position: absolute; z-index: 5; min-width: 60px; background: rgba(255,255,255,.8); border: 1px dashed #888; outline: none; padding: 2px 4px; font-family: system-ui, sans-serif; white-space: pre; }
+    .gallery { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+    .gi { border: 1px solid var(--tv-line); border-radius: 12px; overflow: hidden; background: var(--tv-raised); }
+    .gi img { width: 100%; display: block; aspect-ratio: 1280 / 800; object-fit: cover; background: #fff; cursor: pointer; }
+    .gi div { display: flex; justify-content: space-between; align-items: center; padding: 6px 8px; font-size: 12.5px; gap: 4px; }
+    .gi span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .lchips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+    .lchip { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .lchip[aria-pressed="true"] { background: var(--tv-accent); color: var(--tv-bg); border-color: var(--tv-accent); }
+    .lesson h3 { margin: 0 0 6px; } .lesson p { margin: 6px 0; line-height: 1.55; } .lesson ul { margin: 6px 0 10px; padding-left: 20px; line-height: 1.6; }
+    .lex { background: var(--tv-raised); border: 1px solid var(--tv-line); border-radius: 12px; padding: 10px 12px; }
+    /* pixel art */
+    #modes { margin-bottom: 14px; }
+    .px { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 16px 20px; align-items: start; }
+    .px > * { min-width: 0; }
+    .pxside { display: grid; gap: 12px; }
+    .pxside h2 { font-size: 14px; margin: 0 0 8px; }
+    .pxtools { display: flex; flex-wrap: wrap; gap: 6px; }
+    .pxboard { position: relative; width: 100%; aspect-ratio: 1; border-radius: 14px; overflow: hidden; border: 1px solid var(--tv-line); box-shadow: 0 6px 24px rgba(0,0,0,.18); background: repeating-conic-gradient(#e3e6e8 0 25%, #f7f8f8 0 50%) 0 0 / 20px 20px; }
+    #pxCv { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: crosshair; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+    .pxunder { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+    #pxSw button { width: 32px; height: 32px; border-radius: 8px; }
+    #modes button, .pxunder .tv-btn, .pxside .tv-btn { white-space: nowrap; }
+    .px .tv-btn[aria-pressed="true"] { background: var(--tv-accent-soft); border-color: var(--tv-accent); }
+    .px .tv-select { width: auto; }
+    .pxframes { display: flex; gap: 8px; overflow-x: auto; padding: 4px 2px 8px; position: relative; }
+    .pxf { flex: none; width: 60px; padding: 3px; border-radius: 10px; border: 2px solid var(--tv-line); background: var(--tv-raised); color: var(--tv-text-2); font: 600 11px var(--tv-mono); cursor: pointer; }
+    .pxf[aria-pressed="true"] { border-color: var(--tv-accent); color: var(--tv-text); }
+    .pxf canvas { display: block; width: 100%; aspect-ratio: 1; image-rendering: pixelated; border-radius: 6px; background: #f1f3f3; margin-bottom: 2px; }
+    .gi img.pxi { image-rendering: pixelated; object-fit: contain; background: repeating-conic-gradient(#e3e6e8 0 25%, #f7f8f8 0 50%) 0 0 / 14px 14px; }
+    @media (max-width: 560px) { .pxtools { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 5px; } .pxtools .tool { width: 100%; font-size: 18px; } .pxunder { gap: 6px; } .pxunder .tv-btn { padding-inline: 13px; } }
+    @media (max-width: 860px) { .px { grid-template-columns: minmax(0, 1fr); } }
+===BODY===
+    <div class="tv-segmented" id="modes"><button type="button" data-mode="draw">🖌️ Drawing board</button><button type="button" data-mode="pixel">👾 Pixel art</button></div>
+    <div class="px" id="pixelMode" hidden>
+      <div>
+        <div class="pxboard"><canvas id="pxCv" aria-label="Pixel canvas"></canvas></div>
+        <div class="pxunder"><button class="tv-btn" type="button" id="pxUndo" title="Undo (Ctrl Z)" aria-label="Undo">↶</button><button class="tv-btn" type="button" id="pxRedo" title="Redo (Ctrl Y)" aria-label="Redo">↷</button><button class="tv-btn" type="button" id="pxClear">Clear</button><span class="tv-spacer"></span><button class="tv-btn" type="button" id="pxOut" aria-label="Zoom out">−</button><button class="tv-btn" type="button" id="pxFit" title="Show everything">100%</button><button class="tv-btn" type="button" id="pxIn" aria-label="Zoom in">＋</button></div>
+      </div>
+      <div class="pxside">
+        <div class="pxtools" id="pxTools"></div>
+        <div class="bar" style="margin:0"><label class="rng">Pencil <select class="tv-select" id="pxBrush"><option value="1">1 px</option><option value="2">2 px</option><option value="3">3 px</option><option value="4">4 px</option></select></label><button class="tv-btn" type="button" id="pxMirror" title="Draw both sides at once (M)">⇋ Mirror</button><button class="tv-btn" type="button" id="pxGridBtn">▦ Grid</button></div>
+        <div class="bar" style="margin:0"><label class="rng">Colours <select class="tv-select" id="pxPal"></select></label><input type="color" id="pxColor" aria-label="Your own colour" title="Your own colour" style="width:38px;height:34px;border:0;background:none;padding:0;cursor:pointer"></div>
+        <div class="sw" id="pxSw"></div>
+        <div class="bar" style="margin:0"><label class="rng">Size <select class="tv-select" id="pxSize"></select></label><select class="tv-select" id="pxEx" aria-label="Open an example"><option value="">Try an example…</option><option value="heart">Beating heart</option><option value="ghost">Floating ghost</option></select><label class="tv-btn" style="cursor:pointer">📷 Photo to pixels<input type="file" id="pxPhoto" accept="image/*" hidden></label></div>
+        <div class="tv-card" style="padding:14px"><h2>Animation</h2>
+          <div class="pxframes" id="pxFrames"></div>
+          <div class="bar" style="margin:4px 0 0;gap:8px"><button class="tv-btn tv-btn--primary" type="button" id="pxPlay">▶ Play</button><button class="tv-btn" type="button" id="pxDup" title="Copy this frame, then change it a little">Copy frame</button><button class="tv-btn" type="button" id="pxAdd">Empty frame</button><button class="tv-btn" type="button" id="pxL" aria-label="Move frame earlier">←</button><button class="tv-btn" type="button" id="pxR" aria-label="Move frame later">→</button><button class="tv-btn" type="button" id="pxDel" aria-label="Delete this frame">✕</button></div>
+          <div class="bar" style="margin:10px 0 0"><label class="rng">Speed <input type="range" id="pxFps" min="1" max="20"><b id="pxFpsV">6</b> per second</label><button class="tv-btn" type="button" id="pxOnion" title="Show the frame before this one faintly">Ghost of last frame</button></div>
+        </div>
+      </div>
+      <div style="grid-column:1/-1">
+        <div class="bar" style="margin:0"><input class="tv-input" id="pxName" placeholder="Untitled pixel art" maxlength="60" style="max-width:220px" aria-label="Pixel art name"><button class="tv-btn tv-btn--primary" type="button" id="pxSave">Save to gallery</button><button class="tv-btn" type="button" id="pxGif">⬇ GIF</button><button class="tv-btn" type="button" id="pxPng">⬇ PNG</button><button class="tv-btn" type="button" id="pxSheet" title="All frames next to each other, for games">⬇ All frames</button><label class="rng">Background <select class="tv-select" id="pxBg"><option value="none">See-through</option><option value="white">White</option><option value="black">Black</option></select></label><button class="tv-btn" type="button" id="pxNew">New</button><span class="tv-small" id="pxStatus"></span></div>
+        <p class="tv-small" style="margin:10px 0 0">To animate: draw a picture, press <b>Copy frame</b>, change it a little, repeat, then press <b>Play</b>. On a phone, pinch with two fingers to zoom in. Keys: <span class="tv-kbd">B</span> pencil, <span class="tv-kbd">E</span> eraser, <span class="tv-kbd">F</span> fill, <span class="tv-kbd">M</span> mirror, <span class="tv-kbd">←</span> <span class="tv-kbd">→</span> frames, <span class="tv-kbd">Space</span> play.</p>
+      </div>
+    </div>
+    <div class="studio" id="drawMode">
+      <div class="tools" id="tools"></div>
+      <div>
+        <div class="bar">
+          <div class="sw" id="sw"></div>
+          <input type="color" id="color" value="#1f2430" aria-label="Custom colour" style="width:34px;height:30px;border:0;background:none;padding:0;cursor:pointer">
+          <label class="rng">Size <input type="range" id="size" min="1" max="80" value="6"><b id="sizeV">6</b></label>
+          <label class="rng">Opacity <input type="range" id="alpha" min="5" max="100" value="100"></label>
+          <label class="tv-check" title="Fill shapes instead of outlining them"><input type="checkbox" id="fill"> Filled</label>
+          <span class="tv-spacer"></span>
+          <button class="tv-btn" type="button" id="undo" title="Undo (Ctrl Z)">↶</button>
+          <button class="tv-btn" type="button" id="redo" title="Redo (Ctrl Y)">↷</button>
+          <button class="tv-btn" type="button" id="gridBtn" title="Show a grid (not saved in the drawing)">▦ Grid</button>
+          <button class="tv-btn" type="button" id="clear">Clear</button>
+        </div>
+        <div class="board" id="board"><canvas id="cv" width="1280" height="800"></canvas><canvas id="grid" width="1280" height="800"></canvas><canvas id="over" width="1280" height="800" aria-label="Drawing canvas"></canvas></div>
+        <div class="bar" style="margin-top:10px">
+          <input class="tv-input" id="name" placeholder="Untitled drawing" style="max-width:240px" aria-label="Drawing name">
+          <button class="tv-btn tv-btn--primary" type="button" id="saveBtn">Save to gallery</button>
+          <button class="tv-btn" type="button" id="png">Download PNG</button>
+          <button class="tv-btn" type="button" id="newBtn">New drawing</button>
+          <label class="tv-btn" style="cursor:pointer">Open image<input type="file" id="openImg" accept="image/*" hidden></label>
+          <span class="tv-small" id="status"></span>
+        </div>
+        <p class="tv-small">Keys: <span class="tv-kbd">B</span> brush, <span class="tv-kbd">M</span> marker, <span class="tv-kbd">E</span> eraser, <span class="tv-kbd">L</span> line, <span class="tv-kbd">A</span> arrow, <span class="tv-kbd">R</span> rectangle, <span class="tv-kbd">O</span> ellipse, <span class="tv-kbd">T</span> text, <span class="tv-kbd">F</span> fill, <span class="tv-kbd">I</span> colour picker, <span class="tv-kbd">[</span> <span class="tv-kbd">]</span> size. Hold <span class="tv-kbd">Shift</span> for straight lines, squares and circles.</p>
+      </div>
+    </div>
+    <section class="tv-card tv-card--pad" style="margin-top:16px" id="learn"><div class="tv-card__head" style="margin:0 0 6px"><h2>Learn the fundamentals</h2><span class="tv-small" id="lprog"></span></div>
+      <p class="tv-small" style="margin:0 0 12px">Eight short lessons in the order most drawing courses use: lines → ellipses → forms → perspective → light → figures. Each one puts a practice sheet on the canvas – save it to the gallery to watch yourself improve. Go deeper with the free <a href="https://drawabox.com" target="_blank" rel="noopener">Drawabox</a> course.</p>
+      <div class="lchips" id="lchips"></div><div id="lbody"></div></section>
+    <section class="tv-card tv-card--pad" style="margin-top:16px"><div class="tv-card__head" style="margin:0 0 10px"><h2>Gallery</h2><span class="tv-small" id="gcount"></span></div><div class="gallery" id="gallery"></div></section>
+  <script src="gif.js"></script>
+  <script src="pixel.js"></script>
+===SCRIPT===
   const W = 1280, H = 800;
   const TOOLS = [["brush", "🖌️", "Brush (B)"], ["marker", "🖍️", "Marker (M)"], ["eraser", "🧽", "Eraser (E)"], ["line", "╱", "Line (L)"], ["arrow", "➚", "Arrow (A)"], ["rect", "▭", "Rectangle (R)"], ["ellipse", "◯", "Ellipse (O)"], ["text", "T", "Text (T)"], ["fill", "🪣", "Fill (F)"], ["pick", "💧", "Colour picker (I)"]];
   const KEYS = { b: "brush", m: "marker", e: "eraser", l: "line", a: "arrow", r: "rect", o: "ellipse", t: "text", f: "fill", i: "pick" };
@@ -206,21 +301,11 @@
   });
   $("saveBtn").addEventListener("click", saveArt);
   $("png").addEventListener("click", () => { finishText(); cv.toBlob((b) => { const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = ($("name").value.trim() || "drawing").replace(/[^\w\- ]+/g, "") + ".png"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }); });
-  // on a phone, the share sheet is the easy way to Photos or a chat
-  $("sharePic").hidden = !(navigator.canShare && navigator.canShare({ files: [new File([""], "a.png", { type: "image/png" })] }));
-  $("sharePic").addEventListener("click", () => {
-    finishText();
-    cv.toBlob(async (b) => {
-      const file = new File([b], (($("name").value.trim() || "drawing").replace(/[^\w\- ]+/g, "") || "drawing") + ".png", { type: "image/png" });
-      try { await navigator.share({ files: [file] }); }
-      catch (e) { if (e.name !== "AbortError") TV.toast("Couldn't share here. Use Download instead."); }
-    }, "image/png");
-  });
   $("newBtn").addEventListener("click", () => { if (dirty && !confirm("Start a new drawing? Unsaved changes will be lost.")) return; blank(); undoStack = [snap()]; redoStack = []; currentId = null; $("name").value = ""; dirty = false; ui(); autosave(); });
   $("openImg").addEventListener("change", (e) => { const f = e.target.files[0]; if (!f) return; const url = URL.createObjectURL(f); loadImage(url, () => { URL.revokeObjectURL(url); currentId = null; $("name").value = f.name.replace(/\.[^.]+$/, ""); dirty = true; ui(); }); e.target.value = ""; });
   window.addEventListener("pagehide", () => { clearTimeout(asT); writeWip(); });
   document.addEventListener("visibilitychange", () => { if (document.hidden) { clearTimeout(asT); writeWip(); } });
-  window.TropDraw = { flood, state: () => state, ctx, undo, redo, stacks: () => [undoStack.length, redoStack.length], saveArt, DB };
+  window.TropArt = { flood, state: () => state, ctx, undo, redo, stacks: () => [undoStack.length, redoStack.length], saveArt, DB };
   /* today's drawing prompt from TropDaily: shown above the canvas, ticked off there when you save */
   const prompt0 = /^#prompt=(.+)/.exec(location.hash);
   if (prompt0) { let t = ""; try { t = decodeURIComponent(prompt0[1]).slice(0, 120); } catch {} if (t) { const b = document.createElement("p"); b.className = "tv-alert"; b.style.margin = "0 0 12px"; b.innerHTML = `<span>Today's drawing: <b>${esc(t)}</b>. Save it to your gallery and it counts in <a href="${TV.url("tropdaily")}">TropDaily</a>.</span>`; $("tools").parentNode.insertBefore(b, $("tools")); } }
@@ -277,12 +362,12 @@
     const arrow = (x1, y1, x2, y2) => { c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke(); const a = Math.atan2(y2 - y1, x2 - x1); c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - 18 * Math.cos(a - .4), y2 - 18 * Math.sin(a - .4)); c.lineTo(x2 - 18 * Math.cos(a + .4), y2 - 18 * Math.sin(a + .4)); c.closePath(); c.fill(); };
     if (kind === "dots") for (let i = 0; i < 14; i++) { const x = R(90, 1190), y = R(70, 730), a = R(0, Math.PI * 2), l = R(160, 520); const x2 = Math.min(1220, Math.max(60, x + Math.cos(a) * l)), y2 = Math.min(760, Math.max(40, y + Math.sin(a) * l)); [[x, y], [x2, y2]].forEach(([px, py]) => { c.beginPath(); c.arc(px, py, 7, 0, 7); c.fill(); }); }
     if (kind === "frames") { const ws = [[260, 260], [380, 180], [180, 300], [420, 120], [300, 220], [140, 140], [360, 260], [220, 110]]; let x = 50, y = 50, rowH = 0; ws.forEach(([w, h]) => { if (x + w > 1240) { x = 50; y += rowH + 40; rowH = 0; } fr(x, y, w, h); x += w + 40; rowH = Math.max(rowH, h); }); }
-    if (kind === "forms") ["Sphere", "Box", "Cylinder", "Cone"].forEach((l, i) => fr(40 + i * 305, 150, 285, 450, TV.t(l)));
-    if (kind === "persp") { const hy = 330; c.beginPath(); c.moveTo(0, hy); c.lineTo(W, hy); c.stroke(); c.fillText(TV.t("Horizon (eye level)"), 520, hy - 12); [[120, hy], [1160, hy]].forEach(([vx, vy], k) => { c.beginPath(); c.arc(vx, vy, 9, 0, 7); c.fill(); c.fillText(TV.t("VP " + (k + 1)), vx - 22, vy + 40); c.save(); c.globalAlpha = .45; c.lineWidth = 1; for (let j = -5; j <= 5; j++) { c.beginPath(); c.moveTo(vx, vy); c.lineTo(k ? 0 : W, vy + j * 150); c.stroke(); } c.restore(); }); }
-    if (kind === "value") { for (let i = 0; i < 5; i++) fr(60 + i * 130, 120, 120, 120, String(i + 1)); c.fillText(TV.t("white  →  black"), 250, 290); c.beginPath(); c.arc(860, 430, 170, 0, 7); c.stroke(); arrow(1190, 80, 1010, 270); c.fillText(TV.t("light"), 1150, 66); c.beginPath(); c.moveTo(560, 640); c.lineTo(1220, 640); c.stroke(); c.fillText(TV.t("ground"), 1120, 670); }
-    if (kind === "gesture") for (let i = 0; i < 6; i++) fr(40 + (i % 3) * 405, 40 + Math.floor(i / 3) * 370, 385, 350, TV.t((i + 1) + " · 45 s"));
-    if (kind === "prop") { const top = 40, hh = 88, x = 520, w = 240; for (let i = 0; i <= 8; i++) { c.beginPath(); c.moveTo(x, top + i * hh); c.lineTo(x + w, top + i * hh); c.stroke(); if (i < 8) c.fillText(String(i + 1), x - 36, top + i * hh + 54); } c.beginPath(); c.moveTo(x + w / 2, top); c.lineTo(x + w / 2, top + 8 * hh); c.setLineDash([8, 10]); c.stroke(); c.setLineDash([]); c.fillText(TV.t("1 head"), x + w + 20, top + 54); }
-    if (kind === "contour") { fr(40, 60, 580, 680, TV.t("Blind contour – don't look!")); fr(660, 60, 580, 680, TV.t("Negative space")); }
+    if (kind === "forms") ["Sphere", "Box", "Cylinder", "Cone"].forEach((l, i) => fr(40 + i * 305, 150, 285, 450, l));
+    if (kind === "persp") { const hy = 330; c.beginPath(); c.moveTo(0, hy); c.lineTo(W, hy); c.stroke(); c.fillText("Horizon (eye level)", 520, hy - 12); [[120, hy], [1160, hy]].forEach(([vx, vy], k) => { c.beginPath(); c.arc(vx, vy, 9, 0, 7); c.fill(); c.fillText("VP " + (k + 1), vx - 22, vy + 40); c.save(); c.globalAlpha = .45; c.lineWidth = 1; for (let j = -5; j <= 5; j++) { c.beginPath(); c.moveTo(vx, vy); c.lineTo(k ? 0 : W, vy + j * 150); c.stroke(); } c.restore(); }); }
+    if (kind === "value") { for (let i = 0; i < 5; i++) fr(60 + i * 130, 120, 120, 120, String(i + 1)); c.fillText("white  →  black", 250, 290); c.beginPath(); c.arc(860, 430, 170, 0, 7); c.stroke(); arrow(1190, 80, 1010, 270); c.fillText("light", 1150, 66); c.beginPath(); c.moveTo(560, 640); c.lineTo(1220, 640); c.stroke(); c.fillText("ground", 1120, 670); }
+    if (kind === "gesture") for (let i = 0; i < 6; i++) fr(40 + (i % 3) * 405, 40 + Math.floor(i / 3) * 370, 385, 350, (i + 1) + " · 45 s");
+    if (kind === "prop") { const top = 40, hh = 88, x = 520, w = 240; for (let i = 0; i <= 8; i++) { c.beginPath(); c.moveTo(x, top + i * hh); c.lineTo(x + w, top + i * hh); c.stroke(); if (i < 8) c.fillText(String(i + 1), x - 36, top + i * hh + 54); } c.beginPath(); c.moveTo(x + w / 2, top); c.lineTo(x + w / 2, top + 8 * hh); c.setLineDash([8, 10]); c.stroke(); c.setLineDash([]); c.fillText("1 head", x + w + 20, top + 54); }
+    if (kind === "contour") { fr(40, 60, 580, 680, "Blind contour – don't look!"); fr(660, 60, 580, 680, "Negative space"); }
     c.restore(); commit();
   }
   function learnUI() {
@@ -296,12 +381,12 @@
     const ch = e.target.closest("[data-l]"); if (ch) { state.lesson = ch.dataset.l; save(); learnUI(); return; }
     const b = e.target.closest("[data-lact]"); if (!b) return; const cur = LESSONS.find((l) => l.id === state.lesson) || LESSONS[0];
     if (b.dataset.lact === "practice") { if (dirty && !confirm("Replace the canvas with a practice sheet? (You can undo, and your gallery is safe.)")) return;
-      guideSheet(cur.g); currentId = null; $("name").value = TV.t("Practice") + " – " + TV.t(cur.t); state.tool = "brush"; state.size = Math.min(state.size, 4); save(); ui(); $("board").scrollIntoView({ behavior: "smooth", block: "center" }); TV.toast("Practice sheet ready – the grey guides are part of the sheet"); }
+      guideSheet(cur.g); currentId = null; $("name").value = "Practice – " + cur.t; state.tool = "brush"; state.size = Math.min(state.size, 4); save(); ui(); $("board").scrollIntoView({ behavior: "smooth", block: "center" }); TV.toast("Practice sheet ready – the grey guides are part of the sheet"); }
     if (b.dataset.lact === "done") { state.learnDone = state.learnDone || {}; if (state.learnDone[cur.id]) delete state.learnDone[cur.id]; else state.learnDone[cur.id] = true; save(); learnUI(); }
     if (b.dataset.lact === "next") { state.lesson = LESSONS[LESSONS.indexOf(cur) + 1].id; save(); learnUI(); $("learn").scrollIntoView({ behavior: "smooth", block: "start" }); }
   });
   learnUI();
-  /* ---------- drawing board or pixel art (TropDraw/#pixel opens pixel art) ---------- */
+  /* ---------- drawing board or pixel art (TropArt/#pixel opens pixel art) ---------- */
   function setMode(m) {
     state.mode = m === "pixel" ? "pixel" : "draw"; save(); const px = state.mode === "pixel"; if (px) finishText();
     $("pixelMode").hidden = !px; $("drawMode").hidden = $("learn").hidden = px;
@@ -313,4 +398,3 @@
   const hashMode = () => (location.hash === "#pixel" ? "pixel" : location.hash === "#draw" ? "draw" : "");
   window.addEventListener("hashchange", () => { if (hashMode()) setMode(hashMode()); });
   setMode(hashMode() || state.mode);
-})();

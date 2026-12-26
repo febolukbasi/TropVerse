@@ -16,7 +16,7 @@
     { id: "sudoku", site: "tropsudoku", name: "Daily sudoku", hash: "#daily", when: (s) => Object.keys(s.dailyLog || {}) },
     { id: "trivia", site: "troptrivia", name: "Daily trivia", hash: "#daily", when: (s) => (s.dailyDone ? [s.dailyDone] : []) },
     { id: "chess", site: "tropchess", name: "Daily chess puzzle", hash: "#daily", when: (s) => Object.keys((s.rp && s.rp.daily) || {}) },
-    { id: "draw", site: "tropdraw", name: "Daily drawing", when: () => [] } // TropDraw writes it here itself
+    { id: "draw", site: "tropdraw", name: "Daily drawing", when: () => [] } // TropArt writes it here itself
   ];
   function collect() {
     let changed = false;

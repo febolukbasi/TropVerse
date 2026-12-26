@@ -601,13 +601,13 @@ Restaurar copia
 📥 发送文字或链接到工具
 📥 Отправить текст или ссылку в инструмент
 
-Tip: TropVerse works offline once you've opened it. Drawings in TropDraw's gallery are kept separately: download them as PNG to keep them safe.
-Tip: TropVerse werkt offline zodra je het hebt geopend. Tekeningen in de TropDraw-galerij worden apart bewaard: download ze als PNG om ze te bewaren.
-İpucu: TropVerse bir kez açıldıktan sonra çevrimdışı çalışır. TropDraw galerisindeki çizimler ayrı tutulur: korumak için PNG olarak indir.
-Tipp: Nach dem ersten Öffnen funktioniert TropVerse offline. Zeichnungen in der TropDraw-Galerie werden separat gespeichert: Lade sie zur Sicherheit als PNG herunter.
-Consejo: TropVerse funciona sin conexión una vez abierto. Los dibujos de la galería de TropDraw se guardan aparte: descárgalos en PNG para no perderlos.
-提示：打开过一次后，TropVerse 即可离线使用。TropDraw 画廊中的画作单独保存：请下载为 PNG 以防丢失。
-Совет: после первого открытия TropVerse работает без интернета. Рисунки из галереи TropDraw хранятся отдельно: скачай их в PNG, чтобы не потерять.
+Tip: TropVerse works offline once you've opened it. Drawings in TropArt's gallery are kept separately: download them as PNG to keep them safe.
+Tip: TropVerse werkt offline zodra je het hebt geopend. Tekeningen in de TropArt-galerij worden apart bewaard: download ze als PNG om ze te bewaren.
+İpucu: TropVerse bir kez açıldıktan sonra çevrimdışı çalışır. TropArt galerisindeki çizimler ayrı tutulur: korumak için PNG olarak indir.
+Tipp: Nach dem ersten Öffnen funktioniert TropVerse offline. Zeichnungen in der TropArt-Galerie werden separat gespeichert: Lade sie zur Sicherheit als PNG herunter.
+Consejo: TropVerse funciona sin conexión una vez abierto. Los dibujos de la galería de TropArt se guardan aparte: descárgalos en PNG para no perderlos.
+提示：打开过一次后，TropVerse 即可离线使用。TropArt 画廊中的画作单独保存：请下载为 PNG 以防丢失。
+Совет: после первого открытия TropVerse работает без интернета. Рисунки из галереи TropArt хранятся отдельно: скачай их в PNG, чтобы не потерять.
 
 tools
 tools

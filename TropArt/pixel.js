@@ -1,4 +1,4 @@
-/* TropDraw: pixel art and small animations (Pixel art tab).
+/* TropArt: pixel art and small animations (Pixel art tab).
    app.js calls TropPixel.init({ DB, gallery, state, save }). A picture is n x n pixels with 1-24 frames;
    a frame is an Int32Array with -1 for see-through and 0xRRGGBB for a colour. Frames are never changed in place
    once they are in the history, so undo only has to remember which frames there were. */

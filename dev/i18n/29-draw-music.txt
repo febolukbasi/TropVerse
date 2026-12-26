@@ -502,14 +502,6 @@ para líneas rectas, cuadrados y círculos.
 可画直线、正方形和圆。
 для прямых, квадратов и кругов.
 
-Learn the fundamentals
-Leer de basis
-Temelleri öğren
-Grundlagen lernen
-Aprende lo básico
-学习基础
-Основы
-
 course.
 cursus.
 kursunu.
@@ -766,13 +758,13 @@ Color {x}
 颜色 {x}
 Цвет {x}
 
-TropDraw · Draw, sketch and make pixel art
-TropDraw · Tekenen en pixelart
-TropDraw · Çizim ve piksel sanatı
-TropDraw · Zeichnen und Pixel-Art
-TropDraw · Dibujo y pixel art
-TropDraw · 绘画与像素画
-TropDraw · Рисование и пиксель-арт
+TropArt · Draw, sketch and make pixel art
+TropArt · Tekenen en pixelart
+TropArt · Çizim ve piksel sanatı
+TropArt · Zeichnen und Pixel-Art
+TropArt · Dibujo y pixel art
+TropArt · 绘画与像素画
+TropArt · Рисование и пиксель-арт
 
 Saved drawings and pixel art appear here.
 Bewaarde tekeningen en pixelart verschijnen hier.

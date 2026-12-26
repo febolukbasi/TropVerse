@@ -63,7 +63,7 @@
     tropfit: "clothes outfits wardrobe closet fashion", 
     tropchef: "recipe cooking kitchen grams cups oven shopping",  tropnotes: "notes markdown notebook write ideas checklist",  
     troptype: "typing speed test wpm keyboard practice",
-    tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropdraw: "draw drawing paint sketch canvas doodle whiteboard",
+    tropmusic: "music piano keyboard metronome tuner guitar ear training intervals chords scales bpm", tropbench: "human benchmark reaction time aim memory chimp brain test sequence verbal visual", tropcss: "css gradient box shadow border radius blob glassmorphism clamp generator web design", tropdraw: "tropdraw art draw drawing paint sketch canvas doodle whiteboard course lessons learn shading perspective tutorial",
     tropmeta: "geoguessr geography countries maps flags chess schaak tactics openings endgame puzzles guide strategy meta tips",  
     tropgym: "gym workout program schema plan split diet food meal plan calories macros protein bulk cut lose weight muscle log lifting fitness strength sets reps personal record",  tropshop: "shopping grocery boodschappen list supermarket aisle",  tropdev: "json regex base64 uuid hash timestamp jwt developer code",
     tropunits: "convert units metric imperial length weight temperature", troppass: "password generator passphrase strong security pin",

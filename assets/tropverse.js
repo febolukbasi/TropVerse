@@ -66,7 +66,7 @@
     { id: "tropdev", name: "TropDev", path: "TropDev", icon: "{}", color: "#8fd3c0", cat: "Files & text", desc: "Toolbox for coders: tidy JSON, test regex, decode tokens" },
     { id: "tropmusic", name: "TropMusic", path: "TropMusic", icon: "♪", color: "#d98cff", cat: "Skills", desc: "Piano, beat maker, metronome, tuner and ear training" },
     { id: "tropbench", name: "TropBench", path: "TropBench", icon: "⚡", color: "#ffd45c", cat: "Play", desc: "Test your reaction time and memory" },
-    { id: "tropdraw", name: "TropDraw", path: "TropDraw", icon: "Dr", color: "#7fd6a8", cat: "Design", desc: "Drawing board and pixel art animations" },
+    { id: "tropdraw", name: "TropArt", path: "TropArt", icon: "Ar", color: "#7fd6a8", cat: "Design", desc: "Drawing board and pixel art animations" },
     { id: "tropcss", name: "TropCSS", path: "TropCSS", icon: "CSS", color: "#8fc7ff", cat: "Design", desc: "Gradients, shadows and corners" },
     { id: "tropgames", name: "TropGames", path: "TropGames", icon: "Gm", color: "#ff7b6b", cat: "Play", desc: "Daily challenges, Sudoku, trivia, party games and more" },
     { id: "tropcreator", name: "TropCreator", path: "TropCreator", icon: "Cr", color: "#f77fd0", cat: "Skills", desc: "Video ideas for YouTubers and streamers" },
