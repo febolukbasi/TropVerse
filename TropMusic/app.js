@@ -359,6 +359,7 @@
         <div class="ctl" style="margin-top:12px"><button class="tv-btn tv-btn--primary" type="button" id="aMet">🥁 Metronome at ${r.bpm} BPM</button><button class="tv-btn" type="button" id="aBeat">🥁 Make a beat that fits</button><button class="tv-btn" type="button" id="aScale">🎹 Show ${keyName(k)} on the piano</button><button class="tv-btn" type="button" id="aDrone">▶ Check with a drone</button></div>
         <audio controls src="${URL.createObjectURL(file)}" style="width:100%;margin-top:10px"></audio>
         <p class="tv-small">Detection is automatic and usually right, but songs that change key or tempo, or have no clear beat, can fool it. Trust your ears: play the drone along with the song.</p>`;
+      window.Trop8D.attach($("aOut").querySelector("audio"), buf);
       $("aMet").onclick = () => { setBpm(r.bpm); save(); tab("met"); };
       $("aBeat").onclick = () => { window.TropBeats.setTempo(r.bpm); window.TropBeats.setKey(k.r, k.mode !== "maj"); tab("beats"); TV.toast(`Beats set to ${r.bpm} BPM in ${keyName(k)}`); };
       $("aScale").onclick = () => { state.root = k.r; state.kind = k.mode === "maj" ? "Major scale" : "Natural minor scale"; $("root").value = state.root; $("kind").value = state.kind; save(); tab("piano"); highlight(); };

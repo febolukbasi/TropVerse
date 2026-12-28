@@ -2237,3 +2237,43 @@ YouTube-Video
 Vídeo de YouTube
 YouTube 视频
 Видео YouTube
+
+8D audio
+8D-audio
+8D ses
+8D-Audio
+Audio 8D
+8D 音频
+8D-звук
+
+🎧 Best with headphones
+🎧 Het beste met koptelefoon
+🎧 En iyisi kulaklıkla
+🎧 Am besten mit Kopfhörern
+🎧 Mejor con auriculares
+🎧 建议戴耳机
+🎧 Лучше в наушниках
+
+Making the 8D version…
+8D-versie wordt gemaakt…
+8D sürüm hazırlanıyor…
+8D-Version wird erstellt…
+Creando la versión 8D…
+正在生成 8D 版本…
+Создаётся 8D-версия…
+
+This song is too long for 8D (limit {n} minutes).
+Dit nummer is te lang voor 8D (maximaal {n} minuten).
+Bu şarkı 8D için çok uzun (en fazla {n} dakika).
+Dieser Song ist zu lang für 8D (höchstens {n} Minuten).
+Esta canción es demasiado larga para 8D (máximo {n} minutos).
+这首歌太长，无法做成 8D（上限 {n} 分钟）。
+Эта песня слишком длинная для 8D (не более {n} минут).
+
+Couldn't make the 8D version of this song.
+Kon de 8D-versie van dit nummer niet maken.
+Bu şarkının 8D sürümü oluşturulamadı.
+Die 8D-Version dieses Songs konnte nicht erstellt werden.
+No se pudo crear la versión 8D de esta canción.
+无法生成这首歌的 8D 版本。
+Не удалось создать 8D-версию этой песни.
