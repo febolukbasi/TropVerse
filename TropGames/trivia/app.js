@@ -109,8 +109,8 @@
     if (!q) return end();
     G.answered = false;
     const total = G.mode === "survival" ? "" : ` / ${G.qs.length}`;
-    $("qbox").innerHTML = `<div class="qhead"><span>${CATS[q.c] || ""}${q.l > 1 ? ` · <span>${LEVELS[q.l]}</span>` : ""}</span><span>Question ${G.i + 1}${total}</span><span>${G.mode === "survival" ? "❤️".repeat(G.lives) + "🤍".repeat(3 - G.lives) : "Score " + G.score}</span></div>${G.mode === "timed" ? `<div class="clock" id="clock"><i style="width:100%"></i></div>` : ""}
-      <div class="q" translate="no">${esc(q.q)}</div><div class="opts" translate="no">${q.opts.map((o, k) => `<button class="opt" type="button" data-o="${k}"><kbd>${k + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
+    $("qbox").innerHTML = `<div class="qhead"><span><span>${CATS[q.c] || ""}</span>${q.l > 1 ? ` · <span>${LEVELS[q.l]}</span>` : ""}</span><span>Question ${G.i + 1}${total}</span><span>${G.mode === "survival" ? "❤️".repeat(G.lives) + "🤍".repeat(3 - G.lives) : "Score " + G.score}</span></div>${G.mode === "timed" ? `<div class="clock" id="clock"><i style="width:100%"></i></div>` : ""}
+      <div class="q"${q.online ? ' translate="no"' : ""}>${esc(q.q)}</div><div class="opts"${q.online ? ' translate="no"' : ""}>${q.opts.map((o, k) => `<button class="opt" type="button" data-o="${k}"><kbd>${k + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>
       <div class="fb" id="fb"></div><div class="tv-row" style="justify-content:space-between;margin-top:10px"><button class="tv-btn" type="button" id="quit">Quit</button><button class="tv-btn tv-btn--primary" type="button" id="next" hidden>Next →</button></div>`;
     if (G.mode === "timed") {
       const t0 = performance.now(), dur = 15000;
@@ -128,7 +128,7 @@
     G.log.push({ q: q.q, a: q.a, ok, code: q.online ? "" : qid(q.q) });
     save();
     $("qbox").querySelectorAll(".opt").forEach((b) => { b.disabled = true; const o = q.opts[+b.dataset.o]; if (o === q.a) b.classList.add("right"); else if (+b.dataset.o === k) b.classList.add("wrong"); });
-    $("fb").innerHTML = ok ? `<span style="color:var(--tv-ok)">✓ Correct!</span>` : `<span style="color:var(--tv-danger)">${k < 0 ? "⏱ Time's up." : "✗ Not quite."}</span> The answer is <b translate="no">${esc(q.a)}</b>.`;
+    $("fb").innerHTML = ok ? `<span style="color:var(--tv-ok)">✓ Correct!</span>` : `<span style="color:var(--tv-danger)">${k < 0 ? "⏱ Time's up." : "✗ Not quite."}</span> <span>The answer is <b${q.online ? ' translate="no"' : ""}>${esc(q.a)}</b>.</span>`;
     $("next").hidden = false; $("next").focus();
     if (G.mode === "survival" && G.lives <= 0) $("next").textContent = "See result →";
   }
@@ -146,7 +146,7 @@
     const pct = total ? score / total : null;
     $("qbox").innerHTML = `<div class="end"><p class="tv-muted">${MODES[G.mode][1]}</p><h2>${score}${total ? ` / ${total}` : ""}</h2><p>${G.mode === "survival" ? `${score} right before 3 mistakes` : `${G.right} of ${G.log.length} right`}${prev == null || score > prev ? " · 🏆 new best!" : ""}</p><p class="tv-muted">${pct == null ? "" : pct === 1 ? "Perfect score!" : pct >= 0.8 ? "Excellent!" : pct >= 0.5 ? "Nice work." : "Keep going — you'll remember these next time."}</p>${vs}
       <div class="tv-row" style="justify-content:center;margin-top:12px"><button class="tv-btn tv-btn--primary" type="button" id="again">Play again</button>${!vs && canBattle() ? B.offer({ t: G.mode === "daily" ? "battle" : G.mode, s: score, x: codeList }) : ""}<button class="tv-btn" type="button" id="toMenu">Menu</button></div>
-      <div class="review" translate="no">${G.log.map((l) => `<div>${l.ok ? "✅" : "❌"} ${esc(l.q)} <b>${esc(l.a)}</b></div>`).join("")}</div></div>`;
+      <div class="review">${G.log.map((l) => `<div${l.code ? "" : ' translate="no"'}>${l.ok ? "✅" : "❌"} ${esc(l.q)} <b>${esc(l.a)}</b></div>`).join("")}</div></div>`;
     $("again").focus();
   }
   $("qbox").addEventListener("click", (e) => {

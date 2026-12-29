@@ -1,0 +1,328 @@
+# TropGames: lines that were still in English
+{n} try left, until {x}. Every try has new questions.
+Nog {n} poging, tot {x}. Elke poging heeft nieuwe vragen.
+{x} tarihine kadar {n} hak kaldı. Her denemede yeni sorular var.
+Noch {n} Versuch bis {x}. Jeder Versuch hat neue Fragen.
+Queda {n} intento hasta el {x}. Cada intento trae preguntas nuevas.
+还剩 {n} 次机会，截止 {x}。每次都有新题。
+Осталась {n} попытка, до {x}. Каждый раз новые вопросы.
+
+{n} try left, until {x}. Every try has new questions. Your best: {n1} of {n2} hits.
+Nog {n} poging, tot {x}. Elke poging heeft nieuwe vragen. Je beste: {n1} van {n2} treffers.
+{x} tarihine kadar {n} hak kaldı. Her denemede yeni sorular var. En iyin: {n2} üzerinden {n1} isabet.
+Noch {n} Versuch bis {x}. Jeder Versuch hat neue Fragen. Dein Bestwert: {n1} von {n2} Treffern.
+Queda {n} intento hasta el {x}. Cada intento trae preguntas nuevas. Tu mejor marca: {n1} de {n2} golpes.
+还剩 {n} 次机会，截止 {x}。每次都有新题。最好成绩：{n1}/{n2} 击。
+Осталась {n} попытка, до {x}. Каждый раз новые вопросы. Лучший результат: {n1} из {n2}.
+
+{n} tries left, until {x}. Every try has new questions. Your best: {n1} of {n2} hits.
+Nog {n} pogingen, tot {x}. Elke poging heeft nieuwe vragen. Je beste: {n1} van {n2} treffers.
+{x} tarihine kadar {n} hak kaldı. Her denemede yeni sorular var. En iyin: {n2} üzerinden {n1} isabet.
+Noch {n} Versuche bis {x}. Jeder Versuch hat neue Fragen. Dein Bestwert: {n1} von {n2} Treffern.
+Quedan {n} intentos hasta el {x}. Cada intento trae preguntas nuevas. Tu mejor marca: {n1} de {n2} golpes.
+还剩 {n} 次机会，截止 {x}。每次都有新题。最好成绩：{n1}/{n2} 击。
+Осталось попыток: {n}, до {x}. Каждый раз новые вопросы. Лучший результат: {n1} из {n2}.
+
+You're out of tries. Your best was {n} of {n1} hits. A new boss moves in on Monday.
+Je pogingen zijn op. Je beste was {n} van {n1} treffers. Maandag komt er een nieuwe eindbaas.
+Hakkın kalmadı. En iyin {n1} üzerinden {n} isabetti. Pazartesi yeni patron gelir.
+Keine Versuche mehr. Dein Bestwert: {n} von {n1} Treffern. Montag kommt ein neuer Boss.
+No te quedan intentos. Tu mejor marca fueron {n} de {n1} golpes. El lunes llega un jefe nuevo.
+机会用完了。最好成绩 {n}/{n1} 击。周一会有新 Boss。
+Попытки кончились. Лучший результат: {n} из {n1}. В понедельник новый босс.
+
+{x} got you after {n} of {n1} hits.
+{x} kreeg je te pakken na {n} van {n1} treffers.
+{x} seni {n1} isabetin {n} tanesinden sonra yakaladı.
+{x} hat dich nach {n} von {n1} Treffern erwischt.
+{x} te venció tras {n} de {n1} golpes.
+你命中 {n}/{n1} 次后被 {x} 击败。
+{x} одолел тебя после {n} из {n1} ударов.
+
+{x} wins this week.
+{x} wint deze week.
+Bu hafta {x} kazandı.
+{x} gewinnt diese Woche.
+{x} gana esta semana.
+本周 {x} 获胜。
+На этой неделе побеждает {x}.
+
+Trivia, chess, map and reaction. {n} try left.
+Trivia, schaken, kaart en reactie. Nog {n} poging.
+Trivia, satranç, harita ve tepki. {n} hak kaldı.
+Quiz, Schach, Karte und Reaktion. Noch {n} Versuch.
+Trivia, ajedrez, mapa y reacción. Queda {n} intento.
+问答、国际象棋、地图和反应。还剩 {n} 次机会。
+Викторина, шахматы, карта и реакция. Осталась {n} попытка.
+
+Out of tries, best {n} of {n1}. A new one comes on Monday.
+Geen pogingen meer, beste {n} van {n1}. Maandag komt er een nieuwe.
+Hak kalmadı, en iyi {n1} üzerinden {n}. Pazartesi yenisi gelir.
+Keine Versuche mehr, Bestwert {n} von {n1}. Montag kommt ein neuer.
+Sin intentos, mejor marca {n} de {n1}. El lunes llega uno nuevo.
+机会用完，最好成绩 {n}/{n1}。周一会有新的。
+Попытки кончились, лучший результат {n} из {n1}. В понедельник новый.
+
+{n} mistake — shown in red
+{n} fout — rood gemarkeerd
+{n} hata — kırmızıyla gösterildi
+{n} Fehler — rot markiert
+{n} error — marcado en rojo
+{n} 处错误，已标红
+{n} ошибка — отмечена красным
+
+{n} mistakes — shown in red
+{n} fouten — rood gemarkeerd
+{n} hata — kırmızıyla gösterildi
+{n} Fehler — rot markiert
+{n} errores — marcados en rojo
+{n} 处错误，已标红
+Ошибок: {n}, отмечены красным
+
+Question {n} / {n1}
+Vraag {n} / {n1}
+Soru {n} / {n1}
+Frage {n} / {n1}
+Pregunta {n} / {n1}
+第 {n} / {n1} 题
+Вопрос {n} / {n1}
+
+Question {n}
+Vraag {n}
+Soru {n}
+Frage {n}
+Pregunta {n}
+第 {n} 题
+Вопрос {n}
+
+Score {n}
+Score {n}
+Skor {n}
+Punkte {n}
+Puntos {n}
+得分 {n}
+Счёт {n}
+
+{n} right before 3 mistakes
+{n} goed vóór 3 fouten
+3 hatadan önce {n} doğru
+{n} richtig vor 3 Fehlern
+{n} correctas antes de 3 errores
+错 3 次前答对 {n} 题
+Верно {n} до 3 ошибок
+
+{n} in a row
+{n} op rij
+Üst üste {n}
+{n} in Folge
+{n} seguidas
+连续 {n} 题
+{n} подряд
+
+The answer is <1>{x}</1>.
+Het antwoord is <1>{x}</1>.
+Doğru cevap: <1>{x}</1>.
+Die Antwort ist <1>{x}</1>.
+La respuesta es <1>{x}</1>.
+正确答案是<1>{x}</1>。
+Правильный ответ: <1>{x}</1>.
+
+Secret word
+Geheim woord
+Gizli kelime
+Geheimes Wort
+Palabra secreta
+秘密词语
+Секретное слово
+
+Their ships still afloat: {x} long
+Hun schepen die nog varen: {x} lang
+Hâlâ yüzen gemileri: {x} uzunluğunda
+Gegnerische Schiffe noch oben: Länge {x}
+Sus barcos a flote: de {x} casillas
+对方还浮着的船：长度 {x}
+У соперника на плаву корабли длиной {x}
+
+Their ships still afloat: none
+Hun schepen die nog varen: geen
+Hâlâ yüzen gemileri: yok
+Gegnerische Schiffe noch oben: keine
+Sus barcos a flote: ninguno
+对方还浮着的船：没有
+У соперника не осталось кораблей
+
+It's {x}
+Het is {x}
+Cevap: {x}
+Es ist {x}
+Es {x}
+是{x}
+Это {x}
+
+It's {x}.
+Het is {x}.
+Cevap: {x}.
+Es ist {x}.
+Es {x}.
+是{x}。
+Это {x}.
+
+{x} away. It's {x1}.
+{x} ernaast. Het is {x1}.
+{x} uzakta. Cevap: {x1}.
+{x} daneben. Es ist {x1}.
+A {x}. Es {x1}.
+相差 {x}。是{x1}。
+Мимо на {x}. Это {x1}.
+
+Flag {n}
+Vlag {n}
+Bayrak {n}
+Flagge {n}
+Bandera {n}
+国旗 {n}
+Флаг {n}
+
+{x} starts
+{x} begint
+{x} başlıyor
+{x} fängt an
+Empieza {x}
+{x} 先开始
+Начинает {x}
+
+{n} done
+{n} klaar
+{n} tamam
+{n} erledigt
+{n} hechos
+已完成 {n}
+Готово: {n}
+
+Potato {n} of {n1}
+Aardappel {n} van {n1}
+Patates {n} / {n1}
+Kartoffel {n} von {n1}
+Patata {n} de {n1}
+土豆 {n}/{n1}
+Картошка {n} из {n1}
+
+{x}. A new best!
+{x}. Een nieuw record!
+{x}. Yeni rekor!
+{x}. Neuer Rekord!
+{x}. ¡Nuevo récord!
+{x}。新纪录！
+{x}. Новый рекорд!
+
+Cleared in {x}, a new best!
+Opgelost in {x}, een nieuw record!
+{x} sürede bitti, yeni rekor!
+Geschafft in {x}, neuer Rekord!
+Despejado en {x}, ¡nuevo récord!
+用时 {x}，新纪录！
+Очищено за {x}, новый рекорд!
+
+Level {n}! You unlocked {x} ({x1}).
+Level {n}! Je hebt {x} ({x1}) vrijgespeeld.
+Seviye {n}! {x} ({x1}) açıldı.
+Level {n}! Du hast {x} ({x1}) freigeschaltet.
+¡Nivel {n}! Has desbloqueado {x} ({x1}).
+{n} 级！你解锁了 {x}（{x1}）。
+Уровень {n}! Открыто: {x} ({x1}).
+
+Level {n}! You unlocked {x} ({x1}) and {x2} ({x3}).
+Level {n}! Je hebt {x} ({x1}) en {x2} ({x3}) vrijgespeeld.
+Seviye {n}! {x} ({x1}) ve {x2} ({x3}) açıldı.
+Level {n}! Du hast {x} ({x1}) und {x2} ({x3}) freigeschaltet.
+¡Nivel {n}! Has desbloqueado {x} ({x1}) y {x2} ({x3}).
+{n} 级！你解锁了 {x}（{x1}）和 {x2}（{x3}）。
+Уровень {n}! Открыто: {x} ({x1}) и {x2} ({x3}).
+
+Level {n}! You unlocked {n1} new themes.
+Level {n}! Je hebt {n1} nieuwe thema's vrijgespeeld.
+Seviye {n}! {n1} yeni tema açıldı.
+Level {n}! Du hast {n1} neue Designs freigeschaltet.
+¡Nivel {n}! Has desbloqueado {n1} temas nuevos.
+{n} 级！你解锁了 {n1} 个新主题。
+Уровень {n}! Открыто новых тем: {n1}.
+
+🏛️ History
+🏛️ Geschiedenis
+🏛️ Tarih
+🏛️ Geschichte
+🏛️ Historia
+🏛️ 历史
+🏛️ История
+
+Deciduous
+Loofverliezend
+Yaprak döken
+Laubabwerfend
+Caducifolio
+落叶植物
+Листопадные
+
+Evergreen
+Groenblijvend
+Her dem yeşil
+Immergrün
+Perennifolio
+常绿植物
+Вечнозелёные
+
+Coniferous
+Naaldbomen
+İğne yapraklı
+Nadelbäume
+Conífero
+针叶植物
+Хвойные
+
+Succulent
+Vetplant
+Sukulent
+Sukkulente
+Suculenta
+多肉植物
+Суккуленты
+
+Hibernate
+Winterslaap houden
+Kış uykusuna yatmak
+Winterschlaf halten
+Hibernar
+冬眠
+Впадать в спячку
+
+Migrate
+Trekken
+Göç etmek
+Wandern
+Migrar
+迁徙
+Мигрировать
+
+Moult
+Ruien
+Tüy dökmek
+Sich mausern
+Mudar
+换毛
+Линять
+
+Pollinate
+Bestuiven
+Tozlaştırmak
+Bestäuben
+Polinizar
+授粉
+Опылять
+
+of {n}
+van {n}
+/ {n}
+von {n}
+de {n}
+共 {n}
+из {n}
