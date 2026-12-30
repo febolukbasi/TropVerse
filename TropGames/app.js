@@ -35,7 +35,7 @@
       card("sudoku/#daily", "tropsudoku", "Daily sudoku", "The same puzzle for everyone", (J("tropsudoku.v1").dailyLog || {})[today] ? "✓" : "") +
       card("trivia/#daily", "troptrivia", "Daily trivia", "Ten questions", J("troptrivia.v1").dailyDone === today ? "✓" : "")}</div>`;
   }
-  const GROUPS = ["Party, on one phone", "For two", "Race and explore", "Puzzles and brain", "Also in TropVerse"];
+  const GROUPS = ["Party, on one phone", "For two", "Geography", "Race and explore", "Puzzles and brain", "Also in TropVerse"];
   let who = "all", leave = [], onKey = null, cur = null;
   const fits = (g) => who === "all" || (who === "1" ? g.n === 1 || g.solo : who === "2" ? g.n === 2 || g.duo : g.n >= 2.5);
 

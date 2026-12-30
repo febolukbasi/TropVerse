@@ -71,7 +71,7 @@
   const flag = (c) => `<img alt="" src="data:image/svg+xml,${encodeURIComponent(window.TG_FLAGS[c.c])}">`;
 
   TG.add({
-    id: "maps", name: "Map Quiz", group: "Race and explore", n: 1, duo: true, wide: true, blurb: "Countries, flags and capitals against the clock",
+    id: "maps", name: "Map Quiz", group: "Geography", n: 1, duo: true, wide: true, blurb: "Countries, flags and capitals against the clock",
     icon: '<path d="M9 4L3 6.5v13.500L9 17.500l6 2.500 6-2.500V4L15 6.500 9 4z"/><path d="M9 4v13.500"/><path d="M15 6.500V20"/>',
     score: () => { const v = Math.max(0, ...Object.keys(KINDS).map((k) => state.bests["maps-" + k] || 0)); return v ? v + " pts" : ""; },
     battle: { describe: (t) => (Object.hasOwn(KINDS, t) ? { name: KINDS[t][0], unit: "points" } : null), valid: (t, x) => okX(x) },

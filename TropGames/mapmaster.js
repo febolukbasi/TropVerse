@@ -109,7 +109,7 @@
   }
 
   TG.add({
-    id: "mapmaster", name: "Map Master", group: "Race and explore", n: 1, wide: true, blurb: "Every country, capital and flag on one map",
+    id: "mapmaster", name: "Map Master", group: "Geography", n: 1, wide: true, blurb: "Every country, capital and flag on one map",
     icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c-6 6-6 12 0 18"/><path d="M12 3c6 6 6 12 0 18"/>',
     score: () => { const n = Object.keys(state.bests).filter((k) => k.startsWith("mm-") && state.bests[k] === 100).length; return n ? `★ ${n}` : ""; },
     async open(host, api) {
