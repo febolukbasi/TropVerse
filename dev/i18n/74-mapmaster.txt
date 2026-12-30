@@ -1,0 +1,399 @@
+Map Master
+Map Master
+Map Master
+Map Master
+Map Master
+地图大师
+Мастер карты
+
+Every country, capital and flag on one map
+Elk land, elke hoofdstad en vlag op één kaart
+Tek haritada her ülke, başkent ve bayrak
+Jedes Land, jede Hauptstadt und Flagge auf einer Karte
+Todos los países, capitales y banderas en un mapa
+一张地图认遍所有国家、首都和国旗
+Все страны, столицы и флаги на одной карте
+
+Capital cities
+Hoofdsteden
+Başkentler
+Hauptstädte
+Capitales
+首都
+Столицы
+
+National flags
+Vlaggen
+Bayraklar
+Flaggen
+Banderas
+国旗
+Флаги
+
+Tap the country
+Tik op het land
+Ülkeye dokun
+Tippe auf das Land
+Toca el país
+点击这个国家
+Нажмите на страну
+
+Tap the country with this capital
+Tik op het land met deze hoofdstad
+Başkenti bu olan ülkeye dokun
+Tippe auf das Land mit dieser Hauptstadt
+Toca el país que tiene esta capital
+点击以此为首都的国家
+Нажмите на страну с этой столицей
+
+Tap the country with this flag
+Tik op het land met deze vlag
+Bayrağı bu olan ülkeye dokun
+Tippe auf das Land mit dieser Flagge
+Toca el país de esta bandera
+点击这面国旗的国家
+Нажмите на страну с этим флагом
+
+Tap the map
+Tik op de kaart
+Haritaya dokun
+Auf die Karte tippen
+Tocar el mapa
+点击地图
+Нажимать на карту
+
+Name them all
+Noem ze allemaal
+Hepsini say
+Alle nennen
+Nombrarlos todos
+全部说出
+Назвать все
+
+Africa
+Afrika
+Afrika
+Afrika
+África
+非洲
+Африка
+
+Asia
+Azië
+Asya
+Asien
+Asia
+亚洲
+Азия
+
+Europe
+Europa
+Avrupa
+Europa
+Europa
+欧洲
+Европа
+
+North America
+Noord-Amerika
+Kuzey Amerika
+Nordamerika
+América del Norte
+北美洲
+Северная Америка
+
+South America
+Zuid-Amerika
+Güney Amerika
+Südamerika
+América del Sur
+南美洲
+Южная Америка
+
+Oceania
+Oceanië
+Okyanusya
+Ozeanien
+Oceanía
+大洋洲
+Океания
+
+Flag
+Vlag
+Bayrak
+Flagge
+Bandera
+国旗
+Флаг
+
+The map couldn't load. Check your connection, then open this game again.
+De kaart kon niet laden. Controleer je verbinding en open het spel opnieuw.
+Harita yüklenemedi. Bağlantını kontrol edip oyunu yeniden aç.
+Die Karte konnte nicht geladen werden. Prüfe deine Verbindung und öffne das Spiel erneut.
+No se pudo cargar el mapa. Revisa tu conexión y abre el juego otra vez.
+地图无法加载。请检查网络后重新打开游戏。
+Не удалось загрузить карту. Проверьте соединение и откройте игру снова.
+
+You see a name, a capital or a flag. Tap the right country.
+Je ziet een naam, hoofdstad of vlag. Tik op het juiste land.
+Bir ad, başkent ya da bayrak görürsün. Doğru ülkeye dokun.
+Du siehst einen Namen, eine Hauptstadt oder Flagge. Tippe auf das richtige Land.
+Ves un nombre, una capital o una bandera. Toca el país correcto.
+屏幕显示国名、首都或国旗，请点击正确的国家。
+Вы видите название, столицу или флаг. Нажмите на нужную страну.
+
+A country lights up or a flag appears. Type the answer. Small spelling mistakes are fine.
+Een land licht op of er verschijnt een vlag. Typ het antwoord. Kleine spelfouten mogen.
+Bir ülke yanar ya da bayrak belirir. Cevabı yaz. Küçük yazım hataları sorun değil.
+Ein Land leuchtet auf oder eine Flagge erscheint. Tippe die Antwort. Kleine Tippfehler sind erlaubt.
+Se ilumina un país o aparece una bandera. Escribe la respuesta. Se admiten pequeñas faltas.
+某个国家会亮起或出现一面国旗。输入答案，小的拼写错误也算对。
+Страна подсвечивается или появляется флаг. Напечатайте ответ. Мелкие ошибки не в счёт.
+
+Type every one you know, in any order, and watch the map fill in.
+Typ alles wat je weet, in elke volgorde, en zie de kaart vollopen.
+Bildiklerinin hepsini istediğin sırayla yaz ve haritanın dolmasını izle.
+Tippe alle ein, die du kennst, in beliebiger Reihenfolge, und sieh zu, wie sich die Karte füllt.
+Escribe todos los que sepas, en cualquier orden, y mira cómo se llena el mapa.
+按任意顺序输入你知道的答案，看地图一点点填满。
+Печатайте всё, что знаете, в любом порядке, и карта будет заполняться.
+
+to learn
+te leren
+öğrenilecek
+zu lernen
+por aprender
+个待学
+для изучения
+
+Practise the ones you missed
+Oefen wat je miste
+Kaçırdıklarını çalış
+Verpasste üben
+Practica los fallados
+练习答错的
+Повторить ошибки
+
+Played Map Master
+Map Master gespeeld
+Map Master oynadı
+Map Master gespielt
+Jugó a Map Master
+玩了地图大师
+Игра в «Мастер карты»
+
+A new best!
+Een nieuw record!
+Yeni rekor!
+Neuer Bestwert!
+¡Nuevo récord!
+新纪录！
+Новый рекорд!
+
+Change game
+Ander spel kiezen
+Oyunu değiştir
+Spiel ändern
+Cambiar juego
+更换玩法
+Изменить игру
+
+To learn
+Om te leren
+Öğrenilecekler
+Zum Lernen
+Para aprender
+需要记住
+Что выучить
+
+Type your answer
+Typ je antwoord
+Cevabını yaz
+Antwort eintippen
+Escribe tu respuesta
+输入答案
+Введите ответ
+
+Show me
+Toon het
+Göster
+Zeigen
+Ver respuesta
+看答案
+Показать
+
+Which country has this flag?
+Van welk land is deze vlag?
+Bu bayrak hangi ülkenin?
+Zu welchem Land gehört diese Flagge?
+¿De qué país es esta bandera?
+这是哪个国家的国旗？
+Чей это флаг?
+
+Which country is marked?
+Welk land is gemarkeerd?
+İşaretli ülke hangisi?
+Welches Land ist markiert?
+¿Qué país está marcado?
+标记的是哪个国家？
+Какая страна выделена?
+
+What is the capital of
+Wat is de hoofdstad van
+Başkenti nedir:
+Was ist die Hauptstadt von
+¿Cuál es la capital de
+这个国家的首都是哪里
+Назовите столицу:
+
+Constitutional capital
+Grondwettelijke hoofdstad
+Anayasal başkent
+Verfassungsmäßige Hauptstadt
+Capital constitucional
+宪法首都
+Конституционная столица
+
+Seat of government
+Regeringszetel
+Hükümet merkezi
+Regierungssitz
+Sede del gobierno
+政府所在地
+Местонахождение правительства
+
+Legislative capital
+Wetgevende hoofdstad
+Yasama başkenti
+Hauptstadt der Legislative
+Capital legislativa
+立法首都
+Законодательная столица
+
+Commercial capital
+Economische hoofdstad
+Ticari başkent
+Wirtschaftshauptstadt
+Capital económica
+经济首都
+Экономическая столица
+
+Official capital
+Officiële hoofdstad
+Resmî başkent
+Offizielle Hauptstadt
+Capital oficial
+官方首都
+Официальная столица
+
+Administrative capital
+Bestuurlijke hoofdstad
+İdari başkent
+Verwaltungshauptstadt
+Capital administrativa
+行政首都
+Административная столица
+
+Royal capital
+Koninklijke hoofdstad
+Kraliyet başkenti
+Königliche Hauptstadt
+Capital real
+王室首都
+Королевская столица
+
+Executive capital
+Uitvoerende hoofdstad
+Yürütme başkenti
+Hauptstadt der Exekutive
+Capital ejecutiva
+行政首都
+Исполнительная столица
+
+Judicial capital
+Gerechtelijke hoofdstad
+Yargı başkenti
+Hauptstadt der Judikative
+Capital judicial
+司法首都
+Судебная столица
+
+The answer is
+Het antwoord is
+Cevap:
+Die Antwort ist
+La respuesta es
+答案是
+Ответ:
+
+That's
+Dat is
+Burası
+Das ist
+Eso es
+那是
+Это
+
+Not quite. Try again.
+Niet helemaal. Probeer opnieuw.
+Tam değil. Tekrar dene.
+Nicht ganz. Versuch es nochmal.
+Casi. Inténtalo de nuevo.
+不太对，再试一次。
+Не совсем. Попробуйте ещё.
+
+It starts with
+Het begint met
+Şöyle başlıyor:
+Es beginnt mit
+Empieza por
+开头是
+Начинается на
+
+Look around here.
+Zoek hier in de buurt.
+Buralara bak.
+Schau dich hier um.
+Busca por aquí.
+在这附近找找。
+Поищите здесь.
+
+Name all the capitals
+Noem alle hoofdsteden
+Tüm başkentleri say
+Nenne alle Hauptstädte
+Nombra todas las capitales
+说出所有首都
+Назовите все столицы
+
+Name all the countries
+Noem alle landen
+Tüm ülkeleri say
+Nenne alle Länder
+Nombra todos los países
+说出所有国家
+Назовите все страны
+
+I give up
+Ik geef het op
+Pes ediyorum
+Ich gebe auf
+Me rindo
+认输
+Сдаюсь
+
+You already have that one.
+Die heb je al.
+Onu zaten söyledin.
+Das hast du schon.
+Ese ya lo tienes.
+这个已经答过了。
+Это уже есть.
+
+That one is in another part of the world.
+Die ligt in een ander werelddeel.
+O dünyanın başka bir bölgesinde.
+Das liegt in einem anderen Teil der Welt.
+Ese está en otra parte del mundo.
+这个在世界的其他地区。
+Это в другой части света.

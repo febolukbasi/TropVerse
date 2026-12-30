@@ -1,0 +1,202 @@
+# code[:role]|en|de|es|nl|ru|tr|zh   ("/" separates other accepted spellings, first one is shown)
+AFG|Kabul|Kabul|Kabul|Kabul|Кабул|Kabil|喀布尔
+AGO|Luanda|Luanda|Luanda|Luanda|Луанда|Luanda|罗安达
+ALB|Tirana|Tirana|Tirana|Tirana|Тирана|Tiran|地拉那
+AND|Andorra la Vella|Andorra la Vella|Andorra la Vieja|Andorra la Vella|Андорра-ла-Велья|Andorra la Vella|安道尔城
+ARE|Abu Dhabi|Abu Dhabi|Abu Dabi|Abu Dhabi|Абу-Даби|Abu Dabi|阿布扎比
+ARG|Buenos Aires|Buenos Aires|Buenos Aires|Buenos Aires|Буэнос-Айрес|Buenos Aires|布宜诺斯艾利斯
+ARM|Yerevan|Jerewan/Eriwan|Ereván|Jerevan|Ереван|Erivan|埃里温
+ATG|Saint John's|Saint John’s|Saint John|Saint John's|Сент-Джонс|Saint John's|圣约翰
+AUS|Canberra|Canberra|Canberra|Canberra|Канберра|Canberra|堪培拉
+AUT|Vienna|Wien|Viena|Wenen|Вена|Viyana|维也纳
+AZE|Baku|Baku|Bakú|Bakoe|Баку|Bakü|巴库
+BDI|Gitega|Gitega|Gitega|Gitega|Гитега|Gitega|基特加
+BEL|Brussels|Brüssel|Bruselas|Brussel|Брюссель|Brüksel|布鲁塞尔
+BEN|Porto-Novo|Porto-Novo|Porto Novo|Porto-Novo|Порто-Ново|Porto-Novo|波多诺伏
+BFA|Ouagadougou|Ouagadougou|Uagadugú|Ouagadougou|Уагадугу|Vagadugu|瓦加杜古
+BGD|Dhaka/Dacca|Dhaka|Daca|Dhaka|Дакка|Dakka|达卡
+BGR|Sofia|Sofia|Sofía|Sofia|София|Sofya|索非亚
+BHR|Manama|Manama|Manama|Manamah/Manama|Манама|Manama|麦纳麦
+BHS|Nassau|Nassau|Nasáu|Nassau|Нассау|Nassau|拿骚
+BIH|Sarajevo|Sarajevo|Sarajevo|Sarajevo|Сараево|Saraybosna|萨拉热窝
+BLR|Minsk|Minsk|Minsk|Minsk|Минск|Minsk|明斯克
+BLZ|Belmopan|Belmopan|Belmopán|Belmopan|Бельмопан|Belmopan|贝尔莫潘
+BOL:Constitutional capital|Sucre|Sucre|Sucre|Sucre|Сукре|Sucre|苏克雷
+BOL:Seat of government|La Paz|La Paz|La Paz|La Paz|Ла-Пас|La Paz|拉巴斯
+BRA|Brasília|Brasília|Brasilia|Brasilia|Бразилиа|Brasília|巴西利亚
+BRB|Bridgetown|Bridgetown|Bridgetown|Bridgetown|Бриджтаун|Bridgetown|布里奇敦
+BRN|Bandar Seri Begawan|Bandar Seri Begawan|Bandar Seri Begawan|Bandar Seri Begawan|Бандар-Сери-Бегаван|Bandar Seri Begawan|斯里巴加湾市/斯里巴加湾
+BTN|Thimphu|Thimphu|Timbu|Thimphu|Тхимпху|Thimphu|廷布
+BWA|Gaborone|Gaborone|Gaborone|Gaborone|Габороне|Gaborone|哈博罗内
+CAF|Bangui|Bangui|Bangui|Bangui|Банги|Bangui|班吉
+CAN|Ottawa|Ottawa|Ottawa|Ottawa|Оттава|Ottawa|渥太华
+CHE|Bern/Berne|Bern|Berna|Bern|Берн|Bern|伯尔尼
+CHL|Santiago|Santiago de Chile/Santiago|Santiago de Chile/Santiago|Santiago|Сантьяго|Santiago|圣地亚哥
+CHN|Beijing/Peking|Peking/Beijing|Pekín/Beijing|Peking/Beijing|Пекин|Pekin|北京
+CIV|Yamoussoukro|Yamoussoukro|Yamusukro|Yamoussoukro|Ямусукро|Yamoussoukro|亚穆苏克罗
+CMR|Yaoundé|Jaunde/Yaoundé|Yaundé|Yaoundé|Яунде|Yaoundé|雅温得
+COD|Kinshasa|Kinshasa|Kinsasa|Kinshasa|Киншаса|Kinşasa|金沙萨
+COG|Brazzaville|Brazzaville|Brazzaville|Brazzaville|Браззавиль|Brazzaville|布拉柴维尔
+COL|Bogotá|Bogotá|Bogotá|Bogota|Богота|Bogota|波哥大
+COM|Moroni|Moroni|Moroni|Moroni|Морони|Moroni|莫罗尼
+CPV|Praia|Praia|Praia|Praia|Прая|Praia|普拉亚
+CRI|San José|San José|San José|San José|Сан-Хосе|San José|圣何塞
+CUB|Havana|Havanna|La Habana|Havana|Гавана|Havana|哈瓦那
+CYP|Nicosia|Nikosia|Nicosia|Nicosia|Никосия|Lefkoşa|尼科西亚
+CZE|Prague|Prag|Praga|Praag|Прага|Prag|布拉格
+DEU|Berlin|Berlin|Berlín|Berlijn|Берлин|Berlin|柏林
+DJI|Djibouti|Dschibuti|Yibuti|Djibouti|Джибути|Cibuti|吉布提市/吉布提
+DMA|Roseau|Roseau|Roseau|Roseau|Розо|Roseau|罗索
+DNK|Copenhagen|Kopenhagen|Copenhague|Kopenhagen|Копенгаген|Kopenhag|哥本哈根
+DOM|Santo Domingo|Santo Domingo|Santo Domingo|Santo Domingo|Санто-Доминго|Santo Domingo|圣多明各
+DZA|Algiers|Algier|Argel|Algiers|Алжир|Cezayir|阿尔及尔
+ECU|Quito|Quito|Quito|Quito|Кито|Quito|基多
+EGY|Cairo|Kairo|El Cairo|Caïro|Каир|Kahire|开罗
+ERI|Asmara|Asmara|Asmara|Asmara|Асмэра/Асмара|Asmara|阿斯马拉
+ESP|Madrid|Madrid|Madrid|Madrid|Мадрид|Madrid|马德里
+EST|Tallinn|Tallinn|Tallin|Tallinn|Таллин/Таллинн|Tallinn|塔林
+ETH|Addis Ababa|Addis Abeba|Adís Abeba|Addis Abeba|Аддис-Абеба|Addis Ababa|亚的斯亚贝巴
+FIN|Helsinki|Helsinki|Helsinki|Helsinki|Хельсинки|Helsinki|赫尔辛基
+FJI|Suva|Suva|Suva|Suva|Сува|Suva|苏瓦
+FRA|Paris|Paris|París|Parijs|Париж|Paris|巴黎
+FSM|Palikir|Palikir|Palikir|Palikir|Паликир|Palikir|帕利基尔
+GAB|Libreville|Libreville|Libreville|Libreville|Либревиль|Libreville|利伯维尔
+GBR|London|London|Londres|Londen|Лондон|Londra|伦敦
+GEO|Tbilisi|Tiflis/Tbilissi|Tiflis|Tbilisi|Тбилиси|Tiflis|第比利斯
+GHA|Accra|Accra|Acra|Accra|Аккра|Akra|阿克拉
+GIN|Conakry|Conakry|Conakri|Conakry|Конакри|Konakri|科纳克里
+GMB|Banjul|Banjul|Banjul|Banjul|Банжул|Banjul|班珠尔
+GNB|Bissau|Bissau|Bisáu|Bissau|Бисау|Bissau|比绍
+GNQ|Ciudad de la Paz/Oyala|Ciudad de la Paz|Ciudad de la Paz|Ciudad de la Paz|Сьюдад-де-ла-Пас|Ciudad de la Paz|和平城
+GRC|Athens|Athen|Atenas|Athene|Афины|Atina|雅典
+GRD|St. George's|St. George’s|Saint George|Saint George's|Сент-Джорджес|Saint George's|圣乔治
+GTM|Guatemala City|Guatemala-Stadt|Ciudad de Guatemala|Guatemala-Stad|Гватемала|Guatemala|危地马拉城
+GUY|Georgetown|Georgetown|Georgetown|Georgetown|Джорджтаун|Georgetown|乔治敦
+HND|Tegucigalpa|Tegucigalpa|Tegucigalpa|Tegucigalpa|Тегусигальпа|Tegucigalpa|特古西加尔巴
+HRV|Zagreb|Zagreb|Zagreb|Zagreb|Загреб|Zagreb|萨格勒布
+HTI|Port-au-Prince|Port-au-Prince|Puerto Príncipe|Port-au-Prince|Порт-о-Пренс|Port-au-Prince|太子港
+HUN|Budapest|Budapest|Budapest|Boedapest|Будапешт|Budapeşte|布达佩斯
+IDN|Jakarta|Jakarta|Yakarta|Jakarta|Джакарта|Cakarta|雅加达
+IND|New Delhi|Neu-Delhi|Nueva Delhi|New Delhi|Нью-Дели|Yeni Delhi|新德里
+IRL|Dublin|Dublin|Dublín|Dublin|Дублин|Dublin|都柏林
+IRN|Tehran/Teheran|Teheran|Teherán|Teheran|Тегеран|Tahran|德黑兰
+IRQ|Baghdad|Bagdad|Bagdad|Bagdad|Багдад|Bağdat|巴格达
+ISL|Reykjavik|Reykjavík|Reikiavik|Reykjavik|Рейкьявик|Reykjavik|雷克雅未克
+ISR|Jerusalem|Jerusalem|Jerusalén|Jeruzalem|Иерусалим|Kudüs|耶路撒冷
+ITA|Rome|Rom|Roma|Rome|Рим|Roma|罗马
+JAM|Kingston|Kingston|Kingston|Kingston|Кингстон|Kingston|金斯敦
+JOR|Amman|Amman|Amán|Amman|Амман|Amman|安曼
+JPN|Tokyo|Tokio|Tokio|Tokio|Токио|Tokyo|东京
+KAZ|Astana|Astana|Astaná|Astana|Астана|Astana|阿斯塔纳
+KEN|Nairobi|Nairobi|Nairobi|Nairobi|Найроби|Nairobi|内罗毕
+KGZ|Bishkek|Bischkek|Biskek|Bisjkek|Бишкек|Bişkek|比什凯克
+KHM|Phnom Penh|Phnom Penh|Nom Pen|Phnom Penh|Пномпень|Phnom Penh|金边
+KIR|South Tarawa/Tarawa|South Tarawa/Tarawa|Tarawa|Zuid-Tarawa/Tarawa|Южная Тарава/Тарава|Güney Tarawa/Tarawa|南塔拉瓦/塔拉瓦
+KNA|Basseterre|Basseterre|Basseterre|Basseterre|Бастер|Basseterre|巴斯特尔
+KOR|Seoul|Seoul|Seúl|Seoel|Сеул|Seul|首尔/汉城
+KWT|Kuwait City|Kuwait-Stadt|Kuwait/Ciudad de Kuwait|Koeweit/Koeweit-Stad|Эль-Кувейт/Кувейт|Kuveyt|科威特城
+LAO|Vientiane|Vientiane|Vientián|Vientiane|Вьентьян|Vientiane|万象
+LBN|Beirut|Beirut|Beirut|Beiroet|Бейрут|Beyrut|贝鲁特
+LBR|Monrovia|Monrovia|Monrovia|Monrovia|Монровия|Monrovia|蒙罗维亚
+LBY|Tripoli|Tripolis|Trípoli|Tripoli|Триполи|Trablus/Trablusgarp|的黎波里
+LCA|Castries|Castries|Castries|Castries|Кастри|Castries|卡斯特里
+LIE|Vaduz|Vaduz|Vaduz|Vaduz|Вадуц|Vaduz|瓦杜兹
+LKA:Legislative capital|Sri Jayawardenepura Kotte/Kotte|Sri Jayewardenepura Kotte/Kotte|Sri Jayawardenapura Kotte/Kotte|Sri Jayewardenepura Kotte/Kotte|Шри-Джаяварденепура-Котте/Котте|Sri Jayawardenepura Kotte/Kotte|斯里贾亚瓦德纳普拉科特/科特
+LKA:Commercial capital|Colombo|Colombo|Colombo|Colombo|Коломбо|Kolombo|科伦坡
+LSO|Maseru|Maseru|Maseru|Maseru|Масеру|Maseru|马塞卢
+LTU|Vilnius|Vilnius/Wilna|Vilna|Vilnius|Вильнюс|Vilnius|维尔纽斯
+LUX|Luxembourg/Luxembourg City|Luxemburg|Luxemburgo|Luxemburg|Люксембург|Lüksemburg|卢森堡市/卢森堡
+LVA|Riga|Riga|Riga|Riga|Рига|Riga|里加
+MAR|Rabat|Rabat|Rabat|Rabat|Рабат|Rabat|拉巴特
+MCO|Monaco|Monaco|Mónaco|Monaco|Монако|Monako|摩纳哥
+MDA|Chișinău/Kishinev|Chișinău/Kischinau|Chisináu|Chisinau|Кишинёв|Kişinev|基希讷乌
+MDG|Antananarivo|Antananarivo|Antananarivo|Antananarivo|Антананариву|Antananarivo|塔那那利佛
+MDV|Malé|Malé|Malé|Malé|Мале|Male|马累
+MEX|Mexico City|Mexiko-Stadt|Ciudad de México|Mexico-Stad|Мехико|Meksiko/Mexico City|墨西哥城
+MHL|Majuro|Majuro|Majuro|Majuro|Маджуро|Majuro|马朱罗
+MKD|Skopje|Skopje|Skopie|Skopje|Скопье|Üsküp|斯科普里
+MLI|Bamako|Bamako|Bamako|Bamako|Бамако|Bamako|巴马科
+MLT|Valletta|Valletta|La Valeta|Valletta|Валлетта|Valletta|瓦莱塔
+MMR|Naypyidaw|Naypyidaw|Naipyidó|Naypyidaw|Нейпьидо|Naypyidaw|内比都
+MNE|Podgorica|Podgorica|Podgorica|Podgorica|Подгорица|Podgorica|波德戈里察
+MNG|Ulaanbaatar/Ulan Bator|Ulaanbaatar/Ulan Bator|Ulán Bator|Ulaanbaatar/Ulan Bator|Улан-Батор|Ulan Batur|乌兰巴托
+MOZ|Maputo|Maputo|Maputo|Maputo|Мапуту|Maputo|马普托
+MRT|Nouakchott|Nouakchott|Nuakchot|Nouakchott|Нуакшот|Nuakşot|努瓦克肖特
+MUS|Port Louis|Port Louis|Port Louis|Port Louis|Порт-Луи|Port Louis|路易港
+MWI|Lilongwe|Lilongwe|Lilongüe|Lilongwe|Лилонгве|Lilongwe|利隆圭
+MYS:Official capital|Kuala Lumpur|Kuala Lumpur|Kuala Lumpur|Kuala Lumpur|Куала-Лумпур|Kuala Lumpur|吉隆坡
+MYS:Administrative capital|Putrajaya|Putrajaya|Putrajaya|Putrajaya|Путраджая|Putrajaya|布城
+NAM|Windhoek|Windhuk/Windhoek|Windhoek|Windhoek|Виндхук|Windhoek|温得和克
+NER|Niamey|Niamey|Niamey|Niamey|Ниамей|Niamey|尼亚美
+NGA|Abuja|Abuja|Abuya|Abuja|Абуджа|Abuja|阿布贾
+NIC|Managua|Managua|Managua|Managua|Манагуа|Managua|马那瓜
+NLD|Amsterdam|Amsterdam|Ámsterdam|Amsterdam|Амстердам|Amsterdam|阿姆斯特丹
+NOR|Oslo|Oslo|Oslo|Oslo|Осло|Oslo|奥斯陆
+NPL|Kathmandu|Kathmandu|Katmandú|Kathmandu|Катманду|Katmandu|加德满都
+NRU|Yaren|Yaren|Yaren|Yaren|Ярен|Yaren|亚伦
+NZL|Wellington|Wellington|Wellington|Wellington|Веллингтон|Wellington|惠灵顿
+OMN|Muscat|Maskat|Mascate|Masqat/Muscat|Маскат|Maskat|马斯喀特
+PAK|Islamabad|Islamabad|Islamabad|Islamabad|Исламабад|İslamabad|伊斯兰堡
+PAN|Panama City|Panama-Stadt|Ciudad de Panamá|Panama-Stad|Панама|Panama|巴拿马城
+PER|Lima|Lima|Lima|Lima|Лима|Lima|利马
+PHL|Manila|Manila|Manila|Manilla|Манила|Manila|马尼拉
+PLW|Ngerulmud|Ngerulmud|Ngerulmud|Ngerulmud|Нгерулмуд|Ngerulmud|恩吉鲁穆德
+PNG|Port Moresby|Port Moresby|Puerto Moresby/Port Moresby|Port Moresby|Порт-Морсби|Port Moresby|莫尔兹比港
+POL|Warsaw|Warschau|Varsovia|Warschau|Варшава|Varşova|华沙
+PRK|Pyongyang|Pjöngjang|Pionyang|Pyongyang|Пхеньян|Pyongyang|平壤
+PRT|Lisbon|Lissabon|Lisboa|Lissabon|Лиссабон|Lizbon|里斯本
+PRY|Asunción|Asunción|Asunción|Asunción|Асунсьон|Asunción|亚松森
+PSE|Ramallah|Ramallah|Ramala|Ramallah|Рамаллах|Ramallah|拉马拉
+QAT|Doha|Doha|Doha|Doha|Доха|Doha|多哈
+ROU|Bucharest|Bukarest|Bucarest|Boekarest|Бухарест|Bükreş|布加勒斯特
+RUS|Moscow|Moskau|Moscú|Moskou|Москва|Moskova|莫斯科
+RWA|Kigali|Kigali|Kigali|Kigali|Кигали|Kigali|基加利
+SAU|Riyadh|Riad|Riad|Riyad/Riad|Эр-Рияд/Рияд|Riyad|利雅得
+SDN|Khartoum|Khartum|Jartum|Khartoem|Хартум|Hartum|喀土穆
+SEN|Dakar|Dakar|Dakar|Dakar|Дакар|Dakar|达喀尔
+SGP|Singapore|Singapur|Singapur|Singapore|Сингапур|Singapur|新加坡
+SLB|Honiara|Honiara|Honiara|Honiara|Хониара|Honiara|霍尼亚拉
+SLE|Freetown|Freetown|Freetown|Freetown|Фритаун|Freetown|弗里敦
+SLV|San Salvador|San Salvador|San Salvador|San Salvador|Сан-Сальвадор|San Salvador|圣萨尔瓦多
+SMR|San Marino/City of San Marino|San Marino|San Marino|San Marino|Сан-Марино|San Marino|圣马力诺
+SOM|Mogadishu|Mogadischu|Mogadiscio|Mogadishu|Могадишо|Mogadişu|摩加迪沙
+SRB|Belgrade|Belgrad|Belgrado|Belgrado|Белград|Belgrad|贝尔格莱德
+SSD|Juba|Juba|Yuba|Juba|Джуба|Cuba|朱巴
+STP|São Tomé|São Tomé|Santo Tomé|Sao Tomé|Сан-Томе|São Tomé|圣多美
+SUR|Paramaribo|Paramaribo|Paramaribo|Paramaribo|Парамарибо|Paramaribo|帕拉马里博
+SVK|Bratislava|Bratislava/Pressburg|Bratislava|Bratislava|Братислава|Bratislava|布拉迪斯拉发
+SVN|Ljubljana|Ljubljana|Liubliana|Ljubljana|Любляна|Ljubljana|卢布尔雅那
+SWE|Stockholm|Stockholm|Estocolmo|Stockholm|Стокгольм|Stockholm|斯德哥尔摩
+SWZ:Royal capital|Lobamba|Lobamba|Lobamba|Lobamba|Лобамба|Lobamba|洛班巴
+SWZ:Administrative capital|Mbabane|Mbabane|Mbabane|Mbabane|Мбабане|Mbabane|姆巴巴内
+SYC|Victoria|Victoria|Victoria|Victoria|Виктория|Victoria|维多利亚
+SYR|Damascus|Damaskus|Damasco|Damascus|Дамаск|Şam|大马士革
+TCD|N'Djamena|N’Djamena|Yamena|Ndjamena|Нджамена|Encemine/N'Djamena|恩贾梅纳
+TGO|Lomé|Lomé|Lomé|Lomé|Ломе|Lomé|洛美
+THA|Bangkok|Bangkok|Bangkok|Bangkok|Бангкок|Bangkok|曼谷
+TJK|Dushanbe|Duschanbe|Dusambé|Doesjanbe|Душанбе|Duşanbe|杜尚别
+TKM|Ashgabat|Aschgabat|Asjabad|Asjchabad/Asjgabat|Ашхабад|Aşkabat|阿什哈巴德
+TLS|Dili|Dili|Dili|Dili|Дили|Dili|帝力
+TON|Nuku'alofa|Nukuʻalofa|Nukualofa|Nuku'alofa|Нукуалофа|Nuku'alofa|努库阿洛法
+TTO|Port of Spain|Port of Spain|Puerto España|Port of Spain|Порт-оф-Спейн|Port of Spain|西班牙港
+TUN|Tunis|Tunis|Túnez|Tunis|Тунис|Tunus|突尼斯市/突尼斯
+TUR|Ankara|Ankara|Ankara|Ankara|Анкара|Ankara|安卡拉
+TUV|Funafuti|Funafuti|Funafuti|Funafuti|Фунафути|Funafuti|富纳富提
+TZA|Dodoma|Dodoma|Dodoma|Dodoma|Додома|Dodoma|多多马
+UGA|Kampala|Kampala|Kampala|Kampala|Кампала|Kampala|坎帕拉
+UKR|Kyiv/Kiev|Kyjiw/Kiew|Kiev|Kyiv/Kiev|Киев|Kiev|基辅
+URY|Montevideo|Montevideo|Montevideo|Montevideo|Монтевидео|Montevideo|蒙得维的亚
+USA|Washington, D.C./Washington|Washington, D.C./Washington|Washington D. C./Washington|Washington D.C./Washington|Вашингтон|Washington|华盛顿
+UZB|Tashkent|Taschkent|Taskent|Tasjkent|Ташкент|Taşkent|塔什干
+VAT|Vatican City|Vatikanstadt|Ciudad del Vaticano|Vaticaanstad|Ватикан|Vatikan|梵蒂冈城/梵蒂冈
+VCT|Kingstown|Kingstown|Kingstown|Kingstown|Кингстаун|Kingstown|金斯敦
+VEN|Caracas|Caracas|Caracas|Caracas|Каракас|Caracas|加拉加斯
+VNM|Hanoi|Hanoi|Hanói|Hanoi|Ханой|Hanoi|河内
+VUT|Port Vila|Port Vila|Port Vila|Port Vila|Порт-Вила|Port Vila|维拉港
+WSM|Apia|Apia|Apia|Apia|Апиа|Apia|阿皮亚
+YEM|Sana'a/Sanaa|Sanaa|Saná|Sanaa|Сана|Sana|萨那
+ZAF:Executive capital|Pretoria|Pretoria|Pretoria|Pretoria|Претория|Pretoria|比勒陀利亚/茨瓦内
+ZAF:Legislative capital|Cape Town|Kapstadt|Ciudad del Cabo|Kaapstad|Кейптаун|Cape Town|开普敦
+ZAF:Judicial capital|Bloemfontein|Bloemfontein|Bloemfontein|Bloemfontein|Блумфонтейн|Bloemfontein|布隆方丹
+ZMB|Lusaka|Lusaka|Lusaka|Lusaka|Лусака|Lusaka|卢萨卡
+ZWE|Harare|Harare|Harare|Harare|Хараре|Harare|哈拉雷
