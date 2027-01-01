@@ -1,0 +1,873 @@
+Make your own manga, comics and light novels
+Maak je eigen manga, strips en light novels
+Kendi manga, çizgi roman ve light novel'ını yap
+Erstelle eigene Mangas, Comics und Light Novels
+Crea tus propios mangas, cómics y novelas ligeras
+制作你自己的漫画和轻小说
+Создавай свою мангу, комиксы и ранобэ
+
+Make your own
+Maak je eigen
+Kendin yap:
+Dein eigener
+Crea tu propio
+创作你自己的
+Создай свою
+
+manga.
+manga.
+manga.
+Manga.
+manga.
+漫画。
+мангу.
+
+Manga, manhwa, comics and light novels. Lay out panels, draw, add speech bubbles, write chapters, then read your work like a real book.
+Manga, manhwa, strips en light novels. Deel panelen in, teken, voeg tekstballonnen toe, schrijf hoofdstukken en lees je werk daarna als een echt boek.
+Manga, manhwa, çizgi roman ve light novel. Panelleri yerleştir, çiz, konuşma balonu ekle, bölüm yaz, sonra eserini gerçek bir kitap gibi oku.
+Manga, Manhwa, Comics und Light Novels. Ordne Panels an, zeichne, füge Sprechblasen hinzu, schreib Kapitel und lies dein Werk dann wie ein echtes Buch.
+Manga, manhwa, cómics y novelas ligeras. Distribuye viñetas, dibuja, añade bocadillos, escribe capítulos y luego lee tu obra como un libro de verdad.
+日漫、韩漫、美漫和轻小说。排版分格、绘画、添加对话气泡、撰写章节，然后像读一本真正的书一样阅读你的作品。
+Манга, манхва, комиксы и ранобэ. Расставляй кадры, рисуй, добавляй реплики, пиши главы, а потом читай свою работу как настоящую книгу.
+
+New work
+Nieuw werk
+Yeni eser
+Neues Werk
+Nueva obra
+新作品
+Новая работа
+
+Manga (reads right to left)
+Manga (lees je van rechts naar links)
+Manga (sağdan sola okunur)
+Manga (von rechts nach links)
+Manga (se lee de derecha a izquierda)
+日漫（从右向左阅读）
+Манга (читается справа налево)
+
+Manhwa (long scroll)
+Manhwa (lang scrollen)
+Manhwa (uzun kaydırma)
+Manhwa (langes Scrollen)
+Manhwa (desplazamiento largo)
+韩漫（长条滚动）
+Манхва (длинная лента)
+
+Comic (reads left to right)
+Strip (lees je van links naar rechts)
+Çizgi roman (soldan sağa okunur)
+Comic (von links nach rechts)
+Cómic (se lee de izquierda a derecha)
+美漫（从左向右阅读）
+Комикс (читается слева направо)
+
+Light novel
+Light novel
+Light novel
+Light Novel
+Novela ligera
+轻小说
+Ранобэ
+
+Manga
+Manga
+Manga
+Manga
+Manga
+日漫
+Манга
+
+Manhwa
+Manhwa
+Manhwa
+Manhwa
+Manhwa
+韩漫
+Манхва
+
+Comic
+Strip
+Çizgi roman
+Comic
+Cómic
+美漫
+Комикс
+
+Open or upload
+Openen of uploaden
+Aç veya yükle
+Öffnen oder hochladen
+Abrir o subir
+打开或上传
+Открыть или загрузить
+
+Upload finished pages (pictures or a PDF), a text file for a novel, or a work you saved to a file.
+Upload kant-en-klare pagina's (afbeeldingen of een pdf), een tekstbestand voor een roman, of een werk dat je als bestand hebt opgeslagen.
+Hazır sayfaları (resim veya PDF), roman için bir metin dosyasını ya da dosyaya kaydettiğin bir eseri yükle.
+Lade fertige Seiten (Bilder oder PDF), eine Textdatei für einen Roman oder ein als Datei gespeichertes Werk hoch.
+Sube páginas terminadas (imágenes o un PDF), un archivo de texto para una novela o una obra que guardaste en un archivo.
+可上传画好的页面（图片或 PDF）、小说的文本文件，或你保存为文件的作品。
+Загрузи готовые страницы (картинки или PDF), текстовый файл для романа или работу, сохранённую в файл.
+
+Your shelf
+Jouw boekenplank
+Rafın
+Dein Regal
+Tu estantería
+你的书架
+Твоя полка
+
+Your work is private and saved only on this device, even when you're signed in. Clearing your browser data erases it, so use Save to file for anything you care about. Open that file on another device to move your work there.
+Je werk is privé en wordt alleen op dit apparaat opgeslagen, ook als je bent ingelogd. Browsergegevens wissen verwijdert het, dus gebruik Opslaan als bestand voor alles wat je wilt bewaren. Open dat bestand op een ander apparaat om je werk daarheen te verplaatsen.
+Eserlerin gizlidir ve giriş yapmış olsan bile yalnızca bu cihazda saklanır. Tarayıcı verilerini silmek onları yok eder; önem verdiklerini Dosyaya kaydet ile sakla. Eserini başka bir cihaza taşımak için o dosyayı orada aç.
+Deine Werke sind privat und werden nur auf diesem Gerät gespeichert, auch wenn du angemeldet bist. Beim Löschen der Browserdaten gehen sie verloren, also sichere Wichtiges mit „Als Datei speichern“. Öffne die Datei auf einem anderen Gerät, um dein Werk dorthin zu übertragen.
+Tu obra es privada y se guarda solo en este dispositivo, aunque hayas iniciado sesión. Si borras los datos del navegador se pierde, así que usa Guardar en archivo para lo que te importe. Abre ese archivo en otro dispositivo para llevarte tu obra.
+你的作品是私密的，只保存在本设备上，即使已登录也是如此。清除浏览器数据会删除它们，请把重要作品“保存为文件”。在另一台设备上打开该文件即可转移作品。
+Твои работы видны только тебе и хранятся только на этом устройстве, даже если ты вошёл в аккаунт. Очистка данных браузера их удалит, поэтому важное сохраняй в файл. Открой этот файл на другом устройстве, чтобы перенести работу.
+
+Save to file
+Opslaan als bestand
+Dosyaya kaydet
+Als Datei speichern
+Guardar en archivo
+保存为文件
+Сохранить в файл
+
+Nothing here yet. Create something or upload it.
+Nog niets hier. Maak iets of upload het.
+Henüz bir şey yok. Bir şey oluştur veya yükle.
+Noch nichts da. Erstelle etwas oder lade es hoch.
+Aún no hay nada. Crea algo o súbelo.
+这里还什么都没有。创建或上传一个吧。
+Пока пусто. Создай что-нибудь или загрузи.
+
+Delete this work for good? This can't be undone.
+Dit werk definitief verwijderen? Dit kan niet ongedaan worden gemaakt.
+Bu eser kalıcı olarak silinsin mi? Geri alınamaz.
+Dieses Werk endgültig löschen? Das lässt sich nicht rückgängig machen.
+¿Borrar esta obra para siempre? No se puede deshacer.
+要永久删除这部作品吗？此操作无法撤销。
+Удалить эту работу навсегда? Это нельзя отменить.
+
+Couldn't save: storage is full or blocked.
+Opslaan mislukt: de opslag is vol of geblokkeerd.
+Kaydedilemedi: depolama dolu veya engelli.
+Speichern fehlgeschlagen: Speicher voll oder blockiert.
+No se pudo guardar: el almacenamiento está lleno o bloqueado.
+保存失败：存储空间已满或被禁用。
+Не удалось сохранить: память заполнена или заблокирована.
+
+Saving…
+Opslaan…
+Kaydediliyor…
+Wird gespeichert…
+Guardando…
+正在保存…
+Сохраняю…
+
+Not saved: this browser's storage is full or blocked. Save it to a file so you don't lose your work.
+Niet opgeslagen: de opslag van deze browser is vol of geblokkeerd. Sla het op als bestand zodat je je werk niet kwijtraakt.
+Kaydedilmedi: tarayıcı depolaması dolu veya engelli. Emeğini kaybetmemek için dosyaya kaydet.
+Nicht gespeichert: Der Browserspeicher ist voll oder blockiert. Speichere als Datei, damit nichts verloren geht.
+Sin guardar: el almacenamiento del navegador está lleno o bloqueado. Guárdalo en un archivo para no perder tu trabajo.
+未保存：浏览器存储已满或被禁用。请保存为文件，以免作品丢失。
+Не сохранено: память браузера заполнена или заблокирована. Сохрани в файл, чтобы не потерять работу.
+
+Your browser blocks storage here (private mode?), so work can't be saved.
+Je browser blokkeert hier opslag (privémodus?), dus werk kan niet worden bewaard.
+Tarayıcın burada depolamayı engelliyor (gizli mod?), bu yüzden eserler kaydedilemez.
+Dein Browser blockiert hier den Speicher (privater Modus?), daher kann nichts gespeichert werden.
+Tu navegador bloquea el almacenamiento (¿modo privado?), así que no se puede guardar.
+浏览器在此禁止存储（无痕模式？），无法保存作品。
+Браузер блокирует хранение (приватный режим?), сохранить работу нельзя.
+
+Reading page {n}
+Pagina {n} lezen
+{n}. sayfa okunuyor
+Seite {n} wird gelesen
+Leyendo la página {n}
+正在读取第 {n} 页
+Читаю страницу {n}
+
+Reading your files…
+Je bestanden worden gelezen…
+Dosyaların okunuyor…
+Deine Dateien werden gelesen…
+Leyendo tus archivos…
+正在读取文件…
+Читаю файлы…
+
+Added to your shelf
+Op je plank gezet
+Rafına eklendi
+Ins Regal gestellt
+Añadido a tu estantería
+已添加到书架
+Добавлено на полку
+
+Couldn't add that. Check the file, or free up storage.
+Toevoegen mislukt. Controleer het bestand of maak opslag vrij.
+Eklenemedi. Dosyayı kontrol et veya yer aç.
+Konnte nicht hinzugefügt werden. Prüfe die Datei oder gib Speicher frei.
+No se pudo añadir. Revisa el archivo o libera espacio.
+添加失败。请检查文件或清理存储空间。
+Не удалось добавить. Проверь файл или освободи место.
+
+Couldn't make the file.
+Bestand maken mislukt.
+Dosya oluşturulamadı.
+Datei konnte nicht erstellt werden.
+No se pudo crear el archivo.
+无法生成文件。
+Не удалось создать файл.
+
+← Shelf
+← Plank
+← Raf
+← Regal
+← Estantería
+← 书架
+← Полка
+
+Previous page
+Vorige pagina
+Önceki sayfa
+Vorherige Seite
+Página anterior
+上一页
+Предыдущая страница
+
+Next page
+Volgende pagina
+Sonraki sayfa
+Nächste Seite
+Página siguiente
+下一页
+Следующая страница
+
+Page {n} of {n1}
+Pagina {n} van {n1}
+Sayfa {n} / {n1}
+Seite {n} von {n1}
+Página {n} de {n1}
+第 {n} 页，共 {n1} 页
+Страница {n} из {n1}
+
+Page {n}
+Pagina {n}
+Sayfa {n}
+Seite {n}
+Página {n}
+第 {n} 页
+Страница {n}
+
+Add page
+Pagina toevoegen
+Sayfa ekle
+Seite hinzufügen
+Añadir página
+添加页面
+Добавить страницу
+
+Copy page
+Pagina kopiëren
+Sayfayı kopyala
+Seite kopieren
+Copiar página
+复制页面
+Копировать страницу
+
+Delete page
+Pagina verwijderen
+Sayfayı sil
+Seite löschen
+Borrar página
+删除页面
+Удалить страницу
+
+Delete this page? This can't be undone.
+Deze pagina verwijderen? Dit kan niet ongedaan worden gemaakt.
+Bu sayfa silinsin mi? Geri alınamaz.
+Diese Seite löschen? Das lässt sich nicht rückgängig machen.
+¿Borrar esta página? No se puede deshacer.
+删除此页？无法撤销。
+Удалить эту страницу? Это нельзя отменить.
+
+Page size
+Paginaformaat
+Sayfa boyutu
+Seitengröße
+Tamaño de página
+页面尺寸
+Размер страницы
+
+Page size…
+Paginaformaat…
+Sayfa boyutu…
+Seitengröße…
+Tamaño de página…
+页面尺寸…
+Размер страницы…
+
+Manga page
+Mangapagina
+Manga sayfası
+Mangaseite
+Página de manga
+日漫页面
+Страница манги
+
+US comic page
+Amerikaanse strippagina
+Amerikan çizgi roman sayfası
+US-Comicseite
+Página de cómic estadounidense
+美漫页面
+Страница комикса США
+
+Manhwa strip
+Manhwastrook
+Manhwa şeridi
+Manhwa-Streifen
+Tira de manhwa
+韩漫长条
+Лента манхвы
+
+Long strip
+Lange strook
+Uzun şerit
+Langer Streifen
+Tira larga
+超长条
+Длинная лента
+
+Wide
+Breed
+Geniş
+Breit
+Ancho
+宽幅
+Широкая
+
+Page width
+Paginabreedte
+Sayfa genişliği
+Seitenbreite
+Ancho de página
+页面宽度
+Ширина страницы
+
+Page height
+Paginahoogte
+Sayfa yüksekliği
+Seitenhöhe
+Alto de página
+页面高度
+Высота страницы
+
+Paper
+Papier
+Kâğıt
+Papier
+Papel
+纸色
+Бумага
+
+Panel layout
+Paneelindeling
+Panel düzeni
+Panel-Layout
+Distribución de viñetas
+分格布局
+Раскладка кадров
+
+Panel layout…
+Paneelindeling…
+Panel düzeni…
+Panel-Layout…
+Distribución de viñetas…
+分格布局…
+Раскладка кадров…
+
+One panel
+Eén paneel
+Tek panel
+Ein Panel
+Una viñeta
+单格
+Один кадр
+
+Two rows
+Twee rijen
+İki sıra
+Zwei Reihen
+Dos filas
+两行
+Два ряда
+
+Three rows
+Drie rijen
+Üç sıra
+Drei Reihen
+Tres filas
+三行
+Три ряда
+
+Four squares
+Vier vakken
+Dört kare
+Vier Felder
+Cuatro cuadros
+四格
+Четыре квадрата
+
+Big top, two below
+Groot boven, twee onder
+Üstte büyük, altta iki
+Oben groß, unten zwei
+Grande arriba, dos abajo
+上大下二
+Большой сверху, два снизу
+
+Two above, big bottom
+Twee boven, groot onder
+Üstte iki, altta büyük
+Oben zwei, unten groß
+Dos arriba, grande abajo
+上二下大
+Два сверху, большой снизу
+
+Comic mix
+Stripmix
+Karışık çizgi roman
+Comic-Mix
+Mezcla de cómic
+混合分格
+Комикс-микс
+
+Replace the panels on this page? The pictures in them are removed (you can undo this).
+De panelen op deze pagina vervangen? De afbeeldingen erin worden verwijderd (je kunt dit ongedaan maken).
+Bu sayfadaki paneller değiştirilsin mi? İçlerindeki resimler kaldırılır (geri alabilirsin).
+Panels auf dieser Seite ersetzen? Die Bilder darin werden entfernt (rückgängig möglich).
+¿Reemplazar las viñetas de esta página? Sus imágenes se quitan (puedes deshacerlo).
+替换本页的分格吗？格内图片会被移除（可撤销）。
+Заменить кадры на этой странице? Картинки в них удалятся (можно отменить).
+
+✥ Move
+✥ Verplaatsen
+✥ Taşı
+✥ Bewegen
+✥ Mover
+✥ 移动
+✥ Двигать
+
+✋ Scroll
+✋ Scrollen
+✋ Kaydır
+✋ Scrollen
+✋ Desplazar
+✋ 滚动
+✋ Листать
+
+▭ New panel
+▭ Nieuw paneel
+▭ Yeni panel
+▭ Neues Panel
+▭ Nueva viñeta
+▭ 新分格
+▭ Новый кадр
+
+✎ Pen
+✎ Pen
+✎ Kalem
+✎ Stift
+✎ Pluma
+✎ 画笔
+✎ Перо
+
+▒ Screentone
+▒ Raster
+▒ Tram
+▒ Rasterfolie
+▒ Trama
+▒ 网点
+▒ Скринтон
+
+⌫ Eraser
+⌫ Gum
+⌫ Silgi
+⌫ Radierer
+⌫ Goma
+⌫ 橡皮
+⌫ Ластик
+
+💬 Bubble
+💬 Tekstballon
+💬 Balon
+💬 Sprechblase
+💬 Bocadillo
+💬 气泡
+💬 Реплика
+
+T Text
+T Tekst
+T Metin
+T Text
+T Texto
+T 文字
+T Текст
+
+🖼 Picture
+🖼 Afbeelding
+🖼 Resim
+🖼 Bild
+🖼 Imagen
+🖼 图片
+🖼 Картинка
+
+Brush
+Penseel
+Fırça
+Pinsel
+Pincel
+笔刷
+Кисть
+
+Brush colour
+Penseelkleur
+Fırça rengi
+Pinselfarbe
+Color del pincel
+笔刷颜色
+Цвет кисти
+
+Download page
+Pagina downloaden
+Sayfayı indir
+Seite herunterladen
+Descargar página
+下载页面
+Скачать страницу
+
+Page
+Pagina
+Sayfa
+Seite
+Página
+页面
+Страница
+
+Hello!
+Hallo!
+Merhaba!
+Hallo!
+¡Hola!
+你好！
+Привет!
+
+Couldn't open that picture.
+Die afbeelding kon niet worden geopend.
+Resim açılamadı.
+Das Bild konnte nicht geöffnet werden.
+No se pudo abrir la imagen.
+无法打开该图片。
+Не удалось открыть картинку.
+
+Couldn't make the picture.
+De afbeelding kon niet worden gemaakt.
+Resim oluşturulamadı.
+Das Bild konnte nicht erstellt werden.
+No se pudo crear la imagen.
+无法生成图片。
+Не удалось создать картинку.
+
+Border colour
+Randkleur
+Kenarlık rengi
+Rahmenfarbe
+Color del borde
+边框颜色
+Цвет рамки
+
+Round corners
+Ronde hoeken
+Yuvarlak köşeler
+Runde Ecken
+Esquinas redondas
+圆角
+Скругление
+
+Picture zoom
+Afbeelding zoomen
+Resim yakınlaştırma
+Bildzoom
+Zoom de imagen
+图片缩放
+Масштаб картинки
+
+Picture left and right
+Afbeelding links en rechts
+Resmi sağa sola
+Bild links/rechts
+Imagen izquierda y derecha
+图片左右移动
+Картинка влево-вправо
+
+Picture up and down
+Afbeelding omhoog en omlaag
+Resmi yukarı aşağı
+Bild hoch/runter
+Imagen arriba y abajo
+图片上下移动
+Картинка вверх-вниз
+
+Remove picture
+Afbeelding verwijderen
+Resmi kaldır
+Bild entfernen
+Quitar imagen
+移除图片
+Убрать картинку
+
+Lettering
+Belettering
+Yazı tipi
+Schrift
+Rotulación
+字体
+Шрифт
+
+Clean
+Strak
+Sade
+Schlicht
+Limpia
+简洁
+Простой
+
+Book
+Boek
+Kitap
+Buch
+Libro
+书籍
+Книжный
+
+Loud
+Luid
+Gürültülü
+Laut
+Fuerte
+醒目
+Громкий
+
+Bubble shape
+Ballonvorm
+Balon şekli
+Blasenform
+Forma del bocadillo
+气泡形状
+Форма реплики
+
+Speech
+Spraak
+Konuşma
+Sprechen
+Diálogo
+对话
+Речь
+
+Thought
+Gedachte
+Düşünce
+Gedanke
+Pensamiento
+思考
+Мысль
+
+Shout
+Schreeuw
+Bağırma
+Schrei
+Grito
+喊叫
+Крик
+
+Caption box
+Tekstkader
+Anlatım kutusu
+Textkasten
+Cartela
+旁白框
+Плашка с текстом
+
+Text size
+Tekstgrootte
+Yazı boyutu
+Textgröße
+Tamaño del texto
+文字大小
+Размер текста
+
+Text colour
+Tekstkleur
+Yazı rengi
+Textfarbe
+Color del texto
+文字颜色
+Цвет текста
+
+Tilt
+Kantelen
+Eğim
+Neigung
+Inclinación
+倾斜
+Наклон
+
+Bring to front
+Naar voorgrond
+Öne getir
+Nach vorn
+Traer al frente
+置于顶层
+На передний план
+
+Send to back
+Naar achtergrond
+Arkaya gönder
+Nach hinten
+Enviar atrás
+置于底层
+На задний план
+
+Cover
+Omslag
+Kapak
+Cover
+Portada
+封面
+Обложка
+
+Cover saved
+Omslag opgeslagen
+Kapak kaydedildi
+Cover gespeichert
+Portada guardada
+封面已保存
+Обложка сохранена
+
+Chapter title
+Hoofdstuktitel
+Bölüm başlığı
+Kapiteltitel
+Título del capítulo
+章节标题
+Название главы
+
+Add chapter
+Hoofdstuk toevoegen
+Bölüm ekle
+Kapitel hinzufügen
+Añadir capítulo
+添加章节
+Добавить главу
+
+Delete chapter
+Hoofdstuk verwijderen
+Bölümü sil
+Kapitel löschen
+Borrar capítulo
+删除章节
+Удалить главу
+
+Delete this chapter? This can't be undone.
+Dit hoofdstuk verwijderen? Dit kan niet ongedaan worden gemaakt.
+Bu bölüm silinsin mi? Geri alınamaz.
+Dieses Kapitel löschen? Das lässt sich nicht rückgängig machen.
+¿Borrar este capítulo? No se puede deshacer.
+删除此章节？无法撤销。
+Удалить эту главу? Это нельзя отменить.
+
+Once upon a time…
+Er was eens…
+Bir varmış bir yokmuş…
+Es war einmal…
+Érase una vez…
+很久很久以前……
+Давным-давно…
+
+Chapter text
+Hoofdstuktekst
+Bölüm metni
+Kapiteltext
+Texto del capítulo
+章节正文
+Текст главы
+
+Reader
+Lezer
+Okuyucu
+Leser
+Lector
+阅读器
+Читалка
+
+Chapter
+Hoofdstuk
+Bölüm
+Kapitel
+Capítulo
+章节
+Глава
+
+Smaller text
+Kleinere tekst
+Daha küçük yazı
+Kleinerer Text
+Texto más pequeño
+缩小文字
+Мельче
+
+Bigger text
+Grotere tekst
+Daha büyük yazı
+Größerer Text
+Texto más grande
+放大文字
+Крупнее
+
+Serif
+Schreefletter
+Tırnaklı
+Serifen
+Con serifa
+衬线
+С засечками
+
+Make a manga or comic →
+Maak een manga of strip →
+Manga veya çizgi roman yap →
+Manga oder Comic erstellen →
+Crea un manga o cómic →
+制作漫画 →
+Создать мангу или комикс →
+
+Tip: TropVerse works offline once you've opened it. Drawings in TropArt's gallery and your TropManga books are kept separately: download copies to keep them safe.
+Tip: TropVerse werkt offline zodra je het hebt geopend. Tekeningen in de TropArt-galerij en je TropManga-boeken worden apart bewaard: download kopieën om ze te bewaren.
+İpucu: TropVerse bir kez açıldıktan sonra çevrimdışı çalışır. TropArt galerisindeki çizimler ve TropManga kitapların ayrı tutulur: korumak için kopyalarını indir.
+Tipp: Nach dem ersten Öffnen funktioniert TropVerse offline. Zeichnungen in der TropArt-Galerie und deine TropManga-Bücher werden separat gespeichert: Lade zur Sicherheit Kopien herunter.
+Consejo: TropVerse funciona sin conexión una vez abierto. Los dibujos de TropArt y tus libros de TropManga se guardan aparte: descarga copias para no perderlos.
+提示：打开过一次后，TropVerse 即可离线使用。TropArt 画廊中的画作和 TropManga 的书单独保存：请下载副本以防丢失。
+Совет: после первого открытия TropVerse работает без интернета. Рисунки TropArt и книги TropManga хранятся отдельно: скачай копии, чтобы не потерять.
+
+# words
+
+TropManga · Make manga, comics and novels
+TropManga · Maak manga, strips en romans
+TropManga · Manga, çizgi roman ve roman yap
+TropManga · Mangas, Comics und Romane erstellen
+TropManga · Crea mangas, cómics y novelas
+TropManga · 制作漫画和小说
+TropManga · Создавай мангу, комиксы и романы

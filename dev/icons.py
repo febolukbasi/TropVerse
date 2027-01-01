@@ -67,6 +67,7 @@ GLYPHS = {
     # benchmark: a lightning bolt
     "tropbench": f'<path d="M13.5 2.5L4.5 14h7l-1 7.5 9-11.5h-7z" stroke-linejoin="round"/>',
     # drawing: a pencil
+    "tropmanga": '<path d="M12 6.500C9.500 4.500 6 4.500 3 5.500v13c3-1 6.500-1 9 1 2.500-2 6-2 9-1v-13c-3-1-6.500-1-9 1z"/><path d="M12 6.500v13M6 10h3M15 9h3M15 13h3"/>',
     "tropdraw": '<path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4.5 1.5L5 15z"/><path d="M14.5 5.5l3 3"/>',
     # CSS: rounded box with a shadow
     "tropcss": '<rect x="7.5" y="7.5" width="13" height="13" rx="3.5" stroke-dasharray="2.2 2.4"/><rect x="3.5" y="3.5" width="13" height="13" rx="3.5"/>',
