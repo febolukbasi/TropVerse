@@ -26,3 +26,12 @@ const packed = zip.deflateRawSync(file), cd = Buffer.alloc(46); cd.writeUInt32LE
 const eocd = Buffer.alloc(22); eocd.writeUInt32LE(0x06054b50); eocd.writeUInt16LE(1, 10); eocd.writeUInt32LE(30 + nm.length + packed.length, 16);
 const z = Buffer.concat([local, nm, packed, cd, nm, eocd]);
 D.unzip(z.buffer.slice(z.byteOffset, z.byteOffset + z.length)).then(async (f) => { assert.strictEqual(f[0].name, "a.txt"); assert.strictEqual(await f[0].blob.text(), "hi"); console.log("ok"); });
+// every free library work has its files and a credit
+const fs = require("fs"), dir = __dirname + "/../../TropLibrary/";
+global.window = {}; require(dir + "library.js");
+for (const w of window.TropFreeLibrary) {
+  assert(w.author && w.licence && /^https:\/\//.test(w.source), w.id);
+  for (const f of [w.cover, w.file, ...(w.pages || [])].filter(Boolean)) assert(fs.existsSync(dir + f), f);
+  if (w.type === "novel") assert(D.chapters(fs.readFileSync(dir + w.file, "utf8")).length > 5, w.id);
+  else assert(w.pages.length > 2, w.id);
+}

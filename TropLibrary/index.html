@@ -82,11 +82,6 @@
     <div class="tv-card tv-card--pad" id="warn" hidden role="alert"><b id="warnText"></b> <button class="tv-btn" type="button" id="warnBackup">Save to file</button></div>
 
     <div id="shelf">
-      <section class="tv-card tv-card--pad" id="freeCard" hidden style="margin-bottom:16px">
-        <div class="tv-card__head" style="margin:0 0 6px"><h2>Free library</h2></div>
-        <p class="tv-small" style="margin:0 0 12px">Public domain and openly licensed works, free to read.</p>
-        <div class="books" id="free"></div>
-      </section>
       <section class="tv-card tv-card--pad">
         <div class="tv-card__head" style="margin:0 0 10px"><h2>New work</h2></div>
         <div class="bar">
@@ -104,6 +99,11 @@
         <div class="bar"><div class="chips" id="filters" style="margin:0"><button class="tv-btn" type="button" data-f="" aria-pressed="true">All</button><button class="tv-btn" type="button" data-f="manga" aria-pressed="false">Manga</button><button class="tv-btn" type="button" data-f="manhwa" aria-pressed="false">Manhwa</button><button class="tv-btn" type="button" data-f="comic" aria-pressed="false">Comic</button><button class="tv-btn" type="button" data-f="novel" aria-pressed="false">Light novel</button></div><input class="tv-input" id="find" placeholder="Search" aria-label="Search"></div>
         <div class="books" id="books"></div>
         <p class="tv-small" style="margin:12px 0 0">Your work is private and saved only on this device, even when you're signed in. Clearing your browser data erases it, so use Save to file for anything you care about. Open that file on another device to move your work there.</p>
+      </section>
+      <section class="tv-card tv-card--pad" id="freeCard" hidden style="margin-top:16px">
+        <div class="tv-card__head" style="margin:0 0 6px"><h2>Free library</h2></div>
+        <p class="tv-small" style="margin:0 0 12px">Public domain and openly licensed works, free to read.</p>
+        <div class="books" id="free"></div>
       </section>
     </div>
 
