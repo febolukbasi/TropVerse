@@ -110,14 +110,6 @@ Sube páginas terminadas (imágenes o un PDF), un archivo de texto para una nove
 可上传画好的页面（图片或 PDF）、小说的文本文件，或你保存为文件的作品。
 Загрузи готовые страницы (картинки или PDF), текстовый файл для романа или работу, сохранённую в файл.
 
-Your shelf
-Jouw boekenplank
-Rafın
-Dein Regal
-Tu estantería
-你的书架
-Твоя полка
-
 Your work is private and saved only on this device, even when you're signed in. Clearing your browser data erases it, so use Save to file for anything you care about. Open that file on another device to move your work there.
 Je werk is privé en wordt alleen op dit apparaat opgeslagen, ook als je bent ingelogd. Browsergegevens wissen verwijdert het, dus gebruik Opslaan als bestand voor alles wat je wilt bewaren. Open dat bestand op een ander apparaat om je werk daarheen te verplaatsen.
 Eserlerin gizlidir ve giriş yapmış olsan bile yalnızca bu cihazda saklanır. Tarayıcı verilerini silmek onları yok eder; önem verdiklerini Dosyaya kaydet ile sakla. Eserini başka bir cihaza taşımak için o dosyayı orada aç.
@@ -198,14 +190,6 @@ Leyendo tus archivos…
 正在读取文件…
 Читаю файлы…
 
-Added to your shelf
-Op je plank gezet
-Rafına eklendi
-Ins Regal gestellt
-Añadido a tu estantería
-已添加到书架
-Добавлено на полку
-
 Couldn't add that. Check the file, or free up storage.
 Toevoegen mislukt. Controleer het bestand of maak opslag vrij.
 Eklenemedi. Dosyayı kontrol et veya yer aç.
@@ -221,14 +205,6 @@ Datei konnte nicht erstellt werden.
 No se pudo crear el archivo.
 无法生成文件。
 Не удалось создать файл.
-
-← Shelf
-← Plank
-← Raf
-← Regal
-← Estantería
-← 书架
-← Полка
 
 Previous page
 Vorige pagina
@@ -854,20 +830,28 @@ Crea un manga o cómic →
 制作漫画 →
 Создать мангу или комикс →
 
-Tip: TropVerse works offline once you've opened it. Drawings in TropArt's gallery and your TropManga books are kept separately: download copies to keep them safe.
-Tip: TropVerse werkt offline zodra je het hebt geopend. Tekeningen in de TropArt-galerij en je TropManga-boeken worden apart bewaard: download kopieën om ze te bewaren.
-İpucu: TropVerse bir kez açıldıktan sonra çevrimdışı çalışır. TropArt galerisindeki çizimler ve TropManga kitapların ayrı tutulur: korumak için kopyalarını indir.
-Tipp: Nach dem ersten Öffnen funktioniert TropVerse offline. Zeichnungen in der TropArt-Galerie und deine TropManga-Bücher werden separat gespeichert: Lade zur Sicherheit Kopien herunter.
-Consejo: TropVerse funciona sin conexión una vez abierto. Los dibujos de TropArt y tus libros de TropManga se guardan aparte: descarga copias para no perderlos.
-提示：打开过一次后，TropVerse 即可离线使用。TropArt 画廊中的画作和 TropManga 的书单独保存：请下载副本以防丢失。
-Совет: после первого открытия TropVerse работает без интернета. Рисунки TropArt и книги TropManga хранятся отдельно: скачай копии, чтобы не потерять.
+Tip: TropVerse works offline once you've opened it. Drawings in TropArt's gallery and your TropLibrary books are kept separately: download copies to keep them safe.
+Tip: TropVerse werkt offline zodra je het hebt geopend. Tekeningen in de TropArt-galerij en je TropLibrary-boeken worden apart bewaard: download kopieën om ze te bewaren.
+İpucu: TropVerse bir kez açıldıktan sonra çevrimdışı çalışır. TropArt galerisindeki çizimler ve TropLibrary kitapların ayrı tutulur: korumak için kopyalarını indir.
+Tipp: Nach dem ersten Öffnen funktioniert TropVerse offline. Zeichnungen in der TropArt-Galerie und deine TropLibrary-Bücher werden separat gespeichert: Lade zur Sicherheit Kopien herunter.
+Consejo: TropVerse funciona sin conexión una vez abierto. Los dibujos de TropArt y tus libros de TropLibrary se guardan aparte: descarga copias para no perderlos.
+提示：打开过一次后，TropVerse 即可离线使用。TropArt 画廊中的画作和 TropLibrary 的书单独保存：请下载副本以防丢失。
+Совет: после первого открытия TropVerse работает без интернета. Рисунки TropArt и книги TropLibrary хранятся отдельно: скачай копии, чтобы не потерять.
 
 # words
 
-TropManga · Make manga, comics and novels
-TropManga · Maak manga, strips en romans
-TropManga · Manga, çizgi roman ve roman yap
-TropManga · Mangas, Comics und Romane erstellen
-TropManga · Crea mangas, cómics y novelas
-TropManga · 制作漫画和小说
-TropManga · Создавай мангу, комиксы и романы
+TropLibrary · Make manga, comics and novels
+TropLibrary · Maak manga, strips en romans
+TropLibrary · Manga, çizgi roman ve roman yap
+TropLibrary · Mangas, Comics und Romane erstellen
+TropLibrary · Crea mangas, cómics y novelas
+TropLibrary · 制作漫画和小说
+TropLibrary · Создавай мангу, комиксы и романы
+
+Added to your library
+Aan je bibliotheek toegevoegd
+Kütüphanene eklendi
+Zur Bibliothek hinzugefügt
+Añadido a tu biblioteca
+已添加到书库
+Добавлено в библиотеку

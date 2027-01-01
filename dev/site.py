@@ -199,7 +199,7 @@ json.dump(manifest, open("manifest.webmanifest", "w"), indent=1)
 
 # ---------- service worker ----------
 precache, h = [], hashlib.sha256()
-EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"], "tropmeta": ["TropGeo", "TropChess"], "tropdraw": ["TropDraw"], "tropgames": ["TropSudoku", "TropTrivia", "TropDaily"], "tropmoney": ["TropTally", "Trally", "TropSplit", "TropSave", "TropBudget"]}  # tools shown inside another tool, or old addresses that forward
+EMBEDDED = {"tropfiles": ["TropPix", "FileTrop", "TropPDF"], "tropmeta": ["TropGeo", "TropChess"], "tropdraw": ["TropDraw"], "troplibrary": ["TropManga"], "tropgames": ["TropSudoku", "TropTrivia", "TropDaily"], "tropmoney": ["TropTally", "Trally", "TropSplit", "TropSave", "TropBudget"]}  # tools shown inside another tool, or old addresses that forward
 for s in SITES:
     if s["id"] == "trophub":
         precache.append("index.html"); precache.append("share.html"); precache.append("add.html"); continue
@@ -211,6 +211,8 @@ for s in SITES:
           for f in fn:
               p = os.path.normpath(os.path.join(dp, f)).replace(os.sep, "/")
               if f.startswith(".") or f in ("LICENSE", "README.md", "sw.js") or f.endswith((".md", ".map", ".py")):
+                  continue
+              if p.startswith("TropLibrary/free/"):  # library books load when opened
                   continue
               if os.path.getsize(p) > 3_000_000:  # big media loads on demand
                   continue

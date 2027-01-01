@@ -1,8 +1,8 @@
-/* TropManga — make manga, manhwa, comics and light novels.
+/* TropLibrary (was TropManga, which is why storage is still called that) — make manga, manhwa, comics and light novels.
    Everything is saved in this browser (IndexedDB "tropmanga"): pages are far too big for account sync. */
 (() => {
   "use strict";
-  const TV = window.TropVerse, D = window.TropMangaDraw;
+  const TV = window.TropVerse, D = window.TropLibraryDraw;
   const $ = (id) => document.getElementById(id);
   const esc = TV.esc, t = (s) => (TV.t ? TV.t(s) : s);
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
@@ -34,6 +34,7 @@
   /* ---------- state ---------- */
   let work = null, page = null, at = 0, inkBlob = null, hasInk = false, inkDirty = false, chap = 0;
   let sel = -1, tool = "select", zoom = 1, brush = 6, ink = null;
+  let live = null; // the stroke or shape being drawn, before it lands on the ink
   const cv = $("cv"), ctx = cv.getContext("2d");
 
   /* ---------- saving ---------- */
@@ -74,15 +75,43 @@
 
   /* ---------- shelf ---------- */
   const NAMES = { manga: "Manga", manhwa: "Manhwa", comic: "Comic", novel: "Light novel" };
+  const FREE = window.TropFreeLibrary || [];
+  $("freeCard").hidden = !FREE.length;
+  $("free").innerHTML = FREE.map((w) => `<div class="book"><button class="cover" type="button" data-free="${esc(w.id)}" aria-label="Read">${w.cover ? `<img src="${esc(w.cover)}" alt="" loading="lazy">` : `<span translate="no">${esc(w.title)}</span>`}</button>
+    <div><b translate="no">${esc(w.title)}</b><span class="tv-small" translate="no">${esc(w.author)}</span><span class="tv-small"><span translate="no">${esc(w.licence)}</span> · <a href="${esc(w.source)}" target="_blank" rel="noopener">Source</a></span>
+    <div class="acts"><button class="tv-btn tv-btn--primary" type="button" data-free="${esc(w.id)}">Read</button></div></div></div>`).join("");
+  $("free").addEventListener("click", (e) => { const b = e.target.closest("[data-free]"); if (b) location.hash = "free/" + b.dataset.free; });
+  async function freeWork(id) {
+    const w = FREE.find((x) => x.id === id);
+    if (!w) return null;
+    const out = { ...w, free: true, last: spots[id] || 0, pages: w.pages || [] };
+    if (w.type === "novel") {
+      try { const r = await fetch(w.file); if (!r.ok) throw new Error(r.status); out.chapters = D.chapters(await r.text()); }
+      catch { TV.toast("Couldn't open that book. Check your connection."); return null; }
+    }
+    return out;
+  }
   async function shelf() {
     let list = [];
     try { list = (await tx("readonly", (w) => w.getAll())).sort((a, b) => b.updated - a.updated); }
     catch { $("books").innerHTML = `<p class="tv-muted">Your browser blocks storage here (private mode?), so work can't be saved.</p>`; return; }
+    const q = $("find").value.trim().toLowerCase();
+    const none = !list.length;
+    list = list.filter((w) => (!filter || w.type === filter) && w.title.toLowerCase().includes(q));
     $("books").innerHTML = list.map((w) => `<div class="book" data-id="${esc(w.id)}">
       <button class="cover" type="button" data-a="read" aria-label="Read">${D.picture(w.cover) ? `<img src="${w.cover}" alt="">` : `<span translate="no">${esc(w.title)}</span>`}</button>
-      <div><b translate="no">${esc(w.title)}</b><span class="tv-small">${NAMES[w.type]}</span>
-      <div class="acts"><button class="tv-btn tv-btn--primary" type="button" data-a="edit">Edit</button><button class="tv-btn" type="button" data-a="read">Read</button><button class="tv-btn" type="button" data-a="backup">Save to file</button><button class="tv-btn" type="button" data-a="del" aria-label="Delete">✕</button></div></div></div>`).join("") || `<p class="tv-muted" style="grid-column:1/-1;margin:0">Nothing here yet. Create something or upload it.</p>`;
+      <div><b translate="no">${esc(w.title)}</b>${w.type === "novel" ? `<span class="tv-small">${NAMES[w.type]}</span>` : `<select class="tv-select" data-type aria-label="Type">${["manga", "manhwa", "comic"].map((k) => `<option value="${k}"${k === w.type ? " selected" : ""}>${NAMES[k]}</option>`).join("")}</select>`}
+      <div class="acts"><button class="tv-btn tv-btn--primary" type="button" data-a="edit">Edit</button><button class="tv-btn" type="button" data-a="read">Read</button><button class="tv-btn" type="button" data-a="backup">Save to file</button><button class="tv-btn" type="button" data-a="del" aria-label="Delete">✕</button></div></div></div>`).join("") || `<p class="tv-muted" style="grid-column:1/-1;margin:0">${none ? "Nothing here yet. Create something or upload it." : "Nothing matches."}</p>`;
   }
+  let filter = "";
+  $("filters").addEventListener("click", (e) => { const b = e.target.closest("[data-f]"); if (!b) return; filter = b.dataset.f; $("filters").querySelectorAll("[data-f]").forEach((x) => x.setAttribute("aria-pressed", x === b)); shelf(); });
+  $("find").addEventListener("input", () => shelf());
+  $("books").addEventListener("change", async (e) => {
+    if (!e.target.matches("[data-type]")) return;
+    const w = await getWork(e.target.closest("[data-id]").dataset.id);
+    await tx("readwrite", (ws) => { ws.put({ ...w, type: e.target.value }); });
+    shelf();
+  });
   $("books").addEventListener("click", async (e) => {
     const b = e.target.closest("[data-a]"); if (!b) return;
     const id = b.closest("[data-id]").dataset.id, a = b.dataset.a;
@@ -101,7 +130,7 @@
   async function add(w, pages) {
     await tx("readwrite", (ws, ps) => { ws.put(w); pages.forEach((p) => ps.put(p)); });
     keep();
-    TV.log("tropmanga", "Started a work", w.title);
+    TV.log("troplibrary", "Started a work", w.title);
   }
   const blankWork = (title, type) => { const now = Date.now(); return { id: uid(), title: title.slice(0, 80), type, pages: [], chapters: [], cover: "", created: now, updated: now, last: 0 }; };
   $("create").addEventListener("click", async () => {
@@ -113,14 +142,15 @@
   });
 
   /* ---------- upload ---------- */
-  async function shrink(source, sw, sh) { // keeps a page sharp without filling the phone
+  async function shrink(source, sw, sh, png) { // keeps a page sharp without filling the phone
     const s = Math.min(1, 1600 / sw, Math.sqrt(6e6 / (sw * sh))), c = canvas(Math.round(sw * s), Math.round(sh * s)), g = c.getContext("2d");
-    g.fillStyle = "#ffffff"; g.fillRect(0, 0, c.width, c.height); g.drawImage(source, 0, 0, c.width, c.height);
-    return { data: c.toDataURL("image/jpeg", .88), w: c.width, h: c.height };
+    if (!png) { g.fillStyle = "#ffffff"; g.fillRect(0, 0, c.width, c.height); }
+    g.drawImage(source, 0, 0, c.width, c.height);
+    return { data: png ? c.toDataURL("image/png") : c.toDataURL("image/jpeg", .88), w: c.width, h: c.height };
   }
-  async function readPicture(file) {
+  async function readPicture(file, png) {
     const url = URL.createObjectURL(file);
-    try { const i = await imageOf(url); return await shrink(i, i.naturalWidth, i.naturalHeight); }
+    try { const i = await imageOf(url); return await shrink(i, i.naturalWidth, i.naturalHeight, png); }
     finally { URL.revokeObjectURL(url); }
   }
   const script = (src) => new Promise((ok, no) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = no; document.head.appendChild(s); });
@@ -153,34 +183,83 @@
     w.pages = pages.map((p) => p.id);
     await add(w, pages);
   }
-  $("upload").addEventListener("change", async () => {
-    const files = [...$("upload").files].sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }));
-    $("upload").value = "";
-    if (!files.length) return;
-    TV.toast("Reading your files…", 8000);
-    try {
-      const backups = files.filter((f) => /\.json$/i.test(f.name)), texts = files.filter((f) => /\.(txt|md)$/i.test(f.name)), art = files.filter((f) => /^image\//.test(f.type) || /\.pdf$/i.test(f.name));
-      if (!backups.length && !texts.length && !art.length) throw new Error("no usable file");
-      for (const f of backups) await restore(f);
-      const title = $("newTitle").value.trim();
+  const isPicture = (n) => /\.(png|jpe?g|webp|gif)$/i.test(n);
+  // pictures and PDFs in reading order become the pages of one work
+  async function addArt(list, title, fallback) {
+    const pics = [];
+    for (const f of list) /\.pdf$/i.test(f.name) ? pics.push(...await readPdf(f.blob)) : pics.push(await readPicture(f.blob));
+    if (!pics.length) return;
+    const chosen = $("newType").value === "novel" ? "comic" : $("newType").value;
+    const w = blankWork(title, D.guessType(title + " " + fallback, pics[0].h / pics[0].w > 2.2) || chosen);
+    const pages = pics.map((i) => { const s = D.size(i.w, i.h); return newPage(w.id, s.w, s.h, [D.element({ k: "panel", x: 0, y: 0, w: s.w, h: s.h, line: 0, img: i.data })]); });
+    w.pages = pages.map((p) => p.id);
+    const c = canvas(300, Math.min(400, Math.round(300 * pics[0].h / pics[0].w)));
+    c.getContext("2d").drawImage(await imageOf(pics[0].data), 0, 0, 300, 300 * pics[0].h / pics[0].w);
+    w.cover = c.toDataURL("image/jpeg", .8);
+    await add(w, pages);
+    return 1;
+  }
+  // unpacks zips, then sorts everything into works; returns how many were added
+  async function importFiles(files) {
+    const typed = $("newTitle").value.trim(), found = [];
+    let added = 0;
+    for (const f of files) {
+      if (/\.(zip|cbz)$/i.test(f.name)) {
+        const inside = (await D.unzip(await f.arrayBuffer())).filter((x) => isPicture(x.name) || /\.(txt|md|pdf)$/i.test(x.name));
+        const book = f.name.replace(/\.\w+$/, "");
+        // one archive is one book, whatever its folders are called
+        found.push(...inside.map((x) => ({ name: book + "/" + x.name, blob: x.blob })));
+      } else if (/\.json$/i.test(f.name)) { await restore(f); added++; }
+      else if (isPicture(f.name) || /\.(txt|md|pdf)$/i.test(f.name) || /^image\//.test(f.type)) found.push({ name: f.name, blob: f });
+    }
+    const byName = new Map(found.map((f) => [f.name, f]));
+    const groups = typed ? [{ title: typed, names: D.sortFiles(byName.keys()).flatMap((g) => g.names) }] : D.sortFiles(byName.keys());
+    for (const g of groups) {
+      const list = g.names.map((n) => byName.get(n)), texts = list.filter((f) => /\.(txt|md)$/i.test(f.name)), art = list.filter((f) => !texts.includes(f));
+      const title = g.title || t("Untitled");
       if (texts.length) {
-        const w = blankWork(title || texts[0].name.replace(/\.\w+$/, ""), "novel");
-        for (const f of texts) w.chapters.push(...D.chapters(await f.text()));
-        await add(w, []);
+        const w = blankWork(title, "novel");
+        for (const f of texts) w.chapters.push(...D.chapters(await f.blob.text()));
+        await add(w, []); added++;
       }
-      if (art.length) {
-        const type = $("newType").value === "novel" ? "comic" : $("newType").value, w = blankWork(title || art[0].name.replace(/\.\w+$/, ""), type), pics = [];
-        for (const f of art) /\.pdf$/i.test(f.name) ? pics.push(...await readPdf(f)) : pics.push(await readPicture(f));
-        const pages = pics.map((i) => { const s = D.size(i.w, i.h); return newPage(w.id, s.w, s.h, [D.element({ k: "panel", x: 0, y: 0, w: s.w, h: s.h, line: 0, img: i.data })]); });
-        w.pages = pages.map((p) => p.id);
-        const c = canvas(300, Math.min(400, Math.round(300 * pics[0].h / pics[0].w)));
-        c.getContext("2d").drawImage(await imageOf(pics[0].data), 0, 0, 300, 300 * pics[0].h / pics[0].w);
-        w.cover = c.toDataURL("image/jpeg", .8);
-        await add(w, pages);
-      }
-      $("newTitle").value = ""; TV.toast("Added to your shelf");
+      if (await addArt(art, title, g.names[0])) added++;
+    }
+    return added;
+  }
+  async function bring(files) {
+    TV.toast("Reading your files…", 4000);
+    try {
+      if (!await importFiles(files)) throw new Error("no usable file");
+      $("newTitle").value = ""; TV.toast("Added to your library");
     } catch (e) { console.error(e); TV.toast("Couldn't add that. Check the file, or free up storage.", 5000); }
-    shelf();
+    status(""); shelf();
+  }
+  $("upload").addEventListener("change", () => { const files = [...$("upload").files]; $("upload").value = ""; if (files.length) bring(files); });
+
+  /* ---------- links ---------- */
+  const KINDS = { "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/gif": "gif", "application/pdf": "pdf", "text/plain": "txt", "application/zip": "zip", "application/json": "json" };
+  async function download(link) {
+    // GitHub's file pages hold the file one step further on
+    const url = new URL(link.replace(/^https:\/\/github\.com\/([^/]+\/[^/]+)\/blob\//, "https://raw.githubusercontent.com/$1/"));
+    if (url.protocol !== "https:") throw new Error("not https");
+    const r = await fetch(url);
+    const type = (r.headers.get("content-type") || "").split(";")[0].trim();
+    if (!r.ok || type === "text/html") throw new Error("not a file");
+    let name = decodeURIComponent(url.pathname.split("/").pop() || "file");
+    if (!/\.(png|jpe?g|webp|gif|pdf|txt|md|zip|cbz|json)$/i.test(name)) name += "." + (KINDS[type] || "bin");
+    return new File([await r.blob()], name, { type });
+  }
+  $("fetch").addEventListener("click", async () => {
+    const links = $("links").value.split(/\s+/).filter(Boolean);
+    if (!links.length) return;
+    $("fetch").disabled = true; $("linkNote").textContent = "";
+    const files = [], bad = [];
+    for (const link of links) { try { files.push(await download(link)); } catch { bad.push(link); } }
+    if (files.length) await bring(files);
+    $("fetch").disabled = false;
+    $("links").value = bad.join("\n");
+    // most sites don't let another site read their files
+    if (bad.length) $("linkNote").textContent = "That link can't be read from here. Download the file, then add it with Open or upload.";
   });
 
   /* ---------- backup ---------- */
@@ -197,7 +276,7 @@
       } else { w = await getWork(id); for (const pid of w.pages) pages.push(await getPage(pid)); }
       const out = [];
       for (const p of pages.filter(Boolean)) out.push({ w: p.w, h: p.h, bg: p.bg, els: p.els, ink: p.ink ? await dataURL(p.ink) : "" });
-      TV.download(fileName(w.title) + ".tropmanga.json", JSON.stringify({ app: "tropmanga", v: 1, work: w, pages: out }), "application/json");
+      TV.download(fileName(w.title) + ".troplibrary.json", JSON.stringify({ app: "tropmanga", v: 1, work: w, pages: out }), "application/json");
     } catch (e) { console.error(e); TV.toast("Couldn't make the file."); }
   }
   $("backup").addEventListener("click", () => backup(work.id));
@@ -233,11 +312,11 @@
   }
   const unit = () => page.w / (cv.getBoundingClientRect().width || page.w); // page pixels per screen pixel
   function render() {
-    D.paint(ctx, page, hasInk ? ink : null);
+    D.paint(ctx, page, live ? mixed() : hasInk ? ink : null, true);
     const e = page.els[sel];
     if (!e || tool !== "select") return;
     const u = unit();
-    ctx.save(); ctx.strokeStyle = "#1c7ed6"; ctx.lineWidth = 2 * u; ctx.setLineDash([6 * u, 4 * u]); ctx.strokeRect(e.x, e.y, e.w, e.h); ctx.setLineDash([]);
+    ctx.save(); turned(ctx, e); ctx.strokeStyle = "#1c7ed6"; ctx.lineWidth = 2 * u; ctx.setLineDash([6 * u, 4 * u]); ctx.strokeRect(e.x, e.y, e.w, e.h); ctx.setLineDash([]);
     const dot = (x, y, fill) => { ctx.beginPath(); ctx.arc(x, y, 9 * u, 0, Math.PI * 2); ctx.fillStyle = fill; ctx.fill(); ctx.strokeStyle = "#ffffff"; ctx.stroke(); };
     dot(e.x + e.w, e.y + e.h, "#1c7ed6");
     if (e.k === "bubble" && e.shape !== "box") dot(e.tx, e.ty, "#f76707");
@@ -246,6 +325,7 @@
   function ui() {
     $("tools").querySelectorAll("[data-tool]").forEach((b) => b.setAttribute("aria-pressed", b.dataset.tool === tool));
     cv.classList.toggle("hand", tool === "hand");
+    $("brushType").hidden = tool !== "draw"; $("gradOpts").hidden = tool !== "grad";
     $("pageNo").textContent = `Page ${at + 1} of ${work.pages.length}`;
     $("prevPage").disabled = at === 0; $("nextPage").disabled = at === work.pages.length - 1; $("movePage").disabled = at === 0; $("delPage").disabled = work.pages.length < 2;
     $("pw").value = page.w; $("ph").value = page.h; $("paper").value = page.bg;
@@ -311,18 +391,32 @@
   function place(el) { page.els.push(D.element(el)); sel = page.els.length - 1; tool = "select"; commit(); }
   $("addBubble").addEventListener("click", () => { const m = middle(), w = page.w * .36, h = w * .6; place({ k: "bubble", x: m.x - w / 2, y: m.y - h / 2, w, h, tx: m.x - w * .2, ty: m.y + h, text: t("Hello!"), size: Math.round(page.w / 28) }); });
   $("addText").addEventListener("click", () => { const m = middle(), w = page.w * .5, h = page.w * .16; place({ k: "text", x: m.x - w / 2, y: m.y - h / 2, w, h, text: "BOOM!", size: Math.round(page.w / 11), font: "loud", outline: true, rot: -6 }); });
-  $("pic").addEventListener("change", async () => {
-    const f = $("pic").files[0]; $("pic").value = "";
-    if (!f) return;
+  async function addPicture(file) {
     const mine = page;
     try {
-      const i = await readPicture(f);
+      const i = await readPicture(file, file.type !== "image/jpeg"); // keeps see-through backgrounds
       await D.ready([{ img: i.data }]);
-      if (page !== mine) return;
+      if (!mine || page !== mine) return;
       const e = page.els[sel];
       if (e && e.k === "panel") { Object.assign(e, { img: i.data, zoom: 1, ox: 0, oy: 0 }); commit(); }
-      else { const w = Math.min(page.w * .8, i.w), h = w * i.h / i.w, m = middle(); place({ k: "panel", x: m.x - w / 2, y: m.y - h / 2, w, h, img: i.data }); }
+      else { const w = Math.min(page.w * .8, i.w, (page.h * .8) * i.w / i.h), h = w * i.h / i.w, m = middle(); place({ k: "image", x: m.x - w / 2, y: m.y - h / 2, w, h, img: i.data }); }
     } catch { TV.toast("Couldn't open that picture."); }
+  }
+  $("pic").addEventListener("change", () => { const f = $("pic").files[0]; $("pic").value = ""; if (f) addPicture(f); });
+  // computers paste with the keyboard; phones need a button that asks for the clipboard
+  document.addEventListener("paste", (e) => {
+    if ($("editor").hidden || !page || e.target.closest("input,textarea")) return;
+    const item = [...(e.clipboardData ? e.clipboardData.items : [])].find((x) => x.type.startsWith("image/"));
+    if (item) { e.preventDefault(); addPicture(item.getAsFile()); }
+  });
+  $("paste").addEventListener("click", async () => {
+    try {
+      for (const item of await navigator.clipboard.read()) {
+        const type = item.types.find((x) => x.startsWith("image/"));
+        if (type) return addPicture(await item.getType(type));
+      }
+      TV.toast("There's no picture to paste. Copy one first, or use Picture.", 5000);
+    } catch { TV.toast("Your browser didn't allow pasting. Use Picture to choose it instead.", 5000); }
   });
 
   function props() {
@@ -335,17 +429,21 @@
     const fonts = select("font", "Lettering", [["comic", "Comic"], ["sans", "Clean"], ["serif", "Book"], ["loud", "Loud"]]);
     let html = "";
     if (e.k === "panel") html = range("line", "Border", 0, 30) + color("color", "Border colour") + color("fill", "Fill") + range("r", "Round corners", 0, 200) + (e.img ? range("zoom", "Picture zoom", 1, 5, .05) + range("ox", "Picture left and right", -1, 1, .02) + range("oy", "Picture up and down", -1, 1, .02) + `<button class="tv-btn" type="button" data-do="nopic">Remove picture</button>` : "");
+    else if (e.k === "image") html = `<label class="tv-check"><input type="checkbox" data-k="trace"${e.trace ? " checked" : ""}> Trace over it (faded, not in the finished page)</label>` + range("opacity", "Strength", .05, 1, .05) + range("rot", "Turn", -180, 180) + `<label class="tv-check"><input type="checkbox" data-k="flip"${e.flip ? " checked" : ""}> Mirror</label>` + range("bright", "Brightness", 0, 2, .05) + range("contrast", "Contrast", 0, 3, .05) + range("sat", "Colour strength", 0, 3, .05) + range("cl", "Crop left", 0, .45, .01) + range("cr", "Crop right", 0, .45, .01) + range("ct", "Crop top", 0, .45, .01) + range("cb", "Crop bottom", 0, .45, .01);
     else {
       html = (e.k === "bubble" ? select("shape", "Bubble shape", [["speech", "Speech"], ["thought", "Thought"], ["shout", "Shout"], ["box", "Caption box"]]) : "") + fonts + range("size", "Text size", 10, 300) + color("color", "Text colour");
       if (e.k === "text") html += range("rot", "Tilt", -45, 45) + `<label class="tv-check"><input type="checkbox" data-k="outline"${e.outline ? " checked" : ""}> Outline</label>`;
     }
-    box.innerHTML = (e.k === "panel" ? "" : `<textarea class="tv-input" data-k="text" aria-label="Words" translate="no">${esc(e.text)}</textarea>`) +
+    box.innerHTML = (e.k === "panel" || e.k === "image" ? "" : `<textarea class="tv-input" data-k="text" aria-label="Words" translate="no">${esc(e.text)}</textarea>`) +
       `<div class="bar" style="margin:6px 0 0">${html}<button class="tv-btn" type="button" data-do="front">Bring to front</button><button class="tv-btn" type="button" data-do="back">Send to back</button><button class="tv-btn" type="button" data-do="copy">Copy</button><button class="tv-btn" type="button" data-do="del">Delete</button></div>`;
   }
   $("props").addEventListener("input", (ev) => {
     const el = ev.target, k = el.dataset.k, e = page.els[sel];
     if (!k || !e) return;
+    const shape = () => (1 - e.ct - e.cb) / (1 - e.cl - e.cr), before = e.k === "image" ? shape() : 1;
     e[k] = el.type === "checkbox" ? el.checked : el.type === "range" ? +el.value : el.value;
+    if (e.k === "image") e.h *= shape() / before; // cropping trims the picture without stretching it
+    if (k === "trace") { e.opacity = e.trace ? .35 : 1; props(); }
     render(); changed();
   });
   $("props").addEventListener("change", (ev) => { if (ev.target.dataset.k) { undo.push(snap(undo[undo.length - 1].ink)); redo = []; $("undo").disabled = false; } });
@@ -367,9 +465,16 @@
   /* ---------- pointer: move, resize, new panel, draw ---------- */
   let drag = null;
   const pos = (e) => { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * page.w / r.width, y: (e.clientY - r.top) * page.h / r.height, p: e.pointerType === "pen" && e.pressure ? e.pressure : .5 }; };
-  const inside = (e, p) => p.x >= e.x && p.x <= e.x + e.w && p.y >= e.y && p.y <= e.y + e.h;
-  function hit(p) { // lettering sits on top of panels, so it is found first
-    for (const panels of [false, true]) for (let i = page.els.length - 1; i >= 0; i--) if ((page.els[i].k === "panel") === panels && inside(page.els[i], p)) return i;
+  // a tilted picture or word is hit and resized in its own upright frame
+  function local(e, p) {
+    const a = -(e.rot || 0) * Math.PI / 180, cx = e.x + e.w / 2, cy = e.y + e.h / 2, dx = p.x - cx, dy = p.y - cy;
+    return { x: cx + dx * Math.cos(a) - dy * Math.sin(a), y: cy + dx * Math.sin(a) + dy * Math.cos(a) };
+  }
+  function turned(c, e) { if (!e.rot) return; c.translate(e.x + e.w / 2, e.y + e.h / 2); c.rotate(e.rot * Math.PI / 180); c.translate(-e.x - e.w / 2, -e.y - e.h / 2); }
+  const inside = (e, q, p = local(e, q)) => p.x >= e.x && p.x <= e.x + e.w && p.y >= e.y && p.y <= e.y + e.h;
+  const LAYER = { panel: 0, image: 1, bubble: 2, text: 2 };
+  function hit(p) { // lettering sits on top of pictures, pictures on top of panels
+    for (const layer of [2, 1, 0]) for (let i = page.els.length - 1; i >= 0; i--) if (LAYER[page.els[i].k] === layer && inside(page.els[i], p)) return i;
     return -1;
   }
   const snapTo = (v) => Math.round(v / 10) * 10;
@@ -379,14 +484,73 @@
     g.fillStyle = color; g.beginPath(); g.arc(2, 2, 1.7, 0, 7); g.arc(6, 6, 1.7, 0, 7); g.fill();
     return c.createPattern(tile, "repeat");
   }
+  const SHAPES = ["line", "rect", "ellipse", "grad"];
+  const opacity = () => (+$("alpha").value / 100) * (tool === "draw" && $("brushType").value === "marker" ? .45 : 1);
+  let mix = null;
+  // the ink as it will look once the stroke lands
+  function mixed() {
+    if (!mix || mix.width !== page.w || mix.height !== page.h) mix = canvas(page.w, page.h);
+    const g = mix.getContext("2d"); g.clearRect(0, 0, page.w, page.h); g.drawImage(ink, 0, 0); g.globalAlpha = opacity(); g.drawImage(live, 0, 0); g.globalAlpha = 1;
+    return mix;
+  }
   function stroke(a, b) {
-    const c = ink.getContext("2d");
-    c.save(); c.lineCap = "round"; c.lineJoin = "round";
-    c.globalCompositeOperation = tool === "eraser" ? "destination-out" : "source-over";
-    c.strokeStyle = tool === "tone" ? tonePattern : $("color").value;
-    c.lineWidth = tool === "pen" ? brush * (.4 + b.p * 1.2) : brush * 4;
-    c.beginPath(); c.moveTo(a.x, a.y); c.lineTo(b.x + .01, b.y); c.stroke(); c.restore();
+    const eraser = tool === "eraser", type = eraser ? "eraser" : $("brushType").value, color = $("color").value;
+    const c = (eraser ? ink : live).getContext("2d");
+    const w = type === "pen" ? brush * (.4 + b.p * 1.2) : type === "pencil" ? brush : type === "marker" ? brush * 2.5 : brush * 4;
+    c.save(); c.lineCap = "round"; c.lineJoin = "round"; c.strokeStyle = c.fillStyle = color;
+    const dist = Math.hypot(b.x - a.x, b.y - a.y);
+    if (type === "pencil" || type === "spray") { // grain: scattered dots along the way
+      const r = type === "spray" ? brush * 3 : brush / 2, dot = type === "spray" ? Math.max(1, brush / 6) : Math.max(1, brush / 5);
+      for (let i = 0, n = Math.ceil((dist + 2) * (type === "spray" ? 1.2 : 1.6)); i < n; i++) {
+        const t = Math.random(), an = Math.random() * 7, d = Math.random() * r;
+        c.globalAlpha = .3 + Math.random() * .5; c.fillRect(a.x + (b.x - a.x) * t + Math.cos(an) * d, a.y + (b.y - a.y) * t + Math.sin(an) * d, dot, dot);
+      }
+    } else {
+      c.globalCompositeOperation = eraser ? "destination-out" : "source-over";
+      // the ink brush swells when you go slowly and thins when you flick
+      c.lineWidth = type === "ink" ? (drag.width = (drag.width || brush * 2) * .7 + Math.max(brush * .3, brush * 3 - dist / 4) * (b.p * 2) * .3) : w;
+      if (type === "tone") c.strokeStyle = tonePattern;
+      if (type === "glow") { c.strokeStyle = "#ffffff"; c.lineWidth = brush; c.shadowColor = color; c.shadowBlur = brush * 4; }
+      c.beginPath(); c.moveTo(a.x, a.y); c.lineTo(b.x + .01, b.y); c.stroke();
+    }
+    c.restore();
+    if (!eraser) return;
     hasInk = true;
+  }
+  function shape(a, b) {
+    const c = live.getContext("2d");
+    c.clearRect(0, 0, page.w, page.h);
+    c.strokeStyle = $("color").value; c.lineWidth = brush; c.lineCap = "round"; c.lineJoin = "round";
+    if (tool === "grad") { // fills the panel you start in, or the whole page
+      const box = [...page.els].reverse().find((e) => e.k === "panel" && inside(e, a)) || { x: 0, y: 0, w: page.w, h: page.h };
+      const g = $("gradType").value === "round" ? c.createRadialGradient(a.x, a.y, 0, a.x, a.y, Math.max(20, Math.hypot(b.x - a.x, b.y - a.y))) : c.createLinearGradient(a.x, a.y, b.x + .01, b.y);
+      g.addColorStop(0, $("color").value); g.addColorStop(1, $("gradFade").checked ? $("color").value + "00" : $("color2").value);
+      c.fillStyle = g; c.fillRect(box.x, box.y, box.w, box.h);
+      return;
+    }
+    c.beginPath();
+    if (tool === "line") { c.moveTo(a.x, a.y); c.lineTo(b.x, b.y); }
+    else if (tool === "rect") c.rect(Math.min(a.x, b.x), Math.min(a.y, b.y), Math.abs(b.x - a.x), Math.abs(b.y - a.y));
+    else c.ellipse((a.x + b.x) / 2, (a.y + b.y) / 2, Math.abs(b.x - a.x) / 2, Math.abs(b.y - a.y) / 2, 0, 0, Math.PI * 2);
+    c.stroke();
+  }
+  function land() { // put the finished stroke or shape onto the ink
+    const c = ink.getContext("2d"); c.globalAlpha = opacity(); c.drawImage(live, 0, 0); c.globalAlpha = 1; live = null;
+  }
+  function bucket(p) {
+    const x = Math.floor(p.x), y = Math.floor(p.y);
+    if (x < 0 || y < 0 || x >= page.w || y >= page.h) return;
+    const seenPage = canvas(page.w, page.h), g = seenPage.getContext("2d", { willReadFrequently: true });
+    // panel edges, pictures and lines all stop the fill; lettering does not
+    D.paint(g, { ...page, els: page.els.filter((e) => e.k === "panel" || e.k === "image") }, hasInk ? ink : null, true);
+    const mask = D.flood(g.getImageData(0, 0, page.w, page.h).data, page.w, page.h, x, y, 60);
+    live = canvas(page.w, page.h);
+    const out = live.getContext("2d"), data = out.createImageData(page.w, page.h), n = parseInt($("color").value.slice(1), 16), W = page.w;
+    for (let k = 0; k < mask.length; k++) {
+      // one pixel wider, so no pale seam is left along the lines
+      if (mask[k] || mask[k - 1] || mask[k + 1] || mask[k - W] || mask[k + W]) data.data.set([n >> 16, (n >> 8) & 255, n & 255, 255], k * 4);
+    }
+    out.putImageData(data, 0, 0); land(); commit(true);
   }
   cv.addEventListener("pointerdown", (ev) => {
     if (tool === "hand" || ev.button > 0 || drag) return;
@@ -398,11 +562,13 @@
     } else if (tool === "select") {
       const e = page.els[sel];
       if (e && e.k === "bubble" && e.shape !== "box" && Math.hypot(p.x - e.tx, p.y - e.ty) < reach) drag = { mode: "tail", i: sel };
-      else if (e && Math.hypot(p.x - e.x - e.w, p.y - e.y - e.h) < reach) drag = { mode: "size", i: sel };
+      else if (e && Math.hypot(local(e, p).x - e.x - e.w, local(e, p).y - e.y - e.h) < reach) drag = { mode: "size", i: sel };
       else { sel = hit(p); if (sel >= 0) drag = { mode: "move", i: sel }; ui(); render(); }
       if (drag) Object.assign(drag, { from: p, was: { ...page.els[drag.i] }, id: ev.pointerId });
-    } else {
-      if (tool === "tone") tonePattern = tonePaint(ink.getContext("2d"), $("color").value);
+    } else if (tool === "fill") bucket(p);
+    else if (SHAPES.includes(tool)) { live = canvas(page.w, page.h); drag = { mode: "shape", from: p, id: ev.pointerId }; }
+    else {
+      if (tool === "draw") { live = canvas(page.w, page.h); tonePattern = tonePaint(live.getContext("2d"), $("color").value); }
       drag = { mode: "ink", last: p, id: ev.pointerId };
       stroke(p, p); render();
     }
@@ -410,13 +576,15 @@
   cv.addEventListener("pointermove", (ev) => {
     if (!drag || ev.pointerId !== drag.id) return;
     const p = pos(ev);
-    if (drag.mode === "ink") {
+    if (drag.mode === "shape") { shape(drag.from, p); drag.moved = Math.hypot(p.x - drag.from.x, p.y - drag.from.y) > 4 * unit(); }
+    else if (drag.mode === "ink") {
       for (const c of (ev.getCoalescedEvents && ev.getCoalescedEvents().length ? ev.getCoalescedEvents() : [ev])) { const q = pos(c); stroke(drag.last, q); drag.last = q; }
     } else {
       const e = page.els[drag.i], dx = p.x - drag.from.x, dy = p.y - drag.from.y, was = drag.was;
       if (drag.mode === "new") Object.assign(e, { x: snapTo(Math.min(p.x, drag.from.x)), y: snapTo(Math.min(p.y, drag.from.y)), w: Math.max(20, snapTo(Math.abs(dx))), h: Math.max(20, snapTo(Math.abs(dy))) });
       else if (drag.mode === "tail") Object.assign(e, { tx: p.x, ty: p.y });
       else if (!drag.moved && Math.hypot(dx, dy) < 4 * unit()) return; // a tap is not a move
+      else if (drag.mode === "size" && e.k === "image") { const k = Math.max(40 / was.w, (local(was, p).x - was.x) / was.w); Object.assign(e, { w: was.w * k, h: was.h * k }); } // pictures keep their shape
       else if (drag.mode === "size") Object.assign(e, { w: Math.max(40, snapTo(was.w + dx)), h: Math.max(40, snapTo(was.h + dy)) });
       else { const x = snapTo(was.x + dx), y = snapTo(was.y + dy); Object.assign(e, { x, y }); if (e.k === "bubble") Object.assign(e, { tx: was.tx + x - was.x, ty: was.ty + y - was.y }); }
       drag.moved = true;
@@ -426,7 +594,8 @@
   function drop(ev) {
     if (!drag || ev.pointerId !== drag.id) return;
     const d = drag; drag = null;
-    if (d.mode === "ink") commit(true);
+    if (d.mode === "ink") { if (live) land(); commit(true); }
+    else if (d.mode === "shape") { if (d.moved) { land(); commit(true); } else { live = null; render(); } }
     else if (d.mode === "new") {
       const e = page.els[d.i];
       if (e.w < 60 || e.h < 60) { page.els.pop(); render(); } else { sel = d.i; tool = "select"; commit(); }
@@ -434,6 +603,11 @@
   }
   cv.addEventListener("pointerup", drop); cv.addEventListener("pointercancel", drop);
 
+  $("reset").addEventListener("click", () => {
+    if (!confirm("Reset this page? Everything on it is cleared (you can undo this).")) return;
+    page.els = []; page.bg = "#ffffff"; ink.width = page.w; hasInk = false; inkDirty = true; sel = -1;
+    undo.push(snap(copyInk())); redo = []; changed(); ui(); render();
+  });
   $("size").addEventListener("input", () => { brush = +$("size").value; });
   $("size").value = brush; $("color").value = "#111111";
   const zoomBy = (k) => { zoom = Math.min(5, Math.max(.5, zoom * k)); fit(); render(); };
@@ -485,11 +659,12 @@
   });
 
   /* ---------- the reader ---------- */
-  let reading = null, rat = 0, urls = [], run = 0, fontSize = 18, serif = true;
-  try { ({ fontSize = 18, serif = true } = TV.load("tropmanga.v1", {}) || {}); } catch (e) {}
-  const prefs = () => TV.save("tropmanga.v1", { fontSize, serif });
-  const saveSpot = () => { const w = reading; chain = chain.then(() => tx("readwrite", (ws) => { const q = ws.get(w.id); q.onsuccess = () => { if (q.result) ws.put({ ...q.result, last: w.last }); }; })).catch(() => {}); };
+  let reading = null, rat = 0, urls = [], run = 0, fontSize = 18, serif = true, spots = {};
+  try { ({ fontSize = 18, serif = true, spots = {} } = TV.load("tropmanga.v1", {}) || {}); } catch (e) {}
+  const prefs = () => TV.save("tropmanga.v1", { fontSize, serif, spots });
+  const saveSpot = () => { const w = reading; if (w.free) { spots[w.id] = w.last; return prefs(); } chain = chain.then(() => tx("readwrite", (ws) => { const q = ws.get(w.id); q.onsuccess = () => { if (q.result) ws.put({ ...q.result, last: w.last }); }; })).catch(() => {}); };
   async function picturePage(id) {
+    if (reading && reading.free) return id; // library pages are ready-made pictures
     const p = await getPage(id);
     if (!p) return "";
     await D.ready(p.els);
@@ -576,9 +751,9 @@
     await flush();
     // a save failed: stay here, or what is on screen would be lost
     if (failed && work) { history.replaceState(null, "", "#edit/" + work.id); return; }
-    if (view !== "read") stopReading();
-    const w = id ? await getWork(id).catch(() => null) : null;
-    if (view === "read" && w) { cameFrom = work && work.id === w.id ? "edit" : ""; read(w); return; }
+    if (view !== "read" && view !== "free") stopReading();
+    const w = !id ? null : view === "free" ? await freeWork(id) : await getWork(id).catch(() => null);
+    if ((view === "read" || view === "free") && w) { cameFrom = work && work.id === w.id ? "edit" : ""; read(w); return; }
     const editing = view === "edit" && w;
     const back = editing && last.id === w.id ? last.at : 0;
     document.body.classList.toggle("making", !!editing);

@@ -1,0 +1,327 @@
+Read free comics and books, and make your own
+Lees gratis strips en boeken, en maak je eigen
+Ücretsiz çizgi roman ve kitap oku, kendininkini yap
+Lies kostenlose Comics und Bücher und mach eigene
+Lee cómics y libros gratis y crea los tuyos
+阅读免费漫画和图书，创作自己的作品
+Читай бесплатные комиксы и книги и создавай свои
+
+Free library
+Gratis bibliotheek
+Ücretsiz kütüphane
+Freie Bibliothek
+Biblioteca gratuita
+免费书库
+Бесплатная библиотека
+
+Public domain and openly licensed works, free to read.
+Werken uit het publieke domein en met een open licentie, gratis te lezen.
+Kamu malı ve açık lisanslı eserler, okuması ücretsiz.
+Gemeinfreie und frei lizenzierte Werke, kostenlos lesbar.
+Obras de dominio público y con licencia abierta, gratis.
+公版和开放授权作品，免费阅读。
+Общественное достояние и работы с открытой лицензией, читать бесплатно.
+
+Source
+Bron
+Kaynak
+Quelle
+Fuente
+来源
+Источник
+
+Couldn't open that book. Check your connection.
+Dat boek kon niet worden geopend. Controleer je verbinding.
+Kitap açılamadı. Bağlantını kontrol et.
+Das Buch konnte nicht geöffnet werden. Prüfe deine Verbindung.
+No se pudo abrir el libro. Revisa tu conexión.
+无法打开这本书。请检查网络。
+Не удалось открыть книгу. Проверь подключение.
+
+✎ Draw
+✎ Tekenen
+✎ Çiz
+✎ Zeichnen
+✎ Dibujar
+✎ 绘画
+✎ Рисовать
+
+╱ Line
+╱ Lijn
+╱ Çizgi
+╱ Linie
+╱ Línea
+╱ 直线
+╱ Линия
+
+▢ Box
+▢ Vak
+▢ Kutu
+▢ Rechteck
+▢ Caja
+▢ 方框
+▢ Рамка
+
+◯ Circle
+◯ Cirkel
+◯ Daire
+◯ Kreis
+◯ Círculo
+◯ 圆
+◯ Круг
+
+◪ Fill
+◪ Vullen
+◪ Doldur
+◪ Füllen
+◪ Rellenar
+◪ 填充
+◪ Заливка
+
+◐ Gradient
+◐ Verloop
+◐ Renk geçişi
+◐ Verlauf
+◐ Degradado
+◐ 渐变
+◐ Градиент
+
+📋 Paste
+📋 Plakken
+📋 Yapıştır
+📋 Einfügen
+📋 Pegar
+📋 粘贴
+📋 Вставить
+
+Brush type
+Soort penseel
+Fırça türü
+Pinselart
+Tipo de pincel
+笔刷类型
+Тип кисти
+
+Pen
+Pen
+Kalem
+Stift
+Pluma
+钢笔
+Перо
+
+Marker
+Marker
+Keçeli kalem
+Marker
+Rotulador
+马克笔
+Маркер
+
+Ink brush
+Inktpenseel
+Mürekkep fırçası
+Tuschepinsel
+Pincel de tinta
+毛笔
+Кисть с тушью
+
+Spray
+Spuitbus
+Sprey
+Sprühdose
+Aerosol
+喷枪
+Спрей
+
+Screentone
+Raster
+Tram
+Rasterfolie
+Trama
+网点
+Скринтон
+
+Gradient shape
+Vorm van verloop
+Geçiş şekli
+Verlaufsform
+Forma del degradado
+渐变形状
+Форма градиента
+
+Straight
+Recht
+Düz
+Gerade
+Recto
+线性
+Прямой
+
+Round
+Rond
+Yuvarlak
+Rund
+Redondo
+径向
+Круглый
+
+Fade out
+Vervagen
+Soldur
+Ausblenden
+Desvanecer
+渐隐
+Затухание
+
+Reset page
+Pagina leegmaken
+Sayfayı sıfırla
+Seite zurücksetzen
+Reiniciar página
+重置页面
+Очистить страницу
+
+Reset this page? Everything on it is cleared (you can undo this).
+Deze pagina leegmaken? Alles erop wordt gewist (je kunt dit ongedaan maken).
+Bu sayfa sıfırlansın mı? Üzerindeki her şey silinir (geri alabilirsin).
+Diese Seite zurücksetzen? Alles darauf wird gelöscht (rückgängig möglich).
+¿Reiniciar esta página? Se borra todo (puedes deshacerlo).
+要重置本页吗？页面内容会全部清除（可撤销）。
+Очистить эту страницу? Всё на ней сотрётся (можно отменить).
+
+There's no picture to paste. Copy one first, or use Picture.
+Er is geen afbeelding om te plakken. Kopieer er eerst een, of gebruik Afbeelding.
+Yapıştırılacak resim yok. Önce birini kopyala veya Resim'i kullan.
+Kein Bild zum Einfügen. Kopiere zuerst eines oder nutze Bild.
+No hay imagen para pegar. Copia una primero o usa Imagen.
+没有可粘贴的图片。请先复制一张，或用“图片”。
+Нет картинки для вставки. Сначала скопируй или нажми «Картинка».
+
+Your browser didn't allow pasting. Use Picture to choose it instead.
+Je browser stond plakken niet toe. Kies de afbeelding met Afbeelding.
+Tarayıcın yapıştırmaya izin vermedi. Bunun yerine Resim ile seç.
+Dein Browser hat das Einfügen nicht erlaubt. Wähle es stattdessen über Bild.
+El navegador no permitió pegar. Elígela con Imagen.
+浏览器不允许粘贴。请用“图片”选择。
+Браузер не разрешил вставку. Выбери файл через «Картинка».
+
+Trace over it (faded, not in the finished page)
+Overtrekken (vaag, niet op de af pagina)
+Üzerinden çiz (soluk, bitmiş sayfada görünmez)
+Abpausen (blass, nicht auf der fertigen Seite)
+Calcar encima (atenuada, no sale en la página final)
+描摹用（变淡，不出现在成品中）
+Обвести (бледно, не попадёт на готовую страницу)
+
+Brightness
+Helderheid
+Parlaklık
+Helligkeit
+Brillo
+亮度
+Яркость
+
+Colour strength
+Kleursterkte
+Renk yoğunluğu
+Farbsättigung
+Saturación
+色彩饱和度
+Сила цвета
+
+Crop left
+Links bijsnijden
+Soldan kırp
+Links beschneiden
+Recortar izquierda
+裁剪左侧
+Обрезать слева
+
+Crop right
+Rechts bijsnijden
+Sağdan kırp
+Rechts beschneiden
+Recortar derecha
+裁剪右侧
+Обрезать справа
+
+Crop top
+Boven bijsnijden
+Üstten kırp
+Oben beschneiden
+Recortar arriba
+裁剪顶部
+Обрезать сверху
+
+Crop bottom
+Onder bijsnijden
+Alttan kırp
+Unten beschneiden
+Recortar abajo
+裁剪底部
+Обрезать снизу
+
+Add many at once: pictures, PDF, ZIP or CBZ, text files, or a work you saved to a file. They're sorted into books by folder and file name.
+Voeg er veel tegelijk toe: afbeeldingen, PDF, ZIP of CBZ, tekstbestanden of een opgeslagen werk. Ze worden op map en bestandsnaam in boeken gesorteerd.
+Bir seferde birçok dosya ekle: resim, PDF, ZIP veya CBZ, metin ya da kaydettiğin eser. Klasör ve dosya adına göre kitaplara ayrılır.
+Viele auf einmal hinzufügen: Bilder, PDF, ZIP oder CBZ, Textdateien oder ein gespeichertes Werk. Sie werden nach Ordner und Dateiname in Bücher sortiert.
+Añade muchos a la vez: imágenes, PDF, ZIP o CBZ, textos o una obra guardada. Se ordenan en libros por carpeta y nombre.
+可批量添加：图片、PDF、ZIP 或 CBZ、文本文件，或已保存的作品。会按文件夹和文件名整理成书。
+Добавляй сразу много: картинки, PDF, ZIP или CBZ, тексты или сохранённую работу. Они раскладываются по книгам по папкам и именам файлов.
+
+Or paste links to files, one per line
+Of plak links naar bestanden, één per regel
+Ya da dosya bağlantıları yapıştır, her satıra bir tane
+Oder Links zu Dateien einfügen, einen pro Zeile
+O pega enlaces a archivos, uno por línea
+或粘贴文件链接，每行一个
+Или вставь ссылки на файлы, по одной в строке
+
+Links
+Links
+Bağlantılar
+Links
+Enlaces
+链接
+Ссылки
+
+Import links
+Links importeren
+Bağlantıları içe aktar
+Links importieren
+Importar enlaces
+导入链接
+Импортировать ссылки
+
+That link can't be read from here. Download the file, then add it with Open or upload.
+Die link kan hier niet worden gelezen. Download het bestand en voeg het toe met Openen of uploaden.
+Bu bağlantı buradan okunamıyor. Dosyayı indir, sonra Aç veya yükle ile ekle.
+Dieser Link kann von hier nicht gelesen werden. Lade die Datei herunter und füge sie mit Öffnen oder hochladen hinzu.
+No se puede leer ese enlace desde aquí. Descarga el archivo y añádelo con Abrir o subir.
+无法从这里读取该链接。请先下载文件，再用“打开或上传”添加。
+Эту ссылку отсюда не прочитать. Скачай файл и добавь его через «Открыть или загрузить».
+
+Your library
+Jouw bibliotheek
+Kütüphanen
+Deine Bibliothek
+Tu biblioteca
+你的书库
+Твоя библиотека
+
+← Library
+← Bibliotheek
+← Kütüphane
+← Bibliothek
+← Biblioteca
+← 书库
+← Библиотека
+
+Nothing matches.
+Niets gevonden.
+Eşleşen yok.
+Nichts gefunden.
+No hay coincidencias.
+没有匹配项。
+Ничего не найдено.

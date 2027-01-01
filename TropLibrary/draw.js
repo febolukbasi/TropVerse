@@ -1,4 +1,4 @@
-/* TropManga page model: sizes, panel layouts, cleaning imported data and painting a page.
+/* TropLibrary page model: sizes, panel layouts, cleaning imported data and painting a page.
    The editor, the reader, covers and downloads all paint through paint(), so they always match. */
 (function (root) {
   "use strict";
@@ -14,9 +14,10 @@
   }
   /* one element of a page, whatever a file claims it is */
   function element(e) {
-    if (!e || !["panel", "bubble", "text"].includes(e.k)) return null;
+    if (!e || !["panel", "image", "bubble", "text"].includes(e.k)) return null;
     const o = { k: e.k, x: num(e.x, 0, -4000, 8000), y: num(e.y, 0, -4000, 8000), w: num(e.w, 200, 20, 8000), h: num(e.h, 200, 20, 8000) };
     if (e.k === "panel") return Object.assign(o, { line: num(e.line, 6, 0, 60), color: colour(e.color, "#111111"), fill: colour(e.fill, "#ffffff"), r: num(e.r, 0, 0, 400), img: picture(e.img), zoom: num(e.zoom, 1, 1, 5), ox: num(e.ox, 0, -1, 1), oy: num(e.oy, 0, -1, 1) });
+    if (e.k === "image") return Object.assign(o, { img: picture(e.img), rot: num(e.rot, 0, -180, 180), flip: !!e.flip, trace: !!e.trace, opacity: num(e.opacity, 1, .05, 1), bright: num(e.bright, 1, 0, 2), contrast: num(e.contrast, 1, 0, 3), sat: num(e.sat, 1, 0, 3), cl: num(e.cl, 0, 0, .45), cr: num(e.cr, 0, 0, .45), ct: num(e.ct, 0, 0, .45), cb: num(e.cb, 0, 0, .45) });
     Object.assign(o, { text: String(e.text == null ? "" : e.text).slice(0, 2000), size: num(e.size, 36, 8, 400), font: Object.prototype.hasOwnProperty.call(FONTS, e.font) ? e.font : "comic", color: colour(e.color, "#111111") });
     if (e.k === "bubble") return Object.assign(o, { shape: ["speech", "thought", "shout", "box"].includes(e.shape) ? e.shape : "speech", tx: num(e.tx, o.x, -4000, 8000), ty: num(e.ty, o.y + o.h + 60, -4000, 8000) });
     return Object.assign(o, { outline: !!e.outline, rot: num(e.rot, 0, -180, 180) });
@@ -40,7 +41,54 @@
     return c;
   }
   const ready = (els) => Promise.all(els.filter((e) => e.img).map((e) => load(e.img).done));
-  const forget = () => cache.clear();
+  const forget = () => { cache.clear(); tuned.clear(); };
+
+  /* brightness, contrast and colour by hand: iPhones have no canvas filters */
+  function tune(px, bright, contrast, sat) {
+    for (let i = 0; i < px.length; i += 4) {
+      const grey = .299 * px[i] + .587 * px[i + 1] + .114 * px[i + 2];
+      for (let k = 0; k < 3; k++) px[i + k] = ((grey + (px[i + k] - grey) * sat) * bright - 128) * contrast + 128; // the array clamps
+    }
+    return px;
+  }
+  const tuned = new Map();
+  function source(e, img) {
+    if (e.bright === 1 && e.contrast === 1 && e.sat === 1) return img;
+    const key = [e.bright, e.contrast, e.sat].join();
+    let c = tuned.get(e.img);
+    if (!c || c.key !== key) {
+      c = document.createElement("canvas"); c.width = img.naturalWidth; c.height = img.naturalHeight; c.key = key;
+      const g = c.getContext("2d"); g.drawImage(img, 0, 0);
+      const data = g.getImageData(0, 0, c.width, c.height); tune(data.data, e.bright, e.contrast, e.sat); g.putImageData(data, 0, 0);
+      tuned.set(e.img, c);
+    }
+    return c;
+  }
+  function placed(c, e) {
+    const img = e.img && load(e.img).img;
+    if (!img || !img.naturalWidth) return;
+    const src = source(e, img), W = img.naturalWidth, H = img.naturalHeight;
+    c.save(); c.globalAlpha = e.opacity;
+    c.translate(e.x + e.w / 2, e.y + e.h / 2); c.rotate(e.rot * Math.PI / 180); if (e.flip) c.scale(-1, 1);
+    c.drawImage(src, e.cl * W, e.ct * H, W * (1 - e.cl - e.cr), H * (1 - e.ct - e.cb), -e.w / 2, -e.h / 2, e.w, e.h);
+    c.restore();
+  }
+  /* which pixels the fill bucket reaches from (x, y): same colour, give or take */
+  function flood(d, W, H, x, y, tol) {
+    const seen = new Uint8Array(W * H), i0 = (y * W + x) * 4, t = [d[i0], d[i0 + 1], d[i0 + 2]];
+    const match = (k) => !seen[k] && Math.abs(d[k * 4] - t[0]) + Math.abs(d[k * 4 + 1] - t[1]) + Math.abs(d[k * 4 + 2] - t[2]) <= tol;
+    const stack = [y * W + x];
+    while (stack.length) {
+      const k = stack.pop();
+      if (!match(k)) continue;
+      seen[k] = 1;
+      if (k % W) stack.push(k - 1);
+      if (k % W < W - 1) stack.push(k + 1);
+      if (k >= W) stack.push(k - W);
+      if (k < W * (H - 1)) stack.push(k + W);
+    }
+    return seen;
+  }
 
   function lines(c, text, width) {
     const out = [];
@@ -85,7 +133,7 @@
     });
   }
   /* ink is a canvas (or nothing) holding the hand drawing, painted between the panels and the lettering */
-  function paint(c, page, ink) {
+  function paint(c, page, ink, editing) {
     c.save();
     c.fillStyle = page.bg; c.fillRect(0, 0, page.w, page.h);
     for (const e of page.els) {
@@ -100,6 +148,8 @@
       }
       if (e.line) { c.lineWidth = e.line; c.strokeStyle = e.color; c.stroke(box); }
     }
+    // pictures to trace over are a guide: they show while editing only
+    for (const e of page.els) if (e.k === "image" && (editing || !e.trace)) placed(c, e);
     if (ink) c.drawImage(ink, 0, 0);
     for (const e of page.els) {
       if (e.k === "bubble") { bubble(c, e, Math.max(2, page.w / 260)); words(c, e, false); }
@@ -123,7 +173,41 @@
     return out.length ? out : [{ title: "", text: "" }];
   }
 
-  const api = { FONTS, size, element, layout, LAYOUTS, paint, ready, forget, chapters, colour, picture };
+  /* sort a pile of files into works: by folder, else by the name without its chapter and page numbers */
+  function sortFiles(names) {
+    const groups = new Map();
+    for (const name of [...names].sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))) {
+      const parts = name.split("/"), base = parts.pop().replace(/\.[^.]+$/, "");
+      const title = (parts[0] || base.replace(/(^|[\s._-]+|(?<=\D))((chapter|chap|ch|volume|vol|episode|ep|page|pg|p|part)[\s._#-]*)?\(?\d+\)?([\s._-].*)?$/i, "")).replace(/[_]+/g, " ").trim();
+      const key = title.toLowerCase();
+      if (!groups.has(key)) groups.set(key, { title, names: [] });
+      groups.get(key).names.push(name);
+    }
+    return [...groups.values()];
+  }
+  const guessType = (title, tall) => (/manhwa|manhua|webtoon/i.test(title) || tall ? "manhwa" : /manga/i.test(title) ? "manga" : /comic/i.test(title) ? "comic" : "");
+  /* the files inside a .zip or .cbz */
+  async function unzip(buf) {
+    const v = new DataView(buf), out = [], text = new TextDecoder();
+    let end = buf.byteLength - 22;
+    while (end >= 0 && v.getUint32(end, true) !== 0x06054b50) end--;
+    if (end < 0) throw new Error("not a zip");
+    let at = v.getUint32(end + 16, true);
+    for (let n = v.getUint16(end + 10, true), total = 0; n > 0; n--) {
+      const method = v.getUint16(at + 10, true), packed = v.getUint32(at + 20, true), size = v.getUint32(at + 24, true), nameLen = v.getUint16(at + 28, true), head = v.getUint32(at + 42, true);
+      const name = text.decode(new Uint8Array(buf, at + 46, nameLen));
+      at += 46 + nameLen + v.getUint16(at + 30, true) + v.getUint16(at + 32, true);
+      if (name.endsWith("/") || /(^|\/)(__MACOSX|\.)/.test(name)) continue;
+      total += size;
+      if (total > 5e8) throw new Error("zip too big"); // a phone can't hold more anyway
+      const start = head + 30 + v.getUint16(head + 26, true) + v.getUint16(head + 28, true), raw = new Blob([new Uint8Array(buf, start, packed)]);
+      if (method === 0) out.push({ name, blob: raw });
+      else if (method === 8) out.push({ name, blob: await new Response(raw.stream().pipeThrough(new DecompressionStream("deflate-raw"))).blob() });
+    }
+    return out;
+  }
+
+  const api = { sortFiles, guessType, unzip, tune, flood, FONTS, size, element, layout, LAYOUTS, paint, ready, forget, chapters, colour, picture };
   if (typeof module !== "undefined") module.exports = api;
-  else root.TropMangaDraw = api;
+  else root.TropLibraryDraw = api;
 })(this);

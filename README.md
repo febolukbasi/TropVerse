@@ -12,7 +12,7 @@ and one activity feed. Everything runs in the browser; data stays on your device
 | Money | TropMoney (Tally, Split, Save, Budget and the Margin Calculator) |
 | Health | TropGym (programs, food plans and a workout log) |
 | Travel | TravelTropia, TropPack, TropZone |
-| Design | TropPalette, TropValue, TropQR, TropCSS, TropArt, TropManga |
+| Design | TropPalette, TropValue, TropQR, TropCSS, TropArt, TropLibrary |
 | Files & text | TropFiles (images, file conversion and PDFs), TropText, TropDev |
 | Everyday | TropFit, TropChef, TropUnits, TropPass, TropPick |
 | Play | TropGames (with daily challenges, Sudoku and Trivia), TropBench |
