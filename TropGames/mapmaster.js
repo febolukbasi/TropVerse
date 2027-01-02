@@ -40,6 +40,8 @@
     return got.length === 1 ? got : [];
   }
 
+  TG.spell = { find, keys }; /* the Map Quiz accepts the same spellings */
+
   let D = null, L = 0, byCode = {};
   const load = async () => {
     await TG.need("mapmaster-data.js"); await TG.need("flags.js"); D = window.TG_MAP;

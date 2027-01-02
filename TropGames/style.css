@@ -77,6 +77,12 @@ html.g-playing main { padding-top: 14px; }
 .stage h2.q { font-size: 20px; }
 .opts { display: grid; gap: 8px; grid-template-columns: 1fr 1fr; width: 100%; }
 .opts.one { grid-template-columns: 1fr; }
+.qshape { display: block; width: 100%; height: min(230px, 34vh); margin: 0 auto 10px; fill: var(--tv-text); }
+.qflag { display: block; max-width: min(260px, 80%); max-height: 180px; margin: 0 auto 10px; border-radius: 4px; box-shadow: 0 0 0 1px var(--tv-line-strong); }
+.qq img.qflag { width: auto; }
+.qtype { display: grid; grid-template-columns: 1fr auto; gap: 8px; width: 100%; }
+.qtype input { min-width: 0; font-size: 16px; }
+.qtype .mm-say { grid-column: 1 / -1; margin: 0; }
 .opt { min-height: 54px; padding: 10px; border-radius: 14px; border: 1px solid var(--tv-line-strong); background: var(--tv-raised); color: var(--tv-text); font: 600 16px var(--tv-font); cursor: pointer; overflow-wrap: anywhere; }
 .opt:not(:disabled):hover { border-color: var(--tv-accent); }
 .opt.yes { background: var(--tv-ok-soft); border-color: var(--tv-ok); }

@@ -1,0 +1,167 @@
+Country outline
+Landomtrek
+Ülke silueti
+Länderumriss
+Silueta del país
+国家轮廓
+Контур страны
+
+Name it from its shape
+Raad het aan de vorm
+Şeklinden tanı
+Erkenne es an der Form
+Reconócelo por su forma
+看形状认国家
+Узнай по форме
+
+On the map
+Op de kaart
+Haritada
+Auf der Karte
+En el mapa
+地图上
+На карте
+
+Name the marked country
+Noem het gemarkeerde land
+İşaretli ülkeyi bil
+Nenne das markierte Land
+Nombra el país marcado
+说出标出的国家
+Назови отмеченную страну
+
+Name the flag
+Raad de vlag
+Bayrağı tanı
+Flagge erkennen
+Reconoce la bandera
+认国旗
+Узнай флаг
+
+Name the country from its flag
+Noem het land bij de vlag
+Bayraktan ülkeyi bil
+Nenne das Land zur Flagge
+Nombra el país por su bandera
+看国旗说国家
+Назови страну по флагу
+
+Country facts
+Landenweetjes
+Ülke bilgileri
+Länderwissen
+Datos de países
+国家知识
+Факты о странах
+
+Borders, size, people, money and language
+Grenzen, grootte, inwoners, geld en taal
+Sınırlar, yüzölçümü, nüfus, para ve dil
+Grenzen, Größe, Einwohner, Geld und Sprache
+Fronteras, tamaño, población, dinero e idioma
+邻国、面积、人口、货币和语言
+Границы, размер, население, деньги и язык
+
+Mixed
+Gemengd
+Karışık
+Gemischt
+Mezcla
+混合
+Всё вместе
+
+A bit of everything
+Een beetje van alles
+Her şeyden biraz
+Von allem etwas
+Un poco de todo
+什么都来一点
+Всего понемногу
+
+Pick from four
+Kies uit vier
+Dört şıktan seç
+Aus vier wählen
+Elige entre cuatro
+四选一
+Выбор из четырёх
+
+Ten questions against the clock. Faster answers score more.
+Tien vragen tegen de klok. Sneller antwoorden levert meer op.
+Süreye karşı on soru. Hızlı cevap daha çok puan getirir.
+Zehn Fragen gegen die Uhr. Schnellere Antworten bringen mehr Punkte.
+Diez preguntas contrarreloj. Cuanto antes respondas, más puntos.
+十道限时题，答得越快分越高。
+Десять вопросов на время. Чем быстрее ответ, тем больше очков.
+
+What country is this?
+Welk land is dit?
+Bu hangi ülke?
+Welches Land ist das?
+¿Qué país es este?
+这是哪个国家？
+Что это за страна?
+
+Which country borders all of these?
+Welk land grenst aan al deze landen?
+Hangi ülke bunların hepsine komşu?
+Welches Land grenzt an alle diese?
+¿Qué país limita con todos estos?
+哪个国家与这些国家都接壤？
+Какая страна граничит со всеми этими?
+
+Which of these is the biggest?
+Welke van deze is het grootst?
+Bunların en büyüğü hangisi?
+Welches davon ist am größten?
+¿Cuál de estos es el más grande?
+下面哪个国家面积最大？
+Какая из этих стран самая большая?
+
+Which of these has the most people?
+Welke van deze heeft de meeste inwoners?
+Bunların hangisinde en çok insan yaşar?
+Welches davon hat die meisten Einwohner?
+¿Cuál de estos tiene más habitantes?
+下面哪个国家人口最多？
+В какой из этих стран больше всего жителей?
+
+Which continent is this in?
+Op welk continent ligt dit?
+Bu ülke hangi kıtada?
+Auf welchem Kontinent liegt das?
+¿En qué continente está?
+这个国家在哪个洲？
+На каком это континенте?
+
+Which money is used here?
+Welk geld gebruikt men hier?
+Burada hangi para kullanılır?
+Welches Geld nutzt man hier?
+¿Qué moneda se usa aquí?
+这里使用哪种货币？
+Какие здесь деньги?
+
+Which language is widely spoken here?
+Welke taal wordt hier veel gesproken?
+Burada hangi dil yaygın olarak konuşulur?
+Welche Sprache wird hier viel gesprochen?
+¿Qué idioma se habla mucho aquí?
+这里通行哪种语言？
+Какой язык здесь широко распространён?
+
+Time's up. The answer is
+De tijd is om. Het antwoord is
+Süre doldu. Cevap
+Die Zeit ist um. Die Antwort ist
+Se acabó el tiempo. La respuesta es
+时间到。答案是
+Время вышло. Правильный ответ:
+
+Outlines, flags, capitals and facts against the clock
+Omtrekken, vlaggen, hoofdsteden en weetjes tegen de klok
+Süreye karşı siluetler, bayraklar, başkentler ve bilgiler
+Umrisse, Flaggen, Hauptstädte und Wissen gegen die Uhr
+Siluetas, banderas, capitales y datos contrarreloj
+限时挑战轮廓、国旗、首都和知识
+Контуры, флаги, столицы и факты на время
